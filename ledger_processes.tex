@@ -1,0 +1,263 @@
+%=================================================================
+\documentclass[entropy,article,submit,pdftex,oneauthor]{definitions/mdpi}
+%=================================================================
+
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\newcommand{\orcidauthorA}{0009-0005-9383-2352}
+\copyrightyear{2026}
+\datereceived{ }
+\dateaccepted{ }
+\datepublished{ }
+
+\newcommand{\group}{G}
+\newcommand{\Hil}{\mathcal{H}}
+\newcommand{\Jop}{J}
+\newcommand{\LiveR}{\mathrm{Liv}_{\mathrm R}}
+\newcommand{\LiveF}{\mathrm{Liv}_{\mathrm F}}
+\newcommand{\Refs}{\mathrm{R}^{*}}
+
+\Title{Ledger Processes: Factorization and Positivity for Growth Amplitudes over Finite Abelian Groups}
+
+\Author{Matthew Sandoz $^{1,}$*\orcidA{}}
+
+\AuthorNames{Matthew Sandoz}
+
+\address{%
+$^{1}$ \quad Independent Researcher; matthew.sandoz@gmail.com}
+
+\corres{Correspondence: matthew.sandoz@gmail.com (M.S.)}
+
+\abstract{We introduce \emph{ledger processes}: append-only event logs that create and retire group-valued registers and weight-carrying factors over a finite abelian group. The single structural axiom is causal: a factor may reference only registers that exist, and are live, at the factor's creation. Within this minimal setting---no geometry, no lattice, no gauge structure---we prove four results. A \emph{telescoping lemma}: the amplitude part of any history weight depends only on the initial and final live configurations, with all history dependence confined to event phases. A \emph{factorization theorem}: the weight of any continuation depends on the past only through an explicitly defined finite interface statistic $\sigma$, comprising the live structure together with the values of live registers and of registers referenced by live factors. A \emph{Markov lemma}: $\sigma$ evolves autonomously under events. A \emph{positivity theorem}: when every factor weight is $\Jop$-Hermitian and nowhere zero, the $\Jop$-doubled quadratic form on continuation observables is a sum of squares, yielding a Hilbert space on which slab operators descend and compose as a semigroup; reflection closure of the slab ensemble gives self-adjointness, and a bounded interface gives locality. Growing decorated complexes with face amplitudes and charge costs are instances. A structural corollary: every ledger process decomposes canonically into an immutable event log and a derived mutable live state.}
+
+\keyword{growth processes; reflection positivity; transfer operators; finite abelian groups; sequential growth; Hilbert space reconstruction}
+
+\begin{document}
+
+\section{Introduction}
+
+Many discrete models of physics generate their configurations by growth: structure is created, occasionally destroyed or modified, and each elementary step contributes a multiplicative weight, possibly complex. Examples include sequential growth dynamics for causal sets~\cite{RideoutSorkin}, growing decorated complexes in discrete quantum gravity, and statistical processes with creation and annihilation. For such models, two questions are fundamental. First, when does the cumulative weight of a history \emph{factorize} across a temporal cut, so that the future couples to the past through a finite interface? Second, when does the resulting functional define a genuine (positive-definite) inner product on observables of the future---in the manner of reflection-positive functionals~\cite{OS1,OSeiler,GlimmJaffe}---and hence a Hilbert space and a transfer semigroup?
+
+This note answers both questions in a deliberately minimal setting. We strip the growth model to what the two questions actually require: an append-only log of events that create and retire \emph{registers} (immutable carriers of values in a finite abelian group $\group$) and \emph{factors} (immutable carriers of weight functions evaluated on registers). The single structural axiom is causal---factors reference only registers that exist, and are live, when the factor is created. Everything else (geometry, incidence, gauge invariance, move sets) is instance data, irrelevant to the theorems.
+
+The results are: telescoping (Lemma~\ref{lem:telescope}), factorization through an explicit interface statistic $\sigma$ (Theorem~\ref{thm:fact}), the Markov property of $\sigma$ (Lemma~\ref{lem:markov}), and cut positivity with its consequences---Hilbert space, transfer semigroup, self-adjointness under reflection closure, locality under interface bounds (Theorem~\ref{thm:pos} and Corollaries~\ref{cor:sa}--\ref{cor:loc}). The hypotheses for positivity are weaker than positive-definiteness of the weights: only $\Jop$-Hermiticity and nowhere-vanishing are needed. The proofs are short; the contribution is the identification of the correct definitions, in particular of $\sigma$, whose precise content (it must include the values of \emph{erasable} data, not merely visible data) is what makes the factorization exact in the presence of destruction.
+
+Section~\ref{sec:ledger} defines ledger processes and the log/state decomposition. Section~\ref{sec:weights} proves telescoping. Section~\ref{sec:cuts} defines cuts and the interface and proves factorization and the Markov property. Section~\ref{sec:pos} develops the $\Jop$-structure and positivity. Section~\ref{sec:instance} describes instances and limitations.
+
+\section{Ledger Processes}\label{sec:ledger}
+
+Fix a finite abelian group $\group$, written additively, with involution $\Jop:g\mapsto-g$.
+
+\begin{Definition}[Ledger process]\label{def:ledger}
+  A \emph{ledger} is a finite sequence of events $e_1,\dots,e_n$, each of one of four primitive types:
+  \begin{enumerate}
+    \item[\textbf{CR}$(v)$:] create a \emph{register} with value $v\in\group$: a write-once cell whose identity and value are immutable thereafter.
+    \item[\textbf{CF}$(p,L)$:] create a \emph{factor} with weight function $p:\group\to\mathbb C\setminus\{0\}$ and reference functional $L$, a finitely supported integer coefficient vector over registers. \emph{Causality axiom}: every register referenced by $L$ must have been created by an earlier event and be live at this event.
+    \item[\textbf{RF}$(f)$:] retire a live factor $f$.
+    \item[\textbf{RR}$(r)$:] retire a live register $r$.
+  \end{enumerate}
+  A register or factor is \emph{live} at stage $t$ if it has been created and not retired by stage $t$; liveness is monotone (no resurrection). Writing $\varphi$ for the assignment of values to registers recorded in the ledger, the evaluation of a factor's functional is $L(\varphi)=\sum_r c_r\,\varphi(r)\in\group$, well defined at every stage after the factor's creation \emph{regardless of subsequent retirements}, because retirement affects liveness only, never recorded data.
+\end{Definition}
+
+At every stage, the live registers and live factors form a \emph{factor graph} in the standard sense~\cite{KFL}: variables carrying values together with local weight functions of those variables. A ledger is a factor graph equipped with an append-only construction history.
+
+\begin{Remark}[Relabelling as a composite]\label{rem:sweep}
+  Updating the value of a register $r$ to $v'$ is the composite event: retire every live factor referencing $r$; retire $r$; create a register $r'$ with value $v'$; recreate each retired factor with $r$ replaced by $r'$. Mutation is thus a macro over the four primitives, and all primitive data remain immutable.
+\end{Remark}
+
+\begin{Remark}[Log and state]\label{rem:layers}
+  Every ledger process carries two canonical presentations of itself: the \emph{log} (the immutable event sequence with its recorded values) and the \emph{state} (the derived, mutable configuration of live registers and factors at each stage). All evaluations read the log; all admissibility conditions read the state. Both presentations are determined by the same event sequence; neither is an additional structure.
+\end{Remark}
+
+\section{Weights and Telescoping}\label{sec:weights}
+
+\begin{Definition}[History weight]\label{def:weight}
+  Each event $e$ may carry a \emph{event weight} $\kappa(e)\in\mathbb C$. The weight of a ledger $h$ is
+  \begin{linenomath}
+    \begin{equation}\label{eq:W}
+      W(h)\;=\;\prod_{e\in h}\kappa(e)\;\cdot\!\!\prod_{\textbf{CF} \text{ events}}\!\! p\bigl(L(\varphi)\bigr)\;\cdot\!\!\prod_{\textbf{RF} \text{ events}}\!\! p\bigl(L(\varphi)\bigr)^{-1}.
+    \end{equation}
+  \end{linenomath}
+  Nowhere-vanishing of the weight functions is what makes every reciprocal exist. Retirement thus contributes the reciprocal of the factor's weight; for real positive weights this is the deletion mechanism of spatial birth-and-death dynamics for Gibbs point processes (see, e.g.,~\cite{DVJ}), here taken with complex weights.
+\end{Definition}
+
+\begin{Lemma}[Telescoping]\label{lem:telescope}
+  Let $A_{\mathrm{live}}(t)=\prod_{f\in\LiveF(t)}p_f(L_f(\varphi))$ denote the product of live factor weights at stage $t$. Then for a ledger running from stage $t_0$ to stage $t_1$,
+  \begin{linenomath}
+    \begin{equation}
+      W(h)\;=\;\Bigl(\prod_{e\in h}\kappa(e)\Bigr)\cdot\frac{A_{\mathrm{live}}(t_1)}{A_{\mathrm{live}}(t_0)} .
+    \end{equation}
+  \end{linenomath}
+  The amplitude part of the weight depends only on the endpoint configurations; all history dependence resides in the event phase $\prod\kappa$.
+\end{Lemma}
+
+\begin{proof}
+  Each factor's weight enters \eqref{eq:W} once at creation and is cancelled exactly by its reciprocal upon retirement; evaluation is stage-independent because the referenced data are immutable. The surviving numerator is the product over factors live at $t_1$ and not live at $t_0$; the surviving denominator, over factors live at $t_0$ and retired by $t_1$. Factors live at both endpoints contribute to neither. The ratio assembles as stated.
+\end{proof}
+
+\begin{Remark}[Hard constraints excluded]\label{rem:hard}
+  A weight function with a zero (a hard projector, e.g.\ $\delta_0$ enforcing a constraint exactly) is incompatible with retirement: the reciprocal $1/p$ is undefined precisely on the constraint-violating values, which are the generic intermediate values during growth. Constraints must enter as nowhere-zero soft costs, with hard limits taken only after the constructions of Section~\ref{sec:pos}. This exclusion is necessary, not technical.
+\end{Remark}
+
+\section{Cuts, the Interface, and Factorization}\label{sec:cuts}
+
+\begin{Definition}[Cut and interface]\label{def:interface}
+  A \emph{cut} is a position $\tau$ in the ledger. Let $\LiveR(\tau)$ and $\LiveF(\tau)$ be the live registers and factors at $\tau$, and let the \emph{referenced set} be
+  \begin{linenomath}
+    \begin{equation}
+      \Refs(\tau)\;=\;\LiveR(\tau)\;\cup\;\bigl\{\,r:\ r\ \text{is referenced by some}\ f\in\LiveF(\tau)\,\bigr\}.
+    \end{equation}
+  \end{linenomath}
+  The \emph{interface datum} is
+  \begin{linenomath}
+    \begin{equation}
+      \sigma_\tau\;=\;\Bigl(\,\underbrace{\LiveR(\tau),\ \LiveF(\tau)\ \text{with their weight functions and reference functionals}}_{\text{live structure}\ s},\ \ \underbrace{\varphi\restriction_{\Refs(\tau)}}_{\text{values}}\,\Bigr),
+    \end{equation}
+  \end{linenomath}
+  taken up to isomorphism of the reference structure (renaming of register identities). For a fixed live structure $s$, the interface values range over the finite set $\group^{\Refs(s)}$.
+\end{Definition}
+
+The inclusion of values of registers referenced by live factors---data that may already be \emph{retired}, hence invisible to new factors, but that future retirements can still \emph{erase} from the live amplitude---is the essential point. The interface must carry what the future can read \emph{and} what its retirements divide out.
+
+\begin{Theorem}[Factorization]\label{thm:fact}
+  Let $h=h_P\cdot h_Q$ be a ledger cut at $\tau$. Then
+  \begin{linenomath}
+    \begin{equation}
+      W(h)\;=\;W(h_P)\cdot W_Q\bigl(h_Q;\sigma_\tau\bigr),
+    \end{equation}
+  \end{linenomath}
+  where $W_Q$ depends on the past only through $\sigma_\tau$: both the admissibility of the continuation $h_Q$ and the value of its weight are functions of $(\sigma_\tau,h_Q)$ alone.
+\end{Theorem}
+
+\begin{proof}
+  The weight \eqref{eq:W} is a product over events, so the split is immediate; the content is that each $h_Q$-event's contribution and admissibility are $\sigma_\tau$-measurable. Structure weights $\kappa$ depend on the event alone. A \textbf{CF} event in $h_Q$ references registers live at its stage (causality axiom); a referenced register created in $h_P$ was therefore not retired before that stage, hence not retired before $\tau$, hence lies in $\LiveR(\tau)$ and its value is in $\sigma_\tau$; registers created within $h_Q$ have values specified by $h_Q$. An \textbf{RF} event in $h_Q$ retires a factor live at its stage; if the factor was created in $h_P$ it is live at $\tau$, so it belongs to $\LiveF(\tau)$ and the values of all registers it references lie in $\varphi\restriction_{\Refs(\tau)}$ by construction of $\Refs$; if created within $h_Q$, its data are $h_Q$-internal or $\sigma_\tau$-visible by the previous sentence. \textbf{RR} events carry no weight. Admissibility (liveness conditions) at each stage of $h_Q$ is determined by the live structure, which evolves from $s$ under $h_Q$ by Lemma~\ref{lem:markov}.
+\end{proof}
+
+\begin{Lemma}[Markov property of the interface]\label{lem:markov}
+  There is an update map $U$ with $\sigma_{t+1}=U(\sigma_t,e_{t+1})$ for every event: the interface evolves autonomously, without further reference to the ledger.
+\end{Lemma}
+
+\begin{proof}
+  Case check. \textbf{CR} adds a live register with its value. \textbf{CF} adds a live factor whose referenced registers are live, hence already valued in $\sigma_t$. \textbf{RF} removes a factor from the live structure; registers referenced only by that factor and not themselves live drop out of $\Refs$ (the interface may shrink). \textbf{RR} removes a register from $\LiveR$; its value persists in $\Refs$ if and only if some live factor references it. Each case reads only $(\sigma_t,e_{t+1})$.
+\end{proof}
+
+\section{$\Jop$-Structure and Positivity}\label{sec:pos}
+
+\begin{Definition}[$\Jop$-Hermiticity]\label{def:J}
+  $\Jop$ acts on values by $g\mapsto-g$, on configurations by negating every register value, and on ledgers by negating every created value. A weight function is \emph{$\Jop$-Hermitian} if $p(-g)=\overline{p(g)}$ (the classical Hermitian-function condition); a event-weight assignment is $\Jop$-Hermitian if $\kappa(\Jop e)=\overline{\kappa(e)}$.
+\end{Definition}
+
+\begin{Lemma}[Conjugation]\label{lem:conj}
+  If every weight function is $\Jop$-Hermitian and nowhere zero, then so is every reciprocal, and for $\Jop$-Hermitian event weights, $W(\Jop h)=\overline{W(h)}$ for every ledger $h$; the same holds for continuation weights jointly in the interface values, $W_Q(\Jop h_Q;\Jop v)=\overline{W_Q(h_Q;v)}$.
+\end{Lemma}
+
+\begin{proof}
+  $1/p(-g)=1/\overline{p(g)}=\overline{1/p(g)}$. Negating all values negates every $L(\varphi)$, conjugating every factor and every reciprocal; event weights conjugate by hypothesis. The product conjugates.
+\end{proof}
+
+\begin{Theorem}[Cut positivity]\label{thm:pos}
+  Fix a live structure $s$ and let observables $F$ assign complex numbers to continuations from $s$. Define
+  \begin{linenomath}
+    \begin{equation}\label{eq:VF}
+      V_F(v)\;=\;\sum_{h_Q}W_Q\bigl(h_Q;(s,v)\bigr)\,F(h_Q),\qquad v\in\group^{\Refs(s)},
+    \end{equation}
+  \end{linenomath}
+  the sum running over any fixed admissible family of continuations. Then for any $\Jop$-symmetric $\rho\ge0$ on $\group^{\Refs(s)}$, the quadratic form
+  \begin{linenomath}
+    \begin{equation}
+      \mathcal Q(F)\;=\;\sum_{v}\rho(v)\,\bigl|V_F(v)\bigr|^{2}\;\ge\;0
+    \end{equation}
+  \end{linenomath}
+  is positive semidefinite, and it equals the weight functional of the \emph{$\Jop$-doubled process}---the continuation $h_Q$ at interface values $v$ paired with the reflected continuation $\Jop h_Q'$ at values $\Jop v$---with $F$ on the direct side and $\Theta F:=\overline{F}\circ\Jop$ on the reflected side. The quotient-completion of observables under $\mathcal Q$ is a Hilbert space $\Hil$.
+\end{Theorem}
+
+\begin{proof}
+  Positivity is manifest from the displayed form. The identification with the doubled functional is Lemma~\ref{lem:conj}: $\overline{V_F(v)}=V_{\Theta F}(\Jop v)$, so $\mathcal Q(F)=\sum_v\rho(v)\,V_{\Theta F}(\Jop v)\,V_F(v)$, which---using $\Jop$-symmetry of $\rho$---is precisely the sum over the doubled process of (reflected-side weight)$\times$(direct-side weight) with the stated insertions; by Theorem~\ref{thm:fact} the two sides of the double share only the interface, so no further coupling exists and the identification is exact.
+\end{proof}
+
+\begin{Theorem}[Transfer semigroup]\label{thm:transfer}
+  Let $S$ be a slab (a fixed admissible family of event sequences from live structure $s$ to live structure $s'$, with weights). Prepending $S$ to observables defines $(T_S F)=F$-after-$S$, and
+  \begin{linenomath}
+    \begin{equation}
+      V_{T_S F}(v)\;=\;\sum_{v'}K_S(v,v')\,V_F(v'),
+    \end{equation}
+  \end{linenomath}
+  for a kernel $K_S$ determined by $(S,\sigma)$ alone. Consequently null vectors of $\mathcal Q$ are preserved, $T_S$ descends to $\Hil$, and concatenation of slabs composes the kernels: the slab operators form a semigroup.
+\end{Theorem}
+
+\begin{proof}
+  Factorization (Theorem~\ref{thm:fact}) applied at the intermediate cut splits the weight of ``$S$ then $h_Q$'' into a $\sigma$-to-$\sigma'$ part and the continuation part; the Markov lemma makes the intermediate interface a summation variable. Linearity gives null preservation; associativity of concatenation gives the semigroup law.
+\end{proof}
+
+\begin{Corollary}[Self-adjointness under reflection closure]\label{cor:sa}
+  If a slab ensemble from $s$ to $s$ is closed under the $\Jop$-reflection with conjugated weights and matched multiplicities, then $T=T^{\dagger}$ on $\Hil$, with real spectrum. $T$ need not be positive; $T^{2}$ is, and $H:=-\tfrac{1}{2\varepsilon}\log(T^{2})$ is a self-adjoint generator on the support of $T$.
+\end{Corollary}
+
+\begin{proof}
+  By Lemma~\ref{lem:conj}, the $\Jop$-reflection of each slab contributes the conjugate-transpose kernel entry; closure with matched multiplicities sums to a Hermitian kernel. The spectral statements are standard.
+\end{proof}
+
+\begin{Corollary}[Locality under interface bounds]\label{cor:loc}
+  If the live structure ranges over a fixed finite family with $|\Refs|$ uniformly bounded, then $\Hil$ embeds in a fixed finite-dimensional $\ell^{2}$ space; if moreover every event reads and erases only data within range $r$ of a designated frontier, slab kernels---and hence $H$---are local of range $r$.
+\end{Corollary}
+
+\section{Instances, Verification, and Limitations}\label{sec:instance}
+
+\begin{Remark}[Instance: growing decorated complexes]\label{rem:instance}
+  Growing $\mathbb Z_N$-decorated complexes are ledger processes: registers are decorated edges; factors are face amplitudes (e.g.\ $p(h)=e^{-\beta d(h)/2}\chi(h)$ for a metric $d$ and character $\chi$ on $\mathbb Z_4$) and soft charge costs $e^{-\gamma d(q)}$, each referencing the edges of its face or vertex star; moves that create or destroy cells are the primitive events. These weight functions are nowhere zero and $\Jop$-Hermitian, so Theorems~\ref{thm:fact}--\ref{thm:transfer} and the corollaries apply verbatim. A second instance, with no simplicial structure at all, is Rideout--Sorkin sequential growth of causal sets~\cite{RideoutSorkin} with $\mathbb Z_N$-decorated links and per-element charge costs retired and recreated as links attach; the interface statistic reduces to the causal set together with its element charges, and the cost factors telescope to a weight depending only on the final decorated order.
+\end{Remark}
+
+\begin{Remark}[Numerical verification]\label{rem:numerics}
+  All results were verified to machine precision on randomized ledger processes over $\mathbb Z_4$ with all event types, including sweeps. Telescoping: $200$ random ledgers, maximum deviation $2.2\times10^{-16}$. Sufficiency of $\sigma$: two pasts with identical interface but different dead history produce \emph{identical} continuation weights---including the retirement of a past-created factor and a sweep of a past register---while a past differing only in one interface value produces a different weight; $\sigma$ is thus exactly the sufficient statistic, neither more nor less. Markov property: interface evolution reproduced from $(\sigma,\text{event})$ alone in $100$ randomized trials. Doubled-form positivity with creation and retirement events: minimal Gram eigenvalue $-2\times10^{-14}$ over complete observable bases.
+\end{Remark}
+
+\begin{Remark}[Limitations]\label{rem:limits}
+  Three honest limits. First, the interface need not be small: $\Refs$ includes erasable data, and nothing in the formalism bounds it; boundedness (Corollary~\ref{cor:loc}) is a property of particular dynamics, not a theorem. Second, ledgers are totally ordered; processes presented by a partial order of events can be linearized, and the amplitude part of the weight is extension-independent by Lemma~\ref{lem:telescope}, but event phases $\prod\kappa$ are extension-independent only if $\kappa$ is assigned in an order-invariant way. Third, nothing here selects dynamics or addresses continuum limits: the theorems provide the Hilbert-space and transfer-operator structure for this class of processes, not a reason to prefer any member of it.
+\end{Remark}
+
+\vspace{6pt}
+
+\authorcontributions{Conceptualization and writing, M.S. The author has read and agreed to the published version of the manuscript.}
+
+\funding{This research received no external funding.}
+
+\dataavailability{Verification scripts are available from the author.}
+
+\conflictsofinterest{The author declares no conflicts of interest.}
+
+\begin{adjustwidth}{-\extralength}{0cm}
+
+  \reftitle{References}
+
+  \begin{thebibliography}{999}
+
+    \bibitem{OS1}
+    Osterwalder, K.; Schrader, R. Axioms for Euclidean Green's functions. {\em Commun. Math. Phys.} {\bf 1973}, {\em 31}, 83--112.
+
+    \bibitem{OSeiler}
+    Osterwalder, K.; Seiler, E. Gauge field theories on a lattice. {\em Ann. Phys.} {\bf 1978}, {\em 110}, 440--471.
+
+    \bibitem{RideoutSorkin}
+    Rideout, D.P.; Sorkin, R.D. Classical sequential growth dynamics for causal sets. {\em Phys. Rev. D} {\bf 2000}, {\em 61}, 024002.
+
+    \bibitem{KFL}
+    Kschischang, F.R.; Frey, B.J.; Loeliger, H.-A. Factor graphs and the sum-product algorithm. {\em IEEE Trans. Inf. Theory} {\bf 2001}, {\em 47}, 498--519.
+
+    \bibitem{GlimmJaffe}
+    Glimm, J.; Jaffe, A. \textit{Quantum Physics: A Functional Integral Point of View}, 2nd ed.; Springer: New York, NY, USA, 1987.
+
+    \bibitem{DVJ}
+    Daley, D.J.; Vere-Jones, D. \textit{An Introduction to the Theory of Point Processes}, Vol.~I, 2nd ed.; Springer: New York, NY, USA, 2003.
+
+  \end{thebibliography}
+
+\end{adjustwidth}
+
+\PublishersNote{}
+\end{document}

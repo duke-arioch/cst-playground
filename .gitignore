@@ -1,0 +1,38 @@
+# LaTeX intermediates are routed into build/ by .latexmkrc
+build/
+
+# Final PDFs are routed into public/ and intentionally TRACKED (sharing/serving).
+# Uncomment the next line if you'd rather not commit generated PDFs:
+# public/
+
+# Stray artifacts in case a doc is compiled directly (not via latexmk)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.glo
+*.gls
+*.idx
+*.ind
+*.ilg
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+_minted*/
+
+# epstopdf auto-conversions (e.g. definitions/logo-mdpi-eps-converted-to.pdf);
+# regenerated from the .eps sources, which stay tracked.
+*-eps-converted-to.pdf
+
+# Editor / OS cruft
+*.swp
+.DS_Store

@@ -1,0 +1,447 @@
+%=================================================================
+\documentclass[entropy,article,submit,pdftex,oneauthor]{definitions/mdpi}
+%=================================================================
+
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\newcommand{\orcidauthorA}{0009-0005-9383-2352}
+\copyrightyear{2026}
+\datereceived{ }
+\dateaccepted{ }
+\datepublished{ }
+
+%=================================================================
+% Notation macros
+\newcommand{\Zfour}{\mathbb{Z}_4}
+\newcommand{\group}{G}
+\newcommand{\dual}[1]{\widehat{#1}}
+\newcommand{\cplx}{\mathcal{K}}
+\newcommand{\Hil}{\mathcal{H}}
+\newcommand{\Hol}{\mathrm{Hol}}
+\newcommand{\Jop}{J}
+%=================================================================
+
+\Title{Cut Positivity and Admissible Dynamics for $\mathbb{Z}_4$ Causet Amplitudes}
+
+\Author{Matthew Sandoz $^{1,}$*\orcidA{}}
+
+\AuthorNames{Matthew Sandoz}
+
+\address{%
+$^{1}$ \quad Independent Researcher; matthew.sandoz@gmail.com}
+
+\corres{Correspondence: matthew.sandoz@gmail.com (M.S.)}
+
+%=================================================================
+\abstract{We develop the positivity theory of the complex amplitudes of relational $\mathbb{Z}_4$ causet theory and use it to characterize the dynamics the theory admits. On a fixed finite complex the amplitude is a product of local factors---face weights $e^{-\beta_f F_f/2}\,\chi(\Hol_f)$, conservation projectors, and charge costs---each a function of a $\mathbb{Z}_4$-linear functional of the edge field. We compute their dual data in closed form: every factor is positive-definite at all couplings, including the holonomy phase, a quantized topological term whose only dual effect is a unit translation (the lattice Witten effect). The amplitude consequently \emph{sews}: across any partition of the edges the partition function factorizes through a genuine Hilbert space with the past read through the involution $J:\varphi\mapsto-\varphi$; the $J$-doubled form is positive semidefinite; the positivity condition is sharp; and the Cayley action coincides exactly with the heat-kernel (Villain) action. We then invert the usual logic of dynamics: four conditions---positive-definite nowhere-zero local factors, reflection closure with conjugated weights, soft constraints, and frontier locality---define an admissible class, and any growth dynamics in the class yields, by the ledger-process theorems of a companion paper, a Hilbert space, a transfer semigroup, a self-adjoint transfer operator, and, under locality, a local Hamiltonian. The framework's amplitude satisfies the conditions with no freedom; the open problem of the program is thereby relocated from consistency to selection.}
+
+\keyword{reflection positivity; lattice gauge theory; causal sets; sequential growth; transfer matrices; Osterwalder--Schrader reconstruction; finite abelian groups; topological terms}
+
+%=================================================================
+
+\begin{document}
+
+\section{Introduction}
+
+Relational $\Zfour$ causet theory assigns to a decorated simplicial complex a complex amplitude built from local data: a Cayley-metric modulus and a character-valued phase on each face, together with conservation constraints at vertices. Three foundational questions about this amplitude have, until now, been settled by fiat rather than derivation: why the exponent carries the factor $\tfrac12$; whether the space of boundary observables carries a genuine (positive-definite) inner product; and whether the Euclidean-statistical theory conceals a unitary quantum theory in the Osterwalder--Schrader sense \cite{OS1,OS2}. All three reduce to a single mathematical property: positivity of the amplitude functional across cuts.
+
+This note proves that property on a fixed finite complex. The argument has two ingredients. The first is a closed-form computation (Lemma~\ref{lem:local}) showing that every local factor of the amplitude---\emph{including} the holonomy phase---is a positive-definite function on $\Zfour$. The phase is a character of $\Zfour$, hence a quantized topological term; its only effect in the dual group is a unit translation of the spectrum, the lattice analogue of the Witten effect \cite{Witten,CardyRabinovici}, and a translation cannot create a negative coefficient. The second ingredient is a sewing argument (Theorem~\ref{thm:sewing}) in the style of Osterwalder--Seiler \cite{OSeiler}: because each local factor depends on the field only through a $\Zfour$-linear functional, and characters are homomorphisms, the coupling across any cut factorizes through an auxiliary Hilbert space with manifestly non-negative weights. Positivity of the doubled quadratic form is then a sum of squares (Corollary~\ref{cor:cutpos}).
+
+Two features distinguish the result from the classical lattice-gauge setting. First, no geometric reflection symmetry of the complex is assumed: the reflected partner is manufactured by the label involution $\Jop:\varphi\mapsto-\varphi$, which the theory already possesses as its real structure, so the theorem applies to the generic, asymmetric complexes produced by growth. Second, the positivity condition on the local weights is \emph{sharp} (Proposition~\ref{prop:sharp}): the framework's amplitude passes by exactly the margin computed in Lemma~\ref{lem:local}, and any local weight with a negative dual coefficient breaks positivity on some cut.
+
+The first half of the paper (Sections~\ref{sec:setting}--\ref{sec:cors}) proves these results on a fixed finite complex. The second half (Section~\ref{sec:class}) extends them to the framework's sum over growth histories by inverting the usual logic of dynamics: rather than postulating a move set and asking whether it preserves the structure just built, we identify four conditions---(D1)--(D4) below---under which the preservation is automatic, and define the \emph{admissible class} as the dynamics satisfying them. Any member yields, via the ledger-process theorems of the companion paper \cite{ledger}, a Hilbert space, a transfer semigroup, a self-adjoint transfer operator, and, under frontier locality, a local Hamiltonian; the growth analogue of transfer-matrix positivity in causal dynamical triangulations \cite{AmbjornLoll} is thereby obtained for the entire class at once. The dynamics is output, not input: the theory is the class, particular move sets are members, and the open question of the program is relocated from consistency to selection (Section~\ref{sec:disc}).
+
+\section{Setting and Conventions}\label{sec:setting}
+
+\subsection{Fields, Complexes, and Orientations}
+
+Let $\group$ be a finite abelian group, written additively, with character group $\dual{\group}$. Our running instance is $\group=\Zfour=\{0,1,2,3\}$ with characters $\chi_k(h)=i^{kh}$, $k\in\{0,1,2,3\}$, and Cayley distance $d(h)=\min(h,4-h)$, taking values $(0,1,2,1)$.
+
+For a function $p:\group\to\mathbb{C}$ define the Fourier transform and its inversion by
+\begin{linenomath}
+  \begin{equation}\label{eq:fourier}
+    \widehat{p}(k)=\sum_{h\in\group}p(h)\,\overline{\chi_k(h)},
+    \qquad
+    p(h)=\frac{1}{|\group|}\sum_{k\in\dual{\group}}\widehat{p}(k)\,\chi_k(h).
+  \end{equation}
+\end{linenomath}
+We call $p$ \emph{positive-definite} if $\widehat{p}(k)\ge 0$ for all $k$; by Bochner's theorem for finite abelian groups this is equivalent to positive semidefiniteness of the convolution kernel $(u,v)\mapsto p(u-v)$. We call $p$ \emph{$\Jop$-Hermitian} if $p(-h)=\overline{p(h)}$ (the classical Hermitian-function condition), which is equivalent to $\widehat{p}$ being real-valued; positive-definiteness therefore implies $\Jop$-Hermiticity.
+
+A finite decorated complex (``decorated'': carrying group-valued edge data; we avoid ``labelled'', which in causal set theory means stage-labelled) $\cplx$ consists of a finite set $E$ of \emph{oriented} edges, a field space $\Phi=\group^{E}$, and local data as follows. Each face $f$ is a closed walk in the underlying graph with integer incidences $\varepsilon_{f,e}$, and carries a chosen orientation and a local coupling $\beta_f>0$; its holonomy is the $\group$-linear functional
+\begin{linenomath}
+  \begin{equation}
+    \Hol_f(\varphi)=\sum_{e\in E}\varepsilon_{f,e}\,\varphi(e)\ \in\group .
+  \end{equation}
+\end{linenomath}
+Each vertex $v$ carries the charge functional $q_v(\varphi)=\sum_e \iota_{v,e}\,\varphi(e)$ with vertex--edge incidences $\iota_{v,e}\in\{-1,0,+1\}$. Since $\mathrm{Hom}(\group^E,\group)\cong\group^E$, every integer coefficient vector defines such a functional and conversely.
+
+Because the face weights below are complex, the total amplitude depends on the chosen face orientations: reversing the orientation of a face conjugates its factor (by $\Jop$-Hermiticity). All statements in this note hold for an arbitrary fixed choice of orientations; the framework fixes a canonical choice through the creation order of faces. The label involution
+\begin{linenomath}
+  \begin{equation}
+    (\Jop\varphi)(e)=-\varphi(e)
+  \end{equation}
+\end{linenomath}
+is equivalently the reversal of all edge orientations and is the real structure of the theory.
+
+\subsection{The Amplitude Class}
+
+We work with amplitudes of the product form
+\begin{linenomath}
+  \begin{equation}\label{eq:master}
+    A(\varphi)\;=\;\prod_{\alpha\in I} p_\alpha\!\bigl(L_\alpha(\varphi)\bigr),
+  \end{equation}
+\end{linenomath}
+where each $L_\alpha:\group^E\to\group$ is a $\group$-linear functional and each $p_\alpha:\group\to\mathbb{C}$ is a local weight. The $\Zfour$ causet amplitude is the instance
+\begin{linenomath}
+  \begin{equation}\label{eq:frameworkA}
+    A(\varphi)\;=\;\prod_{f\in F} a_{\beta_f}\!\bigl(\Hol_f(\varphi)\bigr)\;\prod_{v\in V} g_v\!\bigl(q_v(\varphi)\bigr),
+    \qquad
+    a_\beta(h)\;=\;e^{-\beta\,d(h)/2}\, i^{\,h},
+  \end{equation}
+\end{linenomath}
+where the vertex weight $g_v$ is either the conservation projector $\delta_0$ (enforcing the Gauss law $q_v=0$) or a soft charge cost $e^{-\gamma_v d(\cdot)}$. The face factor combines the Cayley modulus $e^{-\beta F/2}$, $F=d(\Hol)$, with the holonomy phase $\chi_1(\Hol)=i^{\Hol}$, exactly as in the framework's amplitude $A=e^{-\beta F/2}\prod\Hol$.
+
+\section{The Local Lemma}\label{sec:local}
+
+\begin{Lemma}[Closed-form dual data; positivity of all local weights]\label{lem:local}
+  Let $x=e^{-\beta}$ and $y=e^{-\beta/2}$. On $\Zfour$:
+  \begin{enumerate}
+    \item[(i)] The Boltzmann weight $w_\beta(h)=e^{-\beta d(h)}$ has dual coefficients
+      \begin{linenomath}
+        \begin{equation}\label{eq:what}
+          \widehat{w_\beta}\;=\;\bigl((1+x)^2,\ 1-x^2,\ (1-x)^2,\ 1-x^2\bigr),
+        \end{equation}
+      \end{linenomath}
+      all strictly positive for every $\beta>0$.
+    \item[(ii)] The full face amplitude $a_\beta(h)=e^{-\beta d(h)/2}\,i^{h}$ satisfies $a_\beta=\chi_1\cdot w_{\beta/2}$, hence its dual coefficients are the unit translate $\widehat{a_\beta}(k)=\widehat{w_{\beta/2}}(k-1)$:
+      \begin{linenomath}
+        \begin{equation}\label{eq:ahat}
+          \widehat{a_\beta}\;=\;\bigl(1-y^2,\ (1+y)^2,\ 1-y^2,\ (1-y)^2\bigr),
+        \end{equation}
+      \end{linenomath}
+      all strictly positive for every $\beta>0$.
+    \item[(iii)] The conservation projector $\delta_0$ has $\widehat{\delta_0}(k)=1$ for all $k$, and the charge cost $e^{-\gamma d(\cdot)}$ has the coefficients \eqref{eq:what} with $x=e^{-\gamma}$.
+  \end{enumerate}
+  Consequently every local weight in the amplitude \eqref{eq:frameworkA} is positive-definite, and in particular $\Jop$-Hermitian.
+\end{Lemma}
+
+\begin{proof}
+  For (i), directly from \eqref{eq:fourier},
+  \begin{linenomath}
+    \begin{equation}
+      \widehat{w_\beta}(k)=\sum_{h=0}^{3}x^{d(h)}\,i^{-kh}
+      =1+x\bigl(i^{-k}+i^{k}\bigr)+x^{2}\,i^{-2k}
+      =1+2x\cos\!\tfrac{\pi k}{2}+(-1)^{k}x^{2},
+    \end{equation}
+  \end{linenomath}
+  which evaluates to $(1+x)^2$, $1-x^2$, $(1-x)^2$, $1-x^2$ at $k=0,1,2,3$; each is positive for $0<x<1$. For (ii), $a_\beta(h)=i^{h}e^{-(\beta/2)d(h)}=\chi_1(h)\,w_{\beta/2}(h)$, and multiplication by the character $\chi_1$ translates the Fourier transform by one unit in $\dual{\group}$; the translate of a positive sequence is positive. For (iii), $\widehat{\delta_0}(k)=\sum_h\delta_0(h)\overline{\chi_k(h)}=1$, and the charge cost is the case (i) with coupling $\gamma$.
+\end{proof}
+
+\begin{Remark}[The phase is a harmless quantized topological term]\label{rem:theta}
+  Part (ii) is the structural reason the \emph{quantum} amplitude---not merely its modulus---admits a positivity theory. The factor $\prod_f i^{\Hol_f}$ is a discrete theta term at the quantized value $\theta=2\pi/4$; for $\mathbb{Z}_N$ gauge theories such terms were studied by Cardy and Rabinovici \cite{CardyRabinovici}. Its entire effect in the dual group is the unit shift $\widehat{a}(k)=\widehat{w}(k-1)$: each unit of flux carries one induced unit of charge, the lattice form of the Witten effect \cite{Witten}. A translation cannot make a non-negative spectrum negative; quantization of the theta angle is precisely what protects positivity.
+\end{Remark}
+
+\begin{Remark}[Cayley equals Villain on $\Zfour$; Kramers--Wannier structure]\label{rem:villain}
+  Let $\Delta$ denote the Laplacian of the Cayley graph of $\Zfour$ (the $4$-cycle), with eigenvalues $\lambda_k=(0,2,4,2)$ on the characters. Then \eqref{eq:what} factorizes as
+  \begin{linenomath}
+    \begin{equation}
+      \widehat{w_\beta}(k)=(1+x)^2\,e^{-t(\beta)\lambda_k},
+      \qquad
+      t(\beta)=\tfrac12\ln\coth(\beta/2),
+    \end{equation}
+  \end{linenomath}
+  i.e.\ the Cayley action coincides, exactly and at every coupling, with the heat-kernel (Villain) action \cite{Villain} on $\Zfour$. The family $\{w_\beta\}$ is closed under the group Fourier transform up to scalars---a discrete-Gaussian, self-dual family---with duality map $e^{-\beta^*}=\tanh(\beta/2)$, the Kramers--Wannier transformation, and self-dual coupling $\beta^*=\ln(1+\sqrt2)$. In particular the single-face amplitude is, exactly, a heat-kernel matrix element of the gauge-transformed cycle Laplacian: writing $\Delta=D^\dagger D$ with $D=1-T$ the discrete derivative on the group and $U|g\rangle=i^g|g\rangle$,
+  \begin{linenomath}
+    \begin{equation}
+      a_\beta(h)\;\propto\;\bigl\langle h\bigl|\,U\,e^{-t(\beta/2)\,D^\dagger D}\,U^\dagger\bigr|0\bigr\rangle .
+    \end{equation}
+  \end{linenomath}
+\end{Remark}
+
+\begin{Remark}[Two squares]\label{rem:squares}
+  The exponent $\beta F/2$ participates in two distinct square structures, which the present formulation disentangles. Pointwise, $|a_\beta|^2=w_\beta$: the Born modulus reproduces the Boltzmann weight, which is what fixes the factor $\tfrac12$. In convolution, $\widehat{a_\beta}\ge 0$ admits the root $\widehat{m}=\sqrt{\widehat{a_\beta}}$, so $a_\beta=m\star\widetilde{m}$ with $\widetilde{m}(h)=\overline{m(-h)}$: the amplitude is the convolution square of an explicit, $\Jop$-Hermitian \emph{convolution square root} $m$. The first square lives pointwise in the group; the second lives pointwise in the dual. It is the second that powers the sewing theorem below, and it is the precise sense in which the amplitude is a half-density.
+\end{Remark}
+
+\section{The Sewing Theorem}\label{sec:sewing}
+
+We use \emph{sewing} in its field-theoretic sense---the composition of amplitudes along a shared boundary through a sum over a complete set of intermediate states, as in the sewing axioms of conformal field theory and the gluing axioms of topological field theory. Fix an amplitude of the product form \eqref{eq:master} with every $p_\alpha$ positive-definite, and fix a \emph{cut}: a partition $E=E_P\sqcup E_Q$ of the edge set into a past side and a future side. Each functional splits as
+\begin{linenomath}
+  \begin{equation}
+    L_\alpha(\varphi)\;=\;L^P_\alpha(\varphi_P)+L^Q_\alpha(\varphi_Q),
+  \end{equation}
+\end{linenomath}
+by restricting its coefficients. Call $\alpha$ \emph{straddling} if both restrictions are non-zero, and write $\Sigma$ for the set of straddling indices, $I_P$ and $I_Q$ for the indices supported entirely on one side. Collect the one-sided factors into
+\begin{linenomath}
+  \begin{equation}
+    B_Q(\varphi_Q)=\prod_{\alpha\in I_Q}p_\alpha\bigl(L_\alpha(\varphi_Q)\bigr),
+    \qquad
+    B_P(\varphi_P)=\prod_{\alpha\in I_P}p_\alpha\bigl(L_\alpha(\varphi_P)\bigr).
+  \end{equation}
+\end{linenomath}
+
+\begin{Definition}[Slice Hilbert space and boundary maps]\label{def:slice}
+  The slice Hilbert space of the cut is $\Hil_\Sigma=\ell^2\bigl(\dual{\group}^{\,\Sigma}\bigr)$ with the standard inner product. For $F:\group^{E_Q}\to\mathbb{C}$ define $M_Q F\in\Hil_\Sigma$ by
+  \begin{linenomath}
+    \begin{equation}\label{eq:MQ}
+      (M_Q F)(k)\;=\;|\group|^{-|\Sigma|/2}\sum_{\varphi_Q\in\group^{E_Q}} F(\varphi_Q)\,B_Q(\varphi_Q)\prod_{\alpha\in\Sigma}\sqrt{\widehat{p_\alpha}(k_\alpha)}\;\chi_{k_\alpha}\!\bigl(L^Q_\alpha(\varphi_Q)\bigr),
+    \end{equation}
+  \end{linenomath}
+  and $M_P$ analogously with $Q$ replaced by $P$ throughout.
+\end{Definition}
+
+\begin{Theorem}[Sewing]\label{thm:sewing}
+  With all $p_\alpha$ positive-definite, the partition function factorizes through the slice Hilbert space:
+  \begin{linenomath}
+    \begin{equation}\label{eq:sew}
+      Z(\cplx)\;=\;\sum_{\varphi\in\group^E}A(\varphi)\;=\;\bigl\langle\, \overline{M_P\mathbf 1}\,,\;M_Q\mathbf 1\,\bigr\rangle_{\Hil_\Sigma},
+    \end{equation}
+  \end{linenomath}
+  where $\mathbf 1$ is the constant function and the bar denotes complex conjugation in $\Hil_\Sigma$. Moreover both vectors $M_P\mathbf 1$ and $M_Q\mathbf 1$ are real-valued, and consequently $Z(\cplx)\in\mathbb{R}$.
+\end{Theorem}
+
+\begin{proof}
+  Insert the Fourier inversion \eqref{eq:fourier} for each straddling factor and use that characters are homomorphisms:
+  \begin{linenomath}
+    \begin{equation}
+      p_\alpha\bigl(L^Q_\alpha(\varphi_Q)+L^P_\alpha(\varphi_P)\bigr)
+      =\frac{1}{|\group|}\sum_{k_\alpha}\widehat{p_\alpha}(k_\alpha)\,
+      \chi_{k_\alpha}\!\bigl(L^Q_\alpha(\varphi_Q)\bigr)\,
+      \chi_{k_\alpha}\!\bigl(L^P_\alpha(\varphi_P)\bigr).
+    \end{equation}
+  \end{linenomath}
+  Expanding the product over $\alpha\in\Sigma$, exchanging sums, and absorbing one factor of $|\group|^{-1/2}$ and one factor of $\sqrt{\widehat{p_\alpha}}$ into each side yields \eqref{eq:sew} up to the conjugation, which we now address. Each $(M_S\mathbf 1)(k)$, $S\in\{P,Q\}$, is a sum over the full group $\group^{E_S}$ of an integrand whose factors are all $\Jop$-Hermitian (Lemma~\ref{lem:local}); pairing each configuration $\varphi_S$ with $\Jop\varphi_S$ shows the sum equals its own conjugate. Hence both vectors are real and the conjugation in \eqref{eq:sew} is harmless, giving also $Z\in\mathbb{R}$.
+\end{proof}
+
+\begin{Corollary}[Cut positivity]\label{cor:cutpos}
+  For any $F:\group^{E_Q}\to\mathbb{C}$ define the $\Jop$-doubled quadratic form
+  \begin{linenomath}
+    \begin{equation}\label{eq:doubled}
+      \mathcal Q(F)\;=\;\sum_{\varphi,\varphi'\in\group^{E_Q}}
+      \overline{F(\varphi')\,B_Q(\varphi')}\;F(\varphi)\,B_Q(\varphi)
+      \prod_{\alpha\in\Sigma}p_\alpha\!\bigl(L^Q_\alpha(\varphi)-L^Q_\alpha(\varphi')\bigr).
+    \end{equation}
+  \end{linenomath}
+  Then $\mathcal Q(F)=\bigl\|M_Q F\bigr\|^2_{\Hil_\Sigma}\;\ge\;0$.
+\end{Corollary}
+
+\begin{proof}
+  By \eqref{eq:fourier} and the homomorphism property,
+  $p_\alpha(u-u')=|\group|^{-1}\sum_k\widehat{p_\alpha}(k)\chi_k(u)\overline{\chi_k(u')}$.
+  Substituting for every $\alpha\in\Sigma$ and collecting,
+  \begin{linenomath}
+    \begin{equation}
+      \mathcal Q(F)=\sum_{k\in\dual{\group}^{\Sigma}}\;\prod_{\alpha\in\Sigma}\frac{\widehat{p_\alpha}(k_\alpha)}{|\group|}\;
+      \Bigl|\sum_{\varphi}F(\varphi)B_Q(\varphi)\prod_{\alpha\in\Sigma}\chi_{k_\alpha}\!\bigl(L^Q_\alpha(\varphi)\bigr)\Bigr|^{2}\;\ge\;0,
+    \end{equation}
+  \end{linenomath}
+  a sum of squares with non-negative weights, equal to $\|M_QF\|^2$ by \eqref{eq:MQ}.
+\end{proof}
+
+\begin{Remark}[Geometric reading: reflection positivity without a mirror]\label{rem:double}
+  The form \eqref{eq:doubled} is exactly the full amplitude functional of the \emph{$\Jop$-double} of the future half: the complex obtained by gluing $\cplx_Q$ to its label-conjugated, orientation-reversed copy along the straddling functionals, with the observable $F$ inserted on the future copy and $\Theta F:=\overline{F\circ \Jop}$ on the past copy. Corollary~\ref{cor:cutpos} is therefore Osterwalder--Schrader reflection positivity in which the reflected partner is \emph{manufactured} by the theory's own real structure $\Jop$, rather than assumed as a geometric symmetry of $\cplx$. This is what makes the theorem applicable to generic grown complexes, which possess no mirror symmetry. The appearance of the minus sign in $L^Q_\alpha(\varphi)-L^Q_\alpha(\varphi')$ records that the reflected copy of each face carries reversed orientation, as a reflection must.
+\end{Remark}
+
+\section{Corollaries and Sharpness}\label{sec:cors}
+
+\begin{Corollary}[Constrained ensembles sew positively]\label{cor:gauss}
+  The conclusions of Theorem~\ref{thm:sewing} and Corollary~\ref{cor:cutpos} hold verbatim for the conservation-constrained ensemble, in which the Gauss projector $\delta_0(q_v)$ is inserted at every vertex, and for any mixture of projectors and soft charge costs $e^{-\gamma_v d(q_v)}$.
+\end{Corollary}
+
+\begin{proof}
+  Each such insertion is a positive-definite weight (Lemma~\ref{lem:local}(iii)) composed with the $\group$-linear functional $q_v$, hence an admissible factor $p_\alpha(L_\alpha(\varphi))$ of the product form \eqref{eq:master}. A vertex on the cut, whose incident edges lie on both sides, simply contributes one more straddling index to $\Sigma$, enlarging the slice Hilbert space by one tensor factor.
+\end{proof}
+
+\begin{Corollary}[Reflection positivity on symmetric complexes]\label{cor:os}
+  Suppose the cut admits a reflection: a bijection $r:E_Q\to E_P$ such that $L^P_\alpha\circ r_* = -\,L^Q_\alpha$ for every $\alpha\in\Sigma$, $B_P=\overline{B_Q\circ r_*}$, and couplings are $r$-invariant. Define $(\Theta F)(\varphi_P)=\overline{F\bigl(\Jop\, r_*^{-1}\varphi_P\bigr)}$. Then for every observable $F$ of the future side,
+  \begin{linenomath}
+    \begin{equation}
+      \bigl\langle\,\Theta F\cdot F\,\bigr\rangle_{A}\;:=\;\sum_{\varphi\in\group^E}A(\varphi)\,(\Theta F)(\varphi_P)\,F(\varphi_Q)\;=\;\bigl\|M_QF\bigr\|^2\;\ge\;0 .
+    \end{equation}
+  \end{linenomath}
+\end{Corollary}
+
+\begin{proof}
+  Under the stated hypotheses the full complex is the $\Jop$-double of its future half, and the pairing reduces, after the change of variables $\varphi_P=r_*\Jop\,\varphi'$, to the form \eqref{eq:doubled}. Invariance of the amplitude under the combined map (geometric reflection, which reverses face orientations, composed with $\Jop$ and conjugation) is exactly the $\Jop$-Hermiticity of the local weights.
+\end{proof}
+
+\begin{Proposition}[Sharpness]\label{prop:sharp}
+  Let $p:\group\to\mathbb{C}$ be any local weight and consider a cut with a single straddling factor $p\circ L$, with $L^Q$ surjective and $B_Q\equiv 1$. The doubled kernel $(\varphi',\varphi)\mapsto p\bigl(L^Q(\varphi)-L^Q(\varphi')\bigr)$ has spectrum proportional to $\{\widehat{p}(k)\}_{k\in\dual{\group}}$. Hence cut positivity holds for all cuts and all observables if and only if every local weight is positive-definite.
+\end{Proposition}
+
+\begin{proof}
+  Pulling back along the surjection $L^Q$, the kernel is the convolution operator by $p$ on $\ell^2(\group)$ (with multiplicity), which the characters diagonalize with eigenvalues $\widehat{p}(k)$. A single negative coefficient yields an observable $F$ (a character pulled back along $L^Q$) with $\mathcal Q(F)<0$. Sufficiency is Corollary~\ref{cor:cutpos}.
+\end{proof}
+
+\begin{Remark}[Numerical verification]\label{rem:numerics}
+  All closed forms in Lemma~\ref{lem:local} and Remark~\ref{rem:villain} were verified to machine precision, the dual coefficients of the face amplitude over $3000$ couplings spanning $\beta\in[10^{-3},10^{2}]$, and the heat-kernel identity to $10^{-16}$. Corollary~\ref{cor:cutpos} was verified end-to-end on $200$ randomized cuts mixing one to four straddling factors of all three types (face amplitudes, Gauss projectors, charge costs) with arbitrary complex one-sided factors $B_Q$: the minimal eigenvalue of the doubled kernel over all trials was $-6\times10^{-15}$, i.e.\ zero to numerical precision. Sharpness was confirmed with the weight $p=(0.1,\,1,\,0.1,\,1)$, whose dual coefficient $\widehat p(2)=-1.8$ produces a doubled kernel with minimal eigenvalue $-7.2$.
+\end{Remark}
+
+\begin{Remark}[General structure groups]\label{rem:generalG}
+  Theorem~\ref{thm:sewing}, Corollary~\ref{cor:cutpos}, Corollary~\ref{cor:gauss}, Corollary~\ref{cor:os}, and Proposition~\ref{prop:sharp} use only that $\group$ is finite abelian; they hold verbatim for any such group. What is specific to $\Zfour$ is the closed-form Lemma~\ref{lem:local}; for a general finite group with a bi-invariant metric $d$, positive-definiteness of $e^{-\beta d}$ for all $\beta>0$ is, by Schoenberg's theorem \cite{Schoenberg}, equivalent to $d$ being of negative type, i.e.\ to the metric embedding in Hilbert space. The Cayley metric on a cyclic group has this property (cycle metrics are $\ell_1$-embeddable); indeed on $\Zfour$ \emph{every} invariant metric is of negative type, since the metric cone on four points coincides with the cut cone, so the theorems of this paper are robust under any invariant choice of modulus metric. What does distinguish the Cayley point is the property of the next remark.
+\end{Remark}
+
+\begin{Remark}[The amplitude selects the group]\label{rem:pincer}
+  The two factors of the amplitude constrain the structure group from opposite directions. The modulus first: the heat-kernel coincidence of Remark~\ref{rem:villain} holds among cyclic groups only for $n\le 4$ (verified to machine precision for $n\le 8$; the mechanism is the graph isomorphism $C_4\cong Q_2$---the $4$-cycle is the two-dimensional Hamming cube, whose heat kernels are product kernels). Equivalently, and intrinsically, $n\le 4$ is exactly the condition that the amplitude class be closed under decimation in the Migdal--Kadanoff sense \cite{Kogut}: integrating out an edge traversed oppositely by two coherently oriented faces convolves their amplitudes, and for $n\le 4$ the result is, up to a multiplicative constant, again a single-face amplitude at a shifted coupling---phase included, since the dual translation of Lemma~\ref{lem:local} is common to both factors. This is a finite-group analogue of the self-reproducing property of the heat-kernel action in two-dimensional lattice gauge theory (verified to $10^{-16}$ for $n\le 4$; fails from $n=5$ on). The phase second: $\chi$ attains the primitive fourth root $i$, which requires $4\mid n$. The intersection of $n\le 4$ and $4\mid n$ is $n=4$: $\Zfour$ is the largest cyclic group whose statistics are generated by a single diffusion semigroup, and the smallest whose phase is genuinely quantum. (The hypercube family $\mathbb Z_4^{b}\times\mathbb Z_2^{a}$ shares the closure property; a faithful phase forces cyclicity, returning $\Zfour$.)
+\end{Remark}
+
+\section{The Admissible Class}\label{sec:class}
+
+\subsection{Growth Processes as Ledger Processes}
+
+A growth dynamics for the theory is, in the formalism of \cite{ledger}, a \emph{ledger process}: an append-only log of elementary events that create and retire write-once registers (here, decorated edges) and factors (here, the face amplitudes and charge costs of Section~\ref{sec:setting}), in the tradition of sequential growth dynamics for causal sets \cite{RideoutSorkin}. Each event may carry an event weight $\kappa\in\mathbb C$; the history weight is the product of the event weights, the created factors, and the reciprocals of the retired factors. Three results of \cite{ledger} carry the construction. The amplitude part of any history weight \emph{telescopes} to the ratio of final to initial live amplitudes. The weight of any continuation depends on the past only through an explicit finite \emph{interface} $\sigma$: the live structure together with the values of live registers \emph{and} of registers referenced by live factors---the erasable data, which future retirements divide out. And $\sigma$ evolves as a Markov state. Writing $V_F(\sigma)$ for the weighted sum of an observable $F$ over continuations at fixed interface data, the $\Jop$-doubled form $\sum_\sigma|V_F(\sigma)|^2$ is positive semidefinite whenever every factor and reciprocal is $\Jop$-Hermitian and every event weight satisfies $\kappa(\Jop e)=\overline{\kappa(e)}$.
+
+\begin{Definition}[Admissible dynamics]\label{def:admissible}
+  A growth process is \emph{admissible} if it satisfies:
+  \begin{enumerate}
+    \item[\textbf{(D1)}] \emph{Positive-definite local factors.} Every local factor is of the product form $p_\alpha(L_\alpha(\varphi))$ of Section~\ref{sec:setting}, with $p_\alpha$ positive-definite on $\group$ and nowhere zero.
+    \item[\textbf{(D2)}] \emph{Reflection closure.} The set of elementary events with weights is closed under the adjoint pairing: for each event the ensemble contains an event implementing the conjugate-transpose kernel---pairing creations with annihilations of reflected cells---with $\kappa(b^{\dagger})=\overline{\kappa(b)}$ and matched multiplicities.
+    \item[\textbf{(D3)}] \emph{Soft constraints.} No hard projectors appear among the local factors; constraints (in particular the Gauss law) are imposed by nowhere-zero positive-definite costs, with hard limits taken only after the constructions below.
+    \item[\textbf{(D4)}] \emph{Frontier locality at radius $r$.} Every elementary event reads and erases only data within distance $r$ of the frontier; equivalently, the interface datum $\sigma$ ranges over a fixed finite set $\Sigma_r$ independent of the history.
+  \end{enumerate}
+\end{Definition}
+
+Conditions (D1)--(D3) are consistency conditions; (D4) is a locality condition. The framework's amplitude satisfies the positive-definiteness in (D1) with no freedom---the closed forms of Lemma~\ref{lem:local} hold at every coupling, and Proposition~\ref{prop:sharp} shows positive-definiteness is necessary. Nowhere-vanishing excludes hard Gauss projectors, which is the content of (D3): the retirement of a vertex divides out its projector, and $1/\delta_0(q)$ is undefined at non-zero partial charge, the generic situation during growth. The hard Gauss law is recovered as the strong-coupling limit of the soft cost \emph{after} the Hilbert space is constructed; this ordering of limits mirrors, at the level of the inner product, the dynamical fact that conservation in the framework is emergent as structure matures.
+
+\subsection{The Admissibility Theorem}
+
+\begin{Theorem}[Admissibility theorem]\label{thm:main}
+  Let a growth process satisfy (D1)--(D3). Then:
+  \begin{enumerate}
+    \item[(i)] (\emph{Telescoping}) The amplitude part of the history weight depends only on endpoints; history dependence resides in the event phase alone.
+    \item[(ii)] (\emph{Cut positivity and the physical Hilbert space}) For every cut, the $\Jop$-doubled quadratic form on slab observables is a sum of squares,
+      \begin{linenomath}
+        \begin{equation}
+          \mathcal Q(F)\;=\;\sum_{\sigma}\bigl|V_F(\sigma)\bigr|^{2}\;\ge\;0 ,
+        \end{equation}
+      \end{linenomath}
+      and the quotient-completion of observables under $\mathcal Q$ is the physical Hilbert space $\Hil$. The seed-grown past defines a state $\Psi\in\Hil$.
+    \item[(iii)] (\emph{Transfer semigroup}) Appending a slab defines an operator on $\Hil$: the map $F\mapsto V_F$ factors linearly through the interface, $V_{F\circ\mathrm{slab}}=K\,V_F$, so null vectors are preserved and the operator descends to the quotient; concatenation of slabs composes the operators.
+    \item[(iv)] (\emph{Self-adjointness}) Under (D2), the one-slab transfer operator satisfies $T=T^{\dagger}$, with real spectrum.
+    \item[(v)] (\emph{Hamiltonian on even steps}) $T$ self-adjoint need not be positive; $T^{2}$ is positive semidefinite, and
+      \begin{linenomath}
+        \begin{equation}
+          H\;:=\;-\tfrac{1}{2\varepsilon}\,\log\bigl(T^{2}\bigr)
+        \end{equation}
+      \end{linenomath}
+      is a well-defined self-adjoint Hamiltonian on the support of $T$, generating the even-step evolution. If, in addition, elementary events admit reflection-symmetric half decompositions, then $T=M^{\dagger}M\ge0$ and $H=-\varepsilon^{-1}\log T$ directly.
+    \item[(vi)] (\emph{Locality}) Under (D4), $\Hil$ embeds in $\ell^{2}(\Sigma_r)$ with $\Sigma_r$ fixed and finite, and $H$ is a local operator of range $r$. Without (D4) the construction stands with $\sigma$ ranging over the full past-readable-and-erasable data; the theorem survives, but the interface is unbounded and $H$ is not local.
+  \end{enumerate}
+\end{Theorem}
+
+\begin{proof}[Proof with verification pointers]
+  (i)--(iii) are the Telescoping Lemma, the Cut Positivity Theorem, and the Transfer Theorem of \cite{ledger}; their hypotheses---$\Jop$-Hermiticity and nowhere-vanishing of every factor and every reciprocal---follow from (D1) and (D3), since positive-definiteness implies $\Jop$-Hermiticity (Section~\ref{sec:setting}) and reciprocals of nowhere-zero $\Jop$-Hermitian functions are $\Jop$-Hermitian. (iv) is the reflection-closure corollary of \cite{ledger}: the $\Jop$-reflection maps each slab to a slab of the ensemble with conjugated weight, so $T(\sigma',\sigma)=\overline{T(\sigma,\sigma')}$. Verified: a reflection-closed toy ensemble gives $\lVert T-T^{\dagger}\rVert=0$ exactly, while the pure-growth (creation-only) ensemble gives $\lVert T-T^{\dagger}\rVert=11.3$---the arrow of a pure-growth epoch is precisely the non-self-adjointness of its transfer operator. (v) The same toy exhibits negative eigenvalues of $T$ (minimum $-4.89$) while $T^{2}$ is strictly positive (minimum $2.7\times10^{-2}$), so the even-step construction is the correct general statement, not a technicality. (vi) is definitional given (D4). The doubled-form mechanism itself is verified with slabs mixing creation and retirement events: minimum Gram eigenvalue $-2\times10^{-14}$ over a complete observable basis.
+\end{proof}
+
+\begin{Proposition}[Instance]\label{prop:instance}
+  The $\Zfour$ framework's amplitude (Cayley modulus with character phase) together with soft charge costs satisfies (D1) and (D3) at every coupling, by the closed forms of Lemma~\ref{lem:local}. The four-move correspondence with the group elements---creation and annihilation moves paired as $i\leftrightarrow-i$, the reshaping move self-paired at $-1$---supplies a canonical (D2)-satisfying event-weight assignment. Bulk-unrestricted Pachner dynamics violates strict (D4) and yields an unbounded interface; frontier-restricted variants satisfy (D4).
+\end{Proposition}
+
+\begin{Proposition}[Necessity]\label{prop:necessity}
+  (D1) positive-definiteness is necessary: a single local weight with a negative dual coefficient yields an indefinite doubled form (Proposition~\ref{prop:sharp}; verified eigenvalue $-7.2$). Nowhere-vanishing, hence (D3), is necessary for the history weight to exist in the presence of destructive elementary events ($1/\delta_0(q)$ undefined at $q\neq0$). (D2) is sufficient for $T=T^{\dagger}$ and necessary generically: self-adjointness without reflection closure requires accidental cancellations across the ensemble, non-robust under perturbation of couplings. (D4) is necessary and sufficient for locality of $H$, by construction. Failure of $\Jop$-Hermiticity of the event weights destroys Hermiticity of the doubled form itself (verified deviation $\approx150$): condition (D2)'s weight clause is load-bearing for the inner product, not only for self-adjointness.
+\end{Proposition}
+
+\begin{Proposition}[Discrete general covariance]\label{prop:cov}
+  Suppose event weights are assigned per move type, inverse move types carry inverse weights, and the move types' cell-count change vectors are linearly independent. Then $\prod\kappa$ is exact: it depends only on the endpoint configurations, so the full history weight---factor part by Theorem~\ref{thm:main}(i), event phase by the present statement---depends only on the grown configuration and not on the order of growth. This is the discrete general covariance of \cite{RideoutSorkin}, obtained here as a theorem rather than imposed as an axiom. For the instance of Proposition~\ref{prop:instance} the potential is explicit: $\prod\kappa=i^{\Delta V}(-1)^{\Delta E}$, with $\Delta V$, $\Delta E$ the vertex- and edge-count changes from seed to configuration. For unimodular weights, inversion coincides with conjugation, so the pairing supplying (D2) is the same pairing that yields covariance: one structure, two consequences.
+\end{Proposition}
+
+\begin{proof}[Proof with verification pointers]
+  Simplicial validity conditions pin the count changes of each move type---a $(1,4)$ move always gives $(\Delta V,\Delta E)=(+1,+4)$, a $(2,3)$ move $(0,+1)$---so, the change vectors being independent, the net count of each type minus its inverse vanishes around any closed path of configurations, and inverse pairing cancels each pair; solving $\kappa=\mathrm{d}f$ yields the potential $f=i^{V}(-1)^{E}$. Verified on genuine three-dimensional Pachner dynamics seeded from $\partial\Delta^{4}$: $300$ random paths ($7500$ moves) satisfy $\prod\kappa=i^{\Delta V}(-1)^{\Delta E}$ exactly at every step, and $1844$ closed two-move diamonds show no phase mismatch. The pairing is necessary: setting $\kappa_{(4,1)}=+i$ produces backtrack-loop holonomy $-1$. Because $\prod\kappa$ is a coboundary, the event-phase sector is absorbable into endpoint states and contributes no loop physics; in particular, no chiral asymmetry can originate from move-ordering phases in this instance.
+\end{proof}
+
+\begin{Proposition}[Bell causality]\label{prop:bell}
+  Call a modification of a configuration a \emph{spectator} for two available events if its support is disjoint from both events' read-and-erase sets, including the vertex stars referenced by charge costs and the stored data that retirements divide out. A growth process in the admissible class satisfies the ratio form of Bell causality \cite{RideoutSorkin}---the weight ratio of two available events is unchanged by spectator modifications---if and only if every event weight is a function of its read-and-erase set alone. The framework satisfies the condition by construction: the locality of $\beta$, the constraint degree being a property of each face's own neighbourhood, \emph{is} the Bell causality condition.
+\end{Proposition}
+
+\begin{proof}[Proof with verification pointers]
+  ($\Leftarrow$) Each event's weight is a product of factors reading only the event's read-and-erase set; a spectator changes none of them, so the ratio is unchanged. Verified on decorated Pachner dynamics with $\Zfour$ holonomy amplitudes: maximal relative ratio shift $2\times10^{-16}$ across random spectator trials, for creation and destruction spectators alike. ($\Rightarrow$) A weight reading data outside the read-set responds to spectators that change it, and the dependence does not cancel in the ratio: a globally tuned coupling $\beta(C)=1+0.05\,V(C)$ shifts ratios by $21\%$ on average. The star-inclusive spectator definition is necessary: with charge costs, a vertex-sharing modification shifts a ratio by up to a factor $13$ (correctly classified as non-spectator), while star-disjoint modifications give exactly zero.
+\end{proof}
+
+\begin{Remark}[The Rideout--Sorkin axioms as theorems]\label{rem:rs}
+  Propositions~\ref{prop:cov} and~\ref{prop:bell} together place both Rideout--Sorkin axioms inside the admissible class as theorems rather than postulates. The two conditions also constrain each other: an event weight reading \emph{mutable} local context is local, hence Bell-causal, yet breaks covariance (verified pair holonomy $-1$ when a spectator changes the context between creation and destruction), so covariance and Bell causality jointly force event weights onto immutable data, where content-multiplicative parts absorb into the local factors and per-type weights are fully general. What remains different from the classical classification is that \cite{RideoutSorkin} derive the general solution family, while the present conditions delimit a class; the derivation of the full quantum family in this setting is open. We note that in the operator formulation of quantum sequential growth, imposing quantum Bell causality forces commutativity of the transition algebra whenever the transition operators are non-singular \cite{SrivastavaSurya}, while the endpoint-matched decoherence structure $D(\gamma_1,\gamma_2)\propto\overline{W(\gamma_1)}\,W(\gamma_2)\,\delta_{\sigma(\gamma_1),\sigma(\gamma_2)}$, with a histories Hilbert space of dimension greater than one, requires non-commutativity. The present setting realizes the non-commutative alternative through the loophole that analysis itself identifies: the dynamical data are scalar local weights, Bell-causal in ratio form, while the operators implementing transitions on $\ell^2(\Sigma)$ are weighted partial isometries between interface sectors---singular, hence outside the no-go's hypotheses---with non-commutativity generated by the representation rather than postulated, and with the finite local parametrization avoiding the parameter proliferation associated with singular dynamics. The nowhere-zero condition is precisely what makes the summed transfer operator invertible, so that the operator Markov sum rule normalizes exactly; quantum structure resides in the local data carried by the grown objects rather than in postulated transition algebras.
+\end{Remark}
+
+\section{Discussion}\label{sec:disc}
+
+\subsection{What Is Established}
+
+On any fixed finite complex, the $\Zfour$ causet amplitude---modulus, holonomy phase, and conservation structure together---sews through a genuine Hilbert space at every cut, with the past read through the involution $\Jop$, and the associated quadratic form on future observables is positive semidefinite. Three previously postulated structures are thereby derived. The inner product on boundary observables exists as a theorem (the GNS-type construction is the assignment $F\mapsto M_QF$), rather than as an axiom. The exponent $\beta F/2$ is identified as a half-density: pointwise, the modulus squares to the Boltzmann weight; in the dual, the amplitude is the convolution square of the explicit convolution square root $m$ of Remark~\ref{rem:squares}. And reflection positivity---the Osterwalder--Schrader license to reconstruct a unitary theory---holds with the reflection supplied by the theory's own real structure, on symmetric complexes directly (Corollary~\ref{cor:os}) and on arbitrary complexes in the doubled form (Corollary~\ref{cor:cutpos}). The sharpness result shows there was no slack: positive-definiteness of each local weight is necessary, and the framework's weights possess it at every coupling by exactly the margins of Lemma~\ref{lem:local}. The growth extension closes the loop: for every dynamics in the admissible class, the Hilbert space, the transfer semigroup, and---under (D2) and (D4)---a local self-adjoint Hamiltonian exist as theorems, with the seed-grown universe entering as a state. What began as an open conjecture in the family of transfer-matrix positivity for causal dynamical triangulations \cite{AmbjornLoll} is now a property of the class rather than a hope about a member.
+
+\subsection{Dynamics as Output}
+
+The theorem replaces ``we adopt these moves'' with ``the theory is the class of dynamics for which quantum mechanics is a theorem.'' Three of the four defining conditions are consistency requirements that the framework's own structures satisfy canonically: the amplitude supplies (D1) with no freedom; the move--group correspondence supplies (D2); softness (D3) is forced by destruction. Only (D4) carries physical content beyond consistency, and it carves the class into two physically distinct regimes: frontier-local dynamics with local Hamiltonians, and bulk-active dynamics with unbounded interfaces and non-local generators. Whether bulk-active dynamics are \emph{effectively} frontier-local (a frozen bulk) is the dynamical question that simulation must answer; the theorem makes precise exactly which data must freeze. With Proposition~\ref{prop:cov}, the comparison with the classical classification of \cite{RideoutSorkin} stands on both legs: their discrete general covariance and their Bell causality both hold here as theorems (Propositions~\ref{prop:cov} and~\ref{prop:bell}); what remains different is that they derive the general solution family, while we delimit the consistency class.
+
+\subsection{Two Readings}
+
+The construction supports two ontological readings without modification. In the \emph{process-fundamental} reading, one member of the admissible class is the dynamics of the world, and the theorem guarantees its quantum consistency. In the \emph{state-fundamental} reading, the amplitude functional is primary; positivity furnishes $\Hil$ by the GNS-type construction; the modular flow of the state is the candidate for physical time; and any admissible dynamics is a sampler---numerics, not ontology. The mathematics is identical; the choice between readings is philosophical and is deliberately left open here.
+
+\subsection{What Remains}
+
+Nothing here selects a member of the admissible class, and therefore nothing here addresses dimension, the continuum, or Lorentz invariance. What the characterization achieves is the correct division of labor: quantum consistency is now a theorem for the whole class, and the open problem of the program---which admissible dynamics produces four-dimensional manifold-like geometry in the thermodynamic regime---is exposed as a \emph{selection} problem, in the same family as fixed-point selection in renormalization, rather than a consistency problem. Beneath it remain the frozen-bulk question above and the continuum limit, the latter licensed but not answered by positivity.
+
+\vspace{6pt}
+
+\authorcontributions{Conceptualization and writing, M.S. The author has read and agreed to the published version of the manuscript.}
+
+\funding{This research received no external funding.}
+
+\dataavailability{Verification scripts are available from the author.}
+
+\conflictsofinterest{The author declares no conflicts of interest.}
+
+\begin{adjustwidth}{-\extralength}{0cm}
+
+  \reftitle{References}
+
+  \begin{thebibliography}{999}
+
+    \bibitem{OS1}
+    Osterwalder, K.; Schrader, R. Axioms for Euclidean Green's functions. {\em Commun. Math. Phys.} {\bf 1973}, {\em 31}, 83--112.
+
+    \bibitem{OS2}
+    Osterwalder, K.; Schrader, R. Axioms for Euclidean Green's functions II. {\em Commun. Math. Phys.} {\bf 1975}, {\em 42}, 281--305.
+
+    \bibitem{OSeiler}
+    Osterwalder, K.; Seiler, E. Gauge field theories on a lattice. {\em Ann. Phys.} {\bf 1978}, {\em 110}, 440--471.
+
+    \bibitem{Witten}
+    Witten, E. Dyons of charge $e\theta/2\pi$. {\em Phys. Lett. B} {\bf 1979}, {\em 86}, 283--287.
+
+    \bibitem{CardyRabinovici}
+    Cardy, J.L.; Rabinovici, E. Phase structure of $Z_p$ models in the presence of a $\theta$ parameter. {\em Nucl. Phys. B} {\bf 1982}, {\em 205}, 1--16.
+
+    \bibitem{Villain}
+    Villain, J. Theory of one- and two-dimensional magnets with an easy magnetization plane. II. The planar, classical, two-dimensional magnet. {\em J. Phys. France} {\bf 1975}, {\em 36}, 581--590.
+
+    \bibitem{Schoenberg}
+    Schoenberg, I.J. Metric spaces and positive definite functions. {\em Trans. Am. Math. Soc.} {\bf 1938}, {\em 44}, 522--536.
+
+    \bibitem{AmbjornLoll}
+    Ambj{\o}rn, J.; Loll, R. Non-perturbative Lorentzian quantum gravity, causality and topology change. {\em Nucl. Phys. B} {\bf 1998}, {\em 536}, 407--434.
+
+    \bibitem{Kogut}
+    Kogut, J.B. An introduction to lattice gauge theory and spin systems. {\em Rev. Mod. Phys.} {\bf 1979}, {\em 51}, 659--713.
+
+    \bibitem{GlimmJaffe}
+    Glimm, J.; Jaffe, A. \textit{Quantum Physics: A Functional Integral Point of View}, 2nd ed.; Springer: New York, NY, USA, 1987.
+
+    \bibitem{RideoutSorkin}
+    Rideout, D.P.; Sorkin, R.D. Classical sequential growth dynamics for causal sets. {\em Phys. Rev. D} {\bf 2000}, {\em 61}, 024002.
+
+    \bibitem{SrivastavaSurya}
+    Srivastava, R.; Surya, S. Implementing Bell causality in quantum sequential growth. {\em arXiv:2603.25503} {\bf 2026}.
+
+    \bibitem{ledger}
+    Sandoz, M. Ledger processes: factorization and positivity for growth amplitudes over finite abelian groups. Companion manuscript, 2026. Available from the author.
+
+  \end{thebibliography}
+
+\end{adjustwidth}
+
+\PublishersNote{}
+\end{document}
