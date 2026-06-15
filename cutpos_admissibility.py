@@ -74,7 +74,7 @@ for trial in range(50):
     for phi in itertools.product(range(4), repeat=nE):
         w=1+0j
         for r in rows:
-            w *= a_amp(sum(c*v for c,v in zip(r,phi))%4, beta=random.uniform(0.5,1.5) if False else 1.0)
+            w *= a_amp(sum(c*v for c,v in zip(r,phi))%4, beta=1.0)
         w *= soft(sum(c*v for c,v in zip(qrow,phi))%4)
         Z+=w
     worst_im = max(worst_im, abs(Z.imag))
