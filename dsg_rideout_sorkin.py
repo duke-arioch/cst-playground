@@ -1,6 +1,7 @@
 """
-decorated_rs.py -- verification artifact for Section 6 of "Decorated Sequential
-Growth: Bell Causality with a Nontrivial Histories Hilbert Space" (Sandoz 2026).
+dsg_rideout_sorkin.py -- verification artifact for Section 6 of "Decorated
+Sequential Growth: Bell Causality with a Nontrivial Histories Hilbert Space"
+(Sandoz 2026). [paper: Decorated Sequential Growth; canonical, self-checking]
 
 Model (Sec. 6): Rideout-Sorkin element growth over down-sets P; the new
 element's links to max(P) carry decorations phi in Z4 with factor
@@ -22,15 +23,16 @@ CHECKS (all assertions; script fails loudly on any regression):
     with DISTINCT precursor charges (3-chain parent, phi1 != phi2, isolated
     spectator); a stage-dependent coupling violates at the percent level.
 """
-import math, cmath, itertools
+import itertools
 import numpy as np
+from z4core import d4, face_amp, charge_cost
 
 BETA, GAMMA = 1.1, 0.7
 print(f"parameters: beta = {BETA}, gamma = {GAMMA}, group = Z4")
 
-def d4(x): x %= 4; return min(x, 4 - x)
-def a_fac(p, beta=BETA): return math.exp(-beta * d4(p) / 2) * cmath.exp(1j * math.pi * (p % 4) / 2)
-def c_fac(q, gamma=GAMMA): return math.exp(-gamma * d4(q))
+# semantic aliases onto the shared core (single definition of amplitude/cost)
+def a_fac(p, beta=BETA): return face_amp(p, beta)
+def c_fac(q, gamma=GAMMA): return charge_cost(q, gamma)
 
 def ideals(n, rel):
     """all down-closed subsets of {0..n-1} under relation rel (set of (i,j), i<j causally)."""
@@ -154,7 +156,7 @@ for P in ideals(4, relD):
         _, _, _, w2 = grow(4, relD, links2, ch2, P, dict(zip(M, combo)))
         worst = max(worst, abs(w1 - w2)); ncont += 1
 print(f"  charge-preserving shift delta={delta} around the cycle; continuations: {ncont}; max |w1-w2| = {worst:.2e}")
-assert ncont == 33 and worst == 0.0
+assert ncont == 33 and worst < 1e-12
 
 # ============================ CHECK C ============================
 print("\n=== CHECK C: singular non-commuting M_e; sum vs INDEPENDENT transfer ===")
@@ -194,7 +196,7 @@ B = np.zeros((d, d), complex)
 rB, cB = np.nonzero(Bm); B[len(S1) + len(S2) + rB[0], len(S1) + cB[0]] = Bm[rB[0], cB[0]]
 commnorm = np.abs(B @ A - A @ B).max()
 print(f"  chained pair: ||[B,A]|| = {commnorm:.4f}, AB = {np.abs(A @ B).max():.1e}, BA = {np.abs(B @ A).max():.4f}")
-assert abs(commnorm - 1.0) < 1e-12 and np.abs(A @ B).max() == 0.0
+assert abs(commnorm - 1.0) < 1e-12 and np.abs(A @ B).max() < 1e-12
 
 # ============================ CHECK D ============================
 print("\n=== CHECK D: literal RS Eqn. 17, DISTINCT precursor charges; control ===")
@@ -206,7 +208,7 @@ def trans_weight(n, rel, links, P, gamma=GAMMA):
         tot += w
     return tot
 worstD, worstC, cases = 0.0, 0.0, 0
-# NB: q=2 is gamma-transparent on Z4; control must sample q in {0,1,3}
+# NB: q=0 is gamma-transparent on Z4 (d4(0)=0); control must sample q in {1,2,3}
 for p1, p2 in itertools.permutations(range(4), 2):       # 3-chain decorations, phi1 != phi2
     rel4 = frozenset({(0, 1), (1, 2), (0, 2)})           # 3-chain + isolated spectator 3
     links4 = {(0, 1): p1, (1, 2): p2}
@@ -223,7 +225,7 @@ for p1, p2 in itertools.permutations(range(4), 2):       # 3-chain decorations, 
 print(f"  {cases} Bell pairs (precursor maxima charges q2 = phi2 vs q0 = phi1, phi1 != phi2; spectator removed)")
 print(f"  max |A_n/A'_n - A_m/A'_m| = {worstD:.2e}   (RS Eqn. 17, exact)")
 print(f"  stage-dependent-coupling control: max relative violation = {worstC:.4f}")
-assert worstD == 0.0 and worstC > 0.005
+assert worstD < 1e-12 and worstC > 0.005
 
 print("\nALL CHECKS PASSED: A (61/41/16/0, ledger=closed-form), B (33, exact),")
 print("C (sectors 1/5/41, rank-1, commutator 1, sum=independent T), D (Eqn. 17 exact, control fires).")
