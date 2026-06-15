@@ -208,7 +208,10 @@ def trans_weight(n, rel, links, P, gamma=GAMMA):
         tot += w
     return tot
 worstD, worstC, cases = 0.0, 0.0, 0
-# NB: q=0 is gamma-transparent on Z4 (d4(0)=0); control must sample q in {1,2,3}
+# NB: precursor q=2 is gamma-transparent -- d(q+phi)+d(phi)=2 for ALL phi, so the
+#     summed transition weight collapses to Sum_phi a(phi)=1-e^{-beta}, independent
+#     of gamma, and the stage-dependent control is dead there (it is NOT the single
+#     vertex's own cost that matters but the telescoping sum). Sample q in {0,1,3}.
 for p1, p2 in itertools.permutations(range(4), 2):       # 3-chain decorations, phi1 != phi2
     rel4 = frozenset({(0, 1), (1, 2), (0, 2)})           # 3-chain + isolated spectator 3
     links4 = {(0, 1): p1, (1, 2): p2}
