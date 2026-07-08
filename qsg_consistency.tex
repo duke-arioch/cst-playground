@@ -1,0 +1,357 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{problem}[theorem]{Open Problem}
+
+\newcommand{\Hh}{\mathcal{H}}
+\newcommand{\Aa}{\mathcal{A}}
+\newcommand{\cyl}{\mathrm{cyl}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\Zfour}{\mathbb{Z}_4}
+
+\title{Consistent quantum sequential growth:\\ decorated histories, matching kernels, and a conservation-law theorem}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Srivastava and Surya have shown that for non-singular transition operators, the natural operator orderings of quantum Bell causality force the transition algebra of quantum sequential growth to be commutative, confining the dynamics to scalar models with product-form decoherence functional. We observe that their own benchmark --- unitary quantum mechanics --- is built from projection operators, which are singular: the non-singularity hypothesis excludes precisely the structure the search targets. We develop the escape systematically. A \emph{growth decoherence system} pairs scalar Bell-causal event weights with a Markov interface statistic and a positive-semidefinite \emph{matching kernel} $\rho$, with $D(\gamma,\gamma') \propto \overline{W(\gamma)}\,W(\gamma')\,\rho(\sigma(\gamma),\sigma(\gamma'))$; the kinematic growth axioms hold automatically and constrain only the weights, and an explicit decorated Rideout--Sorkin realization verifies them as theorems, with singular, non-commuting transition operators determined by finitely many scalars --- the loophole the no-go itself identifies, occupied without parameter proliferation. The one non-automatic requirement --- that the truncated functionals $D_N$ define a single decoherence functional --- constrains only $\rho$: in the stationary regime it is a fixed-point equation $T^{\dagger}\rho\,T = \lambda\rho$, the growth analogue of unitarity. We classify its solutions and prove a conservation-law theorem: consistent kernels live on the peripheral eigenspaces of the transfer operator, the induced dynamics on the histories Hilbert space is a scaled unitary, and $\dim\Hh \geq 2$ if and only if the peripheral spectrum is degenerate, in which case the commutant supplies a conserved charge labelling the matched sectors. Scalar models are the generic consistent solutions; unitary quantum mechanics is the maximally degenerate record-matching case; a reflection-closed ensemble with a complex transfer eigenvalue carries a canonical two-dimensional clock in which the arrow of time and the quantum phase coincide. A two-parameter $\Zfour$ family realizes classical and quantum phases separated by an exceptional-point transition, and the covariant decorated Rideout--Sorkin dynamics appears quantum-dominant through stage $N=7$. The theorem turns the search for quantum growth dynamics into a search for conserved structure, conducted in a companion paper. All statements are verified to machine precision by accompanying scripts.
+\end{abstract}
+
+\begin{center}
+\emph{Paper III of a four-paper program; the overview note~\cite{overview} gives the arc and the reading order.}
+\end{center}
+
+\section{Introduction}\label{sec:intro}
+
+The classical sequential growth (CSG) models of Rideout and Sorkin~\cite{RideoutSorkin} derive the transition probabilities of a causal-set growth process from three requirements: the Markov sum rule (MSR), discrete general covariance (GC), and Bell causality (BC). Their quantum generalization replaces the probability measure by a quantum measure or decoherence functional~\cite{SorkinQM}, and, in the program of~\cite{DJSurya,SuryaZalel,SrivastavaSurya}, replaces transition probabilities by transition operators $\hat A_n$ acting on a histories Hilbert space $\Hh$. Srivastava and Surya~\cite{SrivastavaSurya} have recently shown that this operator route is severely obstructed: assuming every transition operator invertible, the two most natural operator orderings for quantum Bell causality (time-ordered and non-time-ordered) each force the transition algebra $\Aa$ to be commutative (their Lemmas~3.4 and~3.6), collapsing the dynamics to the scalar complex sequential growth ($\mathbb{C}$SG) class, whose decoherence functional is confined to the product form $D(\alpha,\beta) = A^{*}(\alpha)A(\beta)$ with $\Hh \simeq \mathbb{C}$ --- a form those authors show is too poor even for elementary quantum systems.
+
+Our starting point is an observation about the benchmark that motivates their search. In the Discussion of~\cite{SrivastavaSurya}, the target structure is the decoherence functional of unitary quantum mechanics,
+\begin{equation}\label{eq:djs}
+D(\gamma_1,\gamma_2) \;=\; A^{*}(\gamma_1)\,A(\gamma_2)\,\delta\bigl(\gamma_1(T)-\gamma_2(T)\bigr),
+\end{equation}
+whose path-integral decomposition uses transition operators that are \emph{projections}, $\hat A_k = |x_k\rangle\langle x_k|$. Projections are singular. The endpoint-matched decoherence functional that defines the goal has never, even in ordinary quantum mechanics, been generated by invertible transition operators: scalar path amplitudes composed with singular partial isometries is where quantum mechanics already lives. The non-singularity hypothesis of the no-go therefore excludes exactly the structure the search is aimed at, a boundary the authors themselves flag when they note that singular dynamics escape their argument~\cite{SrivastavaSurya}.
+
+This note develops the escape systematically. Section~\ref{sec:gds} defines \emph{growth decoherence systems}: growth processes with scalar, Bell-causal event weights, a Markov interface statistic, and a positive-semidefinite \emph{matching kernel} $\rho$ generalizing the endpoint delta of~\eqref{eq:djs}. All four axioms of a strongly positive decoherence functional hold automatically, with $\dim \Hh = \rank\rho$; the transition operators are weighted partial isometries between interface sectors --- singular and non-commuting --- determined entirely by the scalar data, so no proliferation of parameters occurs. Section~\ref{sec:axioms} realizes the framework on decorated growth processes, including the Rideout--Sorkin process itself, and proves the growth axioms as theorems; Section~\ref{sec:nogo} locates the realization precisely relative to the no-go. Section~\ref{sec:flow} then isolates the one requirement that is \emph{not} automatic: consistency of the truncated functionals $D_N$ across truncation stages, the property that unitarity silently supplies in~\eqref{eq:djs}. In the stationary regime consistency is equivalent to a fixed-point equation for the matching kernel,
+\begin{equation}\label{eq:flow}
+T^{\dagger}\rho\,T \;=\; \lambda\,\rho, \qquad \rho \succeq 0,\ \lambda>0,
+\end{equation}
+where $T$ is the one-step transfer operator of the growth. Section~\ref{sec:class} classifies the solutions of~\eqref{eq:flow} and proves the main structural results: the induced dynamics on the histories Hilbert space is $\sqrt{\lambda}$ times a unitary $U$ (Lemma~\ref{lem:polar}); consistent kernels are supported on the eigenspaces of $T^{\dagger}$ at a common eigenvalue modulus (Theorem~\ref{thm:class}); and $\dim\Hh \geq 2$ if and only if that peripheral spectrum is degenerate, in which case the commutant of $U$ furnishes a non-scalar conserved charge labelling the matched sectors (Theorem~\ref{thm:charge}). Rank-one solutions always exist and reproduce the $\mathbb{C}$SG models, with the classical normalization of~\cite{RideoutSorkin} recovered as a Doob-type $h$-transform; unitary quantum mechanics~\eqref{eq:djs} is the maximally degenerate case in which every final position is a conserved record. Section~\ref{sec:instance} verifies every statement to machine precision on a $\Zfour$-decorated growth instance, exhibiting an exactly consistent, Bell-causal growth dynamics with a two-dimensional histories Hilbert space generated by a $J$-paired complex eigenvalue --- demonstrating, by contrast, that the naive Kronecker-delta matching drifts grossly with truncation stage --- and maps the phase structure of a two-parameter ensemble family: open classical and quantum phases, an exactly degenerate critical locus, and an exceptional-point transition at which the consistent kernel collapses to rank one. Section~\ref{sec:corners} locates the framework relative to the surrounding literature, and Section~\ref{sec:open} collects open problems, of which the non-stationary (growing-interface) form of~\eqref{eq:flow} is the most important.
+
+Two remarks on scope. First, Bell causality here is imposed on the scalar weight data, in the ratio form of~\cite{RideoutSorkin} and equivalently the product form (PBC) of~\cite{VaradarajanRideout,DowkerSurya}; the decorated weights satisfy PBC identically, because Bell-paired events read identical data. No operator ordering is imposed, and none is needed: the ordering ambiguity of~\cite{SrivastavaSurya} arises only when the causality condition is placed on representation-dependent implementing operators rather than on the law. Second, the histories here are decorated --- they carry local data valued in a finite abelian group --- and the enlarged ontology is what the matching kernel matches on. Papers I--II~\cite{ledger,Mpaper} develop the kinematics of such decorated growth processes; the present note supplies the realization, the consistency condition, and their consequences.
+
+\section{Growth decoherence systems}\label{sec:gds}
+
+Let $P$ be a growth tree (in the terminology of~\cite{SrivastavaSurya}, a labelled poscau): nodes are finite configurations, edges are elementary events $e$, histories $\gamma$ are root paths, $\Omega_N$ is the set of $N$-event histories, and the event algebra $\mathfrak{A}_N$ is generated by the cylinder sets $\cyl(h_n)$, $n \le N$.
+
+\begin{definition}[Growth decoherence system]\label{def:gds}
+A \emph{growth decoherence system} is a tuple $(P, w, \sigma, \rho)$:
+\begin{enumerate}
+\item[\textup{(i)}] \emph{Weights.} Each event carries a scalar weight $w(e) \in \mathbb{C}\setminus\{0\}$, multiplicatively: $W(\gamma) = \prod_{e \in \gamma} w(e)$. General covariance and Bell causality are conditions on $w$ alone: covariance requires $W$ to depend only on the grown configuration, and Bell causality requires $w(e)$ to depend only on the data the event reads (its read-and-erase set~\cite{ledger}), which implies the Rideout--Sorkin ratio condition and the product condition PBC identically.
+\item[\textup{(ii)}] \emph{Interface.} A statistic $\sigma$ on configurations, valued in a set $\Sigma$, evolving autonomously: $\sigma_{n+1} = U(\sigma_n, e)$, and sufficient for the future weight law (the factorization and Markov lemmas of~\cite{ledger}).
+\item[\textup{(iii)}] \emph{Matching kernel.} A positive-semidefinite Hermitian kernel $\rho$ on $\ell^2(\Sigma)$.
+\end{enumerate}
+For histories truncated at stage $N$, the decoherence functional is
+\begin{equation}\label{eq:D}
+D_N(\gamma,\gamma') \;=\; Z_N^{-1}\,\overline{W(\gamma)}\,W(\gamma')\,\rho\bigl(\sigma(\gamma),\sigma(\gamma')\bigr),
+\end{equation}
+extended to $\mathfrak{A}_N$ by biadditivity, with $Z_N$ fixed by $D_N(\Omega_N,\Omega_N)=1$.
+\end{definition}
+
+For any PSD $\rho$, the functional \eqref{eq:D} is Hermitian, biadditive, normalized, and strongly positive: writing $\rho = C^{\dagger}C$, the vector measure $v_\alpha = Z_N^{-1/2}\sum_{\gamma\in\alpha} W(\gamma)\, C\, e_{\sigma(\gamma)}$ exhibits $D_N$ as a Gram form, and the Gel'fand--Naimark--Segal construction~\cite{DJS} gives $\Hh \simeq \ran(C)|_{\text{reachable}}$, so that
+\begin{equation}\label{eq:dim}
+\dim \Hh \;=\; \rank \rho \quad (\text{restricted to reachable sectors}).
+\end{equation}
+The form \eqref{eq:D} is not an ansatz: $D(\gamma,\gamma')$ is the weight of the \emph{doubled} history obtained by reflecting $\gamma$ and gluing it to $\gamma'$ along their shared interface --- $J$-Hermiticity of the local factors is what makes reflection conjugate the weight (Papers I--II) --- with $\rho$ generalizing the interface matching.
+The operators implementing single events on $\ell^2(\Sigma)$ are the weighted matrix units $M_e = w(e)\,E_{\sigma(e),\sigma}$: singular partial isometries, non-commuting whenever $\rank\rho \ge 2$ forces more than one sector into play, and determined by the finitely many scalars $w$ --- the singularity loophole of~\cite{SrivastavaSurya} occupied without parameter proliferation (Section~\ref{sec:nogo}).
+
+Familiar constructions are recovered as choices of $\rho$. The product form $D = \overline{A}A$ of $\mathbb{C}$SG~\cite{DJSurya,SuryaZalel} is the rank-one all-ones kernel $\rho = |\mathbf{1}\rangle\langle\mathbf{1}|$. The endpoint-matched functional \eqref{eq:djs} of unitary quantum mechanics is $\rho = \mathbb{1}$ (Kronecker delta on final configurations)~\cite{DJS}. More generally, $\rho$ is precisely a \emph{final boundary condition} in the sense of the time-neutral generalized quantum mechanics of Gell-Mann and Hartle~\cite{GMH}: the functional \eqref{eq:D} carries a pure initial condition (the seed) and a final density matrix $\rho$ on the interface, and the consistency question of Section~\ref{sec:flow} asks which final boundary conditions cohere with a given growth law. Gudder's quantum sequential growth processes~\cite{Gudder1,Gudder2} correspond to dropping the interface structure and allowing an arbitrary strongly positive $D_n$; and the quantal random walk of Martin, O'Connor and Sorkin~\cite{MOS} is precisely the fixed-background lattice version of this landscape, presented through a two-argument (doubled) transfer kernel; see Section~\ref{sec:corners}.
+
+\section{The decorated realization: growth axioms as theorems}\label{sec:axioms}
+
+The framework of Section~\ref{sec:gds} is populated by the decorated growth processes of Papers I--II~\cite{ledger,Mpaper}: the grown objects carry data valued in a finite abelian group $G$ on their edges (links); each elementary event's weight is a product of nowhere-zero, $J$-Hermitian local factors reading only the event's read-and-erase set, together with a unimodular per-type event weight $\kappa$ (inverse types paired by conjugation); and the interface statistic $\sigma$ is the live frontier with its $G$-data. (To avoid a terminological collision: in causal set theory ``labelled'' means stage-labelled, quotiented away by covariance; the decorations here are physical local data.) One hypothesis of the underlying classification is disclosed as an input:
+
+\begin{remark}[Product-form hypothesis]\label{rem:product}
+Each local factor is assumed to take the product form $p_\alpha(L_\alpha(\varphi))$: a function of a $G$-linear functional of the data it reads (a face factor reading a boundary holonomy; a cost reading a vertex charge). Whether covariance, Bell causality, and consistency force this factorization is open; the classification of admissible weights in Paper II is conditional on it in the same way.
+\end{remark}
+
+On such instances the growth axioms hold as theorems, not postulates.
+
+\emph{Markov sum rule.} Collect amplitudes on the interface: $\nu_{h_n} = W(h_n)\, T^{\,N-n} e_{\sigma(h_n)} \in \ell^2(\Sigma)$, so that the cylinder vector of Section~\ref{sec:gds} is $v_{\cyl(h_n)} = Z_N^{-1/2}\, C\, \nu_{h_n}$ for any matching kernel $\rho = C^{\dagger}C$. Additivity across children,
+\begin{equation}\label{eq:msr}
+\sum_{e}\nu_{h_n e} \;=\; W(h_n)\, T^{\,N-n-1}\Bigl(\sum_e w(e)\, e_{\sigma(e)}\Bigr) \;=\; \nu_{h_n},
+\end{equation}
+is the semigroup property of the transfer operator: exact, independent of $\rho$, and requiring no normalization of the weights. The operator form used in~\cite{SrivastavaSurya} (their Eq.~(33)) also holds exactly: with $M_e = w(e)E_{\sigma(e),\sigma}$ and $T$ invertible on the reachable sectors (supplied by the nowhere-zero condition~\cite{Mpaper}), the dressed transition operators
+\begin{equation}\label{eq:dressed}
+\hat A^{(e)}_n \;=\; T^{\,N-n-1} M_e\, T^{-(N-n)}
+\end{equation}
+satisfy $\hat A^{(e)}_n \nu_{h_n} = \nu_{h_n e}$ and $\sum_e \hat A^{(e)}_n = \mathbb{1}$ as an operator identity. We flag the regime honestly: $T$ is square in the stationary regime; for growing interfaces the identity holds sector by sector in the non-stationary version.
+
+\emph{General covariance.} The cylinder vector of a configuration must not depend on the order in which its events are recorded. In the decorated instances this is a theorem (Paper II): the factor parts are order-independent because each factor reads only immutable created data, and the product of per-type event weights around any reordering loop is exactly $1$ --- the $\kappa$-sector is a pure boundary term, $\prod\kappa = i^{\Delta V}(-1)^{\Delta E}$, determined by the endpoint configurations. Covariance holds strictly, with no path-dependent phase: the implementation~\cite{SrivastavaSurya} adopt after rejecting the phase-relaxed alternative on grounds of parameter proliferation.
+
+\emph{Bell causality.} Call a modification of a configuration a \emph{spectator} for two available events if its support is disjoint from both events' read-and-erase sets, including the registers referenced by any conservation (Gauss) costs.
+
+\begin{proposition}[Ratio form]\label{prop:ratio}
+A decorated growth process satisfies the ratio form of Bell causality --- the weight ratio of two available events is unchanged by spectator modifications --- if and only if every event weight is a function of its read-and-erase set alone.
+\end{proposition}
+
+\begin{proposition}[Restriction form]\label{prop:restrict}
+The weight ratio of two available events equals the ratio computed on the restricted configuration carrying only the union of their read-and-erase closures, with the decoration restricted accordingly.
+\end{proposition}
+
+The forward directions are immediate from locality of the factors; the converses are witnessed by controls, verified on decorated three-dimensional Pachner growth with $\Zfour$ edge data: spectator modifications (creation and destruction alike) shift weight ratios by less than $10^{-15}$; a globally tuned coupling $\beta(C) = 1 + 0.05\,V(C)$ shifts them by ${\sim}20\%$; and restriction to the read-and-erase closure reproduces cost-bearing ratios exactly while restriction below it fails --- the read-and-erase closure is the precise analogue of the Rideout--Sorkin precursor union. (That the correct formulation of Bell causality is framework-dependent has a parallel in the causal set literature, where it is not always well defined in modified growth frameworks~\cite{Bento}.) The decorated weights satisfy the product condition PBC identically, because Bell-paired events read identical data.
+
+\emph{A decorated Rideout--Sorkin instance.} To make the connection to causal set growth literal, take the Rideout--Sorkin process itself~\cite{RideoutSorkin}: elements added one at a time over a down-set; the new element's links to the maximal elements of the down-set carry decorations $\varphi \in \Zfour$ with factor $a(\varphi) = e^{-\beta d(\varphi)/2}\, i^{\varphi}$; and every element carries a charge cost $c(q_x) = e^{-\gamma d(q_x)}$ reading the sum of decorations on its incident links, retired and recreated as links attach. Verified exactly on the growth tree: (i) \emph{covariance} --- the costs telescope, so the history weight depends only on the final decorated causal set (sixteen multiply-reached three-element classes, zero discrepancy); (ii) \emph{interface sufficiency} --- the future reads the past only through $\sigma = (\text{causal set}, \{q_x\})$, so decoration-distinct histories with equal $\sigma$ genuinely interfere, and the histories Hilbert space counts charge sectors ($1, 5, 41$ at stages one through three), not decorations; (iii) \emph{operators} --- the $M_e$ are rank-one weighted partial isometries between charge sectors, singular and non-commuting, whose per-stage sums reproduce the transfer operator; (iv) \emph{Bell causality} --- the literal ratio condition of~\cite{RideoutSorkin} (their Eq.~(17)) holds exactly for decorated Bell pairs, while a stage-dependent coupling violates it at the percent level. One negative finding is worth recording: with link factors alone (no charge costs) the decoration sector is a product measure and $\sigma$ trivializes --- the minimal quantum-bearing structure is decoration \emph{plus} a conservation-reading factor. All verifications of this section are asserted by \texttt{dsg\_rideout\_sorkin.py} and \texttt{dsg\_pachner.py}.
+
+\section{The no-go and its loophole}\label{sec:nogo}
+
+The obstruction of~\cite{SrivastavaSurya} is the following: assuming all transition operators non-singular, the time-ordered and non-time-ordered implementations of quantum Bell causality each force the transition algebra $\Aa$ to be commutative (their Lemmas~3.4 and~3.6), and commutative scalar models carry only the product-form decoherence functional. Their analysis identifies its own boundary twice: in the remark that the algebra may contain non-invertible elements without contradicting Gel'fand--Mazur, and in the closing observation that singular transition operators escape the argument at the price, they fear, of unconstrained parameters proliferating at every stage.
+
+The decorated models sit exactly in that opening, without paying that price. The operators $M_e$, and their dressed versions~\eqref{eq:dressed}, are weighted partial isometries between interface sectors: rank-deficient, hence singular, hence outside the hypotheses of the no-go. They do not commute --- matrix units compose by sector chaining --- so the algebra they generate is genuinely non-commutative, consistent with the finding of~\cite{SrivastavaSurya} that no two-dimensional representation exists for their precursor-ordered algebra. And no parameters proliferate: every operator is determined by the finite family of scalar local weights together with the combinatorics of the interface sectors --- the representation supplies the non-commutativity, not new couplings.
+
+The relation to their precursor-ordered (CPOBC) escape is complementarity of hypotheses: that route keeps non-singularity and weakens the ordering prescription, at the cost of an algebra that has so far resisted closed form; the present route keeps the ordering-free formulation of Bell causality on the law and drops invertibility of the individual transitions, while the \emph{summed} transfer operator remains invertible --- which is what the operator sum rule needs. We note also a structural difference in proof technology: the atomisation--decimation machinery of~\cite{RideoutSorkin,SrivastavaSurya} runs on gregarious transitions, which add a disconnected element; connected local growth has no such move, so the lemma environment of the no-go does not transplant move-for-move. Their observation that with singular operators only two of the three orderings remain available is moot here, since Bell causality is placed on the scalar law rather than on operator orderings. In our view this reframing is the content of their theorem rather than a defect of the framework: the theorem shows that placing the causality condition on implementing operators is what forces commutativity, while placing it on the law leaves the representation free to be as non-commutative as the conserved structure of the frontier permits.
+
+\section{Consistency as a fixed-point equation}\label{sec:flow}
+
+Everything so far holds at each fixed truncation stage $N$ separately. What is not automatic is that the family $\{D_N\}$ defines a \emph{single} decoherence functional on the growth event algebra: for stage-$n$ events $\alpha, \beta$ and any $N' > N \ge n$, one needs $D_{N'}(\alpha,\beta) = D_N(\alpha,\beta)$. In~\cite{SrivastavaSurya} this consistency is built in, because the measure of $\cyl(c_n)$ is fixed at stage $n$ by the transition data and never revisited; in Gudder's framework it is imposed as an axiom~\cite{Gudder1}; in unitary quantum mechanics it holds because the evolution is unitary. For a growth decoherence system it is a genuine condition on $\rho$, and it fails for the naive choice $\rho = \mathbb{1}$: on the $\Zfour$-decorated Rideout--Sorkin instance of Section~\ref{sec:axioms}, the measure ratio of two fixed stage-2 decorated histories drifts as $49.40,\ 40.36,\ 30.57,\ 22.17$ across $N = 2,3,4,5$ (Section~\ref{sec:instance}).
+
+Work in the \emph{stationary regime}: $\Sigma$ fixed and finite, and a single one-step transfer operator $T$ on $\ell^2(\Sigma)$,
+\begin{equation}
+T(\sigma',\sigma) \;=\; \sum_{e:\,\sigma\to\sigma'} w(e),
+\end{equation}
+which we take invertible (in the decorated instances invertibility is supplied by the nowhere-zero weight condition~\cite{Mpaper}). Summing \eqref{eq:D} over completions, the effective matching kernel seen by stage-$n$ events in the stage-$N$ theory is
+\begin{equation}\label{eq:effective}
+\rho_n^{(N)} \;=\; \bigl(T^{\,N-n}\bigr)^{\dagger}\,\rho\;T^{\,N-n}.
+\end{equation}
+Consistency of $\{D_N\}$ (up to the common normalization $Z_N$) is therefore equivalent to $\rho_n^{(N)}$ being independent of $N$ up to scale, i.e.\ to the \emph{consistency equation}~\eqref{eq:flow}: $T^{\dagger}\rho T = \lambda \rho$ with $\lambda = Z_{N+1}/Z_N$. Two standard objects sit behind it: \eqref{eq:flow} is a homogeneous Stein (discrete-time Lyapunov) equation for $\rho$, and, by Lemma~\ref{lem:polar} below, it says precisely that $\lambda^{-1/2}T$ is an isometry of the semi-inner product $\langle x, \rho\, y\rangle$ --- pseudo-unitarity with a positive-semidefinite metric, in the sense familiar from pseudo-Hermitian quantum mechanics~\cite{Mostafazadeh}. The consistency equation is the growth analogue of unitarity: when $T$ is proportional to a unitary, $\rho = \mathbb{1}$ solves it and \eqref{eq:djs} is recovered; for a generic non-unitary growth $T$, it selects which part of the interface data may consistently be matched on.
+
+\section{Classification and the conservation-law theorem}\label{sec:class}
+
+Throughout this section $T$ is an invertible operator on a finite-dimensional Hilbert space. We first record the structural equivalence that makes ``emergent unitarity'' precise.
+
+\begin{lemma}[Polar form]\label{lem:polar}
+Let $\rho \succeq 0$ and $\lambda > 0$. Then $T^{\dagger}\rho T = \lambda\rho$ if and only if
+\begin{equation}\label{eq:polar}
+\rho^{1/2}\,T \;=\; \sqrt{\lambda}\;U\,\rho^{1/2}
+\end{equation}
+for a unitary $U$ of $\ran\rho$ (the histories Hilbert space).
+\end{lemma}
+
+\begin{proof}
+Set $A := \lambda^{-1/2}\rho^{1/2}T$. The consistency equation reads $A^{\dagger}A = \rho = (\rho^{1/2})^{\dagger}\rho^{1/2}$, so by the Douglas factorization lemma~\cite{Douglas} there is a partial isometry $U$ with $A = U\rho^{1/2}$, isometric on $\ran\rho^{1/2} = \ran\rho$. Since $\ran A \subseteq \ran\rho^{1/2}$, $U$ maps $\ran\rho$ into itself; an isometry of a finite-dimensional space into itself is unitary. The converse is immediate.
+\end{proof}
+
+The physical content of \eqref{eq:polar}: the stage-$N$ cylinder vectors of a consistent system satisfy $v^{(N+1)}_{h} = \sqrt{\lambda}\,U\,v^{(N)}_{h}$, so all inner products scale and rotate coherently, which is a second proof that normalized $D_N$ is $N$-independent --- exactly the mechanism by which unitarity makes~\eqref{eq:djs} truncation-independent. The consistent dynamics on the histories Hilbert space \emph{is} $\sqrt{\lambda}\,U$: every consistent growth decoherence system carries emergent unitary dynamics, and everything that decays relative to $\sqrt{\lambda}$ decoheres itself out of $\Hh$ --- damping is which-path information leaking to the future.
+
+\begin{lemma}[Peripheral support]\label{lem:support}
+Let $T$ be invertible, $\rho \succeq 0$, $\lambda > 0$, and $T^{\dagger}\rho T = \lambda\rho$. Then $\ran\rho$ is contained in the span of the \emph{geometric} eigenvectors of $T^{\dagger}$ with eigenvalues of modulus $\sqrt{\lambda}$. In particular no component of $\rho$ lives below the modulus circle, above it, or on a generalized eigenvector of grade $\ge 2$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:polar}, $T^{\dagger}\rho^{1/2} = \sqrt{\lambda}\,\rho^{1/2}U^{\dagger}$, and since $T$ is invertible also $(T^{\dagger})^{-1}\rho^{1/2} = \lambda^{-1/2}\rho^{1/2}U$. Iterating in both directions,
+\begin{equation*}
+(T^{\dagger})^{k}\rho^{1/2} \;=\; \lambda^{k/2}\,\rho^{1/2}\,U^{-k} \qquad (k \in \mathbb{Z}),
+\end{equation*}
+so every $x = \rho^{1/2}v \in \ran\rho$ obeys the \emph{two-sided} bound
+\begin{equation}\label{eq:twosided}
+\bigl\|(T^{\dagger})^{k}x\bigr\| \;\le\; C_x\,\lambda^{k/2} \qquad (k \in \mathbb{Z}), \qquad C_x = \|\rho^{1/2}\|\,\|v\|.
+\end{equation}
+Decompose $x = \sum_\nu x_\nu$ over the generalized eigenspaces $G_\nu$ of $T^{\dagger}$. The spectral projections $P_\nu$ commute with $T^{\dagger}$, so $(T^{\dagger})^k x_\nu = P_\nu (T^{\dagger})^k x$ and each component obeys \eqref{eq:twosided} with constant $\|P_\nu\| C_x$. On $G_\nu$ write $T^{\dagger} = \nu(I+N)$, $N$ nilpotent. Suppose $x_\nu \ne 0$, with grade $g \ge 0$: $N^{g}x_\nu \ne 0 = N^{g+1}x_\nu$. Then $(I+N)^{k}x_\nu = \sum_{j=0}^{g}\binom{k}{j}N^{j}x_\nu$, and since $\binom{k}{g}$ dominates the lower binomials, $\|(T^{\dagger})^{k}x_\nu\| \ge c\,k^{g}|\nu|^{k}$ for all large $k$. Comparing with \eqref{eq:twosided} as $k\to+\infty$ forces $|\nu| < \sqrt{\lambda}$, or $|\nu| = \sqrt{\lambda}$ with $g = 0$. For the backward direction, $(I+N)^{-1} = I + N'$ with $N' = -N(I+N)^{-1}$; as $(I+N)^{-1}$ is an invertible polynomial in $N$, $N'^{\,j}x_\nu \ne 0 \iff N^{j}x_\nu \ne 0$, so $x_\nu$ has the same grade for $N'$, and $\|(T^{\dagger})^{-k}x_\nu\| \ge c'\,k^{g}|\nu|^{-k}$ for all large $k$. Comparing with \eqref{eq:twosided} as $k\to-\infty$ forces $|\nu| > \sqrt{\lambda}$, or $|\nu| = \sqrt{\lambda}$ with $g = 0$. The two comparisons together leave only $|\nu| = \sqrt{\lambda}$ and $g = 0$.
+\end{proof}
+
+\begin{theorem}[Classification]\label{thm:class}
+Let $T$ be invertible. The PSD solutions of $T^{\dagger}\rho T = \lambda\rho$ are exactly
+\begin{equation}
+\rho \;=\; \sum_{\mu\,:\,|\mu|^2 = \lambda} \rho_\mu,
+\end{equation}
+where each $\rho_\mu \succeq 0$ is supported on the geometric eigenspace $E_\mu = \ker(T^{\dagger}-\mu)$, and there are no components connecting distinct eigenvalues. Consequently $\rank\rho \le \sum_{|\mu|^2=\lambda}\dim E_\mu$, with every value attained.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:support}, $\ran\rho \subseteq E := \bigoplus_{|\mu|^2=\lambda}E_\mu$, which has a basis of eigenvectors $\{u_i\}$, $T^{\dagger}u_i = \mu_i u_i$, $|\mu_i|^2 = \lambda$. Since $\rho$ is Hermitian with range in $E$, its spectral decomposition writes it as $\rho = V c\,V^{\dagger}$ with $V$ the (injective) matrix of the $u_i$ and $c$ a coefficient matrix; congruence by an injective matrix preserves positive semidefiniteness in both directions, so $\rho \succeq 0 \iff c \succeq 0$. The consistency equation becomes $\mu_i\overline{\mu_j}\,c_{ij} = \lambda\,c_{ij}$; since $|\mu_i| = |\mu_j| = \sqrt{\lambda}$, a surviving entry requires $\arg\mu_i = \arg\mu_j$, i.e.\ $\mu_i = \mu_j$: $c$ is block-diagonal over equal eigenvalues. Attainability: any PSD matrix on any $E_\mu$, and any direct sum over equal-modulus eigenvalues, visibly solves the equation.
+\end{proof}
+
+\begin{theorem}[Conservation-law theorem]\label{thm:charge}
+Let $(P,w,\sigma,\rho)$ be a consistent growth decoherence system in the stationary regime, with induced dynamics $\sqrt{\lambda}\,U$ as in Lemma~\ref{lem:polar}. Then:
+\begin{enumerate}
+\item[\textup{(i)}] The eigenvalues of $U$ are $\{\mu/\sqrt{\lambda}\}$ over the eigenvalues $\mu$ of $T^{\dagger}$ contributing to $\rho$, and the decoherence functional decomposes as a direct sum $D = \sum_{\mu} D_\mu$ over the corresponding spectral sectors: histories matched in different sectors do not interfere.
+\item[\textup{(ii)}] If $\dim\Hh \ge 2$, the commutant of $U$ on $\Hh$ is non-trivial, and its elements are conserved: the spectral projections of $U$ commute with the consistent dynamics, and their eigenvalues label the matched sectors. Equivalently, a consistent theory with $\dim\Hh\ge 2$ exists if and only if the peripheral spectrum $\{\mu : |\mu|^2 = \lambda\}$ of $T$ is degenerate --- either several distinct eigenvalues of equal modulus, or one eigenvalue of multiplicity $\ge 2$.
+\item[\textup{(iii)}] Rank-one solutions exist for every eigenvalue of $T^{\dagger}$; they are the $\mathbb{C}$SG models, and the associated $h$-transform $\tilde w(e) = w(e)\,\psi(\sigma(e))/(\mu\,\psi(\sigma))$ normalizes the scalar Markov sum rule exactly, recovering the classical normalization of~\cite{RideoutSorkin}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) By Theorem~\ref{thm:class}, $\rho = \sum\rho_\mu$ with orthogonal-in-$c$ blocks; conjugating \eqref{eq:polar} onto each block shows $U$ acts on the image of $\rho_\mu^{1/2}$ as multiplication by $\mu/\sqrt{\lambda}$. Cross-block components of $\rho$ vanish, so $D$ has no matrix elements between sectors. (ii) If $\dim\Hh \ge 2$ then either $U$ has $\ge 2$ distinct eigenvalues, whose spectral projections are non-scalar and commute with $U$, or $U = (\mu/\sqrt{\lambda})\,\mathbb{1}$ on a space of dimension $\ge 2$, in which case the commutant is the full matrix algebra of that space. In both cases the commutant elements are conserved under the consistent dynamics $\sqrt{\lambda}U$. The converse direction is the attainability clause of Theorem~\ref{thm:class}. (iii) For any left eigenvector $T^{\dagger}\psi = \mu\psi$, $\rho = \psi\psi^{\dagger}$ solves the consistency equation with $\lambda = |\mu|^2$ and gives the product-form $D$; the MSR computation is one line, $\sum_{e\,\text{at}\,\sigma}\tilde w(e) = (T^{\dagger}\psi)(\sigma)/(\mu\,\psi(\sigma)) = 1$.
+\end{proof}
+
+\begin{remark}[Records and coherent sectors]\label{rem:records}
+Distinct equal-modulus eigenvalues give \emph{superselected} sectors: the theory is a direct sum of scalar amplitude theories matched on a conserved record (a record in the sense of~\cite{GMH}). This is not a poverty --- it is what unitary quantum mechanics is: for \eqref{eq:djs}, $\rho = \mathbb{1} = \sum_x e_x e_x^{\dagger}$ decomposes into one rank-one block per final position, so ordinary quantum mechanics is precisely the maximally degenerate record-matching case, with the endpoint as the conserved charge. Genuine \emph{coherent} multi-dimensional sectors --- mixed-state matching within one block, with the full non-abelian commutant --- require eigenvalue multiplicity, which generically requires a symmetry of $T$ with isotypic components of dimension $\ge 2$ (a non-abelian symmetry, or a tensor factor as in $T \otimes \mathbb{1}_2$). In slogan form: \emph{Bell causality pushes all quantum structure out of the dynamical law and onto the frontier; consistency pushes it into the peripheral spectrum of the transfer operator; and a conservation law is what puts anything there.}
+\end{remark}
+
+\begin{remark}[Coherent sectors from internal symmetries]\label{rem:flavor}
+Theorem~\ref{thm:charge}(ii) makes eigenvalue \emph{multiplicity} the gateway to coherent (qubit-like) sectors, and multiplicity is naturally forced by an internal symmetry --- a symmetry of the decoration values --- with irreducible representations of dimension $\ge 2$ commuting with $T$. Since $\mathrm{Aut}(\mathbb{Z}_4) = \mathbb{Z}_2$, purely $\Zfour$-decorated dynamics can protect at most superselected pairs --- records and clocks. Paper IV~\cite{flavor} develops this direction: the minimal abelian carrier of a non-abelian internal symmetry ($\mathbb{Z}_2^2$ with $\mathrm{Aut} = S_3$: three indistinguishable charge flavors), the resulting exactly protected coherent qubit, its induced matter dynamics, and a simplicial growth model in which the flavor sector is strictly, exactly dominant.
+\end{remark}
+
+\begin{proposition}[Frozen sectors]\label{prop:frozen}
+In the stationary regime, the consistent dynamics on the histories Hilbert space of any growth decoherence system is $\sqrt{\lambda}\,U$ with $U = \bigoplus_{\mu}(\mu/\sqrt{\lambda})\,\mathbb{1}$: a direct sum of scalar phases. No observable supported on $\Hh$ changes under the consistent evolution. Moreover, if an internal symmetry protects a coherent sector as a single irreducible copy, Schur's lemma freezes it even between distinct stages: any equivariant isometry between single copies of an irrep is the canonical intertwiner up to a phase.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:polar} and Theorem~\ref{thm:class}, $U$ restricted to the image of each $\rho_\mu^{1/2}$ acts as $\mu/\sqrt{\lambda}$; the blocks are superselected, so $U$ is the stated direct sum. The Schur statement is immediate.
+\end{proof}
+
+\begin{remark}[Where dynamics lives]\label{rem:dynamics}
+Proposition~\ref{prop:frozen} is a growth-theoretic form of the problem of time: an exactly consistent stationary theory sees only conserved records, frozen coherent sectors, and clock phases. All nontrivial evolution is necessarily \emph{pre-asymptotic or non-stationary}: it resides in the stage maps $U_n$ of the non-stationary consistency equation (which are not constrained to be scalar), and in the precession of \emph{near}-degenerate peripheral structure, whose truncated kernels rotate at a rate set by the spectral splitting --- the oscillating within-block ratio of the decorated Rideout--Sorkin kernel in Section~\ref{sec:instance} is exactly such a precession. In particular, matter dynamics on a protected flavor sector requires the protection to be either coupled or softly broken; the induced splitting is the emergent energy scale. Section~\ref{sec:instance} quantifies both mechanisms.
+\end{remark}
+
+\begin{corollary}[Reflection closure and the arrow]\label{cor:J}
+Suppose the event ensemble is closed under the involution $J$ that negates the group-valued data, with $J$-Hermitian weights (\emph{reflection closure}), so that $\overline{T} = S\,T\,S$ for the induced sector involution $S$. Then the spectrum of $T$ is closed under conjugation, and every non-real eigenvalue $\mu$ comes with an exactly degenerate partner $\overline{\mu}$. The kernel $\rho = ww^{\dagger} + \bar w\bar w^{\dagger}$ built from the corresponding left-eigenvector pair is a consistent, $J$-symmetric, rank-two solution, whose induced dynamics is $U = \mathrm{diag}(e^{i\theta}, e^{-i\theta})$, $\theta = \arg\mu$. Since a self-adjoint $T$ has real spectrum, a non-real $\mu$ requires the growth ensemble \emph{not} to be reflection-closed: the two-state clock $U$ exists only in the presence of an arrow of time.
+\end{corollary}
+
+\section{The $\Zfour$ instance, verified}\label{sec:instance}
+
+All claims of this section are asserted, to the stated precision, by the scripts \texttt{qsgc\_flow\_fixed\_points.py}, \texttt{qsgc\_truncation.py} and \texttt{qsgc\_phase\_scan.py} in the verification suite accompanying this note and~\cite{ledger,Mpaper}.
+
+\emph{Classification.} For a random invertible $T$ ($d=6$): the superoperator $\rho \mapsto T^{\dagger}\rho T$ has spectrum $\{\mu_i\overline{\mu_j}\}$ (Hausdorff distance $6\times10^{-14}$); every left-eigenvector dyad solves the consistency equation ($3\times10^{-14}$); each $|\mu_i|^2$-eigenspace of the superoperator is one-dimensional, so only rank-one solutions exist in the generic case; a cross-modulus mixture violates the equation at relative size $4.8$. A Jordan block admits PSD fixed points only on its geometric eigenvector (partner component $< 10^{-16}$). For $T \otimes \mathbb{1}_2$, every $u u^{\dagger} \otimes M$ with $M \succeq 0$ is a rank-two solution ($3\times10^{-14}$), and the polar form \eqref{eq:polar} holds with $U^{\dagger}U$ equal to the support projector to $10^{-15}$.
+
+\emph{The decorated instance.} On the $16$-sector stationary $\Zfour$ slab of~\cite{Mpaper}, closing the event ensemble under the reflection $J$ makes $\overline{T} = STS$ exact; the first genuinely complex eigenvalue then has an exactly degenerate conjugate partner ($|\mu| = 1.364703$, modulus split $9\times10^{-16}$), and the conjugate-pair kernel of Corollary~\ref{cor:J} solves the consistency equation to $1.9\times10^{-14}$, is PSD, rank two, and $J$-symmetric. With this kernel, the measure ratio of two fixed interface events is constant across seven truncation stages to $4\times10^{-14}$; with the naive kernel $\rho = \mathbb{1}$ the same ratio varies by $264\%$. On the non-stationary (growing-interface) decorated Rideout--Sorkin process of Section~\ref{sec:axioms} --- fully covariant, with covariance verified exactly on the growth tree --- the naive matching drifts as quoted in Section~\ref{sec:flow}, while the effective kernel $\rho_2^{(N)}$ of \eqref{eq:effective} tells a sharper story. Interface sufficiency allows the amplitudes to be merged on canonical (causet, charges) sectors, so the kernel can be computed by dynamic programming with no history enumeration ($41$, $493$, $8547$, $203675$, $6422017$ sectors at $N = 3,\dots,7$; the DP reproduces the enumeration kernel to $6\times10^{-17}$). The kernel is PSD and exactly $J$-symmetric at every stage, and its spectrum separates into a two-dimensional dominant block and a decaying tail: the top-two mass grows monotonically, $0.556 \to 0.645 \to 0.741 \to 0.832 \to 0.907$ over $N = 3,\dots,7$, while the third eigenvalue falls to $0.047$ (the second exceeds it by a factor $7.4$ at $N=7$). The split \emph{within} the block does not shrink monotonically --- the top-two ratio runs $1.62,\ 1.64,\ 1.50,\ 1.27,\ 1.64$ --- and this is informative rather than disappointing: for a conjugate-pair block, the truncated kernels carry a cross term rotating with phase $(\mu/\overline{\mu})^{N}$, so the within-block split \emph{oscillates boundedly} while the block mass grows, exactly as observed; a real degenerate pair would merge monotonically, and rank-one collapse would drive the ratio to infinity. Through $N=7$ the covariant decorated Rideout--Sorkin dynamics thus appears to be \emph{quantum-dominant in the non-stationary sense}: a rank-two dominant block on the $J$-paired charge sectors $(1,1)\leftrightarrow(3,3)$, carrying an internal rotation --- the non-stationary form of the clock of Corollary~\ref{cor:J}, and the sharpest evidence to date on Open Problem~\ref{prob:non-stationary}.
+
+\emph{The $h$-transform.} The leading left eigenvector of the reflection-closed slab gives a rank-one fixed point ($5\times10^{-14}$) whose $h$-transformed weights satisfy the scalar MSR to $7\times10^{-14}$: the $\mathbb{C}$SG corner, with its classical normalization, sits inside the framework as Theorem~\ref{thm:charge}(iii) states.
+
+\emph{Beyond $\Zfour$.} The conserved-structure program that Theorem~\ref{thm:charge} opens --- non-abelian flavor carriers, exactly protected coherent qubits, induced matter dynamics, and a simplicial growth model whose exactly dominant sector is an emergent clock--qubit --- is developed in Paper IV~\cite{flavor}.
+
+\emph{Phase structure.} Whether the clock kernel of Corollary~\ref{cor:J} is \emph{dominant} --- largest $\lambda$, hence the attractor of naive truncation --- is a spectral question about the ensemble, and both answers are realized. Scanning the family of reflection-closed window-$2$ slabs (event phases $i^{k}$, read patterns, couplings $\beta, \gamma$; $4116$ ensemble--coupling points), $975$ points have a complex-\emph{leading} eigenvalue. The structure is sharp:
+\begin{enumerate}
+\item[\textup{(i)}] \emph{The classical phase is open.} The canonical phase assignment $(i,i,i,1)$ --- the move--group pairing of~\cite{Mpaper} --- is strictly real-leading for all $\gamma > 0$ scanned, with modulus margins $13$--$53\%$.
+\item[\textup{(ii)}] \emph{The critical locus $\gamma = 0$ carries exact extra degeneracy, and the protecting structure is identified.} Switching off the charge cost ties the leading real eigenvalue and a conjugate pair \emph{exactly} (relative modulus split $\le 1.1\times10^{-15}$ across $\beta \in \{0.15, 0.8, 1.5\}$): a threefold peripheral space whose rank-3 kernel solves the consistency equation to $7.5\times10^{-14}$ --- a consistent theory with $\dim\Hh = 3$ (one record plus a clock pair) precisely at criticality. The mechanism: in the momentum (double Fourier) basis the raw transfer has $32$ entries and reflection closure cancels exactly half, leaving a \emph{monomial} matrix --- at $\gamma = 0$ the dynamics permutes momenta deterministically. The spectrum of a weighted permutation is a union of cycle multiplets $\{P_C^{1/L}\,\omega^j\}$, exactly degenerate in modulus by cyclicity; the tied triple is the leading momentum $3$-cycle $(1,2)\to(1,3)\to(2,3)$, whose weight product $P = 8\,\hat a_\beta(1)^2\,\hat a_\beta(0)$ (the closed-form dual coefficients of~\cite{Mpaper}) reproduces the triple as its cube roots to $4\times10^{-15}$. Here the conservation-law theorem is concrete: the conserved charge at criticality is \emph{momentum}, and the clock is the cycle. A charge cost acts by convolution in the dual, so any $\gamma > 0$ fattens the momentum matrix (to $64$ entries), destroys monomiality, and splits the multiplets: every positive charge cost breaks the protection.
+\item[\textup{(iii)}] \emph{The quantum phase is open, at nonzero charge cost.} The deformed phase assignment $(1,1,-1,i)$ at $(\beta,\gamma) = (0.4, 0.8)$ is complex-leading with margin $64\%$, and its \emph{dominant} conjugate-pair kernel is a machine-precision rank-2 fixed point, PSD and $J$-symmetric.
+\item[\textup{(iv)}] \emph{The transition is an exceptional point at the top of the spectrum.} Along the reflection-closed interpolation $T(t) = (1-t)\,T_{\mathrm{canonical}} + t\,T_{\mathrm{deformed}}$ at fixed $(\beta,\gamma) = (0.4,0.8)$, the two leading \emph{real} eigenvalues collide at $t_c = 0.69411877$ and lift off as an exact conjugate pair, with square-root critical behaviour on both sides ($\mathrm{Im}\,\mu_1 \propto \sqrt{t - t_c}$ and real gap $\propto \sqrt{t_c - t}$, scaling ratios $2.00002$ and $1.99998$), while the margin over the rest of the spectrum stays finite ($>11\%$). At $t_c$ itself the peripheral space is defective, so by Lemma~\ref{lem:support} the consistent kernel collapses to rank one \emph{exactly at criticality}: crossing the exceptional point is what births the clock. This is the spontaneous breaking, at the top of the spectrum, of the antilinear $J\!S$ symmetry of the transfer dynamics --- the growth-theoretic form of $PT$-symmetry breaking.
+\end{enumerate}
+A caveat: the slab family probes the transfer operators of the framework; the phase assignments away from the canonical one need not descend from a covariant ($\kappa$-paired) decorated dynamics, and the covariant status of the quantum-dominant phase is part of Open Problem~\ref{prob:selection}.
+
+\section{Relation to the surrounding frameworks}\label{sec:corners}
+
+The definition of Section~\ref{sec:gds} is intended as a common room for four programs that hold different pieces of the same object.
+
+\emph{Unitary quantum mechanics on a fixed background} (Dowker--Johnston--Sorkin~\cite{DJS}). Equation~\eqref{eq:djs} is the case $\rho=\mathbb{1}$ with $T$ proportional to a unitary; the consistency equation is then trivially satisfied, which is why truncation-independence never appears as a separate axiom there. Remark~\ref{rem:records} makes the translation exact: QM is record-matching with maximal peripheral degeneracy.
+
+\emph{The quantal random walk} (Martin--O'Connor--Sorkin~\cite{MOS}). MOS construct the most general strongly positive, Markovian, translation-invariant decoherence functional for the lattice random walk, presented through a doubled transfer kernel $a(n_1,\sigma_1,n_2,\sigma_2)$ acting on both arguments of $D$, with consistency imposed as a doubled sum rule and strong positivity via a Hadamard-product argument; they describe the walker--antiwalker ``interaction'' as the generalization of the endpoint delta of unitary QM, and close by hoping the ideas will lead to a quantum dynamics for causal sets. The present framework is the growth-tree realization of that hope: our factorized class (scalar weights $\times$ matching kernel) is the subclass of doubled kernels that split multiplicatively, the consistency equation replaces their stage-by-stage sum rule with a spectral condition, and Bell causality --- which has no formulation on their fixed lattice, where translation invariance stands in for it --- becomes available because the histories are grown. We note that~\cite{SrivastavaSurya} does not cite~\cite{MOS}; the connection appears to have been overlooked in the operator-ordering line of attack.
+
+\emph{Gudder's quantum sequential growth processes}~\cite{Gudder1,Gudder2}. Gudder's framework --- consistent sequences of positive operators on path space over the Rideout--Sorkin growth tree --- is the maximal envelope: any strongly positive consistent family, with no interface structure and no Bell causality. His consistency axiom is the abstract form of the consistency equation; his concrete models are rank-one (product-form) and thus sit at the $\mathbb{C}$SG corner. The classification of Section~\ref{sec:class} explains why models built there kept collapsing to scalars: without a symmetry engineering peripheral degeneracy, scalars are all there is.
+
+\emph{Quantum causal histories} (Markopoulou; Hawkins--Markopoulou--Sahlmann~\cite{Markopoulou,HMS}) and causal spin networks~\cite{MarkopoulouSmolin}. The antichain Hilbert spaces of quantum causal histories are kinematically our $\ell^2(\Sigma) = \bigotimes \ell^2(G)$ on the frontier; the difference is the direction of derivation --- there, local operators (unitaries, later completely positive maps) are postulated per transition; here, scalar weights are postulated and the operators are reconstructed. Read constructively, the no-go of~\cite{SrivastavaSurya} explains why the postulated-operator route never met the growth axioms: local operator data per transition plus Bell causality collapses to commutativity. The two-sided evolution $R \mapsto TRT^{\dagger}$ of the sector matrix is completely positive, which is the shadow, in this framework, of the finding of~\cite{HMS} that consistency forces CP maps.
+
+\section{Open problems}\label{sec:open}
+
+\begin{problem}[The non-stationary consistency equation]\label{prob:non-stationary}
+In the growing-interface regime the consistency equation becomes an inverse system $T_n^{\dagger}\,\rho_{n+1}\,T_n = \lambda_n\,\rho_n$ over stage interface spaces $\ell^2(\Sigma_n)$. Existence, uniqueness, and the rank of non-trivial inverse limits are open; the decorated Rideout--Sorkin instance, whose effective kernels converge directionally with a persistent second eigenvalue and $J$-paired dominant sectors, is the natural testbed. A non-stationary analogue of Theorem~\ref{thm:charge} would turn the conservation-law statement into a theorem about genuinely growing universes.
+\end{problem}
+
+\begin{problem}[Selection and the covariant phase diagram]\label{prob:selection}
+Section~\ref{sec:instance} establishes that the classical (real-leading) and quantum (complex-leading) phases are both open in the space of reflection-closed $\Zfour$ transfer operators, separated by exceptional points; that the $\gamma = 0$ degeneracy is protected by deterministic momentum flow (monomiality), which every positive charge cost breaks; and that within the slab family the quantum phase is reached only by ensembles with type-dependent event phases --- the uniform-phase (single-$\kappa$) subfamily is real-leading at every coupling scanned, while type-dependent phases are legitimate ledger data (the type multiset is determined by the final configuration, so $\prod\kappa$ is covariant) and reach the quantum phase with large margins. What remains is the non-stationary question, on which the decorated Rideout--Sorkin evidence of Section~\ref{sec:instance} now bears directly: prove (or refute) that the covariant decorated Rideout--Sorkin kernel converges to a rank-two dominant block as $N \to \infty$, extract the non-stationary clock phase from the observed bounded oscillation of the within-block split, determine whether the exceptional-point transition and its rank collapse persist in the non-stationary regime, and map the covariant phase diagram of the full simplicial (Pachner) instance, where the move--group $\kappa$-pairing of~\cite{Mpaper} genuinely constrains the available phases.
+\end{problem}
+
+\begin{problem}[Conserved structure]
+Theorem~\ref{thm:charge} converts the search for genuinely quantum growth dynamics into a search for conserved structure. Paper IV~\cite{flavor} conducts that search for the minimal non-abelian carrier (Klein decorations with $S_3$ flavor symmetry), establishing exactly protected coherent qubits, their induced matter dynamics, a character-superselection no-go for pure-holonomy reads, and a covariant simplicial model whose exactly dominant sector is an emergent clock--qubit; its open ends (continuum trend of the dominance margin, tree-growth asymptotics, carrier ranking, an energy--decoherence trade-off) are recorded there.
+\end{problem}
+
+\begin{problem}[Minimal interface]
+A reconstruction lemma should recover $(\sigma,\rho)$ from any strongly positive consistent $D$ with finite memory --- a quantum Myhill--Nerode theorem whose sector-pure case is the interface-sufficiency theorem of~\cite{ledger}. This would show the matching-kernel form is not an ansatz but a normal form.
+\end{problem}
+
+\begin{problem}[Extension]
+With consistency in hand, the Carath\'eodory--Hahn--Kluv\'anek extension question~\cite{DiestelUhl,SuryaZalel} for the vector measure reduces, in the stationary regime, to convergence properties of $\sqrt{\lambda}^{-n}U^{-n}$-twisted sums --- a concrete spectral criterion that should be settled either way.
+\end{problem}
+
+\subsection*{Data availability}
+The verification scripts asserting every numerical claim (\texttt{qsgc\_flow\_fixed\_points.py}, \texttt{qsgc\_truncation.py}, and the underlying decorated-growth suite) are archived with the companion manuscripts at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
+
+\begin{thebibliography}{99}
+
+\bibitem{RideoutSorkin}
+D.\,P.~Rideout and R.\,D.~Sorkin, ``Classical sequential growth dynamics for causal sets,'' \emph{Phys.\ Rev.\ D} \textbf{61} (2000) 024002. [arXiv:gr-qc/9904062]
+
+\bibitem{SorkinQM}
+R.\,D.~Sorkin, ``Quantum mechanics as quantum measure theory,'' \emph{Mod.\ Phys.\ Lett.\ A} \textbf{9} (1994) 3119--3128.
+
+\bibitem{SrivastavaSurya}
+R.~Srivastava and S.~Surya, ``Implementing Bell causality in quantum sequential growth,'' arXiv:2603.25503 [gr-qc] (2026).
+
+\bibitem{DJS}
+F.~Dowker, S.~Johnston and R.\,D.~Sorkin, ``Hilbert spaces from path integrals,'' \emph{J.\ Phys.\ A} \textbf{43} (2010) 275302. [arXiv:1002.0589]
+
+\bibitem{DJSurya}
+F.~Dowker, S.~Johnston and S.~Surya, ``On extending the quantum measure,'' \emph{J.\ Phys.\ A} \textbf{43} (2010) 505305.
+
+\bibitem{SuryaZalel}
+S.~Surya and S.~Zalel, ``A criterion for covariance in complex sequential growth models,'' \emph{Class.\ Quantum Grav.} \textbf{37} (2020) 195030. [arXiv:2003.11311]
+
+\bibitem{VaradarajanRideout}
+M.~Varadarajan and D.~Rideout, ``A general solution for classical sequential growth dynamics of causal sets,'' \emph{Phys.\ Rev.\ D} \textbf{73} (2006) 104021.
+
+\bibitem{DowkerSurya}
+F.~Dowker and S.~Surya, ``Observables in extended percolation models of causal set cosmology,'' \emph{Class.\ Quantum Grav.} \textbf{23} (2006) 1381.
+
+\bibitem{MOS}
+X.~Martin, D.~O'Connor and R.\,D.~Sorkin, ``The random walk in generalized quantum theory,'' \emph{Phys.\ Rev.\ D} \textbf{71} (2005) 024029. [arXiv:gr-qc/0403085]
+
+\bibitem{Gudder1}
+S.~Gudder, ``Models for discrete quantum gravity,'' arXiv:1108.6036 (2011).
+
+\bibitem{Gudder2}
+S.~Gudder, ``An approach to discrete quantum gravity,'' arXiv:1305.5184 (2013).
+
+\bibitem{Markopoulou}
+F.~Markopoulou, ``Quantum causal histories,'' \emph{Class.\ Quantum Grav.} \textbf{17} (2000) 2059. [arXiv:hep-th/9904009]
+
+\bibitem{HMS}
+E.~Hawkins, F.~Markopoulou and H.~Sahlmann, ``Evolution in quantum causal histories,'' \emph{Class.\ Quantum Grav.} \textbf{20} (2003) 3839. [arXiv:hep-th/0302111]
+
+\bibitem{MarkopoulouSmolin}
+F.~Markopoulou and L.~Smolin, ``Causal evolution of spin networks,'' \emph{Nucl.\ Phys.\ B} \textbf{508} (1997) 409. [arXiv:gr-qc/9702025]
+
+\bibitem{Douglas}
+R.\,G.~Douglas, ``On majorization, factorization, and range inclusion of operators on Hilbert space,'' \emph{Proc.\ Amer.\ Math.\ Soc.} \textbf{17} (1966) 413--415.
+
+\bibitem{GMH}
+M.~Gell-Mann and J.\,B.~Hartle, ``Time symmetry and asymmetry in quantum mechanics and quantum cosmology,'' in \emph{Physical Origins of Time Asymmetry}, eds.\ J.\,J.~Halliwell, J.~P\'erez-Mercader and W.\,H.~Zurek, Cambridge University Press (1994). [arXiv:gr-qc/9304023]
+
+\bibitem{Mostafazadeh}
+A.~Mostafazadeh, ``Pseudo-Hermiticity versus $PT$ symmetry: the necessary condition for the reality of the spectrum of a non-Hermitian Hamiltonian,'' \emph{J.\ Math.\ Phys.} \textbf{43} (2002) 205--214.
+
+\bibitem{DiestelUhl}
+J.~Diestel and J.\,J.~Uhl, \emph{Vector Measures}, AMS, Providence (1977).
+
+\bibitem{ledger}
+M.~Sandoz, ``Ledger processes: factorization and positivity for growth amplitudes over finite abelian groups,'' companion manuscript (2026). Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{Mpaper}
+M.~Sandoz, ``Cut positivity and admissible dynamics for $\Zfour$ causet amplitudes,'' companion manuscript (2026). Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{flavor}
+M.~Sandoz, ``Non-abelian flavor in quantum sequential growth: coherent sectors, matter dynamics, and a simplicial model with an exactly dominant clock--qubit,'' companion manuscript (2026). Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{Bento}
+B.\,V.~Bento, F.~Dowker and S.~Zalel, ``If time had no beginning: growth dynamics for past-infinite causal sets,'' \emph{Class.\ Quantum Grav.} \textbf{39} (2022) 045002.
+
+\bibitem{overview}
+M.~Sandoz, ``Quantum dynamics from sequential growth: an overview,'' companion note (2026). Zenodo:10.5281/zenodo.20671990.
+
+\end{thebibliography}
+
+\end{document}

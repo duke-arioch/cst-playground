@@ -4,7 +4,7 @@ run_all.py -- run the entire Z4 causet / ledger verification suite.
 
 Every script now imports its core physics objects from z4core.py and asserts its
 numbers (exiting nonzero on regression), so a clean run here is a full regression
-check across all three papers. Scripts are grouped by the paper they support.
+check across all four papers. Scripts are grouped by the paper they support.
 
 Usage:  python run_all.py
 Exit:   0 if every script passes; 1 otherwise (offending output echoed to stderr).
@@ -14,11 +14,11 @@ import sys
 import time
 
 SUITE = [
-    ("Ledger Processes", [
+    ("Paper I: Ledger Processes", [
         "ledger_telescoping.py",
         "ledger_growth_positivity.py",
     ]),
-    ("Cut Positivity and Admissible Dynamics (Z4)", [
+    ("Paper II: Cut Positivity and Admissible Dynamics (Z4)", [
         "cutpos_amplitude_positivity.py",
         "cutpos_sewing_psd.py",
         "cutpos_admissibility.py",
@@ -27,9 +27,18 @@ SUITE = [
         "cutpos_metric.py",
         "cutpos_generator_dependence.py",
     ]),
-    ("Decorated Sequential Growth", [
+    ("Paper III: realization and growth axioms", [
         "dsg_rideout_sorkin.py",
         "dsg_pachner.py",
+    ]),
+    ("Paper III: consistency theory (fixed-point equation)", [
+        "qsgc_flow_fixed_points.py",
+        "qsgc_truncation.py",
+        "qsgc_phase_scan.py",
+    ]),
+    ("Paper IV: Flavor (conserved structure)", [
+        "qsgc_flavor_qubit.py",
+        "qsgc_pachner_flavor.py",
     ]),
 ]
 

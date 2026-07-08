@@ -1,7 +1,7 @@
 """
 dsg_rideout_sorkin.py -- verification artifact for Section 6 of "Decorated
 Sequential Growth: Bell Causality with a Nontrivial Histories Hilbert Space"
-(Sandoz 2026). [paper: Decorated Sequential Growth; canonical, self-checking]
+(Sandoz 2026). [paper: Consistent QSG (Paper III), realization sections; canonical, self-checking]
 
 Model (Sec. 6): Rideout-Sorkin element growth over down-sets P; the new
 element's links to max(P) carry decorations phi in Z4 with factor

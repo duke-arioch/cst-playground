@@ -1,8 +1,9 @@
 """
 dsg_pachner.py -- canonical verification artifact for the decorated-Pachner
-claims in "Decorated Sequential Growth..." Sec. 4.3 and in "Cut Positivity and
-Admissible Dynamics..." (Covariance Prop., Bell Causality Prop., and the
-Rideout-Sorkin remark). [papers: Decorated Sequential Growth + Cut Positivity;
+claims in "Consistent Quantum Sequential Growth" (Paper III, realization
+section: Bell-causality propositions) and in "Cut Positivity and Admissible
+Dynamics" (Paper II: Covariance Prop., Bell Causality Prop., and the
+Rideout-Sorkin remark). [papers: Consistent QSG (III) + Cut Positivity (II);
 canonical, self-checking]
 
 Five checks, each a verbatim consolidation of the original run that produced

@@ -1,0 +1,203 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{problem}[theorem]{Open Problem}
+
+\newcommand{\Hh}{\mathcal{H}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\Zfour}{\mathbb{Z}_4}
+\newcommand{\Klein}{\mathbb{Z}_2^2}
+
+\title{Non-abelian flavor in quantum sequential growth:\\ coherent sectors, matter dynamics, and a simplicial model\\ with an exactly dominant clock--qubit}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In the consistency theory of quantum sequential growth developed in Paper III of this program, the histories Hilbert space of a consistent growth dynamics is fixed by a conservation law: its dimension counts the degenerate peripheral modes of the transfer operator, so the search for genuinely quantum growth dynamics becomes a search for conserved structure. Here we carry out that search. Coherent (qubit-like) sectors require eigenvalue multiplicity, hence an internal symmetry of the decoration values with an irreducible representation of dimension at least two; since $\mathrm{Aut}(\Zfour) = \mathbb{Z}_2$, purely $\Zfour$-decorated dynamics can protect at most superselected records and clocks, and the minimal abelian carrier is the Klein group $\Klein$ with $\mathrm{Aut} = S_3$: three indistinguishable charge flavors. We verify the resulting structure at machine precision: an exactly protected coherent qubit, dominant in slab ensembles, exactly degenerate at every stage of the covariant decorated Rideout--Sorkin growth. Because exactly consistent sectors are dynamically frozen, matter dynamics must be earned: breaking the flavor symmetry splits the qubit levels dissipatively, while coupling flavor to the clock splits them dispersively --- an energy --- with exact decoherence-freeness obstructed by $J$-Hermiticity. Dominance is then the deciding question. In tree growth, flavor-blind branching wins the asymptotic rate at every coupling found. In simplicial boundary growth, where a finite interface makes asymptotics exact, a superselection theorem forces $r_{\mathrm{std}} \le r_{\mathrm{triv}}$ for every pure-holonomy model --- equality being a flavor condensate --- and reads that mix dual characters escape it: the coherent flavor sector becomes \emph{strictly, exactly dominant}, with an eight-dimensional peripheral block --- parity $\times$ conjugate clock pair $\times$ exact multiplicity two --- an emergent clock tensor qubit whose phase is supplied by the growth arrow. At fixed couplings the dominance margin is a window in the frontier bound, but the dominant-flavor \emph{phase region} persists at every computed bound. All claims are asserted by accompanying scripts.
+\end{abstract}
+
+\begin{center}
+\emph{Paper IV of a four-paper program; the overview note~\cite{overview} gives the arc and the reading order.}
+\end{center}
+
+\section{Introduction}\label{sec:intro}
+
+The companion paper~\cite{companion} develops a consistency theory for quantum sequential growth (QSG)~\cite{RideoutSorkin,SrivastavaSurya}: histories are decorated growth processes with scalar, Bell-causal event weights; the decoherence functional matches histories on a finite interface through a positive-semidefinite kernel; truncation-consistency is a fixed-point \emph{consistency equation} $T^{\dagger}\rho T = \lambda\rho$ for the matching kernel; and the resulting histories Hilbert space obeys a conservation-law theorem --- its dimension counts the degenerate peripheral modes of the transfer operator $T$, the consistent dynamics on it is a scaled unitary, and the commutant of that unitary is a conserved charge. Scalar models ($\Hh \simeq \mathbb{C}$) are the generic consistent solutions; a reflection-closed ensemble with a complex transfer eigenvalue carries a canonical two-dimensional \emph{clock}; and ordinary unitary quantum mechanics is the maximally degenerate record-matching case.
+
+That theorem converts the search for genuinely quantum growth dynamics into a search for \emph{conserved structure}. This paper conducts the search: which conserved structures can a decorated growth process protect, which of them are \emph{coherent} (carrying a full matrix algebra of consistent kernels --- a qubit, not a record), what dynamics can the protected sectors support, and --- the question that occupies the second half of the paper --- when is the quantum sector \emph{dominant}, so that it is what a large universe generically exhibits rather than a subleading curiosity?
+
+The answers, all machine-verified to the precision stated and asserted by the accompanying scripts (\texttt{qsgc\_flavor\_qubit.py}, \texttt{qsgc\_pachner\_flavor.py}), are as follows.
+
+\emph{The carrier} (Section~\ref{sec:carrier}). Coherent sectors need eigenvalue multiplicity; multiplicity needs a symmetry of the decoration values (frontier-layout symmetries are gauge and are quotiented by covariance) with irreducible representations of dimension $\ge 2$. $\mathrm{Aut}(\Zfour) = \mathbb{Z}_2$ explains why $\Zfour$ decorations top out at clocks. The minimal abelian carrier is the Klein group $\Klein$, whose automorphism group $S_3$ is non-abelian: \emph{three indistinguishable charge flavors}. All theorems of the underlying positivity framework~\cite{ledger,Mpaper} apply verbatim, and $J$-Hermiticity on $\Klein$ forces weights to be real but \emph{not} positive --- signed weights are what free the flavor sector from Perron--Frobenius domination.
+
+\emph{The qubit} (Section~\ref{sec:qubit}). On slab ensembles the transfer commutes with the $S_3$ value representation exactly; an exact multiplicity-2 eigenvalue appears whose eigenvector pair carries the standard irrep (characters $2, 0, -1$); the fixed-point space of the consistency equation at its rate is the full $2\times2$ matrix algebra (the pure cross-term dyad is itself a fixed point) --- coherence, in precisely the sense the superselected clock forbids. With signed weights the coherent doublet becomes strictly \emph{dominant} (margin $21\%$) with scalar induced isometry: every qubit observable conserved. In the fully covariant Klein-decorated Rideout--Sorkin growth, the effective kernel commutes with $S_3$ exactly and its standard-isotypic doublet is exactly degenerate at every truncation stage --- protection with no asymptotics. The composite $G = \Zfour \times \Klein$ carries a dominant four-dimensional sector, clock pair $\times$ qubit doublet.
+
+\emph{Matter dynamics} (Section~\ref{sec:dynamics}). By the frozen-sector proposition of~\cite{companion}, exactly consistent stationary sectors evolve by pure phases, and Schur's lemma freezes a single protected irrep copy even between stages: dynamics must be earned by breaking or coupling the protection, and the induced splitting is the emergent energy scale. A flavor-only cost breaking $S_3 \to \mathbb{Z}_2$ splits the doublet \emph{dissipatively} ($0.185\,\delta$, levels remain real: relaxation without precession). A unimodular clock--flavor coupling splits it \emph{dispersively} --- an energy. The cyclic-orientation coupling (breaking $S_3 \to \mathbb{Z}_3$) reaches beat $0.6905\,\eta$ radians per growth step at quality factor $5.3$; exact decoherence-freeness is obstructed --- $J$-Hermiticity forces phase couplings odd in the clock data, and no antiunitary in the $J \times S_3$ family can then pin the two $\mathbb{Z}_3$-sector moduli. The structure that creates the clock precludes perfectly clean coupling to it.
+
+\emph{Dominance in tree growth} (Section~\ref{sec:tree}). In the Rideout--Sorkin process the flavor sector wins only in windows: flavor-blind branching --- above all the gregarious transitions --- feeds the symmetric channel at every stage, and deleting that channel (originary growth) deepens the window causally without securing the limit. We claim windows, not limits; the question demands a setting with exact asymptotics.
+
+\emph{The simplicial test} (Section~\ref{sec:simplicial}). Growing a triangulated disk along its boundary, with frontier locality bounding the boundary length, gives a covariant simplicial growth model with a \emph{finite} interface space: asymptotic dominance is an exact spectral statement. Here every move reads decorations, yet a sharper obstruction appears and is a theorem (Theorem~\ref{thm:superselection}): pure-holonomy face reads are diagonal in the dual (character) basis, the cyclic word of dual characters is conserved, and $S_3$ permutes the character blocks --- so $r_{\mathrm{std}} \le r_{\mathrm{triv}}$ for every pure-holonomy model, with equality realized as a \emph{flavor condensate}: an exact sixfold-degenerate leading multiplet with flavor-polarized eigenvectors, i.e.\ spontaneous flavor breaking into three classical vacua. This retroactively unifies the critical-locus mechanism found for $\Zfour$ in~\cite{companion}: the charge cost is precisely the read that mixes dual characters. The refined design rule --- \emph{reads must mix dual characters; holonomy purity is as obstructive as flavor blindness} --- is then vindicated exactly: with per-edge link factors and separate pitch/cap couplings, the coherent flavor sector becomes strictly, exactly dominant, $r_{\mathrm{std}}/r_{\mathrm{triv}} = 1.2102$, with sign irrep subdominant and an eight-dimensional peripheral block of structure $(\pm) \times (\text{conjugate pair}) \times (\text{multiplicity }2)$: an \emph{emergent clock tensor qubit}, its phase supplied by the growth arrow despite real, achiral weights. The exact $L_{\max}$ trend is two-sided: at fixed couplings the margin closes at $L_{\max} = 7$, while re-optimized couplings are strictly dominant at every computed bound --- the dominant-flavor phase region persists; its boundary moves.
+
+Section~\ref{sec:open} collects what remains open, including the continuum limit of the dominant-flavor phase region and a conjectured energy--decoherence trade-off.
+
+\section{The carrier: three indistinguishable flavors}\label{sec:carrier}
+
+We work throughout with growth decoherence systems in the sense of~\cite{companion}: a growth tree with scalar nowhere-zero event weights $w$ (general covariance and Bell causality are conditions on $w$ alone), a Markov interface statistic $\sigma$, and a PSD matching kernel $\rho$ on $\ell^2(\Sigma)$ subject, in the stationary regime, to the consistency equation $T^{\dagger}\rho T = \lambda\rho$. The classification and conservation-law theorems of~\cite{companion} give: consistent kernels live on the geometric eigenspaces of $T^{\dagger}$ at a common eigenvalue modulus; $\dim\Hh \ge 2$ requires degenerate peripheral spectrum; and coherent sectors --- consistent kernels forming a full matrix algebra, with every observable of the sector conserved --- require eigenvalue \emph{multiplicity}.
+
+\begin{corollary}[Internal symmetry and coherent sectors]\label{cor:flavor}
+Let $A$ be a finite group acting unitarily on $\ell^2(\Sigma)$ as an internal symmetry --- by symmetries of the decoration \emph{values}, not of the frontier layout, which covariance quotients away --- with $[R_a, T] = 0$ for all $a \in A$. Then every eigenspace of $T^{\dagger}$ is $A$-invariant; if a peripheral eigenspace contains an irreducible representation of dimension $d \ge 2$, the eigenvalue has multiplicity $\ge d$, and the consistent kernels at that rate include the full $d \times d$ matrix algebra on the irrep copy --- a coherent $d$-dimensional sector on which the emergent isometry is scalar, so that every operator on the sector is conserved.
+\end{corollary}
+
+\begin{proof}
+Immediate from the classification theorem of~\cite{companion}: the eigenspace is $A$-invariant since $R_a$ commutes with $T^{\dagger}$; an irrep of dimension $d$ inside it forces $d$-fold multiplicity; any PSD matrix on the eigenspace solves the consistency equation; and the induced unitary restricted to a single eigenvalue's eigenspace is the scalar $\mu/\sqrt{\lambda}$.
+\end{proof}
+
+Since $\mathrm{Aut}(\Zfour) = \mathbb{Z}_2$ (the involution $J$), purely $\Zfour$-decorated dynamics can protect at most superselected pairs --- records, and the $J$-paired clocks of~\cite{companion}. Coherent sectors require an internal-symmetry group with a higher-dimensional irrep. The minimal abelian carrier is the Klein group $\Klein = \{0, x, y, z\}$ under XOR: its automorphism group is $S_3$, permuting the three nonzero elements arbitrarily --- \emph{three indistinguishable charge flavors} --- with the two-dimensional standard representation. Two structural facts follow from the group. First, all theorems of the abelian positivity framework~\cite{ledger,Mpaper} apply verbatim. Second, every element is its own inverse, so $J$ is trivial and $J$-Hermiticity forces the local weights to be \emph{real but not positive}: the Perron--Frobenius theorem, which pins the leading mode of a positive transfer to the $S_3$-trivial sector, does not constrain signed ensembles. Signed weights are the lever that frees flavor.
+
+$S_3$-invariant local data on $\Klein$ are functions of ``zero versus nonzero'': face factors $f = (1, b, b, b)$, costs $c = (1, c, c, c)$, with $b, c \in \mathbb{R}\setminus\{0\}$ free of sign.
+
+\section{The protected qubit}\label{sec:qubit}
+
+All quantitative claims of this section are asserted by \texttt{qsgc\_flavor\_qubit.py} (checks A--D).
+
+\emph{Coherence.} On window-2 slab ensembles over $\Klein$ (interface $(\Klein)^2$, sixteen sectors), the transfer commutes with the $S_3$ value representation exactly. An exact multiplicity-2 eigenvalue appears whose two-dimensional eigenspace carries the \emph{standard} irrep --- characters $(2, 0, -1)$ at the identity, transpositions, and 3-cycles, to $10^{-6}$ --- and the fixed-point space of the consistency equation at its rate is four-dimensional: the full qubit algebra. The pure cross-term dyad $w_1 w_2^{\dagger}$ is itself a machine-precision fixed point ($5\times10^{-15}$) --- precisely the object that superselection forbids for the $\Zfour$ clock pair. This is coherence in the strict sense of the conservation-law theorem: any density matrix on the doublet is a consistent matching kernel.
+
+\emph{Dominance in slabs.} With signed weights --- face $(1,-0.9)$, cost $(1,-0.2)$, event signs $(+,+,-,+)$ --- the coherent doublet is the \emph{leading} eigenvalue, exactly doubly degenerate, with a $21\%$ modulus margin over the rest of the spectrum, fixed-point space of dimension four at the top, and emergent isometry scalar on the support to $5\times10^{-16}$: a dominant, consistent, Bell-causal quantum bit, every observable of which is conserved.
+
+\emph{Exact protection in covariant growth.} In the Klein-decorated Rideout--Sorkin process (links carry $\Klein$ decorations, elements carry charge costs; fully covariant, with the growth axioms holding as in~\cite{companion}), the effective matching kernel computed by sector dynamic programming commutes with the $S_3$ action on charge sectors \emph{exactly} at every stage, and its standard-isotypic doublet is \emph{exactly} degenerate at every truncation stage ($10^{-16}$ splits through $N = 6$) --- in contrast to the $\Zfour$ clock of~\cite{companion}, which emerges only asymptotically. At the positive couplings available to the plain process the doublet is subdominant, as Perron--Frobenius requires.
+
+\emph{Clock $\times$ qubit.} The composite carrier $G = \Zfour \times \Klein$ with internal symmetry $J \times S_3$ combines the two protected structures: the tensor of a complex-leading $\Zfour$ ensemble with the dominant-qubit Klein ensemble has a dominant four-dimensional sector --- the conjugate clock pair, each member exactly doubled --- matching the product prediction to $3\times10^{-14}$. A qubit riding a clock: minimal quantum mechanics as the dominant consistent sector of a decorated growth process.
+
+\section{Matter dynamics from decoration coupling}\label{sec:dynamics}
+
+The frozen-sector proposition of~\cite{companion} states that exactly consistent stationary sectors evolve by pure phases, and that an internal symmetry protecting a \emph{single} irrep copy freezes it even between stages (Schur). The uncoupled qubit is therefore frozen; dynamics must be earned, and the induced spectral splitting is the emergent energy scale. Both currencies are quantified in \texttt{qsgc\_flavor\_qubit.py} (checks E, G), in the full $256$-state $\Zfour \times \Klein$ composite (whose uncoupled limit reproduces the tensor spectrum to $2\times10^{-14}$).
+
+\emph{Dissipative: breaking.} A flavor-only cost making flavor $z$ heavier by $\delta$ (breaking $S_3 \to \mathbb{Z}_2$) splits the doublet linearly, $\Delta|\mu|/|\mu| = 0.185\,\delta$, with the levels remaining \emph{real}: relaxation without precession. Klein weights carry no phase, so symmetry breaking alone buys decay, not energy.
+
+\emph{Dispersive: coupling to the clock.} A unimodular clock--flavor coupling splits the two qubit levels in \emph{phase}: an energy. The cyclic-orientation coupling $\exp(i\eta\,\chi(L_4)\,\varepsilon(k,k'))$ --- $\chi$ the $J$-odd character $(0,1,0,-1)$ of $\Zfour$, $\varepsilon$ antisymmetric on cyclically ordered flavor pairs, breaking $S_3 \to \mathbb{Z}_3$ --- beats at $0.6905\,\eta$ radians per growth step with induced decoherence only $0.130\,\eta$: quality factor $5.3$. (The naive flavor-tag coupling $\exp(i\eta\,\chi(L_4)\,[g_K = z])$ is the contrast case: beat $0.1665\,\eta$ against decoherence of order $0.8\,\eta$.) Both effects vanish in the symmetric limit: the exactly protected qubit is frozen and decoherence-free.
+
+\emph{The obstruction.} Exact decoherence-freeness is impossible in this design space: $J$-Hermiticity forces any phase-carrying coupling to be odd in the $\Zfour$ data, and no antiunitary in the $J \times S_3$ family can then pin the two $\mathbb{Z}_3$-sector moduli --- the value swap flips the coupling's sign a second time, undoing the protection. The structure that creates the clock precludes perfectly clean coupling to it. Whether a fundamental bound relates coupling strength to induced decoherence --- an energy--decoherence trade-off for growth dynamics --- is Open Problem~\ref{prob:tradeoff}.
+
+\section{Dominance in tree growth: windows and channels}\label{sec:tree}
+
+In the Rideout--Sorkin process the flavor sector wins only in windows (\texttt{qsgc\_flavor\_qubit.py}, checks F, H). With two covariant richer reads --- a \emph{birth-flux} factor on the XOR of the new element's down-link decorations, and a pairwise down-link factor, both intrinsic to the causal order --- the doublet takes the exact top of the covariant kernel at $N = 5$; at $N = 6$ the $S_3$-trivial mode retakes it at every parameter point found. The mechanism is structural: \emph{flavor-blind branching} --- above all the gregarious transitions, which read no decorations --- feeds the symmetric channel at every stage, so the unitary ($S_3$) protection must outgrow a channel it does not touch, while the antiunitary clock protection of~\cite{companion} rides that channel. Intervention confirms the mechanism causally without securing the limit: deleting the gregarious channel (\emph{originary} growth, every element above the seed) deepens the window by one stage before the trivial mode returns --- the gregarious transition is \emph{a} flavor-decoherence channel, not the only one, since undecorated attachments and the growing branching count of an unbounded frontier remain flavor-blind.
+
+\begin{center}
+\small
+\begin{tabular}{lcccc}
+doublet margin over the trivial mode & $N=4$ & $N=5$ & $N=6$ & $N=7$\\
+\hline
+full process & --- & exact top & $-0.13$ & ---\\
+originary & $+0.096$ & $+0.136$ & $+0.159$ & $-0.222$\\
+\end{tabular}
+\end{center}
+
+\noindent Twice in this program a monotone finite-$N$ trend reversed at the next stage; we accordingly claim windows, not limits, and turn to a setting where the asymptotics are exact.
+
+\section{The simplicial test}\label{sec:simplicial}
+
+All claims of this section are asserted by \texttt{qsgc\_pachner\_flavor.py}.
+
+\subsection{The model}
+
+Grow a triangulated disk along its boundary. The interface is the boundary cycle: a string of $\Klein$ edge decorations of length $3 \le L \le L_{\max}$, the bound being the frontier-locality condition (D4) of~\cite{Mpaper}. Each move creates one triangle: a \emph{pitch} at a boundary edge $e$ consumes it and creates two new boundary edges $(p_1, p_2)$, with face amplitude $f_p(e \oplus p_1 \oplus p_2)$; a \emph{cap} over adjacent boundary edges $(e, e')$ consumes both and creates one, with amplitude $t_c\, f_c(e \oplus e' \oplus p)$. History weights are products of face factors of the final decorated triangulation: covariant, Bell-causal, and with \emph{no flavor-blind move} --- every triangle reads existing decorations. The state space is finite, so the transfer operator is a fixed matrix and asymptotic dominance is an exact spectral comparison between the $S_3$-isotypic blocks of its covariant (dihedral-invariant) sector. No truncation window can arise.
+
+\subsection{A superselection no-go, and the condensate phase}
+
+Every move reads decorations --- and it is not enough.
+
+\begin{theorem}[Character superselection]\label{thm:superselection}
+In a pure-holonomy model (all local factors read single XOR functionals of the edges they touch), the transfer is diagonal in the per-edge dual basis: a pitch duplicates the consumed edge's Klein character $\kappa$ with amplitude $\propto \hat f_p(\kappa)$, and a cap fuses equal adjacent characters with amplitude $\propto \hat f_c(\kappa)$, annihilating unequal ones. Consequently the cyclic word of dual characters (adjacent equal runs collapsed) is conserved. Since $S_3$ acts by permuting the three nontrivial characters, every eigenvalue whose block has a nontrivial $S_3$-orbit appears, at the same modulus, in the trivial isotypic (as the symmetrization of its orbit). Hence for every pure-holonomy model
+\begin{equation*}
+r_{\mathrm{std}} \;\le\; r_{\mathrm{triv}},
+\end{equation*}
+with equality if and only if the leading character word is not $S_3$-invariant.
+\end{theorem}
+
+\begin{proof}
+Expanding $f(e \oplus p_1 \oplus p_2) = \tfrac14\sum_{\kappa}\hat f(\kappa)\chi_{\kappa}(e)\chi_{\kappa}(p_1)\chi_{\kappa}(p_2)$ and using that Klein characters are real homomorphisms, the pitch tensor is diagonal with the stated flow; likewise the cap. Conservation of the reduced word follows since duplication and fusion of equal neighbors are the only processes. The transfer therefore block-diagonalizes over reduced words; $S_3$-related words have identical block spectra; and for any eigenvalue with eigenvector $v$ in the block of word $w$, the vector $\sum_{\pi \in S_3} R_{\pi} v$ (nonzero for a suitable orbit combination) realizes the same eigenvalue in the trivial isotypic, while the standard isotypic receives only orbit combinations of the same blocks. Equality analysis: if the leading word is $S_3$-invariant its block eigenvalue contributes only to the trivial isotypic at leading order.
+\end{proof}
+
+Both regimes of the theorem are observed. Positive weights give $r_{\mathrm{std}}/r_{\mathrm{triv}} = 0.64$ (Perron). Signed pure-holonomy weights reach the ceiling $1$ \emph{exactly}, and the leading eigenvalue there is sixfold degenerate ($\pm$ parity $\times$ threefold) with flavor-polarized eigenvectors: a \emph{flavor condensate} --- spontaneous flavor breaking into three classical vacua, exactly degenerate up to tunneling. The condensate is the broken phase of the superselection structure, not a protected qubit. We note that this theorem retroactively unifies the critical-locus mechanism of the $\Zfour$ phase diagram in~\cite{companion}: at zero charge cost the $\Zfour$ slab transfer is monomial in the dual basis for the same reason, and the charge cost is precisely the read that mixes dual characters.
+
+\subsection{Mixed reads: exact dominance of an emergent clock--qubit}
+
+The refined design rule --- \emph{reads must mix dual characters} --- is vindicated exactly. Adding per-new-edge link factors $\ell = (1, m, m, m)$ produces character-word-changing amplitudes (verified at magnitude $1.1$), and the isotypic ratio detaches from the ceiling. With separate pitch and cap link couplings, at $(b_p, b_c, m_p, m_c, t_c) = (-0.294, -1.678, -1.612, -0.275, 0.425)$, achiral and fully $S_3$-symmetric:
+\begin{equation*}
+\frac{r_{\mathrm{std}}}{r_{\mathrm{triv}}} \;=\; 1.2102 \qquad (L_{\max} = 5),
+\end{equation*}
+with the sign irrep subdominant ($0.89$): the dominance is the coherent qubit, not flavor parity. The peripheral set of the standard block is eight-dimensional with the structure
+\begin{equation*}
+\{\pm 7.0764 \pm 1.9071\,i\}, \qquad \text{each with exact multiplicity } 2:
+\end{equation*}
+$(\pm)$ growth parity $\times$ a genuinely complex conjugate pair $\times$ the multiplicity-two qubit factor. Per parity sector the dominant consistent subspace is four-dimensional: \emph{a clock tensor a qubit}, emerging spontaneously --- the weights are real and achiral; the growth arrow supplies the phase, $0.26$ radians per step --- as the global leading sector of a covariant simplicial growth model, as an exact asymptotic statement. A chiral variant ($S_3 \to \mathbb{Z}_3$) achieves strict dominance more weakly (offline runs, recorded in the script).
+
+The dependence of the margin on the frontier bound is itself informative, and we report it exactly (each $L_{\max}$ defines a self-contained model with exact spectra, computed on the dihedral orbit quotient, so these finite results are final). At the couplings above, optimized at $L_{\max} = 5$, the ratio runs
+\begin{equation*}
+1.2102 \;\to\; 1.0438 \;\to\; 0.9602 \qquad (L_{\max} = 5, 6, 7):
+\end{equation*}
+the trivial mode retakes the global lead at $L_{\max} = 7$, so at \emph{fixed} couplings the dominance is a window in the frontier bound --- the third instance of the windows-not-limits phenomenology of Section~\ref{sec:tree}, now in a family of exact models. But the correct continuum object is the dominant-flavor \emph{phase region}, not the margin at a point. Re-optimizing within the same achiral, fully $S_3$-symmetric family yields, at $(b_p, b_c, m_p, m_c, t_c) = (-0.6174, -2.9718, -1.837, -0.125, 0.425)$, strict exact dominance at all three computed bounds simultaneously,
+\begin{equation*}
+\frac{r_{\mathrm{std}}}{r_{\mathrm{triv}}} \;=\; 1.1158,\ \ 1.0907,\ \ 1.1161 \qquad (L_{\max} = 5, 6, 7),
+\end{equation*}
+with no decay trend, the sign irrep subdominant throughout, and the same eight-dimensional $(\pm)\times(\text{clock})\times(\text{qubit})$ peripheral structure at every bound (clock frequency $0.13$--$0.16$ radians per step). The phase region persists as the bound grows; its boundary moves. Its $L_{\max}\to\infty$ limit is the recorded open question.
+
+\section{Open problems}\label{sec:open}
+
+\begin{problem}[Continuum trend]
+Does the dominant-flavor phase survive $L_{\max} \to \infty$? Each bound defines an exact model, and the computed story is two-sided: at couplings optimized at $L_{\max}=5$ the exact margins run $1.2102, 1.0438, 0.9602$ --- a dominance window, closed at $L_{\max}=7$ --- while re-optimized couplings restore strict dominance at all three bounds ($1.1158, 1.0907, 1.1161$) with stable clock--qubit structure. The right object is therefore the phase region $\mathcal{D}(L_{\max})$ of dominant-flavor couplings: prove (or refute) that $\bigcap_{L}\mathcal{D}(L)$ is nonempty --- equivalently, that some coupling point is dominant at every bound --- and determine the fate of the emergent clock frequency along it.
+\end{problem}
+
+\begin{problem}[Tree growth]
+Prove or refute: no covariant decorated Rideout--Sorkin dynamics (unbounded frontier, gregarious channel present or deleted) has an asymptotically dominant flavor sector. The window phenomenology of Section~\ref{sec:tree} and the superselection mechanism of Theorem~\ref{thm:superselection} suggest the obstruction is the unbounded flavor-blind branching count, but neither is yet a proof in the non-stationary (growing-interface) regime.
+\end{problem}
+
+\begin{problem}[Carrier selection]
+Extend the selection logic of~\cite{Mpaper} to rank flavor carriers: $\Klein$ with $S_3$; $\mathbb{Z}_2^3$ with $\mathrm{GL}(3,2)$ (irreps up to dimension $8$); non-abelian $G$ via Peter--Weyl positivity. Is the carrier a derivable structure or a physical choice?
+\end{problem}
+
+\begin{problem}[Energy--decoherence trade-off]\label{prob:tradeoff}
+The obstruction of Section~\ref{sec:dynamics} caps the quality of clock--flavor couplings in the $J \times S_3$ design space. Is there a fundamental bound --- a floor on induced decoherence per unit of induced energy --- for couplings between a protected flavor sector and the clock of a growth dynamics?
+\end{problem}
+
+\subsection*{Data availability}
+The verification scripts asserting every numerical claim (\texttt{qsgc\_flavor\_qubit.py}, \texttt{qsgc\_pachner\_flavor.py}, and the underlying suite) are archived with the companion manuscripts at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
+
+\begin{thebibliography}{9}
+
+\bibitem{companion}
+M.~Sandoz, ``Consistent quantum sequential growth: decorated histories, matching kernels, and a conservation-law theorem,'' companion manuscript (2026). Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{RideoutSorkin}
+D.\,P.~Rideout and R.\,D.~Sorkin, ``Classical sequential growth dynamics for causal sets,'' \emph{Phys.\ Rev.\ D} \textbf{61} (2000) 024002.
+
+\bibitem{SrivastavaSurya}
+R.~Srivastava and S.~Surya, ``Implementing Bell causality in quantum sequential growth,'' arXiv:2603.25503 [gr-qc] (2026).
+
+\bibitem{ledger}
+M.~Sandoz, ``Ledger processes: factorization and positivity for growth amplitudes over finite abelian groups,'' companion manuscript (2026).
+
+\bibitem{Mpaper}
+M.~Sandoz, ``Cut positivity and admissible dynamics for $\Zfour$ causet amplitudes,'' companion manuscript (2026).
+
+\bibitem{overview}
+M.~Sandoz, ``Quantum dynamics from sequential growth: an overview,'' companion note (2026). Zenodo:10.5281/zenodo.20671990.
+
+\end{thebibliography}
+
+\end{document}

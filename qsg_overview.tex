@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newcommand{\Hh}{\mathcal{H}}
+
+\title{Quantum dynamics from sequential growth:\\ an overview}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
+
+\begin{document}
+\maketitle
+
+\noindent This note is a map of a four-paper program. It states the program's one-sentence claim, explains in plain terms how the four papers establish it, and gives the reading order. It contains no new results. The papers are numbered in the order they would appear as chapters of a book, and can be read front to back.
+
+\begin{quote}
+\emph{Quantum mechanics is what a growth process must carry for its predictions to be consistent --- and how much it can carry is fixed by its conservation laws.}
+\end{quote}
+
+\section{The question}
+
+Causal set theory proposes that spacetime is, at bottom, a discrete partial order: events, and the relation ``this happened before that.'' Its most attractive dynamical idea is \emph{sequential growth}, due to Rideout and Sorkin~\cite{RideoutSorkin}: the universe is built one element at a time, and the dynamics is a rule assigning a probability to each way the next element can attach. Remarkably, three physically transparent requirements --- the probabilities of the alternatives at each step sum to one (the Markov sum rule), the answer does not depend on the bookkeeping order in which the growth is recorded (discrete general covariance), and the relative odds of two alternatives do not depend on anything causally irrelevant to them (Bell causality) --- essentially determine the classical theory.
+
+The open problem has always been the quantum version: replace probabilities by quantum amplitudes and interference, keep the three requirements, and see what survives. Srivastava and Surya~\cite{SrivastavaSurya} recently gave the sharpest negative answer to date: if each growth step is implemented by an \emph{invertible} operator on a Hilbert space, then the natural operator formulations of Bell causality force all these operators to commute --- and commuting operators give back an essentially classical (scalar-amplitude) theory, too poor to describe even a single quantum particle.
+
+But there is a telling detail in their own benchmark. The structure the search is aimed at --- the decoherence functional of ordinary quantum mechanics, in which two histories interfere only if they end at the same place --- is built from \emph{projection} operators, which are not invertible. The no-go's hypothesis excludes precisely the example that motivates the search. The question is therefore not ``is quantum sequential growth impossible?'' but ``what does the non-invertible route actually look like, and what controls it?''
+
+\section{The answer, in three steps}
+
+\emph{Step 1: foundations --- histories that carry data (Papers I--II).} Grow, along with the causal order, some local physical data: each new relation carries a value in a finite group (a ``decoration''), and each growth event is weighted by a complex number computed from the data it can locally read. Two histories are then matched --- allowed to interfere --- when they agree on a finite \emph{interface}: the data still visible on the growth frontier. Paper~I~\cite{ledger} proves, in a deliberately minimal formalism, that such processes factorize through the interface (the future reads the past only through a finite sufficient statistic) and that a reflection-positivity argument, with the mirror supplied by the theory's own conjugation rather than by geometry, yields a genuine Hilbert space and transfer operator. Paper~II~\cite{Mpaper} works out which local weights are admissible --- positivity of every dual (Fourier) coefficient is necessary and sufficient --- and finds that the natural $\mathbb{Z}_4$ amplitude passes at every coupling, with the quantized phase acting only as a harmless spectral translation.
+
+\emph{Step 2: the realization, and the missing axiom (Paper III).} Paper~III~\cite{consistency} assembles these pieces into an explicit quantum sequential growth model --- including on the Rideout--Sorkin process itself --- in which the Markov sum rule, covariance, and Bell causality all hold as theorems, the histories Hilbert space has dimension well above one, and the operators implementing transitions are singular partial isometries: exactly the loophole the no-go leaves open, occupied without the parameter proliferation its authors feared, because every operator is determined by finitely many scalar weights. It then identifies what nothing so far guarantees. A growth process is truncated at some stage to compute anything, and the tower of truncations must be \emph{one} theory: the probability assigned to an early event must not depend on the stage at which we stop. Ordinary quantum mechanics gets this for free from unitarity; the decorated models do not --- naive endpoint matching fails it, measurably. In the stationary regime, consistency is exactly a fixed-point condition on the matching kernel $\rho$,
+\begin{equation*}
+T^{\dagger}\rho\,T \;=\; \lambda\,\rho ,
+\end{equation*}
+where $T$ is the transfer operator of the growth: the growth analogue of unitarity. Its solutions can be completely classified, and the classification is a physics statement --- the \emph{conservation-law theorem}: consistent kernels live only on the top-modulus eigenspaces of $T$; the induced dynamics on the histories Hilbert space is a scaled unitary; and the Hilbert space has dimension two or more \emph{if and only if} the top of the spectrum is degenerate, in which case the degeneracy is a conserved charge. Ordinary quantum mechanics sits inside as the maximally degenerate case (every final position a conserved record); a growth ensemble with an arrow of time and a complex leading eigenvalue carries a two-state clock whose phase \emph{is} the quantum phase.
+
+\emph{Step 3: the search for conserved structure (Paper IV).} The theorem converts ``find quantum growth dynamics'' into ``find growth dynamics with the right conservation laws.'' Paper~IV~\cite{flavor} conducts the search. Coherent sectors --- genuine qubits rather than superselected records --- require an eigenvalue of multiplicity two or more, hence an internal symmetry of the decoration values with a two-dimensional irreducible representation; the minimal carrier is the Klein group with its $S_3$ of automorphisms: three indistinguishable charge \emph{flavors}. The resulting qubit is exactly protected, and its dynamics must be earned: breaking the symmetry buys relaxation, coupling it to the clock buys an energy --- a phase beat per unit of growth. Whether the quantum sector \emph{dominates} --- whether a large universe generically exhibits it --- is a spectral competition with real obstructions (a superselection theorem for reads that are too simple) and a positive outcome: a covariant simplicial growth model in which the strictly dominant sector is an emergent clock tensored with a qubit, and in which the dominant-flavor phase region persists as the frontier bound grows.
+
+\section{What is established, and what is open}
+
+Established, with every numerical claim asserted by a machine-checked verification suite: the factorization and positivity foundations (I--II); an explicit, computable quantum sequential growth model satisfying the growth axioms outside the hypotheses of the no-go, together with the consistency condition, its complete stationary classification, and the conservation-law theorem (III); the minimal coherent carrier, its protected qubit and induced matter dynamics, a character-superselection no-go, and a simplicial model with an exactly dominant clock--qubit sector (IV).
+
+Open, and recorded as such in the papers: the \emph{non-stationary} (growing-interface) form of the consistency theory, which is what a genuinely expanding universe requires; the covariant phase diagram --- which growth laws sit in the quantum phase; the continuum limit of the simplicial dominance region; and the selection problem inherited from Rideout--Sorkin --- what, beyond consistency, picks the dynamics of \emph{our} universe. A methodological rule, learned the hard way and applied throughout: finite-size trends in this subject reverse; the papers claim exact finite statements and windows, never extrapolated limits.
+
+\section{The chapters}
+
+\begin{enumerate}
+\item[\textbf{I.}] \emph{Ledger processes}~\cite{ledger} --- the minimal formalism: factorization through a finite interface, and positivity.
+\item[\textbf{II.}] \emph{Cut positivity}~\cite{Mpaper} --- which local weights are admissible, and why $\mathbb{Z}_4$.
+\item[\textbf{III.}] \emph{Consistent quantum sequential growth}~\cite{consistency} --- the realization, the growth axioms as theorems, the no-go and its loophole, the consistency condition, and the conservation-law theorem.
+\item[\textbf{IV.}] \emph{Non-abelian flavor}~\cite{flavor} --- the search the theorem opens: qubits, matter dynamics, dominance.
+\end{enumerate}
+The numbering is the reading order, as chapters of a book; the reader impatient for the physics may start at Chapter~III and consult I--II as needed. The verification suite (sixteen self-checking scripts, \texttt{run\_all.py}) is archived with all manuscripts at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
+
+\begin{thebibliography}{9}
+
+\bibitem{RideoutSorkin}
+D.\,P.~Rideout and R.\,D.~Sorkin, ``Classical sequential growth dynamics for causal sets,'' \emph{Phys.\ Rev.\ D} \textbf{61} (2000) 024002.
+
+\bibitem{SrivastavaSurya}
+R.~Srivastava and S.~Surya, ``Implementing Bell causality in quantum sequential growth,'' arXiv:2603.25503 [gr-qc] (2026).
+
+\bibitem{ledger}
+M.~Sandoz, ``Ledger processes: factorization and positivity for growth amplitudes over finite abelian groups'' (Paper I), 2026. Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{Mpaper}
+M.~Sandoz, ``Cut positivity and admissible dynamics for $\mathbb{Z}_4$ causet amplitudes'' (Paper II), 2026. Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{consistency}
+M.~Sandoz, ``Consistent quantum sequential growth: decorated histories, matching kernels, and a conservation-law theorem'' (Paper III), 2026. Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{flavor}
+M.~Sandoz, ``Non-abelian flavor in quantum sequential growth: coherent sectors, matter dynamics, and a simplicial model with an exactly dominant clock--qubit'' (Paper IV), 2026. Zenodo:10.5281/zenodo.20671990.
+
+\end{thebibliography}
+
+\end{document}
