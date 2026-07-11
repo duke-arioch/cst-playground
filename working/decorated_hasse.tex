@@ -1,0 +1,109 @@
+% decorated_hasse.tex -- the decorated-Hasse-diagram convention for Z4-decorated
+% causal sets, as a self-contained reference. Compile standalone with pdflatex.
+%
+% CONVENTION (copy the tikzset block into any paper):
+%   links carry phi in Z4:   phi=0 plain | phi=1 arrowhead | phi=2 dashed | phi=3 reversed arrowhead
+%   vertices carry charge q: q=0 open   | q=1 blue        | q=2 filled   | q=3 red
+%   charge conjugation J = reverse every arrowhead + swap blue<->red  (a mirror of the diagram)
+%   time runs upward; arrowheads are decoration data, NOT causal direction;
+%   Hasse edges are the links (covering relations), which is where decorations live.
+%   growth step: shade the down-set P; the new element attaches by bold links to max(P).
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings}
+\pagestyle{empty}
+
+\tikzset{
+  % ---- decorated-causet styles (Z4) ----
+  cv/.style={circle, draw, inner sep=1.7pt},
+  q0/.style={cv, fill=white},
+  q1/.style={cv, fill=blue!55},
+  q2/.style={cv, fill=black},
+  q3/.style={cv, fill=red!55},
+  phi1/.style={postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrow{Stealth}}}},
+  phi2/.style={dash pattern=on 2.6pt off 1.6pt},
+  phi3/.style={postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrowreversed{Stealth}}}},
+  lab/.style={font=\scriptsize, fill=white, inner sep=0.5pt},
+  newlink/.style={very thick},
+}
+
+\begin{document}
+
+\section*{The decorated Hasse convention (\,$\mathbb{Z}_4$ decorated causal sets\,)}
+
+\subsection*{1. Legend}
+\begin{center}
+\begin{tikzpicture}
+  \node[font=\small, anchor=west] at (-1.5,0) {links $\varphi$:};
+  \draw       (0.2,0) -- (0.9,0);  \node[font=\small] at (1.15,0) {$0$};
+  \draw[phi1] (1.7,0) -- (2.4,0);  \node[font=\small] at (2.65,0) {$1$};
+  \draw[phi2] (3.2,0) -- (3.9,0);  \node[font=\small] at (4.15,0) {$2$};
+  \draw[phi3] (4.7,0) -- (5.4,0);  \node[font=\small] at (5.65,0) {$3$};
+  \node[font=\small, anchor=west] at (6.4,0) {charges $q$:};
+  \node[q0] at (8.1,0) {};  \node[font=\small] at (8.4,0) {$0$};
+  \node[q1] at (8.9,0) {};  \node[font=\small] at (9.2,0) {$1$};
+  \node[q2] at (9.7,0) {};  \node[font=\small] at (10.0,0) {$2$};
+  \node[q3] at (10.5,0) {}; \node[font=\small] at (10.8,0) {$3$};
+  \node[font=\small, gray, anchor=west] at (-1.5,-0.7)
+    {$J$: reverse every arrowhead, swap blue $\leftrightarrow$ red. Self-conjugate styles ($\varphi = 0, 2$; $q = 0, 2$) are direction-free.};
+\end{tikzpicture}
+\end{center}
+
+\subsection*{2. Interference (the diamond pair of \texttt{dsg\_rideout\_sorkin.py}, Check B)}
+Two decorated histories, inequivalent as configurations, with identical interface
+$\sigma = (\text{causet}, \{q_x\})$: every continuation weight agrees; they interfere.
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \begin{scope}
+    \coordinate (v0) at (0,0); \coordinate (v1) at (-0.95,1.15);
+    \coordinate (v2) at (0.95,1.15); \coordinate (v3) at (0,2.3);
+    \draw[phi1] (v0) -- (v1) node[lab, pos=0.5] {$1$};
+    \draw       (v0) -- (v2) node[lab, pos=0.5] {$0$};
+    \draw[phi2] (v1) -- (v3) node[lab, pos=0.5] {$2$};
+    \draw[phi3] (v2) -- (v3) node[lab, pos=0.5] {$3$};
+    \node[q1] at (v0) {}; \node[q3] at (v1) {}; \node[q3] at (v2) {}; \node[q1] at (v3) {};
+    \node[font=\small, gray] at (0,-0.5) {$A$};
+  \end{scope}
+  \node[font=\normalsize] at (2.6,1.15) {$\sim$};
+  \begin{scope}[xshift=5.2cm]
+    \coordinate (v0) at (0,0); \coordinate (v1) at (-0.95,1.15);
+    \coordinate (v2) at (0.95,1.15); \coordinate (v3) at (0,2.3);
+    \draw[phi2] (v0) -- (v1) node[lab, pos=0.5] {$2$};
+    \draw[phi3] (v0) -- (v2) node[lab, pos=0.5] {$3$};
+    \draw[phi1] (v1) -- (v3) node[lab, pos=0.5] {$1$};
+    \draw       (v2) -- (v3) node[lab, pos=0.5] {$0$};
+    \node[q1] at (v0) {}; \node[q3] at (v1) {}; \node[q3] at (v2) {}; \node[q1] at (v3) {};
+    \node[font=\small, gray] at (0,-0.5) {$B$};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\subsection*{3. A growth step (element added over the shaded down-set)}
+The new element $n$ attaches above the down-set $P$ (shaded) by bold links, decorated
+$\varphi \in \mathbb{Z}_4$, to the maximal elements of $P$; the linked charges update,
+$q \mapsto q + \varphi$, and the new element is born with $q_n = \sum \varphi$.
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % parent causet: 0 < 1, 0 < 2 (a "vee"), plus isolated 3
+  \fill[blue!8, rounded corners=6pt] (-1.45,-0.4) rectangle (1.45,1.55);
+  \coordinate (v0) at (0,0); \coordinate (v1) at (-0.9,1.15); \coordinate (v2) at (0.9,1.15);
+  \coordinate (v3) at (2.3,0);
+  \coordinate (vn) at (0,2.45);
+  \draw[phi1] (v0) -- (v1) node[lab, pos=0.5] {$1$};
+  \draw[phi2] (v0) -- (v2) node[lab, pos=0.5] {$2$};
+  \draw[newlink, phi3] (v1) -- (vn) node[lab, pos=0.5] {$3$};
+  \draw[newlink, phi1] (v2) -- (vn) node[lab, pos=0.5] {$1$};
+  \node[q3] at (v0) {}; \node[q0] at (v1) {}; \node[q3] at (v2) {}; \node[q0] at (v3) {};
+  \node[q0] at (vn) {};
+  \node[font=\scriptsize, right=2pt] at (vn) {$n$:\; $q_n = 3{+}1 = 0$};
+  \node[font=\scriptsize, gray] at (0,-0.75) {shaded: the down-set $P$;\; bold: new links;\; charges shown \emph{after} the step;\; $3$ is outside $P$ (untouched spectator)};
+  \node[font=\scriptsize, gray, below=2pt] at (v3) {$3$};
+\end{tikzpicture}
+\end{center}
+Weight of the step: $\prod_{m \in \max P} a(\varphi_m)\,\dfrac{c(q_m + \varphi_m)}{c(q_m)} \;\times\; c(q_n)$
+--- each factor reads only the read-and-erase set, which is Bell causality by inspection:
+the spectator's data appears in no factor.
+
+\end{document}

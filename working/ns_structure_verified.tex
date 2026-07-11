@@ -1,0 +1,300 @@
+\section{The structure theorem for the non-stationary consistency equation}\label{sec:ns-structure}
+
+Throughout this section every interface space $\ell^2(\Sigma_n)$ is a finite-dimensional complex Hilbert space ($\Sigma_n$ finite, $|\Sigma_{n+1}| \ge |\Sigma_n|$), inner products are conjugate-linear in the first slot, and $T_n \colon \ell^2(\Sigma_n) \to \ell^2(\Sigma_{n+1})$ is an \emph{arbitrary} linear map: no injectivity, surjectivity, or invertibility of any $T_n$ is assumed anywhere in this section. (When $|\Sigma_{n+1}| > |\Sigma_n|$ the matrix $T_n$ is tall, never surjective, and $T_n^{\dagger}$ has kernel of dimension at least $|\Sigma_{n+1}| - |\Sigma_n|$; none of the arguments below invert anything.) For $m \ge n$ write
+\[
+A_{m,n} := T_{m-1} T_{m-2} \cdots T_n \colon \ell^2(\Sigma_n) \to \ell^2(\Sigma_m), \qquad A_{n,n} := \mathbb{1}, \qquad \Lambda_{m,n} := \prod_{j=n}^{m-1} \lambda_j, \qquad \Lambda_{n,n} := 1 .
+\]
+For $\rho \succeq 0$ on a finite-dimensional space we use without further comment: $\ker \rho^{1/2} = \ker\rho$ (if $\rho x = 0$ then $\|\rho^{1/2}x\|^2 = \langle x,\rho x\rangle = 0$, and conversely), hence $\ran\rho^{1/2} = \ran\rho = (\ker\rho)^{\perp}$. We write $P_n$ for the orthogonal projection of $\ell^2(\Sigma_n)$ onto $\ran\rho_n$ and
+\[
+\Hh_n := \ran\rho_n
+\]
+for the stage-$n$ \emph{support space} of the matching kernel. A caution on naming: by \textup{eq:dim} the stage-$n$ GNS histories space of the physical functional is built on the \emph{reachable} sectors only, so $\Hh_n$ is in general only an upper bound for it; the two coincide under the reachability hypothesis (R) of Proposition~\ref{prop:ns-cyl}, and Proposition~\ref{prop:ns-cyl}(iv) exhibits the GNS space inside the inductive limit of the $\Hh_n$. The stationary identification $\dim\Hh = \rank\rho$ carries the same standing caveat (\textup{eq:dim}, ``restricted to reachable sectors'').
+
+\begin{definition}[Coherent family]\label{def:coherent}
+A \emph{coherent family} for $\{T_n\}_{n\ge0}$ is a family $\{\rho_n, \lambda_n\}_{n \ge 0}$ with $\rho_n \succeq 0$, $\rho_n \ne 0$, on $\ell^2(\Sigma_n)$ and $\lambda_n > 0$, satisfying the non-stationary consistency equation
+\begin{equation}\label{eq:ns-flow}
+T_n^{\dagger}\,\rho_{n+1}\,T_n \;=\; \lambda_n\,\rho_n \qquad (n \ge 0).
+\end{equation}
+\end{definition}
+
+All statements below except those about nontriviality and normalization are stepwise: they use \eqref{eq:ns-flow} at a single $n$ (or on a range of $n$), so they apply equally to finite-horizon families.
+
+\begin{lemma}[Fundamental norm identity]\label{lem:ns-norm}
+Fix $n$, and let $\rho_n, \rho_{n+1} \succeq 0$, $\lambda_n > 0$. The following are equivalent:
+\begin{enumerate}
+\item[\textup{(a)}] $T_n^{\dagger}\rho_{n+1}T_n = \lambda_n \rho_n$;
+\item[\textup{(b)}] $\bigl\|\rho_{n+1}^{1/2}\,T_n x\bigr\| = \sqrt{\lambda_n}\,\bigl\|\rho_n^{1/2} x\bigr\|$ for all $x \in \ell^2(\Sigma_n)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a)$\Rightarrow$(b): $\|\rho_{n+1}^{1/2}T_nx\|^2 = \langle T_nx, \rho_{n+1}T_nx\rangle = \langle x, T_n^{\dagger}\rho_{n+1}T_nx\rangle = \lambda_n\langle x,\rho_nx\rangle = \lambda_n\|\rho_n^{1/2}x\|^2$. (b)$\Rightarrow$(a): the two Hermitian operators $T_n^{\dagger}\rho_{n+1}T_n$ and $\lambda_n\rho_n$ have equal quadratic forms, hence are equal by polarization (we are over $\mathbb{C}$).
+\end{proof}
+
+Every result of this section is an unwinding of Lemma~\ref{lem:ns-norm}.
+
+\begin{theorem}[Non-stationary polar form]\label{thm:ns-polar}
+Fix $n$; let $\rho_n \succeq 0$ on $\ell^2(\Sigma_n)$, $\rho_{n+1} \succeq 0$ on $\ell^2(\Sigma_{n+1})$, $\lambda_n > 0$. The following are equivalent:
+\begin{enumerate}
+\item[\textup{(a)}] $T_n^{\dagger}\rho_{n+1}T_n = \lambda_n\rho_n$;
+\item[\textup{(b)}] there is a linear isometry $V_n \colon \Hh_n \to \ell^2(\Sigma_{n+1})$ with
+\begin{equation}\label{eq:ns-polar}
+\rho_{n+1}^{1/2}\,T_n \;=\; \sqrt{\lambda_n}\;V_n\,\rho_n^{1/2};
+\end{equation}
+\item[\textup{(c)}] there is a linear isometry $V_n \colon \Hh_n \to \Hh_{n+1}$ (i.e.\ with range inside $\ran\rho_{n+1}$) satisfying \eqref{eq:ns-polar}.
+\end{enumerate}
+Moreover, when these hold:
+\begin{enumerate}
+\item[\textup{(i)}] \textup{(Uniqueness and automatic range.)} $V_n$ is uniquely determined on $\Hh_n$ by \eqref{eq:ns-polar}, and \emph{every} solution of \eqref{eq:ns-polar} automatically satisfies
+\[
+V_n(\Hh_n) \;=\; \ran\bigl(\rho_{n+1}^{1/2}T_n\bigr) \;\subseteq\; \ran\rho_{n+1}^{1/2} \;=\; \Hh_{n+1},
+\]
+so (b) and (c) describe the same object; off $\Hh_n$ the equation does not constrain $V_n$ at all.
+\item[\textup{(ii)}] \textup{(Canonical extension.)} The operator
+\[
+\widehat V_n \;:=\; \lambda_n^{-1/2}\,\rho_{n+1}^{1/2}\,T_n\,\bigl(\rho_n^{1/2}\bigr)^{+} \;=\; V_nP_n
+\]
+(Moore--Penrose pseudoinverse) is the unique partial isometry $\ell^2(\Sigma_n)\to\ell^2(\Sigma_{n+1})$ with initial space $\Hh_n$ satisfying \eqref{eq:ns-polar}: $\widehat V_n^{\dagger}\widehat V_n = P_n$ and $\widehat V_n\widehat V_n^{\dagger}$ is the orthogonal projection onto $V_n(\Hh_n) \subseteq \Hh_{n+1}$, so $\widehat V_n\widehat V_n^{\dagger} \le P_{n+1}$.
+\item[\textup{(iii)}] \textup{(Polar decomposition.)} $\widehat V_n$ is precisely the partial-isometry factor in the polar decomposition of $A := \lambda_n^{-1/2}\rho_{n+1}^{1/2}T_n$, since $|A| = (A^{\dagger}A)^{1/2} = \rho_n^{1/2}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a)$\Rightarrow$(c). Set $A := \lambda_n^{-1/2}\rho_{n+1}^{1/2}T_n$. By Lemma~\ref{lem:ns-norm}, $\|Ax\| = \|\rho_n^{1/2}x\|$ for all $x$; equivalently $A^{\dagger}A = \lambda_n^{-1}T_n^{\dagger}\rho_{n+1}T_n = \rho_n = (\rho_n^{1/2})^{\dagger}\rho_n^{1/2}$. Define $V_n$ on $\ran\rho_n^{1/2} = \Hh_n$ by
+\[
+V_n\bigl(\rho_n^{1/2}x\bigr) := Ax .
+\]
+This is well defined: if $\rho_n^{1/2}x = \rho_n^{1/2}y$ then $\|A(x-y)\| = \|\rho_n^{1/2}(x-y)\| = 0$. It is linear ($V_n(\alpha\rho_n^{1/2}x + \beta\rho_n^{1/2}y) = A(\alpha x + \beta y)$) and isometric ($\|V_n\rho_n^{1/2}x\| = \|Ax\| = \|\rho_n^{1/2}x\|$). Its values lie in $\Hh_{n+1}$: $Ax = \lambda_n^{-1/2}\rho_{n+1}^{1/2}(T_nx) \in \ran\rho_{n+1}^{1/2} = \Hh_{n+1}$. By construction $V_n\rho_n^{1/2} = A$, which is \eqref{eq:ns-polar}. This is the Douglas factorization lemma, whose finite-dimensional case is the two-line construction just given.
+
+(c)$\Rightarrow$(b) is trivial. (b)$\Rightarrow$(a): $B := V_n\rho_n^{1/2}$ is a well-defined operator $\ell^2(\Sigma_n) \to \ell^2(\Sigma_{n+1})$ because $\rho_n^{1/2}$ takes values in $\Hh_n = \operatorname{dom} V_n$. For every $x$,
+\[
+\bigl\|\rho_{n+1}^{1/2}T_nx\bigr\| = \sqrt{\lambda_n}\,\bigl\|V_n\rho_n^{1/2}x\bigr\| = \sqrt{\lambda_n}\,\bigl\|\rho_n^{1/2}x\bigr\|,
+\]
+using that $V_n$ is isometric on $\Hh_n \ni \rho_n^{1/2}x$; Lemma~\ref{lem:ns-norm}(b)$\Rightarrow$(a) concludes. Note the converse direction did \emph{not} use $\ran V_n \subseteq \Hh_{n+1}$: any isometry defined on $\Hh_n$ satisfying \eqref{eq:ns-polar} certifies coherence.
+
+(i) If $V, V'$ both satisfy \eqref{eq:ns-polar} then $(V - V')\rho_n^{1/2} = 0$, and $\rho_n^{1/2}$ maps onto $\Hh_n$, so $V = V'$ on $\Hh_n$. The range statement: every value of $V_n$ on $\Hh_n$ is of the form $V_n(\rho_n^{1/2}x) = \lambda_n^{-1/2}\rho_{n+1}^{1/2}(T_nx) \in \Hh_{n+1}$, and $V_n(\Hh_n) = V_n\rho_n^{1/2}\bigl(\ell^2(\Sigma_n)\bigr) = \ran(\rho_{n+1}^{1/2}T_n)$.
+
+(ii) $\rho_n^{1/2}(\rho_n^{1/2})^{+} = P_n$, so $\lambda_n^{-1/2}\rho_{n+1}^{1/2}T_n(\rho_n^{1/2})^{+} = V_n\rho_n^{1/2}(\rho_n^{1/2})^{+} = V_nP_n =: \widehat V_n$, which agrees with $V_n$ on $\Hh_n$ and vanishes on $\ker\rho_n$. Then $\langle \widehat V_nx, \widehat V_ny\rangle = \langle V_nP_nx, V_nP_ny\rangle = \langle P_nx, P_ny\rangle = \langle x, P_ny\rangle$ (isometries preserve inner products by polarization), i.e.\ $\widehat V_n^{\dagger}\widehat V_n = P_n$: a partial isometry with initial space $\Hh_n$ and final space $V_n(\Hh_n)$. Uniqueness: a partial isometry with initial space $\Hh_n$ vanishes on $\ker\rho_n$ and is determined on $\Hh_n$ by (i).
+
+(iii) $A^{\dagger}A = \rho_n$, so $|A| = \rho_n^{1/2}$ and $A = \widehat V_n|A|$ with $\ker\widehat V_n = \ker|A| = \ker\rho_n$, the defining property of the polar factor.
+\end{proof}
+
+\begin{remark}[Where stationary unitarity is lost: dimension bookkeeping]\label{rem:ns-bookkeeping}
+The proof above is the proof of Lemma~\textup{lem:polar} with one step deleted. There, $A$ and $\rho^{1/2}$ act on the \emph{same} space, so $U$ maps the finite-dimensional space $\ran\rho$ into itself, and an into-isometry of a finite-dimensional space is automatically onto, hence unitary. Here $V_n$ maps $\Hh_n$ into the \emph{different, generically larger} space $\Hh_{n+1}$, and no such automatic surjectivity is available: $V_n$ is an isometry, in general proper. This is the only point at which the stationary argument used squareness, and note that it never used invertibility of $T$: Lemma~\textup{lem:polar} holds for singular square $T$ as well, and Theorem~\ref{thm:ns-polar} needs no hypothesis on $T_n$ whatsoever. (Invertibility enters the stationary theory later, in the two-sided iteration of the support Lemma~\textup{lem:support}; see Remark~\ref{rem:ns-oneside}.) Equation \eqref{eq:ns-polar} says exactly that $\lambda_n^{-1/2}T_n$ is an isometry from the semi-inner-product space $\bigl(\ell^2(\Sigma_n), \langle\cdot,\rho_n\,\cdot\rangle\bigr)$ to $\bigl(\ell^2(\Sigma_{n+1}), \langle\cdot,\rho_{n+1}\,\cdot\rangle\bigr)$: the non-stationary form of the pseudo-unitarity noted after \textup{eq:flow}, with the positive-semidefinite metric now stage-dependent.
+\end{remark}
+
+\begin{proposition}[Kernel constraints and null propagation]\label{prop:ns-kernels}
+Let \eqref{eq:ns-flow} hold at step $n$. Then:
+\begin{enumerate}
+\item[\textup{(i)}] $\ker T_n \subseteq \ker\rho_n$; consequently $T_n$ restricted to $\Hh_n$ is injective, and $\rho_n P_{\ker T_n} = 0$. Coherence is impossible for a kernel $\rho_n$ that charges any direction $T_n$ destroys.
+\item[\textup{(ii)}] \textup{(Null propagation.)} $T_n(\ker\rho_n) \subseteq \ker\rho_{n+1}$; equivalently $P_{n+1}T_n P_n$ carries all of $T_n$ that the kernels see: with $\hat T_n := P_{n+1}T_nP_n$ one has, globally on $\ell^2(\Sigma_n)$,
+\[
+\rho_{n+1}^{1/2}\,T_n \;=\; \rho_{n+1}^{1/2}\,T_n\,P_n \;=\; \rho_{n+1}^{1/2}\,\hat T_n ,
+\]
+so the decoherence functional never sees more of $T_n$ than its support-to-support block.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) If $T_nx = 0$ then $\lambda_n\|\rho_n^{1/2}x\|^2 = \|\rho_{n+1}^{1/2}T_nx\|^2 = 0$ by Lemma~\ref{lem:ns-norm}, so $\rho_n^{1/2}x = 0$, so $\rho_nx = 0$. If moreover $x \in \Hh_n = (\ker\rho_n)^{\perp}$ then $x \in \ker\rho_n \cap (\ker\rho_n)^{\perp} = \{0\}$: $T_n|_{\Hh_n}$ is injective. (ii) If $\rho_nx = 0$ then $\|\rho_{n+1}^{1/2}T_nx\|^2 = \lambda_n\|\rho_n^{1/2}x\|^2 = 0$, so $T_nx \in \ker\rho_{n+1}^{1/2} = \ker\rho_{n+1}$, i.e.\ $\rho_{n+1}^{1/2}T_n(\mathbb 1 - P_n) = 0$, which is the first displayed equality; the second follows from $\rho_{n+1}^{1/2} = \rho_{n+1}^{1/2}P_{n+1}$ (as $\mathbb 1 - P_{n+1}$ projects onto $\ker\rho_{n+1} = \ker\rho_{n+1}^{1/2}$).
+\end{proof}
+
+\begin{remark}[Decoherence is permanent]\label{rem:ns-permanent}
+$\ker\rho_n$ is the space of interface directions along which the stage-$n$ functional registers no interference: two coarse-grained alternatives whose interface amplitudes differ by a $\rho_n$-null vector have already decohered. Proposition~\ref{prop:ns-kernels}(ii) says the growth can never resurrect such interference: which-path information, once decohered, stays decohered, at every later stage (iterate (ii): $A_{m,n}(\ker\rho_n) \subseteq \ker\rho_m$). In Gell-Mann--Hartle language, a coherent family is a final boundary condition posed coherently at every stage, and its null space is a monotonically absorbing sink for the pushed-forward alternatives. Note the asymmetry with (i): the kernel can \emph{grow} in content (new directions decohere) but nullity can never flow backward against the growth.
+\end{remark}
+
+\begin{theorem}[Rank monotonicity]\label{thm:ns-rank}
+Let \eqref{eq:ns-flow} hold at step $n$, with $V_n$ as in Theorem~\ref{thm:ns-polar}. Then
+\[
+\rank\rho_n \;\le\; \min\bigl\{\rank T_n,\ \rank\rho_{n+1}\bigr\},
+\]
+so along any coherent family $n \mapsto \rank\rho_n = \dim\Hh_n$ is nondecreasing. Moreover the following are equivalent:
+\begin{enumerate}
+\item[\textup{(a)}] $\rank\rho_{n+1} = \rank\rho_n$;
+\item[\textup{(b)}] $V_n$ is unitary from $\Hh_n$ onto $\Hh_{n+1}$;
+\item[\textup{(c)}] $\ran\bigl(\rho_{n+1}^{1/2}T_n\bigr) = \ran\rho_{n+1}$;
+\item[\textup{(d)}] $\ran T_n + \ker\rho_{n+1} = \ell^2(\Sigma_{n+1})$;
+\item[\textup{(e)}] $\ker T_n^{\dagger} \cap \Hh_{n+1} = \{0\}$: no nonzero support direction of $\rho_{n+1}$ is orthogonal to $\ran T_n$;
+\item[\textup{(f)}] $\ker\rho_{n+1}$ contains a linear complement of $\ran T_n$ in $\ell^2(\Sigma_{n+1})$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The inequality: $\lambda_n\rho_n = T_n^{\dagger}\rho_{n+1}T_n$ and the rank of a product is at most the rank of each factor. (Geometric refinement: $V_n$ is injective, so $V_n(\Hh_n)$ is a $\rank\rho_n$-dimensional subspace of $\Hh_{n+1}$.)
+
+(a)$\Leftrightarrow$(b): $V_n(\Hh_n) \subseteq \Hh_{n+1}$ with $\dim V_n(\Hh_n) = \rank\rho_n$; equality of dimensions holds iff the subspace is all of $\Hh_{n+1}$, i.e.\ iff the isometry $V_n$ is onto, i.e.\ unitary $\Hh_n \to \Hh_{n+1}$. (b)$\Leftrightarrow$(c): $V_n(\Hh_n) = \ran(\rho_{n+1}^{1/2}T_n)$ by Theorem~\ref{thm:ns-polar}(i). (c)$\Leftrightarrow$(d): $\rho_{n+1}^{1/2}$ maps $\ell^2(\Sigma_{n+1})$ onto $\Hh_{n+1}$ with kernel $\ker\rho_{n+1}$; for a subspace $M$ ($= \ran T_n$), $\rho_{n+1}^{1/2}(M) = \rho_{n+1}^{1/2}\bigl(\ell^2(\Sigma_{n+1})\bigr)$ iff $M + \ker\rho_{n+1} = \ell^2(\Sigma_{n+1})$: given $x$, there is $m \in M$ with $\rho_{n+1}^{1/2}m = \rho_{n+1}^{1/2}x$ iff $x \in M + \ker\rho_{n+1}$. (d)$\Leftrightarrow$(e): all subspaces are closed (finite dimension), so $\bigl(\ran T_n + \ker\rho_{n+1}\bigr)^{\perp} = (\ran T_n)^{\perp} \cap (\ker\rho_{n+1})^{\perp} = \ker T_n^{\dagger} \cap \Hh_{n+1}$, and a subspace is everything iff its orthocomplement is zero. (f)$\Rightarrow$(d) is immediate. (d)$\Rightarrow$(f): the union of a basis of $\ran T_n$ and a basis of $\ker\rho_{n+1}$ spans $\ell^2(\Sigma_{n+1})$; refine it to a basis extending the chosen basis of $\ran T_n$; the adjoined vectors lie in $\ker\rho_{n+1}$ and span the required complement.
+\end{proof}
+
+\begin{corollary}[No shrinking universes; nontriviality propagates]\label{cor:ns-rank}
+For any coherent family:
+\begin{enumerate}
+\item[\textup{(i)}] $\dim\Hh_0 \le \dim\Hh_1 \le \cdots$: the support space of a consistent growing universe never shrinks. In particular $\rho_0 \ne 0$ already forces $\rho_n \ne 0$ for all $n$, so nontriviality need only be imposed at the seed stage.
+\item[\textup{(ii)}] Rank is constant at step $n$ iff $\ker\rho_{n+1}$ contains a complement of $\ran T_n$ \textup{(criterion (f))}; equivalently, iff no nonzero support direction of $\rho_{n+1}$ is orthogonal to everything the growth reaches \textup{(criterion (e))}. Genuinely new interface directions may carry matched structure without raising the rank, but only in superposition with reached directions; what is forbidden at constant rank is matched structure wholly orthogonal to $\ran T_n$. Caution: the stronger condition ``every direction transverse to $\ran T_n$ is $\rho_{n+1}$-null'', i.e.\ $(\ran T_n)^{\perp} \subseteq \ker\rho_{n+1}$, equivalently $\Hh_{n+1} \subseteq \ran T_n$, is sufficient but \emph{not} necessary: in $\mathbb{C}^2$ with $\ran T_n = \operatorname{span}\{e_1\}$ and $\ker\rho_{n+1} = \operatorname{span}\{e_1 + e_2\}$, criteria (d)--(f) hold, although $e_2$ is transverse to $\ran T_n$ and is not $\rho_{n+1}$-null.
+\item[\textup{(iii)}] If $\rho_{n+1}$ is faithful ($\ker\rho_{n+1} = 0$), rank equality forces $T_n$ surjective; hence if $|\Sigma_{n+1}| > |\Sigma_n|$, any coherent family with faithful $\rho_{n+1}$ has $\rank\rho_{n+1} > \rank\rho_n$. Growing interfaces with faithful kernels force strictly growing support spaces.
+\item[\textup{(iv)}] $\rank\rho_n \le \rank T_n$: the matched structure can never outrank the transfer.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) is Theorem~\ref{thm:ns-rank} plus $\rank\rho_n \ge \rank\rho_0 \ge 1$. (ii) is (e)$\Leftrightarrow$(f) of Theorem~\ref{thm:ns-rank}; for the caution, $(\ran T_n)^{\perp} \subseteq \ker\rho_{n+1} \Leftrightarrow \Hh_{n+1} \subseteq \ran T_n$ by taking orthocomplements, and in the displayed example $\ker T_n^{\dagger} \cap \Hh_{n+1} = \operatorname{span}\{e_2\} \cap \operatorname{span}\{e_1 - e_2\} = \{0\}$ while $e_2 \notin \ker\rho_{n+1}$. (iii): with $\ker\rho_{n+1} = 0$, (d) reads $\ran T_n = \ell^2(\Sigma_{n+1})$, impossible for a tall $T_n$. (iv) is the displayed inequality.
+\end{proof}
+
+\begin{proposition}[Identity kernels: characterization, and a dimensional non-obstruction]\label{prop:ns-identity}
+Fix $\lambda_n > 0$. The constant identity family $\rho_n = \mathbb 1$ on $\ell^2(\Sigma_n)$ satisfies \eqref{eq:ns-flow} if and only if
+\[
+T_n^{\dagger}T_n \;=\; \lambda_n\,\mathbb 1 \qquad \text{for every } n,
+\]
+i.e.\ iff every $\lambda_n^{-1/2}T_n$ is an isometry $\ell^2(\Sigma_n) \to \ell^2(\Sigma_{n+1})$. In that case every $T_n$ is automatically injective (consistent with Proposition~\ref{prop:ns-kernels}(i), since $\ker\rho_n = 0$), and the polar isometry of Theorem~\ref{thm:ns-polar} is $V_n = \lambda_n^{-1/2}T_n$ itself. Such families \emph{exist} with strictly growing interfaces and tall, never-surjective $T_n$: for example $T_n$ the coordinate embedding $\ell^2(\Sigma_n) \hookrightarrow \ell^2(\Sigma_{n+1})$ (block matrix $\begin{psmallmatrix}\mathbb 1\\ 0\end{psmallmatrix}$) with $\lambda_n = 1$. Consistently with Corollary~\ref{cor:ns-rank}(iii), the rank of such a family grows strictly with the interface, $\rank\rho_n = |\Sigma_n|$.
+\end{proposition}
+
+\begin{proof}
+With $\rho_n = \mathbb 1$, $\rho_{n+1} = \mathbb 1$, equation \eqref{eq:ns-flow} reads $T_n^{\dagger}T_n = \lambda_n\mathbb 1$, which by polarization holds iff $\|\lambda_n^{-1/2}T_nx\| = \|x\|$ for all $x$. Injectivity: $T_nx = 0$ forces $\lambda_n\|x\|^2 = \|T_nx\|^2 = 0$. Polar form: $\rho_{n+1}^{1/2}T_n = T_n = \sqrt{\lambda_n}\,\bigl(\lambda_n^{-1/2}T_n\bigr)\,\rho_n^{1/2}$ with $\lambda_n^{-1/2}T_n$ an isometry defined on all of $\Hh_n = \ell^2(\Sigma_n)$; by Theorem~\ref{thm:ns-polar}(i) it is the polar isometry. The embedding example satisfies $T_n^{\dagger}T_n = \mathbb 1$. Rank: $\rank\rho_n = |\Sigma_n| < |\Sigma_{n+1}| = \rank\rho_{n+1}$ whenever the interface strictly grows --- strict growth, exactly as Corollary~\ref{cor:ns-rank}(iii) demands of any coherent family with faithful $\rho_{n+1}$ on a strictly growing interface.
+\end{proof}
+
+\begin{remark}[No dimensional obstruction to record matching]\label{rem:ns-identity}
+Two readings of Proposition~\ref{prop:ns-identity}. (1) In the square invertible case, $T^{\dagger}T = \lambda\mathbb 1$ says $\lambda^{-1/2}T$ is unitary: the proposition reduces to the observation of Section~5 that $\rho = \mathbb 1$ solves \textup{eq:flow} precisely when $T$ is proportional to a unitary. (2) A warning against a tempting fallacy: Theorem~\ref{thm:ns-rank}(d) poses \emph{no} obstruction to identity kernels on strictly growing interfaces, because (d) characterizes rank \emph{equality}, whereas the identity family's rank grows with the interface --- which rank monotonicity fully permits, and which Corollary~\ref{cor:ns-rank}(iii) in fact mandates. An argument that identity matching on a growing interface is ``dimensionally impossible'' is therefore invalid, and the tall-isometry example above refutes it outright. The true content is algebraic: identity kernels cohere iff the transfer operators are scalar multiples of isometries. On the decorated Rideout--Sorkin instance this fails as a property of the operators --- $T_n^{\dagger}T_n \not\propto \mathbb 1$ --- and the observed truncation drift of the naive matching ($49.40 \to 22.17$ across $N = 2,\dots,5$, Section~5) is precisely the numerical witness of that failure: dynamical, not dimensional.
+\end{remark}
+
+\begin{proposition}[One-step solvability: backward determinism, forward branching]\label{prop:ns-steps}
+Fix $T_n$ and $\lambda_n > 0$.
+\begin{enumerate}
+\item[\textup{(i)}] \textup{(Backward.)} For every $\rho_{n+1} \succeq 0$ there is exactly one solution $\rho_n$ of \eqref{eq:ns-flow}, namely $\rho_n = \lambda_n^{-1}T_n^{\dagger}\rho_{n+1}T_n \succeq 0$; it is nonzero iff $\ran T_n \not\subseteq \ker\rho_{n+1}$.
+\item[\textup{(ii)}] \textup{(Forward.)} Given $\rho_n \succeq 0$, a solution $\rho_{n+1} \succeq 0$ of \eqref{eq:ns-flow} exists iff $\ker T_n \subseteq \ker\rho_n$, in which case $\rho_{n+1}^{*} := \lambda_n\,(T_n^{+})^{\dagger}\rho_n\,T_n^{+}$ is one (Moore--Penrose pseudoinverse), and it is never unique when $T_n$ fails to be surjective: $\rho_{n+1}^{*} + \varepsilon\,Q$ is a solution for every $\varepsilon > 0$, $Q$ the projection onto $(\ran T_n)^{\perp}$.
+\end{enumerate}
+Thus in the genuinely growing regime ($T_n$ tall) the recursion is a \emph{backward-deterministic, forward-branching} system: the Gell-Mann--Hartle final condition pulls back uniquely, while pushing forward leaves the matching structure on freshly created, unreachable interface directions completely free. This is the precise sense in which the coherent families of Definition~\ref{def:coherent} are \emph{inverse} limits, and existence over an infinite future is the genuinely open part of Open Problem~\textup{prob:non-stationary} (not addressed here).
+\end{proposition}
+
+\begin{proof}
+(i) Rearrangement; PSD because $T^{\dagger}\rho T = (\rho^{1/2}T)^{\dagger}(\rho^{1/2}T)$; and $T_n^{\dagger}\rho_{n+1}T_n = 0$ iff $\|\rho_{n+1}^{1/2}T_nx\| = 0$ for all $x$ iff $\ran T_n \subseteq \ker\rho_{n+1}$.
+(ii) Necessity is Proposition~\ref{prop:ns-kernels}(i). Sufficiency: $T_n^{+}T_n$ is the orthogonal projection onto $(\ker T_n)^{\perp}$; since $\ker T_n \subseteq \ker\rho_n$ we get $\rho_nP_{\ker T_n} = 0 = P_{\ker T_n}\rho_n$ (adjoint), hence
+\[
+T_n^{\dagger}\rho_{n+1}^{*}T_n = \lambda_n\,(T_n^{+}T_n)^{\dagger}\rho_n(T_n^{+}T_n) = \lambda_n\,(\mathbb 1 - P_{\ker T_n})\rho_n(\mathbb 1 - P_{\ker T_n}) = \lambda_n\rho_n,
+\]
+and $\rho_{n+1}^{*} \succeq 0$; $\rho_{n+1}^{*} \neq 0$ when $\rho_n \neq 0$, else $\rho_n$ would vanish on $(\ker T_n)^{\perp}$ and on $\ker T_n$, i.e.\ vanish. Non-uniqueness: $QT_n = 0$ gives $T_n^{\dagger}QT_n = 0$, and a sum of PSD matrices is PSD. When $|\Sigma_{n+1}| > |\Sigma_n|$, $T_n$ is never surjective, so $Q \neq 0$.
+\end{proof}
+
+\begin{proposition}[Iterated norm identity and the isometry cocycle]\label{prop:ns-iter}
+Let $\{\rho_n,\lambda_n\}$ satisfy \eqref{eq:ns-flow} for $n, n+1, \dots, m-1$, with polar isometries $V_j \colon \Hh_j \to \Hh_{j+1}$ as in Theorem~\ref{thm:ns-polar}. Define
+\[
+V_{m,n} := V_{m-1}V_{m-2}\cdots V_n \colon \Hh_n \to \Hh_m, \qquad V_{n,n} := \mathbb 1_{\Hh_n}.
+\]
+The compositions are well defined because $\ran V_j \subseteq \Hh_{j+1} = \operatorname{dom} V_{j+1}$ (Theorem~\ref{thm:ns-polar}(i)); each $V_{m,n}$ is an isometry, and the family satisfies the cocycle law $V_{m,k}V_{k,n} = V_{m,n}$ for $n \le k \le m$. Then, for all $m \ge n$:
+\begin{enumerate}
+\item[\textup{(i)}] \textup{(Operator form.)} $A_{m,n}^{\dagger}\,\rho_m\,A_{m,n} = \Lambda_{m,n}\,\rho_n$.
+\item[\textup{(ii)}] \textup{(Norm form.)} $\bigl\|\rho_m^{1/2}A_{m,n}x\bigr\| = \Lambda_{m,n}^{1/2}\,\bigl\|\rho_n^{1/2}x\bigr\|$ for all $x \in \ell^2(\Sigma_n)$.
+\item[\textup{(iii)}] \textup{(Composed polar form.)} $\rho_m^{1/2}A_{m,n} = \Lambda_{m,n}^{1/2}\;V_{m,n}\,\rho_n^{1/2}$, and $V_{m,n}$ is the unique-on-$\Hh_n$ isometry with this property, i.e.\ the polar isometry of the composed step $(A_{m,n}, \Lambda_{m,n})$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Telescoping induction on $m-n$: trivial at $m = n$; and
+\[
+A_{m+1,n}^{\dagger}\rho_{m+1}A_{m+1,n} = A_{m,n}^{\dagger}\bigl(T_m^{\dagger}\rho_{m+1}T_m\bigr)A_{m,n} = \lambda_m\,A_{m,n}^{\dagger}\rho_mA_{m,n} = \lambda_m\Lambda_{m,n}\rho_n = \Lambda_{m+1,n}\rho_n .
+\]
+(ii) is (i) evaluated as a quadratic form (or Lemma~\ref{lem:ns-norm} applied to the pair $(A_{m,n}, \Lambda_{m,n})$, which by (i) satisfies the one-step equation). (iii) Induction:
+\[
+\rho_{m+1}^{1/2}A_{m+1,n} = \bigl(\rho_{m+1}^{1/2}T_m\bigr)A_{m,n} = \sqrt{\lambda_m}\,V_m\,\rho_m^{1/2}A_{m,n} = \sqrt{\lambda_m}\Lambda_{m,n}^{1/2}\,V_mV_{m,n}\,\rho_n^{1/2} = \Lambda_{m+1,n}^{1/2}\,V_{m+1,n}\,\rho_n^{1/2},
+\]
+where the substitution of $V_m$ is legitimate because $\rho_m^{1/2}A_{m,n}$ takes values in $\Hh_m$. Uniqueness on $\Hh_n$ as in Theorem~\ref{thm:ns-polar}(i), since (i) says $(A_{m,n},\Lambda_{m,n})$ satisfies the one-step equation for the pair $(\rho_n,\rho_m)$. The cocycle law holds on $\Hh_n$ by associativity of the defining product.
+\end{proof}
+
+\begin{remark}[Effective kernels; truncation families; one-sidedness]\label{rem:ns-oneside}
+Three readings of Proposition~\ref{prop:ns-iter}:
+
+(1) \emph{Effective kernels.} The stage-$n$ kernel effectively seen inside the stage-$N$ theory is $\rho_n^{(N)} := A_{N,n}^{\dagger}\rho_N A_{N,n}$, the non-stationary transcription of \textup{eq:effective} (there $A_{N,n} = T^{N-n}$). Item (i) says: along a coherent family, $\rho_n^{(N)} = \Lambda_{N,n}\rho_n$ --- independent of $N$ up to the scale that the normalization $Z_N$ absorbs (Proposition~\ref{prop:ns-cyl}). Conversely, for \emph{any} PSD $\rho_N \ne 0$ at a final stage $N$, the pullbacks $\{\rho_n^{(N)}\}_{n \le N}$ satisfy the recursion \eqref{eq:ns-flow} with all $\lambda_n = 1$ (Proposition~\ref{prop:ns-steps}(i) iterated); they constitute a finite-horizon coherent family in the sense of Definition~\ref{def:coherent} --- i.e.\ \emph{all} members nonzero --- if and only if $\ran A_{N,0} \not\subseteq \ker\rho_N$, equivalently $\rho_0^{(N)} \ne 0$: since $A_{N,0} = A_{N,n}A_{n,0}$ gives $\ran A_{N,0} \subseteq \ran A_{N,n}$, nonvanishing at the seed stage forces nonvanishing at every stage (each $\rho_n^{(N)} \ne 0$ iff $\ran A_{N,n} \not\subseteq \ker\rho_N$, by Proposition~\ref{prop:ns-steps}(i)). The proviso is automatic for faithful $\rho_N$ with $A_{N,0} \ne 0$, and on the decorated Rideout--Sorkin instance it is secured by the non-null-seed normalization $Z_N > 0$ of Proposition~\ref{prop:ns-cyl}(ii). Modulo this possibly-trivial caveat, finite horizons are trivial; the open content of Open Problem~\textup{prob:non-stationary} is whether the directional limits $\lim_N \rho_n^{(N)}/\|\rho_n^{(N)}\|$ exist and assemble into an infinite coherent family. These pullbacks are exactly the family computed numerically on the decorated Rideout--Sorkin instance.
+
+(2) \emph{Gauge normalization.} Rescaling $\rho_n \mapsto c_n\rho_n$ ($c_n > 0$) maps coherent families to coherent families with $\lambda_n \mapsto \lambda_n c_{n+1}/c_n$; choosing $c_n = \Lambda_{n,0}^{-1}$ one may always normalize $\lambda_n \equiv 1$. The $\lambda_n$ are thus pure normalization data ($\lambda_n = Z_{n+1}/Z_n$, Proposition~\ref{prop:ns-cyl}), and all invariant content lies in the rays of the $\rho_n$ and the isometries $V_{m,n}$, which are rescaling-invariant.
+
+(3) \emph{One-sidedness --- flagged.} The identity iterates \emph{forward only}. The stationary support Lemma~\textup{lem:support} used the two-sided bound $\|(T^{\dagger})^{k}x\| \le C_x\lambda^{k/2}$ for $k \in \mathbb{Z}$, whose backward half required $(T^{\dagger})^{-1}$. In the growing regime no $T_n$ is invertible and no backward iterate exists; only the forward norm identity (ii) survives. Any non-stationary support/peripheral statement must therefore be derived from one-sided data --- this is precisely the structural reason the non-stationary analogue of Lemma~\textup{lem:support} is not an immediate corollary and is treated separately.
+\end{remark}
+
+\begin{theorem}[Inductive-limit histories space]\label{thm:ns-limit}
+Let $\{\rho_n,\lambda_n\}$ be a coherent family. Then $\bigl(\Hh_n, V_{m,n}\bigr)$ is a directed system of finite-dimensional Hilbert spaces over $(\mathbb{N},\le)$, and there exist a Hilbert space $\Hh_\infty$ and isometries $V_{\infty,n}\colon \Hh_n \to \Hh_\infty$ with
+\[
+V_{\infty,m}V_{m,n} = V_{\infty,n} \quad (m \ge n), \qquad \overline{\bigcup_n V_{\infty,n}(\Hh_n)} = \Hh_\infty,
+\]
+unique up to unique unitary equivalence \emph{among minimal systems} (those satisfying the dense-union condition displayed); an arbitrary compatible system receives a canonical isometry instead (see the proof). Writing $K_n := V_{\infty,n}(\Hh_n)$:
+\begin{enumerate}
+\item[\textup{(i)}] $K_0 \subseteq K_1 \subseteq \cdots$ is an increasing filtration with dense union: in $\Hh_\infty$ every stage map $V_n$ becomes an inclusion ($\Hh_\infty$ is the minimal simultaneous dilation of the chain $\{V_n\}$ to inclusions).
+\item[\textup{(ii)}] $\dim\Hh_\infty = \sup_n \rank\rho_n \in \mathbb{N}\cup\{\infty\}$; $\Hh_\infty$ is separable.
+\item[\textup{(iii)}] \textup{(Unitary dichotomy.)} The following are equivalent: \textup{(a)} there is $n_0$ with $V_m$ unitary ($\Hh_m \to \Hh_{m+1}$, onto) for all $m \ge n_0$; \textup{(b)} $\rank\rho_n$ is eventually constant (equivalently: bounded); \textup{(c)} $\dim\Hh_\infty < \infty$; \textup{(d)} $V_{\infty,n}$ is unitary onto $\Hh_\infty$ for all large $n$. In that case $\Hh_\infty = K_{n_0} \cong \Hh_{n_0}$ and from stage $n_0$ on the consistent dynamics is a chain of unitaries between support spaces of one fixed dimension --- stationary-style emergent unitarity. Otherwise $\rank\rho_n \to \infty$, $\Hh_\infty$ is infinite-dimensional, and the chain is a proper isometry chain: infinitely many stages strictly enlarge the support space.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Directedness and the cocycle law are Proposition~\ref{prop:ns-iter}. Construction of $\Hh_\infty$: on the disjoint union $\bigsqcup_n \Hh_n$ declare $x \in \Hh_n \sim y \in \Hh_m$ iff $V_{k,n}x = V_{k,m}y$ for some $k \ge \max(m,n)$ --- equivalently for \emph{every} such $k$: upward, from a witness $k_0$ to any $k \ge k_0$, by applying $V_{k,k_0}$; downward, from a witness $k_0$ to any $\max(m,n) \le k \le k_0$, because $V_{k_0,k}\bigl(V_{k,n}x - V_{k,m}y\bigr) = V_{k_0,n}x - V_{k_0,m}y = 0$ and the isometry $V_{k_0,k}$ is injective. The cocycle law makes $\sim$ an equivalence relation. The quotient $\Hh_\infty^{0}$ is a complex vector space (add representatives at a common stage), and
+\[
+\langle [x],[y]\rangle := \langle V_{k,n}x,\ V_{k,m}y\rangle_{\Hh_k} \quad (k \ge \max(m,n))
+\]
+is well defined --- isometries preserve inner products by polarization, so the value is $k$-independent and representative-independent --- sesquilinear, and positive definite: $\|[x]\| = \|x\|$, and $V_{k,n}$ injective gives $[x] = 0$ iff $x = 0$. Let $\Hh_\infty$ be the completion and $V_{\infty,n}x := [x]$; then $V_{\infty,n}$ is an isometry, $V_{\infty,m}V_{m,n} = V_{\infty,n}$ holds by definition of $\sim$, and $\bigcup K_n = \Hh_\infty^{0}$ is dense. Uniqueness: let $(\mathcal{K}, W_n)$ be any system of isometries $W_n \colon \Hh_n \to \mathcal{K}$ with $W_mV_{m,n} = W_n$. Then $\Phi(V_{\infty,n}x) := W_nx$ is well defined (if $V_{k,n}x = V_{k,m}y$ then $W_nx = W_kV_{k,n}x = W_kV_{k,m}y = W_my$) and isometric on the dense subspace $\bigcup_n K_n$, hence extends by continuity to an isometry $\Phi\colon \Hh_\infty \to \mathcal{K}$ with $\Phi V_{\infty,n} = W_n$; it is the unique bounded operator with this intertwining property, being determined on a dense set. If $(\mathcal{K}, W_n)$ is moreover \emph{minimal} ($\bigcup_n W_n(\Hh_n)$ dense in $\mathcal{K}$), then $\Phi$ has dense range; the range of an isometry between Hilbert spaces is closed; hence $\Phi$ is onto --- the unique unitary equivalence. Without minimality $\Phi$ is in general a proper isometry, and no unitary equivalence need exist.
+
+(i) $K_n = V_{\infty,n+1}(V_n\Hh_n) \subseteq V_{\infty,n+1}\Hh_{n+1} = K_{n+1}$.
+
+(ii) $\dim K_n = \rank\rho_n$ ($V_{\infty,n}$ injective). If $r := \sup_n\rank\rho_n < \infty$, pick $n_1$ with $\rank\rho_{n_1} = r$; then for $n \ge n_1$ the increasing subspaces $K_n \supseteq K_{n_1}$ all have dimension $r$, hence all equal $K_{n_1}$; the union is $K_{n_1}$, which is finite-dimensional hence closed, so $\Hh_\infty = K_{n_1}$ and $\dim\Hh_\infty = r$. If the ranks are unbounded, $\Hh_\infty$ contains subspaces of arbitrarily large dimension. Separability: dense union of countably many finite-dimensional subspaces.
+
+(iii) (a)$\Rightarrow$(b): unitary $V_m$ forces $\dim\Hh_m = \dim\Hh_{m+1}$. (b)$\Rightarrow$(a): rank equality at step $m$ makes $V_m$ onto by Theorem~\ref{thm:ns-rank}. (b)$\Leftrightarrow$(c): a nondecreasing integer sequence is eventually constant iff bounded, and (ii). (b)$\Rightarrow$(d): in the proof of (ii), $K_n = \Hh_\infty$ for $n \ge n_1$. (d)$\Rightarrow$(c): $\Hh_\infty \cong \Hh_n$ finite-dimensional. The final clauses restate (ii) and Theorem~\ref{thm:ns-rank}.
+\end{proof}
+
+\begin{proposition}[Cylinder vectors and the single decoherence functional]\label{prop:ns-cyl}
+Assume, in addition to Definition~\ref{def:coherent}, the growth-decoherence-system kinematics of Sections~2--3 in stage-indexed form: multiplicative \emph{nowhere-zero} weights $W$ (Definition~\textup{def:gds}(i)), Markov-sufficient interface statistic $\sigma$ with values $\sigma(h_n) \in \Sigma_n$ for stage-$n$ histories, stage transfer operators $T_n(\sigma',\sigma) = \sum_{e:\sigma\to\sigma'}w(e)$, so that the interface amplitude of $h_n$ collected at stage $N \ge n$ is $\nu^{(N)}_{h_n} = W(h_n)\,A_{N,n}\,e_{\sigma(h_n)}$ and the Markov sum rule \textup{eq:msr} reads $\sum_e \nu^{(N)}_{h_ne} = \nu^{(N)}_{h_n}$. Define unnormalized stage-$N$ cylinder vectors and normalization
+\[
+\tilde v^{(N)}_{h_n} := \rho_N^{1/2}\,\nu^{(N)}_{h_n} \in \Hh_N, \qquad Z_N := \bigl\|\tilde v^{(N)}_{\Omega_N}\bigr\|^2, \qquad v^{(N)}_{h_n} := Z_N^{-1/2}\,\tilde v^{(N)}_{h_n},
+\]
+extended biadditively to stage-$n$ events, so that $D_N(\alpha,\beta) = \bigl\langle v^{(N)}_{\alpha}, v^{(N)}_{\beta}\bigr\rangle$ is \textup{eq:D} with kernel $\rho_N$. Call the stage ratios \emph{nondegenerate} if $Z_N > 0$ for every $N$, and say the kinematics are \emph{fully reachable} if
+\begin{itemize}
+\item[\textup{(R)}] for every $n$, every $\sigma \in \Sigma_n$ is attained: $\sigma = \sigma(h_n)$ for some stage-$n$ history $h_n$.
+\end{itemize}
+Then, for every coherent family:
+\begin{enumerate}
+\item[\textup{(i)}] $\tilde v^{(N+1)}_{h_n} = \sqrt{\lambda_N}\;V_N\,\tilde v^{(N)}_{h_n}$ for all $N \ge n$: the stage maps of the polar form are exactly the truncation maps of the cylinder vectors. This is the non-stationary form of the propagation relation stated after Lemma~\textup{lem:polar}, in its unnormalized-vector reading (cf.\ Theorem~\ref{thm:ns-reduction}(vi)).
+\item[\textup{(ii)}] $Z_N = \Lambda_{N,0}\,\bigl\|\rho_0^{1/2}e_{\sigma_0}\bigr\|^2$, so $Z_{N+1}/Z_N = \lambda_N$ (the stationary identification $\lambda = Z_{N+1}/Z_N$ of Section~5, stage by stage), and the stage ratios are nondegenerate iff the seed sector is not $\rho_0$-null: $e_{\sigma_0} \notin \ker\rho_0$. Normalizability at all stages is a stage-$0$ condition. Assume it henceforth.
+\item[\textup{(iii)}] Normalized cylinder vectors propagate isometrically, $v^{(N+1)}_{\alpha} = V_N\,v^{(N)}_{\alpha}$; hence for stage-$n$ events $\alpha,\beta$ and every $N \ge n$, $D_N(\alpha,\beta)$ is independent of $N$: the truncated functionals of a coherent family are exactly consistent. \emph{Converse, under (R):} let $\{\rho_N \succeq 0\}$ be any stage-indexed family of kernels whose normalized truncations are stagewise consistent ($D_N(\alpha,\beta)$ independent of $N \ge n$ for all stage-$n$ events $\alpha,\beta$ and every $n$) with nondegenerate stage ratios. If (R) holds, then $\{\rho_n,\ \lambda_n := Z_{n+1}/Z_n\}$ is a coherent family. Under (R), therefore, coherence $=$ existence of a single decoherence functional, as demanded in Section~5. \emph{Without (R)} the same argument determines only the reachable compressions,
+\[
+P^{r}_{n}\,\bigl(T_n^{\dagger}\rho_{n+1}T_n - \lambda_n\rho_n\bigr)\,P^{r}_{n} \;=\; 0, \qquad P^{r}_{n} := \text{orthogonal projection onto } \operatorname{span}\{e_{\sigma(h_n)} : h_n \text{ a stage-$n$ history}\},
+\]
+and the uncompressed equation \eqref{eq:ns-flow} can genuinely fail (Remark~\ref{rem:ns-reach}).
+\item[\textup{(iv)}] The limit vectors $\hat v_{\alpha} := V_{\infty,N}\,v^{(N)}_{\alpha} \in \Hh_\infty$ are independent of the choice of $N$ ($\ge$ stage of $\alpha$), and $D(\alpha,\beta) := \langle \hat v_\alpha, \hat v_\beta\rangle$ defines a Hermitian, biadditive, strongly positive, normalized functional on the full event algebra $\bigcup_N\mathfrak{A}_N$ restricting to every $D_N$. Its GNS space is $\Hh_{\mathrm{GNS}} = \overline{\operatorname{span}}\{\hat v_{h}\} \subseteq \Hh_\infty$, with equality iff reachable directions exhaust the supports asymptotically.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) $\nu^{(N+1)}_{h_n} = W(h_n)A_{N+1,n}e_{\sigma(h_n)} = T_N\,\nu^{(N)}_{h_n}$, so $\tilde v^{(N+1)}_{h_n} = \rho_{N+1}^{1/2}T_N\nu^{(N)}_{h_n} = \sqrt{\lambda_N}V_N\rho_N^{1/2}\nu^{(N)}_{h_n}$ by \eqref{eq:ns-polar}. (ii) By the iterated Markov sum rule, $\sum_{h_N \in \Omega_N}\nu^{(N)}_{h_N} = A_{N,0}e_{\sigma_0}$, so $Z_N = \|\rho_N^{1/2}A_{N,0}e_{\sigma_0}\|^2 = \Lambda_{N,0}\|\rho_0^{1/2}e_{\sigma_0}\|^2$ by Proposition~\ref{prop:ns-iter}(ii); positivity of every $\Lambda$ gives the equivalence. (iii) Forward: $v^{(N+1)} = Z_{N+1}^{-1/2}\sqrt{\lambda_N}V_N\tilde v^{(N)} = Z_N^{-1/2}V_N\tilde v^{(N)} = V_Nv^{(N)}$ by (ii); $V_N$ preserves inner products, so all Gram matrices of stage-$n$ cylinder vectors are $N$-independent. Converse: single histories are events, so for stage-$n$ histories $h, h'$ and every $N \ge n$, \textup{eq:D} gives
+\[
+D_N\bigl(\cyl(h),\cyl(h')\bigr) \;=\; Z_N^{-1}\,\overline{W(h)}\,W(h')\,\bigl(A_{N,n}^{\dagger}\rho_N A_{N,n}\bigr)\bigl(\sigma(h),\sigma(h')\bigr).
+\]
+$N$-independence against the value at $N = n$ (where $A_{n,n} = \mathbb 1$), together with division by $\overline{W(h)}\,W(h') \ne 0$ (weights are nowhere zero by Definition~\textup{def:gds}(i)), gives
+\[
+Z_N^{-1}\bigl(A_{N,n}^{\dagger}\rho_N A_{N,n}\bigr)(\sigma,\sigma') \;=\; Z_n^{-1}\rho_n(\sigma,\sigma')
+\]
+for every \emph{attained} pair $(\sigma,\sigma')$ and all $N \ge n$; this is exactly the displayed compressed statement (take $N = n+1$). Under (R) every pair in $\Sigma_n\times\Sigma_n$ is attained, so the two Hermitian matrices agree entrywise: $A_{N,n}^{\dagger}\rho_N A_{N,n} = (Z_N/Z_n)\,\rho_n$ on all of $\ell^2(\Sigma_n)$. The case $N = n+1$ is \eqref{eq:ns-flow} with $\lambda_n = Z_{n+1}/Z_n > 0$; and $\rho_n \neq 0$ because $Z_n > 0$. This step --- full matrix equality from entrywise equality on attained pairs --- is precisely where (R) is used, and Remark~\ref{rem:ns-reach} shows it is not removable. (iv) $V_{\infty,N+1}v^{(N+1)}_\alpha = V_{\infty,N+1}V_Nv^{(N)}_\alpha = V_{\infty,N}v^{(N)}_\alpha$; the functional is a Gram form, hence strongly positive; normalization is $\|\hat v_{\Omega}\| = \|v^{(N)}_{\Omega_N}\| = 1$; the restriction property is (iii). The final clause is the definition of the GNS space of a Gram form.
+\end{proof}
+
+\begin{remark}[Reachability is necessary for the converse]\label{rem:ns-reach}
+Hypothesis (R) cannot be dropped from the converse of Proposition~\ref{prop:ns-cyl}(iii); this is the same reachable-sector slack the stationary theory already carries (\textup{eq:dim}, ``restricted to reachable sectors''; ``$T$ invertible on the reachable sectors''). Counterexample: $\Sigma_n = \{1,2\}$ for all $n$, seed $\sigma_0 = 1$, one unit-weight event $1 \to 1$ per stage and one weight-$2$ event $2 \to 2$, so $T_n = T = \operatorname{diag}(1,2)$ and sector $2$ is never attained; take $\rho_N := \operatorname{diag}\bigl(1,\ 2 + (-1)^N\bigr) \succ 0$. Every stage-$n$ amplitude is a multiple of $e_1$, $A_{N,n}e_1 = e_1$, and $\bigl(A_{N,n}^{\dagger}\rho_NA_{N,n}\bigr)(1,1) = 1$, $Z_N = 1$: every truncated Gram entry is the same $N$-independent number and $Z_{N+1}/Z_N = 1 > 0$ --- all truncations exactly consistent with nondegenerate stage ratios. Yet $T^{\dagger}\rho_{N+1}T = \operatorname{diag}\bigl(1,\ 4(2 - (-1)^{N})\bigr)$ is proportional to $\rho_N = \operatorname{diag}\bigl(1,\ 2+(-1)^N\bigr)$ for \emph{no} $\lambda$: the $(1,1)$ entry forces $\lambda = 1$, and then $4\bigl(2-(-1)^N\bigr) \ne 2+(-1)^N$ ($4 \ne 3$ at even $N$, $12 \ne 1$ at odd $N$). The reachable compression does hold, $P^{r}\bigl(T^{\dagger}\rho_{N+1}T - \rho_N\bigr)P^{r} = 0$ with $P^{r} = e_1e_1^{\dagger}$ --- exactly the corrected conclusion. Note that $T$ here is square and invertible: the failure is about reachability, not tallness. On instances where $\Sigma_n$ is by construction the set of sectors realized by the growth --- as in the decorated Rideout--Sorkin dynamic programming, which enumerates the attained $(\text{causet},\text{charges})$ sectors --- (R) holds automatically and the converse applies verbatim.
+\end{remark}
+
+\begin{remark}[What the limit space does and does not trivialize]\label{rem:ns-dynamics}
+Relative to the identifications $V_{\infty,n}$, the stage maps become inclusions $K_n \subseteq K_{n+1}$ (Theorem~\ref{thm:ns-limit}(i)) and each event owns a single stage-independent vector $\hat v_\alpha$ --- that is what consistency \emph{means}. The physical evolution is not thereby emptied: it lives in (1) the refinement structure $\hat v_{\alpha} = \sum_{e}\hat v_{\alpha e}$ of cylinder vectors inside $\Hh_\infty$ (the Markov sum rule in the limit space), and (2) the stage maps $V_n$ themselves when read relative to the physical stage bases of $\ell^2(\Sigma_n)$. This sharpens Remark~\textup{rem:dynamics}: the stationary Proposition~\textup{prop:frozen} froze the dynamics because $\ran\rho$ lies on the geometric eigenvectors of $T^{\dagger}$ (Theorem~\textup{thm:class}), which forces the square unitary $U$ to act on the image of each $\rho_\mu^{1/2}$ as the scalar $\mu/\sqrt{\lambda}$ --- a direct sum of scalars across the superselected blocks. A rectangular isometry $V_n \colon \Hh_n \to \Hh_{n+1}$ between \emph{different} spaces satisfies no eigenvalue equation at all (it has no spectrum), and no non-stationary analogue of the peripheral-support theorem is currently available to scalarize it (Remark~\ref{rem:ns-oneside}(3)) --- the non-stationary regime is exactly where non-frozen consistent dynamics can reside, as that remark anticipated.
+\end{remark}
+
+\begin{theorem}[Stationary reduction]\label{thm:ns-reduction}
+Let $\Sigma_n = \Sigma$, $T_n = T$ invertible on $\ell^2(\Sigma)$, and consider the stationary family $\rho_n = \rho \ne 0$, $\lambda_n = \lambda$. Then:
+\begin{enumerate}
+\item[\textup{(i)}] Equation \eqref{eq:ns-flow} is \textup{eq:flow}, and Theorem~\ref{thm:ns-polar} produces an isometry $V \colon \ran\rho \to \ran\rho$ of a finite-dimensional space into itself, which is therefore unitary: \eqref{eq:ns-polar} becomes \textup{eq:polar} with $U = V$, recovering Lemma~\textup{lem:polar}. Items (i)--(iii) of Theorem~\ref{thm:ns-polar} additionally supply the uniqueness of $U$ on $\ran\rho$, the canonical partial-isometry extension, and the polar-decomposition identification --- statements \emph{not} made in Lemma~\textup{lem:polar} as printed; the non-stationary theorem strictly strengthens the stationary lemma even in the square case.
+\item[\textup{(ii)}] Theorem~\ref{thm:ns-rank}: ranks are trivially constant; criteria (d)--(f) hold because $\ran T = \ell^2(\Sigma)$ (so (f) takes the zero complement and (e) reads $\ker T^{\dagger} = 0$); the equality characterization degenerates to the statement that $U$ is onto --- consistent.
+\item[\textup{(iii)}] Proposition~\ref{prop:ns-kernels}: $\ker T = 0 \subseteq \ker\rho$ is vacuous; null propagation gives $T(\ker\rho) \subseteq \ker\rho$, hence by invertibility and dimension count $T(\ker\rho) = \ker\rho$: the kernel is an invariant subspace, as the peripheral-support picture of Theorem~\textup{thm:class} requires.
+\item[\textup{(iv)}] Proposition~\ref{prop:ns-iter} reduces to $(T^{k})^{\dagger}\rho\,T^{k} = \lambda^{k}\rho$ and $V_{m,n} = U^{\,m-n}$ --- the \emph{forward} half of the two-sided iteration in the proof of Lemma~\textup{lem:support}; the backward half, $(T^{\dagger})^{-1}\rho^{1/2} = \lambda^{-1/2}\rho^{1/2}U$, is the one step with no non-stationary analogue (Remark~\ref{rem:ns-oneside}(3)).
+\item[\textup{(v)}] Theorem~\ref{thm:ns-limit}: ranks constant, so the dichotomy lands in the unitary branch with $n_0 = 0$, $\Hh_\infty \cong \Hh = \ran\rho$, and the chain is the constant unitary $U$ (the canonical maps $V_{\infty,n}$ unwind it: $V_{\infty,n} = V_{\infty,n+1}U$).
+\item[\textup{(vi)}] Proposition~\ref{prop:ns-cyl}(i) reduces to $\tilde v^{(N+1)}_h = \sqrt{\lambda}\,U\tilde v^{(N)}_h$ for the \emph{unnormalized} cylinder vectors, and Proposition~\ref{prop:ns-cyl}(iii) to $v^{(N+1)}_h = U\,v^{(N)}_h$ for the normalized ones; (ii) reduces to $\lambda = Z_{N+1}/Z_N$ as in Section~5; and the effective kernel of Remark~\ref{rem:ns-oneside}(1) reduces to \textup{eq:effective}, $\rho_n^{(N)} = (T^{N-n})^{\dagger}\rho\,T^{N-n} = \lambda^{N-n}\rho$. \emph{Erratum for the stationary text:} the display after Lemma~\textup{lem:polar} asserts $v^{(N+1)}_{h} = \sqrt{\lambda}\,U\,v^{(N)}_{h}$, but the only vectors $v$ defined there (\textup{eq:D} and the paragraph following it) carry the normalization $Z_N^{-1/2}$; with that convention the $\sqrt{\lambda}$ is spurious, and the display is correct as written only for the unnormalized vectors $\tilde v$. The stationary display should be emended to $\tilde v$ (or the $\sqrt\lambda$ deleted); the surrounding argument of Section~5 is unaffected, since either form yields $N$-independence of the normalized Gram matrices.
+\item[\textup{(vii)}] Proposition~\ref{prop:ns-identity} reduces to: $\rho = \mathbb 1$ solves \textup{eq:flow} iff $T^{\dagger}T = \lambda\mathbb 1$, i.e.\ iff $T$ is proportional to a unitary --- the observation of Section~5 following \textup{eq:flow}. And hypothesis (R) of Proposition~\ref{prop:ns-cyl} is the non-stationary form of the stationary theory's standing reachability caveats (\textup{eq:dim}, ``restricted to reachable sectors''; ``$T$ invertible on the reachable sectors'').
+\end{enumerate}
+Conversely, note that stationarity of the operators does not force stationarity of the family: over a fixed invertible $T$ the recursion propagates forward deterministically, $\rho_{n+1} = \lambda_n(T^{\dagger})^{-1}\rho_nT^{-1}$ (the unique solution, by invertibility --- Proposition~\ref{prop:ns-steps}(ii) with the branching freedom collapsed), and the stationary solutions are precisely its fixed rays.
+\end{theorem}
+
+\begin{proof}
+All items are specializations already argued inline; (iii) uses that an injective endomorphism of a finite-dimensional subspace into itself is onto it; (v) uses Theorem~\ref{thm:ns-limit}(iii) with constant ranks; (vi) is Proposition~\ref{prop:ns-cyl}(i) and (iii) with $V_N = U$, $\lambda_N = \lambda$, and the erratum is a direct comparison of conventions; (vii) is Proposition~\ref{prop:ns-identity} with $T$ square (an isometry of a finite-dimensional space into itself of equal dimension is unitary); the converse clause is Proposition~\ref{prop:ns-steps} with $T$ invertible ($Q = 0$, $T^{+} = T^{-1}$).
+\end{proof}
+
+\begin{remark}[Physical reading, and the decorated Rideout--Sorkin evidence]\label{rem:ns-physics}
+A coherent family is a Gell-Mann--Hartle final boundary condition that a growing universe can carry at every stage of its growth. The structure theorem says such a condition is the same thing as a chain of isometries between the kernel-support spaces (under (R), the GNS histories spaces): (a) the matched space never shrinks (Corollary~\ref{cor:ns-rank}) --- a consistent growing universe cannot lose quantum dimensions, and with faithful kernels on strictly growing interfaces it must gain them; (b) decoherence is permanent (Remark~\ref{rem:ns-permanent}); (c) the failure of the naive record-matching family $\rho_n = \mathbb 1$ (the truncation drift of Section~5) is now \emph{characterized}: by Proposition~\ref{prop:ns-identity}, identity kernels cohere iff every $\lambda_n^{-1/2}T_n$ is an isometry, $T_n^{\dagger}T_n = \lambda_n\mathbb 1$. Interface growth by itself poses no obstruction --- tall isometries exist at every dimension pair (Remark~\ref{rem:ns-identity}) --- so the Rideout--Sorkin failure is \emph{dynamical}, not dimensional: the decorated transfer operators are not proportional to isometries, and the drift $49.40 \to 22.17$ is the numerical witness of $T_n^{\dagger}T_n \not\propto \mathbb 1$. The numerical signature on the decorated Rideout--Sorkin instance --- normalized pullbacks $\rho_n^{(N)}$ (exact finite-horizon coherent families, Remark~\ref{rem:ns-oneside}(1), with the non-null-seed proviso satisfied) converging in direction with a dominant two-dimensional $J$-paired block of growing mass ($0.556 \to 0.907$ over $N = 3,\dots,7$), decaying third eigenvalue, and boundedly oscillating within-block ratio --- is, in the present language, the signature \textbf{(conjecturally)} of an infinite coherent family in the rank-stabilized branch of Theorem~\ref{thm:ns-limit}(iii) with $\sup_n\rank\rho_n = 2$, whose stage isometries $V_n$ carry an internal rotation: the non-stationary clock. Whether that limit family exists is Open Problem~\textup{prob:non-stationary}, not settled here.
+\end{remark}

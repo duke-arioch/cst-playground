@@ -1,0 +1,290 @@
+% ================================================================
+% THE NON-STATIONARY PERIPHERAL SUPPORT LEMMA  (revised per referee)
+% Component deliverable; notation as in qsg_consistency.tex.
+% A_{m,n} := T_{m-1}\cdots T_n,\ A_{n,n} := \mathbb{1};\quad
+% \Lambda_{m,n} := \prod_{j=n}^{m-1}\lambda_j,\ \Lambda_{n,n} := 1.
+% Grade convention: 0-based throughout; see footnote at first use.
+% ================================================================
+
+\begin{definition}[Coherent family; normalization]\label{def:ns-family}
+Let $\Sigma_n$ be finite sets and $T_n \colon \ell^2(\Sigma_n)\to\ell^2(\Sigma_{n+1})$ linear. A \emph{coherent family} is a sequence $\{\rho_n \succeq 0,\ \rho_n \neq 0,\ \lambda_n > 0\}$ with
+\begin{equation}\label{eq:ns-rec}
+T_n^{\dagger}\,\rho_{n+1}\,T_n \;=\; \lambda_n\,\rho_n \qquad (n \ge 0).
+\end{equation}
+It is \emph{normalized} if $\operatorname{tr}\rho_n = 1$ for all $n$. Every coherent family has a unique normalization: $\hat\rho_n := \rho_n/\operatorname{tr}\rho_n$ satisfies \eqref{eq:ns-rec} with $\hat\lambda_n = \lambda_n \operatorname{tr}\rho_n/\operatorname{tr}\rho_{n+1}$, and this is the only rescaling $\rho_n \mapsto c_n\rho_n$ ($c_n>0$, $\lambda_n \mapsto \lambda_n c_{n+1}/c_n$) with unit traces.
+\end{definition}
+
+\begin{remark}[Why the trace gauge is the physical normalization]\label{rem:ns-gauge}
+The rescaling $\rho_n \mapsto c_n \rho_n$ is a gauge freedom: the normalized functionals $D_N$ of \eqref{eq:D}, which divide by $Z_N$, are unchanged, so all physical measure ratios are gauge-invariant, and so is the \emph{relative rate} $\Lambda_{m,n}\operatorname{tr}\rho_n/\operatorname{tr}\rho_m$. The trace gauge is the canonical section: it presents each $\rho_n$ as a Gell-Mann--Hartle final boundary condition (a final density matrix on the interface, unit trace), makes kernels at different stages comparable, and supplies the one-line analytic input $\|\rho_k\| \le \operatorname{tr}\rho_k = 1$: no interface direction is matched with more than unit weight. (Bookkeeping of its uses: the forward-exclusion theorem, Theorem~\ref{thm:ns-forward}(ii), uses it exactly once, at the later stage $m$; Lemma~\ref{lem:ns-norm}(iii) uses the same line at the earlier stage $n$; Theorem~\ref{thm:ns-rate}(iii) and the normalization step of Corollary~\ref{cor:ns-statfull} use the exact traces themselves. Everything else --- Lemma~\ref{lem:ns-norm}(i)--(ii), Proposition~\ref{prop:ns-evan}(i) --- is gauge-free.) In this gauge $\lambda_n$ plays the role that $Z_{N+1}/Z_N$ plays in the stationary regime (Section~\ref{sec:flow}), and $\Lambda_{m,n}$ is the growth analogue of $Z_m/Z_n$. All statements below are in the trace gauge; item (i) of Theorem~\ref{thm:ns-forward} records the gauge-invariant form.
+\end{remark}
+
+\begin{lemma}[Iterated norm identity; support transport]\label{lem:ns-norm}
+For any coherent family and all $m > n$:
+\begin{enumerate}
+\item[\textup{(i)}] $A_{m,n}^{\dagger}\,\rho_m\,A_{m,n} = \Lambda_{m,n}\,\rho_n$; equivalently
+$\bigl\|\rho_m^{1/2}A_{m,n}x\bigr\| = \Lambda_{m,n}^{1/2}\,\bigl\|\rho_n^{1/2}x\bigr\|$ for all $x \in \ell^2(\Sigma_n)$.
+\item[\textup{(ii)}] $\supp\rho_n = A_{m,n}^{\dagger}\bigl[\supp\rho_m\bigr]$ and $\ker\rho_n = A_{m,n}^{-1}\bigl[\ker\rho_m\bigr]$ (preimage). In particular $\rank\rho_n \le \rank\rho_m$: ranks are non-decreasing along the growth.
+\item[\textup{(iii)}] (Adjoint compression) If the family is normalized, $\bigl\|A_{m,n}^{\dagger}\rho_m^{1/2}\bigr\| = \Lambda_{m,n}^{1/2}\|\rho_n\|^{1/2} \le \Lambda_{m,n}^{1/2}$: the adjoint cocycle compresses later supports at the $\Lambda$-rate.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Induct on $m$: the case $m=n+1$ is \eqref{eq:ns-rec}, and $A_{m+1,n}^{\dagger}\rho_{m+1}A_{m+1,n} = A_{m,n}^{\dagger}\bigl(T_m^{\dagger}\rho_{m+1}T_m\bigr)A_{m,n} = \lambda_m A_{m,n}^{\dagger}\rho_m A_{m,n}$. Taking $\langle x,\cdot\,x\rangle$ gives the norm form. (This identity is shared with the structure component; the derivation is the displayed line.)
+(ii) Write (i) as $\rho_n = \Lambda_{m,n}^{-1}X^{\dagger}X$ with $X = \rho_m^{1/2}A_{m,n}$. Then $\ker\rho_n = \ker X = \{x : A_{m,n}x \in \ker\rho_m\}$, and $\ran\rho_n = \ran X^{\dagger} = A_{m,n}^{\dagger}\bigl[\ran\rho_m^{1/2}\bigr] = A_{m,n}^{\dagger}[\supp\rho_m]$; the rank bound is the dimension of an image.
+(iii) $\|A_{m,n}^{\dagger}\rho_m^{1/2}\|^2 = \|X^{\dagger}\|^2 = \|X^{\dagger}X\| = \Lambda_{m,n}\|\rho_n\|$, and $\|\rho_n\| \le \operatorname{tr}\rho_n = 1$.
+\end{proof}
+
+% ----------------------------------------------------------------
+% (1) FORWARD-DECAY EXCLUSION
+% ----------------------------------------------------------------
+\begin{definition}[Slow sets]\label{def:ns-slow}
+For a coherent family and $n \ge 0$ put, for $x \in \ell^2(\Sigma_n)$,
+\[
+r_m(x) := \Lambda_{m,n}^{-1/2}\,\|A_{m,n}x\| \qquad (m > n),
+\]
+and define the \emph{slow set}, the \emph{uniformly slow set}, and, for each infinite $M \subseteq \{m > n\}$, the \emph{$M$-slow set}:
+\[
+S_n := \bigl\{x : \liminf_{m\to\infty} r_m(x) = 0\bigr\},\qquad
+S'_n := \bigl\{x : \limsup_{m\to\infty} r_m(x) = 0\bigr\},\qquad
+S^{M}_n := \bigl\{x : \lim_{m\in M} r_m(x) = 0\bigr\}.
+\]
+Finally set $F_n := (\operatorname{span} S_n)^{\perp}$, the \emph{$\lambda$-regular subspace}.
+\end{definition}
+
+\begin{theorem}[Forward-decay exclusion]\label{thm:ns-forward}
+Let $\{\rho_n,\lambda_n\}$ be a coherent family.
+\begin{enumerate}
+\item[\textup{(i)}] \textup{(Master inequality, gauge-invariant)} For all $m>n$ and all $x$,
+\[
+\bigl\|\rho_n^{1/2}x\bigr\|^2 \;\le\; \frac{\operatorname{tr}\rho_m}{\Lambda_{m,n}}\;\|A_{m,n}x\|^2 .
+\]
+\item[\textup{(ii)}] If the family is normalized, then $\displaystyle \bigl\|\rho_n^{1/2}x\bigr\| \;\le\; \inf_{m>n}\, r_m(x)$ for every $x$.
+\item[\textup{(iii)}] Hence, normalized: $S_n \subseteq \ker\rho_n$; since $\ker\rho_n$ is a subspace, $\operatorname{span}S_n \subseteq \ker\rho_n$, equivalently
+\[
+\supp\rho_n \;\subseteq\; F_n = (\operatorname{span}S_n)^{\perp}.
+\]
+Every direction whose cocycle growth falls below the $\Lambda$-rate by a factor tending to zero along some subsequence is annihilated by $\rho_n$. (A direction growing slower by a merely \emph{bounded} factor need not be annihilated: Proposition~\ref{prop:ns-evan}(ii) realizes weight $0.24$ on a direction with constant profile $r_m \equiv \tfrac12$.)
+\item[\textup{(iv)}] \textup{(Structure of the slow sets)} $S'_n$ and each $S^{M}_n$ are linear subspaces; $S'_n \subseteq S^{M}_n \subseteq S_n$ and $S_n = \bigcup_{M} S^{M}_n$ (union over infinite $M$). $S_n$ is closed under scaling but is \emph{not} a subspace in general (Proposition~\ref{prop:ns-notsub}); it is one whenever the liminf in its definition can be realized along a common subsequence for all its elements, and in particular whenever $S_n = S'_n$ (which holds in the stationary case, Proposition~\ref{prop:ns-statslow}).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) By Lemma~\ref{lem:ns-norm}(i) and $\rho_m \preceq \|\rho_m\|\,\mathbb{1} \preceq (\operatorname{tr}\rho_m)\,\mathbb{1}$,
+\[
+\Lambda_{m,n}\bigl\|\rho_n^{1/2}x\bigr\|^2 = \bigl\|\rho_m^{1/2}A_{m,n}x\bigr\|^2 = \langle A_{m,n}x,\ \rho_m\,A_{m,n}x\rangle \le (\operatorname{tr}\rho_m)\,\|A_{m,n}x\|^2 .
+\]
+(ii) Set $\operatorname{tr}\rho_m = 1$ and take the infimum over $m$. (iii) If $x \in S_n$ then $\inf_m r_m(x) = 0$, so $\rho_n^{1/2}x = 0$, i.e.\ $x \in \ker\rho_n^{1/2} = \ker\rho_n$; the span and orthocomplement statements are immediate because $\ker\rho_n$ is a subspace. (iv) Scaling is clear. For $x,y \in S'_n$ (resp.\ $S^M_n$): $r_m(x+y) \le r_m(x) + r_m(y)$ pointwise in $m$, and $\limsup$ (resp.\ $\lim$ along $M$) is subadditive, so the sum is again in the set: both are subspaces. $x \in S_n$ iff $r_m(x)\to0$ along some subsequence $M$, giving the union. The final claims are Propositions~\ref{prop:ns-notsub} and~\ref{prop:ns-statslow}.
+\end{proof}
+
+\begin{remark}[The fast set is never the right object]\label{rem:ns-fast}
+The set $\{x : \liminf_m r_m(x) > 0\}$ of the naive formulation omits $0$ (since $r_m(0) \equiv 0$), so it is never a linear subspace; the honest questions are whether it is closed under addition and whether its complement $S_n$ is a subspace, and both fail in general. There is a clean dichotomy. Suppose $x$ is fast and $s \neq 0$ is slow, and put $y := s - x$. Either $y$ is fast --- and then $x + y = s$ displays two \emph{fast} vectors summing to a slow one (cancellation) --- or $y$ is slow --- and then $s + (-y) = x$ displays two \emph{slow} vectors summing to a fast one (disjoint decay subsequences). Both horns occur inside the family of Proposition~\ref{prop:ns-notsub}: for the first, $x = e_1 + e_2$ and $y = -e_1$ are fast ($r_m(x)^2 = 1 + \beta_m^2 \ge 1$ and $r_m(y) \equiv 1$) while $x + y = e_2$ is slow; for the second, $s = e_2$ (slow) and $x = e_2 + e_3$ (fast, $r_m(x)^2 = \beta_m^2 + \gamma_m^2 \ge 1$) give $y = s - x = -e_3$, slow, realized by the slow pair $e_2, e_3$ summing to the fast $e_2 + e_3$. A stationary shadow of the cancellation mode: $T = \operatorname{diag}(2,\tfrac12)$, $\lambda = 1$ --- $x = e_1$ and $y = e_2 - e_1$ are both fast, $x + y = e_2$ is slow. The correct objects are therefore the kernel containment $\operatorname{span}S_n \subseteq \ker\rho_n$ and the subspace $F_n = (\operatorname{span}S_n)^{\perp} \supseteq \supp\rho_n$.
+\end{remark}
+
+\begin{proposition}[The slow set need not be a subspace; forward decay is sufficient, not necessary]\label{prop:ns-notsub}
+There is a normalized coherent family with $\Sigma_n$ of constant size $3$ and every $T_n$ diagonal and invertible, such that at stage $n=0$: $e_2, e_3 \in S_0$ but $e_2 + e_3 \notin S_0$; thus $S_0$ is not a subspace ($S_0 = \mathbb{C}e_2 \cup \mathbb{C}e_3$, $\operatorname{span}S_0 = \ker\rho_0$). Moreover trivial variants give $\operatorname{span}S_n \subsetneq \ker\rho_n$: membership of $x$ in $\ker\rho_n$ does not require forward decay of $x$.
+\end{proposition}
+
+\begin{proof}
+Fix $\rho_n := e_1e_1^{\dagger}$ (trace $1$) for all $n$, $\lambda_n := 1$, and $T_n := \operatorname{diag}(1,\,b_n,\,c_n)$ with $b_n, c_n > 0$ chosen as follows. Since the first diagonal entry is $1$, $T_n^{\dagger}\rho_{n+1}T_n = e_1e_1^{\dagger} = \rho_n$: a normalized coherent family, $\Lambda_{m,0} = 1$. Prescribe the partial products $\beta_m := \prod_{j=0}^{m-1}b_j$ and $\gamma_m := \prod_{j=0}^{m-1}c_j$ (any positive sequences with $\beta_0=\gamma_0=1$ are realizable by $b_m = \beta_{m+1}/\beta_m$, $c_m = \gamma_{m+1}/\gamma_m$):
+\[
+\beta_m = \begin{cases}2^{-m}, & m \text{ odd},\\ 1, & m \text{ even},\end{cases}
+\qquad
+\gamma_m = \begin{cases}1, & m \text{ odd},\\ 2^{-m}, & m \text{ even } (m\ge2).\end{cases}
+\]
+Then $A_{m,0} = \operatorname{diag}(1,\beta_m,\gamma_m)$, so $r_m(e_2) = \beta_m \to 0$ along odd $m$ and $r_m(e_3) = \gamma_m \to 0$ along even $m$: $e_2, e_3 \in S_0$; but $r_m(e_2+e_3)^2 = \beta_m^2 + \gamma_m^2 \ge 1$ for every $m$, so $e_2+e_3 \notin S_0$. The case analysis is exhaustive: since the first diagonal entry of every $T_n$ is $1$, $r_m(x) \ge |x_1|$ for every $x = (x_1,x_2,x_3)$ and every $m$, so no $x$ with $x_1 \neq 0$ is slow; and for $x = \alpha e_2 + \delta e_3$ with $\alpha\delta \neq 0$, since for each $m \ge 1$ either $\beta_m = 1$ ($m$ even) or $\gamma_m = 1$ ($m$ odd), $r_m(x)^2 = \beta_m^2|\alpha|^2 + \gamma_m^2|\delta|^2 \ge \min(|\alpha|^2,|\delta|^2)$. Whence $S_0 = \mathbb{C}e_2 \cup \mathbb{C}e_3$ exactly. For the last claim take instead $b_n = c_n = 2$: then $S_0 = \{0\}$ while $\ker\rho_0 = \operatorname{span}\{e_2,e_3\}$. All steps here are square and invertible: the pathology is non-stationarity itself, not tallness. (Verified numerically to machine precision.)
+\end{proof}
+
+% ----------------------------------------------------------------
+% (2) NO BACKWARD EXCLUSION
+% ----------------------------------------------------------------
+\begin{theorem}[No above-rate exclusion: fast directions can be supported]\label{thm:ns-noback}
+There is a normalized coherent family with strictly growing interfaces, $|\Sigma_n| = n+1$, every $T_n$ strictly tall and injective, $\lambda_n \equiv 1$, $\rho_n$ of full rank $n+1$, such that for every $n \ge 1$ and every basis direction $f_j$, $1 \le j \le n$:
+\[
+f_j \in \supp\rho_n, \qquad \frac{\|A_{m,n}f_j\|}{\Lambda_{m,n}^{1/2}} = 2^{\,m-n} \longrightarrow \infty .
+\]
+Thus the stationary above-circle exclusion of Lemma~\ref{lem:support} has no non-stationary analogue: without further hypotheses, $\rho_n$ may charge directions growing strictly faster than the $\Lambda$-rate --- here, a subspace of codimension $1$ of them, with $\rank\rho_n = |\Sigma_n| \to \infty$.
+\end{theorem}
+
+\begin{proof}
+Basis $f_0,\dots,f_n$ at stage $n \ge 1$. Put
+\[
+q_{n,j} := 4^{-n-j}\ (1\le j\le n),\qquad p_n := 1 - \sum_{j=1}^{n} q_{n,j} = 1 - \tfrac{4^{-n}(1-4^{-n})}{3} \in (0,1),\qquad
+\rho_n := \operatorname{diag}\bigl(p_n, q_{n,1},\dots,q_{n,n}\bigr),
+\]
+so $\rho_n \succ 0$, $\operatorname{tr}\rho_n = 1$. Let $T_n \colon \mathbb{C}^{n+1}\to\mathbb{C}^{n+2}$ have diagonal block $\operatorname{diag}(a_n, 2, 2, \dots, 2)$ with $a_n := \sqrt{p_n/p_{n+1}}$, followed by a zero row (the newborn coordinate $f_{n+1}$ receives nothing): strictly tall, injective. Then $T_n^{\dagger}\rho_{n+1}T_n = \operatorname{diag}\bigl(a_n^2 p_{n+1},\ 4q_{n+1,1},\dots,4q_{n+1,n}\bigr) = \operatorname{diag}(p_n, q_{n,1},\dots,q_{n,n}) = \rho_n$, because $4q_{n+1,j} = 4\cdot4^{-(n+1)-j} = q_{n,j}$ and the weight $q_{n+1,n+1}$ of the newborn coordinate multiplies the zero row and is invisible to the pull-back. So \eqref{eq:ns-rec} holds with $\lambda_n = 1$, $\Lambda_{m,n} = 1$. (A tall seed step $T_0 = (1,1)^{\mathsf T}\colon \mathbb{C}\to\mathbb{C}^2$, $\rho_0 = 1$, $\lambda_0 = 1$ attaches stage $0$.) The cocycle acts diagonally on old coordinates: $A_{m,n}f_j = 2^{m-n}f_j$ for $1\le j\le n$, while $\langle f_j,\rho_n f_j\rangle = 4^{-n-j} > 0$ and $\rho_n$ has full rank, so $f_j \in \supp\rho_n$. (All identities verified numerically to $10^{-10}$ through $m = 12$.) The consistency mechanism is transparent from Lemma~\ref{lem:ns-norm}(i): $\|\rho_m^{1/2}A_{m,n}f_j\| = 2^{m-n}\cdot 2^{-m-j} = 2^{-n-j} = \|\rho_n^{1/2}f_j\|$ --- the later kernels crush the fast direction at exactly the reciprocal rate.
+\end{proof}
+
+\begin{remark}[Fixed points versus orbits: what the counterexample means]\label{rem:ns-orbit}
+The phenomenon does not even require growth. For \emph{constant invertible} $T$ the non-stationary equation \eqref{eq:ns-rec} is solved by every orbit $\rho_{n+1} = \lambda_n (T^{\dagger})^{-1}\rho_n T^{-1}$ of the consistency flow, with arbitrary PSD seed $\rho_0$ --- e.g.\ $T = \operatorname{diag}(1,2)$, $\rho_0 = \tfrac12\mathbb{1}$ gives, after trace normalization, $\rho_n \to e_1e_1^{\dagger}$ with the fast direction $e_2$ supported at every finite stage with weight $\asymp 4^{-n}$ (a two-dimensional shadow of Theorem~\ref{thm:ns-noback}; this orbit is family~(B) of Proposition~\ref{prop:ns-ratebound}). The stationary theory of Section~\ref{sec:class} classifies the \emph{fixed points} of this flow; coherent families are its \emph{orbits}. Theorem~\ref{thm:ns-forward} is the orbit-invariant half of Lemma~\ref{lem:support}; the above-circle half is a fixed-point property, not an orbit property (Proposition~\ref{prop:ns-constancy}), and Theorem~\ref{thm:ns-noback} shows it fails as a \emph{statement}, not merely as a proof. Physically: a fast direction is which-path information that keeps sharpening; a genuinely growing universe may go on matching it forever, but only with a weight that dies at exactly the reciprocal rate (Proposition~\ref{prop:ns-evan}) --- asymptotically evanescent records. This is the qualitative signature seen in the decorated Rideout--Sorkin kernels: a persistent dominant block plus a tail whose transported weight decays.
+\end{remark}
+
+% ----------------------------------------------------------------
+% (3) RATE IDENTITY AND EVANESCENCE
+% ----------------------------------------------------------------
+\begin{theorem}[Rate identity]\label{thm:ns-rate}
+Let the coherent family be normalized, $r_n := \rank\rho_n$, and let $\lambda^{+}_{\min}(\rho_n)$ denote the smallest nonzero eigenvalue of $\rho_n$.
+\begin{enumerate}
+\item[\textup{(i)}] For every $0 \neq x \in \supp\rho_n$,
+\[
+\inf_{m>n}\ \frac{\|A_{m,n}x\|}{\Lambda_{m,n}^{1/2}} \;\ge\; \bigl\|\rho_n^{1/2}x\bigr\| \;>\; 0;
+\]
+in particular $\limsup_m \|A_{m,n}x\|/\Lambda_{m,n}^{1/2} \ge \|\rho_n^{1/2}x\| > 0$: on the support, the cocycle grows at least at the $\Lambda$-rate, i.e.\ $\Lambda$ is at most the growth rate of the slowest supported direction.
+\item[\textup{(ii)}] Uniformly: $\|A_{m,n}x\| \ge \lambda^{+}_{\min}(\rho_n)^{1/2}\,\Lambda_{m,n}^{1/2}\,\|x\|$ for all $x \in \supp\rho_n$, $m>n$; consequently
+$\sigma_{r_n}\bigl(A_{m,n}\bigr) \ge \lambda^{+}_{\min}(\rho_n)^{1/2}\,\Lambda_{m,n}^{1/2}$.
+\item[\textup{(iii)}] \textup{(Trace-normalization bound)} $\Lambda_{m,n} \le \|A_{m,n}\|^2 = \sigma_1(A_{m,n})^2$ for all $m>n$: the $\lambda$-rate cannot exceed the top singular growth.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) is Theorem~\ref{thm:ns-forward}(ii) read from the other side, plus $\ker\rho_n^{1/2} = \ker\rho_n$ so $\rho_n^{1/2}x \neq 0$ on $\supp\rho_n\setminus\{0\}$. (ii) For unit $x \in \ran\rho_n$, $\|\rho_n^{1/2}x\|^2 = \langle x,\rho_n x\rangle \ge \lambda^{+}_{\min}(\rho_n)$ by the spectral theorem; then (i). The singular-value form follows from the max--min characterization: $A_{m,n}$ gains at least $\lambda^{+}_{\min}(\rho_n)^{1/2}\Lambda_{m,n}^{1/2}$ on the $r_n$-dimensional subspace $\supp\rho_n$, so $\sigma_{r_n} \ge$ that gain. (iii) Take traces in Lemma~\ref{lem:ns-norm}(i): $\Lambda_{m,n} = \Lambda_{m,n}\operatorname{tr}\rho_n = \operatorname{tr}\bigl(A_{m,n}^{\dagger}\rho_mA_{m,n}\bigr) = \operatorname{tr}\bigl(\rho_m\,A_{m,n}A_{m,n}^{\dagger}\bigr) \le \|A_{m,n}\|^2\operatorname{tr}\rho_m = \|A_{m,n}\|^2$.
+\end{proof}
+
+\begin{proposition}[Evanescence identity and sharpness of the master inequality]\label{prop:ns-evan}
+\begin{enumerate}
+\item[\textup{(i)}] For any coherent family and any $x$ with $A_{m,n}x \neq 0$, the \emph{transported weight} of the direction $x$ obeys the exact identity
+\[
+\Bigl\langle \tfrac{A_{m,n}x}{\|A_{m,n}x\|},\ \rho_m\ \tfrac{A_{m,n}x}{\|A_{m,n}x\|}\Bigr\rangle \;=\; \Lambda_{m,n}\,\frac{\|\rho_n^{1/2}x\|^2}{\|A_{m,n}x\|^2}.
+\]
+The deficit between cocycle growth and the $\Lambda$-rate is \emph{exactly} the decay rate of the matched weight of that direction: supported fast directions are precisely the asymptotically evanescent ones.
+\item[\textup{(ii)}] \textup{(Sharpness of the single-direction constraint)} Let $(\beta_m)_{m>n}$ be any positive sequence and $0 < w < \min\bigl(1,\ \inf_{m>n}\beta_m^2\bigr)$. (If $\inf_m\beta_m = 0$ the admissible interval is empty --- and indeed the converse below forces weight $0$.) Then there is a normalized coherent family, defined for all stages $\ge 0$, with interfaces of size $2$ (strictly tall injective variants by zero-row padding as in Theorem~\ref{thm:ns-noback}, giving newborn coordinates weight $0$), $\lambda_m \equiv 1$, and
+\[
+\langle e_1,\rho_n e_1\rangle = w, \qquad \frac{\|A_{m,n}e_1\|}{\Lambda_{m,n}^{1/2}} = \beta_m \quad (m>n).
+\]
+Conversely, every normalized coherent family in which the direction $e_1$ has growth profile $\|A_{m,n}e_1\|/\Lambda_{m,n}^{1/2} = \beta_m$ satisfies
+\[
+\langle e_1,\rho_ne_1\rangle \;=\; \bigl\|\rho_n^{1/2}e_1\bigr\|^2 \;\le\; \min\Bigl(1,\ \inf_{m>n}\beta_m^2\Bigr),
+\]
+by Theorem~\ref{thm:ns-forward}(ii) together with $\langle e_1,\rho_ne_1\rangle \le \operatorname{tr}\rho_n = 1$. Hence the master inequality, in its $\inf$ form, is the complete unconditional constraint linking a \emph{single} direction's growth profile to its matched weight: every value strictly inside the bound is realized, and no stronger one-direction statement holds for all coherent families. Joint constraints across several directions --- e.g.\ that the matched weights over an orthonormal basis sum to $\operatorname{tr}\rho_n = 1$ --- are further true statements; sharpness is claimed for the one-direction linkage only.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Divide the norm identity (Lemma~\ref{lem:ns-norm}(i)) by $\|A_{m,n}x\|^2$. (ii) Prescribe $w(m) := w/\beta_m^2 \in (0,1)$ for $m > n$, $w(n) := w$, $\rho_m := \operatorname{diag}\bigl(w(m),\,1-w(m)\bigr)$, and $T_m := \operatorname{diag}\bigl(t_1(m), t_2(m)\bigr)$ with $t_1(m) = \sqrt{w(m)/w(m+1)} = \beta_{m+1}/\beta_m$ (set $\beta_n := 1$) and $t_2(m) = \sqrt{(1-w(m))/(1-w(m+1))}$. Then $T_m^{\dagger}\rho_{m+1}T_m = \rho_m$, traces are $1$, and $\|A_{m,n}e_1\| = \prod_{j=n}^{m-1}t_1(j) = \beta_m$ with $\Lambda \equiv 1$. For stages $m < n$ complete the family backwards by $T_m := \mathbb{1}$, $\rho_m := \rho_n$, $\lambda_m := 1$, which satisfies \eqref{eq:ns-rec} trivially, so the family is defined for all $n \ge 0$ as Definition~\ref{def:ns-family} requires. For the strictly tall variant, append at each step a zero row to $T_m$ and give each newborn coordinate weight $0$ in all later $\rho$'s (unit diagonal entries carry the previously added coordinates): zero rows and zero weights are invisible to the pull-back, traces are unchanged, and each step is injective. (All of (ii), including the extensions, verified numerically to machine precision.) The converse chain is displayed in the statement.
+\end{proof}
+
+% ----------------------------------------------------------------
+% (4) SINGULAR RANK BOUND AND DOMINATED SPLITTING
+% ----------------------------------------------------------------
+\begin{theorem}[Singular rank bound]\label{thm:ns-rank}
+Let $\{\rho_n,\lambda_n\}$ be a normalized coherent family, $d_n := |\Sigma_n|$, and let $\sigma_1 \ge \sigma_2 \ge \cdots$ denote singular values of $A_{m,n}$, indexed $1 \le j \le d_n$ (in the growth regime $d_m \ge d_n$ this is the full list). Define
+\[
+k^{*}(n) \;:=\; \max\Bigl\{\,j \ :\ \liminf_{m\to\infty}\ \frac{\sigma_j(A_{m,n})}{\Lambda_{m,n}^{1/2}} \;>\; 0 \Bigr\}
+\]
+(the set is an initial segment since $\sigma_j$ decreases in $j$; it is nonempty, $k^{*}(n)\ge1$, by Theorem~\ref{thm:ns-rate}(iii)). Then
+\[
+\rank\rho_n \;\le\; k^{*}(n) \qquad\text{for every } n.
+\]
+Equivalently: if $\liminf_m \sigma_{k+1}(A_{m,n})/\Lambda_{m,n}^{1/2} = 0$ for some $k$, then $\rank\rho_n \le k$.
+\end{theorem}
+
+\begin{proof}
+Fix $n$ and $k$ with $\liminf_m \sigma_{k+1}(A_{m,n})/\Lambda_{m,n}^{1/2} = 0$ (if $k \ge d_n$ there is nothing to prove). Choose $m_i \to \infty$ realizing the liminf, $\varepsilon_i := \sigma_{k+1}(A_{m_i,n})/\Lambda_{m_i,n}^{1/2} \to 0$. Let $W_i \subseteq \ell^2(\Sigma_n)$ be the span of the right singular vectors of $A_{m_i,n}$ belonging to $\sigma_{k+1},\sigma_{k+2},\dots$: then $\dim W_i \ge d_n - k$ and $\|A_{m_i,n}x\| \le \sigma_{k+1}(A_{m_i,n})\|x\|$ on $W_i$. By the master inequality (Theorem~\ref{thm:ns-forward}(i)), for $x \in W_i$,
+\[
+\langle x, \rho_n x\rangle \;\le\; \Lambda_{m_i,n}^{-1}\|A_{m_i,n}x\|^2 \;\le\; \varepsilon_i^2\,\|x\|^2 .
+\]
+By Courant--Fischer, the $(k{+}1)$-st eigenvalue of $\rho_n$ satisfies $\lambda_{k+1}(\rho_n) \le \max_{x\in W_i,\|x\|=1}\langle x,\rho_nx\rangle \le \varepsilon_i^2$ for every $i$; letting $i \to \infty$, $\lambda_{k+1}(\rho_n) = 0$, i.e.\ $\rank\rho_n \le k$. Applying this with $k = k^{*}(n)$ (whose defining liminf vanishes at $j = k^{*}(n)+1$) gives the theorem.
+\end{proof}
+
+\begin{corollary}[Dominated splitting at the family's rate $\Rightarrow$ uniform rank bound]\label{cor:ns-dom}
+Let $\{\rho_n,\lambda_n\}$ be a normalized coherent family with rate products $\Lambda_{m,n}$, and suppose the cocycle is dominated at index $k$ \emph{at this family's rate}: there are $C, \gamma > 0$ with
+\[
+\sigma_{k+1}(A_{m,n}) \;\le\; C\,e^{-\gamma(m-n)}\,\Lambda_{m,n}^{1/2} \qquad (m>n\ge0).
+\]
+Then $\rank\rho_n \le k$ for all $n$, with the quantitative tail bound $\lambda_{k+1}(\rho_n) \le C^2e^{-2\gamma(m-n)}$ for every $m>n$ (hence $=0$). If in addition
+\[
+\sigma_k(A_{m,n}) \;\ge\; c\,\Lambda_{m,n}^{1/2} \qquad (m>n\ge0)
+\]
+for some $c>0$, then $k^{*}(n) = k$ exactly, so the bound cannot be improved by Theorem~\ref{thm:ns-rank}, and (with Theorem~\ref{thm:ns-rate}(ii)) rank-$k$ families are compatible with the hypotheses. The binding of $\Lambda_{m,n}$ to the family is essential and cannot be dropped: $\Lambda_{m,n}$ is data of the \emph{family}, not of the cocycle, and Proposition~\ref{prop:ns-ratebound} exhibits a single cocycle that is index-$1$ dominated at the rate of one normalized coherent family it carries while simultaneously carrying a second, everywhere-rank-$2$ normalized coherent family at a slower rate.
+\end{corollary}
+
+\begin{proof}
+Fix $m > n$ and let $W_m$ be the span of the right singular vectors of $A_{m,n}$ with indices $\ge k+1$, of dimension $\ge d_n - k$. The master inequality (Theorem~\ref{thm:ns-forward}(i), with $\operatorname{tr}\rho_m = 1$) gives, on $W_m$,
+\[
+\langle x,\rho_nx\rangle \;\le\; \Lambda_{m,n}^{-1}\,\sigma_{k+1}(A_{m,n})^2\,\|x\|^2 \;\le\; C^2e^{-2\gamma(m-n)}\|x\|^2,
+\]
+so Courant--Fischer yields $\lambda_{k+1}(\rho_n) \le C^2e^{-2\gamma(m-n)}$ for each $m$; let $m \to \infty$. (Alternatively: the hypothesis gives $\liminf_m\sigma_{k+1}/\Lambda^{1/2} = 0$ and Theorem~\ref{thm:ns-rank} applies directly; the quantitative form is the same computation without passing to a subsequence.) The $\sigma_k$ lower bound is \emph{not} used in the rank bound; it gives $\liminf_m\sigma_k/\Lambda^{1/2} \ge c > 0$, pinning $k^{*}(n) = k$.
+\end{proof}
+
+\begin{proposition}[The domination rate must be the family's own]\label{prop:ns-ratebound}
+There is a single stationary cocycle carrying two normalized coherent families with different rate sequences, such that the cocycle is index-$1$ dominated at the rate of the first while the second has rank $2$ at every stage. Take $T_n = T := \operatorname{diag}(1,2)$ for all $n$ (strictly tall injective variants by zero-row padding), so $A_{m,n} = \operatorname{diag}(1,\,2^{m-n})$, and:
+\begin{enumerate}
+\item[\textup{(A)}] $\rho^{A}_n := e_2e_2^{\dagger}$, $\lambda^{A}_n := 4$: a normalized coherent family with $\Lambda^{A}_{m,n} = 4^{m-n}$, at whose rate the cocycle satisfies the index-$1$ domination of Corollary~\ref{cor:ns-dom} with $c = C = 1$, $\gamma = \ln 2$:
+\[
+\sigma_1(A_{m,n}) = 2^{m-n} = (\Lambda^{A}_{m,n})^{1/2}, \qquad
+\sigma_2(A_{m,n}) = 1 = e^{-\gamma(m-n)}\,(\Lambda^{A}_{m,n})^{1/2}.
+\]
+Consistently, $\rank\rho^{A}_n = 1$.
+\item[\textup{(B)}] $\rho^{B}_n := \operatorname{diag}\bigl(1,\,4^{-n}\bigr)/(1+4^{-n})$, $\lambda^{B}_n := (1+4^{-n})/(1+4^{-n-1})$: also a normalized coherent family --- the trace-normalized orbit of Remark~\ref{rem:ns-orbit} with seed $\tfrac12\mathbb{1}$ --- with telescoping rate $\Lambda^{B}_{m,n} = (1+4^{-n})/(1+4^{-m})$, bounded in $m$, and $\rank\rho^{B}_n = 2$ at \emph{every} stage. At the $B$-rate there is no domination at index $1$:
+$\sigma_2(A_{m,n})/(\Lambda^{B}_{m,n})^{1/2} \to (1+4^{-n})^{-1/2} > 0$.
+\end{enumerate}
+Hence any reading of Corollary~\ref{cor:ns-dom} in which ``domination at the $\Lambda$-rate'' is a property of the cocycle alone, quantified over all coherent families it carries, is \emph{false}; the corollary is stated, and is true, family by family.
+\end{proposition}
+
+\begin{proof}
+(A) $T^{\dagger}\rho^{A}_{n+1}T = \operatorname{diag}(1,2)\,e_2e_2^{\dagger}\operatorname{diag}(1,2) = 4\,e_2e_2^{\dagger} = \lambda^{A}_n\rho^{A}_n$; traces are $1$; the cocycle and its singular values are as displayed. (B) $T^{\dagger}\rho^{B}_{n+1}T = \operatorname{diag}\bigl(1,\,4\cdot4^{-n-1}\bigr)/(1+4^{-n-1}) = \operatorname{diag}(1,4^{-n})/(1+4^{-n-1}) = \lambda^{B}_n\rho^{B}_n$; traces are $1$; $\prod_{j=n}^{m-1}\lambda^{B}_j$ telescopes to $(1+4^{-n})/(1+4^{-m})$; both diagonal entries of $\rho^{B}_n$ are strictly positive at every finite $n$, so $\rank\rho^{B}_n = 2$; and $\sigma_2(A_{m,n}) = 1$ while $(\Lambda^{B}_{m,n})^{1/2} \uparrow (1+4^{-n})^{1/2}$. Both families satisfy Theorem~\ref{thm:ns-rank} at their own rates: for (B), $\liminf_m\sigma_2(A_{m,n})/(\Lambda^{B}_{m,n})^{1/2} > 0$, so $k^{*}_{B}(n) = 2$ and the rank bound is saturated; for (A), $k^{*}_{A}(n) = 1$. (Verified numerically to machine precision.)
+\end{proof}
+
+\begin{remark}[Codimension bookkeeping; no limit bundle needed]\label{rem:ns-bundle}
+A natural worry --- that the fast and slow bundles of a dominated splitting need not be orthogonal, so that rank counting might leak across a non-orthogonal decomposition --- evaporates in this formulation: the hypothesis is on singular values, which are basis-free, and the proof uses only the $m$-dependent orthogonal ``slow spaces'' $W_m$ of codimension $k$, never a limiting slow bundle. Each $W_m$ is uniformly slow \emph{at its own time} $m$; Courant--Fischer converts the family of codimension-$k$ constraints into $\lambda_{k+1}(\rho_n) = 0$ without any convergence of $W_m$ as $m\to\infty$. Under an Oseledets-type temperedness hypothesis the $W_m$ would converge to a genuine slow bundle of codimension $k$ contained in $\operatorname{span}S_n$, sharpening $F_n$ to a $k$-dimensional fast bundle containing $\supp\rho_n$ --- a refinement we do not need and do not prove.
+\end{remark}
+
+\begin{remark}[Reading the numerics]\label{rem:ns-numerics}
+On the decorated Rideout--Sorkin instance, the normalized stage-$2$ pullbacks exhibit $\sigma$-structure consistent with an index-$2$ domination at the empirical (dominant) rate: a two-dimensional block whose mass grows ($0.556 \to 0.907$ over $N=3..7$) with third eigenvalue decaying (ratio $7.4$ at $N=7$) --- the transported-weight decay of Proposition~\ref{prop:ns-evan}(i) for the tail directions --- and a boundedly oscillating within-block ratio, the signature of a $J$-paired conjugate block with internal rotation. Corollary~\ref{cor:ns-dom} then says precisely this: \emph{every exactly coherent family on this growth whose rate sequence $\Lambda$ matches the empirical dominant rate}, with some margin $\gamma > 0$, has $\rank\rho_n \le 2$ --- at the dominant rate, the conjectured non-stationary clock would be the \emph{maximal} consistent structure, not merely an observed one. Proposition~\ref{prop:ns-ratebound} bounds the claim: a coherent family locking onto a strictly slower rate --- the analogue of family~(B), supported in the decaying tail --- evades the domination hypothesis and may have larger rank, and nothing proved here excludes such slower-rate families on the decorated growth. What domination at the empirical rate would pin down is therefore the dominant-rate sector, exactly.
+\end{remark}
+
+% ----------------------------------------------------------------
+% STATIONARY REDUCTION, AUDITED
+% ----------------------------------------------------------------
+\begin{proposition}[The stationary slow set]\label{prop:ns-statslow}
+Let $T$ be a (not necessarily invertible) operator on a finite-dimensional space, $\lambda > 0$, and consider the constant data $T_n = T$, $\lambda_n = \lambda$, so $r_k(x) = \|T^kx\|/\lambda^{k/2}$. Let $G_\nu(T)$ be the generalized eigenspaces of $T$. Then the liminf- and limsup-slow sets coincide and equal
+\[
+S \;=\; S' \;=\; \bigoplus_{|\nu| < \sqrt{\lambda}} G_\nu(T),
+\]
+a subspace (the eigenvalue $\nu = 0$, i.e.\ $\ker T^{d}$, included). Consequently, for any \emph{constant} normalized family ($\rho_n = \rho$, $T^\dagger\rho T = \lambda\rho$), Theorem~\ref{thm:ns-forward} yields
+\[
+\supp\rho \;\subseteq\; \Bigl(\bigoplus_{|\nu|<\sqrt\lambda}G_\nu(T)\Bigr)^{\perp} \;=\; \bigoplus_{|\mu| \ge \sqrt{\lambda}} G_{\mu}(T^{\dagger}) :
+\]
+exactly the strictly-below-circle exclusion of Lemma~\ref{lem:support}, as full generalized eigenspaces, with no invertibility hypothesis.
+\end{proposition}
+
+\begin{proof}
+($\supseteq$, slow) On $\bigoplus_{|\nu|<\sqrt\lambda}G_\nu$, $\|T^kx\| \le Ck^{d}\nu_{\max}^k$ with $\nu_{\max} < \sqrt\lambda$, so $r_k(x) \to 0$. ($\subseteq$) Decompose $x = \sum_\nu x_\nu$, $x_\nu = P_\nu x$ with $P_\nu$ the Riesz projections, which commute with $T$; then $\|T^kx\| \ge \|T^kx_\nu\|/\|P_\nu\|$. On $G_\nu$ with $\nu \neq 0$ write $T = \nu(\mathbb{1}+N)$, $N$ nilpotent; if $x_\nu \neq 0$ has grade\footnote{\label{fn:grade}Throughout this component the \emph{grade} of a generalized eigenvector is $0$-based: $x$ has grade $g$ in $G_\nu$ if $N^gx \neq 0 = N^{g+1}x$, so geometric eigenvectors have grade $0$. The statement of Lemma~\ref{lem:support} uses the $1$-based convention (geometric eigenvectors of grade $1$); its ``grade $\ge 2$'' is our ``grade $\ge 1$''. The proof of Lemma~\ref{lem:support} already works $0$-based; we standardize on that convention.} $g$ ($N^gx_\nu \neq 0 = N^{g+1}x_\nu$) then $(\mathbb{1}+N)^kx_\nu = \sum_{j\le g}\binom kj N^jx_\nu$ is dominated by the $j=g$ term, so $\|T^kx_\nu\| \ge c\,k^{g}|\nu|^k$ for all large $k$. Hence if $x$ has any component with $|\nu| \ge \sqrt\lambda$, then $r_k(x) \ge c'k^{g}(|\nu|/\sqrt\lambda)^k \ge c' > 0$ for all large $k$: a full-sequence lower bound, so $x \notin S$; contrapositive gives $S \subseteq \bigoplus_{<}$, and the same bound shows $S = S'$. The orthocomplement identity is the standard biorthogonality of the spectral decompositions of $T$ and $T^{\dagger}$: with $Q_\mu$ the Riesz projection of $T^{\dagger}$ at $\mu$, $Q_{\mu} = P_{\bar\mu}^{\dagger}$, so $\langle G_\mu(T^{\dagger}), G_\nu(T)\rangle = 0$ for $\mu \neq \bar\nu$, and dimensions match.
+\end{proof}
+
+\begin{lemma}[Polar form without invertibility]\label{lem:ns-polar}
+Let $T$ be a linear operator on a finite-dimensional Hilbert space --- invertibility \emph{not} assumed --- and let $\rho \succeq 0$, $\lambda > 0$. Then $T^{\dagger}\rho T = \lambda\rho$ if and only if
+\[
+\rho^{1/2}\,T \;=\; \sqrt{\lambda}\;U\,\rho^{1/2}
+\]
+for a partial isometry $U$ with initial and final space $\ran\rho$, unitary on $\ran\rho$. This is Lemma~\ref{lem:polar} with the standing invertibility hypothesis of Section~\ref{sec:class} removed; the proof below is the paper's verbatim, reproduced to certify that $T^{-1}$ is never used.
+\end{lemma}
+
+\begin{proof}
+Set $A := \lambda^{-1/2}\rho^{1/2}T$. The consistency equation reads $A^{\dagger}A = \rho = (\rho^{1/2})^{\dagger}\rho^{1/2}$, so $\|Ax\| = \|\rho^{1/2}x\|$ for all $x$; hence $U(\rho^{1/2}x) := Ax$ is well defined and isometric from $\ran\rho^{1/2} = \ran\rho$ onto $\ran A$, and extends by $0$ on $(\ran\rho)^{\perp}$ to a partial isometry with $A = U\rho^{1/2}$ (Douglas factorization~\cite{Douglas}, which in finite dimension is this two-line construction). Since $\ran A \subseteq \ran\rho^{1/2} = \ran\rho$, $U$ maps $\ran\rho$ isometrically into itself, hence unitarily onto itself. Conversely, if $\rho^{1/2}T = \sqrt{\lambda}\,U\rho^{1/2}$ with $U^{\dagger}U$ the orthogonal projection onto $\ran\rho$, then $T^{\dagger}\rho T = (\rho^{1/2}T)^{\dagger}(\rho^{1/2}T) = \lambda\,\rho^{1/2}U^{\dagger}U\rho^{1/2} = \lambda\rho$, since $U^{\dagger}U\rho^{1/2} = \rho^{1/2}$.
+\end{proof}
+
+\begin{proposition}[Constancy completion: the fixed-point half]\label{prop:ns-constancy}
+Let $T$ be arbitrary (square, possibly singular), $\rho \succeq 0$, $T^{\dagger}\rho T = \lambda\rho$, $\lambda>0$. Then
+\[
+\supp\rho \;\subseteq\; \bigoplus_{|\mu|<\sqrt\lambda} G_\mu(T^{\dagger}) \ \oplus\ \bigoplus_{|\mu|=\sqrt\lambda} \ker(T^{\dagger}-\mu).
+\]
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:ns-polar}, $\rho^{1/2}T = \sqrt\lambda\,U\rho^{1/2}$ with $U$ a partial isometry unitary on $\ran\rho$; taking adjoints, $T^{\dagger}\rho^{1/2} = \sqrt\lambda\,\rho^{1/2}U^{\dagger}$. Iterating \emph{forward only}, $(T^{\dagger})^{k}\rho^{1/2} = \lambda^{k/2}\rho^{1/2}(U^{\dagger})^{k}$, so every $x = \rho^{1/2}v \in \ran\rho^{1/2} = \supp\rho$ obeys $\|(T^{\dagger})^kx\| \le \lambda^{k/2}\,\|\rho^{1/2}\|\,\|(U^{\dagger})^kv\| \le C_x\lambda^{k/2}$ for all $k \ge 0$, with $C_x = \|\rho^{1/2}\|\,\|v\|$. By the Jordan lower bound of the previous proof applied to $T^{\dagger}$, any component of $x$ in $G_\mu(T^{\dagger})$ with $|\mu| > \sqrt\lambda$, or with $|\mu| = \sqrt\lambda$ and grade $\ge 1$ (footnote~\ref{fn:grade}), would force $\|(T^{\dagger})^kx\| \ge c\,k^g|\mu|^k \not\le C_x\lambda^{k/2}$: excluded.
+\end{proof}
+
+\begin{corollary}[Lemma~\ref{lem:support} without invertibility]\label{cor:ns-statfull}
+For arbitrary square $T$ (singular allowed), every PSD solution of $T^{\dagger}\rho T = \lambda\rho$, $\lambda>0$, satisfies $\supp\rho \subseteq \bigoplus_{|\mu|=\sqrt\lambda}\ker(T^{\dagger}-\mu)$.
+\end{corollary}
+
+\begin{proof}
+If $\rho = 0$ the statement is trivial ($\supp 0 = \{0\}$); assume $\rho \neq 0$ and normalize $\operatorname{tr}\rho = 1$ (rescaling a constant family leaves $\lambda$ unchanged). Intersect Propositions~\ref{prop:ns-statslow} and~\ref{prop:ns-constancy}: writing $x \in \supp\rho$ in components over the generalized eigenspaces $G_\mu(T^{\dagger})$, the first kills $|\mu| < \sqrt\lambda$, the second kills $|\mu| > \sqrt\lambda$ and the grade-$\ge1$ part at $|\mu| = \sqrt\lambda$; what remains is the peripheral geometric part.
+\end{proof}
+
+\begin{remark}[Audit: what the arrow of growth costs, exactly]\label{rem:ns-audit}
+The stationary proof of Lemma~\ref{lem:support} is a two-sided iteration; the audit of its two halves under growth is asymmetric and slightly surprising.
+\emph{(a)} The half that used invertibility --- the backward iteration $(T^{\dagger})^{-k}$, which excluded the below-circle spectrum --- \emph{survives} growth, but by a different mechanism: positivity plus the trace gauge ($\|\rho_m\|\le1$) replaces $T^{-1}$, giving Theorem~\ref{thm:ns-forward}; stationarily this half needs no invertibility at all (Proposition~\ref{prop:ns-statslow}), which is why Corollary~\ref{cor:ns-statfull} can drop the hypothesis from the paper's lemma --- a strengthening consonant with the paper's own thesis that the physical transition operators are singular.
+\emph{(b)} The half that was invertibility-free --- the forward $T^{\dagger}$-iteration, which excluded the above-circle spectrum and the grade-$\ge1$ peripheral part (footnote~\ref{fn:grade}; ``grade $\ge 2$'' in the $1$-based convention of Lemma~\ref{lem:support}'s statement) --- is the half that \emph{dies}: it secretly used constancy ($\rho_m = \rho$ for all $m$, turning constraints at all stages into constraints on one operator), and Theorem~\ref{thm:ns-noback} shows its conclusion is false for genuine growth. Its non-stationary residue is the adjoint compression bound (Lemma~\ref{lem:ns-norm}(iii)), which constrains the family globally but yields no spectral exclusion at a fixed stage.
+Reduction of the remaining results: Theorem~\ref{thm:ns-rate} reduces to $\|T^kx\| \ge \lambda^{k/2}\|\rho^{1/2}x\|$ on $\supp\rho$ and to $\sqrt\lambda \le \lim_k\|T^k\|^{1/k} = \operatorname{spr}(T)$ --- both correct stationary facts. Theorem~\ref{thm:ns-rank} reduces to $\rank\rho \le k^{*}$ with $k^{*} = \sum_{|\nu|>\sqrt\lambda}\dim G_\nu + \sum_{\text{peripheral Jordan blocks}}\lceil b/2\rceil$, by the singular asymptotics $\sigma_j(J_b(\nu)^k) \asymp k^{\,b+1-2j}|\nu|^k$ (verified numerically); this agrees with the sharp stationary bound of Theorem~\ref{thm:class} (the peripheral \emph{geometric} count) iff no spectrum lies above the circle and all peripheral blocks have size $\le 2$ --- the case of dominant-modulus matching of a generic $T$ (simple dominant spectrum, nothing above it), and of the paper's instances --- and is strictly weaker otherwise; in particular, the sub-dominant fixed points that Theorem~\ref{thm:charge}(iii) guarantees at every eigenvalue always carry spectrum above their circle, where the reduction is strictly weaker, the slack being exactly the part of Lemma~\ref{lem:support} that only the fixed-point half sees. Thus the forward-only theory recovers the full stationary lemma \emph{when constancy is restored}, and Theorem~\ref{thm:ns-noback} certifies that without it no unconditional above-rate exclusion exists: the arrow of growth costs the above-circle half of the conservation-law structure, and Corollary~\ref{cor:ns-dom} --- applied at the family's own rate, the only well-posed formulation by Proposition~\ref{prop:ns-ratebound} --- is the hypothesis that buys it back.
+\end{remark}

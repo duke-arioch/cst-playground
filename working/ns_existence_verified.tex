@@ -1,0 +1,388 @@
+% ======================================================================
+% EXISTENCE, ABUNDANCE, AND NON-UNIQUENESS FOR THE NON-STATIONARY
+% CONSISTENCY EQUATION  T_n^dag rho_{n+1} T_n = lambda_n rho_n
+% ----------------------------------------------------------------------
+% CORRECTED VERSION (all referee findings repaired; see rem:ns-solv,
+% rem:ns-verified for the calibrating counterexamples and checks).
+% Uses only the amsthm environments and macros already defined in
+% qsg_consistency.tex (theorem, lemma, proposition, corollary,
+% definition, remark; \Hh, \ran, \rank), and refers to its labels
+% eq:flow, eq:djs, eq:twosided, lem:support, thm:class, thm:charge,
+% prob:non-stationary, sec:instance, sec:flow.  New labels are
+% prefixed ns-.
+% ======================================================================
+
+\subsection*{Setting and notation}
+
+For each $n\ge 0$ let $\Hh_n:=\ell^2(\Sigma_n)$ with $d_n:=|\Sigma_n|<\infty$, and let $T_n:\Hh_n\to\Hh_{n+1}$ be the stage-$n$ transfer operator. In the growth regime $d_{n+1}\ge d_n$, so $T_n$ is a tall matrix: when $d_{n+1}>d_n$ it is never surjective, its adjoint $T_n^{\dagger}$ is wide with $\dim\ker T_n^{\dagger}=d_{n+1}-\rank T_n\ge d_{n+1}-d_n>0$, and no $T_n$ possesses an inverse. Every result below states its hypotheses in full; beyond finite dimensionality nothing is assumed silently, and monotonicity of the $d_n$ is nowhere needed. Write
+\[
+A_{m,n}:=T_{m-1}T_{m-2}\cdots T_n:\Hh_n\to\Hh_m\quad(m>n),\qquad A_{n,n}:=\mathbb{1},\qquad
+\Lambda_{m,n}:=\prod_{j=n}^{m-1}\lambda_j .
+\]
+$P_V$ denotes the orthogonal projection onto a subspace $V$, and $X^{+}$ the Moore--Penrose pseudoinverse; we use freely the identities $XX^{+}=P_{\ran X}$, $X^{+}X=P_{\ran X^{\dagger}}$, $\ker X^{+}=\ker X^{\dagger}$, $\ran X^{+}=\ran X^{\dagger}$, and $(X^{+})^{\dagger}=(X^{\dagger})^{+}$.
+
+\begin{definition}[Coherent family]\label{def:ns-family}
+A \emph{coherent family} for $\{T_n\}$ is a sequence $\{(\rho_n,\lambda_n)\}_{n\ge0}$ with $\rho_n\succeq0$ on $\Hh_n$, $\rho_n\ne0$, $\lambda_n>0$, and
+\begin{equation}\label{eq:ns-flow}
+T_n^{\dagger}\,\rho_{n+1}\,T_n \;=\; \lambda_n\,\rho_n \qquad (n\ge0).
+\end{equation}
+A \emph{coherent segment to stage $N$} is the same data for $0\le n\le N$, with \eqref{eq:ns-flow} imposed for $0\le n<N$.
+\end{definition}
+
+\begin{lemma}[Elementary structure]\label{lem:ns-elementary}
+Let $\{(\rho_n,\lambda_n)\}$ be a coherent family.
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(The $\lambda$'s are gauge.)} For any scalars $c_n>0$, $\{(c_n\rho_n,\ \lambda_n c_{n+1}/c_n)\}$ is again a coherent family; taking $c_n=\Lambda_{n,0}^{-1}$ normalizes $\lambda_n\equiv1$. Consequently all existence, uniqueness, rank and support questions below are independent of the prescribed $\lambda$-sequence, whose invariant content is only the normalization bookkeeping $\lambda_n=Z_{n+1}/Z_n$; the gauge-invariant object attached to stage $n$ is the ray $[\rho_n]$.
+\item[\textup{(ii)}] \emph{(Backward determinism.)} Given $\rho_{n+1}$ and $\lambda_n$, the kernel $\rho_n=\lambda_n^{-1}T_n^{\dagger}\rho_{n+1}T_n$ is uniquely determined and automatically positive semidefinite; it is nonzero if and only if $\ran T_n\not\subseteq\ker\rho_{n+1}$. All freedom in a coherent family therefore sits in the forward direction.
+\item[\textup{(iii)}] \emph{(Rank monotonicity.)} $\rank\rho_n\le\rank\rho_{n+1}$ for all $n$: ranks never decrease along the growth.
+\item[\textup{(iv)}] \emph{(Iterated form; finite pullbacks.)} $\rho_n=\Lambda_{m,n}^{-1}A_{m,n}^{\dagger}\,\rho_m\,A_{m,n}$ for all $m>n$. Conversely, for any $N$, any $\rho_N\succeq0$ and any $\lambda_0,\dots,\lambda_{N-1}>0$, the pullbacks $\rho_n:=\Lambda_{N,n}^{-1}A_{N,n}^{\dagger}\rho_N A_{N,n}$ are positive semidefinite and satisfy \eqref{eq:ns-flow} for $0\le n<N$; they form a coherent segment to stage $N$ --- i.e.\ satisfy in addition the nondegeneracy $\rho_n\ne0$ required by Definition~\ref{def:ns-family} --- if and only if $\rho_N^{1/2}A_{N,n}\ne0$ for all $0\le n\le N$, which holds for instance whenever $\rho_N\succ0$ and $A_{N,0}\ne0$. Finite segments therefore always exist in abundance; the object of Open Problem~\ref{prob:non-stationary} is the \emph{infinite} family, i.e.\ an element of the inverse limit.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $T_n^{\dagger}(c_{n+1}\rho_{n+1})T_n=c_{n+1}\lambda_n\rho_n=(\lambda_nc_{n+1}/c_n)(c_n\rho_n)$. (ii) $T_n^{\dagger}\rho_{n+1}T_n=(\rho_{n+1}^{1/2}T_n)^{\dagger}(\rho_{n+1}^{1/2}T_n)\succeq0$, and it vanishes iff $\rho_{n+1}^{1/2}T_n=0$ iff $\ran T_n\subseteq\ker\rho_{n+1}$. (iii) $\lambda_n\rho_n=T_n^{\dagger}\rho_{n+1}T_n$ and the rank of a product is at most the rank of any factor. (iv) Induction on $m$ using \eqref{eq:ns-flow} and $A_{m+1,n}=T_mA_{m,n}$; for the converse, the same telescoping shows \eqref{eq:ns-flow} holds for $n<N$, and $\rho_n=\Lambda_{N,n}^{-1}(\rho_N^{1/2}A_{N,n})^{\dagger}(\rho_N^{1/2}A_{N,n})$ vanishes iff $\rho_N^{1/2}A_{N,n}=0$ (the case $n=N$ is $A_{N,N}=\mathbb{1}$, i.e.\ $\rho_N\ne0$). If $\rho_N\succ0$ then $\rho_N^{1/2}A_{N,n}=0$ iff $A_{N,n}=0$, which is excluded by $A_{N,0}=A_{N,n}A_{n,0}\ne0$.
+\end{proof}
+
+\begin{lemma}[Right inverses of $T_n^{\dagger}$]\label{lem:ns-rightinv}
+For a linear map $T_n:\Hh_n\to\Hh_{n+1}$ the following are equivalent: \textup{(a)} $T_n$ is injective; \textup{(b)} $T_n^{\dagger}T_n\succ0$; \textup{(c)} $T_n^{\dagger}$ is surjective. In that case
+\[
+R_n\;:=\;T_n\,(T_n^{\dagger}T_n)^{-1}\;=\;(T_n^{\dagger})^{+}\;=\;(T_n^{+})^{\dagger}
+\]
+satisfies $T_n^{\dagger}R_n=\mathbb{1}_{\Hh_n}$; $R_n$ is injective with $\ran R_n=\ran T_n$; and the set of \emph{all} right inverses of $T_n^{\dagger}$ is
+\[
+\{\,R_n+K \;:\; \ran K\subseteq\ker T_n^{\dagger}=(\ran T_n)^{\perp}\,\},
+\]
+a complex affine space of dimension $d_n\,(d_{n+1}-d_n)$. Injectivity forces $d_{n+1}\ge d_n$. \emph{Stationary reduction:} if $T_n=T$ is square and invertible, then $\ker T^{\dagger}=0$, the right inverse is unique, and $R_n=(T^{\dagger})^{-1}$.
+\end{lemma}
+
+\begin{proof}
+(a)$\Leftrightarrow$(b): $\|T_nu\|^2=\langle u,T_n^{\dagger}T_nu\rangle$. (a)$\Leftrightarrow$(c): $\ran T_n^{\dagger}=(\ker T_n)^{\perp}$. The displayed formula: $T_n^{\dagger}\,T_n(T_n^{\dagger}T_n)^{-1}=\mathbb{1}$, and for injective $T_n$ the Moore--Penrose inverse is $T_n^{+}=(T_n^{\dagger}T_n)^{-1}T_n^{\dagger}$, whence $(T_n^{+})^{\dagger}=T_n(T_n^{\dagger}T_n)^{-1}$. $R_n$ is a product of an injective and an invertible map, with range $\ran T_n$. If $T_n^{\dagger}R'=\mathbb{1}$ then $T_n^{\dagger}(R'-R_n)=0$, i.e.\ $\ran(R'-R_n)\subseteq\ker T_n^{\dagger}$, and conversely.
+\end{proof}
+
+\medskip
+\noindent\textbf{Hypothesis (H1).} \emph{Every $T_n$ is injective.} Each statement below says explicitly whether it assumes (H1); Theorem~\ref{thm:ns-support} and Corollary~\ref{cor:ns-effective} treat the general case and show exactly what survives without it.
+
+% ----------------------------------------------------------------------
+\subsection*{Existence: the lifting theorem}
+
+\begin{theorem}[Lifting: existence with arbitrary initial data]\label{thm:ns-lift}
+Assume \textup{(H1)}. Then for \emph{every} nonzero $\rho_0\succeq0$ on $\Hh_0$ and \emph{every} prescribed sequence $\lambda_n>0$ there exists a coherent family extending $(\rho_0,\{\lambda_n\})$: with $R_n:=(T_n^{\dagger})^{+}$ as in Lemma~\ref{lem:ns-rightinv}, the \emph{canonical lift}
+\begin{equation}\label{eq:ns-lift}
+\rho_{n+1}\;:=\;\lambda_n\,R_n\,\rho_n\,R_n^{\dagger}
+\end{equation}
+satisfies \eqref{eq:ns-flow} for all $n$, is positive semidefinite and nonzero, and obeys
+\[
+\rank\rho_n=\rank\rho_0\quad\text{and}\quad \ran\rho_{n+1}=R_n(\ran\rho_n)\subseteq\ran T_n \qquad(n\ge0).
+\]
+More generally, for \emph{any} choice of right inverses $\widetilde R_n=R_n+K_n$ of $T_n^{\dagger}$ the modified lift $\rho_{n+1}:=\lambda_n\widetilde R_n\rho_n\widetilde R_n^{\dagger}$ is again a coherent family, positive semidefinite, nonzero, and rank-preserving, with $\ran\rho_{n+1}=\widetilde R_n(\ran\rho_n)$ --- every right inverse of $T_n^{\dagger}$ is injective, having $T_n^{\dagger}$ as a left inverse --- \emph{but} the inclusion $\ran\rho_{n+1}\subseteq\ran T_n$ is specific to the canonical choice $K_n=0$: for $K_n\ne0$ the modified lift generally carries mass outside $\ran T_n$ (Remark~\ref{rem:ns-K} locates exactly where). In particular coherent families of every rank $k\in\{1,\dots,d_0\}$ exist: \emph{existence is not the issue}.
+\end{theorem}
+
+\begin{proof}
+Coherence, for any right inverse: using $\widetilde R_n^{\dagger}T_n=(T_n^{\dagger}\widetilde R_n)^{\dagger}=\mathbb{1}$,
+\[
+T_n^{\dagger}\rho_{n+1}T_n=\lambda_n\,(T_n^{\dagger}\widetilde R_n)\,\rho_n\,(\widetilde R_n^{\dagger}T_n)=\lambda_n\rho_n .
+\]
+Positivity: $\rho_{n+1}=\bigl(\sqrt{\lambda_n}\widetilde R_n\rho_n^{1/2}\bigr)\bigl(\sqrt{\lambda_n}\widetilde R_n\rho_n^{1/2}\bigr)^{\dagger}\succeq0$. Rank: $T_n^{\dagger}\widetilde R_n=\mathbb{1}$ exhibits a left inverse of $\widetilde R_n$, so $\widetilde R_n$ is injective and $\rank(\widetilde R_n\rho_n^{1/2})=\rank\rho_n^{1/2}=\rank\rho_n$; hence $\rank\rho_{n+1}=\rank\rho_n$ by induction, and $\rho_{n+1}\ne0$. Range: for any operator $M$, $\ran(MM^{\dagger})=\ran M$, so $\ran\rho_{n+1}=\ran(\widetilde R_n\rho_n^{1/2})=\widetilde R_n(\ran\rho_n)$; in the canonical case $\ran R_n=\ran T_n$ (Lemma~\ref{lem:ns-rightinv}) gives the displayed inclusion. For the last claim take $\rho_0$ of rank $k$.
+\end{proof}
+
+\begin{remark}[Where \textup{(H1)} comes from in the decorated instances --- and where it does not]\label{rem:ns-inject}
+$T_n(\sigma',\sigma)=\sum_{e:\sigma\to\sigma'}w(e)$. Nowhere-zero weights do guarantee that every \emph{column} of $T_n$ is nonzero, but not for the naive reason that every interface state admits at least one event: an entry of $T_n$ is a \emph{sum} of event weights and could in principle cancel. The airtight statement goes through the gregarious event: by Proposition~\ref{prop:ns-greg}(iii) below, the gregarious child $\mathrm{greg}(\sigma)$ is reached from $\sigma$ by \emph{no other event}, so the entry $T_n(\mathrm{greg}(\sigma),\sigma)$ consists of the single weight of the gregarious event and cannot cancel. Injectivity, however, is a statement about linear \emph{independence} of columns, and columns can collide or cancel: distinct parents genuinely share children in Rideout--Sorkin growth (removing different maximal elements of a child causet exposes different parents), so the columns do not have disjoint supports and (H1) is a real hypothesis, not a bookkeeping triviality. What is true is the following triple of statements.
+\end{remark}
+
+\begin{lemma}[Zero sets of real-analytic functions]\label{lem:ns-analytic}
+Let $D\subseteq\mathbb{R}^k$ be open and connected and $f:D\to\mathbb{R}$ real-analytic with $f\not\equiv0$. Then $Z(f):=f^{-1}(0)$ is closed in $D$, has empty interior, and has Lebesgue measure zero.
+\end{lemma}
+
+\begin{proof}
+Closedness is continuity. Let $W\subseteq D$ be the set of points at which $f$ vanishes to infinite order (all partial derivatives vanish). $W$ is closed in $D$ (an intersection of zero sets of the continuous functions $\partial^{\alpha}f$) and open (if all derivatives vanish at $p$, the Taylor expansion gives $f\equiv0$ on a ball around $p$, whence all derivatives vanish there). Since $D$ is connected and $f\not\equiv0$, $W=\emptyset$; in particular $f$ cannot vanish on any open subset of $D$, which already gives empty interior. Measure: induction on $k$. For $k=1$: if $Z(f)$ had an accumulation point $t_*\in D$, then all derivatives of $f$ would vanish at $t_*$ (divided differences along the accumulating zeros), so $t_*\in W=\emptyset$; hence $Z(f)$ is discrete, so countable, so null. For $k>1$: cover $D$ by countably many open boxes $B=I\times B'\subseteq D$. On each box $f\not\equiv0$ (else $B\subseteq W$). If $f(t,\cdot)\equiv0$ on $B'$ for every $t$ in some infinite $E\subseteq I$ with accumulation point $t_*\in I$, then for each fixed $x'\in B'$ the real-analytic function $t\mapsto f(t,x')$ vanishes on $E$, hence identically on $I$ by the case $k=1$ applied on the interval $I$, so $f\equiv0$ on $B$ --- contradiction; likewise, choosing $x_0'$ with $f(\cdot,x_0')\not\equiv0$ (possible, since otherwise $f\equiv0$ on $B$), the set $E:=\{t\in I: f(t,\cdot)\equiv0\ \text{on}\ B'\}$ is contained in the discrete zero set of $f(\cdot,x_0')$, hence null. For $t\notin E$ the slice function $f(t,\cdot)$ is real-analytic and $\not\equiv0$ on the connected box $B'$, so by induction its zero set is null in $\mathbb{R}^{k-1}$. Fubini (on the Borel set $Z(f)\cap B$) gives $\mathrm{m}_k(Z(f)\cap B)=\int_I \mathrm{m}_{k-1}\{x'\in B': f(t,x')=0\}\,dt=0$, and a countable union of null sets is null.
+\end{proof}
+
+\begin{lemma}[Generic injectivity from a saturating matching]\label{lem:ns-matching}
+Fix a stage $n$ and regard the event weights $\{w(e)\}_{e:\Sigma_n\to\Sigma_{n+1}}$ as independent complex variables. Let $\mathcal{G}_n$ be the bipartite graph with left vertices $\Sigma_n$, right vertices $\Sigma_{n+1}$, and an edge $(\sigma,\sigma')$ whenever at least one event maps $\sigma$ to $\sigma'$. If $\mathcal{G}_n$ admits a matching saturating $\Sigma_n$, then some $d_n\times d_n$ minor of $T_n$ is a \emph{nonzero polynomial} in the $w(e)$; consequently $T_n$ is injective for all weight assignments outside a proper algebraic subvariety of weight space. If moreover the weights are real-analytic functions of coupling parameters ranging over a \emph{connected} open domain $D\subseteq\mathbb{R}^k$ and $T_n$ is injective at a single point of $D$, then the non-injectivity locus is a closed subset of $D$ of Lebesgue measure zero (in particular nowhere dense): one injectivity check at one coupling point certifies injectivity at almost every coupling.
+\end{lemma}
+
+\begin{proof}
+Choose a saturating matching $\sigma\mapsto\pi(\sigma)$ and the square submatrix $M$ of $T_n$ on rows $\{\pi(\sigma)\}$. Expanding $\det M=\sum_{\tau}\operatorname{sgn}(\tau)\prod_{\sigma}M_{\tau(\sigma),\sigma}$ and each entry $M_{\sigma',\sigma}=\sum_{e:\sigma\to\sigma'}w(e)$, the determinant becomes a signed sum over \emph{event systems}: choices, for each $\sigma\in\Sigma_n$, of an event $e_\sigma:\sigma\to\tau(\sigma)$ with $\tau$ a bijection onto the row set. The monomial $\prod_{\sigma}w(e_\sigma)$ determines the set $\{e_\sigma\}$ (the $w(e)$ are independent variables), each event determines its parent--child pair, and the parents are distinct; hence distinct systems contribute distinct monomials and no cancellation occurs. The system supplied by the matching contributes, so $\det M\not\equiv0$; non-injectivity requires \emph{all} $d_n\times d_n$ minors to vanish, so the non-injectivity locus lies inside the proper subvariety $\{\det M=0\}$.
+
+For the analytic clause, do \emph{not} argue on the matching minor (injectivity at the test point only guarantees that \emph{some} minor is nonzero there, not necessarily $M$); use instead the Gram function
+\[
+g(p)\;:=\;\det\bigl(T_n(p)^{\dagger}T_n(p)\bigr)\;\ge\;0,
+\]
+which vanishes exactly where $T_n(p)$ fails to be injective (Lemma~\ref{lem:ns-rightinv}(a)$\Leftrightarrow$(b)). Each entry of $T_n^{\dagger}T_n$ is a finite sum $\sum\overline{w_e(p)}\,w_{e'}(p)$; real-analyticity of the real and imaginary parts of the $w_e$ is preserved by conjugation, products and sums, so $g$ is real-analytic on $D$. Injectivity at $p_0$ gives $g(p_0)>0$, hence $g\not\equiv0$, and Lemma~\ref{lem:ns-analytic} applies to $Z(g)$, which \emph{is} the non-injectivity locus. (By Cauchy--Binet, $g=\sum_{|I|=d_n}\bigl|\det T_n[I,:]\bigr|^{2}$, so positivity of $g$ at $p_0$ is precisely the statement that some minor --- not necessarily $M$ --- survives there: the analytic certificate aggregates all minor certificates.) Connectedness of $D$ is essential: a real-analytic function may vanish identically on one component of a disconnected domain while being positive on another.
+\end{proof}
+
+\begin{proposition}[Gregarious matching for (decorated) Rideout--Sorkin growth]\label{prop:ns-greg}
+In Rideout--Sorkin growth --- decorated or not, with interface statistic $\sigma=(\text{causal set},\text{frontier data})$ --- let $\mathrm{greg}_\sigma$ denote the gregarious event at $\sigma$ (adjoin an unrelated element; in the decorated instance its charge register is empty, $q=0$), with child $\mathrm{greg}(\sigma)$.
+\begin{enumerate}
+\item[\textup{(i)}] $\mathrm{greg}_\sigma$ is available at every interface state $\sigma$.
+\item[\textup{(ii)}] The assignment $\sigma\mapsto\mathrm{greg}(\sigma)$ is injective; hence the matching hypothesis of Lemma~\ref{lem:ns-matching} holds at every stage.
+\item[\textup{(iii)}] $\mathrm{greg}_\sigma$ is the \emph{only} event from $\sigma$ whose child is isomorphic to $\mathrm{greg}(\sigma)$; consequently the matrix entry $T_n(\mathrm{greg}(\sigma),\sigma)$ is the single weight $w(\mathrm{greg}_\sigma)$, and every column of $T_n$ has a manifestly nonzero entry whenever the weights are nowhere zero.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) The empty down-set is always an admissible precursor set. (ii) A finite (decorated) causal set decomposes uniquely into its multiset of connected components, components carrying their decorations and charges; $\mathrm{greg}(\sigma)$ has component multiset $\mathrm{comp}(\sigma)\uplus\{(\bullet,q=0)\}$. If $\mathrm{greg}(\sigma)\cong\mathrm{greg}(\sigma')$ then the component multisets agree; cancelling one copy of the isolated uncharged singleton (multiset cancellation is valid even if $\sigma$ already contains such components) gives $\mathrm{comp}(\sigma)=\mathrm{comp}(\sigma')$, i.e.\ $\sigma\cong\sigma'$. (iii) An event adjoins a single element above a down-closed precursor set $P$, adding exactly $|P|$ relations, and the relation count is an isomorphism invariant; since $\mathrm{greg}(\sigma)$ has the same relation count as $\sigma$, any event with $P\ne\emptyset$ produces a child with strictly more relations, not isomorphic to $\mathrm{greg}(\sigma)$. In the decorated case an event with $P=\emptyset$ but charge $q\ne0$ produces component multiset $\mathrm{comp}(\sigma)\uplus\{(\bullet,q)\}\ne\mathrm{comp}(\sigma)\uplus\{(\bullet,0)\}$, again not isomorphic. The only remaining event from $\sigma$ is $\mathrm{greg}_\sigma$ itself, and an event is determined by its precursor--decoration data, so the entry $\sum_{e:\sigma\to\mathrm{greg}(\sigma)}w(e)$ has exactly one term.
+\end{proof}
+
+\begin{remark}[Caveat: tied weights]\label{rem:ns-tied}
+Lemma~\ref{lem:ns-matching} makes non-injectivity \emph{non-generic}; it does not certify a given physical parameterization, in which finitely many couplings $(\beta,\gamma,\text{phases})$ tie all the $w(e)$ together and could in principle place the model inside the bad locus. By the analytic clause, a single numerical injectivity check at one coupling point certifies injectivity at all couplings outside a closed Lebesgue-null subset of any connected real-analytic coupling domain --- the physical domains ($\beta>0$, $\gamma\ge0$ interior, phases fixed) are connected, so the clause applies --- a finite check per instance, which we flag rather than assume. That the danger is real is shown by the paper's own degenerate case: with link factors alone (no conservation-reading cost) the decoration statistic trivializes, the mechanism by which distinct interface sectors can collapse onto linearly dependent columns. (H1) should be read as ``the interface statistic is genuinely sufficient and non-redundant at every stage.''
+\end{remark}
+
+% ----------------------------------------------------------------------
+\subsection*{The complete one-step solution set}
+
+\begin{lemma}[PSD block completion; Albert]\label{lem:ns-albert}
+Let $\Hh=\mathcal{V}\oplus\mathcal{V}^{\perp}$ and $X=\begin{pmatrix}A&B\\ B^{\dagger}&C\end{pmatrix}$ in block form. Then $X\succeq0$ if and only if
+\[
+A\succeq0,\qquad \ran B\subseteq\ran A,\qquad C\succeq B^{\dagger}A^{+}B ,
+\]
+and in that case
+\[
+\rank X\;=\;\rank A+\rank\bigl(C-B^{\dagger}A^{+}B\bigr).
+\]
+\textup{(A.~Albert, \emph{SIAM J.\ Appl.\ Math.}\ \textbf{17} (1969) 434--440; proof, including the rank formula, given for completeness.)}
+\end{lemma}
+
+\begin{proof}
+($\Leftarrow$) With $S:=C-B^{\dagger}A^{+}B\succeq0$ and $M:=\begin{pmatrix}A^{1/2}&0\\ B^{\dagger}(A^{+})^{1/2}&S^{1/2}\end{pmatrix}$ one checks $MM^{\dagger}=\begin{pmatrix}A&P_{\ran A}B\\ B^{\dagger}P_{\ran A}&C\end{pmatrix}=X$, using $A^{1/2}(A^{+})^{1/2}=P_{\ran A}$ and $P_{\ran A}B=B$. ($\Rightarrow$) $A$ is a compression of $X$, so $A\succeq0$. If $Au=0$ then for all $v$ and $t\in\mathbb{R}$, $0\le\langle tu\oplus v,X(tu\oplus v)\rangle=2t\,\mathrm{Re}\langle u,Bv\rangle+\langle v,Cv\rangle$, forcing $\mathrm{Re}\langle u,Bv\rangle=0$; replacing $u$ by $iu$ gives $\langle u,Bv\rangle=0$, so $\ker A\subseteq\ker B^{\dagger}$, i.e.\ $\ran B\subseteq\ran A$. Finally, minimizing $\langle u\oplus v,X(u\oplus v)\rangle$ over $u$ at fixed $v$ (minimum at $u=-A^{+}Bv$, legitimate since $\ran B\subseteq\ran A$) yields $\langle v,(C-B^{\dagger}A^{+}B)v\rangle\ge0$. Rank formula: with the factorization $X=MM^{\dagger}$ above, $\rank X=\rank M$, and $M(u\oplus v)=\bigl(A^{1/2}u\bigr)\oplus\bigl(B^{\dagger}(A^{+})^{1/2}u+S^{1/2}v\bigr)$. If $M(u\oplus v)=0$ then $A^{1/2}u=0$, so $u\in\ker A=\ker A^{+}=\ker(A^{+})^{1/2}$, whence $S^{1/2}v=0$; conversely $u\in\ker A$ and $v\in\ker S$ give $M(u\oplus v)=0$. Hence $\ker M=\ker A\oplus\ker S$ and $\rank X=\rank A+\rank S$.
+\end{proof}
+
+\begin{theorem}[The one-step solution set]\label{thm:ns-onestep}
+Let $T:=T_n:\Hh_n\to\Hh_{n+1}$ be an arbitrary linear map (no injectivity assumed), $\rho:=\rho_n\succeq0$ nonzero, $\lambda:=\lambda_n>0$, and set $\mathcal{R}:=\ran T$, $p:=\dim\mathcal{R}^{\perp}=d_{n+1}-\rank T$, $r:=\rank\rho$. Consider
+\[
+\mathcal{S}\;:=\;\{\,X\succeq0 \text{ on }\Hh_{n+1}\;:\;T^{\dagger}XT=\lambda\rho\,\}.
+\]
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(Solvability.)} $\mathcal{S}\ne\emptyset$ if and only if $\ran\rho\subseteq\ran T^{\dagger}$ (equivalently $\ker T\subseteq\ker\rho$). Under \textup{(H1)} this holds for every $\rho$.
+\end{enumerate}
+\emph{Parts \textup{(ii)}--\textup{(v)} are stated under the standing hypothesis that the solvability condition of \textup{(i)} holds:} $\ran\rho\subseteq\ran T^{\dagger}$ \emph{(automatic under \textup{(H1)}). Remark~\ref{rem:ns-solv} shows each of them fails without it and verifies it at every point of use in this paper.}
+\begin{enumerate}
+\item[\textup{(ii)}] \emph{(The forced block.)} Every $X\in\mathcal{S}$ has the \emph{same} compression to $\mathcal{R}$:
+\[
+P_{\mathcal{R}}\,X\,P_{\mathcal{R}}\;=\;Y\;:=\;\lambda\,(T^{\dagger})^{+}\rho\,\bigl((T^{\dagger})^{+}\bigr)^{\dagger}\;=\;\lambda\,(T^{+})^{\dagger}\rho\,T^{+},
+\]
+a positive semidefinite operator with $\ran Y=(T^{\dagger})^{+}(\ran\rho)\subseteq\mathcal{R}$ and $\rank Y=r$; moreover $Y\in\mathcal{S}$. Under \textup{(H1)}, $Y=\lambda R_n\rho R_n^{\dagger}$ is the canonical lift \eqref{eq:ns-lift}.
+\item[\textup{(iii)}] \emph{(Complete parameterization.)} With respect to $\Hh_{n+1}=\mathcal{R}\oplus\mathcal{R}^{\perp}$,
+\[
+\mathcal{S}\;=\;\left\{\;\begin{pmatrix}Y & B\\ B^{\dagger} & C\end{pmatrix}\;:\;\ran B\subseteq\ran Y,\;\; C\succeq B^{\dagger}Y^{+}B\;\right\},
+\]
+where $B:\mathcal{R}^{\perp}\to\mathcal{R}$ and $C=C^{\dagger}$ on $\mathcal{R}^{\perp}$ are otherwise arbitrary: the precise Schur-complement condition on the free blocks is $C-B^{\dagger}Y^{+}B\succeq0$. The admissible pairs $(B,C)$ form a convex set with nonempty interior in --- hence of the full real dimension $p^{2}+2rp$ of --- the parameter space $\{B:\ran B\subseteq\ran Y\}\times\{C=C^{\dagger}\}$; under \textup{(H1)} with growing interfaces, $p=d_{n+1}-d_n$ and this is $\ge(d_{n+1}-d_n)^2$.
+\item[\textup{(iv)}] \emph{(Structure, ranks, canonical element.)} $\mathcal{S}$ is a nonempty closed convex set. The element $B=0$, $C=0$ (i.e.\ $X=Y$) is simultaneously: the unique element supported in $\ran T$; the unique trace-minimal element; and (under \textup{(H1)}) the canonical lift. Every $X\in\mathcal{S}$ satisfies
+\[
+\rank X\;=\;r+\rank\bigl(C-B^{\dagger}Y^{+}B\bigr),
+\]
+so $\rank X$ ranges exactly over $\{r,r+1,\dots,r+p\}$, the value $r+j$ being attained precisely on the stratum where the Schur complement has rank $j$; in particular $\rank X=r$ if and only if $C=B^{\dagger}Y^{+}B$.
+\item[\textup{(v)}] \emph{(Uniqueness.)} Under the standing hypothesis, $|\mathcal{S}|=1$ if and only if $T$ is surjective. In particular, whenever $d_{n+1}>d_n$ (growth) and the step is solvable, uniqueness fails, and it fails by exactly the free data of \textup{(iii)}. Without the standing hypothesis only one implication survives: if $T$ is surjective then $|\mathcal{S}|\le1$, with $\mathcal{S}=\{Y\}$ when $\ker T\subseteq\ker\rho$ and $\mathcal{S}=\emptyset$ otherwise; a wide surjective $T$ with $\ker T\not\subseteq\ker\rho$ has $|\mathcal{S}|=0$, so the unqualified biconditional is false outside the solvable regime.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) \emph{Necessity:} if $X\in\mathcal{S}$ and $Tu=0$ then $\lambda\langle u,\rho u\rangle=\langle Tu,XTu\rangle=0$, and $\rho\succeq0$ gives $\rho u=0$; thus $\ker T\subseteq\ker\rho$, i.e.\ $\ran\rho=(\ker\rho)^{\perp}\subseteq(\ker T)^{\perp}=\ran T^{\dagger}$. \emph{Sufficiency:} assume $\ran\rho\subseteq\ran T^{\dagger}$. The operator $Y$ of (ii) is positive semidefinite by its square form and satisfies, using $T^{\dagger}(T^{\dagger})^{+}=P_{\ran T^{\dagger}}$,
+\[
+T^{\dagger}YT=\lambda\,P_{\ran T^{\dagger}}\,\rho\,P_{\ran T^{\dagger}}=\lambda\rho .
+\]
+(ii) If $X,X'\in\mathcal{S}$ then $T^{\dagger}(X-X')T=0$, i.e.\ $\langle Tu,(X-X')Tv\rangle=0$ for all $u,v$; since $\{Tu\}$ spans $\mathcal{R}$, the compressions of $X$ and $X'$ to $\mathcal{R}$ agree (this much needs no hypothesis). As $\ran(T^{\dagger})^{+}=\ran T$, $Y$ is supported in $\mathcal{R}$, and $Y\in\mathcal{S}$ by the sufficiency computation of (i) --- the standing hypothesis enters exactly here --- so the common compression equals $P_{\mathcal{R}}YP_{\mathcal{R}}=Y$. Range and rank: $Y=(MM^{\dagger})$ with $M=\sqrt{\lambda}(T^{\dagger})^{+}\rho^{1/2}$, so $\ran Y=\ran M=(T^{\dagger})^{+}(\ran\rho)$; and $\ker(T^{\dagger})^{+}=\ker T$ meets $\ran\rho^{1/2}=\ran\rho\subseteq\ran T^{\dagger}=(\ker T)^{\perp}$ trivially --- the standing hypothesis again --- so $\rank Y=\rank M=r$.
+(iii) Since $\ran T=\mathcal{R}$ we have $T=P_{\mathcal{R}}T$, so $T^{\dagger}XT=T^{\dagger}(P_{\mathcal{R}}XP_{\mathcal{R}})T$: the equation constrains only the block $P_{\mathcal{R}}XP_{\mathcal{R}}$, which by (ii) must equal $Y$; conversely any Hermitian $X$ with that block satisfies $T^{\dagger}XT=T^{\dagger}YT=\lambda\rho$ by (i). Membership in the PSD cone is then exactly Lemma~\ref{lem:ns-albert} with $A=Y$. Dimension: after fixing frames $B$ is an arbitrary complex $r\times p$ matrix ($2rp$ real parameters, using $\rank Y=r$) and $C$ an arbitrary Hermitian $p\times p$ matrix ($p^{2}$ real parameters) subject to the Schur inequality, whose solution set contains the interior point $(B,C)=(0,\mathbb{1})$.
+(iv) Convexity and closedness: $\mathcal{S}$ is the intersection of an affine subspace with the PSD cone; nonempty since $Y\in\mathcal{S}$. Support: if $\ran X\subseteq\mathcal{R}$ then $X=P_{\mathcal{R}}XP_{\mathcal{R}}=Y$. Trace: $\operatorname{tr}X=\operatorname{tr}Y+\operatorname{tr}C\ge\operatorname{tr}Y$, with equality iff $C=0$, which by $0=C\succeq B^{\dagger}Y^{+}B\succeq0$ forces $(Y^{+})^{1/2}B=0$, hence $B=P_{\ran Y}B=Y^{1/2}(Y^{+})^{1/2}B=0$. Ranks: the displayed formula is the rank clause of Lemma~\ref{lem:ns-albert} with $A=Y$ and $\rank Y=r$ from (ii); the value $r+j$ is attained by $B=0$ and $C$ positive semidefinite of rank $j$ on $\mathcal{R}^{\perp}$, and both extreme statements ($\rank X=r$ iff Schur equality; $\rank X\le r+p$) are immediate from the formula.
+(v) If $T$ is surjective, $\mathcal{R}^{\perp}=0$, so every $X\in\mathcal{S}$ equals its own compression $Y$: $\mathcal{S}=\{Y\}$, nonempty by the standing hypothesis. If $T$ is not surjective, $Y+\varepsilon P_{\mathcal{R}^{\perp}}\in\mathcal{S}$ for every $\varepsilon>0$, distinct from $Y$. Unconditional addendum: for surjective $T$ the compression argument of (ii) --- which used no hypothesis --- identifies any two elements of $\mathcal{S}$ outright, so $|\mathcal{S}|\le1$, and (i) decides between $|\mathcal{S}|=1$ and $\mathcal{S}=\emptyset$.
+\end{proof}
+
+\begin{remark}[The standing hypothesis is necessary --- and available at every point of use]\label{rem:ns-solv}
+Two small examples calibrate (ii)--(v). \textbf{(a)} $T=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ on $\mathbb{C}^2$, $\rho=\mathbb{1}_2$, $\lambda=1$ (note $d_{n+1}=d_n$: inside the growth regime). Here $\ker T=\mathbb{C}e_2\not\subseteq\ker\rho=0$, so $\mathcal{S}=\emptyset$ by (i): indeed $T^{\dagger}XT=X_{11}\,e_1e_1^{\dagger}$ can never equal $\mathbb{1}_2$. Nevertheless $Y=e_1e_1^{\dagger}$ is perfectly well defined, with $\rank Y=1<2=r$, breaking the rank clause of (ii); the right-hand set of (iii) is nonempty (it contains $X=Y$, i.e.\ $B=0$, $C=0$) while $\mathcal{S}$ is empty, breaking the set equality --- $Y$ solves only the \emph{projected} equation, with residual $\|T^{\dagger}YT-\lambda\rho\|=1$; and the ``nonempty'' clause of (iv) fails. \textbf{(b)} $T=(1\;\;0):\mathbb{C}^2\to\mathbb{C}$, surjective but not injective, $\rho=\mathbb{1}_2$: again $\mathcal{S}=\emptyset$, so ``surjective $\Rightarrow|\mathcal{S}|=1$'' is false and only the stated $|\mathcal{S}|\le1$ survives (here $d_{n+1}<d_n$, which the growth regime excludes but the Setting deliberately does not assume). Both examples are reproduced to machine precision in the verification script (Remark~\ref{rem:ns-verified}). No application in this paper is affected: under (H1) the hypothesis holds for every $\rho$ (part (i)); in the general theory it is supplied explicitly by the stable-range support condition $\ran\rho_n\subseteq S^{(n)}=\ran\widetilde T_n^{\dagger}$ (Theorem~\ref{thm:ns-support}(vi), Corollary~\ref{cor:ns-effective}); and in the stationary reduction $T$ is invertible, so $\ker T=0$.
+\end{remark}
+
+\begin{corollary}[Global structure: the tower of completions]\label{cor:ns-tower}
+Assume \textup{(H1)} and fix $\{\lambda_n\}$ and a nonzero $\rho_0\succeq0$. The set $\mathfrak{F}(\rho_0)$ of coherent families extending $(\rho_0,\{\lambda_n\})$ is nonempty and convex, and the assignment $\{\rho_n\}\mapsto\{(B_n,C_n)\}_{n\ge0}$ of Theorem~\ref{thm:ns-onestep}(iii) at each step is a bijection onto the tower of completion data: at stage $n$, given $(\rho_0,\dots,\rho_n)$, the pair $(B_n,C_n)$ ranges over the (nonempty) Albert constraint set determined by $Y_n=\lambda_nR_n\rho_nR_n^{\dagger}$ --- solvability being automatic under \textup{(H1)} regardless of the earlier choices --- every infinite sequence of choices produces a coherent family, and distinct sequences produce distinct families. The parameter space is naturally stratified by rank profiles $\{r_n\}$ (Corollary~\ref{cor:ns-rank}): writing $p_n:=d_{n+1}-d_n$ and $s_n:=r_{n+1}-r_n\in\{0,\dots,p_n\}$ for the rank increment chosen at stage $n$, the stage-$n$ data along a fixed profile ranges over a set of real dimension
+\[
+2\,r_n\,p_n\;+\;s_n\,(2p_n-s_n)
+\]
+($B_n$ free over $\ran B_n\subseteq\ran Y_n$: $2r_np_n$ real parameters; the Schur complement $S_n=C_n-B_n^{\dagger}Y_n^{+}B_n$ a rank-$s_n$ PSD matrix on a $p_n$-dimensional space: $s_n(2p_n-s_n)$ real parameters), the top stratum $s_n=p_n$ recovering the full Albert dimension $p_n^2+2r_np_n$. The accumulated freedom through stage $N$ along a fixed profile is $\sum_{n<N}\bigl[2r_np_n+s_n(2p_n-s_n)\bigr]$ real parameters --- the dimension \emph{along a fixed rank profile of a stratified set}, since the $r_n$ themselves depend on the earlier choices --- and $\mathfrak{F}(\rho_0)$ is an \emph{infinite-dimensional convex family} whenever $d_{n+1}>d_n$ infinitely often.
+\end{corollary}
+
+\begin{proof}
+Forward induction: under (H1) Theorem~\ref{thm:ns-onestep}(i) makes every step solvable regardless of the previous choices (so the standing hypothesis of (ii)--(v) holds at each step), and (iii) parameterizes each step's solutions bijectively by $(B_n,C_n)$; a family determines its blocks and conversely, and distinct data at the first differing stage give distinct kernels there. Convexity: for fixed $\{\lambda_n\}$ the defining conditions are affine in $\{\rho_n\}$ intersected with products of PSD cones and the affine condition $\rho_0$ fixed; a convex combination $t\rho_n+(1-t)\rho_n'$ of two families has positive trace at every stage, hence is nonzero. Stratum dimensions: for fixed $s_n$, the map $(B_n,C_n)\mapsto(B_n,S_n)$ is an affine bijection at each $B_n$, $B_n$ ranges over the complex $r_n\times p_n$ matrices ($2r_np_n$ real dimensions), and the Hermitian PSD matrices of rank $s_n$ on a $p_n$-dimensional space form a manifold of real dimension $s_n(2p_n-s_n)$ (Cholesky-type parameterization $G G^{\dagger}$, $G\in\mathbb{C}^{p_n\times s_n}$ of full rank, modulo $U(s_n)$: $2p_ns_n-s_n^2$).
+\end{proof}
+
+\begin{remark}[What the right-inverse freedom does and does not buy]\label{rem:ns-K}
+The lifts $\rho_{n+1}=\lambda_n\widetilde R_n\rho_n\widetilde R_n^{\dagger}$ over all right inverses $\widetilde R_n=R_n+K_n$ (Lemma~\ref{lem:ns-rightinv}) realize exactly the \emph{minimal-rank} stratum of Theorem~\ref{thm:ns-onestep}(iii)--(iv): a computation with $P_{\mathcal{R}}K_n=0$ gives blocks $B=\lambda_nR_n\rho_nK_n^{\dagger}$ and $C=\lambda_nK_n\rho_nK_n^{\dagger}=B^{\dagger}Y^{+}B$ (Schur equality --- by the rank formula of Theorem~\ref{thm:ns-onestep}(iv), precisely the stratum $\rank\rho_{n+1}=\rank\rho_n$), and as $K_n$ ranges over all admissible maps, $B$ ranges over all operators with $\ran B\subseteq\ran Y$. The strictly-positive Schur-complement solutions --- genuinely new mass on the unreachable subspace $(\ran T_n)^{\perp}$ --- are \emph{not} of right-inverse form: rank growth is a boundary-condition input, not a transport artifact.
+\end{remark}
+
+\begin{corollary}[All ranks, all rank profiles]\label{cor:ns-rank}
+Assume \textup{(H1)}. A coherent family with $\rank\rho_n=r_n$ for all $n$ exists if and only if
+\[
+1\le r_0\le d_0,\qquad r_n\le r_{n+1}\le r_n+(d_{n+1}-d_n)\quad(n\ge0).
+\]
+In particular constant-rank families of every rank $k\le d_0$ exist (canonical lifts), full-rank families $\rho_n\succ0$ exist (take $\rho_0\succ0$ and $C_n\succ0$ on each $(\ran T_n)^{\perp}$), and rank-one families --- the $\mathbb{C}$SG corner, Theorem~\ref{thm:charge}(iii) --- exist through every ray. This answers the rank question of Open Problem~\ref{prob:non-stationary} under \textup{(H1)}: every admissible profile is realized, and ``the'' rank of an inverse limit is a property of the selected family, not of the equation.
+\end{corollary}
+
+\begin{proof}
+Necessity: Lemma~\ref{lem:ns-elementary}(iii) and the rank formula of Theorem~\ref{thm:ns-onestep}(iv) ($\rank\rho_{n+1}\le r_n+p_n$ with $p_n=d_{n+1}-d_n$ under (H1), where every step is solvable). Sufficiency: at each step choose $B_n=0$ and $C_n$ PSD of rank $r_{n+1}-r_n$ on $(\ran T_n)^{\perp}$.
+\end{proof}
+
+% ----------------------------------------------------------------------
+\subsection*{Non-uniqueness: generic, unavoidable, and minimal}
+
+\begin{proposition}[Non-uniqueness is generic and unavoidable]\label{prop:ns-nonunique}
+Suppose that at some stage $n$: \textup{(a)} $d_{n+1}>\rank T_n$ --- as holds at every strictly growing step $d_{n+1}>d_n$, since $\rank T_n\le d_n$; and \textup{(b)} \textup{(H1)} holds for all $m>n$. Let $(\rho_0,\dots,\rho_n)$ be a coherent segment satisfying the one-step solvability condition
+\[
+\ker T_n\subseteq\ker\rho_n
+\]
+of Theorem~\ref{thm:ns-onestep}(i) --- without which the segment admits \emph{no} extension whatsoever, and which is automatic if \textup{(H1)} holds at stage $n$ as well. Then the coherent families extending the segment form a nonempty convex set containing an affinely embedded family of real dimension at least
+\[
+(d_{n+1}-\rank T_n)^2\;\ge\;\max\bigl\{\,1,\;(d_{n+1}-d_n)^2\,\bigr\},
+\]
+already from the stage-$(n+1)$ freedom alone (the lower bound $1$ comes from hypothesis \textup{(a)}; the comparison with $(d_{n+1}-d_n)^2$ from $\rank T_n\le d_n$). Conversely: if every $T_m$ is surjective, then every step's solution set is at most a singleton (Theorem~\ref{thm:ns-onestep}(v), unconditional part), so a coherent family, when it exists, is uniquely determined by $(\rho_0,\{\lambda_m\})$; while if some nonzero $T_m$ fails to be surjective, then some solvable stage-$m$ datum (e.g.\ any nonzero $\rho_m\succeq0$ supported in $\ran T_m^{\dagger}$) admits multiple one-step extensions. Under \textup{(H1)}, where every step from every datum is solvable and surjectivity coincides with invertibility, hence with $d_{m+1}=d_m$: \emph{uniqueness of the one-step extension at every stage holds precisely in the no-growth regime --- growth and non-uniqueness are the same phenomenon.} Without \textup{(H1)} the correct growth variable is not $d_{n+1}-d_n$ but the stable-range jump $\dim S^{(n+1)}-\dim S^{(n)}$ of Corollary~\ref{cor:ns-effective} below.
+\end{proposition}
+
+\begin{proof}
+By the solvability hypothesis the standing hypothesis of Theorem~\ref{thm:ns-onestep}(ii)--(v) holds at step $n$, so by (iii) the one-step extensions are parameterized by Albert data on $\mathcal{R}_n^{\perp}=(\ran T_n)^{\perp}$, of dimension $p=d_{n+1}-\rank T_n\ge1$ by (a). The choices $B=0$, $C=\varepsilon\mathbb{1}+H$ with $H$ Hermitian, $\|H\|\le\varepsilon$, form an affinely embedded family of real dimension $p^2$ of distinct one-step extensions $\rho_{n+1}$. Each extends to an infinite coherent family by Theorem~\ref{thm:ns-lift} applied to the chain $\{T_m\}_{m\ge n+1}$ with initial datum $\rho_{n+1}$, using hypothesis (b); families differing at stage $n+1$ are distinct, and prefixing the given segment preserves coherence. Convexity and nonemptiness of the full extension set are as in Corollary~\ref{cor:ns-tower}. Converse: the surjective case is the unconditional clause of Theorem~\ref{thm:ns-onestep}(v); for a nonzero non-surjective $T_m$, the datum $\rho_m:=P_{\ran T_m^{\dagger}}\ne0$ is solvable, and (v) under the (satisfied) standing hypothesis yields at least the two extensions $Y$ and $Y+\varepsilon P_{(\ran T_m)^{\perp}}$. Under (H1): a square injective map is invertible and an injective map with $d_{m+1}>d_m$ is never surjective, so ``every $T_m$ surjective'' $\Leftrightarrow$ ``$d_{m+1}=d_m$ for all $m$''.
+\end{proof}
+
+\begin{proposition}[Minimal counterexample: $|\Sigma_0|=1\to|\Sigma_1|=2$]\label{ex:ns-minimal}
+Take $d=(1,2,2,2,\dots)$, $T_0=\begin{pmatrix}1\\1\end{pmatrix}$ (one parent, two children, both weights $1$), $T_n=\mathbb{1}_2$ for $n\ge1$, $\rho_0=1$, $\lambda_n\equiv1$. The stage-$0$ equation is $\sum_{ij}(\rho_1)_{ij}=1$ and the later equations are $\rho_{n+1}=\rho_n$. In the orthonormal basis $u=\tfrac{1}{\sqrt2}(1,1)^{\mathsf T}$, $v=\tfrac{1}{\sqrt2}(1,-1)^{\mathsf T}$ of $\Hh_1$ (so $\ran T_0=\mathbb{C}u$), the complete solution set is
+\[
+\rho_1 \;=\; \tfrac12\,uu^{\dagger} + b\,uv^{\dagger} + \overline{b}\,vu^{\dagger} + s\,vv^{\dagger},
+\qquad (b,s)\in\mathbb{C}\times\mathbb{R},\quad s\ge 2|b|^2,
+\]
+a three-real-parameter convex family, each member of which is a coherent family extending the \emph{same} $\rho_0$ with the \emph{same} $\lambda$'s. Explicit representatives in the standard basis:
+\[
+\rho_1^{(t)}=\begin{pmatrix}t&0\\0&1-t\end{pmatrix}\ (t\in[0,1]),\qquad
+\rho_1^{(a)}=\frac14\begin{pmatrix}1&1\\1&1\end{pmatrix},
+\]
+with ranks $1$ (endpoints, and $\rho^{(a)}$) and $2$ (interior). All members have the same compression $\tfrac12uu^{\dagger}$ onto $\ran T_0$, as Theorem~\ref{thm:ns-onestep}(ii) requires. By contrast, with $d\equiv1$ ($T_n$ nonzero scalars $t_n$) the equation $|t_n|^2\rho_{n+1}=\lambda_n\rho_n$ determines the family uniquely from $(\rho_0,\{\lambda_n\})$. \emph{Under \textup{(H1)}} --- where a square step is invertible --- \emph{the first dimension jump is both necessary and sufficient for non-uniqueness}, and $1\to2$ already exhibits it in the maximal (three-parameter) form. Without \textup{(H1)} dimension jumps are neither necessary nor sufficient for non-uniqueness --- a rank-deficient square step can open the same freedom at constant dimension, and future non-injectivity can pin a genuine jump shut (Remark~\ref{rem:ns-chains}(c)) --- and the invariant exactly equivalent to non-uniqueness is the stable-range jump of Corollary~\ref{cor:ns-effective}.
+\end{proposition}
+
+\begin{proof}
+$T_0^{\dagger}XT_0=\sum_{ij}X_{ij}$, which equals $1$ for each listed matrix; positivity and ranks are immediate; $\langle u,\rho_1^{(t)}u\rangle=\tfrac12(t+(1-t))=\tfrac12=\langle u,\rho_1^{(a)}u\rangle$. The parameterized form is Theorem~\ref{thm:ns-onestep}(iii) with $Y=\tfrac12uu^{\dagger}$, $Y^{+}=2uu^{\dagger}$ (the standing hypothesis holds: $T_0$ is injective): the Schur condition reads $s\ge2|b|^2$. The scalar chain is elementary; the (H1) claim follows from Proposition~\ref{prop:ns-nonunique} (an injective square step is surjective, an injective strictly-growing step is not); the two failure modes without (H1) are exhibited in Remark~\ref{rem:ns-chains}(c).
+\end{proof}
+
+% ----------------------------------------------------------------------
+\subsection*{The record family, unitarity, and truncation drift}
+
+\begin{proposition}[The naive family: $\rho_n=\mathbb{1}$ works iff the growth is scaled-isometric]\label{prop:ns-naive}
+The record-matching family $\rho_n=\mathbb{1}_{d_n}$ (all $n$) is coherent for some $\{\lambda_n\}$ if and only if
+\[
+T_n^{\dagger}T_n=\lambda_n\,\mathbb{1}_{d_n}\quad\text{for all }n,
+\]
+i.e.\ each $T_n=\sqrt{\lambda_n}\,V_n$ with $V_n$ an isometry. Equivalently: the columns $\{T_ne_\sigma\}_{\sigma\in\Sigma_n}$ --- the future amplitude profiles of the interface states --- are pairwise orthogonal with equal norms.
+\end{proposition}
+
+\begin{proof}
+Substitute $\rho_n=\rho_{n+1}=\mathbb{1}$ in \eqref{eq:ns-flow}. Both directions are the same line.
+\end{proof}
+
+\begin{remark}[Why unitary quantum mechanics never sees the condition; the drift]\label{rem:ns-drift}
+Unitary quantum mechanics is the case $d_n$ constant and $T_n$ unitary, so $T_n^{\dagger}T_n=\mathbb{1}$ identically: record matching \eqref{eq:djs} is coherent with $\lambda\equiv1$, which is why consistency across truncations never surfaces as an axiom there --- unitarity supplies it silently, as Section~\ref{sec:flow} observed; the growing-interface version $T_n=\sqrt{\lambda_n}V_n$ (isometries into enlarging spaces) is the dilation-theoretic form of the same statement, so ``unitarity with a growing environment'' also never sees it. A generic growth transfer operator fails on both counts at once: damped weights make column norms unequal, and shared children (Remark~\ref{rem:ns-inject}) make distinct parents' futures non-orthogonal, so $T_n^{\dagger}T_n$ is far from $\lambda\mathbb{1}$. By Lemma~\ref{lem:ns-elementary}(iv) the pullbacks $\Lambda_{N,n}^{-1}A_{N,n}^{\dagger}\,\mathbb{1}\,A_{N,n}$ do form a coherent segment for each fixed $N$ --- but a different one for each $N$, and no single infinite family: the observed truncation drift of the decorated Rideout--Sorkin instance (stage-2 measure ratios $49.40,\ 40.36,\ 30.57,\ 22.17$ across $N=2,\dots,5$, Section~\ref{sec:instance}) is precisely the $N$-dependence of $A_{N,n}^{\dagger}A_{N,n}$ for a non-isometric cocycle. The drift is the distance from unitarity --- a diagnosis, not an inconsistency of the framework, and the reason the consistency equation has content at all.
+\end{remark}
+
+% ----------------------------------------------------------------------
+\subsection*{The general case: exact support and uniqueness criteria}
+
+\begin{theorem}[Existence in the general (non-injective) case]\label{thm:ns-support}
+Make no injectivity assumption. Define the \emph{stable ranges}
+\[
+S^{(n)}\;:=\;\bigcap_{m>n}\ran A_{m,n}^{\dagger}\;\subseteq\;\Hh_n .
+\]
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(Stabilization.)} $\ran A_{m,n}^{\dagger}$ is non-increasing in $m$ and stabilizes: there is $m_*(n)<\infty$ with $S^{(n)}=\ran A_{m,n}^{\dagger}$ for all $m\ge m_*(n)$; moreover $\dim S^{(n)}=\lim_{m\to\infty}\rank A_{m,n}$, the asymptotic rank of the cocycle.
+\item[\textup{(ii)}] \emph{(Recursion.)} $S^{(n)}=T_n^{\dagger}\bigl(S^{(n+1)}\bigr)$ for every $n$.
+\item[\textup{(iii)}] \emph{(Necessity.)} Every coherent family satisfies $\ran\rho_n\subseteq S^{(n)}$ for all $n$.
+\item[\textup{(iv)}] \emph{(Sufficiency; constrained canonical lift.)} Conversely, for every nonzero $\rho_0\succeq0$ with $\ran\rho_0\subseteq S^{(0)}$ and every $\{\lambda_n>0\}$ there is a coherent family extending $(\rho_0,\{\lambda_n\})$: with $\widetilde T_n:=P_{S^{(n+1)}}T_n$,
+\[
+\rho_{n+1}\;:=\;\lambda_n\,(\widetilde T_n^{\dagger})^{+}\,\rho_n\,\bigl((\widetilde T_n^{\dagger})^{+}\bigr)^{\dagger}
+\]
+is PSD, satisfies \eqref{eq:ns-flow} with the \emph{true} $T_n$, preserves rank, and has $\ran\rho_{n+1}\subseteq S^{(n+1)}$, so the recursion closes.
+\item[\textup{(v)}] \emph{(Nontriviality.)} A nonzero coherent family exists if and only if $A_{m,0}\ne0$ for every $m$ (the cocycle never dies); and $\max\{\rank\rho_0\}=\dim S^{(0)}$, attained by $\rho_0=P_{S^{(0)}}$.
+\item[\textup{(vi)}] \emph{(Continuability of one-step solutions.)} A solution $\rho_{n+1}\in\mathcal{S}$ of the single step $n$ extends to an infinite coherent family if and only if $\ran\rho_{n+1}\subseteq S^{(n+1)}$; and the set of such continuable solutions is exactly the solution set of Theorem~\ref{thm:ns-onestep} for the compressed operator $\widetilde T_n$, regarded as a map into the ambient space $S^{(n+1)}$, whose standing hypothesis is satisfied because $\ran\rho_n\subseteq S^{(n)}=\ran\widetilde T_n^{\dagger}$: forced block on $\ran\widetilde T_n$, free Albert data on $S^{(n+1)}\ominus\ran\widetilde T_n$ --- a space of dimension $\dim S^{(n+1)}-\dim S^{(n)}$, since $\rank\widetilde T_n=\dim\ran\widetilde T_n^{\dagger}=\dim S^{(n)}$.
+\item[\textup{(vii)}] \emph{(Reduction.)} Under \textup{(H1)} every $A_{m,n}$ is injective, $S^{(n)}=\Hh_n$, and (iii)--(vi) reduce to Theorems~\ref{thm:ns-lift} and~\ref{thm:ns-onestep}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) $A_{m+1,n}=T_mA_{m,n}$ gives $\ker A_{m+1,n}\supseteq\ker A_{m,n}$, i.e.\ $\ran A_{m+1,n}^{\dagger}\subseteq\ran A_{m,n}^{\dagger}$. A non-increasing sequence of subspaces of a finite-dimensional space has non-increasing integer dimensions, hence stabilizes; once dimensions agree, nested subspaces coincide, so the intersection equals the stable value, whose dimension is $\lim_m\rank A_{m,n}$.
+(ii) For $m\ge n+2$, $A_{m,n}^{\dagger}=T_n^{\dagger}A_{m,n+1}^{\dagger}$, so $\ran A_{m,n}^{\dagger}=T_n^{\dagger}(V_m)$ with $V_m:=\ran A_{m,n+1}^{\dagger}$; the $m=n+1$ term $\ran T_n^{\dagger}$ is redundant, since $T_n^{\dagger}(V_m)\subseteq\ran T_n^{\dagger}$. The $V_m$ decrease and stabilize at $S^{(n+1)}$ by (i), so the sets $T_n^{\dagger}(V_m)$ decrease and stabilize at $T_n^{\dagger}(S^{(n+1)})$, and the intersection of a decreasing stabilizing sequence is its stable value. (The exchange of image and intersection is exactly what stabilization licenses; in infinite dimensions this step can fail.)
+(iii) Lemma~\ref{lem:ns-elementary}(iv): $\rho_n=\Lambda_{m,n}^{-1}A_{m,n}^{\dagger}\rho_mA_{m,n}$, so $\ran\rho_n\subseteq\ran A_{m,n}^{\dagger}$ for every $m>n$.
+(iv) Induction with invariant $\ran\rho_n\subseteq S^{(n)}$. By (ii), $\ran\widetilde T_n^{\dagger}=\ran(T_n^{\dagger}P_{S^{(n+1)}})=T_n^{\dagger}(S^{(n+1)})=S^{(n)}\supseteq\ran\rho_n$. Then: $\rho_{n+1}\succeq0$; $\ran\rho_{n+1}\subseteq\ran(\widetilde T_n^{\dagger})^{+}=\ran\widetilde T_n\subseteq S^{(n+1)}$; and, because $\rho_{n+1}$ is supported in $S^{(n+1)}$,
+\[
+T_n^{\dagger}\rho_{n+1}T_n=(P_{S^{(n+1)}}T_n)^{\dagger}\rho_{n+1}(P_{S^{(n+1)}}T_n)=\widetilde T_n^{\dagger}\rho_{n+1}\widetilde T_n
+=\lambda_n\,P_{\ran\widetilde T_n^{\dagger}}\,\rho_n\,P_{\ran\widetilde T_n^{\dagger}}=\lambda_n\rho_n ,
+\]
+using $\widetilde T_n^{\dagger}(\widetilde T_n^{\dagger})^{+}=P_{\ran\widetilde T_n^{\dagger}}$ and the invariant. Rank: $\ker(\widetilde T_n^{\dagger})^{+}=\ker\widetilde T_n=(\ran\widetilde T_n^{\dagger})^{\perp}=(S^{(n)})^{\perp}$ meets $\ran\rho_n$ trivially, so $\rank\rho_{n+1}=\rank\rho_n\ge1$.
+(v) By (i), $S^{(0)}=\ran A_{m_*,0}^{\dagger}$, which is nonzero iff $A_{m_*,0}\ne0$ iff $\rank A_{m,0}\ge1$ for all $m$ (ranks are non-increasing). If $S^{(0)}=0$, (iii) forces $\rho_0=0$: no family. If $S^{(0)}\ne0$, (iv) with $\rho_0=P_{S^{(0)}}$ gives one of rank $\dim S^{(0)}$; (iii) caps the rank.
+(vi) ($\Rightarrow$) is (iii) at stage $n+1$; ($\Leftarrow$) is (iv) started at stage $n+1$. For the identification: if $\ran X\subseteq S^{(n+1)}$ then $T_n^{\dagger}XT_n=\widetilde T_n^{\dagger}X\widetilde T_n$ (insert $X=P_{S^{(n+1)}}XP_{S^{(n+1)}}$), so $X$ solves the true step iff it solves the $\widetilde T_n$-step, and Theorem~\ref{thm:ns-onestep} applies verbatim with ambient space $S^{(n+1)}$; its standing hypothesis is $\ran\rho_n\subseteq\ran\widetilde T_n^{\dagger}$, which holds since $\ran\widetilde T_n^{\dagger}=S^{(n)}$ as computed in (iv). The dimension of the free-data space: $\rank\widetilde T_n=\rank\widetilde T_n^{\dagger}=\dim S^{(n)}$, so $\dim\bigl(S^{(n+1)}\ominus\ran\widetilde T_n\bigr)=\dim S^{(n+1)}-\dim S^{(n)}$.
+(vii) Injective compositions are injective, so $\ran A_{m,n}^{\dagger}=\Hh_n$ for all $m$.
+\end{proof}
+
+\begin{corollary}[Exact uniqueness criterion: stable-range jumps]\label{cor:ns-effective}
+No injectivity assumed. Set
+\[
+q_n\;:=\;\dim S^{(n+1)}-\dim S^{(n)}\;\ge\;0
+\]
+(non-negative since $S^{(n)}=T_n^{\dagger}(S^{(n+1)})$ is a linear image of $S^{(n+1)}$): the jump of the asymptotic cocycle rank.
+\begin{enumerate}
+\item[\textup{(i)}] A coherent segment $(\rho_0,\dots,\rho_n)$ extends to an infinite coherent family if and only if $\ran\rho_n\subseteq S^{(n)}$.
+\item[\textup{(ii)}] In that case the stage-$(n+1)$ kernels of its extensions are exactly the continuable solutions of Theorem~\ref{thm:ns-support}(vi); they are parameterized bijectively by Albert data $(B,C)$ on $S^{(n+1)}\ominus\ran\widetilde T_n$, a space of dimension $q_n$, and form a convex set of real dimension $q_n^2+2\,r_n\,q_n$, where $r_n=\rank\rho_n$.
+\item[\textup{(iii)}] Consequently the stage-$(n+1)$ extension is unique if and only if $q_n=0$. Globally, for admissible initial data ($\rho_0\ne0$, $\ran\rho_0\subseteq S^{(0)}$, $\{\lambda_n\}$ fixed), the coherent families extending $\rho_0$ are in bijection with sequences $\{(B_n,C_n)\}_{n\ge0}$ of such completion data; the family through $\rho_0$ is \emph{unique} if and only if $q_n=0$ for all $n$, i.e.\ if and only if $\dim S^{(n)}=\dim S^{(0)}$ for all $n$: \emph{uniqueness holds precisely when the asymptotic rank of the cocycle never jumps.}
+\item[\textup{(iv)}] \emph{(Reductions.)} Under \textup{(H1)}, $S^{(n)}=\Hh_n$ and $q_n=d_{n+1}-d_n$: the criterion becomes ``raw growth'', recovering Proposition~\ref{prop:ns-nonunique} and Corollary~\ref{cor:ns-tower}. In the stationary invertible case $\dim S^{(n)}$ is constant, $q_n\equiv0$, and the criterion returns the total uniqueness of Proposition~\ref{prop:ns-stationary}(i).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) Necessity: any extension is a coherent family whose stage-$n$ kernel is $\rho_n$, so Theorem~\ref{thm:ns-support}(iii) applies. Sufficiency: Theorem~\ref{thm:ns-support}(iv) started at stage $n$ extends the segment forward (the given segment supplies stages $\le n$).
+(ii) By Theorem~\ref{thm:ns-support}(vi) the continuable stage-$(n+1)$ values are the solutions of the compressed problem for $\widetilde T_n:\Hh_n\to S^{(n+1)}$, whose standing hypothesis holds; Theorem~\ref{thm:ns-onestep}(iii) then parameterizes them bijectively by Albert data on $S^{(n+1)}\ominus\ran\widetilde T_n$, of dimension $q_n$ by the rank identity of (vi), and (iii) there gives the real dimension $q_n^2+2rq_n$ with $r=\rank Y_n=r_n$ (the compressed forced block has rank $r_n$ by Theorem~\ref{thm:ns-onestep}(ii), the standing hypothesis being satisfied). Each such value $X$ is nonzero ($\rank X\ge\rank Y_n=r_n\ge1$) and, being supported in $S^{(n+1)}$, extends onward by (i) at stage $n+1$.
+(iii) If $q_n=0$ the Albert data is trivial and the continuable extension is the forced block alone; if $q_n\ge1$, the choices $C=\varepsilon P$ already give a continuum. For the bijection: given a family $\{\rho_m\}$ extending $\rho_0$, each $\rho_{n+1}$ has $\ran\rho_{n+1}\subseteq S^{(n+1)}$ (Theorem~\ref{thm:ns-support}(iii)), hence is a continuable one-step value and corresponds to unique data $(B_n,C_n)$ by (ii); conversely, any sequence of choices generates, by induction, kernels that are PSD, nonzero, coherent, and supported in the stable ranges, i.e.\ a coherent family; distinct sequences first differ at some stage $n$, where Theorem~\ref{thm:ns-onestep}(iii) makes the corresponding kernels distinct. The uniqueness clause follows since a telescoping sum gives $\dim S^{(n)}=\dim S^{(0)}+\sum_{m<n}q_m$ with all $q_m\ge0$.
+(iv) Under (H1): Theorem~\ref{thm:ns-support}(vii). Stationary: $A_{m,n}=T^{m-n}$ invertible, $S^{(n)}=\Hh$, $q_n=0$.
+\end{proof}
+
+\begin{remark}[Three instructive chains]\label{rem:ns-chains}
+\textbf{(a) Cocycle death.} $\Hh_n=\mathbb{C}^2$, $T_0=e_1e_1^{\dagger}=\left(\begin{smallmatrix}1&0\\0&0\end{smallmatrix}\right)$, $T_1=e_2e_2^{\dagger}=\left(\begin{smallmatrix}0&0\\0&1\end{smallmatrix}\right)$: $A_{2,0}=0$, so $S^{(0)}=0$ and no coherent family exists --- although each single step is separately solvable from suitable data (e.g.\ $\rho_1=e_1e_1^{\dagger}$ solves step $0$ from $\rho_0=e_1e_1^{\dagger}$, but step $1$ then forces $\rho_1\in\mathbb{C}\,e_2e_2^{\dagger}$, a contradiction with $\langle e_1,\rho_1e_1\rangle>0$). Existence is an inverse-limit property, invisible stepwise.
+\textbf{(b) The future constrains the past.} $T_0=\mathbb{1}_2$ (invertible!), $T_n=e_1e_1^{\dagger}$ for $n\ge1$: then $S^{(0)}=\ran(A_{2,0}^{\dagger})=\mathbb{C}e_1\subsetneq\Hh_0$. Admissibility of $\rho_0$ is a property of the entire future cocycle, not of the first step: the support condition is genuinely nonlocal in $n$.
+\textbf{(c) Support pinning restores rigidity; jumps at constant dimension open it.} In chain (b), $S^{(n)}=\mathbb{C}e_1$ for all $n$, so $q_n\equiv0$ and Corollary~\ref{cor:ns-effective} makes the family unique up to gauge: $\rho_n=c_n\,e_1e_1^{\dagger}$ with $c_{n+1}=\lambda_nc_n$. Two companions calibrate the criterion against raw dimension counting. First, a \emph{jump without growth}: $T_0=e_1e_1^{\dagger}$, $T_m=\mathbb{1}_2$ for $m\ge1$ (all $d_n=2$) has $\dim S^{(0)}=1$, $\dim S^{(1)}=2$, so $q_0=1$: the admissible $\rho_0=e_1e_1^{\dagger}$ has a three-real-parameter ($q_0^2+2r_0q_0=3$) family of continuable stage-$1$ extensions --- non-uniqueness with no dimension jump. Second, \emph{growth without a jump}: $T_0=e_1:\mathbb{C}\to\mathbb{C}^2$ followed by $T_m=e_1e_1^{\dagger}$ ($m\ge1$) has $d_1=2>1=d_0$ but $\dim S^{(0)}=\dim S^{(1)}=1$, $q_0=0$: the stage-$1$ kernel is pinned to $\mathbb{C}e_1e_1^{\dagger}$ and the family through $\rho_0=1$ is unique up to gauge. Non-uniqueness is governed by the stable-range jump $q_n$ (Corollary~\ref{cor:ns-effective}), not by $d_{n+1}-d_n$: strong non-injectivity in the future can collapse the Gell-Mann--Hartle freedom back to a point, and a rank-deficient present can open it without any growth. \emph{Growth of effective (stable-range) dimension, not of raw interface dimension, is the precise source of non-uniqueness.}
+\end{remark}
+
+% ----------------------------------------------------------------------
+\subsection*{Stationary reduction: where the rigidity was hiding}
+
+\begin{proposition}[Stationary reduction]\label{prop:ns-stationary}
+Let $\Sigma_n=\Sigma$ and $T_n=T$ invertible on $\Hh=\ell^2(\Sigma)$ (the boundary case $d_{n+1}=d_n$ of the growth regime).
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(Total step rigidity; the lift produces everything.)} $T$ is surjective and every step is solvable ($\ker T=0$), so each one-step solution set is a single point (Theorem~\ref{thm:ns-onestep}(v)) and the unique right inverse is $R=(T^{\dagger})^{-1}$ (Lemma~\ref{lem:ns-rightinv}). Consequently, for every $\rho_0\succeq0$ nonzero and every $\{\lambda_n\}$ there is \emph{exactly one} coherent family through $\rho_0$, namely the canonical lift in closed form
+\[
+\rho_n\;=\;\Lambda_{n,0}\,(T^{-n})^{\dagger}\,\rho_0\,T^{-n},
+\]
+which moreover extends two-sidedly to all $n\in\mathbb{Z}$. Existence is unconstrained ($S^{(n)}=\Hh$, Theorem~\ref{thm:ns-support}(vii)) and uniqueness is total ($q_n\equiv0$, Corollary~\ref{cor:ns-effective}(iv)): the non-stationary dichotomy ``backward determinism, forward freedom'' degenerates because forward transport becomes deterministic as well.
+\item[\textup{(ii)}] \emph{(The stationary theorem = the fixed-point locus.)} The family of \textup{(i)} is \emph{constant}, $\rho_n\equiv\rho_0$ with $\lambda_n\equiv\lambda$, if and only if $T^{\dagger}\rho_0T=\lambda\rho_0$ --- the consistency equation \eqref{eq:flow} --- if and only if (Theorem~\ref{thm:class}) $\rho_0=\sum_{|\mu|^2=\lambda}\rho_\mu$ is supported on the geometric eigenspaces of $T^{\dagger}$ at modulus $\sqrt{\lambda}$ with no cross-eigenvalue components. More generally, for a quasi-constant family $\rho_n=c_n\rho_0$ ($c_n>0$), constancy of direction forces the ratio
+\[
+\lambda'\;:=\;\lambda_n\,c_n/c_{n+1}
+\]
+to be independent of $n$, and $\rho_0$ to be a fixed point, $T^{\dagger}\rho_0T=\lambda'\rho_0$, with $\lambda'$ quantized among the peripheral moduli $\{|\mu|^2\}$; the multipliers then obey $c_{n+1}/c_n=\lambda_n/\lambda'$, which is constant precisely when the prescribed $\lambda_n$ are --- for non-constant $\lambda_n$ a quasi-constant family simply re-gauges them (Lemma~\ref{lem:ns-elementary}(i)). \emph{The peripheral-support constraint is therefore not a constraint on coherent families at all, even in the stationary regime: it is the fixed-point condition that singles out the direction-constant ones.} It also quantizes $\lambda'$; for genuinely non-constant families the $\lambda$'s are free gauge --- the spectral quantization of $\lambda$ is likewise an artifact of stationarity.
+\item[\textup{(iii)}] \emph{(What boundedness buys: rotation on the peripheral circle.)} Fix $\lambda_n\equiv\lambda$ and let $\{\rho_n\}_{n\in\mathbb{Z}}$ be the two-sided family of \textup{(i)}. Then $\sup_{n\in\mathbb{Z}}\|\rho_n\|<\infty$ if and only if
+\[
+\ran\rho_0\;\subseteq\;E\;:=\;\bigoplus_{|\mu|^2=\lambda}\ker(T^{\dagger}-\mu),
+\]
+the span of the \emph{geometric} peripheral eigenvectors. In that case, writing $Q_\mu$ for the spectral projections of the (diagonalizable) restriction $T^{\dagger}|_E$ and $\mu=\sqrt{\lambda}e^{i\theta_\mu}$,
+\[
+\rho_n\;=\;\sum_{\mu,\mu'}e^{-in(\theta_\mu-\theta_{\mu'})}\,Q_\mu\,\rho_0\,Q_{\mu'}^{\dagger}
+\]
+is a trigonometric polynomial in $n$: \emph{bounded two-sided families are exactly peripheral support with rotating cross-blocks, and constant families are exactly those whose cross-blocks vanish} (the block-diagonality of Theorem~\ref{thm:class}). Components on generalized eigenvectors of grade $g\ge1$ grow polynomially ($\sim n^{2g}$ in $\|\rho_n\|$), and components off the modulus circle grow exponentially in one time direction.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Surjectivity kills $\mathcal{R}^{\perp}$ and invertibility makes the standing hypothesis of Theorem~\ref{thm:ns-onestep}(ii)--(v) automatic, so only the forced block remains at each step; the closed form satisfies $T^{\dagger}\rho_{n+1}T=\Lambda_{n+1,0}(T^{-n})^{\dagger}\rho_0T^{-n}=\lambda_n\rho_n$, and every family must coincide with it by step uniqueness (backward as well, by Lemma~\ref{lem:ns-elementary}(ii) with $T$ invertible).
+(ii) Substitute $\rho_{n}\equiv\rho_0$ for the first equivalence. For the quasi-constant case, coherence reads $T^{\dagger}\rho_0T=(\lambda_nc_n/c_{n+1})\rho_0$; the left side is independent of $n$ and $\rho_0\ne0$, so $\lambda':=\lambda_nc_n/c_{n+1}$ is independent of $n$ and positive; apply Theorem~\ref{thm:class} to $(\rho_0,\lambda')$, which also quantizes $\lambda'$ among the $|\mu|^2$. The recursion $c_{n+1}=(\lambda_n/\lambda')c_n$ is immediate.
+(iii) Write $\rho_n=M_nM_n^{\dagger}$ with $M_n:=\lambda^{n/2}(T^{\dagger})^{-n}\rho_0^{1/2}$, so $\sup_{n\in\mathbb{Z}}\|\rho_n\|<\infty$ iff every $x\in\ran\rho_0^{1/2}=\ran\rho_0$ obeys the two-sided bound $\|(T^{\dagger})^{k}x\|\le C_x\lambda^{k/2}$ for all $k\in\mathbb{Z}$ --- which is precisely the bound \eqref{eq:twosided}, and the proof of Lemma~\ref{lem:support} uses \emph{only} that bound to conclude that $x$ lies in the span of geometric eigenvectors of $T^{\dagger}$ at modulus $\sqrt{\lambda}$; that argument applies verbatim and gives $\ran\rho_0\subseteq E$, together with the stated growth rates for grade-$g$ and off-circle components. Conversely, $E$ is $T^{\dagger}$-invariant and $T^{\dagger}|_E$ is diagonalizable with all eigenvalue moduli $\sqrt{\lambda}$, so $\|(T^{\dagger})^{k}|_E\|\le\kappa\lambda^{k/2}$ ($k\in\mathbb{Z}$, $\kappa$ the condition number of an eigenbasis of $E$): bounded. The formula: $(T^{\dagger})^{-n}|_E=\sum_\mu\mu^{-n}Q_\mu$, hence
+$\rho_n=\lambda^n\sum_{\mu,\mu'}\mu^{-n}\overline{\mu'}^{\,-n}Q_\mu\rho_0Q_{\mu'}^{\dagger}$, and $\lambda^n\mu^{-n}\overline{\mu'}^{\,-n}=e^{-in(\theta_\mu-\theta_{\mu'})}$ on the circle. Constancy kills exactly the terms with $\theta_\mu\ne\theta_{\mu'}$, i.e.\ the cross-blocks between distinct equal-modulus eigenvalues.
+\end{proof}
+
+\begin{remark}[The lost tool, located precisely]\label{rem:ns-tool}
+The stationary rigidity mechanism is the \emph{two-sided} $\mathbb{Z}$-iteration $(T^{\dagger})^{\pm k}$ in the proof of Lemma~\ref{lem:support}: it needs $(T^{\dagger})^{-1}$. For growing interfaces $T_n^{\dagger}$ is a wide matrix with $\dim\ker T_n^{\dagger}\ge d_{n+1}-d_n>0$; there is no backward iteration of adjoints --- equivalently, no deterministic forward transport of kernels --- and with the $\mathbb{Z}$-action gone, the entire peripheral constraint evaporates, leaving the convex freedom of Theorem~\ref{thm:ns-onestep}. What survives of the stationary argument is exactly its forward half, Lemma~\ref{lem:ns-elementary}(iv). Summary: \emph{stationary consistency is a $\mathbb{Z}$-action on kernels, and its orbits are rigid; non-stationary consistency is an $\mathbb{N}$-indexed inverse system, deterministic backward and free forward, and its inverse limit is a convex set whose dimension is counted exactly by the stable-range jumps $q_n$.} Proposition~\ref{prop:ns-stationary}(iii) also identifies the non-stationary fingerprint of the peripheral circle that \emph{does} survive selection: rotating cross-blocks of a $J$-paired conjugate eigenvalue pair --- a bounded oscillation of the within-block splitting with growing block mass is exactly what a two-sided-bounded, non-constant family looks like, and is what the decorated Rideout--Sorkin kernels exhibit numerically through $N=7$ (Section~\ref{sec:instance}).
+\end{remark}
+
+\begin{remark}[Deflation: existence and uniqueness dissolve into selection]\label{rem:ns-selection}
+Open Problem~\ref{prob:non-stationary} asked for existence, uniqueness, and the rank of nontrivial inverse limits. The answers are now: \emph{existence} --- yes, for every nonzero initial kernel and every $\lambda$-sequence under (H1) (Theorem~\ref{thm:ns-lift}), and in general exactly on the stable range, $\ran\rho_0\subseteq S^{(0)}$ (Theorem~\ref{thm:ns-support}); \emph{rank} --- every admissible profile occurs (Corollary~\ref{cor:ns-rank}); \emph{uniqueness} --- governed exactly by the stable-range jumps: it fails at stage $n{+}1$ precisely when $q_n\ge1$ (Corollary~\ref{cor:ns-effective}), in particular at every strictly growing step under (H1), and it fails by precisely the convex freedom of Theorem~\ref{thm:ns-onestep}(iii). That freedom has an exact physical name: the free blocks live on $\ker T_n^{\dagger}=(\ran T_n)^{\perp}$, the directions of the stage-$(n+1)$ interface reached by no stage-$n$ history; components of $\rho_{n+1}$ there are invisible to every event of stage $\le n$ and constrain only the deeper future. The matching kernel is a Gell-Mann--Hartle final boundary condition~\cite{GMH}, and the consistency equation is its \emph{transport law}: it propagates final data backward uniquely (Lemma~\ref{lem:ns-elementary}(ii)) and leaves it free forward --- the same time-asymmetry, backward-deterministic and forward-free, that a final condition must have if it arrives from the future. The stationary theorem's rigidity was never about consistency per se: it was the demand that one kernel and one $\lambda$ serve at every stage (Proposition~\ref{prop:ns-stationary}(ii)), a stationarity requirement that growth makes unavailable. So the open problem's ``existence and uniqueness'' question dissolves, and this deflation is itself the answer: \emph{consistency alone does not pin the family, any more than unitarity pins the final state of ordinary quantum mechanics; the physical content of the non-stationary theory is which family} --- a selection problem. Distinguished candidates are already visible in the structure proved here: the canonical (trace-minimal, no-data-from-nowhere) lift supported in $\ran T_n$; and inverse-limit selection --- pull a terminal condition back from stage $N$ (always a coherent segment, Lemma~\ref{lem:ns-elementary}(iv)) and let $N\to\infty$ --- which is exactly the procedure of the numerics, whose directional convergence onto a rank-two $J$-paired dominant block is evidence that a distinguished, physically selected family exists. Formulating and proving that selection principle --- dominance, attractors, and the non-stationary analogue of the conservation-law theorem (Theorem~\ref{thm:charge}) --- is the task of the companion component; what is settled here is that the selection, not the consistency, is where the physics lives.
+\end{remark}
+
+\begin{remark}[Verification]\label{rem:ns-verified}
+All constructions and all calibrating counterexamples of this section are verified to machine precision on randomized and hand-built instances by an accompanying scratchpad script (\texttt{ns\_checks\_v2.py}, deliberately independent of the repository suite): coherence residuals $\lesssim10^{-8}$ for canonical and modified-right-inverse lifts over growing chains at ranks $1$--$3$, with rank preservation, canonical ranges inside $\ran T_n$ and modified ranges genuinely outside; uniqueness of the forced compression, PSD-ness and solvability of the full Albert parameterization, trace minimality, and the rank formula $\rank X=r+\rank(C-B^{\dagger}Y^{+}B)$ on every stratum; both empty-$\mathcal{S}$ counterexamples of Remark~\ref{rem:ns-solv}, with residual exactly $1$ for the projected pseudo-solution; the minimal $1\!\to\!2$ example including the Schur boundary $s\ge2|b|^2$; coherence of $\rho=\mathbb{1}$ for scaled isometries and its failure (relative deviation $0.63$) for a generic tall $T$; the stable-range recursion $S^{(n)}=T_n^{\dagger}(S^{(n+1)})$ on random non-injective chains, the cocycle-death and support-pinning chains, and constrained lifts through non-injective chains with support and rank preservation; the effective criterion of Corollary~\ref{cor:ns-effective} --- $q_0=1$ with its three-real-parameter continuable freedom on the rank-deficient square chain, rigidity at $q\equiv0$; the corrected quasi-constant clause ($\lambda'$ constant to $10^{-15}$ while $c_{n+1}/c_n$ oscillates); the stationary dichotomy (bounded rotating peripheral families, constant block-diagonal ones, one-sided exponential blow-up off the circle, and the $\sim n^{2}$ norm growth of a grade-one Jordan component); and the Cauchy--Binet identity $\det(T^{\dagger}T)=\sum_I|\det T[I,:]|^2$ behind the analytic injectivity certificate of Lemma~\ref{lem:ns-matching}.
+\end{remark}
