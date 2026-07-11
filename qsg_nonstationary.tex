@@ -1,0 +1,383 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{problem}[theorem]{Open Problem}
+
+\newcommand{\Hh}{\mathcal{H}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\title{The non-stationary consistency equation:\\ structure, abundance, support, and a conditional conservation law}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Working draft --- July 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The consistency theory of quantum sequential growth (Paper III of this program~\cite{consistency}) leaves one problem crowned above the others: the non-stationary consistency equation $T_n^{\dagger}\rho_{n+1}T_n = \lambda_n\rho_n$ over growing interface spaces, where the transfer operators are tall and never invertible. This note settles its foundational layer and maps what remains. \emph{Structure}: coherent families are exactly chains of isometries between the stage histories spaces; ranks never decrease --- the Hilbert space of a consistent growing universe never shrinks --- and the histories space of the whole growth is an inductive limit whose dynamics is unitary precisely when the ranks stabilize. \emph{Abundance}: the recursion is backward-deterministic and forward-branching; solutions exist for every admissible initial kernel, the one-step solution set is completely parameterized, and uniqueness holds if and only if the asymptotic cocycle rank never jumps --- so the open problem's ``existence and uniqueness'' dissolves into \emph{selection} of a Gell-Mann--Hartle final boundary condition. \emph{Support}: the below-rate half of the stationary peripheral support lemma survives growth through positivity and the trace gauge; the above-rate half provably fails (an explicit family charges a direction growing strictly faster than its rate); restoring stationarity recovers the full lemma \emph{with the invertibility hypothesis removed} --- a strengthening of the published stationary result. \emph{Conservation law}, conditionally: for uniformly dominated, balanced cocycles the slow directions assemble into a convergent forward-invariant bundle, top-rate families live on its orthocomplement where the growth reduces to an invertible cocycle of bounded condition number, symmetry content is conserved along the bundle, truncation kernels select a canonical family (unique for rank one --- the non-stationary Doob transform; an orbit for the rotating rank-two clock, whose within-block ratio provably oscillates without converging), and the decorated Rideout--Sorkin $N\le7$ signature becomes a falsifiable test with sharp predictions at $N=8,9$. All constructions and counterexamples are verified numerically by a standalone script.
+\end{abstract}
+
+\begin{center}
+\emph{Companion working note to Paper III~\cite{consistency}; not yet part of the numbered series.}\\[2pt]
+\emph{\small Sections 2--4 condense results proved and adversarially machine-verified in the accompanying working notes; Section 5 is new in this draft. Numerical checks: \texttt{nonstationary\_checks.py} (standalone; not part of the seventeen-script suite).}
+\end{center}
+
+\section{Introduction}\label{sec:intro}
+
+Paper III~\cite{consistency} showed that for a growth decoherence system in the stationary regime, truncation-consistency of the decoherence functional is the fixed-point equation $T^{\dagger}\rho T = \lambda\rho$, classified its solutions (peripheral support), and derived a conservation-law theorem: the histories Hilbert space counts degenerate peripheral modes. Its Open Problem 1 asks for the genuinely growing case: interfaces $\Sigma_n$ with $|\Sigma_{n+1}| \ge |\Sigma_n|$, transfer operators $T_n\colon \ell^2(\Sigma_n)\to\ell^2(\Sigma_{n+1})$, and the inverse system
+\begin{equation}\label{eq:nsflow}
+T_n^{\dagger}\,\rho_{n+1}\,T_n \;=\; \lambda_n\,\rho_n, \qquad \rho_n \succeq 0,\ \rho_n \ne 0,\ \lambda_n > 0 \qquad (n \ge 0),
+\end{equation}
+with ``existence, uniqueness, and the rank of nontrivial inverse limits'' open. We call a solution of~\eqref{eq:nsflow} a \emph{coherent family}. The stationary proofs lean twice on invertibility of $T$ --- once forming the backward iterate, once silently through constancy of $\rho$ --- and tall operators have neither. This note is an audit of what survives, what fails, what replaces it, and what must be assumed to recover a conservation law.
+
+The answers, in brief. Write $A_{m,n} := T_{m-1}\cdots T_n$ and $\Lambda_{m,n} := \prod_{j=n}^{m-1}\lambda_j$.
+
+\emph{(1) Structure} (Section~\ref{sec:structure}). Coherence is equivalent to a chain of \emph{isometries} $V_n \colon \ran\rho_n \to \ran\rho_{n+1}$ with $\rho_{n+1}^{1/2}T_n = \sqrt{\lambda_n}\,V_n\rho_n^{1/2}$. Hence $\rank\rho_{n+1} \ge \rank\rho_n$ always: no consistent growing universe loses histories-space dimensions. Decohered directions stay decohered, the norm identity iterates exactly along the cocycle, and the stage GNS spaces assemble into an inductive-limit Hilbert space whose dynamics is the isometry chain, unitary precisely when the ranks stabilize.
+
+\emph{(2) Abundance} (Section~\ref{sec:existence}). The recursion is backward-deterministic ($\rho_n$ is a function of $\rho_{n+1}$) and forward-branching. Under injectivity of the $T_n$ every initial kernel and every rate sequence extends to a coherent family, by an explicit right-inverse lift; the one-step solution set is a completely parameterized convex body (a positive-semidefinite matrix-completion problem); and the exact uniqueness criterion is spectral-geometric: the family through admissible initial data is unique if and only if the \emph{stable-range dimension} $\dim\bigcap_{m>n}\ran(A_{m,n}^{\dagger})$ never jumps. Existence and uniqueness, as posed, dissolve: consistency does not pick the theory; it parameterizes the freedom of a final boundary condition in the sense of Gell-Mann and Hartle~\cite{GMH}. The physical question is \emph{selection}.
+
+\emph{(3) Support} (Section~\ref{sec:support}). For trace-normalized families, positivity replaces invertibility in one direction only: $\rho_n$ annihilates every direction whose cocycle growth falls below the $\Lambda$-rate by a vanishing factor, giving a singular-value rank bound; but --- unlike the stationary case --- $\rho_n$ \emph{may} charge directions growing strictly faster than its rate (explicit counterexample), so no unconditional above-rate exclusion exists. The audit of the stationary proof is asymmetric and surprising: the half that used invertibility survives growth (positivity and the trace gauge stand in for $T^{-1}$), while the invertibility-free half is the one that dies --- it secretly used constancy of $\rho$. Restoring constancy alone recovers the full stationary support lemma for \emph{arbitrary, possibly singular} square $T$: a strengthening of the published lemma consonant with the program's thesis that the physical transition operators are singular.
+
+\emph{(4) A conditional conservation law} (Section~\ref{sec:bundle}). For cocycles that are uniformly dominated at index $k$, balanced, and aligned (Definition~\ref{def:dsba}), the codimension-$k$ slow subspaces converge geometrically to a forward-invariant slow bundle $S_n$; top-rate normalized families are supported on $E_n := S_n^{\perp}$; the growth compresses to an \emph{invertible} $k\times k$ cocycle on $E_n$ with uniformly bounded condition number, where the theory has stationary-grade rigidity: bundle families are in bijection with initial kernels, a compatible symmetry has conserved isotypic multiplicities (the non-stationary conservation law), truncation kernels select a canonical family, and for $k = 2$ with genuinely rotating reduced dynamics the canonical object is an \emph{orbit}: the within-block eigenvalue ratio oscillates boundedly and provably fails to converge --- the non-stationary clock, and the mechanism behind the decorated Rideout--Sorkin $N \le 7$ oscillation. Section~\ref{sec:rs} turns this into a falsifiable test at $N = 8, 9$.
+
+Everything in Sections~\ref{sec:structure}--\ref{sec:support} is unconditional. Section~\ref{sec:bundle} is conditional on cocycle hypotheses stated explicitly and checkable numerically; Section~\ref{sec:open} records what remains open, including whether the decorated Rideout--Sorkin cocycle satisfies them. Following the program's methodological rule, no finite-$N$ trend is extrapolated: conditional statements are labelled as such, and every construction and counterexample below is pinned by the accompanying script.
+
+\section{Structure: coherence is an isometry chain}\label{sec:structure}
+
+Throughout, all spaces are finite-dimensional complex Hilbert spaces, $d_n := |\Sigma_n|$, and the $T_n$ are \emph{arbitrary} linear maps unless stated otherwise: no result of this section assumes injectivity, surjectivity, or invertibility. For $\rho \succeq 0$ we use $\ker\rho^{1/2} = \ker\rho$ and $\ran\rho^{1/2} = \ran\rho = (\ker\rho)^{\perp}$, and write $\Hh_n := \ran\rho_n$ for the stage-$n$ support space (the GNS histories space is its reachable part; see Remark~\ref{rem:reach}).
+
+\begin{lemma}[Norm identity]\label{lem:norm}
+For a coherent family, $\|\rho_{n+1}^{1/2}T_nx\|^2 = \lambda_n\|\rho_n^{1/2}x\|^2$ for all $x$, and, iterating,
+\begin{equation}\label{eq:iter}
+\bigl\|\rho_m^{1/2}A_{m,n}x\bigr\|^2 \;=\; \Lambda_{m,n}\,\bigl\|\rho_n^{1/2}x\bigr\|^2 \qquad (m > n).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+$\|\rho_{n+1}^{1/2}T_nx\|^2 = \langle T_nx, \rho_{n+1}T_nx\rangle = \lambda_n\langle x,\rho_nx\rangle$; iterate along the product.
+\end{proof}
+
+\begin{theorem}[Polar form]\label{thm:polar}
+$\{\rho_n,\lambda_n\}$ is a coherent family if and only if for each $n$ there is an isometry $V_n \colon \ran\rho_n \to \ran\rho_{n+1}$ (isometric on $\ran\rho_n$, image inside $\ran\rho_{n+1}$) with
+\begin{equation}\label{eq:nspolar}
+\rho_{n+1}^{1/2}\,T_n \;=\; \sqrt{\lambda_n}\;V_n\,\rho_n^{1/2},
+\end{equation}
+and $V_n$ is uniquely determined on $\ran\rho_n$.
+\end{theorem}
+
+\begin{proof}
+Set $A := \lambda_n^{-1/2}\rho_{n+1}^{1/2}T_n$. Coherence at step $n$ reads $A^{\dagger}A = \rho_n = (\rho_n^{1/2})^{\dagger}\rho_n^{1/2}$, so by Douglas factorization~\cite{Douglas} $A = V_n\rho_n^{1/2}$ with $V_n$ isometric on $\ran\rho_n^{1/2} = \ran\rho_n$; and $\ran A \subseteq \ran\rho_{n+1}^{1/2} = \ran\rho_{n+1}$. Uniqueness on $\ran\rho_n$: $V_n\rho_n^{1/2}v$ is determined by $A$. Conversely,~\eqref{eq:nspolar} gives $T_n^{\dagger}\rho_{n+1}T_n = \lambda_n\rho_n^{1/2}V_n^{\dagger}V_n\rho_n^{1/2} = \lambda_n\rho_n$.
+\end{proof}
+
+Unlike the stationary case, $V_n$ maps between \emph{different} spaces and need not be onto: it is an isometric \emph{embedding}. That single change of type is the structural content of growth.
+
+\begin{proposition}[Kernels; rank monotonicity]\label{prop:rank}
+For any coherent family: \textup{(i)} $\ker T_n \subseteq \ker\rho_n$ and $T_n(\ker\rho_n) \subseteq \ker\rho_{n+1}$ --- decohered directions stay decohered; \textup{(ii)} $\rank\rho_{n+1} \ge \rank\rho_n$, with equality iff $V_n$ is onto $\ran\rho_{n+1}$; \textup{(iii)} the recursion is backward-deterministic ($\rho_n = \lambda_n^{-1}T_n^{\dagger}\rho_{n+1}T_n$) and forward-branching: a forward step from $\rho_n$ exists iff $\ker T_n \subseteq \ker\rho_n$, and its solution set is described in Theorem~\ref{thm:onestep}.
+\end{proposition}
+
+\begin{proof}
+(i) Both from Lemma~\ref{lem:norm}: $x \in \ker T_n$ gives $\lambda_n\|\rho_n^{1/2}x\|^2 = 0$; $x \in \ker\rho_n$ gives $\rho_{n+1}^{1/2}T_nx = 0$. (ii) $V_n$ is injective on $\ran\rho_n$ into $\ran\rho_{n+1}$; equality iff onto. (iii) Backward determinism is the equation itself; the forward criterion is Theorem~\ref{thm:onestep}(i).
+\end{proof}
+
+\begin{theorem}[Inductive-limit histories space]\label{thm:limit}
+The chain $(\Hh_n, V_n)$ is a directed system of Hilbert spaces along isometric embeddings; let $\Hh_{\infty} := \varinjlim \Hh_n$. \textup{(i)} Each $\Hh_n$ embeds isometrically in $\Hh_{\infty}$ compatibly with the $V_n$. \textup{(ii)} The consistent dynamics is the chain $\{V_n\}$; all stage inner products rotate coherently, which is exactly the mechanism by which unitarity makes the endpoint-matched functional of unitary quantum mechanics truncation-independent. \textup{(iii)} The stage maps are eventually unitary iff the ranks eventually stabilize; in that branch $\Hh_{\infty} \cong \Hh_{n_0}$ for large $n_0$. The stabilized dynamics need not be stationary: the $V_m$ need not be equal or scalar, and the $\lambda_m$ need not be constant --- \emph{non-stationary change lives in the stage maps}, quantifying the ``where dynamics lives'' remark of~\cite{consistency}.
+\end{theorem}
+
+\begin{proof}
+Standard inductive limit of Hilbert spaces along isometries; (iii) is Proposition~\ref{prop:rank}(ii) plus finite-dimensionality.
+\end{proof}
+
+\begin{proposition}[Identity kernels]\label{prop:identity}
+The constant family $\rho_n = \mathbb{1}$, with rates $\lambda_n$, is coherent iff $T_n^{\dagger}T_n = \lambda_n\mathbb{1}$ for every $n$, i.e.\ iff each $\lambda_n^{-1/2}T_n$ is an isometry. There is no dimensional obstruction on growing interfaces (tall isometries exist); the failure of record matching on the decorated Rideout--Sorkin instance --- the truncation drift $49.40 \to 22.17$ of~\cite{consistency} --- is \emph{dynamical}: its transfer operators are not scaled isometries.
+\end{proposition}
+
+\begin{proof}
+Immediate from~\eqref{eq:nsflow} with $\rho \equiv \mathbb{1}$.
+\end{proof}
+
+\begin{remark}[Reachability]\label{rem:reach}
+The equivalence ``coherent family $=$ single decoherence functional on the growth event algebra, with $\lambda_n = Z_{n+1}/Z_n$'' holds verbatim when every stage sector is reachable from the seed (true by construction on the decorated Rideout--Sorkin instance, where sectors are enumerated by the growth); without reachability only the reachable compression of~\eqref{eq:nsflow} is forced, and there is an explicit two-sector counterexample. Full statements and proofs are in the working notes.
+\end{remark}
+
+\section{Abundance: existence is cheap, uniqueness is rank stability}\label{sec:existence}
+
+\begin{theorem}[Right-inverse lift]\label{thm:lift}
+Suppose each $T_n$ is injective (equivalently $T_n^{\dagger}$ surjective). Then for every nonzero $\rho_0 \succeq 0$ and every rate sequence $\{\lambda_n > 0\}$ there is a coherent family extending $\rho_0$: choose any right inverse $R_n$ of $T_n^{\dagger}$ (e.g.\ $R_n = T_n(T_n^{\dagger}T_n)^{-1}$) and set
+\begin{equation}\label{eq:lift}
+\rho_{n+1} \;:=\; \lambda_n\,R_n\,\rho_n\,R_n^{\dagger}.
+\end{equation}
+The lift is PSD, preserves rank, and adding to it any PSD operator supported on $(\ran T_n)^{\perp}$ preserves coherence while growing the rank: every rank profile compatible with monotonicity and the dimension bounds is attained.
+\end{theorem}
+
+\begin{proof}
+$T_n^{\dagger}\rho_{n+1}T_n = \lambda_n(T_n^{\dagger}R_n)\rho_n(T_n^{\dagger}R_n)^{\dagger} = \lambda_n\rho_n$ since $T_n^{\dagger}R_n = \mathbb{1}$; $R_n$ is injective (it has a left inverse), so rank is preserved. If $K \succeq 0$ with $\ran T_n \subseteq \ker K$ then $T_n^{\dagger}KT_n = 0$.
+\end{proof}
+
+\begin{theorem}[One-step solution set; abridged]\label{thm:onestep}
+Fix $T := T_n$, $\rho := \rho_n \succeq 0$ nonzero, $\lambda > 0$, and let $\mathcal{S} := \{X \succeq 0 : T^{\dagger}XT = \lambda\rho\}$. \textup{(i)} $\mathcal{S} \ne \emptyset$ iff $\ker T \subseteq \ker\rho$. Under that hypothesis: \textup{(ii)} every $X \in \mathcal{S}$ has the same compression to $\ran T$, namely $Y := \lambda\,(T^{+})^{\dagger}\rho\,T^{+}$, itself a solution, of the same rank as $\rho$; \textup{(iii)} relative to $\ell^2(\Sigma_{n+1}) = \ran T \oplus (\ran T)^{\perp}$,
+\[
+\mathcal{S} \;=\; \Bigl\{\begin{pmatrix} Y & B\\ B^{\dagger} & C\end{pmatrix} : \ran B \subseteq \ran Y,\ \ C \succeq B^{\dagger}Y^{+}B \Bigr\},
+\]
+a closed convex set with $\rank X = \rank\rho + \rank(C - B^{\dagger}Y^{+}B)$; \textup{(iv)} $|\mathcal{S}| = 1$ iff $T$ is surjective --- so at every genuine growth step, solvable extension is non-unique by exactly the free blocks of \textup{(iii)}.
+\end{theorem}
+
+The minimal example makes the freedom concrete: $T = \binom{1}{0}\colon \mathbb{C}\to\mathbb{C}^2$, $\rho = 1$, $\lambda = 1$; the solutions are all $\bigl(\begin{smallmatrix}1 & b\\ \bar b & c\end{smallmatrix}\bigr)$ with $c \ge |b|^2$ --- a three-real-parameter convex family through the canonical lift $b = c = 0$.
+
+\begin{theorem}[Exact uniqueness criterion; abridged]\label{thm:unique}
+No injectivity assumed. Let $S^{(n)} := \bigcap_{m > n}\ran(A_{m,n}^{\dagger})$ (the \emph{stable range}: the part of stage $n$ visible to the arbitrarily distant future) and $q_n := \dim S^{(n+1)} - \dim S^{(n)} \ge 0$. \textup{(i)} A coherent segment through stage $n$ extends to an infinite family iff $\ran\rho_n \subseteq S^{(n)}$. \textup{(ii)} The extensions branch at stage $n$ by a convex set of real dimension $q_n^2 + 2\,q_n\rank\rho_n$. \textup{(iii)} The family through admissible initial data is unique iff $q_n = 0$ for all $n$: \emph{uniqueness holds precisely when the asymptotic cocycle rank never jumps}. Under injectivity, $q_n = d_{n+1} - d_n$ and the criterion is raw growth; in the stationary invertible case $q_n \equiv 0$ and total uniqueness returns.
+\end{theorem}
+
+Three consequences deserve emphasis (proofs and the instructive chains in the working notes). \emph{Cocycle death}: existence is an inverse-limit property invisible stepwise --- a chain whose composite eventually vanishes admits no coherent family though every step is separately solvable. \emph{The future constrains the past}: admissibility of $\rho_0$ depends on the entire future cocycle through $S^{(0)}$, not on the first step. \emph{Growth of effective, not raw, dimension is the source of freedom}: strong non-injectivity in the future can collapse the branching to a point at constant interface size, and rank-deficiency can open branching without any growth.
+
+\begin{remark}[Deflation: from existence to selection]\label{rem:deflation}
+Read physically, Theorems~\ref{thm:lift}--\ref{thm:unique} answer Open Problem 1 of~\cite{consistency} by dissolving half of it. Coherent families always exist (given the mild support condition), and are as far from unique as the stable range grows: the solution set at each step is exactly the freedom of a final density matrix arriving from the future, in the time-neutral generalized quantum mechanics of~\cite{GMH}. \emph{Consistency is not a selection principle in the growing regime}; it is the kinematics of selection. The stationary equation is rigid only because stationarity forces the same $\rho$ to absorb infinitely many constraints at once (Proposition~\ref{prop:constancy} makes this precise). What replaces the peripheral classification is a two-part story: an unconditional support constraint (Section~\ref{sec:support}), and a canonical choice made by the growth itself through its truncation kernels (Section~\ref{sec:bundle}). The right-inverse lift is generically \emph{not} that canonical choice: backward iteration runs at the bottom of the spectrum (verified numerically); only pullback limits select the top.
+\end{remark}
+
+\section{Support: what positivity buys, and what the arrow costs}\label{sec:support}
+
+Normalize $\tr\rho_n = 1$ (the physical gauge: $\lambda_n = Z_{n+1}/Z_n$).
+
+\begin{theorem}[Forward-decay exclusion]\label{thm:forward}
+For any coherent family and all $m > n$, $x$:
+\begin{equation}\label{eq:master}
+\bigl\|\rho_n^{1/2}x\bigr\|^2 \;\le\; \frac{\tr\rho_m}{\Lambda_{m,n}}\;\|A_{m,n}x\|^2 .
+\end{equation}
+Hence, normalized: every $x$ with $\liminf_m \|A_{m,n}x\|/\Lambda_{m,n}^{1/2} = 0$ lies in $\ker\rho_n$; since $\ker\rho_n$ is a subspace, the span of all such slow directions is annihilated, i.e.\ $\supp\rho_n \perp \operatorname{span}(\text{slow set})$. (The slow set itself need not be a subspace; the conclusion needs only that the kernel is.)
+\end{theorem}
+
+\begin{proof}
+By~\eqref{eq:iter} and $\rho_m \preceq (\tr\rho_m)\mathbb{1}$: $\Lambda_{m,n}\|\rho_n^{1/2}x\|^2 = \langle A_{m,n}x, \rho_mA_{m,n}x\rangle \le (\tr\rho_m)\|A_{m,n}x\|^2$.
+\end{proof}
+
+\begin{theorem}[No above-rate exclusion]\label{thm:noback}
+The stationary lemma's other half fails without constancy: there are coherent families charging directions that grow strictly faster than their rate. Take $d_n \equiv 2$, $T_n = \operatorname{diag}(2,1)$ (invertible!), $\lambda_n \equiv 1$, and $x_n := (T^{\dagger})x_{n+1}$ built backward from any mixed vector, extended forward by preimages; then $\rho_n = x_nx_n^{\dagger}$ (normalized) is exactly coherent, its rate tends to $1$, and its support overlaps the rate-$2$ direction at every stage (overlap $0.97$ at $n = 0$ in the pinned instance). Tall strictly-growing variants exist by isometric padding.
+\end{theorem}
+
+\begin{theorem}[Singular rank bound; dominated splitting at the family's rate]\label{thm:rankbound}
+For a normalized coherent family let $k^{*}(n) := \max\{j : \liminf_m \sigma_j(A_{m,n})/\Lambda_{m,n}^{1/2} > 0\}$. Then $\rank\rho_n \le k^{*}(n)$. In particular, if the cocycle is dominated at index $k$ \emph{at this family's rate} --- $\sigma_{k+1}(A_{m,n}) \le Ce^{-\gamma(m-n)}\Lambda_{m,n}^{1/2}$ --- then $\rank\rho_n \le k$ for all $n$. The binding of the rate to the family is essential: a single cocycle can carry a rank-$1$ family at a dominated rate and a rank-$2$ family at a slower rate simultaneously (explicit stationary example in the working notes), so no cocycle-level quantification is true.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+On the span $W_m$ of the right singular vectors of $A_{m,n}$ with index $> k$, inequality~\eqref{eq:master} gives $\langle x,\rho_nx\rangle \le (\sigma_{k+1}(A_{m,n})/\Lambda_{m,n}^{1/2})^2\|x\|^2$; Courant--Fischer bounds $\lambda_{k+1}(\rho_n)$ by the right side, which vanishes along the defining subsequence. No limiting slow bundle is needed: each $W_m$ is used at its own time.
+\end{proof}
+
+\begin{proposition}[Constancy completion; the stationary lemma strengthened]\label{prop:constancy}
+Let $T$ be an arbitrary \emph{square} matrix (singular allowed) and $T^{\dagger}\rho T = \lambda\rho$, $\rho \succeq 0$, $\lambda > 0$. Then $\supp\rho \subseteq \bigoplus_{|\mu|^2 = \lambda}\ker(T^{\dagger} - \mu)$: the full peripheral support lemma of~\cite{consistency}, with the invertibility hypothesis removed.
+\end{proposition}
+
+\begin{proof}[Proof sketch]
+The below-circle half follows from Theorem~\ref{thm:forward} applied to the constant family. The above-circle and Jordan exclusions follow from the \emph{forward} iteration of the polar form alone, $(T^{\dagger})^{k}\rho^{1/2} = \lambda^{k/2}\rho^{1/2}(U^{\dagger})^{k}$ with $U$ unitary on $\ran\rho$, whose left side would grow like $k^{g}|\mu|^{k}$ on any offending component while the right side is exactly $\lambda^{k/2}$-bounded --- constancy, not invertibility, is what lets one operator absorb all stages.
+\end{proof}
+
+\begin{remark}[The audit]\label{rem:audit}
+The stationary proof's two halves fare oppositely under growth. The half that used invertibility (backward iteration, excluding the below-circle spectrum) \emph{survives}, by a different mechanism: positivity plus the trace gauge (Theorem~\ref{thm:forward}). The invertibility-free half (forward iteration, excluding the above-circle spectrum) \emph{dies} (Theorem~\ref{thm:noback}): it secretly used constancy. The arrow of growth costs exactly the above-rate half of the conservation-law structure, and per-family domination (Theorem~\ref{thm:rankbound}) is the hypothesis that buys it back.
+\end{remark}
+
+\section{The dominated balanced regime: a conditional conservation law}\label{sec:bundle}
+
+Sections~\ref{sec:structure}--\ref{sec:support} are unconditional. To recover stationary-grade structure --- a distinguished finite-dimensional carrier, conserved symmetry content, a canonical family --- we now pay with cocycle hypotheses, chosen to be exactly what the decorated Rideout--Sorkin numerics exhibit and what a referee can test.
+
+\begin{definition}[Uniformly dominated balanced cocycle]\label{def:dsba}
+Fix $k \ge 1$. The cocycle $\{A_{m,n}\}$ is \emph{uniformly dominated at index $k$, balanced, and aligned} (hypotheses (G), (B), (A)) if there are constants $C, C', \gamma > 0$, $c_A \in (0,1]$ such that for all $m > n \ge 0$:
+\begin{itemize}
+\item[(G)] \emph{Gap:} $\sigma_{k+1}(A_{m,n}) \le C\,e^{-\gamma(m-n)}\,\sigma_k(A_{m,n})$;
+\item[(B)] \emph{Balance:} $\sigma_1(A_{m,n}) \le C'\,\sigma_k(A_{m,n})$;
+\item[(A)] \emph{Alignment:} $\|A_{m',n}\| \ge c_A\,\|A_{m',m}\|\,\|A_{m,n}\|$ for all $m' > m > n$.
+\end{itemize}
+(A) is the quasi-multiplicativity of norms along the sequence --- the avalanche-principle regime of products of matrices; it holds automatically for cocycles with an exactly invariant balanced fast block, and is testable. Under (B), (A) also yields $\sigma_k(A_{m,n}) \ge (c_A/C')\,\sigma_k(A_{m,m'})$-type chaining used repeatedly below.
+\end{definition}
+
+\subsection{The slow bundle and the reduced cocycle}
+
+Let $E_n^{(m)}$ be the span of the top-$k$ right singular vectors of $A_{m,n}$ and $S_n^{(m)}$ its orthocomplement (codimension-$k$ slow space at horizon $m$). For equal-dimensional subspaces we use the gap metric $\delta(E, E') = \|P_E - P_{E'}\|$, which equals $\|P_{E'}P_{E^{\perp}}\| = \|P_EP_{E'^{\perp}}\|$.
+
+\begin{lemma}[Bundle convergence]\label{lem:bundle}
+Under \textup{(G)(B)(A)}: for all $m' > m > n$,
+\[
+\delta\bigl(E_n^{(m)}, E_n^{(m')}\bigr) \;\le\; K\,e^{-\gamma(m-n)}, \qquad K := C\Bigl(1 + \tfrac{C'}{c_A}\Bigr).
+\]
+Hence $E_n := \lim_m E_n^{(m)}$ exists with $\delta(E_n^{(m)}, E_n) \le Ke^{-\gamma(m-n)}$, and $S_n := E_n^{\perp} = \lim_m S_n^{(m)}$.
+\end{lemma}
+
+\begin{proof}
+Let $v \in S_n^{(m)}$ be a unit vector and $a := P_{E_n^{(m')}}v$, $b := v - a \in S_n^{(m')}$. Then
+\[
+\|A_{m',n}v\| = \|A_{m',m}A_{m,n}v\| \le \|A_{m',m}\|\,\sigma_{k+1}(A_{m,n}),
+\]
+while $\|A_{m',n}v\| \ge \|A_{m',n}a\| - \|A_{m',n}b\| \ge \sigma_k(A_{m',n})\|a\| - \sigma_{k+1}(A_{m',n})$. Rearranging,
+\[
+\|a\| \;\le\; \frac{\|A_{m',m}\|\,\sigma_{k+1}(A_{m,n})}{\sigma_k(A_{m',n})} + \frac{\sigma_{k+1}(A_{m',n})}{\sigma_k(A_{m',n})}.
+\]
+For the first term, (B) gives $\sigma_k(A_{m',n}) \ge \|A_{m',n}\|/C'$ and (A) gives $\|A_{m',n}\| \ge c_A\|A_{m',m}\|\|A_{m,n}\|$, so it is at most $(C'/c_A)\,\sigma_{k+1}(A_{m,n})/\|A_{m,n}\| \le (C'/c_A)\,\sigma_{k+1}/\sigma_k \le (C'C/c_A)e^{-\gamma(m-n)}$. The second term is at most $Ce^{-\gamma(m'-n)} \le Ce^{-\gamma(m-n)}$ by (G). Taking the supremum over $v$ gives $\|P_{E_n^{(m')}}P_{S_n^{(m)}}\| \le Ke^{-\gamma(m-n)}$, which for equal dimensions is the gap distance; the Grassmannian is complete.
+\end{proof}
+
+\begin{lemma}[Growth characterization; forward invariance]\label{lem:invariance}
+Under \textup{(G)(B)(A)}, with $r_{n}(v;m) := \|A_{m,n}v\|/\sigma_k(A_{m,n})$:
+\begin{itemize}
+\item[\textup{(i)}] $S_n = \{v : r_n(v;m) \to 0\}$, with geometric rate uniformly on the unit sphere of $S_n$;
+\item[\textup{(ii)}] $T_nS_n \subseteq S_{n+1}$ and $T_n^{-1}(S_{n+1}) \subseteq S_n$; consequently $T_n$ is injective on $E_n$ and $T_nE_n$ is transverse to $S_{n+1}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) ($\subseteq$) For unit $v \in S_n$, $\|P_{E_n^{(m)}}v\| \le \delta(E_n^{(m)}, E_n) \le Ke^{-\gamma(m-n)}$, so splitting $v$ along $E_n^{(m)} \oplus S_n^{(m)}$: $\|A_{m,n}v\| \le \sigma_1\cdot Ke^{-\gamma(m-n)} + \sigma_{k+1} \le (C'K + C)e^{-\gamma(m-n)}\sigma_k(A_{m,n})$ by (B), (G). ($\supseteq$) If $r_n(v;m)\to0$ then $\sigma_k\|P_{E_n^{(m)}}v\| \le \|A_{m,n}v\| + \sigma_{k+1}$ forces $\|P_{E_n^{(m)}}v\| \to 0$, so $v \perp E_n$.
+(ii) For $v \in S_n$: submultiplicativity gives $\sigma_k(A_{m,n}) \le \|A_{m,n}\| \le C'\|T_n\|\sigma_k(A_{m,n+1})$ by (B), so $r_{n+1}(T_nv;m) \le C'\|T_n\|\,r_n(v;m) \to 0$. Conversely if $T_nv \in S_{n+1}$: (A) with the window $(m, n+1, n)$ gives $\sigma_k(A_{m,n}) \ge (c_A/C')\|A_{m,n+1}\|\|T_n\| \ge (c_A/C')\sigma_k(A_{m,n+1})\|T_n\|$, so $r_n(v;m) \le (C'/(c_A\|T_n\|))\,r_{n+1}(T_nv;m) \to 0$. Injectivity on $E_n$: $T_nx = 0$ puts $x \in T_n^{-1}(S_{n+1}) \subseteq S_n$, and $E_n \cap S_n = 0$; transversality likewise.
+\end{proof}
+
+Note what is \emph{not} claimed: $T_nE_n \ne E_{n+1}$ in general --- the image of the fast space is an oblique complement of $S_{n+1}$, not the orthogonal one (already in the stationary example $T = \bigl(\begin{smallmatrix}2&0\\1&1\end{smallmatrix}\bigr)$). The invariant object is the slow bundle; the fast bundle enters only through the orthogonal \emph{compression}:
+
+\begin{proposition}[Reduced cocycle]\label{prop:reduced}
+Under \textup{(G)(B)(A)} define $\widetilde B_n := P_{E_{n+1}}T_n\big|_{E_n} \colon E_n \to E_{n+1}$. Then $\widetilde B_n$ is invertible with
+\[
+\|\widetilde B_n\| \le \|T_n\|, \qquad \sigma_{\min}(\widetilde B_n) \ge \frac{c_A}{C'^2}\,\|T_n\|, \qquad \kappa(\widetilde B_n) \le \frac{C'^2}{c_A},
+\]
+a uniform condition-number bound. Moreover a coherent family with $\supp\rho_n \subseteq E_n$ at every stage satisfies the ambient equation~\eqref{eq:nsflow} if and only if its compressions satisfy the reduced equation $\widetilde B_n^{\dagger}\tilde\rho_{n+1}\widetilde B_n = \lambda_n\tilde\rho_n$ on $E_n$; and conversely every solution of the reduced equation, extended by zero, is an ambient coherent family.
+\end{proposition}
+
+\begin{proof}
+\emph{Lower bound.} For unit $x \in E_n$ write $T_nx = p + q$, $p = \widetilde B_nx \in E_{n+1}$, $q \in S_{n+1}$, $\|q\| \le \|T_n\|$. By Lemma~\ref{lem:invariance}(i) (rate version), $\|A_{m,n+1}q\| \le \varepsilon_m\sigma_k(A_{m,n+1})\|q\|$ with $\varepsilon_m \to 0$ geometrically. Since $x \in E_n$, $\|P_{E_n^{(m)}}x\| \ge 1 - Ke^{-\gamma(m-n)}$, so $\|A_{m,n}x\| \ge \sigma_k(A_{m,n})(1 - K'e^{-\gamma(m-n)})$. Then
+\[
+\sigma_k(A_{m,n})\bigl(1 - K'e^{-\gamma(m-n)}\bigr) \;\le\; \|A_{m,n+1}T_nx\| \;\le\; C'\sigma_k(A_{m,n+1})\|p\| + \varepsilon_m\sigma_k(A_{m,n+1})\|T_n\| ,
+\]
+and dividing by $\sigma_k(A_{m,n+1})$, using $\sigma_k(A_{m,n}) \ge (c_A/C')\sigma_k(A_{m,n+1})\|T_n\|$ (proof of Lemma~\ref{lem:invariance}) and letting $m \to \infty$: $(c_A/C')\|T_n\| \le C'\|p\|$.
+\emph{Invertibility}: injective (transversality) between equal dimensions.
+\emph{Equivalence.} If $\supp\rho_{n+1} \subseteq E_{n+1}$ then $\rho_{n+1} = P_{E_{n+1}}\rho_{n+1}P_{E_{n+1}}$, so for all $x, y$: $\langle T_nx, \rho_{n+1}T_ny\rangle = \langle P_{E_{n+1}}T_nx, \rho_{n+1}P_{E_{n+1}}T_ny\rangle$. For $x \in S_n$, $P_{E_{n+1}}T_nx = 0$ by Lemma~\ref{lem:invariance}(ii); so both sides of~\eqref{eq:nsflow} vanish whenever either argument is in $S_n$ (the right side because $\supp\rho_n \subseteq E_n$), and on $E_n \times E_n$ the equation is exactly the reduced one.
+\end{proof}
+
+On the bundle, then, the theory regains the rigidity of the stationary case: $\widetilde B_n$ invertible makes the reduced recursion \emph{deterministic in both directions}, so bundle-supported coherent families are in bijection with pairs $(\tilde\rho_0, \{\lambda_n\})$, $\tilde\rho_0 \in \mathrm{PSD}(E_0)\setminus\{0\}$, via $\tilde\rho_{n+1} = \lambda_n\widetilde B_n^{-\dagger}\tilde\rho_n\widetilde B_n^{-1}$. Existence on the bundle is unconditional; the Gell-Mann--Hartle freedom off the bundle is exactly what the support theory suppresses for top-rate families (Theorem~\ref{thm:rankbound}).
+
+\subsection{The conservation law}
+
+\begin{theorem}[Non-stationary conservation law]\label{thm:conservation}
+Let \textup{(G)(B)(A)} hold at index $k$, and let a finite group $G$ act compatibly: unitaries $R_n^{(a)}$ on $\ell^2(\Sigma_n)$ with $R_{n+1}^{(a)}T_n = T_nR_n^{(a)}$ for all $a \in G$. Then:
+\begin{itemize}
+\item[\textup{(i)}] Each $E_n$ and $S_n$ is $G$-invariant, and the reduced cocycle is equivariant: $\widetilde B_nR_n^{(a)}|_{E_n} = R_{n+1}^{(a)}\widetilde B_n$.
+\item[\textup{(ii)}] The isotypic decomposition of $E_n$ is preserved stage to stage, and the multiplicity vector $\bigl(m_\pi(E_n)\bigr)_{\pi \in \widehat G}$ is independent of $n$: \emph{a conserved charge of the growing universe}.
+\item[\textup{(iii)}] $G$-invariant bundle families decompose over isotypes with no cross-isotype matrix elements; a $d$-dimensional irrep occurring in $E_n$ carries a $d$-dimensional coherent sector: the bundle kernels supported on one copy form the full $d \times d$ matrix algebra, and on a single copy the stage isometries $V_n$ of Theorem~\ref{thm:polar} are the canonical intertwiner up to phase (Schur rigidity) --- the non-stationary frozen-sector statement.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) $A_{m,n}R_n^{(a)} = R_m^{(a)}A_{m,n}$, so $A_{m,n}^{\dagger}A_{m,n}$ commutes with $R_n^{(a)}$ and its top-$k$ eigenspace $E_n^{(m)}$ is invariant; invariance passes to the limit $E_n$, hence to $S_n = E_n^{\perp}$ (unitarity). Since $E_{n+1}$ is invariant, $P_{E_{n+1}}$ commutes with $R_{n+1}^{(a)}$, and $\widetilde B_nR_n^{(a)} = P_{E_{n+1}}T_nR_n^{(a)} = P_{E_{n+1}}R_{n+1}^{(a)}T_n = R_{n+1}^{(a)}\widetilde B_n$ on $E_n$.
+(ii) $\widetilde B_n$ is an equivariant linear isomorphism $E_n \to E_{n+1}$, so $E_n \cong E_{n+1}$ as $G$-representations.
+(iii) Equivariant PSD kernels are block-diagonal over isotypes (Schur); on the bundle, families through any $\tilde\rho_0$ exist and are unique (invertibility), so kernels supported on one irrep copy realize every PSD matrix on it --- the full algebra --- at rank up to $d$; the polar isometry between single copies of the same irrep is equivariant, hence canonical up to phase by Schur's lemma.
+\end{proof}
+
+\subsection{Canonical selection and the clock}
+
+\begin{theorem}[Canonical selection]\label{thm:selection}
+Assume \textup{(G)(B)(A)} and $\|T_n\| > 0$. For the record-matching reference $\rho_{\mathrm{ref}} = \mathbb{1}$, define the truncation kernels $\rho_n^{(N)} := A_{N,n}^{\dagger}A_{N,n}$, which for each fixed $N$ form an exact coherent finite-horizon family (with $\lambda \equiv 1$ before normalization). Let $\hat\rho_n^{(N)} := \rho_n^{(N)}/\tr\rho_n^{(N)}$. Then:
+\begin{itemize}
+\item[\textup{(i)}] The off-bundle mass decays geometrically: $\langle v, \hat\rho_n^{(N)}v\rangle \le (C'K + C)^2e^{-2\gamma(N-n)}$ for unit $v \in S_n$.
+\item[\textup{(ii)}] The normalized rates $\lambda_n^{(N)} = \tr\rho_n^{(N)}/\tr\rho_{n+1}^{(N)}$ are bounded above and below by positive constants times $\|T_n\|^2$.
+\item[\textup{(iii)}] Every limit point of $\{\hat\rho_n^{(N)}\}_N$ (diagonal subsequences over $n$) is a normalized coherent family supported on $E_n$ with rank $\le k$: \emph{the growth's own truncations select the bundle}.
+\item[\textup{(iv)}] For $k = 1$ the limit exists outright: $\hat\rho_n^{(N)} \to \psi_n\psi_n^{\dagger}$ with $\psi_n$ spanning $E_n$ --- the non-stationary Doob $h$-transform, reducing in the stationary case to the leading-left-eigenvector kernel of~\cite{consistency}, Theorem thm:charge(iii).
+\item[\textup{(v)}] For $k \ge 2$ the limit \emph{set} is the $\omega$-limit of the reduced normalized pullbacks: in the rotating case below it is a genuine orbit, not a point, and the canonical object is the orbit closure.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) $\langle v, \rho_n^{(N)}v\rangle = \|A_{N,n}v\|^2 \le \varepsilon^2\sigma_k(A_{N,n})^2$ with $\varepsilon = (C'K + C)e^{-\gamma(N-n)}$ by Lemma~\ref{lem:invariance}(i), while $\tr\rho_n^{(N)} \ge \sigma_1^2 \ge \sigma_k^2$.
+(ii) $\tr\rho_n^{(N)} \in [\sigma_1(A_{N,n})^2,\ d_n\sigma_1(A_{N,n})^2]$, and $\sigma_1(A_{N,n})/\sigma_1(A_{N,n+1}) \in [c_A\|T_n\|, \|T_n\|]$ by (A) and submultiplicativity.
+(iii) Trace-one PSD sets are compact; pick a diagonal subsequence making $\hat\rho_n^{(N)}$ and $\lambda_n^{(N)}$ converge for every $n$; the exact finite-horizon recursion $T_n^{\dagger}\hat\rho_{n+1}^{(N)}T_n = \lambda_n^{(N)}\hat\rho_n^{(N)}$ passes to the limit with $\lambda_n^{\infty} > 0$ by (ii); support and rank from (i).
+(iv) For $k = 1$ the reduced recursion is scalar, so the normalized bundle family is unique and all limit points coincide with it; convergence of the full sequence follows from (i) plus uniqueness. The $h$-transform identification is Theorem~\ref{thm:conservation}(iii) at $d = 1$ together with the scalar Markov-sum-rule computation of~\cite{consistency}.
+(v) Is the content of Proposition~\ref{prop:clock}.
+\end{proof}
+
+\begin{proposition}[The clock signature]\label{prop:clock}
+Let $k = 2$ and suppose the reduced cocycle is a \emph{balanced rotation in a fixed oblique frame}: in suitable orthonormal bases of the $E_n$,
+\[
+\widetilde B_{N-1}\cdots\widetilde B_n \;=\; c_{N,n}\;Q\,R(\Theta_{N,n})\,Q^{-1}, \qquad R(\theta) = \begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix},
+\]
+with $c_{N,n} \ne 0$ scalars, $Q$ a fixed invertible (in general non-orthogonal) matrix, and accumulated angles $\Theta_{N,n} = \sum_{j=n}^{N-1}\theta_j$ not eventually constant mod $\pi$. Let $H := Q^{\dagger}Q \succ 0$ with eigenvalue ratio $\kappa \ge 1$. Then the reduced truncation kernel $\widetilde G_{N,n} := (\widetilde B_{N-1}\cdots\widetilde B_n)^{\dagger}(\widetilde B_{N-1}\cdots\widetilde B_n)/|c_{N,n}|^2 = Q^{-\dagger}R(-\Theta)HR(\Theta)Q^{-1}$ has eigenvalue ratio a continuous, $\pi$-periodic, non-constant function of $\Theta_{N,n}$ whenever $\kappa > 1$: as $N$ grows the within-block ratio \emph{oscillates in the bounded band $[1, \kappa\cdot\kappa(H Q^{-\dagger}Q^{-1}\text{-frame})]$ and does not converge}, while by Theorem~\ref{thm:selection}(i) the block mass converges to $1$. The ratio converges iff $\kappa = 1$ ($Q$ orthogonal, the normal case) or the rotation halts. If the ensemble is $J$-closed in the sense of~\cite{consistency} --- $\overline{T_n} = S_{n+1}T_nS_n$ for sector involutions $S_n$ --- then $\overline{A_{m,n}} = S_mA_{m,n}S_n$, the bundles are invariant under the antiunitary $x \mapsto S_n\bar x$, and the truncation kernels are \emph{exactly} $J$-symmetric at every $N$ (as observed, to machine precision, on the decorated Rideout--Sorkin instance); a genuinely complex conjugate pair in the reduced dynamics is exactly the rotating case.
+\end{proposition}
+
+\begin{proof}
+$\widetilde G$ is a positive matrix congruent to $R(-\Theta)HR(\Theta)$ by the fixed $Q^{-1}$; its two eigenvalues are continuous functions of $\Theta$, periodic with period $\pi$ (conjugating $H$ by a full half-turn returns it). If $\kappa > 1$ the function is non-constant: at $\Theta$ aligning $R$'s frame with $H$'s eigenframe versus at $45^\circ$ to it, the congruence produces distinct eigenvalue ratios (an explicit $2\times2$ computation; pinned numerically, including the constancy of the cross-term modulus and its phase step $-2\theta$ per stage, in \texttt{nonstationary\_checks.py}, checks 6 and 8). Non-convergence follows since $\Theta_{N,n}$ mod $\pi$ does not settle. The $J$-statements: conjugating the cocycle relation gives the antiunitary invariance of $A^{\dagger}A$, hence of its eigenspaces and their limits; $\overline{\rho_n^{(N)}} = S_n\rho_n^{(N)}S_n$ is a two-line computation.
+\end{proof}
+
+\begin{remark}[What the hypotheses cost]\label{rem:cost}
+(G)(B)(A) are cocycle conditions, checkable window by window on any finite instance; the rotating-frame form in Proposition~\ref{prop:clock} is the further assumption that the reduced dynamics is conjugate to a rotation at bounded obliqueness --- for $J$-closed ensembles this is the generic form of a genuinely complex balanced pair. None of this is proved for the decorated Rideout--Sorkin cocycle; that is Open Problem~\ref{prob:rs} and the point of the predictions below. What \emph{is} unconditional: if the hypotheses hold at the canonical family's rate, then rank $\le 2$ at that rate (Theorem~\ref{thm:rankbound}), the selection mechanism (Theorem~\ref{thm:selection}), and the oscillation mechanism (Proposition~\ref{prop:clock}).
+\end{remark}
+
+\section{The decorated Rideout--Sorkin instance: a falsifiable reading}\label{sec:rs}
+
+The data through $N = 7$~\cite{consistency}: top-two mass of the stage-$2$ truncation kernel $0.556 \to 0.645 \to 0.741 \to 0.832 \to 0.907$; third eigenvalue decaying ($\mathrm{ev}_2/\mathrm{ev}_3 = 7.4$ at $N=7$); within-block ratio $1.62,\ 1.64,\ 1.50,\ 1.27,\ 1.64$ --- bounded, non-monotone; kernels exactly $J$-symmetric at every stage. Under the reading \emph{DS$_2$+B+rotation at the canonical rate}, Section~\ref{sec:bundle} says this is a rank-$2$ dominant block carrying a rotating clock, the truncations are converging to its orbit, and the oscillation is the cross-phase $(\mu/\bar\mu)^N$ of Proposition~\ref{prop:clock} --- not noise, and not a failure to converge to a fixed point, because the correct limit object is an orbit.
+
+The reading predicts, for $N = 8, 9$ (windows-not-limits: these are tests of the hypotheses at the computed stages, not extrapolated claims; any failure falsifies the conjunction at that window):
+\begin{enumerate}
+\item[\textup{(P1)}] $1 - \text{mass}_2(N)$ continues to decay at a per-stage factor bounded away from $1$ (geometric tail, Theorem~\ref{thm:selection}(i));
+\item[\textup{(P2)}] $\mathrm{ev}_2/\mathrm{ev}_3$ grows by a roughly constant multiplicative factor per stage (the gap (G) at the working rate);
+\item[\textup{(P3)}] the within-block ratio stays in a bounded band (no trend to $1$, no divergence) --- and, sharper, the \emph{cross term of the block carries a constant-modulus rotating phase}: extracting the off-diagonal phase of the block in the $J$-adapted basis at successive $N$ should show a near-constant phase step $2\theta$, which \emph{is} the non-stationary clock frequency the program has sought (per growth stage, the analogue of $0.26$ rad/step in the simplicial model);
+\item[\textup{(P4)}] the dominant $2$-dimensional block subspace is Cauchy: its gap distance between consecutive $N$ decays geometrically (Lemma~\ref{lem:bundle}).
+\end{enumerate}
+(P3) upgrades the oscillation from signature to measurement: under the hypotheses, the phase step, not the eigenvalue ratio, is the invariant. A slower-rate coherent family supported in the decaying tail would evade all four predictions without contradicting them (Theorem~\ref{thm:rankbound} binds rank only at the family's own rate); the predictions test the \emph{dominant-rate sector} exactly.
+
+\emph{First measurement (this draft; post-dating the predictions above).} The extraction was carried out on the recomputed kernels through $N = 7$ ($6{,}422{,}017$ sectors; the recomputed $N=7$ scalars match the earlier offline run to all printed digits). In the $J$-real basis the kernels are real symmetric; the principal axis of the dominant block, measured in three independent frame conventions (fixed $N=7$ frame, averaged frame, pairwise Procrustes), rotates \emph{monotonically in one direction} with frame-robust per-stage steps
+\[
+-0.5^{\circ},\quad -5.5^{\circ},\quad -25.4^{\circ},\quad -33.5^{\circ} \qquad (N = 3\to4,\ 4\to5,\ 5\to6,\ 6\to7),
+\]
+directly resolving the eigenvalue-ratio oscillation ($1.27 \to 1.64$ over $N = 6 \to 7$) as axis rotation sweeping through the low-ratio alignment. The first two steps ride on a block that is not yet spectrally isolated ($\mathrm{ev}_2/\mathrm{ev}_3 = 1.14,\ 1.55$); on the isolated block the rotation rate is of order $0.5$--$0.6$ rad per stage and still drifting upward, with the drift collapsing (step ratios $\times 11 \to \times4.6 \to \times1.33$). Status of the predictions at this window: (P1) tail factors $0.80/0.73/0.65/0.55$ --- passing, improving; (P2) $\mathrm{ev}_2/\mathrm{ev}_3 = 1.14/1.55/2.46/4.48/7.37$ --- passing, accelerating; (P3) rotation confirmed and measured, but the \emph{constant}-step idealization does not yet fit: a bounded-obliqueness constant-rotation model ($\kappa \le 20$) saturates its bound and misses the $N=7$ ratio by $10\%$, so at this window the per-stage rate $\theta_N$ is genuinely stage-dependent and settling, exactly the non-stationary form $\Theta_{N} = \sum\theta_j$ that Proposition~\ref{prop:clock} permits; (P4) the block-subspace increments run $0.258/0.091/0.060/0.059$ --- decaying, but the last increment stalls, a soft spot to watch (a tail-coupling floor of order $\mathrm{ev}_3/\mathrm{gap}$ is one candidate explanation, genuine bundle drift another). Sharp fork at $N = 8$: the settling-rate reading predicts a step near $-35^{\circ}$ to $-40^{\circ}$, the aliased constant-rotation fit predicts near $-10^{\circ}$; the $N=8$ DP ($\sim 2\times10^{8}$ sectors) is beyond the current implementation.
+
+\emph{The stage-$3$ series.} The same computation anchored on the $41$ stage-$3$ sectors ($\rho_3^{(N)}$, $N\le7$) yields two further results and one honest limitation. First, a machine-precision validation of the framework across bases: the pullback identity $T_{32}^{\dagger}\rho_3^{(N)}T_{32} \propto \rho_2^{(N)}$ holds to $4\times10^{-15}$ at every horizon, including across the $6.4$M-sector stage --- the finite-horizon coherence of Section~\ref{sec:structure}, verified on the physical instance. Second, the stage-$3$ kernels are exactly $J$-symmetric ($13$ conjugate sector pairs). The limitation: at equal horizon the stage-$3$ block is systematically \emph{younger} (top-two mass $0.18/0.27/0.36/0.49$, isolation $\mathrm{ev}_2/\mathrm{ev}_3 \le 1.9$ through $N=7$), because a later base leaves fewer growth steps of grooming and a $41$-dimensional interface spreads the reference kernel across more modes; its axis steps therefore ride an unformed block and give no independent rate measurement at these horizons. The overlap of the stage-$3$ dominant subspace with the lifted stage-$2$ clock block rises and then slows ($0.23 \to 0.36 \to 0.55 \to 0.59$ top singular value) --- consistent either with incomplete convergence or with convergence to the \emph{oblique} transversality that the bundle theory itself predicts ($T_nE_n$ is a non-orthogonal complement of $S_{n+1}$, so the lifted block should meet $E_3$ at a genuinely nonzero asymptotic angle); this window cannot distinguish the two. The rate fork above therefore stands unresolved pending either a compressed $N=8$ computation or an instance with exact asymptotics.
+
+\emph{Conclusion of the first measurement campaign.} Three independent handles close what can be closed at this compute. (i) \emph{Exact benchmark:} the clock frequencies of the stationary $\mathbb{Z}_4$ slab quantum phase are exact spectral quantities ($\theta = |\arg\mu|$ of the dominant conjugate pair); across $246$ complex-leading ensemble--coupling points they span the full range, and the canonical deformed benchmark runs at $\theta = 0.419$ rad/step --- the same scale as the measured RS late-window rates ($0.44$, $0.59$ rad/stage). (ii) \emph{Model selection:} with obliqueness bounded at $\kappa \le 5$, a settling-rate model beats the nested constant-rate model by a factor $3.2$ in residual, so the data favor a rate still rising at $N = 7$; but the fitted terminal frequency is not identifiable --- the axis observable is $\pi$-periodic and the congruence model is exactly $\pi$-periodic in the step, so aliased branches fit equally --- and neither parametric model reproduces the ratios better than ${\sim}8\%$. (iii) \emph{Model-free extrapolation:} the measured isolated-block steps with geometrically dying increments extrapolate to $\theta_{\infty} \approx 0.70$ rad/stage if apparent steps approximate true steps. The verdict this campaign supports: \emph{the decorated Rideout--Sorkin universe carries a clock, measured directly, with per-stage rate of order $0.4$--$0.7$ radians at the accessible windows and consistent with the exact clock scale of its stationary $\mathbb{Z}_4$ relatives; whether the rate terminates at a fixed frequency is exactly the $N = 8$ question}, for which the three surviving readings now make sharply separated predictions --- apparent axis step ${\approx}-2^{\circ}$ (parametric settling), ${\approx}-11^{\circ}$ (parametric constant), ${\approx}-38^{\circ}$ (model-free geometric) --- a complete falsifier table for one further stage of growth.
+
+\emph{The second campaign: $N = 8$.} The $N=8$ point was subsequently computed, using a poset-class-factored DP that exploits the fact that all sector blowup is in the charges: the number of distinct $8$-element posets is only $16{,}999$ (OEIS A000112), so canonicalization is done once per (parent class, growth ideal) --- $48{,}346$ templates --- and everything else vectorizes, with merging batched by child poset class so the stage-$8$ layer is never held whole. The run reproduced every $N \le 7$ sector count and kernel to $3\times10^{-15}$ against the two independent slow computations, then delivered stage $8$ --- $260{,}031{,}662$ sectors --- in $61$ minutes. Results: (P1) tail $0.0926 \to 0.0391$ (factor $0.42$, the strongest yet); (P2) $\mathrm{ev}_2/\mathrm{ev}_3 = 12.73$ (still accelerating); (P4) the block-subspace increment $0.059 \to 0.063$ --- the drift persists, now clearly not decaying at these horizons. The falsifier table is scored: the measured $7\to8$ apparent axis step is $\mathbf{-8.2^{\circ}}$ (frame-robust), refuting the model-free accelerating reading ($-38^{\circ}$) decisively and landing between the two oblique-rotation readings --- the apparent rate completed a full slow--fast--slow modulation cycle ($-0.5/-5.5/-25.4/-33.5/-8.2^{\circ}$), the characteristic signature of a steady rotation viewed through an oblique frame, with the block ratio spiking to $2.6555$ at the sweep extreme exactly as that picture requires. Refitting both oblique-rotation models on the completed arc ($N=4$--$8$, $\kappa \le 8$): the settling model wins by $\times4.3$ in residual and tracks the entire sequence including the spike (model $2.62$ vs observed $2.66$); its terminal \emph{axis} rate is $0.100$ rad/stage ($5.7^{\circ}$/stage, axis period ${\sim}31$ stages), with the fitted true phase preferring the branch $\pi + 0.100$ per stage (dominant pair near the negative real axis --- upper-quartile territory of the exact slab clock distribution); the branch discrimination leans on the transient at the least-isolated stages and is recorded as tentative. Two honest flags: the balance parameter saturates its bound ($\kappa_H \ge 8$), and both surviving models predict the ratio \emph{continues rising} at $N=9$ ($3.1$--$4.2$) with a small axis step ($-2^{\circ}$ to $-6^{\circ}$) before any return --- so the open flank has moved: the question is no longer whether the clock rotates (settled: it does, at a measured rate) but whether its balance persists or degrades toward a records-plus-tail structure; that is the $N \ge 9$ question ($\sim 10^{10}$ sectors --- one further factor of $40$ beyond this method's hour).
+
+\section{Open problems}\label{sec:open}
+
+\begin{problem}[The decorated Rideout--Sorkin cocycle]\label{prob:rs}
+Verify or refute (G)(B)(A) --- or the weaker per-family domination of Theorem~\ref{thm:rankbound} at the canonical rate --- for the decorated Rideout--Sorkin transfer operators, and run predictions (P1)--(P4) at $N = 8$ ($\sim 2\times10^8$ sectors by the current DP; the dihedral orbit-quotient trick of the simplicial suite does not apply, but sector symmetries may compress the DP). Extraction of the clock phase step (P3) at $N \le 7$ requires no new computation.
+\end{problem}
+
+\begin{problem}[Alignment from first principles]
+Derive (A) (avalanche/quasi-multiplicativity) for decorated growth cocycles from positivity structure ($J$-Hermiticity, cut positivity), rather than assuming it; or exhibit a covariant decorated instance violating it.
+\end{problem}
+
+\begin{problem}[Selection beyond record matching]
+Theorem~\ref{thm:selection} selects with $\rho_{\mathrm{ref}} = \mathbb{1}$. Characterize the dependence of the limit orbit on $\rho_{\mathrm{ref}}$ (under (G)(B)(A) the bundle and rank are reference-independent for generic $\rho_{\mathrm{ref}} \succ 0$; the orbit parameterization may not be), and connect to the covariance requirement: which references are covariant data?
+\end{problem}
+
+\begin{problem}[The non-stationary exceptional point]
+The stationary $\mathbb{Z}_4$ family has an EP transition where the clock is born~\cite{consistency}. Formulate and locate the transition for growing cocycles: presumably the collision of the two leading singular-growth rates with loss of balance (B) at criticality --- the point where the canonical family's rank drops from $2$ to $1$.
+\end{problem}
+
+\begin{problem}[Reachability and the GNS quotient]
+Carry out the reachability analysis of Remark~\ref{rem:reach} for the decorated instances: which stage sectors the seed populates, and whether $\Hh_{\mathrm{GNS}} = \Hh_{\infty}$.
+\end{problem}
+
+\subsection*{Provenance and data availability}
+This note synthesizes a machine-assisted working session: the results of Sections~\ref{sec:structure}--\ref{sec:support} were drafted and adversarially verified in extended working notes (three documents, with full proofs, counterexample constructions, and referee-driven corrections), archived alongside this draft; Section~\ref{sec:bundle} was derived in the synthesis session. The standalone script \texttt{nonstationary\_checks.py} (numpy only, $<1$ s) verifies to machine precision: the right-inverse lift and its rank behavior, one-step non-uniqueness, failure of record matching, the polar isometries, forward-decay exclusion on a designed cocycle, dominated-splitting convergence with the clock oscillation (including the cross-phase step $-2\theta$ and the unbalanced rank-$1$ collapse), the fast-direction counterexample, and the stationary reductions. It is deliberately \emph{not} part of the seventeen-script suite: nothing in this note is yet cited by the numbered papers.
+
+\begin{thebibliography}{9}
+
+\bibitem{consistency}
+M.~Sandoz, ``Consistent quantum sequential growth: decorated histories, matching kernels, and a conservation-law theorem'' (Paper III), 2026. Zenodo:10.5281/zenodo.20671990.
+
+\bibitem{GMH}
+M.~Gell-Mann and J.\,B.~Hartle, ``Time symmetry and asymmetry in quantum mechanics and quantum cosmology,'' in \emph{Physical Origins of Time Asymmetry}, Cambridge University Press (1994). [arXiv:gr-qc/9304023]
+
+\bibitem{Douglas}
+R.\,G.~Douglas, ``On majorization, factorization, and range inclusion of operators on Hilbert space,'' \emph{Proc.\ Amer.\ Math.\ Soc.} \textbf{17} (1966) 413--415.
+
+\bibitem{RideoutSorkin}
+D.\,P.~Rideout and R.\,D.~Sorkin, ``Classical sequential growth dynamics for causal sets,'' \emph{Phys.\ Rev.\ D} \textbf{61} (2000) 024002.
+
+\end{thebibliography}
+
+\end{document}
