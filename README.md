@@ -26,8 +26,8 @@ Python 3.8+ and `numpy` (the only non-stdlib dependency). No installation step.
 ## Quick start
 
 ```sh
-python run_all.py        # run the entire suite, grouped by paper (expect 16/16)
-python dsg_pachner.py    # or run any single script standalone
+python run_all.py           # run the entire suite, grouped by paper (expect 17/17)
+python template_instance.py # the tutorial: build an instance in five steps
 ```
 
 `run_all.py` runs every script and exits 0 only if all pass.
@@ -38,7 +38,8 @@ python dsg_pachner.py    # or run any single script standalone
 |---|---|
 | `z4core.py` | Shared core: one definition of the Cayley distance, face amplitude, charge cost, group Fourier transform, and the `Checks` assertion harness. Every script imports from here. |
 | `run_all.py` | Runs the whole suite, grouped by paper; nonzero exit on any failure. |
-| `*.py` (below) | The sixteen verification scripts, grouped by paper via filename prefix. |
+| `*.py` (below) | The seventeen verification scripts, grouped by paper via filename prefix. |
+| `template_instance.py` | Tutorial: the five-step recipe (pick a group, build T, solve the consistency equation, read the conserved structure, ask dominance), run on Z2 (records only) and on Klein with signed S3 weights (a dominant coherent qubit). Start here to build your own instance. |
 
 The core exists so that the physics objects (`d4`, `face_amp`, `charge_cost`,
 `fourier`, ...) have a **single** definition across all of the papers' claims,

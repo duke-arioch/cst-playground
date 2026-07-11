@@ -40,6 +40,9 @@ SUITE = [
         "qsgc_flavor_qubit.py",
         "qsgc_pachner_flavor.py",
     ]),
+    ("Tutorial (the five-step recipe)", [
+        "template_instance.py",
+    ]),
 ]
 
 

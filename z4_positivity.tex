@@ -1,22 +1,20 @@
-%=================================================================
-\documentclass[entropy,article,submit,pdftex,oneauthor]{definitions/mdpi}
-%=================================================================
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
-\firstpage{1}
-\makeatletter
-\setcounter{page}{\@firstpage}
-\makeatother
-\pubvolume{1}
-\issuenum{1}
-\articlenumber{0}
-\pubyear{2026}
-\newcommand{\orcidauthorA}{0009-0005-9383-2352}
-\copyrightyear{2026}
-\datereceived{ }
-\dateaccepted{ }
-\datepublished{ }
+\newtheorem{Theorem}{Theorem}[section]
+\newtheorem{Lemma}[Theorem]{Lemma}
+\newtheorem{Corollary}[Theorem]{Corollary}
+\newtheorem{Proposition}[Theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{Definition}[Theorem]{Definition}
+\newtheorem{Remark}[Theorem]{Remark}
 
-%=================================================================
+\newenvironment{linenomath}{}{}
+
 % Notation macros
 \newcommand{\Zfour}{\mathbb{Z}_4}
 \newcommand{\group}{G}
@@ -25,27 +23,23 @@
 \newcommand{\Hil}{\mathcal{H}}
 \newcommand{\Hol}{\mathrm{Hol}}
 \newcommand{\Jop}{J}
-%=================================================================
 
-\Title{Cut Positivity and Admissible Dynamics for $\mathbb{Z}_4$ Causet Amplitudes}
-
-\Author{Matthew Sandoz $^{1,}$*\orcidA{}}
-
-\AuthorNames{Matthew Sandoz}
-
-\address{%
-$^{1}$ \quad Independent Researcher; matthew.sandoz@gmail.com}
-
-\corres{Correspondence: matthew.sandoz@gmail.com (M.S.)}
-
-%=================================================================
-\abstract{We develop the positivity theory of the complex amplitudes of relational $\mathbb{Z}_4$ causet theory and use it to characterize the dynamics the theory admits. On a fixed finite complex the amplitude is a product of local factors---face weights $e^{-\beta_f F_f/2}\,\chi(\Hol_f)$, conservation projectors, and charge costs---each a function of a $\mathbb{Z}_4$-linear functional of the edge field. We compute their dual data in closed form: every factor is positive-definite at all couplings, including the holonomy phase, a quantized topological term whose only dual effect is a unit translation (the lattice Witten effect). The amplitude consequently \emph{sews}: across any partition of the edges the partition function factorizes through a genuine Hilbert space with the past read through the involution $J:\varphi\mapsto-\varphi$; the $J$-doubled form is positive semidefinite; the positivity condition is sharp; and the Cayley action coincides exactly with the heat-kernel (Villain) action. We then invert the usual logic of dynamics: four conditions---positive-definite nowhere-zero local factors, reflection closure with conjugated weights, soft constraints, and frontier locality---define an admissible class, and any growth dynamics in the class yields, by the ledger-process theorems of a companion paper, a Hilbert space, a transfer semigroup, a self-adjoint transfer operator, and, under locality, a local Hamiltonian. The framework's amplitude satisfies the conditions with no freedom; the open problem of the program is thereby relocated from consistency to selection.}
-
-\keyword{reflection positivity; lattice gauge theory; causal sets; sequential growth; transfer matrices; Osterwalder--Schrader reconstruction; finite abelian groups; topological terms}
-
-%=================================================================
+\title{Cut positivity and admissible dynamics\\ for $\mathbb{Z}_4$ causet amplitudes}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
 
 \begin{document}
+\maketitle
+
+\begin{abstract}
+We develop the positivity theory of the complex amplitudes of relational $\mathbb{Z}_4$ causet theory and use it to characterize the dynamics the theory admits. On a fixed finite complex the amplitude is a product of local factors---face weights $e^{-\beta_f F_f/2}\,\chi(\Hol_f)$, conservation projectors, and charge costs---each a function of a $\mathbb{Z}_4$-linear functional of the edge field. We compute their dual data in closed form: every factor is positive-definite at all couplings, including the holonomy phase, a quantized topological term whose only dual effect is a unit translation (the lattice Witten effect). The amplitude consequently \emph{sews}: across any partition of the edges the partition function factorizes through a genuine Hilbert space with the past read through the involution $J:\varphi\mapsto-\varphi$; the $J$-doubled form is positive semidefinite; the positivity condition is sharp; and the Cayley action coincides exactly with the heat-kernel (Villain) action. We then invert the usual logic of dynamics: four conditions---positive-definite nowhere-zero local factors, reflection closure with conjugated weights, soft constraints, and frontier locality---define an admissible class, and any growth dynamics in the class yields, by the ledger-process theorems of a companion paper, a Hilbert space, a transfer semigroup, a self-adjoint transfer operator, and, under locality, a local Hamiltonian. The framework's amplitude satisfies the conditions with no freedom; the open problem of the program is thereby relocated from consistency to selection.
+\end{abstract}
+
+\begin{center}
+\emph{Paper II of a four-paper program; the overview note~\cite{overview} gives the arc and the reading order.}
+\end{center}
+
+\noindent\textbf{Keywords:} reflection positivity; lattice gauge theory; causal sets; sequential growth; transfer matrices; Osterwalder--Schrader reconstruction; finite abelian groups; topological terms
 
 \section{Introduction}
 
@@ -55,7 +49,7 @@ This note proves that property on a fixed finite complex. The argument has two i
 
 Two features distinguish the result from the classical lattice-gauge setting. First, no geometric reflection symmetry of the complex is assumed: the reflected partner is manufactured by the label involution $\Jop:\varphi\mapsto-\varphi$, which the theory already possesses as its real structure, so the theorem applies to the generic, asymmetric complexes produced by growth. Second, the positivity condition on the local weights is \emph{sharp} (Proposition~\ref{prop:sharp}): the framework's amplitude passes by exactly the margin computed in Lemma~\ref{lem:local}, and any local weight with a negative dual coefficient breaks positivity on some cut.
 
-This is Paper II of a four-paper program (the ledger foundations are Paper I~\cite{ledger}; the decorated realization of quantum sequential growth together with its consistency theory, and the conserved-structure search, are Papers III--IV); the overview note~\cite{overview} gives the arc and reading order. The first half of the paper (Sections~\ref{sec:setting}--\ref{sec:cors}) proves these results on a fixed finite complex. The second half (Section~\ref{sec:class}) extends them to the framework's sum over growth histories by inverting the usual logic of dynamics: rather than postulating a move set and asking whether it preserves the structure just built, we identify four conditions---(D1)--(D4) below---under which the preservation is automatic, and define the \emph{admissible class} as the dynamics satisfying them. Any member yields, via the ledger-process theorems of the companion paper \cite{ledger}, a Hilbert space, a transfer semigroup, a self-adjoint transfer operator, and, under frontier locality, a local Hamiltonian; the growth analogue of transfer-matrix positivity in causal dynamical triangulations \cite{AmbjornLoll} is thereby obtained for the entire class at once. The dynamics is output, not input: the theory is the class, particular move sets are members, and the open question of the program is relocated from consistency to selection (Section~\ref{sec:disc}).
+The first half of the paper (Sections~\ref{sec:setting}--\ref{sec:cors}) proves these results on a fixed finite complex. The second half (Section~\ref{sec:class}) extends them to the framework's sum over growth histories by inverting the usual logic of dynamics: rather than postulating a move set and asking whether it preserves the structure just built, we identify four conditions---(D1)--(D4) below---under which the preservation is automatic, and define the \emph{admissible class} as the dynamics satisfying them. Any member yields, via the ledger-process theorems of the companion paper \cite{ledger}, a Hilbert space, a transfer semigroup, a self-adjoint transfer operator, and, under frontier locality, a local Hamiltonian; the growth analogue of transfer-matrix positivity in causal dynamical triangulations \cite{AmbjornLoll} is thereby obtained for the entire class at once. The dynamics is output, not input: the theory is the class, particular move sets are members, and the open question of the program is relocated from consistency to selection (Section~\ref{sec:disc}).
 
 \section{Setting and Conventions}\label{sec:setting}
 
@@ -380,21 +374,10 @@ The theorem replaces ``we adopt these moves'' with ``the theory is the class of 
 
 Nothing here selects a member of the admissible class, and therefore nothing here addresses dimension, the continuum, or Lorentz invariance. What the characterization achieves is the correct division of labor: quantum consistency is now a theorem for the whole class, and the open problem of the program---which admissible dynamics produces four-dimensional manifold-like geometry in the thermodynamic regime---is exposed as a \emph{selection} problem, in the same family as fixed-point selection in renormalization, rather than a consistency problem. Beneath it remain the frozen-bulk question above and the continuum limit, the latter licensed but not answered by positivity.
 
-\vspace{6pt}
+\subsection*{Data availability}
+The verification scripts that support the findings of this study are openly available at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
 
-\authorcontributions{Conceptualization and writing, M.S. The author has read and agreed to the published version of the manuscript.}
-
-\funding{This research received no external funding.}
-
-\dataavailability{The verification scripts that support the findings of this study are openly available at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990} (DOI: 10.5281/zenodo.20671990).}
-
-\conflictsofinterest{The author declares no conflicts of interest.}
-
-\begin{adjustwidth}{-\extralength}{0cm}
-
-  \reftitle{References}
-
-  \begin{thebibliography}{999}
+  \begin{thebibliography}{9}
 
     \bibitem{OS1}
     Osterwalder, K.; Schrader, R. Axioms for Euclidean Green's functions. {\em Commun. Math. Phys.} {\bf 1973}, {\em 31}, 83--112.
@@ -443,7 +426,4 @@ Nothing here selects a member of the admissible class, and therefore nothing her
 
   \end{thebibliography}
 
-\end{adjustwidth}
-
-\PublishersNote{}
 \end{document}

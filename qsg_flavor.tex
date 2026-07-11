@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{microtype}
 \usepackage{xcolor}
+\usepackage{tikz}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -37,7 +38,7 @@ In the consistency theory of quantum sequential growth developed in Paper III of
 
 \section{Introduction}\label{sec:intro}
 
-The companion paper~\cite{companion} develops a consistency theory for quantum sequential growth (QSG)~\cite{RideoutSorkin,SrivastavaSurya}: histories are decorated growth processes with scalar, Bell-causal event weights; the decoherence functional matches histories on a finite interface through a positive-semidefinite kernel; truncation-consistency is a fixed-point \emph{consistency equation} $T^{\dagger}\rho T = \lambda\rho$ for the matching kernel; and the resulting histories Hilbert space obeys a conservation-law theorem --- its dimension counts the degenerate peripheral modes of the transfer operator $T$, the consistent dynamics on it is a scaled unitary, and the commutant of that unitary is a conserved charge. Scalar models ($\Hh \simeq \mathbb{C}$) are the generic consistent solutions; a reflection-closed ensemble with a complex transfer eigenvalue carries a canonical two-dimensional \emph{clock}; and ordinary unitary quantum mechanics is the maximally degenerate record-matching case.
+The companion paper~\cite{companion} develops a consistency theory for quantum sequential growth (QSG)~\cite{RideoutSorkin,SrivastavaSurya}: histories are decorated growth processes with scalar, Bell-causal event weights; the decoherence functional matches histories on a finite interface through a positive-semidefinite kernel; truncation-consistency is a fixed-point \emph{consistency equation} $T^{\dagger}\rho T = \lambda\rho$ for the matching kernel; and the resulting histories Hilbert space obeys a conservation-law theorem --- its dimension counts the degenerate peripheral modes of the transfer operator $T$, the consistent dynamics on it is a scaled unitary, and the commutant of that unitary is a conserved charge. Scalar models ($\Hh \simeq \mathbb{C}$) are the generic consistent solutions; a $J$-closed ensemble (closed under the charge-conjugation involution $J$, growth direction preserved) with a complex transfer eigenvalue carries a canonical two-dimensional \emph{clock}; and ordinary unitary quantum mechanics is the maximally degenerate record-matching case.
 
 That theorem converts the search for genuinely quantum growth dynamics into a search for \emph{conserved structure}. This paper conducts the search: which conserved structures can a decorated growth process protect, which of them are \emph{coherent} (carrying a full matrix algebra of consistent kernels --- a qubit, not a record), what dynamics can the protected sectors support, and --- the question that occupies the second half of the paper --- when is the quantum sector \emph{dominant}, so that it is what a large universe generically exhibits rather than a subleading curiosity?
 
@@ -66,6 +67,8 @@ Let $A$ be a finite group acting unitarily on $\ell^2(\Sigma)$ as an internal sy
 \begin{proof}
 Immediate from the classification theorem of~\cite{companion}: the eigenspace is $A$-invariant since $R_a$ commutes with $T^{\dagger}$; an irrep of dimension $d$ inside it forces $d$-fold multiplicity; any PSD matrix on the eigenspace solves the consistency equation; and the induced unitary restricted to a single eigenvalue's eigenspace is the scalar $\mu/\sqrt{\lambda}$.
 \end{proof}
+
+In quantum-information terms, a coherent sector is precisely a \emph{noiseless subsystem} (decoherence-free subspace) of the growth dynamics~\cite{ZanardiRasetti,KLV}: quantum information protected by living in the commutant of the evolution, with the commutant here supplied by the conservation-law theorem. The dissipative and dispersive couplings of Section~\ref{sec:dynamics} are then the growth-native analogues of symmetry-breaking noise and controlled coupling, and the trade-off question of Open Problem~\ref{prob:tradeoff} lands in territory quantum error correction already maps.
 
 Since $\mathrm{Aut}(\Zfour) = \mathbb{Z}_2$ (the involution $J$), purely $\Zfour$-decorated dynamics can protect at most superselected pairs --- records, and the $J$-paired clocks of~\cite{companion}. Coherent sectors require an internal-symmetry group with a higher-dimensional irrep. The minimal abelian carrier is the Klein group $\Klein = \{0, x, y, z\}$ under XOR: its automorphism group is $S_3$, permuting the three nonzero elements arbitrarily --- \emph{three indistinguishable charge flavors} --- with the two-dimensional standard representation. Two structural facts follow from the group. First, all theorems of the abelian positivity framework~\cite{ledger,Mpaper} apply verbatim. Second, every element is its own inverse, so $J$ is trivial and $J$-Hermiticity forces the local weights to be \emph{real but not positive}: the Perron--Frobenius theorem, which pins the leading mode of a positive transfer to the $S_3$-trivial sector, does not constrain signed ensembles. Signed weights are the lever that frees flavor.
 
@@ -115,7 +118,47 @@ All claims of this section are asserted by \texttt{qsgc\_pachner\_flavor.py}.
 
 \subsection{The model}
 
-Grow a triangulated disk along its boundary. The interface is the boundary cycle: a string of $\Klein$ edge decorations of length $3 \le L \le L_{\max}$, the bound being the frontier-locality condition (D4) of~\cite{Mpaper}. Each move creates one triangle: a \emph{pitch} at a boundary edge $e$ consumes it and creates two new boundary edges $(p_1, p_2)$, with face amplitude $f_p(e \oplus p_1 \oplus p_2)$; a \emph{cap} over adjacent boundary edges $(e, e')$ consumes both and creates one, with amplitude $t_c\, f_c(e \oplus e' \oplus p)$. History weights are products of face factors of the final decorated triangulation: covariant, Bell-causal, and with \emph{no flavor-blind move} --- every triangle reads existing decorations. The state space is finite, so the transfer operator is a fixed matrix and asymptotic dominance is an exact spectral comparison between the $S_3$-isotypic blocks of its covariant (dihedral-invariant) sector. No truncation window can arise.
+Grow a triangulated disk along its boundary. The interface is the boundary cycle: a string of $\Klein$ edge decorations of length $3 \le L \le L_{\max}$, the bound being the frontier-locality condition (D4) of~\cite{Mpaper}. Each move creates one triangle (Figure~\ref{fig:moves}): a \emph{pitch} at a boundary edge $e$ consumes it and creates two new boundary edges $(p_1, p_2)$, with face amplitude $f_p(e \oplus p_1 \oplus p_2)$; a \emph{cap} over adjacent boundary edges $(e, e')$ consumes both and creates one, with amplitude $t_c\, f_c(e \oplus e' \oplus p)$.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.05]
+  \node[font=\small, anchor=west] at (-2.9,1.15) {(a) pitch, $L \to L+1$:};
+  \draw[dotted] (-2.4,0) -- (-1.7,0);
+  \draw[very thick] (-1.7,0) -- node[below, font=\small] {$e$} (-0.3,0);
+  \fill (-1.7,0) circle (1.5pt); \fill (-0.3,0) circle (1.5pt);
+  \draw[dotted] (-0.3,0) -- (0.4,0);
+  \node at (1.05,0.35) {$\longrightarrow$};
+  \begin{scope}[shift={(3.5,0)}]
+    \draw[dotted] (-1.6,0) -- (-0.9,0);
+    \fill[blue!9] (-0.9,0) -- (0.5,0) -- (-0.2,1.05) -- cycle;
+    \draw[gray] (-0.9,0) -- node[below, font=\small] {$e$} (0.5,0);
+    \draw[very thick] (-0.9,0) -- node[above left, font=\small] {$p_1$} (-0.2,1.05) -- node[above right, font=\small] {$p_2$} (0.5,0);
+    \fill (-0.9,0) circle (1.5pt); \fill (0.5,0) circle (1.5pt); \fill (-0.2,1.05) circle (1.5pt);
+    \draw[dotted] (0.5,0) -- (1.2,0);
+  \end{scope}
+  \node[font=\small, anchor=west] at (5.3,0.5) {$f_p(e \oplus p_1 \oplus p_2)\,\ell(p_1)\,\ell(p_2)$};
+  \begin{scope}[shift={(0,-2.7)}]
+    \node[font=\small, anchor=west] at (-2.9,1.15) {(b) cap, $L \to L-1$:};
+    \draw[dotted] (-2.4,0) -- (-1.7,0);
+    \draw[very thick] (-1.7,0) -- node[above left, font=\small] {$e$} (-1.0,0.85) -- node[above right, font=\small] {$e'$} (-0.3,0);
+    \fill (-1.7,0) circle (1.5pt); \fill (-1.0,0.85) circle (1.5pt); \fill (-0.3,0) circle (1.5pt);
+    \draw[dotted] (-0.3,0) -- (0.4,0);
+    \node at (1.05,0.35) {$\longrightarrow$};
+    \begin{scope}[shift={(3.5,0)}]
+      \draw[dotted] (-1.6,0) -- (-0.9,0);
+      \fill[blue!9] (-0.9,0) -- (-0.2,0.85) -- (0.5,0) -- cycle;
+      \draw[gray] (-0.9,0) -- node[above left, font=\small] {$e$} (-0.2,0.85) -- node[above right, font=\small] {$e'$} (0.5,0);
+      \draw[very thick] (-0.9,0) -- node[below, font=\small] {$p$} (0.5,0);
+      \fill (-0.9,0) circle (1.5pt); \fill (0.5,0) circle (1.5pt); \fill[gray] (-0.2,0.85) circle (1.5pt);
+      \draw[dotted] (0.5,0) -- (1.2,0);
+    \end{scope}
+    \node[font=\small, anchor=west] at (5.3,0.5) {$t_c\, f_c(e \oplus e' \oplus p)\,\ell(p)$};
+  \end{scope}
+\end{tikzpicture}
+\caption{The two moves of the boundary-growth model, with their weights (link factors $\ell$ included). A pitch glues a triangle outward onto one boundary edge $e$, which becomes interior (grey); the boundary gains one edge and one vertex. A cap glues a triangle over two adjacent boundary edges, which become interior; the boundary loses one edge and one vertex. Every move reads existing decorations through its face factor; the link factors on newly created edges are the character-mixing reads that Theorem~\ref{thm:superselection} shows are necessary for flavor dominance.}
+\label{fig:moves}
+\end{figure} History weights are products of face factors of the final decorated triangulation: covariant, Bell-causal, and with \emph{no flavor-blind move} --- every triangle reads existing decorations. The state space is finite, so the transfer operator is a fixed matrix and asymptotic dominance is an exact spectral comparison between the $S_3$-isotypic blocks of its covariant (dihedral-invariant) sector. No truncation window can arise.
 
 \subsection{A superselection no-go, and the condensate phase}
 
@@ -194,6 +237,12 @@ M.~Sandoz, ``Ledger processes: factorization and positivity for growth amplitude
 
 \bibitem{Mpaper}
 M.~Sandoz, ``Cut positivity and admissible dynamics for $\Zfour$ causet amplitudes,'' companion manuscript (2026).
+
+\bibitem{ZanardiRasetti}
+P.~Zanardi and M.~Rasetti, ``Noiseless quantum codes,'' \emph{Phys.\ Rev.\ Lett.} \textbf{79} (1997) 3306.
+
+\bibitem{KLV}
+E.~Knill, R.~Laflamme and L.~Viola, ``Theory of quantum error correction for general noise,'' \emph{Phys.\ Rev.\ Lett.} \textbf{84} (2000) 2525.
 
 \bibitem{overview}
 M.~Sandoz, ``Quantum dynamics from sequential growth: an overview,'' companion note (2026). Zenodo:10.5281/zenodo.20671990.

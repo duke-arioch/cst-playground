@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb}
 \usepackage{microtype}
 \usepackage{xcolor}
+\usepackage{tikz}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \newcommand{\Hh}{\mathcal{H}}
@@ -14,7 +15,7 @@
 \begin{document}
 \maketitle
 
-\noindent This note is a map of a four-paper program. It states the program's one-sentence claim, explains in plain terms how the four papers establish it, and gives the reading order. It contains no new results. The papers are numbered in the order they would appear as chapters of a book, and can be read front to back.
+\noindent This note is the charter and map of a four-paper program: it states the subject, its central claims, how to compute in it, and a graded list of open problems. It contains no new results. The papers are numbered as chapters of a book and can be read front to back.
 
 \begin{quote}
 \emph{Quantum mechanics is what a growth process must carry for its predictions to be consistent --- and how much it can carry is fixed by its conservation laws.}
@@ -28,33 +29,129 @@ The open problem has always been the quantum version: replace probabilities by q
 
 But there is a telling detail in their own benchmark. The structure the search is aimed at --- the decoherence functional of ordinary quantum mechanics, in which two histories interfere only if they end at the same place --- is built from \emph{projection} operators, which are not invertible. The no-go's hypothesis excludes precisely the example that motivates the search. The question is therefore not ``is quantum sequential growth impossible?'' but ``what does the non-invertible route actually look like, and what controls it?''
 
-\section{The answer, in three steps}
+\section{The subject}
 
-\emph{Step 1: foundations --- histories that carry data (Papers I--II).} Grow, along with the causal order, some local physical data: each new relation carries a value in a finite group (a ``decoration''), and each growth event is weighted by a complex number computed from the data it can locally read. Two histories are then matched --- allowed to interfere --- when they agree on a finite \emph{interface}: the data still visible on the growth frontier. Paper~I~\cite{ledger} proves, in a deliberately minimal formalism, that such processes factorize through the interface (the future reads the past only through a finite sufficient statistic) and that a reflection-positivity argument, with the mirror supplied by the theory's own conjugation rather than by geometry, yields a genuine Hilbert space and transfer operator. Paper~II~\cite{Mpaper} works out which local weights are admissible --- positivity of every dual (Fourier) coefficient is necessary and sufficient --- and finds that the natural $\mathbb{Z}_4$ amplitude passes at every coupling, with the quantized phase acting only as a harmless spectral translation.
-
-\emph{Step 2: the realization, and the missing axiom (Paper III).} Paper~III~\cite{consistency} assembles these pieces into an explicit quantum sequential growth model --- including on the Rideout--Sorkin process itself --- in which the Markov sum rule, covariance, and Bell causality all hold as theorems, the histories Hilbert space has dimension well above one, and the operators implementing transitions are singular partial isometries: exactly the loophole the no-go leaves open, occupied without the parameter proliferation its authors feared, because every operator is determined by finitely many scalar weights. It then identifies what nothing so far guarantees. A growth process is truncated at some stage to compute anything, and the tower of truncations must be \emph{one} theory: the probability assigned to an early event must not depend on the stage at which we stop. Ordinary quantum mechanics gets this for free from unitarity; the decorated models do not --- naive endpoint matching fails it, measurably. In the stationary regime, consistency is exactly a fixed-point condition on the matching kernel $\rho$,
+The program's subject is \emph{the consistency theory of quantum sequential growth}. Its objects are \emph{growth decoherence systems}: growth processes whose histories carry local data valued in a finite group (``decorations''), with scalar, Bell-causal event weights $w$; a finite Markov interface statistic $\sigma$ --- the data still visible on the growth frontier; and a positive-semidefinite \emph{matching kernel} $\rho$ that says which histories interfere (Figure~\ref{fig:double}) --- in the language of generalized quantum mechanics, a final boundary condition in the sense of Gell-Mann and Hartle. Every such system is automatically a strongly positive quantum measure. The one requirement that is \emph{not} automatic is that the truncations of the theory agree with one another, and in the stationary regime that requirement is exactly a fixed-point condition on the matching kernel,
 \begin{equation*}
 T^{\dagger}\rho\,T \;=\; \lambda\,\rho ,
 \end{equation*}
-where $T$ is the transfer operator of the growth: the growth analogue of unitarity. Its solutions can be completely classified, and the classification is a physics statement --- the \emph{conservation-law theorem}: consistent kernels live only on the top-modulus eigenspaces of $T$; the induced dynamics on the histories Hilbert space is a scaled unitary; and the Hilbert space has dimension two or more \emph{if and only if} the top of the spectrum is degenerate, in which case the degeneracy is a conserved charge. Ordinary quantum mechanics sits inside as the maximally degenerate case (every final position a conserved record); a growth ensemble with an arrow of time and a complex leading eigenvalue carries a two-state clock whose phase \emph{is} the quantum phase.
+the \emph{consistency equation} --- the growth analogue of unitarity, with $T$ the one-step transfer operator of the growth.
 
-\emph{Step 3: the search for conserved structure (Paper IV).} The theorem converts ``find quantum growth dynamics'' into ``find growth dynamics with the right conservation laws.'' Paper~IV~\cite{flavor} conducts the search. Coherent sectors --- genuine qubits rather than superselected records --- require an eigenvalue of multiplicity two or more, hence an internal symmetry of the decoration values with a two-dimensional irreducible representation; the minimal carrier is the Klein group with its $S_3$ of automorphisms: three indistinguishable charge \emph{flavors}. The resulting qubit is exactly protected, and its dynamics must be earned: breaking the symmetry buys relaxation, coupling it to the clock buys an energy --- a phase beat per unit of growth. Whether the quantum sector \emph{dominates} --- whether a large universe generically exhibits it --- is a spectral competition with real obstructions (a superselection theorem for reads that are too simple) and a positive outcome: a covariant simplicial growth model in which the strictly dominant sector is an emergent clock tensored with a qubit, and in which the dominant-flavor phase region persists as the frontier bound grows.
+The computable invariants of a system are spectral: the peripheral (top-modulus) eigenvalues of $T$, their degeneracies, and the symmetry content of the corresponding eigenspaces. The classification of consistent kernels is a complete taxonomy of what a grown universe can carry (Figure~\ref{fig:periph}): \emph{records} (superselected charge sectors), \emph{clocks} (conjugate eigenvalue pairs, available only to growth with an arrow of time), and \emph{coherent qubits} (eigenvalue multiplicity forced by an internal symmetry of the decoration values). Which of these a given growth law exhibits --- and which \emph{dominates} --- is a phase diagram over its couplings, with classical and quantum phases separated by exceptional points.
 
-\section{What is established, and what is open}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.72]
+  \fill[blue!7]  (0,0) -- (-2.6,3) -- (2.6,3) -- cycle;
+  \fill[red!7]   (0,6) -- (-2.6,3) -- (2.6,3) -- cycle;
+  \draw (0,0) -- (-2.6,3)   (0,0) -- (2.6,3);
+  \draw (0,6) -- (-2.6,3)   (0,6) -- (2.6,3);
+  \draw[line width=1.1pt] (-2.6,3) -- (2.6,3);
+  \node[font=\small, anchor=west] at (2.75,3) {interface $\Sigma$};
+  \fill (0,0) circle (2pt);  \node[below, font=\small] at (0,0) {seed};
+  \fill (0,6) circle (2pt);  \node[above, font=\small] at (0,6) {seed};
+  \draw[blue!55!black, very thick]  (0,0) -- (0.45,0.9) -- (-0.15,1.7) -- (0.95,2.4) -- (0.8,3);
+  \fill[blue!55!black] (0.8,3) circle (2pt);
+  \node[below right, font=\small] at (0.8,2.95) {$\sigma(\gamma')$};
+  \draw[red!55!black, very thick]   (0,6) -- (-0.5,5.1) -- (0.15,4.3) -- (-1.05,3.6) -- (-0.9,3);
+  \fill[red!55!black] (-0.9,3) circle (2pt);
+  \node[above left, font=\small] at (-0.9,3.05) {$\sigma(\gamma)$};
+  \draw[very thick, dash pattern=on 3pt off 2pt] (-0.9,3) -- (0.8,3);
+  \node[fill=white, inner sep=1.5pt, font=\small] at (-0.05,3) {$\rho$};
+  \node[blue!55!black, font=\small] at (2.0,1.1) {$W(\gamma')$};
+  \node[red!55!black,  font=\small] at (-2.0,4.9) {$\overline{W(\gamma)}$};
+  \draw[<->, gray] (-3.1,0.4) -- (-3.1,5.6);
+  \node[gray, font=\footnotesize, rotate=90, align=center] at (-3.55,3) {reflection: growth reversed,\\ data negated, weights conjugated};
+\end{tikzpicture}
+\caption{The decoherence functional as the weight of a doubled history. The history $\gamma'$ grows from the seed to the interface; $\gamma$ is reflected --- growth direction reversed, data negated, weights conjugated --- and glued along the interface through the matching kernel $\rho$. The functional $D(\gamma,\gamma') \propto \overline{W(\gamma)}\,W(\gamma')\,\rho(\sigma(\gamma),\sigma(\gamma'))$ is literally the weight of the glued object, and its positivity is the manifest positivity of a Gram form.}
+\label{fig:double}
+\end{figure}
 
-Established, with every numerical claim asserted by a machine-checked verification suite: the factorization and positivity foundations (I--II); an explicit, computable quantum sequential growth model satisfying the growth axioms outside the hypotheses of the no-go, together with the consistency condition, its complete stationary classification, and the conservation-law theorem (III); the minimal coherent carrier, its protected qubit and induced matter dynamics, a character-superselection no-go, and a simplicial model with an exactly dominant clock--qubit sector (IV).
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.45]
+  \draw[->, gray] (-1.7,0) -- (1.9,0) node[below, black, font=\small] {$\operatorname{Re}\mu$};
+  \draw[->, gray] (0,-1.55) -- (0,1.7) node[right, black, font=\small] {$\operatorname{Im}\mu$};
+  \draw[thick] (0,0) circle (1.2);
+  \node[font=\small, anchor=west] at (1.02,-1.02) {$|\mu| = \sqrt{\lambda}$};
+  \foreach \p in {(0.35,0.25),(-0.5,-0.2),(0.55,0.5),(-0.55,0.42),(0.6,-0.18)}
+      \fill[gray!55] \p circle (1.2pt);
+  \node[gray, font=\footnotesize, align=center] at (0.0,-0.55) {interior modes:\\ decohere away};
+  \foreach \a in {155,180,205} \fill (\a:1.2) circle (1.8pt);
+  \node[font=\footnotesize, align=center, anchor=east] at (-1.6,-0.85) {records: distinct\\ eigenvalues, super-\\ selected sectors};
+  \draw[gray, thin] (-1.62,-0.62) -- (205:1.24);
+  \fill (38:1.2) circle (1.8pt);
+  \fill (-38:1.2) circle (1.8pt);
+  \draw[dashed, gray] (38:1.2) -- (-38:1.2);
+  \draw[->, gray] (0:0.45) arc (0:38:0.45);
+  \node[font=\footnotesize] at (19:0.68) {$\theta$};
+  \node[font=\footnotesize, align=center, anchor=west] at (1.55,0.85) {clock: conjugate pair,\\ needs an arrow of time};
+  \draw[gray, thin] (1.57,0.72) -- (38:1.24);
+  \fill (90:1.2) circle (1.8pt);
+  \draw (90:1.2) circle (3.6pt);
+  \node[font=\footnotesize, align=center] at (-0.05,1.92) {coherent qubit: multiplicity $2$, forced by an internal symmetry};
+  \node[font=\small] at (0.05,-1.95) {$\dim\Hh \;=\;$ number of peripheral modes, counted with multiplicity};
+\end{tikzpicture}
+\caption{The conservation-law theorem as a picture. Consistent matching kernels live only on the peripheral spectrum of the transfer operator; everything inside the circle decoheres away. Distinct peripheral eigenvalues are superselected records; a conjugate pair is a clock, possible only for growth with an arrow of time; an eigenvalue of multiplicity two, forced by an internal symmetry of the decoration values, carries a coherent qubit.}
+\label{fig:periph}
+\end{figure}
 
-Open, and recorded as such in the papers: the \emph{non-stationary} (growing-interface) form of the consistency theory, which is what a genuinely expanding universe requires; the covariant phase diagram --- which growth laws sit in the quantum phase; the continuum limit of the simplicial dominance region; and the selection problem inherited from Rideout--Sorkin --- what, beyond consistency, picks the dynamics of \emph{our} universe. A methodological rule, learned the hard way and applied throughout: finite-size trends in this subject reverse; the papers claim exact finite statements and windows, never extrapolated limits.
+A skeptic may object that the mathematics here is standard: the consistency equation is a homogeneous Stein equation, its solutions are governed by Perron-type peripheral spectral theory, and the induced dynamics is a pseudo-unitarity. Exactly so --- and that is the point. The contribution is the identification: that truncation-consistency is the growth axiom the subject was missing; that it lands on precisely this equation; and that the standard spectral taxonomy thereby becomes a \emph{physical} taxonomy of grown universes. Fields are founded on identifications, and the linear algebra was never the claim.
+
+\section{What the theory says}
+
+The theory's content is four statements. The first is the program's central thesis --- established on every instance computed, conjectured in general; the remaining three are theorems in the stationary regime, verified to machine precision on explicit instances.
+
+\emph{Quantum spacetime requires matter} (the thesis). Bare causal order cannot carry quantum dynamics: that is the content of the no-go, read constructively. Order plus local data can: the decorated realization satisfies every growth axiom with a large histories Hilbert space, through singular transition operators determined by finitely many scalars. And the data must do more than exist --- on the instances computed, decorations alone collapse to a product measure; quantum structure appears only when the dynamics also \emph{reads a conservation law} of the data. Spacetime alone is classical; spacetime with conserved matter can be quantum. The universal form --- \emph{no} decorated growth dynamics is quantum without a read conservation law --- is the conjecture the instances support but do not yet prove.
+
+\emph{Conservation laws count the Hilbert space.} The histories Hilbert space of a consistent growth dynamics has dimension equal to the number of degenerate peripheral modes of its transfer operator, the induced dynamics on it is a scaled unitary, and the commutant of that unitary is a conserved charge labelling the matched sectors. Ordinary quantum mechanics sits inside as the maximally degenerate record-matching case --- every final position a conserved record.
+
+\emph{The quantum phase requires an arrow of time.} A growth ensemble closed under \emph{time} reflection --- each creation paired with its conjugate annihilation --- has a self-adjoint transfer operator, hence a real spectrum, hence no clock. Clocks, and with them phases, energies, and precession, exist only when growth is irreversible. A time-symmetric universe need not be classical --- it can still protect a coherent sector --- but it is frozen and phaseless: the arrow of time is what buys the quantum phase.
+
+\emph{Change is pre-asymptotic.} Exactly consistent stationary dynamics is frozen: a derived, quantitative form of the problem of time. All evolution resides in the non-stationary regime or in the precession of nearly degenerate structure, at a rate set by the spectral splitting; a protected qubit acquires a Hamiltonian only by coupling to the clock, and its energy is a phase beat per unit of growth.
+
+Beyond the theorems, two structural findings are established by exact computation and claimed as such. The classical and quantum phases are both open, separated by exceptional points at the top of the spectrum --- the clock is born at an exceptional point. And dominance of the quantum sector is a genuine \emph{phase} of coupling space: in a covariant simplicial growth model the coherent clock--qubit sector is strictly, exactly dominant, and the dominant region persists as the frontier bound grows, its boundary moving.
+
+On the horizon, hedged accordingly: whether ``why is the world quantum?'' reduces to a rate competition that the quantum sector generically wins; whether a fundamental energy--decoherence trade-off bounds how cleanly matter can couple to the clock; and whether the symmetry content of matter --- the carrier --- is derivable rather than chosen.
 
 \section{The chapters}
 
 \begin{enumerate}
-\item[\textbf{I.}] \emph{Ledger processes}~\cite{ledger} --- the minimal formalism: factorization through a finite interface, and positivity.
-\item[\textbf{II.}] \emph{Cut positivity}~\cite{Mpaper} --- which local weights are admissible, and why $\mathbb{Z}_4$.
-\item[\textbf{III.}] \emph{Consistent quantum sequential growth}~\cite{consistency} --- the realization, the growth axioms as theorems, the no-go and its loophole, the consistency condition, and the conservation-law theorem.
-\item[\textbf{IV.}] \emph{Non-abelian flavor}~\cite{flavor} --- the search the theorem opens: qubits, matter dynamics, dominance.
+\item[\textbf{I.}] \emph{Ledger processes}~\cite{ledger} --- the minimal formalism: growth processes with created and retired data factorize through a finite interface (the future reads the past only through a sufficient statistic), and a reflection-positivity argument, with the mirror supplied by the theory's own conjugation rather than by geometry, yields a genuine Hilbert space and transfer operator.
+\item[\textbf{II.}] \emph{Cut positivity}~\cite{Mpaper} --- which local weights are admissible: positivity of every dual (Fourier) coefficient is necessary and sufficient, the natural $\mathbb{Z}_4$ amplitude passes at every coupling, and a two-sided selection argument singles out $\mathbb{Z}_4$ among cyclic groups.
+\item[\textbf{III.}] \emph{Consistent quantum sequential growth}~\cite{consistency} --- the heart of the program: the explicit realization (growth axioms as theorems, including on the Rideout--Sorkin process itself), the no-go and its loophole, the consistency equation, its classification, and the conservation-law theorem, with the $\mathbb{Z}_4$ phase diagram and the exceptional-point transition.
+\item[\textbf{IV.}] \emph{Non-abelian flavor}~\cite{flavor} --- the search the theorem opens: the minimal carrier of a coherent qubit (Klein decorations, $S_3$ flavor symmetry), matter dynamics from breaking and coupling, a character-superselection no-go, and a simplicial model whose exactly dominant sector is an emergent clock--qubit.
 \end{enumerate}
-The numbering is the reading order, as chapters of a book; the reader impatient for the physics may start at Chapter~III and consult I--II as needed. The verification suite (sixteen self-checking scripts, \texttt{run\_all.py}) is archived with all manuscripts at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
+The numbering is the reading order, as chapters of a book; the reader impatient for the physics may start at Chapter~III and consult I--II as needed.
+
+\section{How to compute}
+
+The verification suite accompanying the papers (seventeen self-checking scripts, \texttt{run\_all.py}, \texttt{numpy} only) is the laboratory of the subject: every numerical claim in the four papers is asserted by a script that fails loudly on any regression. Building an instance of your own is a five-step recipe:
+
+\begin{enumerate}
+\item \emph{Pick a carrier and a move set.} A finite abelian group $G$ for the decorations, and growth moves whose events read only bounded local data --- frontier locality is what keeps the interface space $\Sigma$ finite.
+\item \emph{Choose the local weights and build the transfer operator.} Nowhere-zero, $J$-Hermitian local factors (for the reflection-positive route of Paper~II, positive-definite ones); assemble the one-step transfer operator $T$ on $\ell^2(\Sigma)$.
+\item \emph{Solve the consistency equation.} The consistent kernels are supported on the peripheral eigenspaces of $T^{\dagger}$, block-diagonally over equal eigenvalues; the fixed-point space of $\rho \mapsto T^{\dagger}\rho T$ at $\lambda = |\mu|^2$ exhibits them directly.
+\item \emph{Read off the conserved structure.} Peripheral degeneracies and their symmetry content --- the isotypic decomposition under the internal symmetry of the decoration values --- tell you what this universe carries: records, clocks, or coherent qubits.
+\item \emph{Ask the dominance question.} Compare the spectral radii of the isotypic blocks; scan couplings for the phase boundary.
+\end{enumerate}
+
+\noindent The tutorial script \texttt{template\_instance.py} walks these steps end to end, twice: on a $\mathbb{Z}_2$ instance (no internal symmetry with a large irrep, hence records at most --- the classical corner, with the Doob $h$-transform recovering classical sequential growth), and on a Klein instance with signed $S_3$-symmetric weights (an exactly protected coherent qubit at the top of the spectrum). Changing one line --- the group --- changes what the universe can carry; that is the conservation-law theorem in practice.
+
+\section{The research agenda}
+
+\emph{The central problem.} The \textbf{non-stationary consistency equation}: on a growing interface the fixed-point condition becomes an inverse system $T_n^{\dagger}\,\rho_{n+1}\,T_n = \lambda_n\,\rho_n$ over stage spaces $\ell^2(\Sigma_n)$. Existence, uniqueness, and the rank of nontrivial inverse limits are open; a non-stationary conservation-law theorem would convert every statement of this program into a statement about genuinely growing universes. Everything below is downstream of, or parallel to, this problem, and the decorated Rideout--Sorkin kernel --- whose dominant block through stage $N=7$ carries the rotating signature of a conjugate-pair clock --- is its natural testbed.
+
+\emph{Exercise scale} (weeks; the suite is the starting point): the phase diagram of $\mathbb{Z}_6$ or $\mathbb{Z}_8$ slab families, where the amplitude class is no longer closed under decimation; ranking the carrier $\mathbb{Z}_2^3$ with $\mathrm{GL}(3,2)$ (irreducible representations up to dimension~8); the next exact point ($L_{\max} = 8$) of the simplicial dominance region; the covariant status of the deformed (complex-leading) $\mathbb{Z}_4$ phase assignments.
+
+\emph{Thesis scale} (a research project): the covariant phase diagram --- which $\kappa$-paired decorated dynamics sit in the quantum phase; the continuum trend of the dominant-flavor phase region $\mathcal{D}(L_{\max})$ and the fate of the emergent clock frequency; the quantum Myhill--Nerode reconstruction --- prove that every strongly positive consistent functional with finite memory has the matching-kernel form, making it a normal form rather than an ansatz; the Carath\'eodory--Hahn--Kluv\'anek extension criterion as a spectral condition; the design theory of dispersive couplings and the conjectured energy--decoherence trade-off; tree growth --- prove or refute that no covariant decorated Rideout--Sorkin dynamics has an asymptotically dominant flavor sector.
+
+\emph{Program scale} (the long game): the non-stationary theory above; \emph{selection} --- what, beyond consistency, picks the dynamics of our universe, and whether four-dimensional manifold-like geometry is a selection effect within the admissible class; non-abelian decoration groups via Peter--Weyl positivity; the continuum limit.
+
+A methodological rule binds the whole agenda, learned twice over inside this program: finite-size trends in this subject reverse. The papers claim exact finite statements, windows, and phase regions --- never extrapolated limits --- and the suite pins every claimed number as a regression.
+
+\subsection*{Data availability}
+All manuscripts and the verification suite are archived at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
 
 \begin{thebibliography}{9}
 

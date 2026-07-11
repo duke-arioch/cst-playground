@@ -1,20 +1,19 @@
-%=================================================================
-\documentclass[entropy,article,submit,pdftex,oneauthor]{definitions/mdpi}
-%=================================================================
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
-\firstpage{1}
-\makeatletter
-\setcounter{page}{\@firstpage}
-\makeatother
-\pubvolume{1}
-\issuenum{1}
-\articlenumber{0}
-\pubyear{2026}
-\newcommand{\orcidauthorA}{0009-0005-9383-2352}
-\copyrightyear{2026}
-\datereceived{ }
-\dateaccepted{ }
-\datepublished{ }
+\newtheorem{Theorem}{Theorem}[section]
+\newtheorem{Lemma}[Theorem]{Lemma}
+\newtheorem{Corollary}[Theorem]{Corollary}
+\newtheorem{Proposition}[Theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{Definition}[Theorem]{Definition}
+\newtheorem{Remark}[Theorem]{Remark}
+
+\newenvironment{linenomath}{}{}
 
 \newcommand{\group}{G}
 \newcommand{\Hil}{\mathcal{H}}
@@ -23,22 +22,22 @@
 \newcommand{\LiveF}{\mathrm{Liv}_{\mathrm F}}
 \newcommand{\Refs}{\mathrm{R}^{*}}
 
-\Title{Ledger Processes: Factorization and Positivity for Growth Amplitudes over Finite Abelian Groups}
-
-\Author{Matthew Sandoz $^{1,}$*\orcidA{}}
-
-\AuthorNames{Matthew Sandoz}
-
-\address{%
-$^{1}$ \quad Independent Researcher; matthew.sandoz@gmail.com}
-
-\corres{Correspondence: matthew.sandoz@gmail.com (M.S.)}
-
-\abstract{We introduce \emph{ledger processes}: append-only event logs that create and retire group-valued registers and weight-carrying factors over a finite abelian group. The single structural axiom is causal: a factor may reference only registers that exist, and are live, at the factor's creation. Within this minimal setting---no geometry, no lattice, no gauge structure---we prove four results. A \emph{telescoping lemma}: the amplitude part of any history weight depends only on the initial and final live configurations, with all history dependence confined to event phases. A \emph{factorization theorem}: the weight of any continuation depends on the past only through an explicitly defined finite interface statistic $\sigma$, comprising the live structure together with the values of live registers and of registers referenced by live factors. A \emph{Markov lemma}: $\sigma$ evolves autonomously under events. A \emph{positivity theorem}: when every factor weight is $\Jop$-Hermitian and nowhere zero, the $\Jop$-doubled quadratic form on continuation observables is a sum of squares, yielding a Hilbert space on which slab operators descend and compose as a semigroup; reflection closure of the slab ensemble gives self-adjointness, and a bounded interface gives locality. Growing decorated complexes with face amplitudes and charge costs are instances. A structural corollary: every ledger process decomposes canonically into an immutable event log and a derived mutable live state.}
-
-\keyword{growth processes; reflection positivity; transfer operators; finite abelian groups; sequential growth; Hilbert space reconstruction}
+\title{Ledger processes:\\ factorization and positivity for growth amplitudes\\ over finite abelian groups}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
 
 \begin{document}
+\maketitle
+
+\begin{abstract}
+We introduce \emph{ledger processes}: append-only event logs that create and retire group-valued registers and weight-carrying factors over a finite abelian group. The single structural axiom is causal: a factor may reference only registers that exist, and are live, at the factor's creation. Within this minimal setting---no geometry, no lattice, no gauge structure---we prove four results. A \emph{telescoping lemma}: the amplitude part of any history weight depends only on the initial and final live configurations, with all history dependence confined to event phases. A \emph{factorization theorem}: the weight of any continuation depends on the past only through an explicitly defined finite interface statistic $\sigma$, comprising the live structure together with the values of live registers and of registers referenced by live factors. A \emph{Markov lemma}: $\sigma$ evolves autonomously under events. A \emph{positivity theorem}: when every factor weight is $\Jop$-Hermitian and nowhere zero, the $\Jop$-doubled quadratic form on continuation observables is a sum of squares, yielding a Hilbert space on which slab operators descend and compose as a semigroup; reflection closure of the slab ensemble gives self-adjointness, and a bounded interface gives locality. Growing decorated complexes with face amplitudes and charge costs are instances. A structural corollary: every ledger process decomposes canonically into an immutable event log and a derived mutable live state.
+\end{abstract}
+
+\begin{center}
+\emph{Paper I of a four-paper program; the overview note~\cite{overview} gives the arc and the reading order.}
+\end{center}
+
+\noindent\textbf{Keywords:} growth processes; reflection positivity; transfer operators; finite abelian groups; sequential growth; Hilbert space reconstruction
 
 \section{Introduction}
 
@@ -48,7 +47,7 @@ This note answers both questions in a deliberately minimal setting. We strip the
 
 The results are: telescoping (Lemma~\ref{lem:telescope}), factorization through an explicit interface statistic $\sigma$ (Theorem~\ref{thm:fact}), the Markov property of $\sigma$ (Lemma~\ref{lem:markov}), and cut positivity with its consequences---Hilbert space, transfer semigroup, self-adjointness under reflection closure, locality under interface bounds (Theorem~\ref{thm:pos} and Corollaries~\ref{cor:sa}--\ref{cor:loc}). The hypotheses for positivity are weaker than positive-definiteness of the weights: only $\Jop$-Hermiticity and nowhere-vanishing are needed. The proofs are short; the contribution is the identification of the correct definitions, in particular of $\sigma$, whose precise content (it must include the values of \emph{erasable} data, not merely visible data) is what makes the factorization exact in the presence of destruction.
 
-Section~\ref{sec:ledger} defines ledger processes and the log/state decomposition. Section~\ref{sec:weights} proves telescoping. Section~\ref{sec:cuts} defines cuts and the interface and proves factorization and the Markov property. Section~\ref{sec:pos} develops the $\Jop$-structure and positivity. Section~\ref{sec:instance} describes instances and limitations. This is Paper I of a four-paper program: the admissible $\mathbb{Z}_4$ dynamics, the decorated realization of quantum sequential growth together with its consistency theory, and the conserved-structure search are Papers II--IV, and the overview note~\cite{overview} gives the arc and reading order.
+Section~\ref{sec:ledger} defines ledger processes and the log/state decomposition. Section~\ref{sec:weights} proves telescoping. Section~\ref{sec:cuts} defines cuts and the interface and proves factorization and the Markov property. Section~\ref{sec:pos} develops the $\Jop$-structure and positivity. Section~\ref{sec:instance} describes instances and limitations.
 
 \section{Ledger Processes}\label{sec:ledger}
 
@@ -221,21 +220,10 @@ The inclusion of values of registers referenced by live factors---data that may 
   Three honest limits. First, the interface need not be small: $\Refs$ includes erasable data, and nothing in the formalism bounds it; boundedness (Corollary~\ref{cor:loc}) is a property of particular dynamics, not a theorem. Second, ledgers are totally ordered; processes presented by a partial order of events can be linearized, and the amplitude part of the weight is extension-independent by Lemma~\ref{lem:telescope}, but event phases $\prod\kappa$ are extension-independent only if $\kappa$ is assigned in an order-invariant way. Third, nothing here selects dynamics or addresses continuum limits: the theorems provide the Hilbert-space and transfer-operator structure for this class of processes, not a reason to prefer any member of it.
 \end{Remark}
 
-\vspace{6pt}
+\subsection*{Data availability}
+The verification scripts that support the findings of this study are openly available at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990}.
 
-\authorcontributions{Conceptualization and writing, M.S. The author has read and agreed to the published version of the manuscript.}
-
-\funding{This research received no external funding.}
-
-\dataavailability{The verification scripts that support the findings of this study are openly available at Zenodo, \url{https://doi.org/10.5281/zenodo.20671990} (DOI: 10.5281/zenodo.20671990).}
-
-\conflictsofinterest{The author declares no conflicts of interest.}
-
-\begin{adjustwidth}{-\extralength}{0cm}
-
-  \reftitle{References}
-
-  \begin{thebibliography}{999}
+  \begin{thebibliography}{9}
 
     \bibitem{OS1}
     Osterwalder, K.; Schrader, R. Axioms for Euclidean Green's functions. {\em Commun. Math. Phys.} {\bf 1973}, {\em 31}, 83--112.
@@ -260,7 +248,4 @@ The inclusion of values of registers referenced by live factors---data that may 
 
   \end{thebibliography}
 
-\end{adjustwidth}
-
-\PublishersNote{}
 \end{document}
