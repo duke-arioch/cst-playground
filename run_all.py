@@ -40,8 +40,15 @@ SUITE = [
         "qsgc_flavor_qubit.py",
         "qsgc_pachner_flavor.py",
     ]),
+    ("Non-stationary consistency (the growing-interface theory)", [
+        "nonstationary_checks.py",
+    ]),
     ("Tutorial (the five-step recipe)", [
         "template_instance.py",
+    ]),
+    ("Library (fast sector DP + decorated causets)", [
+        "fastdp.py",
+        "decorated_causets.py",
     ]),
 ]
 

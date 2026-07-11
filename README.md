@@ -26,7 +26,7 @@ Python 3.8+ and `numpy` (the only non-stdlib dependency). No installation step.
 ## Quick start
 
 ```sh
-python run_all.py           # run the entire suite, grouped by paper (expect 17/17)
+python run_all.py           # run the entire suite, grouped by paper (expect 20/20)
 python template_instance.py # the tutorial: build an instance in five steps
 ```
 
@@ -38,8 +38,11 @@ python template_instance.py # the tutorial: build an instance in five steps
 |---|---|
 | `z4core.py` | Shared core: one definition of the Cayley distance, face amplitude, charge cost, group Fourier transform, and the `Checks` assertion harness. Every script imports from here. |
 | `run_all.py` | Runs the whole suite, grouped by paper; nonzero exit on any failure. |
-| `*.py` (below) | The seventeen verification scripts, grouped by paper via filename prefix. |
+| `*.py` (below) | The twenty verification scripts, grouped by paper via filename prefix. |
 | `template_instance.py` | Tutorial: the five-step recipe (pick a group, build T, solve the consistency equation, read the conserved structure, ask dominance), run on Z2 (records only) and on Klein with signed S3 weights (a dominant coherent qubit). Start here to build your own instance. |
+| `nonstationary_checks.py` | The non-stationary consistency theory (`qsg_nonstationary.tex`): lifting/existence, non-uniqueness, polar form and isometry chains, forward-decay exclusion, dominated-splitting convergence with the clock oscillation, the fast-direction counterexample, and the stationary reduction -- 8 checks. |
+| `fastdp.py` | Library + self-checks: the poset-class-factored vectorized sector DP behind the N=8 clock measurement (canonicalization once per (parent class, ideal); all per-sector work vectorized; merging batched by child poset class). `Engine(beta, gamma).kernel(N, base)` computes effective kernels; self-checks pin sector counts and the manuscript kernel ratios. |
+| `decorated_causets.py` | Library + self-checks: `DecoratedCauset` class (Z4 link decorations, derived charges, covariant weight, canonical interface `sigma()`, RS growth step, charge conjugation `J()`), causal-matrix interop with community tools (e.g. python-causets), and the decorated-Hasse matplotlib renderer (conventions of `working/decorated_hasse.tex`). Cross-validated against `dsg_rideout_sorkin.py`. |
 
 The core exists so that the physics objects (`d4`, `face_amp`, `charge_cost`,
 `fourier`, ...) have a **single** definition across all of the papers' claims,
