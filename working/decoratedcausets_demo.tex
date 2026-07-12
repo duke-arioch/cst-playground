@@ -1,0 +1,83 @@
+% decoratedcausets_demo.tex -- standalone demo of the decoratedcausets package.
+% Reproduces the three panels of working/decorated_hasse.tex using ONLY the
+% package macros (\dclegend, \dcvertex, \dclink, \dcnewlink).
+%
+% Compile from the repository root so the package is found, e.g.:
+%   pdflatex -interaction=nonstopmode -output-directory=working working/decoratedcausets_demo.tex
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{decoratedcausets}
+\pagestyle{empty}
+
+\begin{document}
+
+\section*{The decorated Hasse convention (\,$\mathbb{Z}_4$ decorated causal sets\,) -- package demo}
+
+\subsection*{1. Legend}
+\begin{center}
+\begin{tikzpicture}
+  \dclegend
+\end{tikzpicture}
+\end{center}
+
+\subsection*{2. Interference (the diamond pair of \texttt{dsg\_rideout\_sorkin.py}, Check B)}
+Two decorated histories, inequivalent as configurations, with identical interface
+$\sigma = (\text{causet}, \{q_x\})$: every continuation weight agrees; they interfere.
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \begin{scope}
+    \dcvertex[1]{v0}{0,0}
+    \dcvertex[3]{v1}{-0.95,1.15}
+    \dcvertex[3]{v2}{0.95,1.15}
+    \dcvertex[1]{v3}{0,2.3}
+    \dclink*[1]{v0}{v1}
+    \dclink*[0]{v0}{v2}
+    \dclink*[2]{v1}{v3}
+    \dclink*[3]{v2}{v3}
+    \node[font=\small, gray] at (0,-0.5) {$A$};
+  \end{scope}
+  \node[font=\normalsize] at (2.6,1.15) {$\sim$};
+  \begin{scope}[xshift=5.2cm]
+    \dcvertex[1]{w0}{0,0}
+    \dcvertex[3]{w1}{-0.95,1.15}
+    \dcvertex[3]{w2}{0.95,1.15}
+    \dcvertex[1]{w3}{0,2.3}
+    \dclink*[2]{w0}{w1}
+    \dclink*[3]{w0}{w2}
+    \dclink*[1]{w1}{w3}
+    \dclink*[0]{w2}{w3}
+    \node[font=\small, gray] at (0,-0.5) {$B$};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\subsection*{3. A growth step (element added over the shaded down-set)}
+The new element $n$ attaches above the down-set $P$ (shaded) by bold links, decorated
+$\varphi \in \mathbb{Z}_4$, to the maximal elements of $P$; the linked charges update,
+$q \mapsto q + \varphi$, and the new element is born with $q_n = \sum \varphi$.
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % parent causet: 0 < 1, 0 < 2 (a "vee"), plus isolated 3
+  \begin{pgfonlayer}{dcbg}
+  \fill[blue!8, rounded corners=6pt] (-1.45,-0.4) rectangle (1.45,1.55);
+  \end{pgfonlayer}
+  \dcvertex[3]{g0}{0,0}
+  \dcvertex[0]{g1}{-0.9,1.15}
+  \dcvertex[3]{g2}{0.9,1.15}
+  \dcvertex[0]{g3}{2.3,0}
+  \dcvertex[0]{gn}{0,2.45}
+  \dclink*[1]{g0}{g1}
+  \dclink*[2]{g0}{g2}
+  \dcnewlink*[3]{g1}{gn}
+  \dcnewlink*[1]{g2}{gn}
+  \node[font=\scriptsize, right=2pt] at (gn) {$n$:\; $q_n = 3{+}1 = 0$};
+  \node[font=\scriptsize, gray] at (0,-0.75) {shaded: the down-set $P$;\; bold: new links;\; charges shown \emph{after} the step;\; $3$ is outside $P$ (untouched spectator)};
+  \node[font=\scriptsize, gray, below=2pt] at (g3) {$3$};
+\end{tikzpicture}
+\end{center}
+Weight of the step: $\prod_{m \in \max P} a(\varphi_m)\,\dfrac{c(q_m + \varphi_m)}{c(q_m)} \;\times\; c(q_n)$
+--- each factor reads only the read-and-erase set, which is Bell causality by inspection:
+the spectator's data appears in no factor.
+
+\end{document}

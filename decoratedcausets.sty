@@ -1,0 +1,150 @@
+% decoratedcausets.sty -- TikZ style package for drawing decorated Hasse
+% diagrams of Z4-decorated causal sets.
+%
+% Packaging in the spirit of C. Minz's CTAN `causets` package (which draws
+% plain causet Hasse diagrams), extended here with this program's Z4
+% decoration conventions for links and vertices.
+%
+% CONVENTION (in words):
+%   Links (Hasse covers) carry a phase phi in Z4:
+%     phi=0  plain line
+%     phi=1  arrowhead at ~58% along the edge
+%     phi=2  dashed line
+%     phi=3  reversed arrowhead at ~58% along the edge
+%   Vertices carry a charge q in Z4:
+%     q=0  open/white circle
+%     q=1  blue circle   (blue!55)
+%     q=2  filled black circle
+%     q=3  red circle    (red!55)
+%   Charge conjugation J = reverse every arrowhead + swap blue <-> red.
+%   This is a MIRROR of the diagram: styles phi=0,2 and q=0,2 are
+%   self-conjugate (direction-free / color-free), while phi=1 <-> phi=3
+%   and q=1 <-> q=3 are exchanged under J.
+%   Time runs upward; arrowheads are decoration data, NOT causal direction.
+%   Hasse edges are the links (covering relations); decorations live there.
+%
+% USAGE:
+%   \usepackage{decoratedcausets}
+%   inside a tikzpicture:
+%     \dcvertex[<q>]{<name>}{<x,y>}   places a q-decorated vertex node
+%     \dclink[<phi>]{<a>}{<b>}        draws a phi-decorated link a--b
+%     \dclink*[<phi>]{<a>}{<b>}       same, but also prints a small
+%                                     white-backed "phi" label at the
+%                                     midpoint of the link
+%     \dcnewlink[<phi>]{<a>}{<b>}     like \dclink, but bold ("newlink"
+%                                     style), for growth-step diagrams;
+%                                     also has a starred form
+%     \dclegend                      draws the one-line legend
+%   NOTE: \dcvertex, \dclink and \dcnewlink are self-terminating (each
+%   already ends in its own ";"); do not append an extra ";" after
+%   calling them.
+%
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{decoratedcausets}[2026/07/12 v1.0 decorated Hasse diagrams for Z4 causets]
+
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings}
+
+% Two drawing layers so that \dclink edges always render underneath
+% \dcvertex circles, regardless of the order the macros are called in
+% (vertex coordinates must be defined before links can reference them,
+% but we still want the vertex fill to visually cover the edge stub).
+\pgfdeclarelayer{dcbg}
+\pgfsetlayers{dcbg,main}
+
+% ---------------------------------------------------------------------
+% Core styles (exactly matching working/decorated_hasse.tex)
+% ---------------------------------------------------------------------
+\tikzset{
+  % ---- vertex styles: charge q in Z4 ----
+  cv/.style={circle, draw, inner sep=1.7pt},
+  q0/.style={cv, fill=white},
+  q1/.style={cv, fill=blue!55},
+  q2/.style={cv, fill=black},
+  q3/.style={cv, fill=red!55},
+  % ---- frontier marker: thicker ring, for maximal elements ----
+  frontier/.style={draw, line width=1.1pt},
+  % ---- link (edge) styles: phase phi in Z4 ----
+  phi0/.style={},
+  phi1/.style={postaction={decorate},
+    decoration={markings, mark=at position 0.58 with {\arrow{Stealth}}}},
+  phi2/.style={dash pattern=on 2.6pt off 1.6pt},
+  phi3/.style={postaction={decorate},
+    decoration={markings, mark=at position 0.58 with {\arrowreversed{Stealth}}}},
+  % ---- small white-backed edge label (used for printing phi values) ----
+  lab/.style={font=\scriptsize, fill=white, inner sep=0.5pt},
+  % ---- bold style for newly-grown links in a growth step ----
+  newlink/.style={very thick},
+}
+
+% ---------------------------------------------------------------------
+% \dcvertex[<q>]{<name>}{<coords>}
+%   Places a charge-q vertex node named <name> at <coords>.
+%   <q> defaults to 0. <coords> is any TikZ coordinate, e.g. {0,1.15}
+%   or {(v0)}; pass without outer parens for plain "x,y" pairs.
+% ---------------------------------------------------------------------
+\newcommand{\dcvertex}[3][0]{%
+  \node[q#1] (#2) at (#3) {};%
+}
+
+% ---------------------------------------------------------------------
+% \dclink[<phi>]{<a>}{<b>}
+% \dclink*[<phi>]{<a>}{<b>}
+%   Draws a phi-decorated link between named vertices/coordinates <a>
+%   and <b>. <phi> defaults to 0. The starred form additionally prints
+%   a small white-backed "phi" label at the edge midpoint.
+% ---------------------------------------------------------------------
+\newcommand{\dclink}{\@ifstar{\dclink@starred}{\dclink@plain}}
+\newcommand{\dclink@plain}[3][0]{%
+  \begin{pgfonlayer}{dcbg}
+  \draw[phi#1] (#2) -- (#3);%
+  \end{pgfonlayer}%
+}
+\newcommand{\dclink@starred}[3][0]{%
+  \begin{pgfonlayer}{dcbg}
+  \draw[phi#1] (#2) -- (#3) node[lab, pos=0.5] {$#1$};%
+  \end{pgfonlayer}%
+}
+
+% ---------------------------------------------------------------------
+% \dcnewlink[<phi>]{<a>}{<b>}
+% \dcnewlink*[<phi>]{<a>}{<b>}
+%   Growth-step convenience: same as \dclink, but drawn in the bold
+%   "newlink" style (very thick), for the links attaching a freshly
+%   grown element to max(P). <phi> defaults to 0.
+% ---------------------------------------------------------------------
+\newcommand{\dcnewlink}{\@ifstar{\dcnewlink@starred}{\dcnewlink@plain}}
+\newcommand{\dcnewlink@plain}[3][0]{%
+  \begin{pgfonlayer}{dcbg}
+  \draw[newlink, phi#1] (#2) -- (#3);%
+  \end{pgfonlayer}%
+}
+\newcommand{\dcnewlink@starred}[3][0]{%
+  \begin{pgfonlayer}{dcbg}
+  \draw[newlink, phi#1] (#2) -- (#3) node[lab, pos=0.5] {$#1$};%
+  \end{pgfonlayer}%
+}
+
+% ---------------------------------------------------------------------
+% \dclegend
+%   Draws the one-line legend (four link styles, four vertex fills)
+%   inside the current tikzpicture, anchored so its left edge sits near
+%   the current origin. Matches the legend panel of
+%   working/decorated_hasse.tex.
+% ---------------------------------------------------------------------
+\newcommand{\dclegend}{%
+  \node[font=\small, anchor=west] at (-1.5,0) {links $\varphi$:};
+  \draw       (0.2,0) -- (0.9,0);  \node[font=\small] at (1.15,0) {$0$};
+  \draw[phi1] (1.7,0) -- (2.4,0);  \node[font=\small] at (2.65,0) {$1$};
+  \draw[phi2] (3.2,0) -- (3.9,0);  \node[font=\small] at (4.15,0) {$2$};
+  \draw[phi3] (4.7,0) -- (5.4,0);  \node[font=\small] at (5.65,0) {$3$};
+  \node[font=\small, anchor=west] at (6.4,0) {charges $q$:};
+  \node[q0] at (8.1,0) {};  \node[font=\small] at (8.4,0) {$0$};
+  \node[q1] at (8.9,0) {};  \node[font=\small] at (9.2,0) {$1$};
+  \node[q2] at (9.7,0) {};  \node[font=\small] at (10.0,0) {$2$};
+  \node[q3] at (10.5,0) {}; \node[font=\small] at (10.8,0) {$3$};
+  \node[font=\small, gray, anchor=west] at (-1.5,-0.7)
+    {$J$: reverse every arrowhead, swap blue $\leftrightarrow$ red. Self-conjugate styles ($\varphi = 0, 2$; $q = 0, 2$) are direction-free.};
+}
+
+\endinput
