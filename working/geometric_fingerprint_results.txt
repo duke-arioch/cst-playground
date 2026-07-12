@@ -1,0 +1,102 @@
+GEOMETRIC FINGERPRINT: decorated quantum measure vs classical geometry statistics
+couplings beta=1.1, gamma=0.7 (decorated RS instance of Paper III)
+
+====================================================================================
+SANITY GATES
+====================================================================================
+(a) M3 diagonal nonnegative (base=3,N=4): min=4.123e+00  PASS
+(a') chunked diag matches Engine.kernel(4,base=3) diag exactly: max|diff|=2.08e-17  PASS
+(b) normalize-by-sum yields exact unit total: PASS
+(c) phase-free direct-growth: ClassicalEngine == PhaseFreeEngine to 0.00e+00  PASS
+(c') phase-free truncation-kernel: ClassicalEngine == PhaseFreeEngine to 0.00e+00  PASS
+------------------------------------------------------------------------------------
+ALL GATES PASSED
+
+####################################################################################
+n = 5 ensemble
+####################################################################################
+63 poset isomorphism classes at n=5
+computing M3 truncation kernel at N=6 (base=5, chunked)...
+  done in 5.6s
+NOTE: N=7 was NOT attempted for n=5. Diagnostics collected before this run: a single
+UNCHUNKED base=5 step (d=8547, ns going 8547->203675) took 223s and drove resident
+memory far past the 2GB budget (row-chunking columns does not shrink the
+completions/ROW dimension, so peak memory is ns_final(N) x chunk_rows x 16B
+regardless of base). Row-chunked at chunk_rows~20-80 the N<=6 kernels are cheap
+(the actual N=6 computation above took only 5.6s) but N=7 has ns_final=6,422,017
+(measured exactly, base-independent) -- a dedicated timed probe of base=4,N=7,
+chunk_rows=20 measured ~3-4s/chunk-late and ~10-20s/chunk-early over 25 chunks, i.e.
+an estimated 5-7 minutes for THAT ONE horizon point alone, which would consume the
+entire 10-minute run budget by itself and leave no margin for the rest of this
+script (or for n=5, whose base is ~17x wider than n=4's). Skipped here, not
+silently approximated; the n=4 supplementary scan below instead demonstrates the
+FULL horizon trend over N=4..7.
+
+n=5: ensemble geometry averages, full population
+measure                       <r>   <MM-dim>   <height>  antichain wt  #classes
+M1 uniform                 0.5460      1.952      2.841        0.0159        63
+M2 classical               0.4035      2.367      2.473        0.0002        63
+M4 percolation p=.5        0.5786      1.872      3.085        0.0002        63
+M3 N=5 (flat/sector)       0.6368      1.711      3.167        0.0001        63
+M3 N=6                     0.5412      1.939      2.711        0.0012        63
+
+n=5: ensemble geometry averages, TOP-WEIGHT DECILE under each measure
+measure                      <r>   <MM-dim>   <height>  antichain wt  #classes
+M1 uniform                0.3000      2.440      1.833        0.1667         6
+M2 classical              0.3462      2.523      2.374        0.0000         6
+M4 percolation p=.5       0.5167      2.000      2.833        0.0000         6
+M3 N=5                    0.6375      1.686      3.250        0.0000         6
+M3 N=6                    0.4339      2.199      2.224        0.0000         6
+
+Spearman rank correlation, M2 (classical) vs M3 N=6 (quantum) causet weights:
+rho_s = -0.0174  (reordering)
+
+Top 5 causet classes by M3(N=6)/M2 weight ratio:
+  mask=30  ratio=135.1609  M3=8.339e-02  M2=6.170e-04
+    level 2: [1, 2, 3, 4]
+    level 1: [0]
+    covers: 0->1, 0->2, 0->3, 0->4
+    r=0.4000  MM-dim=2.293  height=2
+  mask=541200  ratio=135.1609  M3=8.339e-02  M2=6.170e-04
+    level 2: [4]
+    level 1: [0, 1, 2, 3]
+    covers: 0->4, 1->4, 2->4, 3->4
+    r=0.4000  MM-dim=2.293  height=2
+  mask=549656  ratio=47.6594  M3=1.949e-02  M2=4.090e-04
+    level 3: [4]
+    level 2: [3]
+    level 1: [0, 1, 2]
+    covers: 0->3, 1->3, 2->3, 3->4
+    r=0.7000  MM-dim=1.538  height=3
+  mask=926  ratio=47.6594  M3=1.949e-02  M2=4.090e-04
+    level 3: [2, 3, 4]
+    level 2: [1]
+    level 1: [0]
+    covers: 0->1, 1->2, 1->3, 1->4
+    r=0.7000  MM-dim=1.538  height=3
+  mask=549788  ratio=23.4591  M3=7.256e-03  M2=3.093e-04
+    level 4: [4]
+    level 3: [3]
+    level 2: [2]
+    level 1: [0, 1]
+    covers: 0->2, 1->2, 2->3, 3->4
+    r=0.9000  MM-dim=1.167  height=4
+
+####################################################################################
+n = 4 supplementary ensemble -- FULL horizon scan N = 4..7
+####################################################################################
+16 poset isomorphism classes at n=4
+  M3 N=5 done in 0.3s
+  M3 N=6 done in 6.7s
+  M3 N=7 done in 195.2s
+n=4: ensemble geometry averages across horizons N=4..7
+measure                      <r>   <MM-dim>   <height>  antichain wt  #classes
+M1 uniform                0.5417      1.909      2.438        0.0625        16
+M2 classical              0.4117      2.380      2.268        0.0060        16
+M4 percolation p=.5       0.6027      1.838      2.708        0.0046        16
+M3 N=4                    0.6842      1.616      2.793        0.0020        16
+M3 N=5                    0.5939      1.803      2.442        0.0094        16
+M3 N=6                    0.5262      1.943      2.170        0.0147        16
+M3 N=7                    0.4985      1.996      2.049        0.0193        16
+
+total wall time: 208.3s

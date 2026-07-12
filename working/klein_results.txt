@@ -1,0 +1,82 @@
+KleinEngine deep-horizon campaign -- validated results
+=======================================================
+Date: 2026-07-12.  Engine: klein_engine.py (this directory), a generalization
+of the repo's fastdp.Engine to pluggable group table (XOR/Klein), pluggable
+signed face/cost 4-vectors, move-local birth-flux + pairwise down-link
+factors, and an `originary` (no-gregarious-moves) flag.  Poset canonicalization
+and the minimal packed-key charge convention (key = sum ch[k] << 2k) are
+imported/preserved from the repo library fastdp.py (loaded by absolute path;
+NB a stray unguarded campaign-artifact fastdp.py in this scratchpad shadows
+the library under some sys.path orders -- klein_engine now pins the import).
+kernel_stream() streams the final growth step (bit-identical to kernel(),
+verified on H@6 / C@5 / F@5) for the ~1e8-sector horizons.
+
+Configurations (from qsgc_flavor_qubit.py, the source of truth):
+  C: covariant Klein-RS, AF=(1,e^-0.55,...), CF=(1,e^-0.7,...), full RS
+  F: birth-flux + pairwise reads, (b,c,s,p) = (-0.3,-0.2,7,-1.5), full RS
+  H: originary, (b,c,s,p) = (-0.15,-0.1,14.5,-1.5)
+Kernel = rho_2^(N): grow to stage 2, reseed identity, grow to N,
+trace-normalized Hermitian.  Margin = (lam_doublet - lam_triv)/max(...).
+
+VALIDATION GATES -- 35/35 PASSED (validate.py, ~10 s total)
+-----------------------------------------------------------
+Gate 0  independent brute-force sector counts (brute.py, shares no code):
+        non-originary stages 2-4: 5/41/495 = engine;  originary: 4/26/228 = engine
+Gate 1  check C, N=3..6: [S3,rho] <= 5.6e-17; doublet split <= 1.7e-16;
+        doublet evals 0.18086 / 0.14954 / 0.10720 / 0.05822 (= suite + record);
+        sector counts 41 / 495 / 8037 / 173263 (= suite + record)
+Gate 2  check F: N=5 eigs [0.3291 0.3291 0.3156 0.0230 0.0031], margin +0.0412,
+        doublet exactly top (= suite);  N=6 margin -0.3533, trivial retakes (= record ~35%)
+Gate 3  check H: counts 228/2671/41312, margins +0.0961/+0.1357/+0.1591 (= suite);
+        N=7: 840296 sectors, margin -0.2219 (= offline record -0.222), 4 s
+        (vs ~13 min recorded offline runtime -- deep-horizon path validated end to end)
+
+SCIENCE TABLES  (kernel rho_2^(N); dim = kernel dimension; split = doublet
+degeneracy |lam1-lam2|; margin = relative doublet-minus-trivial; all runs
+deterministic, no sampling)
+
+(a) check-H ORIGINARY  (dim-4 kernel; assign pattern [triv, std, std, triv] throughout)
+  N   sectors     top mode  doublet   triv_top  split     margin    top2_mass  time
+  4       228     DOUBLET   0.34194   0.30909   5.6e-17   +0.0961   0.68388     0.0 s
+  5      2671     DOUBLET   0.34866   0.30135   0.0       +0.1357   0.69731     0.0 s
+  6     41312     DOUBLET   0.35187   0.29588   0.0       +0.1591   0.70374     0.2 s
+  7    840296     trivial   0.30434   0.39113   1.7e-16   -0.2219   0.69547     4 s
+  8  22383216     trivial   0.25001   0.49980   5.6e-17   -0.4998   0.74981     127 s
+  Full eigs N=8: [0.49980  0.25001  0.25001  0.00017]
+
+(b) check-F FULL PROCESS  (dim-5 kernel; assign [triv, std, std, triv, triv] for N>=6)
+  N   sectors     top mode  doublet   triv_top  split     margin    top2_mass  time
+  5      8037     DOUBLET   0.32912   0.31556   0.0       +0.0412   0.65825     0.1 s
+  6    173263     trivial   0.27561   0.42616   1.1e-16   -0.3533   0.70178     4.5 s
+  7   4847293     trivial   0.19477   0.58292   1.7e-16   -0.6659   0.77769     76 s
+  8 175089147     trivial   0.07381   0.82905   6.9e-17   -0.9110   0.90286     2550 s
+  Full eigs N=8: [0.82905  0.07381  0.07381  0.02240  0.00093]
+
+READING
+-------
+No re-entrant window.  In BOTH configurations, once the S3-trivial mode
+retakes the top it deepens monotonically and steeply:
+  H originary:   +0.159 (N=6) -> -0.222 (N=7) -> -0.500 (N=8)
+  F full:        +0.041 (N=5) -> -0.353 (N=6) -> -0.666 (N=7) -> -0.911 (N=8)
+The standard doublet remains EXACTLY degenerate at every stage (protection
+survives; split ~1e-16), but its weight collapses (F@8: doublet 0.074 vs
+trivial 0.829, top-2 mass 0.903 dominated by the trivial mode).  The
+decoherence-channel story is confirmed at depth within the computed window
+N<=8: deleting the gregarious channel (originary) delays the retake by one
+stage and slows the deepening (H@8 margin -0.500 vs F@8 -0.911), consistent
+with the diagnosis that gregarious moves are A flavor-decoherence channel but
+not the only one (undecorated phi=0 attachments and branching growth remain
+flavor-blind).  Windows-not-limits: these are statements about N<=8 at these
+couplings; no asymptotic claim.  The doublet never retook the top in any run
+(the flag condition of the brief did NOT occur).
+
+Runtimes / scaling (this machine): sectors grow ~x25-36 per stage (F: 8037 ->
+173263 -> 4.85M -> 175.1M).  F@8 = 2550 s streamed (kernel_stream; peak RAM a
+few GB).  An F@9 (~5e9 sectors) would be ~20 h and >100 GB keys -- out of scope.
+
+Files in this scratchpad:
+  klein_engine.py  -- the engine + S3-isotypic analysis (validated)
+  brute.py         -- independent brute-force enumerator (gate 0)
+  validate.py      -- the 35 gates (all pass)
+  science.py, run_f8.py -- the campaign drivers
+  RESULTS.txt      -- this file
