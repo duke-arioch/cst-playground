@@ -43,6 +43,9 @@ SUITE = [
     ("Non-stationary consistency (the growing-interface theory)", [
         "nonstationary_checks.py",
     ]),
+    ("Research notes", [
+        "geomfp_checks.py",
+    ]),
     ("Tutorial (the five-step recipe)", [
         "template_instance.py",
     ]),

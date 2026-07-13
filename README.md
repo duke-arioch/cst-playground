@@ -10,7 +10,7 @@ Everything here is self-checking: every numerical claim in the papers is
 asserted by a script that fails loudly on regression.
 
 ```sh
-python run_all.py    # the whole suite, grouped by paper (expect 20/20; numpy is the only dependency)
+python run_all.py    # the whole suite, grouped by paper (expect 21/21; numpy is the only dependency)
 ```
 
 ## The idea, over coffee
@@ -142,7 +142,7 @@ and consult I–II as needed. All PDFs are in [`public/`](public/).
 
 ## The verification suite
 
-Twenty scripts; each asserts its numbers and exits nonzero on any regression,
+Twenty-one scripts; each asserts its numbers and exits nonzero on any regression,
 so a clean `run_all.py` is a full reproduction of the papers' numerical
 claims. `z4core.py` holds the single shared definition of the physics objects
 (Cayley distance, face amplitude, charge cost, group Fourier transform).
@@ -166,6 +166,7 @@ claims. `z4core.py` holds the single shared definition of the physics objects
 | IV | `qsgc_flavor_qubit` | the Klein/$S_3$ coherent qubit, matter dynamics, tree-growth dominance windows |
 | IV | `qsgc_pachner_flavor` | the character-superselection theorem; strict exact dominance; the $L_{\max}$ trend |
 | note | `nonstationary_checks` | lifting/existence, non-uniqueness, isometry chains, forward-decay exclusion, the clock oscillation, the fast-direction counterexample |
+| note | `geomfp_checks` | the geometric fingerprint: decorated quantum vs classical measure over exact small-causet ensembles, the fan/co-fan outlier, the horizon-N drift toward the classical value, and gamma=0 persistence |
 | tutorial | `template_instance` | the five-step recipe on $\mathbb{Z}_2$ (records only) vs Klein (a dominant coherent qubit) — start here to build your own instance |
 | library | `fastdp` | the fast sector-DP engine (below), self-checked against manuscript numbers |
 | library | `decorated_causets` | the `DecoratedCauset` class, causal-matrix interop, decorated-Hasse renderer |
