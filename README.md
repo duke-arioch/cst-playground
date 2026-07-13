@@ -1,7 +1,7 @@
 # Quantum dynamics from sequential growth
 
 A research program on how quantum mechanics arises in a universe built one
-element at a time — four papers, an overview, a research note, and a
+element at a time — four papers, an overview, two research notes, and a
 machine-verified proof suite — written as a constructive response to
 Srivastava & Surya, *Implementing Bell causality in quantum sequential
 growth*, [arXiv:2603.25503](https://arxiv.org/abs/2603.25503).
@@ -126,6 +126,47 @@ The empirical coda: the covariant Rideout–Sorkin process, decorated per
 step 4, realizes step 7 on the nose — and the clock's rotation has been
 measured directly (the non-stationary note, Section 6).
 
+## What kind of time is that?
+
+A clock in a theory of quantum spacetime invites a fair question: didn't we
+just smuggle in a global time? No — and the details are where this program
+meets the field's oldest problem.
+
+**There is no time variable anywhere in the theory.** The "stage number" of
+the growth is bookkeeping, and general covariance strips it away; the only
+temporal structure is the causal order itself, which is a relation between
+pairs of events — local by construction. Stronger: the program *proves* a
+version of the problem of time rather than suffering from it. An exactly
+consistent universe is **frozen** — every observable on its histories Hilbert
+space is conserved, and nothing happens. Time is not a container the theory
+sits in.
+
+**The clock is what survives.** Every event's birth deposits a small,
+locally-determined complex phase (from its own links' decorations). The
+consistency requirement destroys almost every phase relationship between
+histories — that destruction *is* decoherence — except the ones protected by
+a conservation law. For ℤ₄ matter the survivor is the relative phase between
+each history and its charge-mirror, advancing by a fixed angle **per element
+added**. Since an element of a causal set is a unit of spacetime **volume**,
+this clock ticks per unit of 4-volume grown — which is precisely the
+*unimodular time* of quantum cosmology (the variable conjugate to the
+cosmological constant, the same conjugacy behind Sorkin's "everpresent Λ"
+prediction). The clock never orders spacelike events and defines no "now";
+it only counts how much universe exists.
+
+**What's standard here, and what's new.** That time must be read from
+internal, physical clocks (Page–Wootters, relational dynamics) and that
+volume is the natural cosmological time variable are mainstream positions —
+the program adopts them deliberately. What is new is that the clock is
+**derived rather than chosen**: its existence falls out of the consistency
+condition (a conjugate eigenvalue pair at the top of the transfer spectrum),
+it exists **if and only if** growth is irreversible — a time-symmetric
+universe is phaseless and static — and matter coupled to it acquires a
+genuine energy (a beat per unit volume) with a computable rate. One clock per
+protected structure, its rate set by the local law: in a homogeneous model
+the beats agree everywhere, so a single frequency emerges — the uniformity of
+the clock is the uniformity of the law, not a global time.
+
 ## The documents
 
 Numbered as chapters of a book; the impatient reader can start at Chapter III
@@ -139,6 +180,7 @@ and consult I–II as needed. All PDFs are in [`public/`](public/).
 | [III. Consistent QSG](public/qsg_consistency.pdf) (`qsg_consistency.tex`) | The heart: the decorated realization (growth axioms as theorems, on the Rideout–Sorkin process itself), the no-go and its loophole, the consistency equation, the classification and conservation-law theorem, and the $\mathbb{Z}_4$ phase diagram with its exceptional-point transition. |
 | [IV. Non-abelian Flavor](public/qsg_flavor.pdf) (`qsg_flavor.tex`) | The search the theorem opens: the minimal carrier of a coherent qubit (Klein group, $S_3$ flavor), matter dynamics from breaking and coupling, a character-superselection no-go, and a simplicial model with an exactly dominant clock⊗qubit. |
 | [Non-stationary note](public/qsg_nonstationary.pdf) (`qsg_nonstationary.tex`) | The growing-interface theory (the program's central open problem, attacked): structure/existence/support theorems, the conditional conservation-law theorem, and the clock measurement campaigns through $N = 8$. |
+| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`) | The first bridge to the field's geometric observables: over exact small-causet ensembles, the quantum measure genuinely *reorders* which universes dominate (rank correlation with the classical measure ≈ 0), preferring taller, more connected, lower-dimensional orders — dimension as a dynamical output. |
 
 ## The verification suite
 
