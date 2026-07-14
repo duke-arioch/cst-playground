@@ -172,15 +172,15 @@ the clock is the uniformity of the law, not a global time.
 Numbered as chapters of a book; the impatient reader can start at Chapter III
 and consult I–II as needed. All PDFs are in [`public/`](public/).
 
-| document | role in the arc |
-|---|---|
-| [Overview](public/qsg_overview.pdf) (`qsg_overview.tex`) | The charter and map: the subject, the four headline claims, the five-step recipe for computing, the graded research agenda. No new results. |
-| [I. Ledger Processes](public/ledger_processes.pdf) (`ledger_processes.tex`) | The minimal formalism: growth with created and retired data factorizes through a finite interface, and reflection positivity yields a genuine Hilbert space and transfer operator. |
-| [II. Cut Positivity](public/z4_positivity.pdf) (`z4_positivity.tex`) | Which local weights are admissible: dual (Fourier) positivity is necessary and sufficient, the natural $\mathbb{Z}_4$ amplitude passes at every coupling, and a two-sided selection argument singles out $\mathbb{Z}_4$. |
-| [III. Consistent QSG](public/qsg_consistency.pdf) (`qsg_consistency.tex`) | The heart: the decorated realization (growth axioms as theorems, on the Rideout–Sorkin process itself), the no-go and its loophole, the consistency equation, the classification and conservation-law theorem, and the $\mathbb{Z}_4$ phase diagram with its exceptional-point transition. |
-| [IV. Non-abelian Flavor](public/qsg_flavor.pdf) (`qsg_flavor.tex`) | The search the theorem opens: the minimal carrier of a coherent qubit (Klein group, $S_3$ flavor), matter dynamics from breaking and coupling, a character-superselection no-go, and a simplicial model with an exactly dominant clock⊗qubit. |
-| [Non-stationary note](public/qsg_nonstationary.pdf) (`qsg_nonstationary.tex`) | The growing-interface theory (the program's central open problem, attacked): structure/existence/support theorems, the conditional conservation-law theorem, and the clock measurement campaigns through $N = 8$. |
-| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`) | The first bridge to the field's geometric observables: over exact small-causet ensembles, the quantum measure genuinely *reorders* which universes dominate (rank correlation with the classical measure ≈ 0), preferring taller, more connected, lower-dimensional orders — dimension as a dynamical output. |
+| document                                                                      | role in the arc                                                                                                                                                                                                                                                                                               |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Overview](public/qsg_overview.pdf) (`qsg_overview.tex`)                      | The charter and map: the subject, the four headline claims, the five-step recipe for computing, the graded research agenda. No new results.                                                                                                                                                                   |
+| [I. Ledger Processes](public/ledger_processes.pdf) (`ledger_processes.tex`)   | The minimal formalism: growth with created and retired data factorizes through a finite interface, and reflection positivity yields a genuine Hilbert space and transfer operator.                                                                                                                            |
+| [II. Cut Positivity](public/z4_positivity.pdf) (`z4_positivity.tex`)          | Which local weights are admissible: dual (Fourier) positivity is necessary and sufficient, the natural $\mathbb{Z}_4$ amplitude passes at every coupling, and a two-sided selection argument singles out $\mathbb{Z}_4$.                                                                                      |
+| [III. Consistent QSG](public/qsg_consistency.pdf) (`qsg_consistency.tex`)     | The heart: the decorated realization (growth axioms as theorems, on the Rideout–Sorkin process itself), the no-go and its loophole, the consistency equation, the classification and conservation-law theorem, and the $\mathbb{Z}_4$ phase diagram with its exceptional-point transition.                    |
+| [IV. Non-abelian Flavor](public/qsg_flavor.pdf) (`qsg_flavor.tex`)            | The search the theorem opens: the minimal carrier of a coherent qubit (Klein group, $S_3$ flavor), matter dynamics from breaking and coupling, a character-superselection no-go, and a simplicial model with an exactly dominant clock⊗qubit.                                                                 |
+| [Non-stationary note](public/qsg_nonstationary.pdf) (`qsg_nonstationary.tex`) | The growing-interface theory (the program's central open problem, attacked): structure/existence/support theorems, the conditional conservation-law theorem, and the clock measurement campaigns through $N = 8$.                                                                                             |
+| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`)                 | The first bridge to the field's geometric observables: over exact small-causet ensembles, the quantum measure genuinely *reorders* which universes dominate (rank correlation with the classical measure ≈ 0), preferring taller, more connected, lower-dimensional orders — dimension as a dynamical output. |
 
 ## The verification suite
 
@@ -189,29 +189,29 @@ so a clean `run_all.py` is a full reproduction of the papers' numerical
 claims. `z4core.py` holds the single shared definition of the physics objects
 (Cayley distance, face amplitude, charge cost, group Fourier transform).
 
-| paper | scripts | what they pin |
-|---|---|---|
-| I | `ledger_telescoping` | telescoping, interface sufficiency, Markov property |
-| I | `ledger_growth_positivity` | doubled-Gram positivity; arrow of time = non-self-adjointness |
-| II | `cutpos_amplitude_positivity` | Fourier-positivity of the full $\mathbb{Z}_4$ amplitude; dual-shift identity |
-| II | `cutpos_sewing_psd` | end-to-end $J$-doubled PSD sewing; sharpness of the positivity condition |
-| II | `cutpos_admissibility` | mirror-closed transfer self-adjoint; even-step Hamiltonian |
-| II | `cutpos_gibbs_closure` | Gibbs family closed under sewing iff $n \le 4$ |
-| II | `cutpos_orientation` | phase-included closure on $\mathbb{Z}_4$, failure on $\mathbb{Z}_8$ |
-| II | `cutpos_metric` | Cayley = heat-kernel (Villain) iff $n \le 4$; the $\mathbb{Z}_4$ selection pincer |
-| II | `cutpos_generator_dependence` | word-metric generator dependence of positivity |
-| III | `dsg_rideout_sorkin` | covariance, interface, singular non-commuting operators, literal RS Eq. 17 |
-| III | `dsg_pachner` | Bell-causality ratio/restriction propositions on decorated Pachner growth |
-| III | `qsgc_flow_fixed_points` | the consistency equation: classification, polar form, $h$-transform |
-| III | `qsgc_truncation` | the naive matching drifts; the sector DP; the emerging clock of the covariant instance |
-| III | `qsgc_phase_scan` | classical/quantum phases, the $\gamma = 0$ critical tie, the exceptional-point transition |
-| IV | `qsgc_flavor_qubit` | the Klein/$S_3$ coherent qubit, matter dynamics, tree-growth dominance windows |
-| IV | `qsgc_pachner_flavor` | the character-superselection theorem; strict exact dominance; the $L_{\max}$ trend |
-| note | `nonstationary_checks` | lifting/existence, non-uniqueness, isometry chains, forward-decay exclusion, the clock oscillation, the fast-direction counterexample |
-| note | `geomfp_checks` | the geometric fingerprint: decorated quantum vs classical measure over exact small-causet ensembles, the fan/co-fan outlier, the horizon-N drift toward the classical value, and gamma=0 persistence |
-| tutorial | `template_instance` | the five-step recipe on $\mathbb{Z}_2$ (records only) vs Klein (a dominant coherent qubit) — start here to build your own instance |
-| library | `fastdp` | the fast sector-DP engine (below), self-checked against manuscript numbers |
-| library | `decorated_causets` | the `DecoratedCauset` class, causal-matrix interop, decorated-Hasse renderer |
+| paper    | scripts                       | what they pin                                                                                                                                                                                        |
+| -------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I        | `ledger_telescoping`          | telescoping, interface sufficiency, Markov property                                                                                                                                                  |
+| I        | `ledger_growth_positivity`    | doubled-Gram positivity; arrow of time = non-self-adjointness                                                                                                                                        |
+| II       | `cutpos_amplitude_positivity` | Fourier-positivity of the full $\mathbb{Z}_4$ amplitude; dual-shift identity                                                                                                                         |
+| II       | `cutpos_sewing_psd`           | end-to-end $J$-doubled PSD sewing; sharpness of the positivity condition                                                                                                                             |
+| II       | `cutpos_admissibility`        | mirror-closed transfer self-adjoint; even-step Hamiltonian                                                                                                                                           |
+| II       | `cutpos_gibbs_closure`        | Gibbs family closed under sewing iff $n \le 4$                                                                                                                                                       |
+| II       | `cutpos_orientation`          | phase-included closure on $\mathbb{Z}_4$, failure on $\mathbb{Z}_8$                                                                                                                                  |
+| II       | `cutpos_metric`               | Cayley = heat-kernel (Villain) iff $n \le 4$; the $\mathbb{Z}_4$ selection pincer                                                                                                                    |
+| II       | `cutpos_generator_dependence` | word-metric generator dependence of positivity                                                                                                                                                       |
+| III      | `dsg_rideout_sorkin`          | covariance, interface, singular non-commuting operators, literal RS Eq. 17                                                                                                                           |
+| III      | `dsg_pachner`                 | Bell-causality ratio/restriction propositions on decorated Pachner growth                                                                                                                            |
+| III      | `qsgc_flow_fixed_points`      | the consistency equation: classification, polar form, $h$-transform                                                                                                                                  |
+| III      | `qsgc_truncation`             | the naive matching drifts; the sector DP; the emerging clock of the covariant instance                                                                                                               |
+| III      | `qsgc_phase_scan`             | classical/quantum phases, the $\gamma = 0$ critical tie, the exceptional-point transition                                                                                                            |
+| IV       | `qsgc_flavor_qubit`           | the Klein/$S_3$ coherent qubit, matter dynamics, tree-growth dominance windows                                                                                                                       |
+| IV       | `qsgc_pachner_flavor`         | the character-superselection theorem; strict exact dominance; the $L_{\max}$ trend                                                                                                                   |
+| note     | `nonstationary_checks`        | lifting/existence, non-uniqueness, isometry chains, forward-decay exclusion, the clock oscillation, the fast-direction counterexample                                                                |
+| note     | `geomfp_checks`               | the geometric fingerprint: decorated quantum vs classical measure over exact small-causet ensembles, the fan/co-fan outlier, the horizon-N drift toward the classical value, and gamma=0 persistence |
+| tutorial | `template_instance`           | the five-step recipe on $\mathbb{Z}_2$ (records only) vs Klein (a dominant coherent qubit) — start here to build your own instance                                                                   |
+| library  | `fastdp`                      | the fast sector-DP engine (below), self-checked against manuscript numbers                                                                                                                           |
+| library  | `decorated_causets`           | the `DecoratedCauset` class, causal-matrix interop, decorated-Hasse renderer                                                                                                                         |
 
 ## fastdp: the engine behind the deep-horizon measurements
 
