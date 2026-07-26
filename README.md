@@ -2,7 +2,7 @@
 
 A research program on how quantum mechanics arises in a universe built one
 element at a time — four papers, an overview, two research notes, and a
-machine-verified proof suite — written as a constructive response to
+regression-tested numerical suite — written as a constructive response to
 Srivastava & Surya, *Implementing Bell causality in quantum sequential
 growth*, [arXiv:2603.25503](https://arxiv.org/abs/2603.25503).
 
@@ -24,24 +24,26 @@ idea handles gravity's discreteness nicely, but it has had a famous
 embarrassment for twenty-five years: nobody could make it *quantum*. Every
 natural attempt to add quantum mechanics to a growing universe collapsed back
 into ordinary classical probability. A 2026 paper by two leaders of the field
-(arXiv:2603.25503) seemed to slam the door: under reasonable assumptions,
-it's impossible.
+(arXiv:2603.25503) proved a sharp obstruction: under their operator
+assumptions, the natural routes force classicality.
 
-Their impossibility proof has a hypothesis that quietly excludes ordinary
-quantum mechanics itself. Walking through that open door, this program found
+Their theorem has a hypothesis that quietly excludes ordinary quantum
+mechanics itself. Walking through that open door, this program found
 that the real issue was never "can a growing universe be quantum?" It was a
 requirement nobody had written down: **a growing universe must not contradict
 itself.** Predictions made when the universe has a thousand pieces must agree
 with the predictions made when it has a million. That sounds like
 bookkeeping. It turns out to be everything.
 
-What is *proved* (theorems, machine-checked): if you demand that
-self-consistency, quantum mechanics isn't something you add — it's what falls
-out.
+What is *proved* (theorems in the stationary regime, with instances checked
+numerically): if you demand that self-consistency, the skeleton of quantum
+mechanics isn't something you add — it's what falls out.
 
-- A self-consistent growing universe is **forced** to carry exactly the
-  structure physicists call quantum: a space of possibilities evolving the
-  way quantum states do. You don't postulate it; you derive it.
+- A self-consistent growing universe is **forced** to carry the structural
+  skeleton of quantum theory: a Hilbert space of possibilities with
+  (scaled-)unitary evolution and superselection sectors. How much *genuine
+  coherence* it carries — beyond conserved records — is the next bullet, and
+  is the program's sharpest open front.
 - **How much** quantumness it can carry is counted by its conservation laws.
   A universe of bare spacetime with nothing conserved is provably classical.
   To be quantum it needs conserved stuff in it — a mathematical version of
@@ -56,9 +58,13 @@ And what is *measured*: the theory predicts that a growing universe with the
 right conserved ingredients develops an internal **clock** — a piece of
 quantum structure that rotates as the universe grows. Growing the standard
 toy universe of the field out to a quarter of a billion configurations, the
-clock is there, and it has been clocked: roughly one turn per 31 elements
-added, with the full five-generation measurement arc matching the theory's
-fingerprint and killing the alternative readings.
+clock is there and its rotation is measured directly, with an apparent axis
+period of roughly 31 elements at the deepest computed stage. The
+identification of the underlying rate is still provisional (the measurement
+arc favors a steady-rotation reading over the alternatives, but the branch
+is tentative and one balance parameter sits at its bound), and the clock's
+phase is a relative phase between superselected branches — observable while
+the universe grows, frozen in the exact stationary limit.
 
 What has **not** been shown: this is a mathematical model family, not a claim
 about our universe — nobody has derived three dimensions of space, or
@@ -180,7 +186,7 @@ and consult I–II as needed. All PDFs are in [`public/`](public/).
 | [III. Consistent QSG](public/qsg_consistency.pdf) (`qsg_consistency.tex`)     | The heart: the decorated realization (growth axioms as theorems, on the Rideout–Sorkin process itself), the no-go and its loophole, the consistency equation, the classification and conservation-law theorem, and the $\mathbb{Z}_4$ phase diagram with its exceptional-point transition.                    |
 | [IV. Non-abelian Flavor](public/qsg_flavor.pdf) (`qsg_flavor.tex`)            | The search the theorem opens: the minimal carrier of a coherent qubit (Klein group, $S_3$ flavor), matter dynamics from breaking and coupling, a character-superselection no-go, and a simplicial model with an exactly dominant clock⊗qubit.                                                                 |
 | [Non-stationary note](public/qsg_nonstationary.pdf) (`qsg_nonstationary.tex`) | The growing-interface theory (the program's central open problem, attacked): structure/existence/support theorems, the conditional conservation-law theorem, and the clock measurement campaigns through $N = 8$.                                                                                             |
-| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`)                 | The first bridge to the field's geometric observables: over exact small-causet ensembles, the quantum measure genuinely *reorders* which universes dominate (rank correlation with the classical measure ≈ 0), preferring taller, more connected, lower-dimensional orders — dimension as a dynamical output. |
+| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`)                 | The first bridge to the field's geometric observables — corrected after external review: under the properly past-weighted quantum measure, causet-class statistics coincide with the classical ones to about one part in a thousand. **The causal order decoheres** (exactly at small sizes, where every history into a sector shares one phase), and the quantum structure lives in charge-sector interference, not in geometry statistics at these sizes. |
 
 ## The verification suite
 
@@ -208,7 +214,7 @@ claims. `z4core.py` holds the single shared definition of the physics objects
 | IV       | `qsgc_flavor_qubit`           | the Klein/$S_3$ coherent qubit, matter dynamics, tree-growth dominance windows                                                                                                                       |
 | IV       | `qsgc_pachner_flavor`         | the character-superselection theorem; strict exact dominance; the $L_{\max}$ trend                                                                                                                   |
 | note     | `nonstationary_checks`        | lifting/existence, non-uniqueness, isometry chains, forward-decay exclusion, the clock oscillation, the fast-direction counterexample                                                                |
-| note     | `geomfp_checks`               | the geometric fingerprint: decorated quantum vs classical measure over exact small-causet ensembles, the fan/co-fan outlier, the horizon-N drift toward the classical value, and gamma=0 persistence |
+| note     | `geomfp_checks`               | the corrected quantum measure of causet-class events (past-weighted, interference-inclusive, gated against brute-force enumeration): its near-coincidence with the classical measure, and the exact intra-sector phase constancy at small n — the causal order decoheres |
 | tutorial | `template_instance`           | the five-step recipe on $\mathbb{Z}_2$ (records only) vs Klein (a dominant coherent qubit) — start here to build your own instance                                                                   |
 | library  | `fastdp`                      | the fast sector-DP engine (below), self-checked against manuscript numbers                                                                                                                           |
 | library  | `decorated_causets`           | the `DecoratedCauset` class, causal-matrix interop, decorated-Hasse renderer                                                                                                                         |

@@ -191,7 +191,13 @@ The inclusion of values of registers referenced by live factors---data that may 
 \end{Theorem}
 
 \begin{proof}
-  Factorization (Theorem~\ref{thm:fact}) applied at the intermediate cut splits the weight of ``$S$ then $h_Q$'' into a $\sigma$-to-$\sigma'$ part and the continuation part; the Markov lemma makes the intermediate interface a summation variable. Linearity gives null preservation; associativity of concatenation gives the semigroup law.
+  Factorization (Theorem~\ref{thm:fact}) applied at the intermediate cut splits the weight of ``$S$ then $h_Q$'' into a $\sigma$-to-$\sigma'$ part and the continuation part; the Markov lemma makes the intermediate interface a summation variable. Null preservation requires more than linearity; it follows from the reflection-positivity contraction. By Lemma~\ref{lem:conj}, prepending $S$ on the direct side of the doubled process equals prepending the $\Jop$-reflected slab $\Theta S$ on the reflected side, so the semi-inner product obeys the adjoint relation $\langle G, T_S F\rangle_{\mathcal Q} = \langle T_{\Theta S}\,G,\, F\rangle_{\mathcal Q}$. Hence
+  \begin{linenomath}
+    \begin{equation*}
+      \mathcal Q(T_S F) \;=\; \langle T_{\Theta S}T_S\,F,\; F\rangle_{\mathcal Q} \;\le\; \mathcal Q(T_{\Theta S}T_S F)^{1/2}\;\mathcal Q(F)^{1/2}
+    \end{equation*}
+  \end{linenomath}
+  by Cauchy--Schwarz for the positive-semidefinite form, and the right side vanishes when $\mathcal Q(F) = 0$. Associativity of concatenation gives the semigroup law.
 \end{proof}
 
 \begin{Corollary}[Self-adjointness under reflection closure]\label{cor:sa}
@@ -203,7 +209,7 @@ The inclusion of values of registers referenced by live factors---data that may 
 \end{proof}
 
 \begin{Corollary}[Locality under interface bounds]\label{cor:loc}
-  If the live structure ranges over a fixed finite family with $|\Refs|$ uniformly bounded, then $\Hil$ embeds in a fixed finite-dimensional $\ell^{2}$ space; if moreover every event reads and erases only data within range $r$ of a designated frontier, slab kernels---and hence $H$---are local of range $r$.
+  If the live structure ranges over a fixed finite family with $|\Refs|$ uniformly bounded, then $\Hil$ embeds in a fixed finite-dimensional $\ell^{2}$ space; if moreover every event reads and erases only data within range $r$ of a designated frontier, slab kernels are local of range $r$. No corresponding claim is made for the generator: $H = -\tfrac{1}{2\varepsilon}\log(T^{2})$ is the logarithm of a finite-range operator and is in general \emph{not} finite-range; under a spectral gap it is quasi-local, with tails decaying at a rate set by the gap, and only this is claimed.
 \end{Corollary}
 
 \section{Instances, Verification, and Limitations}\label{sec:instance}

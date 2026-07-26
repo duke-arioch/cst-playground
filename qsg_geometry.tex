@@ -2,25 +2,26 @@
 \usepackage[margin=1.1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{microtype}
+\usepackage{xcolor}
 \usepackage{booktabs}
-\usepackage{decoratedcausets}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \newtheorem{remark}{Remark}[section]
+\newtheorem{conjecture}[remark]{Conjecture}
 \newtheorem{problem}[remark]{Open Problem}
 
 \newcommand{\rr}{\langle r\rangle}
 \newcommand{\Zfour}{\mathbb{Z}_4}
 
-\title{Geometry under the decorated quantum measure:\\ an exact small-causet fingerprint}
+\title{Geometry under the decorated quantum measure:\\ the causal order decoheres}
 \author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
-\date{Draft --- July 2026}
+\date{Draft --- July 2026 (corrected)}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Does the quantum measure of decorated sequential growth change the \emph{geometry} of the causal sets it grows? We answer at the only scale where the question can be posed exactly: over the complete ensemble of $n$-element causal sets ($63$ classes at $n=5$, $318$ at $n=6$), comparing three weightings --- uniform, classical (phase-stripped), and the decorated quantum truncation measure of the consistency program --- on the community's standard order invariants (ordering fraction, Myrheim--Meyer dimension, height). The finding: the quantum measure does not reweight the classical ensemble, it \emph{reorders} it. The Spearman rank correlation between classical and quantum causet weights is $-0.017$ at $n=5$ and $-0.082$ at $n=6$; individual causets --- the ``fan'' and ``co-fan,'' one element related to all others --- are enhanced by factors of $135$ ($n=5$) and $1763$ ($n=6$), growing with $n$. The ensemble geometry moves accordingly: at the decorated Rideout--Sorkin couplings the quantum-weighted ensemble is taller, more causally connected, and of lower effective dimension than its classical counterpart. A designed control ($\gamma \to 0$, where the charge cost vanishes) fails to kill the fingerprint, and the mechanism is instructive: the coupling $\gamma$ gates only the conservation-reading cost, while the $\Zfour$ face phases survive, so the fingerprint decomposes into a phase-suppression component (present at $\gamma = 0$) and an interference component (requiring the read conservation law). Across the coupling plane the fingerprint is non-monotone, changing sign in $\Delta\rr$ at the physical couplings. All headline numbers are pinned by a suite script; deeper horizons are archived. Everything here is a windows-not-limits statement about $n \le 6$ and horizons $N \le 7$.
+Does the quantum measure of decorated sequential growth change the \emph{geometry} of the causal sets it grows? We answer at the only scale where the question can be posed exactly --- over the complete ensemble of $n$-element causal-set classes --- and the answer is a precise null with a mechanism. The quantum measure of the covariant event ``the first $n$ elements form the causet $c$'' is $\mu_N(c) = \|A_{N,n}\,u_c\|^2$, where $u_c$ collects the \emph{past} amplitudes of all histories forming $c$ and $A_{N,n}$ propagates to the horizon; computed correctly (and gated against a zero-shared-code brute-force enumeration), it coincides with its classical, phase-stripped counterpart to about one part in a thousand: rank correlation $0.9997$ at $n = 5$, ensemble geometry statistics agreeing to three digits, no preferred causets. \textbf{The causal order decoheres.} The mechanism is sharp: through $n = 4$, every growth history reaching a given (order, charges) sector carries \emph{exactly} the same phase --- intra-sector interference vanishes identically --- and at $n = 5$, where genuine amplitude-level interference first appears, it cancels to $10^{-3}$ upon aggregation to causet classes. This is consonant with the program's conservation-law picture: the causal order is a \emph{record}, and quantum structure lives in charge-sector interference, not in order statistics at these sizes. An earlier version of this note claimed a large quantum--classical ``fingerprint'' (rank correlation ${\approx}\,0$, enhancements up to $135\times$); that computation seeded the measure incorrectly --- flat over interface sectors, omitting past amplitudes and intra-class interference --- and its conclusions are withdrawn in full, with the erratum documented in Section~\ref{sec:erratum}. All corrected claims are pinned by the suite script \texttt{geomfp\_checks.py}. Windows, not limits: everything here is a statement about $n \le 5$ and horizons $N \le 7$.
 \end{abstract}
 
 \begin{center}
@@ -29,147 +30,75 @@ Does the quantum measure of decorated sequential growth change the \emph{geometr
 
 \section{The question}\label{sec:q}
 
-The consistency program~\cite{overview,consistency} equips sequential growth~\cite{RideoutSorkin} with local $\Zfour$ data (decorations), conservation-reading weights, and a matching kernel, and derives quantum structure from truncation-consistency. Its headline objects so far have been spectral: peripheral eigenvalues, conserved charges, clocks~\cite{nonstationary}. This note asks the question the rest of the causal-set community would ask first: \emph{does any of this bend geometry?} The observables causal set theorists measure daily --- the ordering fraction, the Myrheim--Meyer dimension estimator~\cite{Myrheim,Meyer}, height --- depend only on the causal order. Decorations on a \emph{fixed} causet therefore cannot move them. What can move them is the \emph{measure over causets}: if the decoration-marginalized quantum measure weights the ensemble of orders differently than a classical measure does, the geometry of the grown universe is different, and dimension becomes a dynamical output of the consistency theory rather than a kinematic statistic.
+The consistency program~\cite{overview,consistency} equips sequential growth~\cite{RideoutSorkin} with local $\Zfour$ data, conservation-reading weights, and a matching kernel, and derives quantum structure from truncation-consistency. Its headline objects are spectral: peripheral eigenvalues, conserved charges, clocks~\cite{nonstationary}. This note asks the question the rest of the causal-set community would ask first: \emph{does any of this bend geometry?} The observables causal set theorists measure daily --- the ordering fraction, the Myrheim--Meyer dimension estimator~\cite{Myrheim,Meyer}, height --- depend only on the causal order, so decorations on a fixed causet cannot move them; what could move them is the \emph{measure over causets}. At small $n$ the question is exactly decidable: the program's sector dynamic programming enumerates every isomorphism class of $n$-element causets with its full decorated amplitude data, so ensemble comparisons are finite sums, with no sprinkling and no sampling noise.
 
-At small $n$ this question can be answered \emph{exactly}, with no sprinkling and no Monte Carlo: the program's sector dynamic programming enumerates every isomorphism class of $n$-element causets together with its decorated amplitude data, so ensemble averages under any of the measures below are finite sums. Small-$n$ exactness is the right first experiment; sampling at large $n$ is worth its cost only if something shows here. Something shows.
+\section{The measure, computed correctly}\label{sec:setup}
 
-\section{Measures, estimators, exactness}\label{sec:setup}
+Fix the decorated Rideout--Sorkin instance of~\cite{consistency} at couplings $(\beta, \gamma) = (1.1, 0.7)$. For an $n$-element causet class $c$, the quantum measure of the covariant event ``the first $n$ elements form $c$,'' with record (endpoint-identity) matching at horizon $N$, is the decoherence-functional diagonal
+\begin{equation}\label{eq:mu}
+\mu_N(c) \;=\; \bigl\|\,A_{N,n}\,u_c\,\bigr\|^2, \qquad u_c \;=\; \sum_{h \,:\, \mathrm{causet}(h) = c} W(h)\; e_{\sigma(h)} \;=\; \sum_{s \in c} A_{\mathrm{past}}[s]\; e_s,
+\end{equation}
+where the sum runs over all growth histories $h$ forming $c$, $W(h)$ is the history amplitude, $\sigma(h)$ its (order, charges) interface sector, $A_{\mathrm{past}}[s]$ the per-sector collected past amplitude, and $A_{N,n}$ the transfer cocycle to the horizon. Both the past weighting and the interference between histories \emph{within} the class are essential parts of the definition (Section~\ref{sec:erratum}). We compare three normalized weightings: $M_1$, uniform over classes; $M_2$, \emph{classical}: the same construction with the face-amplitude phase stripped ($a \mapsto |a|$) --- identical moduli, no interference; and $M_3$, the quantum measure~\eqref{eq:mu}. Estimators per class: ordering fraction $r = 2R/n(n-1)$, height, and the per-class Myrheim--Meyer dimension $d_{\mathrm{MM}}(r)$ (convention $r(1) = 1$, $r(2) = \tfrac12$), ensemble-averaged with the antichain excluded; at these sizes $d_{\mathrm{MM}}$ is a shape descriptor, not a dimension claim.
 
-Fix the decorated Rideout--Sorkin instance of the program~\cite{consistency}: links carry $\varphi \in \Zfour$ with face amplitude $a(\varphi) = e^{-\beta d(\varphi)/2}\, i^{\varphi}$, elements carry charge costs $c(q) = e^{-\gamma d(q)}$ reading the sum of incident link decorations; couplings $(\beta, \gamma) = (1.1, 0.7)$ unless stated. For each $n$-element causet class $c$ we compare three weights:
+The pipeline is gated: the per-sector past amplitudes and the class measures $\mu_n(c) = \|u_c\|^2$ are reproduced \emph{exactly} (to $10^{-14}$) against an independent brute-force enumeration of all decorated histories sharing no code with the engine, through $n = 4$; normalization is exact; and the phase-stripped quantum pipeline equals the classical one identically. All headline numbers below are asserted by \texttt{geomfp\_checks.py}.
 
-\begin{itemize}
-\item[$M_1$] \emph{Uniform}: every class weight $1$ (the counting baseline).
-\item[$M_2$] \emph{Classical decorated}: the same growth with the face phase stripped, $a \mapsto |a|$ --- identical moduli, no interference; the decoherence-free comparator.
-\item[$M_3$] \emph{Quantum, horizon $N$}: $\mu_N(c) = \sum_{s \in c} \bigl[\rho_n^{(N)}\bigr]_{ss}$, the diagonal of the truncation kernel of~\cite{nonstationary} (the quantum measure of the covariant event ``the first $n$ elements form $c$,'' as seen from horizon $N$), summed over $c$'s charge sectors. The horizon dependence is deliberate and reported: fixed-horizon measures are known to drift~\cite{consistency,nonstationary}, so the fingerprint's stability in $N$ is itself an observable.
-\end{itemize}
-All three are normalized to unit total. $M_3 \succeq 0$ holds structurally (diagonals of a PSD form) and is asserted numerically.
-
-Estimators, per class: the ordering fraction $r = 2R/n(n-1)$ with $R$ the number of related pairs; height (longest chain); and the per-class Myrheim--Meyer dimension $d_{\mathrm{MM}}(r)$ --- the flat-space dimension whose expected ordering fraction equals $r$, in the convention $r(d{=}1) = 1$, $r(d{=}2) = \tfrac12$ --- ensemble-averaged with the antichain ($r = 0$, $d = \infty$) excluded. At these sizes $d_{\mathrm{MM}}$ is a familiar summary of the order statistics, not a continuum estimate.
-
-Every number in Table~\ref{tab:n5}, the $n=4$ horizon scan through $N = 6$, and the $\gamma = 0$ persistence check is asserted by the suite script \texttt{geomfp\_checks.py}; the $n = 6$ and coupling-plane results (which need minutes-scale kernels) are archived with their generating scripts in \texttt{working/}.
-
-\section{Results}\label{sec:results}
-
-\subsection{The quantum measure reorders the ensemble}\label{sec:reorder}
+\section{The result: a null with structure}\label{sec:null}
 
 \begin{table}[t]
 \centering
 \begin{tabular}{lccc}
 \toprule
-$n = 5$ (63 classes) & $\rr$ & $\langle d_{\mathrm{MM}}\rangle$ & $\langle\text{height}\rangle$ \\
+$n = 5$ (63 classes), horizon $N = 6$ & $\rr$ & $\langle d_{\mathrm{MM}}\rangle$ & $\langle\text{height}\rangle$ \\
 \midrule
 $M_1$ uniform & $0.5460$ & $1.95$ & $2.84$ \\
-$M_2$ classical & $0.4035$ & $2.37$ & $2.47$ \\
-$M_3$ quantum ($N{=}6$) & $0.5412$ & $1.94$ & $2.71$ \\
+$M_2$ classical & $0.3643$ & $2.52$ & $2.31$ \\
+$M_3$ quantum (correct) & $0.3634$ & $2.53$ & $2.30$ \\
+\midrule
+$M_3^{\mathrm{old}}$ (withdrawn; Section~\ref{sec:erratum}) & $0.5412$ & $1.94$ & $2.71$ \\
 \bottomrule
 \end{tabular}
-\caption{Exact ensemble geometry at $n = 5$, $(\beta,\gamma) = (1.1, 0.7)$. Spearman rank correlation between the $M_2$ and $M_3$ class weights: $\mathbf{-0.016}$ (first-run value $-0.017$; both consistent with zero). Largest quantum/classical weight ratio: $135.2$, attained by the fan/co-fan pair (Figure~\ref{fig:fan}).}
-\label{tab:n5}
+\caption{Exact ensemble geometry at $n = 5$. Spearman rank correlation between the $M_2$ and $M_3$ class weights: $\mathbf{0.9997}$; largest class-weight deviation $1.4\times10^{-3}$; largest quantum/classical weight ratio $1.007$ (the withdrawn version claimed rank correlation $-0.017$ and a $135\times$ enhancement). The correlation between the withdrawn and corrected quantum weights is $-0.009$: the two are unrelated quantities.}
+\label{tab:null}
 \end{table}
 
-\begin{table}[t]
-\centering
-\begin{tabular}{lccc}
-\toprule
-$n = 6$ (318 classes) & $\rr$ & $\langle d_{\mathrm{MM}}\rangle$ & $\langle\text{height}\rangle$ \\
-\midrule
-$M_1$ uniform & $0.5398$ & $1.96$ & $3.19$ \\
-$M_2$ classical & $0.4040$ & $2.34$ & $2.64$ \\
-$M_3$ quantum ($N{=}6$) & $0.5995$ & $1.79$ & $3.46$ \\
-$M_3$ quantum ($N{=}7$) & $0.5071$ & $2.03$ & $2.98$ \\
-\bottomrule
-\end{tabular}
-\caption{Exact ensemble geometry at $n = 6$ (archived). Spearman$(M_2, M_3)$: $-0.0823$ at $N{=}6$, $+0.1774$ at $N{=}7$; Spearman between the two quantum horizons: $0.5313$. Largest quantum/classical ratio: $1762.7$, again the fan/co-fan pair.}
-\label{tab:n6}
-\end{table}
+Table~\ref{tab:null} is the headline. Under the correct measure the quantum and classical weightings of the causet ensemble are the \emph{same weighting} to about one part in a thousand: rank correlation $0.9997$, ensemble means agreeing to three digits, extreme quantum/classical ratios confined to $[0.90, 1.01]$ at $n = 5$ (and to $[0.95, 1.01]$ at horizon $N = 5$). The $n = 4$ horizon scan is sharper still: Spearman$(M_2, M_3) = 1.0000$ at every horizon $N = 4..7$, with $\rr$ agreeing to three to four digits throughout ($0.2700$ vs $0.2686$ at the deepest point). No causet class is preferred; the fan/co-fan enhancement of the withdrawn version ($135\times$) is $1.007$ --- unranked and unremarkable. The residual $10^{-3}$-level deviation is the entire measured quantum effect on order statistics at these sizes.
 
-The central fact is not the shift in the means --- it is the \emph{rank correlations}. At both sizes the Spearman correlation between the classical and quantum class weights is consistent with zero: which causets dominate the early universe is a genuinely different list under the two measures, not a smoothly reweighted one. The largest enhancements are extreme: the fan and co-fan (one element below, respectively above, all others --- the maximal-valence ``hub'' orders, Figure~\ref{fig:fan}) carry $135\times$ more relative weight quantum than classical at $n=5$ and $1763\times$ at $n=6$; the enhancement \emph{grows} with $n$, and the next tier of winners are single-branch fan variants of the same family. The ensemble means move accordingly: at these couplings and horizons the quantum-weighted universe is taller, more causally connected ($\rr$ up by ${\sim}0.14$--$0.20$), and of lower effective dimension ($d_{\mathrm{MM}}$ down by ${\sim}0.3$--$0.5$) than its classical counterpart.
+\section{The mechanism: phase rigidity}\label{sec:mechanism}
 
-\begin{figure}[t]
-\centering
-\begin{tikzpicture}[scale=0.9]
-  \begin{scope}
-    \dcvertex[0]{a0}{0,0}
-    \dcvertex[0]{a1}{-1.5,1.2}
-    \dcvertex[0]{a2}{-0.5,1.2}
-    \dcvertex[0]{a3}{0.5,1.2}
-    \dcvertex[0]{a4}{1.5,1.2}
-    \dclink[0]{a0}{a1} \dclink[0]{a0}{a2} \dclink[0]{a0}{a3} \dclink[0]{a0}{a4}
-    \node[font=\small, gray] at (0,-0.5) {fan};
-  \end{scope}
-  \begin{scope}[xshift=5.2cm]
-    \dcvertex[0]{b0}{0,1.2}
-    \dcvertex[0]{b1}{-1.5,0}
-    \dcvertex[0]{b2}{-0.5,0}
-    \dcvertex[0]{b3}{0.5,0}
-    \dcvertex[0]{b4}{1.5,0}
-    \dclink[0]{b1}{b0} \dclink[0]{b2}{b0} \dclink[0]{b3}{b0} \dclink[0]{b4}{b0}
-    \node[font=\small, gray] at (0,-0.5) {co-fan};
-  \end{scope}
-\end{tikzpicture}
-\caption{The largest quantum/classical enhancement at both $n = 5$ ($135\times$) and $n = 6$ ($1763\times$): the fan and co-fan, the orders in which a single element is related to every other. Drawn with the program's decorated-Hasse conventions (\texttt{decoratedcausets.sty}); decorations are marginalized here, so links and charges are shown neutral.}
-\label{fig:fan}
-\end{figure}
+Why so exact a null? The measured answer has two layers.
 
-\subsection{Horizon dependence}\label{sec:horizon}
+\emph{Exact layer.} Through $n = 4$, the collected past amplitude of every (order, charges) sector satisfies $|A_{\mathrm{past}}[s]| = A^{\mathrm{cl}}_{\mathrm{past}}[s]$ \emph{identically} (largest deviation $0.0$ at machine precision): every growth history reaching a given sector carries \emph{exactly the same phase}, so intra-sector interference vanishes --- not approximately, but as an identity of the instance.
 
-The quantum ordering is real but not yet settled at accessible horizons. At $n = 6$ the correlation between the quantum weights at consecutive horizons is $0.53$ --- the reordering persists, but its detailed ranking is still drifting, consistent with the truncation-kernel drift the program has measured elsewhere~\cite{nonstationary}. The $n = 4$ scan (horizons $N = 4..7$) makes the drift's structure visible: $\rr$ moves monotonically $0.684 \to 0.594 \to 0.526 \to 0.499$, \emph{toward} the classical $0.412$ but far from reaching it, while height ($2.79 \to 2.05$) and the antichain's weight \emph{overshoot past} their classical values rather than converging. Different statistics approach the deep-horizon regime at different rates and from different sides; we accordingly claim the fingerprint as a property of the computed windows, not of a limit.
+\begin{conjecture}[Phase rigidity at small $n$]\label{conj:rigid}
+For the $\Zfour$-decorated Rideout--Sorkin instance and $n \le 4$, the total decoration phase $\sum_{\mathrm{links}}\varphi \bmod 4$ of a history is a function of its final (order, charges) sector alone. (Numerically exact through $n = 4$; the charge vector fixes $\sum\varphi \bmod 2$ identically, since $\sum_x q_x = 2\sum\varphi$; the conjecture is that the remaining bit is likewise determined at small $n$.)
+\end{conjecture}
 
-\subsection{The coupling plane, and a control that failed informatively}\label{sec:couplings}
+\emph{Approximate layer.} At $n = 5$ phase rigidity breaks: genuine intra-sector interference appears, with amplitude-level deviations up to $0.25$. Yet the class-level measures still agree to $10^{-3}$: the interference redistributes weight \emph{within} classes and cancels almost perfectly upon aggregation. The causal order thus decoheres twice over --- exactly where rigidity holds, and by aggregation where it does not.
 
-\begin{table}[t]
-\centering
-\begin{tabular}{cc|cccc}
-\toprule
-$\beta$ & $\gamma$ & $\rr_{M_2}$ & $\Delta\rr$ & Spearman & max ratio \\
-\midrule
-0.6 & 0.00 & 0.543 & $-0.325$ & 0.207 & $1.1\times10^{5}$ \\
-0.6 & 0.10 & 0.531 & $-0.227$ & 0.223 & $2.7\times10^{4}$ \\
-0.6 & 0.35 & 0.494 & $-0.086$ & 0.263 & $653$ \\
-0.6 & 0.70 & 0.445 & $-0.034$ & 0.276 & $538$ \\
-0.6 & 1.00 & 0.422 & $-0.018$ & 0.268 & $996$ \\
-\midrule
-1.1 & 0.00 & 0.488 & $-0.157$ & 0.288 & $1.2\times10^{4}$ \\
-1.1 & 0.10 & 0.471 & $-0.081$ & 0.295 & $3699$ \\
-1.1 & 0.35 & 0.434 & $+0.015$ & 0.234 & $235$ \\
-1.1 & 0.70 & 0.404 & $+0.030$ & 0.171 & $552$ \\
-1.1 & 1.00 & 0.394 & $+0.019$ & 0.148 & $1076$ \\
-\bottomrule
-\end{tabular}
-\caption{The fingerprint across the coupling plane ($n = 5$, horizon $N = 7$; archived). $\Delta\rr = \rr_{M_3} - \rr_{M_2}$; Spearman is between the $M_2$ and $M_3$ class weights; max ratio is the largest quantum/classical weight ratio in the ensemble.}
-\label{tab:couplings}
-\end{table}
+This is precisely the program's records picture~\cite{consistency}: the causal order, being endpoint-legible, behaves as a superselected \emph{record}; the genuinely quantum structure of the instance --- the interference the matching kernel matches, the clock of~\cite{nonstationary} --- lives in the charge sectors, and it leaves no imprint on order statistics at these sizes.
 
-The experiment carried a designed kill switch: at $\gamma = 0$ the charge cost is identically $1$, the decoration sector was expected to trivialize (the program's ``decoration alone is not enough'' finding~\cite{consistency}), and the fingerprint was predicted to vanish. \textbf{The control failed} --- at $\gamma = 0$ the Spearman correlation stays near $0.2$--$0.3$ and $|\Delta\rr|$ is at its \emph{largest} (Table~\ref{tab:couplings}) --- and the diagnosis is clean: $\gamma$ gates only the conservation-reading cost, a pure modulus, while the $\Zfour$ phase $i^{\varphi}$ of the face amplitude belongs to the $\beta$ sector and survives $\gamma = 0$ untouched. The classical comparator $M_2$ strips that phase; the quantum measure keeps it, and the per-link decoration sum partially cancels, suppressing link-heavy causets. The fingerprint therefore has \emph{two components}: a \textbf{phase-suppression} part --- present even at $\gamma = 0$, where the interface carries no read conservation law --- and an \textbf{interference} part tied to the charge cost. The coupling scan separates them: at $\beta = 0.6$ the fingerprint decays with $\gamma$ roughly monotonically, while at the physical $\beta = 1.1$ it is non-monotone --- weakest near $\gamma \approx 0.1$--$0.35$, with $\Delta\rr$ \emph{changing sign} there --- so the two components enter with opposite signs in the ensemble geometry at these couplings, and $\beta$ matters as much as $\gamma$. The $\gamma = 0$ persistence is also horizon-structured: the suite pins it at horizon $N = 6$ (Spearman $0.162$, $\Delta\rr = +0.061$), while the archived $N = 7$ value has $\Delta\rr = -0.157$ --- the sign of the $\gamma = 0$ geometry shift itself crosses zero between the two horizons, consistent with the descent of $\rr_{M_3}$ through the classical value seen in the Section~\ref{sec:horizon} scan.
+\section{Erratum}\label{sec:erratum}
 
-\begin{remark}[A convention exposed at $\gamma = 0$]
-At $\gamma = 0$ nothing in the dynamics reads the charges, so the minimal interface is the bare order, and matching on charge-resolved sectors (as the kernel construction does uniformly in $\gamma$) is there a \emph{convention} --- a finer final boundary condition than the dynamics requires. The $\gamma = 0$ column of Table~\ref{tab:couplings} is computed in that convention. Recomputing it with order-only matching, and comparing, is a designed refinement (Open Problem~\ref{prob:matching}); the two-component reading above does not depend on it.
-\end{remark}
+An earlier version of this note (July 2026) reported a large quantum--classical fingerprint: rank correlation ${\approx}\,0$ between the two weightings, ensemble geometry shifts of order $0.15$ in $\rr$, causet enhancements up to $135\times$ at $n=5$ (and $1763\times$ at $n = 6$), and a coupling-plane scan of the effect. That computation, as external review correctly identified, evaluated a different quantity: the \emph{sector-diagonal of the identity-seeded truncation kernel}, $\sum_{s \in c}\|A_{N,n}e_s\|^2$ --- a flat weighting over interface sectors that omits the past amplitudes $W(h)$ and all intra-class interference in~\eqref{eq:mu}. The two quantities are essentially unrelated (rank correlation $-0.009$ at the headline configuration). Every empirical conclusion of the earlier version --- the reordering, the fan/co-fan enhancements, the taller/lower-dimensional quantum ensemble, the horizon drift of those statistics, and the entire coupling-plane table --- is withdrawn. The gates of the corrected pipeline (Section~\ref{sec:setup}) reproduce the withdrawn numbers exactly when the withdrawn definition is used, so the difference is attributable to the definition and not to implementation; the superseded artifacts are retained in the repository archive for the record.
 
-\section{Reading, and what this opens}\label{sec:reading}
+\section{Reading, and what remains}\label{sec:reading}
 
-Three statements survive the honest caveats. First, \emph{the decorated quantum measure genuinely reorders the ensemble of causal orders} --- rank correlation with the classical measure consistent with zero, individual enhancements growing from $135\times$ to $1763\times$ between $n = 5$ and $6$ --- so geometry statistics are dynamical outputs of the measure, not robust kinematic facts. Second, at the program's physical couplings and computed horizons \emph{the quantum-weighted early universe is taller, more connected, and lower-dimensional} than the classical one, with the hub-like fan orders as the extreme winners. Third, \emph{the fingerprint is structured}: it decomposes into phase-suppression and interference components that the coupling plane separates, and it is non-monotone --- even sign-changing --- in the couplings. This puts empirical teeth on the program's selection question~\cite{overview}: whether manifold-like dimension is a selection effect within the consistent class is now a question one can compute at, rather than only pose.
+The corrected result subtracts a claim and adds a cleaner one. Subtracted: at these sizes there is no evidence that the decorated quantum measure bends geometry; ``dimension as a dynamical output'' is not supported by this instance at $n \le 5$. Added: \emph{the causal order decoheres}, exactly at small $n$ by phase rigidity and to $10^{-3}$ beyond by aggregation --- an order-level decoherence mechanism that the program's conservation-law picture predicts qualitatively and that is here measured quantitatively. The selection question of the charter~\cite{overview} is therefore not answered by order statistics at small sizes; if geometry is dynamical in this framework, it must emerge at larger $n$, from other instances or couplings, or through observables that read the charge sectors where the quantum structure actually resides.
 
-The caveats are equally plain: $n \le 6$, horizons $N \le 7$, one instance family, truncation (not consistent-kernel) weighting, and a quantum ranking still drifting in the horizon. Windows, not limits.
-
-\begin{problem}[Deeper]
-Extend the exact comparison to $n = 7$ (2045 classes; the engine reaches horizon $N = 8$) and track the horizon stability of the quantum ranking; determine whether the fan enhancement keeps growing with $n$ or saturates.
+\begin{problem}
+Prove or refute Conjecture~\ref{conj:rigid}, and characterize the growth of intra-sector phase spread for $n \ge 5$ (the measured onset is $0.25$ at $n = 5$; does class-level cancellation persist, and at what rate does the $10^{-3}$ residual grow?).
 \end{problem}
 
-\begin{problem}[The right kernel]\label{prob:matching}
-Replace the truncation weighting by the canonical consistent family of the non-stationary theory~\cite{nonstationary}, and recompute the $\gamma = 0$ line with order-only matching; separate cleanly the convention-dependence from the physics.
+\begin{problem}
+Redo the coupling-plane and larger-$n$ scans of the withdrawn version under the correct measure~\eqref{eq:mu}: is there \emph{any} region of the $(\beta,\gamma)$ plane, or any decorated instance, with an order-level fingerprint --- or is order decoherence a structural feature of Bell-causal decorated growth?
 \end{problem}
 
-\begin{problem}[The phase diagram, geometrically]
-Map $\Delta\rr$ and the rank correlation over the full coupling plane against the program's classical/quantum phase structure~\cite{consistency}: does the geometric fingerprint's sign change track the spectral phase boundary, and does the exceptional point leave a geometric signature?
-\end{problem}
-
-\begin{problem}[Scale]
-Only after the above: sampling estimates of the same comparison at community scales (sprinkling-sized $n$), where the exact enumeration is unavailable but the two-component structure identified here tells one what to measure.
+\begin{problem}
+Replace record matching by the canonical consistent family of~\cite{nonstationary} and by charge-sector-sensitive observables; the latter is where the program's own results locate the interference, and is the natural next bridge to geometric questions.
 \end{problem}
 
 \subsection*{Data availability}
-The suite script \texttt{geomfp\_checks.py} pins every claim of Table~\ref{tab:n5}, the $n=4$ scan through $N = 6$, and the $\gamma = 0$ persistence; the $n = 6$ and coupling-plane computations are archived with their scripts and outputs in \texttt{working/} (\texttt{geometric\_fingerprint.py}, \texttt{geom.py}, results files). All materials: \url{https://doi.org/10.5281/zenodo.20671990}.
+The suite script \texttt{geomfp\_checks.py} pins every number of Table~\ref{tab:null}, the $n = 4$ horizon scan, the brute-force gates, and the phase-rigidity measurements; superseded and supporting artifacts are archived in \texttt{working/}. All materials: \url{https://doi.org/10.5281/zenodo.20671990}.
 
 \begin{thebibliography}{9}
 
