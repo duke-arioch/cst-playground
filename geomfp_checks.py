@@ -1,6 +1,6 @@
 """
 geomfp_checks.py -- verification artifact for the geometry research note
-"Geometry under the decorated quantum measure: the causal order decoheres"
+"Geometry under the decorated quantum measure: phase rigidity of the causal order"
 (qsg_geometry.tex, corrected version). [paper: geometry note; canonical,
 self-checking]
 
@@ -34,6 +34,12 @@ CHECKS (all assertions; script fails loudly on any regression):
     still holds -- decoherence by aggregation.
  D. n = 4 horizon scan (N = 4, 5, 6): Spearman(M2, M3) >= 0.9999 at every
     horizon; <r>_M3 = 0.4117 / 0.3523 / 0.3079.
+ E. OFF-DIAGONALS (decoherence is an off-diagonal statement): D(c,c') vanishes
+    identically at horizon N=n (disjoint sectors); at deeper horizons the
+    normalized coherences are LARGE (max ~0.31 at n=5/N=6, ~0.36 at n=4/N=6 --
+    the order partition is NOT decoherent in the technical sense) but
+    phase-insensitive: quantum and classical coherences agree to ~1.5e-2.
+    Phase rigidity, not decoherence.
 """
 import io
 import math
@@ -42,7 +48,7 @@ import numpy as np
 from z4core import Checks
 from fastdp import Engine, canon_poset
 
-chk = Checks("geomfp_checks: the corrected quantum measure of causet classes (order decoherence)")
+chk = Checks("geomfp_checks: the corrected quantum measure of causet classes (phase rigidity)")
 BETA, GAMMA = 1.1, 0.7
 
 # ------------------------------------------------------------- engines
@@ -250,5 +256,43 @@ for N in (4, 5, 6):
     print(f"  N={N}: <r>_M3={r3n:.4f}  Spearman(M2,M3)={sp:.6f}")
     chk.greater(f"D: Spearman(M2, M3) at N={N} exceeds 0.9999", sp, 0.9999)
     chk.near(f"D: <r>_M3 at N={N}", r3n, EXPECT_R3[N], tol=1e-3)
+
+# ------------------------------------------------------------- E: off-diagonals
+print("\n=== E. off-diagonals: not decoherent, but phase-rigid ===")
+
+def class_gram(engine, n, N):
+    """G[c,c'] = <A u_c, A u_c'> : the decoherence matrix of the order partition."""
+    base = grow_to(engine, n)
+    ms = sorted(base)
+    K = len(ms)
+    layer = {}
+    for j, mask in enumerate(ms):
+        ch, amps = base[mask]
+        wide = np.zeros((ch.shape[0], K), complex)
+        wide[:, j] = amps[:, 0]
+        layer[mask] = (ch.copy(), wide)
+    for m in range(n, N):
+        layer = engine.step(layer, m)
+    G = np.zeros((K, K), complex)
+    for (_, a) in layer.values():
+        G += a.conj().T @ a
+    return G
+
+def coherences(G):
+    d = np.sqrt(np.abs(np.diag(G)))
+    C = np.abs(G) / np.outer(d, d)
+    np.fill_diagonal(C, 0)
+    return C
+
+for n, N, coh_q, dev_qc in ((5, 5, 0.0, 0.0), (5, 6, 0.3121, 1.42e-2), (4, 6, 0.3583, 1.50e-2)):
+    Cq = coherences(class_gram(eng, n, N))
+    Cc = coherences(class_gram(ce, n, N))
+    print(f"  n={n} N={N}: quantum max coherence {Cq.max():.4f}   max |quantum-classical| {np.abs(Cq-Cc).max():.4e}")
+    if N == n:
+        chk.zero(f"E: off-diagonals vanish identically at horizon N=n={n}", Cq.max(), tol=1e-12)
+    else:
+        chk.near(f"E: n={n} N={N} quantum max coherence (large: NOT decoherent)", Cq.max(), coh_q, tol=5e-3)
+        chk.is_true(f"E: n={n} N={N} phase-rigid off-diagonals (1e-3 < |q-c| < 5e-2)",
+                    1e-3 < np.abs(Cq - Cc).max() < 5e-2, f"{np.abs(Cq-Cc).max():.2e}")
 
 chk.finish()

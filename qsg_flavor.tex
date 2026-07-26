@@ -61,7 +61,7 @@ Section~\ref{sec:open} collects what remains open, including the continuum limit
 We work throughout with growth decoherence systems in the sense of~\cite{companion}: a growth tree with scalar nowhere-zero event weights $w$ (general covariance and Bell causality are conditions on $w$ alone), a Markov interface statistic $\sigma$, and a PSD matching kernel $\rho$ on $\ell^2(\Sigma)$ subject, in the stationary regime, to the consistency equation $T^{\dagger}\rho T = \lambda\rho$. The classification and conservation-law theorems of~\cite{companion} give: consistent kernels live on the geometric eigenspaces of $T^{\dagger}$ at a common eigenvalue modulus; $\dim\Hh \ge 2$ requires degenerate peripheral spectrum; and coherent sectors --- consistent kernels forming a full matrix algebra, with every observable of the sector conserved --- require eigenvalue \emph{multiplicity}.
 
 \begin{corollary}[Internal symmetry and coherent sectors]\label{cor:flavor}
-Let $A$ be a finite group acting unitarily on $\ell^2(\Sigma)$ as an internal symmetry --- by symmetries of the decoration \emph{values}, not of the frontier layout, which covariance quotients away --- with $[R_a, T] = 0$ for all $a \in A$. Then every eigenspace of $T^{\dagger}$ is $A$-invariant; if a peripheral eigenspace contains an irreducible representation of dimension $d \ge 2$, the eigenvalue has multiplicity $\ge d$, and the consistent kernels at that rate include the full $d \times d$ matrix algebra on the irrep copy --- a coherent $d$-dimensional sector on which the emergent isometry is scalar, so that every operator on the sector is conserved.
+Let $A$ be a finite group acting unitarily on $\ell^2(\Sigma)$ as an internal symmetry --- by symmetries of the decoration \emph{values}, not of the frontier layout, which covariance quotients away --- with $[R_a, T] = 0$ for all $a \in A$. Then every eigenspace of $T^{\dagger}$ is $A$-invariant; if a peripheral eigenspace contains an irreducible representation of dimension $d \ge 2$, the eigenvalue has multiplicity $\ge d$, and the consistent kernels at that rate include the full $d \times d$ matrix algebra on the irrep copy (the kernels themselves need not be $A$-invariant --- by Schur's lemma the $A$-\emph{invariant} kernels on a single copy are scalar) --- a coherent $d$-dimensional sector on which the emergent isometry is scalar, so that every operator on the sector is conserved.
 \end{corollary}
 
 \begin{proof}
@@ -171,7 +171,7 @@ In a pure-holonomy model (all local factors read single XOR functionals of the e
 \begin{equation*}
 r_{\mathrm{std}} \;\le\; r_{\mathrm{triv}},
 \end{equation*}
-with equality if and only if the leading character word is not $S_3$-invariant.
+with equality whenever the leading character word has a nontrivial $S_3$-orbit, and strict inequality when the leading word is $S_3$-invariant and leads strictly. (The stated directions are proved below; the full biconditional is verified numerically on the scanned ensembles rather than proved in generality.)
 \end{theorem}
 
 \begin{proof}

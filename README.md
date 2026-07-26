@@ -30,8 +30,9 @@ assumptions, the natural routes force classicality.
 Their theorem has a hypothesis that quietly excludes ordinary quantum
 mechanics itself. Walking through that open door, this program found
 that the real issue was never "can a growing universe be quantum?" It was a
-requirement nobody had written down: **a growing universe must not contradict
-itself.** Predictions made when the universe has a thousand pieces must agree
+requirement postulated before --- Gudder wrote consistency into his quantum
+growth framework as an axiom --- but never mined for its consequences:
+**a growing universe must not contradict itself.** Predictions made when the universe has a thousand pieces must agree
 with the predictions made when it has a million. That sounds like
 bookkeeping. It turns out to be everything.
 
@@ -45,7 +46,8 @@ mechanics isn't something you add — it's what falls out.
   coherence* it carries — beyond conserved records — is the next bullet, and
   is the program's sharpest open front.
 - **How much** quantumness it can carry is counted by its conservation laws.
-  A universe of bare spacetime with nothing conserved is provably classical.
+  A universe of bare spacetime with nothing conserved is classical in every
+  formulation the no-go covers and every instance computed.
   To be quantum it needs conserved stuff in it — a mathematical version of
   *"quantum spacetime requires matter."*
 - Its space of possibilities can grow but **never shrink** — a one-way arrow

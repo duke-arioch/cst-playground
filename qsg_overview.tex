@@ -37,7 +37,7 @@ T^{\dagger}\rho\,T \;=\; \lambda\,\rho ,
 \end{equation*}
 the \emph{consistency equation} --- the growth analogue of unitarity, with $T$ the one-step transfer operator of the growth.
 
-The computable invariants of a system are spectral: the peripheral (top-modulus) eigenvalues of $T$, their degeneracies, and the symmetry content of the corresponding eigenspaces. The classification of consistent kernels is a complete taxonomy of what a grown universe can carry (Figure~\ref{fig:periph}): \emph{records} (superselected charge sectors), \emph{clocks} (conjugate eigenvalue pairs, available only to growth with an arrow of time), and \emph{coherent qubits} (eigenvalue multiplicity forced by an internal symmetry of the decoration values). Which of these a given growth law exhibits --- and which \emph{dominates} --- is a phase diagram over its couplings, with classical and quantum phases separated by exceptional points.
+The computable invariants of a system are spectral: the common-modulus eigenvalue shells of $T$ (the dominant shell for the normalization that truncation selects; consistent kernels exist at every shell), their degeneracies, and the symmetry content of the corresponding eigenspaces. The classification of consistent kernels is a complete taxonomy of what a grown universe can carry (Figure~\ref{fig:periph}): \emph{records} (superselected charge sectors), \emph{clocks} (conjugate eigenvalue pairs, available only to growth with an arrow of time), and \emph{coherent qubits} (eigenvalue multiplicity forced by an internal symmetry of the decoration values). Which of these a given growth law exhibits --- and which \emph{dominates} --- is a phase diagram over its couplings, with classical and quantum phases separated by exceptional points.
 
 \begin{figure}[t]
 \centering
@@ -90,9 +90,9 @@ The computable invariants of a system are spectral: the peripheral (top-modulus)
   \fill (90:1.2) circle (1.8pt);
   \draw (90:1.2) circle (3.6pt);
   \node[font=\footnotesize, align=center] at (-0.05,1.92) {coherent qubit: multiplicity $2$, forced by an internal symmetry};
-  \node[font=\small] at (0.05,-1.95) {$\dim\Hh \;=\;$ number of peripheral modes, counted with multiplicity};
+  \node[font=\small] at (0.05,-1.95) {$\dim\Hh \;=\;$ number of modes on the selected shell, counted with multiplicity};
 \end{tikzpicture}
-\caption{The conservation-law theorem as a picture. Consistent matching kernels live only on the peripheral spectrum of the transfer operator; everything inside the circle decoheres away. Distinct peripheral eigenvalues are superselected records; a conjugate pair is a clock, possible only for growth with an arrow of time; an eigenvalue of multiplicity two, forced by an internal symmetry of the decoration values, carries a coherent qubit.}
+\caption{The conservation-law theorem as a picture. Consistent matching kernels at scale $\lambda$ live only on the modulus shell $|\mu| = \sqrt{\lambda}$ (drawn for the dominant shell, which naive truncation selects; a rank-one solution exists at every shell); everything off the selected shell decoheres away. Distinct peripheral eigenvalues are superselected records; a conjugate pair is a clock, possible only for growth with an arrow of time; an eigenvalue of multiplicity two, forced by an internal symmetry of the decoration values, carries a coherent qubit.}
 \label{fig:periph}
 \end{figure}
 
