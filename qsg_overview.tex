@@ -126,7 +126,7 @@ The numbering is the reading order, as chapters of a book; the reader impatient 
 
 \section{How to compute}
 
-The verification suite accompanying the papers (seventeen self-checking scripts, \texttt{run\_all.py}, \texttt{numpy} only) is the laboratory of the subject: every numerical claim in the four papers is asserted by a script that fails loudly on any regression. Building an instance of your own is a five-step recipe:
+The verification suite accompanying the papers (twenty-one self-checking scripts, \texttt{run\_all.py}, \texttt{numpy} only) is the laboratory of the subject: every numerical claim in the papers and research notes is asserted by a script that fails loudly on any regression. The scripts are regression-pinned numerical verifications and finite enumerations --- machine-checked instances and exhaustive small cases, not formal proofs of the universal statements, whose proofs are in the papers. Building an instance of your own is a five-step recipe:
 
 \begin{enumerate}
 \item \emph{Pick a carrier and a move set.} A finite abelian group $G$ for the decorations, and growth moves whose events read only bounded local data --- frontier locality is what keeps the interface space $\Sigma$ finite.
@@ -140,7 +140,7 @@ The verification suite accompanying the papers (seventeen self-checking scripts,
 
 \section{The research agenda}
 
-\emph{The central problem.} The \textbf{non-stationary consistency equation}: on a growing interface the fixed-point condition becomes an inverse system $T_n^{\dagger}\,\rho_{n+1}\,T_n = \lambda_n\,\rho_n$ over stage spaces $\ell^2(\Sigma_n)$. Existence, uniqueness, and the rank of nontrivial inverse limits are open; a non-stationary conservation-law theorem would convert every statement of this program into a statement about genuinely growing universes. Everything below is downstream of, or parallel to, this problem, and the decorated Rideout--Sorkin kernel --- whose dominant block through stage $N=7$ carries the rotating signature of a conjugate-pair clock --- is its natural testbed.
+\emph{The central problem.} The \textbf{non-stationary consistency equation}: on a growing interface the fixed-point condition becomes an inverse system $T_n^{\dagger}\,\rho_{n+1}\,T_n = \lambda_n\,\rho_n$ over stage spaces $\ell^2(\Sigma_n)$. A companion research note has settled its first layer: existence is generic (every admissible seed lifts, so consistency alone does not select), uniqueness fails exactly where the effective rank grows, and a conservation-law theorem holds \emph{conditionally}, under a balanced dominated-splitting hypothesis on the growth cocycle. What remains --- and remains the central problem --- is \emph{selection and balance}: whether the growth law's own truncations converge to a canonical family, and whether the dominant block of the decorated Rideout--Sorkin kernel --- measured through stage $N = 8$ with the rotating signature of a conjugate-pair clock --- keeps its balance or degrades toward records. Everything below is downstream of, or parallel to, this problem.
 
 \emph{Exercise scale} (weeks; the suite is the starting point): the phase diagram of $\mathbb{Z}_6$ or $\mathbb{Z}_8$ slab families, where the amplitude class is no longer closed under decimation; ranking the carrier $\mathbb{Z}_2^3$ with $\mathrm{GL}(3,2)$ (irreducible representations up to dimension~8); the next exact point ($L_{\max} = 8$) of the simplicial dominance region; the covariant status of the deformed (complex-leading) $\mathbb{Z}_4$ phase assignments.
 
