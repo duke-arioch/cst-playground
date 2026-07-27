@@ -10,7 +10,7 @@ Everything here is self-checking: every numerical claim in the papers is
 asserted by a script that fails loudly on regression.
 
 ```sh
-python run_all.py    # the whole suite, grouped by paper (expect 24/24; numpy required, scipy only for two minimization pins)
+python run_all.py    # the whole suite, grouped by paper (expect 24/24; numpy required, scipy only for one script's minimization pins)
 ```
 
 ## The idea, over coffee
@@ -260,9 +260,8 @@ charge, and charge conjugation acting as a literal mirror of the picture).
 
 ## Requirements and notes
 
-- Python 3.8+ and `numpy`; `scipy` is used by two scripts
-  (`dsg_qbc_nogo.py`, `dsg_bc_normalform.py`) for bounded-away minimization
-  pins, and `matplotlib` is optional, used only by the diagram renderer.
+- Python 3.8+ and `numpy`; `scipy` is used by one script
+  (`dsg_qbc_nogo.py`) for its two bounded-away minimization pins, and `matplotlib` is optional, used only by the diagram renderer.
   No installation step.
 - Every script that samples randomly is seeded; outputs are reproducible run
   to run. Numerical checks assert against tolerances (typically $10^{-9}$ to
