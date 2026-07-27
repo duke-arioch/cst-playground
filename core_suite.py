@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
 core_suite.py -- run exactly the verification scripts backing the core paper
-(public/qsg_core.pdf, "Decorated sequential growth: interface models and the
-classification of Bell-causal laws").
+(public/qsg_core.pdf, "On-state quantum sequential growth: interface models
+and Bell-causal laws").
 
 Claim map (see the paper's Section 6 table):
   dsg_qbc_nogo.py        Lemma 2.1, Theorem 2.2 (scalar-plus-rank-one no-go)
   dsg_rideout_sorkin.py  Proposition 3.2, model items (i)-(iii)
   dsg_bc_normalform.py   Theorem 4.2, Corollary 4.3, Proposition 4.5, item (iv)
   dsg_bc_moduli.py       Lemma 4.6, Theorem 4.7, Corollary 4.8, Remark 4.9
-  indep_moduli_check.py  independent from-scratch replication of the
+  indep_moduli_check.py  independent from-scratch reimplementation of the
                          class-space decision behind Theorem 4.7
 
 Usage:  python core_suite.py     (expect 5/5; numpy required, scipy only for

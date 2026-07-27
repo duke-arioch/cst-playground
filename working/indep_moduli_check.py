@@ -26,6 +26,7 @@ Overview of the computation (see spec for full detail):
 
 import itertools
 from collections import defaultdict
+import sys
 import numpy as np
 
 
@@ -365,6 +366,7 @@ def main():
         print("ALL TARGETS PASSED")
     else:
         print("SOME TARGETS FAILED")
+    sys.exit(0 if all(results) else 1)
 
 
 if __name__ == "__main__":
