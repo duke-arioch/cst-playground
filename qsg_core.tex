@@ -115,7 +115,7 @@ A \emph{growth decoherence system} is a tuple $(P, w, \sigma, \rho)$:
 \item[\textup{(ii)}] \emph{Interface.} A statistic $\sigma$ on configurations, valued in a set $\Sigma$, evolving autonomously ($\sigma_{n+1} = U(\sigma_n, e)$) and sufficient for the future weight law.
 \item[\textup{(iii)}] \emph{Matching kernel.} A positive-semidefinite Hermitian kernel $\rho$ on $\ell^2(\Sigma)$.
 \end{enumerate}
-For histories truncated at stage $N$, the decoherence functional is
+For histories truncated at stage $N$, the decoherence functional (in the sense of quantum measure theory~\cite{SorkinQM}) is
 \begin{equation}\label{eq:D}
 D_N(\gamma,\gamma') \;=\; Z_N^{-1}\,\overline{W(\gamma)}\,W(\gamma')\,\rho\bigl(\sigma(\gamma),\sigma(\gamma')\bigr),
 \end{equation}
@@ -388,7 +388,6 @@ All scripts, the growth-tree data, and the program notes are archived at \url{ht
 \bibitem{Gudder2} S.~Gudder, ``A covariant causal set approach to discrete quantum gravity,'' arXiv:1305.5184 (2013).
 \bibitem{MOS} X.~Martin, D.~O'Connor, and R.~D.~Sorkin, ``Random walk in generalized quantum theory,'' Phys.\ Rev.\ D \textbf{71}, 024029 (2005); gr-qc/0403085.
 \bibitem{GMH} M.~Gell-Mann and J.~B.~Hartle, ``Time symmetry and asymmetry in quantum mechanics and quantum cosmology,'' in \emph{Physical Origins of Time Asymmetry}, gr-qc/9304023.
-\bibitem{Bento} B.~F.~Bento, ``Studies on Causal Sets,'' (on the framework dependence of Bell causality in modified growth dynamics).
 \bibitem{program} M.~Sandoz, \emph{Quantum dynamics from sequential growth} (program repository and notes: four papers, two research notes, a twenty-four-script regression suite, and the independent replication script; the subset backing this paper runs via \texttt{core\_suite.py}), \url{https://github.com/duke-arioch/cst-playground}, DOI: 10.5281/zenodo.20671990 (2026).
 \end{thebibliography}
 
