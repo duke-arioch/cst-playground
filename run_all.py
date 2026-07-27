@@ -30,6 +30,7 @@ SUITE = [
     ("Paper III: realization and growth axioms", [
         "dsg_rideout_sorkin.py",
         "dsg_pachner.py",
+        "dsg_qbc_nogo.py",
     ]),
     ("Paper III: consistency theory (fixed-point equation)", [
         "qsgc_flow_fixed_points.py",

@@ -94,7 +94,11 @@ choices in the chain are minimality choices, and those are argued separately
    decoherence functional of ordinary QM, where histories interfere only if
    they end at the same place — decomposes into *projections*. Projections
    are singular. The open door they themselves flag is where the goal already
-   lives. Forced move: go singular.
+   lives. Forced move: go singular. And singularity cannot rescue the
+   operator orderings themselves: at rank-one dressing — the only dressing
+   the physics can see — both statable orderings provably fail (time-ordered
+   at one Bell pair, causal-past-ordered at two; Paper III, Sec. 4). So Bell
+   causality must come off the operators entirely, onto the law.
 3. **Singular without parameter proliferation = scalar weights × a matching
    rule.** The only singular operators with no new parameters are rank-one
    maps between *sectors*, fully determined by scalar data — exactly QM's
@@ -192,7 +196,7 @@ and consult I–II as needed. All PDFs are in [`public/`](public/).
 
 ## The verification suite
 
-Twenty-one scripts; each asserts its numbers and exits nonzero on any regression,
+Twenty-two scripts; each asserts its numbers and exits nonzero on any regression,
 so a clean `run_all.py` is a full reproduction of the papers' numerical
 claims. `z4core.py` holds the single shared definition of the physics objects
 (Cayley distance, face amplitude, charge cost, group Fourier transform).
@@ -210,6 +214,7 @@ claims. `z4core.py` holds the single shared definition of the physics objects
 | II       | `cutpos_generator_dependence` | word-metric generator dependence of positivity                                                                                                                                                       |
 | III      | `dsg_rideout_sorkin`          | covariance, interface, singular non-commuting operators, literal RS Eq. 17                                                                                                                           |
 | III      | `dsg_pachner`                 | Bell-causality ratio/restriction propositions on decorated Pachner growth                                                                                                                            |
+| III      | `dsg_qbc_nogo`                | operator QBC fails for singular rank-one dressing: TOBC dies at one Bell pair, CPOBC at two (exact obstructions 5/6 and 2/3, positive control, LI gates)                                             |
 | III      | `qsgc_flow_fixed_points`      | the consistency equation: classification, polar form, $h$-transform                                                                                                                                  |
 | III      | `qsgc_truncation`             | the naive matching drifts; the sector DP; the emerging clock of the covariant instance                                                                                                               |
 | III      | `qsgc_phase_scan`             | classical/quantum phases, the $\gamma = 0$ critical tie, the exceptional-point transition                                                                                                            |
