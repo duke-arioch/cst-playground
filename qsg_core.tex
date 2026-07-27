@@ -1,0 +1,395 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Hh}{\mathcal{H}}
+\newcommand{\Zfour}{\mathbb{Z}_4}
+\newcommand{\cyl}{\mathrm{cyl}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\rank}{\operatorname{rank}}
+
+\title{Decorated sequential growth:\\ interface models and the classification of Bell-causal laws}
+\author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
+
+\hypersetup{pdftitle={Decorated sequential growth: interface models and the classification of Bell-causal laws},
+  pdfauthor={Matthew Sandoz},
+  pdfsubject={Quantum sequential growth / causal set theory}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper makes four self-contained, checkable claims about quantum sequential growth, prompted by the no-go analysis of Srivastava and Surya (arXiv:2603.25503). (1)~\emph{An inference exposed}: the operator Markov sum rule of that framework is derived only on the physical states; as an operator identity it is an additional assumption, and the gap is load-bearing --- for the minimal singular operator class (scalar-plus-rank-one, exactly the class whose free parameters are invisible to the decoherence functional), the time-ordered Bell-causality identity provably fails at a single related Bell pair, on any quantum vector measure whose three-element cylinder vectors are linearly independent. (2)~\emph{An on-state reformulation}: growth dynamics specified by scalar event weights, a Markov interface statistic, and a positive-semidefinite matching kernel yield strongly positive decoherence functionals in which the growth axioms hold on the physical states by construction, with unitary quantum mechanics, complex sequential growth, and Gell-Mann--Hartle final boundary conditions as special cases of the kernel. (3)~\emph{A classification}: for such laws, ratio Bell causality holds precisely for weights of the form gauge times read-local factor, gregarious Bell pairs alone force it, and adding order-covariance of the measure determines the moduli completely --- weights factor across charge registers into shape-resolved potential ratios times a free pattern factor, with the Rideout--Sorkin coupling sequence reappearing as the shadow of normalization rather than of causality. Proofs are multiplicative in $\mathbb{C}^{\times}$ and elementary. (4)~\emph{A concrete model}: the Rideout--Sorkin process with $\Zfour$ link decorations and charge-reading costs realizes all of this exactly, with rank-one non-commuting transition operators determined by finitely many scalars; without the charge read, the decoration sector provably collapses. Every numbered claim is verified by a named script in an accompanying regression suite, and the classification's exhaustive finite decision has been reproduced by an independent reimplementation.
+\end{abstract}
+
+\noindent\emph{Scope note.} This paper's claims are exactly its numbered statements, each proved here and pinned by the verification map of Section~\ref{sec:verif}. The broader program that produced them --- a consistency condition across truncation stages, a spectral classification of consistent kernels, and model phenomenology --- is documented separately~\cite{program} and is \emph{not} part of the present claim set.
+
+\section{Introduction}\label{sec:intro}
+
+The classical sequential growth models of Rideout and Sorkin~\cite{RideoutSorkin} derive causal-set dynamics from three requirements: the Markov sum rule (MSR), discrete general covariance (GC), and Bell causality (BC). Srivastava and Surya~\cite{SrivastavaSurya} study the quantum generalization in which transitions are implemented by operators $\hat A$ on a histories Hilbert space, and prove a sharp obstruction: assuming every transition operator invertible, the natural operator orderings of quantum Bell causality force the transition algebra to be commutative, collapsing the dynamics to scalar amplitudes. They note two boundaries of their own result: singular operators escape the proofs, and the target of the search --- the decoherence functional of unitary quantum mechanics, their Eq.~(149) --- decomposes into projection operators, which are singular.
+
+This paper isolates four results at that boundary. Section~\ref{sec:onstate} examines the inference by which operator identities enter the framework: the operator MSR (their Eq.~(33)) is derived from cylinder additivity only \emph{on the physical states}; promoting it to an operator identity is an extra assumption about behavior the decoherence functional never probes. The point is not pedantic, and we make it a theorem: for the minimal class of singular operators compatible with the on-state constraints --- scalar-plus-rank-one dressings, whose free parameters do not affect any prediction --- time-ordered Bell causality fails at one specific Bell pair, the first diamond of the growth tree (Theorem~\ref{thm:tobc}). Section~\ref{sec:gds} then reformulates growth dynamics so that the on-state content is primary: scalar weights, a Markov interface, and a matching kernel produce strongly positive decoherence functionals with the axioms holding on physical states by construction. Section~\ref{sec:laws} classifies the Bell-causal laws completely: a normal form (Theorem~\ref{thm:bcnormal}), a rigidity result for the classical spectator notion (Proposition~\ref{prop:rigid}), and the register-factorization theorem (Theorem~\ref{thm:registers}), whose corollary identifies the classical Rideout--Sorkin coupling sequence as the shadow of normalization. Section~\ref{sec:model} realizes everything on the Rideout--Sorkin process itself with $\Zfour$ decorations. Section~\ref{sec:verif} is the verification map: claim by claim, script by script.
+
+Everything here is finite, and deliberately so: the theorems are elementary linear algebra and finite group theory, the models are exactly computable, and each claim is pinned by a named check in a public regression suite~\cite{program}. The exhaustive finite decision behind Theorem~\ref{thm:registers} has additionally been reproduced by an independent, from-scratch reimplementation (Section~\ref{sec:verif}).
+
+\section{The operator sum rule, on the states and off them}\label{sec:onstate}
+
+We first work entirely inside the framework of~\cite{SrivastavaSurya}. A quantum vector measure assigns to each cylinder event a vector $|c\rangle$ in a histories Hilbert space, finitely additively: $|c\rangle = \sum_j |c^j\rangle$ over the labelled children of $c$. Transition operators implement growth, $\hat A\,|c\rangle = |c'\rangle$ (their Eq.~(31)), and general covariance holds at the vector level: isomorphic labelled causal sets share a vector (their p.~15). From additivity they derive (their Eq.~(33))
+\begin{equation}\label{eq:msr33}
+|c_n\rangle \;=\; \sum_{j} \hat A^j_n\,|c_n\rangle \qquad\Longrightarrow\qquad \sum_j \hat A^j_n = \mathbb 1 .
+\end{equation}
+The implication's premise constrains the operators only on the vector $|c_n\rangle$; the conclusion constrains them everywhere. Nothing in the framework's observable content --- the decoherence functional, built entirely from inner products of cylinder vectors --- distinguishes two operator assignments that agree on the physical vectors. The operator identity in \eqref{eq:msr33} is therefore an assumption about unobservable structure. The natural question is what depends on it, and the answer is: the reach of the no-go into the singular regime.
+
+To make this precise, consider the minimal singular completion of the on-state data.
+
+\begin{lemma}[Scalar-plus-rank-one normal form]\label{lem:normalform}
+Let $\hat A = \alpha\,\mathbb 1 + R$ with $\rank R \le 1$ and $\hat A|c\rangle = |x\rangle$, where $|x\rangle, |c\rangle$ are linearly independent. Then
+\begin{equation}\label{eq:completion}
+\hat A \;=\; |x\rangle\langle u| + \alpha\bigl(\mathbb 1 - |c\rangle\langle u|\bigr), \qquad \langle u|c\rangle = 1,
+\end{equation}
+for some functional $u$. If operators of this form, one per labelled child of a parent $c$, satisfy $\sum_j \hat A_j = \mathbb 1$, and the ambient dimension exceeds the number of children by at least two, then $\sum_j \alpha_j = 1$ and $\sum_j |x_j\rangle\langle u_j| = |c\rangle\langle \sum_j \alpha_j u_j|$; when the children vectors are linearly independent this forces all $u_j$ equal, and repeated child classes pin the corresponding sums of functionals.
+\end{lemma}
+
+\begin{proof}
+Write $R = |r\rangle\langle s|$. From $\hat A|c\rangle = |x\rangle$: $\langle s|c\rangle\,|r\rangle = |x\rangle - \alpha|c\rangle \neq 0$, so $\langle s|c\rangle \neq 0$; normalize $u := s/\langle s|c\rangle$ to get \eqref{eq:completion}. Summing \eqref{eq:completion} over children: $\sum_j |x_j\rangle\langle u_j| - |c\rangle\langle\sum_j\alpha_j u_j| = (1 - \sum_j\alpha_j)\,\mathbb 1$; the left side has rank at most (children${}+1$), so the scalar vanishes, and rank-one matching against linearly independent $|x_j\rangle$ reads off the $u_j$ columnwise.
+\end{proof}
+
+This class is not an ansatz: it is \emph{all} operators that are rank-$\le 1$ perturbations of a scalar and satisfy the state action --- the minimal dressing of the on-state data --- and it is exactly the class for which the parameter-proliferation objection of~\cite{SrivastavaSurya} against singular dynamics is answered, since every free parameter acts only off the physical vectors and changes no prediction. For it, the time-ordered Bell-causality identity (their Eq.~(49): $\hat A_n \hat A'_m = \hat A'_n \hat A_m$ for related Bell pairs at stages $n > m$) fails immediately. We name the small causal sets by their vectors: $|\bullet\rangle$ (one element), $|\mathrm{c}_2\rangle, |\mathrm{a}_2\rangle$ (two-chain, two-antichain), and at three elements $|\mathrm{c}_3\rangle$ (chain), $|\mathrm{v}_3\rangle$ (one minimal element below two), $|\lambda_3\rangle$ (two below one), $|\mathrm{l}_3\rangle$ (two-chain plus isolated element), $|\mathrm{a}_3\rangle$ (antichain), with the additivity expansions
+\begin{equation}\label{eq:msr3}
+|\bullet\rangle = |\mathrm{c}_2\rangle + |\mathrm{a}_2\rangle, \qquad
+|\mathrm{c}_2\rangle = |\mathrm{c}_3\rangle + |\mathrm{v}_3\rangle + |\mathrm{l}_3\rangle, \qquad
+|\mathrm{a}_2\rangle = |\lambda_3\rangle + 2\,|\mathrm{l}_3\rangle + |\mathrm{a}_3\rangle.
+\end{equation}
+
+\needspace{10\baselineskip}
+\begin{theorem}[Time-ordered Bell causality fails at the first diamond]\label{thm:tobc}
+Let a quantum vector measure have linearly independent three-element vectors. Then no scalar-plus-rank-one transition operators satisfy the per-parent operator sum rule together with the time-ordered identity at the single related Bell pair
+\[
+\bigl(\text{from } \mathrm{c}_2:\ \text{add above the minimal element},\ \text{add disjoint}\bigr)
+\ \text{related to}\
+\bigl(\text{from } \bullet:\ \text{add above},\ \text{add disjoint}\bigr).
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:normalform} the two-chain operators share a functional $u_p$ (its children vectors are independent by hypothesis) and the point operators share $u_q$: $\hat A = a\mathbb 1 + Xu_p^{*}$, $\hat A' = a'\mathbb 1 + X'u_p^{*}$ with $X = |\mathrm{v}_3\rangle - a|\mathrm{c}_2\rangle$, $X' = |\mathrm{l}_3\rangle - a'|\mathrm{c}_2\rangle$, and $\hat B = b\mathbb 1 + Yu_q^{*}$, $\hat B' = b'\mathbb 1 + Y'u_q^{*}$ with $Y = |\mathrm{c}_2\rangle - b|\bullet\rangle$, $Y' = |\mathrm{a}_2\rangle - b'|\bullet\rangle$ and $b + b' = 1$. Expanding,
+\[
+\hat A\hat B' - \hat A'\hat B \;=\; (ab' - a'b)\,\mathbb 1 \;+\; \bigl[aY' - a'Y + \langle u_p, Y'\rangle X - \langle u_p, Y\rangle X'\bigr]u_q^{*} \;+\; \bigl[b'X - bX'\bigr]u_p^{*}.
+\]
+If $u_p, u_q$ are linearly independent, each bracket vanishes separately; expanding $b'X = bX'$ in the independent triple $\{\mathrm{c}_3, \mathrm{v}_3, \mathrm{l}_3\}$ via \eqref{eq:msr3} gives $b = b' = 0$, contradicting $b + b' = 1$. If instead $u_q \parallel u_p$, write $\varphi := \langle u_p, \cdot\rangle$, normalized $\varphi(\mathrm{c}_2) = 1$; the two normalizations collapse the identity to
+\[
+\varphi(\mathrm{a}_2)\,|\mathrm{v}_3\rangle - |\mathrm{l}_3\rangle + a\bigl(|\mathrm{a}_2\rangle - \varphi(\mathrm{a}_2)|\mathrm{c}_2\rangle\bigr) = 0,
+\]
+whose $\lambda_3$-coordinate gives $a = 0$ and whose $\mathrm{l}_3$-coordinate then reads $-1 = 0$.
+\end{proof}
+
+\begin{remark}[Scope]\label{rem:scope}
+The theorem is instance-generic (any measure with three-element nondegeneracy), coupling-independent, and truncation-independent: no adjoints appear in the sum rule, vector covariance, or the ordering identity, so the stage-$N$ inner-product structure never enters. Its contrapositive: time-ordered operator Bell causality with rank-one dressing \emph{forces} the measure to degenerate by three elements --- the scalar (complex sequential growth) models of~\cite{DJSurya,SuryaZalel} being the known example. Dressings of rank two and higher remain logically open; they change no decoherence-functional prediction and reintroduce the stagewise-unconstrained parameters that~\cite{SrivastavaSurya} object to, so we claim necessity only at rank one. A companion computation in the program notes~\cite{program} treats the causal-past ordering by the same methods; it is outside this paper's claim set.
+\end{remark}
+
+The lesson we draw is methodological: the operator identities live off the states, where the physics cannot adjudicate them. The remainder of the paper develops the alternative in which the on-state content --- scalar weights and interface data --- is the whole specification.
+
+\section{Growth decoherence systems}\label{sec:gds}
+
+Let $P$ be a growth tree (in the terminology of~\cite{SrivastavaSurya}, a labelled poscau): nodes are finite configurations, edges are elementary events $e$, histories $\gamma$ are root paths, $\Omega_N$ is the set of $N$-event histories, and the event algebra $\mathfrak{A}_N$ is generated by the cylinder sets $\cyl(h_n)$, $n \le N$.
+
+\begin{definition}[Growth decoherence system]\label{def:gds}
+A \emph{growth decoherence system} is a tuple $(P, w, \sigma, \rho)$:
+\begin{enumerate}
+\item[\textup{(i)}] \emph{Weights.} Each event carries a scalar weight $w(e) \in \mathbb{C}\setminus\{0\}$, multiplicatively: $W(\gamma) = \prod_{e \in \gamma} w(e)$.
+\item[\textup{(ii)}] \emph{Interface.} A statistic $\sigma$ on configurations, valued in a set $\Sigma$, evolving autonomously ($\sigma_{n+1} = U(\sigma_n, e)$) and sufficient for the future weight law.
+\item[\textup{(iii)}] \emph{Matching kernel.} A positive-semidefinite Hermitian kernel $\rho$ on $\ell^2(\Sigma)$.
+\end{enumerate}
+For histories truncated at stage $N$, the decoherence functional is
+\begin{equation}\label{eq:D}
+D_N(\gamma,\gamma') \;=\; Z_N^{-1}\,\overline{W(\gamma)}\,W(\gamma')\,\rho\bigl(\sigma(\gamma),\sigma(\gamma')\bigr),
+\end{equation}
+extended to $\mathfrak{A}_N$ by biadditivity, with $Z_N$ fixed by $D_N(\Omega_N,\Omega_N)=1$.
+\end{definition}
+
+For any PSD $\rho$, the functional \eqref{eq:D} is Hermitian, biadditive, normalized, and strongly positive: writing $\rho = C^{\dagger}C$, the vector measure $v_\alpha = Z_N^{-1/2}\sum_{\gamma\in\alpha} W(\gamma)\, C\, e_{\sigma(\gamma)}$ exhibits $D_N$ as a Gram form, and the Gel'fand--Naimark--Segal construction~\cite{DJS} gives $\Hh \simeq \ran(C)$ restricted to reachable sectors, so that $\dim \Hh = \rank\rho$ there. The form \eqref{eq:D} has a graphical reading: $D(\gamma,\gamma')$ is the weight of the \emph{doubled} history obtained by reflecting $\gamma$ and gluing it to $\gamma'$ along their shared interface, with $\rho$ the gluing rule (Figure~\ref{fig:double}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.72]
+  \fill[blue!7]  (0,0) -- (-2.6,3) -- (2.6,3) -- cycle;
+  \fill[red!7]   (0,6) -- (-2.6,3) -- (2.6,3) -- cycle;
+  \draw (0,0) -- (-2.6,3)   (0,0) -- (2.6,3);
+  \draw (0,6) -- (-2.6,3)   (0,6) -- (2.6,3);
+  \draw[line width=1.1pt] (-2.6,3) -- (2.6,3);
+  \node[font=\small, anchor=west] at (2.75,3) {interface $\Sigma$};
+  \fill (0,0) circle (2pt);  \node[below, font=\small] at (0,0) {seed};
+  \fill (0,6) circle (2pt);  \node[above, font=\small] at (0,6) {seed};
+  \draw[blue!55!black, very thick]  (0,0) -- (0.45,0.9) -- (-0.15,1.7) -- (0.95,2.4) -- (0.8,3);
+  \fill[blue!55!black] (0.8,3) circle (2pt);
+  \node[below right, font=\small] at (0.8,2.95) {$\sigma(\gamma')$};
+  \draw[red!55!black, very thick]   (0,6) -- (-0.5,5.1) -- (0.15,4.3) -- (-1.05,3.6) -- (-0.9,3);
+  \fill[red!55!black] (-0.9,3) circle (2pt);
+  \node[above left, font=\small] at (-0.9,3.05) {$\sigma(\gamma)$};
+  \draw[very thick, dash pattern=on 3pt off 2pt] (-0.9,3) -- (0.8,3);
+  \node[fill=white, inner sep=1.5pt, font=\small] at (-0.05,3) {$\rho$};
+  \node[blue!55!black, font=\small] at (2.0,1.1) {$W(\gamma')$};
+  \node[red!55!black,  font=\small] at (-2.0,4.9) {$\overline{W(\gamma)}$};
+  \draw[<->, gray] (-3.1,0.4) -- (-3.1,5.6);
+  \node[gray, font=\footnotesize, rotate=90, align=center] at (-3.55,3) {reflection: growth reversed,\\ data negated, weights conjugated};
+\end{tikzpicture}
+\caption{The decoherence functional \eqref{eq:D} as the weight of a doubled history. The history $\gamma'$ grows from the seed to the interface; $\gamma$ is reflected and glued along the interface through the matching kernel $\rho$. Strong positivity is the manifest positivity of a Gram form.}
+\label{fig:double}
+\end{figure}
+
+Familiar constructions are the choices of $\rho$: the product form $D = \overline A A$ of complex sequential growth~\cite{DJSurya,SuryaZalel} is the rank-one all-ones kernel; the endpoint-matched functional of unitary quantum mechanics (their Eq.~(149)) is $\rho = \mathbb 1$~\cite{DJS}; and in general $\rho$ is a \emph{final boundary condition} in the sense of time-neutral generalized quantum mechanics~\cite{GMH}. Gudder's quantum sequential growth processes~\cite{Gudder1,Gudder2} correspond to dropping the interface structure and allowing arbitrary strongly positive stage functionals; the quantal random walk of Martin, O'Connor and Sorkin~\cite{MOS} is the fixed-background lattice sibling, presented through a doubled transfer kernel.
+
+The operator content is now derived, not postulated. Collect amplitudes on the interface: $\nu_{h_n} := W(h_n)\, T^{\,N-n} e_{\sigma(h_n)}$, with $T(\sigma',\sigma) = \sum_{e:\sigma\to\sigma'} w(e)$ the transfer operator, so that $v_{\cyl(h_n)} = Z_N^{-1/2} C \nu_{h_n}$.
+
+\begin{proposition}[The sum rule, on state]\label{prop:msr}
+Additivity across children, $\sum_e \nu_{h_n e} = \nu_{h_n}$, holds exactly and independently of $\rho$: it is the semigroup property of $T$. The single-event operators are the weighted matrix units $M_e = w(e)E_{\sigma(e),\sigma}$ --- rank-one partial isometries, singular, non-commuting whenever $\rank\rho \ge 2$ forces more than one sector into play --- and, when $T$ is invertible on the reachable sectors (a property verified per instance; nowhere-zero weights alone do not imply it), the dressed transition operators $\hat A^{(e)}_n = T^{\,N-n-1} M_e\, T^{-(N-n)}$ satisfy $\hat A^{(e)}_n \nu_{h_n} = \nu_{h_n e}$, with $\sum_{e} \hat A^{(e)}_n = \mathbb 1$ over \emph{all} stage-$n$ events, while the \emph{per-parent} sum is the conjugated projector $T^{\,N-n}P_{\sigma}T^{-(N-n)}$: the identity on the parent's collected state --- the only vector the decoherence functional evaluates it on --- and not on the full space.
+\end{proposition}
+
+The proposition is the constructive face of Section~\ref{sec:onstate}: per-parent MSR holds on state; as an operator identity it is exactly the promotion \eqref{eq:msr33} makes. One honesty note: the $M_e$ act on the interface space $\ell^2(\Sigma)$ and need not descend to the GNS histories space (individual $M_e$ need not preserve $\ker\rho$; this fails at the percent level on instances), so the non-commutative transition algebra is ambient structure, of which only physical combinations act on $\Hh$.
+
+\section{The classification of Bell-causal laws}\label{sec:laws}
+
+We now determine which weight laws $w$ satisfy Bell causality, in the ratio form of~\cite{RideoutSorkin} and equivalently the product form of~\cite{VaradarajanRideout,DowkerSurya}. Throughout, configurations carry decorations valued in a finite abelian group $G$ (the instances use $G = \Zfour$), and each event reads a finite set of \emph{registers} --- accumulated $G$-valued quantities --- together with the data it creates. Call a modification of a configuration a \emph{spectator} for two available events if its support is disjoint from both events' read-and-erase sets, \emph{including the registers}; call an event's \emph{read-and-erase closure} the smallest sub-configuration determining its availability and its registers (its full precursor with decorations, the links incident to the registers with their endpoints, and the new element's decorated links).
+
+\begin{proposition}[Ratio form, forward direction]\label{prop:ratio}
+If $w_e(C) = g(C) f_e(\text{read-and-erase data of } e)$ --- read-local up to a configuration gauge --- then all weight ratios of available events are spectator-invariant, and the product condition PBC holds identically, because Bell-paired events read identical data.
+\end{proposition}
+
+The converse is the normal form. Two hypotheses on the process are needed, both immediate for decorated causal-set growth. \emph{Spectator-composability}: any two closures embed jointly in a common configuration (the disjoint union does it). \emph{Spectator-reducibility}: every configuration is connected to the closure base of each available event --- the configuration carrying exactly the closure --- by spectator modifications preserving the event; for causal-set growth this holds because an element outside a closure is never below a precursor element and its links avoid the registers, so outside elements can be destroyed maximal-first, in reverse linear-extension order, by legal spectator moves.
+
+\begin{theorem}[Bell-causality normal form]\label{thm:bcnormal}
+Let a covariant decorated growth process have nowhere-zero event weights, a gregarious event (empty read-and-erase set) available at every configuration, and be spectator-composable and spectator-reducible. Then the ratio form of Bell causality holds for all related Bell pairs if and only if
+\begin{equation}\label{eq:bcnormal}
+w_e(C) \;=\; g(C)\, f\bigl([e]\bigr),
+\end{equation}
+with $g$ an arbitrary nowhere-zero gauge on configurations and $f$ an arbitrary nowhere-zero function of the read-and-erase closure class $[e]$.
+\end{theorem}
+
+\begin{proof}
+($\Leftarrow$) is Proposition~\ref{prop:ratio}. ($\Rightarrow$): let $\omega_C$ denote the gregarious event at $C$. For the pair $(e, \omega_C)$ the union of read-and-erase closures is just the closure of $e$, so every element and datum of $C$ outside that closure is a spectator for the pair, and spectator-reducibility connects $C$ to the base configuration $B_{[e]}$. Spectator-invariance transports the ratio along this orbit: $w_e(C)/w_{\omega}(C) = w_e(B_{[e]})/w_{\omega}(B_{[e]}) =: f([e])$, well defined on the closure class because bases of the same class are isomorphic and the process is covariant. Setting $g(C) := w_{\omega}(C)$ gives \eqref{eq:bcnormal} for every event at every configuration.
+\end{proof}
+
+\begin{corollary}[Gregarious sufficiency]\label{cor:greg}
+Ratio Bell causality against gregarious partners alone already implies the full ratio form for all Bell pairs --- the decorated echo of Lemma~2 of~\cite{RideoutSorkin} and of the observation in~\cite{SrivastavaSurya} that every non-gregarious transition can be Bell paired with a gregarious one.
+\end{corollary}
+
+\begin{remark}[Closure classes and register classes]\label{rem:coarse}
+The closure class retains the feeder structure behind each register. A law that reads only the registers themselves --- the classes $(P, q|_{\max P}, \varphi)$, as the instances do --- has $f$ descending to those coarser classes; it is that coarser statement the machine verification tests, and the theorems below are scoped to such register-reading laws.
+\end{remark}
+
+The spectator notion above is \emph{register-aware}. The literal order-theoretic notion of~\cite{RideoutSorkin} --- any element not below the new one --- admits spectators that feed a read register, and it is rigid:
+
+\begin{proposition}[Order-spectator rigidity]\label{prop:rigid}
+For a decorated growth law with nowhere-zero product-form factors (per-link factor $a(\varphi)$, per-element cost $c(q)$ on the accumulated charge, $q$ valued in a finite abelian group), ratio Bell causality under \emph{all} order-theoretic spectators forces the cost ratios $c(q+\varphi)/c(q)$ to be independent of $q$. Over a finite group this makes $|c|$ constant and the phase of $c$ a character; the history weight then factorizes link by link, the decoration sector is a product measure contributing rank one, and the interface trivializes to the bare causal set --- no coherence survives beyond the classical record structure of the undecorated order.
+\end{proposition}
+
+\begin{proof}
+An order-spectator linked into a register $x$ with decoration $\psi$ shifts $q_x \mapsto q_x + \psi$; invariance of the Bell ratio against a gregarious partner for all $\psi$ makes $r_\varphi(q) := c(q+\varphi)/c(q)$ constant in $q$. Then $c(q) = c(0)\chi(q)$ with $\chi(q+\varphi) = \chi(q)r_\varphi$, so $r$ is a homomorphism into $\mathbb{C}^{\times}$; summing $\log|r_\varphi|$ around the cyclic orbit of any $\varphi$ gives $|G_\varphi|\cdot\log|r_\varphi| = 0$, so $|c|$ is constant and $\chi$ a character. The per-element costs telescope to $\prod_x c(q_x^{\mathrm{fin}}) = c(0)^{V}\prod_{\ell}\chi(\varphi_\ell)^2$, a pure per-link factor, and the collapse follows as in Section~\ref{sec:model}.
+\end{proof}
+
+Classical-form Bell causality thus forbids exactly the register reads that a nontrivial histories Hilbert space requires (Section~\ref{sec:model}); the register-aware refinement is forced by the physics, not chosen for convenience.
+
+\subsection{The moduli of Bell-causal covariant laws}\label{sec:moduli}
+
+Theorem~\ref{thm:bcnormal} leaves $f$ free on read classes. Order-covariance of the \emph{measure} --- history weights must depend only on the final decorated configuration, not the order of growth --- is a further requirement, and together with Bell causality it determines the moduli completely. A \emph{register} of an event is a maximal element $x$ of its precursor $P$, carrying charge $q_x$ and receiving the new link $\varphi_x$; its \emph{shape} $\sigma_x$ is the poset class of the closed past of $x$ within $P$.
+
+\begin{lemma}[Diamond gauge]\label{lem:gauge}
+Order-covariance restricts the gauge of Theorem~\ref{thm:bcnormal} to per-stage constants $g_n$.
+\end{lemma}
+
+\begin{proof}
+Two events at a common parent, applied in either order, traverse the same pair of stages, so all $f$-terms and the parent's gauge agree while the intermediate configurations differ: covariance forces $g(C_e) = g(C_{e'})$ for any two same-stage configurations sharing a parent and a common completion, and chains of such diamonds connect all configurations of a given stage.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.15, every node/.style={font=\small}]
+  \node (C)  at (0,0)   {$C$};
+  \node (Ce) at (-1.7,1.35) {$C_e$};
+  \node (Cs) at (1.7,1.35)  {$C_s$};
+  \node (D)  at (0,2.7) {$D$};
+  \draw[->] (C) -- (Ce) node[midway, left=2pt]  {$f(P,\,q,\,\varphi)$};
+  \draw[->] (C) -- (Cs) node[midway, right=2pt] {$f(\sigma_x;\,q_x,\,\psi)$};
+  \draw[->] (Ce) -- (D) node[midway, left=2pt]  {$f(\sigma_x;\,q_x{+}\varphi_x,\,\psi)$};
+  \draw[->] (Cs) -- (D) node[midway, right=2pt] {$f(P,\,q{+}\psi\delta_x,\,\varphi)$};
+  \node[gray, align=center, font=\footnotesize] at (0,1.32) {same decorated\\ configuration $D$};
+  \node[align=left, anchor=west, font=\footnotesize, text width=5.1cm] at (3.1,1.35)
+    {the \emph{shifter square} at register $x$: the event $e$ (reading $q_x$, adding link $\varphi_x$) against the single-register event $s$ at $x$ (shape $\sigma_x$, new link $\psi$, shifting $q_x \mapsto q_x + \psi$). Gauge factors cancel (both orders traverse the same stages); the product of weights along either path is equal --- Eq.~\eqref{eq:shifter}.};
+\end{tikzpicture}
+\caption{The commuting square that decides the moduli. Order-covariance makes the two path products equal; running over all registers and shifts, these squares generate every covariance constraint on the law.}
+\label{fig:shifter}
+\end{figure}
+
+\needspace{16\baselineskip}
+\begin{theorem}[Register factorization]\label{thm:registers}
+Let a label-covariant decorated growth process (weights depending only on isomorphism classes) have nowhere-zero weights reading the classes $(P, q|_{\max P}, \varphi)$, satisfy the hypotheses of Theorem~\ref{thm:bcnormal} (gregarious availability, spectator-composability, spectator-reducibility), and be \emph{shifter-complete}: for every realizable class, register $x$, and shift $\psi \in G$, the single-register event at $x$ with new link $\psi$ is available together with the given event at a common configuration in which the shifter's precursor is the closed past of $x$ within $P$. (Rideout--Sorkin growth satisfies all of these; shifter-completeness holds because spectators may always be attached above a register, adjusting its charge without changing any past.) Then the ratio form of Bell causality and order-covariance of the history weights hold jointly if and only if
+\begin{equation}\label{eq:moduli}
+w_e(C) \;=\; g_n \; B\bigl([P,\varphi]\bigr) \prod_{x \in \max P} \frac{h_{\sigma_x}(q_x + \varphi_x)}{h_{\sigma_x}(q_x)}\,,
+\end{equation}
+with $g_n$ arbitrary per stage, $B$ arbitrary and nowhere-zero on (precursor, link-pattern) classes --- the creation cost of the new element's own register, a function of $\sum_x \varphi_x$, is absorbed here --- and $h_\sigma$ arbitrary nowhere-zero per register shape, each unique up to a nonzero constant times a character of $G$ (both reabsorbed into $B$).
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1 (sufficiency).} Each factor of \eqref{eq:moduli} reads only the class $(P, q|_{\max P}, \varphi)$, so Bell causality holds by Proposition~\ref{prop:ratio}; and history products are intrinsic --- the precursor of each element is its own past, the link pattern is created data, and the potential ratios telescope to $\prod_x h_{\sigma}(q_x^{\mathrm{fin}})$ over final charges --- so order-covariance holds.
+
+\emph{Step 2 (reduction and the shifter squares).} By Theorem~\ref{thm:bcnormal} with Remark~\ref{rem:coarse} the weights are $g(C) f(P, q, \varphi)$; by Lemma~\ref{lem:gauge} the gauge is per-stage. Order-covariance is equivalent to the vanishing of all commuting squares, since any two growth orders of the same configuration are connected by adjacent transpositions. The decisive squares are the \emph{shifter squares} of Figure~\ref{fig:shifter}, supplied by shifter-completeness. With the gauge cancelling, the square is the \emph{multiplicative} identity in $\mathbb C^{\times}$
+\begin{equation}\label{eq:shifter}
+f(P, q, \varphi)\; f(\sigma_x;\, q_x + \varphi_x,\, \psi) \;=\; f(P, q + \psi\delta_x, \varphi)\; f(\sigma_x;\, q_x,\, \psi).
+\end{equation}
+All manipulations below stay in $\mathbb C^{\times}$; no logarithm is taken, so no branch or torsion issue arises.
+
+\emph{Step 3 (single-register classes).} Taking $P = \sigma$ in \eqref{eq:shifter} gives the symmetric mixed-ratio condition $f(\sigma; q+\psi, \chi)/f(\sigma; q, \chi) = f(\sigma; q+\chi, \psi)/f(\sigma; q, \psi)$. Its general nowhere-zero solution on a finite abelian group is
+\[
+f(\sigma; q, \chi) \;=\; A_\sigma(\chi)\, \frac{h_\sigma(q+\chi)}{h_\sigma(q)}:
+\]
+fix generators $g_1, \dots, g_r$ realizing a cyclic decomposition $G \cong \bigoplus_i \mathbb Z_{n_i}$, so that the standard presentation of $G$ has exactly the cyclic relations $n_i g_i = 0$ and the commutation relations. For each $g_i$, the cycle product $\prod_{k=0}^{n_i-1} f(\sigma; q+kg_i, g_i)$ is independent of $q$ (apply the symmetry to each factor and telescope around the cycle), so choosing $c_i \in \mathbb C^{\times}$ with $c_i^{n_i}$ equal to that cycle product --- possible since $\mathbb C^{\times}$ is divisible; the $n_i$-fold ambiguity of the root is the torsion, and it resurfaces in Step~5 as the character freedom --- the normalized ratios $\delta(q,g_i) := f(\sigma; q, g_i)/c_i$ have product one around every $g_i$-cycle, and for two generators the loop closure $\delta(q,g_i)\,\delta(q{+}g_i,g_j) = \delta(q,g_j)\,\delta(q{+}g_j,g_i)$ is the symmetry itself. Hence $\delta$ is a multiplicative coboundary: defining $h_\sigma(q)$ as the $\delta$-product along any path from $0$ to $q$ in the Cayley graph of this presentation (path-independent, since with the cyclic decomposition every relation is generated by the $n_i$-cycles and the commutation squares), we get $\delta(q,g_i) = h_\sigma(q+g_i)/h_\sigma(q)$ on generators, and the displayed form follows for all $\chi$ with $A_\sigma(\chi) := f(\sigma; 0, \chi)\, h_\sigma(0)/h_\sigma(\chi)$, the $q$-independence of $f(\sigma;q,\chi)\,h_\sigma(q)/h_\sigma(q+\chi)$ being the symmetry against generator shifts once more.
+
+\emph{Step 4 (elimination).} For a general class divide out the potentials: by \eqref{eq:shifter} and Step~3, $f(P, q, \varphi)\prod_x h_{\sigma_x}(q_x)/h_{\sigma_x}(q_x + \varphi_x)$ is invariant under $q_x \mapsto q_x + \psi$ for every register $x$ and every $\psi$; being invariant in each register separately, it is constant in $q$, and the constant is $B(P, \varphi)$.
+
+\emph{Step 5 (freedom and absorption).} $B$ is free: link patterns and precursors are untouched by every square partner, so $B$ cancels from every square. A different choice of roots in Step~3 multiplies $h_\sigma$ by a character of $G$; a different base point multiplies it by a constant; a character factor $\chi_\sigma$ changes the potential ratios by $\chi_\sigma(\varphi_x)$ per register, a function of the pattern --- so both ambiguities, and the new element's creation cost, are absorbed in $B$. This is the entire solution set.
+\end{proof}
+
+\begin{corollary}[The classical shadow]\label{cor:shadow}
+For probability-valued laws the per-stage gauge must normalize, which forces the sums of event weights to agree across same-stage parents. On the undecorated shadow this condition has solution space of dimension exactly four for precursors of at most three elements --- the Rideout--Sorkin coupling sequence $t_0,\dots,t_3$. The $t$-structure of classical sequential growth is thus the shadow of \emph{normalization}, not of Bell causality; amplitude-valued laws, which need no normalization, are free of it.
+\end{corollary}
+
+\begin{remark}[What is and is not forced]\label{rem:forced}
+Equation~\eqref{eq:moduli} forces factorization \emph{across} registers into potential ratios --- the quantum-bearing cost structure. Two uniformity choices are \emph{not} forced, witnessed by explicit laws satisfying every square: per-link factorization of $B$ (a law may read the joint link pattern), and shape-universality of $h$ (the potentials may differ per register shape --- a covariant mechanism for position-dependent couplings). The instance of Section~\ref{sec:model} is the uniform point of the forced family. The exhaustive finite decision --- on the complete class space with precursors of at most three elements, $1408$ classes and $12{,}240$ abstract shifter squares (which imply all $15{,}759$ general squares of the three-element web to $10^{-14}$), the log-weight solution space has dimension exactly $84$, the rank of the span of the $72$ pattern indicators and the shape-resolved potential columns --- covers the modulus sector; the phase sector is covered by the multiplicative proof, whose only ambiguity is the stated reparameterization.
+\end{remark}
+
+\section{The decorated Rideout--Sorkin model}\label{sec:model}
+
+Take the Rideout--Sorkin process itself~\cite{RideoutSorkin}: elements added one at a time over a down-set; the new element's links to the maximal elements of the down-set carry decorations $\varphi \in \Zfour$ with factor $a(\varphi) = e^{-\beta d(\varphi)/2}\, i^{\varphi}$ ($d$ the Cayley distance); and every element carries a charge cost $c(q_x) = e^{-\gamma d(q_x)}$ reading the sum of decorations on its incident links, retired and recreated as links attach. This is the uniform point of Theorem~\ref{thm:registers}: $h_\sigma = c$ for every shape, $B$ a product of per-link face factors. Verified exactly on the growth tree at $(\beta,\gamma) = (1.1, 0.7)$:
+\begin{enumerate}
+\item[(i)] \emph{Covariance} --- the costs telescope, so the history weight depends only on the final decorated causal set (sixteen multiply-reached three-element classes, zero discrepancy).
+\item[(ii)] \emph{Interface sufficiency} --- the future reads the past only through $\sigma = (\text{causal set}, \{q_x\})$, so decoration-distinct histories with equal $\sigma$ genuinely interfere (Figure~\ref{fig:diamond}), and the histories Hilbert space counts charge sectors ($1, 5, 41$ at stages one through three), not decorations.
+\item[(iii)] \emph{Operators} --- the $M_e$ are rank-one weighted partial isometries between charge sectors, singular and non-commuting, whose per-stage sums reproduce the transfer operator; all determined by the finitely many scalars $(\beta, \gamma)$ and the combinatorics --- the singular route of Section~\ref{sec:onstate}, entered without parameter proliferation.
+\item[(iv)] \emph{Bell causality} --- the literal ratio condition of~\cite{RideoutSorkin} (their Eq.~(17)) holds exactly for decorated Bell pairs under register-aware spectators, while a stage-dependent coupling violates it at the percent level, and an order-theoretic spectator into a read register shifts the Bell ratio by the exact closed-form factor $4.0552$ --- the rigidity of Proposition~\ref{prop:rigid} in action.
+\end{enumerate}
+One negative finding completes the picture: with link factors alone (no charge costs) the decoration sector is a product measure and $\sigma$ trivializes to the bare causal set --- consistently with Proposition~\ref{prop:rigid}, the minimal quantum-bearing structure is decoration \emph{plus} a conservation-reading factor.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.0,
+  cv/.style={circle, draw, inner sep=1.7pt},
+  q0/.style={cv, fill=white},
+  q1/.style={cv, fill=blue!55},
+  q2/.style={cv, fill=black},
+  q3/.style={cv, fill=red!55},
+  phi1/.style={postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrow{Stealth}}}},
+  phi2/.style={dash pattern=on 2.6pt off 1.6pt},
+  phi3/.style={postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrowreversed{Stealth}}}},
+  lab/.style={font=\scriptsize, fill=white, inner sep=0.5pt}]
+  \begin{scope}
+    \coordinate (v0) at (0,0);
+    \coordinate (v1) at (-0.95,1.15);
+    \coordinate (v2) at (0.95,1.15);
+    \coordinate (v3) at (0,2.3);
+    \draw[phi1] (v0) -- (v1) node[lab, pos=0.5] {$1$};
+    \draw       (v0) -- (v2) node[lab, pos=0.5] {$0$};
+    \draw[phi2] (v1) -- (v3) node[lab, pos=0.5] {$2$};
+    \draw[phi3] (v2) -- (v3) node[lab, pos=0.5] {$3$};
+    \node[q1] at (v0) {}; \node[q3] at (v1) {}; \node[q3] at (v2) {}; \node[q1] at (v3) {};
+    \node[font=\small, gray] at (0,-0.5) {history $A$};
+  \end{scope}
+  \node[align=center, font=\small] at (2.75,1.55)
+    {$\sigma(A)=\sigma(B)$\\[1pt] {\footnotesize same causet, same charges}\\ {\footnotesize $(q_x) = (1,3,3,1)$}};
+  \node[align=center, font=\small] at (2.75,0.45) {$A \neq B$:\; they \emph{interfere}};
+  \begin{scope}[xshift=5.5cm]
+    \coordinate (v0) at (0,0);
+    \coordinate (v1) at (-0.95,1.15);
+    \coordinate (v2) at (0.95,1.15);
+    \coordinate (v3) at (0,2.3);
+    \draw[phi2] (v0) -- (v1) node[lab, pos=0.5] {$2$};
+    \draw[phi3] (v0) -- (v2) node[lab, pos=0.5] {$3$};
+    \draw[phi1] (v1) -- (v3) node[lab, pos=0.5] {$1$};
+    \draw       (v2) -- (v3) node[lab, pos=0.5] {$0$};
+    \node[q1] at (v0) {}; \node[q3] at (v1) {}; \node[q3] at (v2) {}; \node[q1] at (v3) {};
+    \node[font=\small, gray] at (0,-0.5) {history $B$};
+  \end{scope}
+  \begin{scope}[yshift=-1.45cm]
+    \node[font=\scriptsize, anchor=west] at (-1.45,0) {links $\varphi$:};
+    \draw       (-0.25,0) -- (0.35,0);  \node[font=\scriptsize] at (0.6,0) {$0$};
+    \draw[phi1] (1.0,0) -- (1.6,0);     \node[font=\scriptsize] at (1.85,0) {$1$};
+    \draw[phi2] (2.25,0) -- (2.85,0);   \node[font=\scriptsize] at (3.1,0) {$2$};
+    \draw[phi3] (3.5,0) -- (4.1,0);     \node[font=\scriptsize] at (4.35,0) {$3$};
+    \node[font=\scriptsize, anchor=west] at (4.9,0) {charges $q$:};
+    \node[q0] at (6.3,0) {};  \node[font=\scriptsize] at (6.6,0) {$0$};
+    \node[q1] at (7.0,0) {};  \node[font=\scriptsize] at (7.3,0) {$1$};
+    \node[q2] at (7.7,0) {};  \node[font=\scriptsize] at (8.0,0) {$2$};
+    \node[q3] at (8.4,0) {};  \node[font=\scriptsize] at (8.7,0) {$3$};
+    \node[font=\scriptsize, gray, anchor=north west, text width=10.4cm, align=left] at (-1.45,-0.35)
+      {$J$ (charge conjugation): reverse every arrowhead and swap blue $\leftrightarrow$ red --- a mirror symmetry of the diagram. Time runs upward; arrowheads are decoration data, not causal direction.};
+  \end{scope}
+\end{tikzpicture}
+\caption{Decorated Hasse diagrams: the interference the matching kernel matches. Two decorated histories of the four-element diamond: the link decorations differ --- and the configurations are inequivalent under diamond automorphisms and under $J$ --- but the interface $\sigma = (\text{causal set}, \{q_x\})$ is identical, and all $33$ continuation weights agree exactly. The future cannot distinguish $A$ from $B$: they interfere, and the histories Hilbert space is spanned by charge sectors, not decorations.}
+\label{fig:diamond}
+\end{figure}
+
+\section{Verification map and discussion}\label{sec:verif}
+
+Every numbered claim above is pinned by a named check in the public regression suite~\cite{program} (\texttt{numpy} throughout; \texttt{scipy} in one script for minimization pins; every random draw seeded).
+
+\begin{center}
+\small
+\begin{tabular}{lll}
+\toprule
+Claim & Script & Checks \\
+\midrule
+Lemma~\ref{lem:normalform}, Theorem~\ref{thm:tobc} & \texttt{dsg\_qbc\_nogo.py} & exact-rank LI gates; branch systems; \\
+& & raw $13$-parameter residual $\ge 9.05\times10^{-2}$ \\
+Prop.~\ref{prop:msr}, model items (i)--(iii) & \texttt{dsg\_rideout\_sorkin.py} & covariance, interface, operators \\
+Theorem~\ref{thm:bcnormal}, Cor.~\ref{cor:greg} & \texttt{dsg\_bc\_normalform.py} & $\dim S_{\mathrm{BC}} = \dim S_{\mathrm{loc}} = 467$; \\
+& & gregarious-only $= 467$ \\
+Prop.~\ref{prop:rigid}, model item (iv) & \texttt{dsg\_bc\_normalform.py} & violation factor $4.0552$ exact; \\
+& & $\log|c|$ invariance $\Rightarrow$ constants only \\
+Lemma~\ref{lem:gauge} & \texttt{dsg\_bc\_moduli.py} & covariant gauge dimension $= 3$ \\
+Theorem~\ref{thm:registers}, Rem.~\ref{rem:forced} & \texttt{dsg\_bc\_moduli.py} & $1408$ classes, $12{,}240$ squares, \\
+& & $\dim = \rank = 84$; freedom witnesses \\
+Cor.~\ref{cor:shadow} & \texttt{dsg\_bc\_moduli.py} & equal-sum solution dimension $= 4$ \\
+independent replication & \texttt{indep\_moduli\_check.py} & from-scratch reimplementation of the \\
+& & class-space decision; same four numbers \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Relation to~\cite{SrivastavaSurya}.} The results extend their analysis in one direction and reframe it in another. The extension: Theorem~\ref{thm:tobc} shows that dropping the invertibility hypothesis does not reopen the operator route at its minimal singular level, so their no-go conclusion is robust there --- and the proof localizes the obstruction to the very first Bell pair their own derivations (Eqs.~(56)--(57)) build on. The reframing: the operator identities the framework postulates live off the physical states, where no decoherence functional adjudicates them; specifying dynamics by on-state data --- weights, interface, kernel --- makes the growth axioms hold by construction and shifts the substantive questions to the law, where Theorem~\ref{thm:registers} answers the existence-and-uniqueness question completely for register-reading laws. What this paper does \emph{not} claim: that higher-rank operator dressings are impossible (Remark~\ref{rem:scope}), or any of the program-level results on truncation consistency and its spectral consequences~\cite{program}, which stand or fall separately.
+
+\emph{What is new here, in one list.} The on-state/off-state analysis of the operator MSR and its theorem-level consequence (Theorem~\ref{thm:tobc}); the interface formulation with matching kernels as final boundary conditions, containing unitary quantum mechanics and complex sequential growth as kernel choices; the Bell-causality normal form and gregarious sufficiency; order-spectator rigidity; the register-factorization theorem with its complete multiplicative proof and machine decision; the classical shadow corollary; and the decorated Rideout--Sorkin realization with its exactly verified properties and its instructive negative finding.
+
+\subsection*{Data availability}
+All scripts, the growth-tree data, and the program notes are archived at \url{https://github.com/duke-arioch/cst-playground} and \url{https://doi.org/10.5281/zenodo.20671990}.
+
+\begin{thebibliography}{99}
+\bibitem{RideoutSorkin} D.~P.~Rideout and R.~D.~Sorkin, ``Classical sequential growth dynamics for causal sets,'' Phys.\ Rev.\ D \textbf{61}, 024002 (2000).
+\bibitem{SrivastavaSurya} R.~Srivastava and S.~Surya, ``Implementing Bell causality in quantum sequential growth,'' arXiv:2603.25503 [gr-qc] (2026).
+\bibitem{SorkinQM} R.~D.~Sorkin, ``Quantum mechanics as quantum measure theory,'' Mod.\ Phys.\ Lett.\ A \textbf{9}, 3119 (1994).
+\bibitem{DJS} F.~Dowker, S.~Johnston, and R.~D.~Sorkin, ``Hilbert spaces from path integrals,'' J.\ Phys.\ A \textbf{43}, 275302 (2010).
+\bibitem{DJSurya} F.~Dowker, S.~Johnston, and S.~Surya, ``On extending the quantum measure,'' J.\ Phys.\ A \textbf{43}, 505305 (2010).
+\bibitem{SuryaZalel} S.~Surya and S.~Zalel, ``A criterion for covariance in complex sequential growth models,'' Class.\ Quantum Grav.\ \textbf{37}, 195030 (2020).
+\bibitem{VaradarajanRideout} M.~Varadarajan and D.~Rideout, ``A general solution for classical sequential growth dynamics of causal sets,'' Phys.\ Rev.\ D \textbf{73}, 104021 (2006).
+\bibitem{DowkerSurya} F.~Dowker and S.~Surya, ``Observables in extended percolation models of causal set cosmology,'' Class.\ Quantum Grav.\ \textbf{23}, 1381 (2006).
+\bibitem{Gudder1} S.~Gudder, ``Discrete quantum gravity,'' arXiv:1108.6036 (2011).
+\bibitem{Gudder2} S.~Gudder, ``A covariant causal set approach to discrete quantum gravity,'' arXiv:1305.5184 (2013).
+\bibitem{MOS} X.~Martin, D.~O'Connor, and R.~D.~Sorkin, ``Random walk in generalized quantum theory,'' Phys.\ Rev.\ D \textbf{71}, 024029 (2005); gr-qc/0403085.
+\bibitem{GMH} M.~Gell-Mann and J.~B.~Hartle, ``Time symmetry and asymmetry in quantum mechanics and quantum cosmology,'' in \emph{Physical Origins of Time Asymmetry}, gr-qc/9304023.
+\bibitem{Bento} B.~F.~Bento, ``Studies on Causal Sets,'' (on the framework dependence of Bell causality in modified growth dynamics).
+\bibitem{program} M.~Sandoz, \emph{Quantum dynamics from sequential growth} (program repository and notes: four papers, two research notes, a twenty-four-script regression suite, and the independent replication script; the subset backing this paper runs via \texttt{core\_suite.py}), \url{https://github.com/duke-arioch/cst-playground}, DOI: 10.5281/zenodo.20671990 (2026).
+\end{thebibliography}
+
+\end{document}

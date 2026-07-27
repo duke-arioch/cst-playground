@@ -187,8 +187,25 @@ the clock is the uniformity of the law, not a global time.
 
 ## The documents
 
-Numbered as chapters of a book; the impatient reader can start at Chapter III
-and consult I–II as needed. All PDFs are in [`public/`](public/).
+**Start here — [the core paper](public/qsg_core.pdf)** (`qsg_core.tex`):
+the referee-first distillation. Four self-contained results with complete
+step-by-step proofs and diagrams — the on-state/off-state analysis of the
+operator MSR and the rank-one no-go; growth decoherence systems; the
+Bell-causality normal form, order-spectator rigidity, and the
+register-factorization theorem with its classical-shadow corollary; the
+decorated Rideout–Sorkin model — plus a claim-by-claim verification map.
+Its claim set is exactly its numbered statements; the program documents
+below are cited there but are not part of its claims. The finite decision
+behind the register-factorization theorem has been reproduced by an
+independent from-scratch reimplementation (`working/indep_moduli_check.py`).
+
+```sh
+python core_suite.py    # just the five scripts backing the core paper (expect 5/5)
+```
+
+The program documents, numbered as chapters of a book; the impatient reader
+can start at Chapter III and consult I–II as needed. All PDFs are in
+[`public/`](public/).
 
 | document                                                                      | role in the arc                                                                                                                                                                                                                                                                                               |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
