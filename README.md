@@ -10,7 +10,7 @@ Everything here is self-checking: every numerical claim in the papers is
 asserted by a script that fails loudly on regression.
 
 ```sh
-python run_all.py    # the whole suite, grouped by paper (expect 24/24; numpy is the only dependency)
+python run_all.py    # the whole suite, grouped by paper (expect 24/24; numpy required, scipy only for two minimization pins)
 ```
 
 ## The idea, over coffee
@@ -95,10 +95,12 @@ choices in the chain are minimality choices, and those are argued separately
    they end at the same place — decomposes into *projections*. Projections
    are singular. The open door they themselves flag is where the goal already
    lives. Forced move: go singular. And singularity cannot rescue the
-   operator orderings themselves: at rank-one dressing — the only dressing
-   the physics can see — both statable orderings provably fail (time-ordered
-   at one Bell pair, causal-past-ordered at two; Paper III, Sec. 4). So Bell
-   causality must come off the operators entirely, onto the law.
+   operator orderings themselves: at the minimal (rank-one) singular
+   dressing, both statable orderings provably fail (time-ordered at one Bell
+   pair, causal-past-ordered at two; Paper III, Sec. 4); higher-rank
+   dressings stay logically open but change no prediction and revive the
+   parameter proliferation the authors themselves object to. So Bell
+   causality moves off the operators, onto the law.
 3. **Singular without parameter proliferation = scalar weights × a matching
    rule.** The only singular operators with no new parameters are rank-one
    maps between *sectors*, fully determined by scalar data — exactly QM's
@@ -108,8 +110,8 @@ choices in the chain are minimality choices, and those are argued separately
 4. **Hence decorations — and hence conservation, or collapse.** Histories
    must carry local data. Decorations alone provably don't suffice: without
    a factor that *reads an accumulated quantity* — a conserved charge — the
-   decoration sector factorizes and the Hilbert space collapses back to one
-   dimension. Bare order fails by their theorem; order with inert data fails
+   decoration sector factorizes away, leaving only classical records of the
+   bare order — no coherence. Bare order fails by their theorem; order with inert data fails
    by product collapse; only order with read, conserved matter carries a
    Hilbert space.
 5. **Hence the consistency requirement — the axiom unitarity was hiding.**
@@ -119,11 +121,13 @@ choices in the chain are minimality choices, and those are argued separately
    growth, that is a genuine equation on the matching kernel,
    $T^{\dagger}\rho\,T = \lambda\rho$ — and it has teeth: the naive matching
    drifts by a factor of two across four stages on the first instance you try.
-6. **Hence the peripheral spectrum: dimension = conservation laws.** The
-   consistency equation forces $\rho$ onto the top-modulus eigenvectors of
-   the transfer operator, and the Hilbert space has dimension $\ge 2$ *iff*
-   that top level is degenerate. Degeneracy doesn't happen by accident — it
-   must be protected by a symmetry, i.e. by a conservation law of the matter.
+6. **Hence the spectral shell: dimension is counted by conservation laws.**
+   The consistency equation forces $\rho$ onto a *common-modulus shell* of
+   eigenvectors of the transfer operator (the shell the normalization
+   selects), and the Hilbert space can have dimension $\ge 2$ *only if* that
+   shell is degenerate — its dimension is the kernel's rank, at most the
+   shell's. Degeneracy doesn't happen by accident — it must be protected by
+   a symmetry, i.e. by a conservation law of the matter.
 7. **Hence the clock — the cheapest degeneracy is free, and it costs an
    arrow.** For $\mathbb{Z}_4$ decorations the only value symmetry is charge
    conjugation $J$; a $J$-closed ensemble with a *complex* leading eigenvalue
@@ -172,8 +176,9 @@ volume is the natural cosmological time variable are mainstream positions —
 the program adopts them deliberately. What is new is that the clock is
 **derived rather than chosen**: its existence falls out of the consistency
 condition (a conjugate eigenvalue pair at the top of the transfer spectrum),
-it exists **if and only if** growth is irreversible — a time-symmetric
-universe is phaseless and static — and matter coupled to it acquires a
+it exists **only if** growth is irreversible (an arrow is necessary, not by
+itself sufficient) — a time-symmetric universe is phaseless and static — and
+matter coupled to it acquires a
 genuine energy (a beat per unit volume) with a computable rate. One clock per
 protected structure, its rate set by the local law: in a homogeneous model
 the beats agree everywhere, so a single frequency emerges — the uniformity of
@@ -192,7 +197,7 @@ and consult I–II as needed. All PDFs are in [`public/`](public/).
 | [III. Consistent QSG](public/qsg_consistency.pdf) (`qsg_consistency.tex`)     | The heart: the decorated realization (growth axioms as theorems, on the Rideout–Sorkin process itself), the no-go and its loophole, the consistency equation, the classification and conservation-law theorem, and the $\mathbb{Z}_4$ phase diagram with its exceptional-point transition.                    |
 | [IV. Non-abelian Flavor](public/qsg_flavor.pdf) (`qsg_flavor.tex`)            | The search the theorem opens: the minimal carrier of a coherent qubit (Klein group, $S_3$ flavor), matter dynamics from breaking and coupling, a character-superselection no-go, and a simplicial model with an exactly dominant clock⊗qubit.                                                                 |
 | [Non-stationary note](public/qsg_nonstationary.pdf) (`qsg_nonstationary.tex`) | The growing-interface theory (the program's central open problem, attacked): structure/existence/support theorems, the conditional conservation-law theorem, and the clock measurement campaigns through $N = 8$.                                                                                             |
-| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`)                 | The first bridge to the field's geometric observables — corrected after external review: under the properly past-weighted quantum measure, causet-class statistics coincide with the classical ones to about one part in a thousand. **The causal order decoheres** (exactly at small sizes, where every history into a sector shares one phase), and the quantum structure lives in charge-sector interference, not in geometry statistics at these sizes. |
+| [Geometry note](public/qsg_geometry.pdf) (`qsg_geometry.tex`)                 | The first bridge to the field's geometric observables — corrected after external review: under the properly past-weighted quantum measure, causet-class statistics coincide with the classical ones to about one part in a thousand. **The causal order is phase-rigid** — off-diagonals large but exactly real and classical (the order partition is *not* decoherent in the technical sense) — and the quantum structure lives in charge-sector interference, not in geometry statistics at these sizes. |
 
 ## The verification suite
 
@@ -223,7 +228,7 @@ claims. `z4core.py` holds the single shared definition of the physics objects
 | IV       | `qsgc_flavor_qubit`           | the Klein/$S_3$ coherent qubit, matter dynamics, tree-growth dominance windows                                                                                                                       |
 | IV       | `qsgc_pachner_flavor`         | the character-superselection theorem; strict exact dominance; the $L_{\max}$ trend                                                                                                                   |
 | note     | `nonstationary_checks`        | lifting/existence, non-uniqueness, isometry chains, forward-decay exclusion, the clock oscillation, the fast-direction counterexample                                                                |
-| note     | `geomfp_checks`               | the corrected quantum measure of causet-class events (past-weighted, interference-inclusive, gated against brute-force enumeration): its near-coincidence with the classical measure, and the exact intra-sector phase constancy at small n — the causal order decoheres |
+| note     | `geomfp_checks`               | the corrected quantum measure of causet-class events (past-weighted, interference-inclusive, gated against brute-force enumeration): its near-coincidence with the classical measure, and the exact intra-sector phase constancy at small n, and the complex entrywise off-diagonal comparison — the causal order is phase-rigid, not decoherent |
 | tutorial | `template_instance`           | the five-step recipe on $\mathbb{Z}_2$ (records only) vs Klein (a dominant coherent qubit) — start here to build your own instance                                                                   |
 | library  | `fastdp`                      | the fast sector-DP engine (below), self-checked against manuscript numbers                                                                                                                           |
 | library  | `decorated_causets`           | the `DecoratedCauset` class, causal-matrix interop, decorated-Hasse renderer                                                                                                                         |

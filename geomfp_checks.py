@@ -284,15 +284,34 @@ def coherences(G):
     np.fill_diagonal(C, 0)
     return C
 
+def norm_offdiag(G):
+    """FULL normalized complex off-diagonal matrix (phases retained)."""
+    d = np.sqrt(np.abs(np.diag(G)))
+    D = G / np.outer(d, d)
+    np.fill_diagonal(D, 0)
+    return D
+
 for n, N, coh_q, dev_qc in ((5, 5, 0.0, 0.0), (5, 6, 0.3121, 1.42e-2), (4, 6, 0.3583, 1.50e-2)):
-    Cq = coherences(class_gram(eng, n, N))
-    Cc = coherences(class_gram(ce, n, N))
-    print(f"  n={n} N={N}: quantum max coherence {Cq.max():.4f}   max |quantum-classical| {np.abs(Cq-Cc).max():.4e}")
+    Gq, Gc = class_gram(eng, n, N), class_gram(ce, n, N)
+    Cq, Cc = coherences(Gq), coherences(Gc)
+    Dq, Dc = norm_offdiag(Gq), norm_offdiag(Gc)
+    print(f"  n={n} N={N}: quantum max coherence {Cq.max():.4f}   "
+          f"max |quantum-classical| complex {np.abs(Dq-Dc).max():.4e}   "
+          f"max |Im D_q| {np.abs(Dq.imag).max():.2e}")
     if N == n:
         chk.zero(f"E: off-diagonals vanish identically at horizon N=n={n}", Cq.max(), tol=1e-12)
     else:
         chk.near(f"E: n={n} N={N} quantum max coherence (large: NOT decoherent)", Cq.max(), coh_q, tol=5e-3)
-        chk.is_true(f"E: n={n} N={N} phase-rigid off-diagonals (1e-3 < |q-c| < 5e-2)",
-                    1e-3 < np.abs(Cq - Cc).max() < 5e-2, f"{np.abs(Cq-Cc).max():.2e}")
+        # the honest phase-rigidity comparison is COMPLEX and entrywise
+        # (external review, round 3: magnitudes alone do not establish it):
+        chk.zero(f"E: n={n} N={N} quantum off-diagonals exactly real (max |Im|)",
+                 np.abs(Dq.imag).max(), tol=1e-24)
+        chk.is_true(f"E: n={n} N={N} phase-rigid off-diagonals, COMPLEX entrywise "
+                    f"(1e-3 < max|D_q - D_c| < 5e-2)",
+                    1e-3 < np.abs(Dq - Dc).max() < 5e-2, f"{np.abs(Dq-Dc).max():.2e}")
+        chk.is_true(f"E: n={n} N={N} interference functionals 2ReD agree "
+                    f"(< 5e-2 normalized)",
+                    np.abs(2 * (Dq - Dc).real).max() < 5e-2,
+                    f"{np.abs(2*(Dq-Dc).real).max():.2e}")
 
 chk.finish()
