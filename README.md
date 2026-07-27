@@ -10,7 +10,7 @@ Everything here is self-checking: every numerical claim in the papers is
 asserted by a script that fails loudly on regression.
 
 ```sh
-python run_all.py    # the whole suite, grouped by paper (expect 23/23; numpy is the only dependency)
+python run_all.py    # the whole suite, grouped by paper (expect 24/24; numpy is the only dependency)
 ```
 
 ## The idea, over coffee
@@ -196,7 +196,7 @@ and consult I–II as needed. All PDFs are in [`public/`](public/).
 
 ## The verification suite
 
-Twenty-three scripts; each asserts its numbers and exits nonzero on any regression,
+Twenty-four scripts; each asserts its numbers and exits nonzero on any regression,
 so a clean `run_all.py` is a full reproduction of the papers' numerical
 claims. `z4core.py` holds the single shared definition of the physics objects
 (Cayley distance, face amplitude, charge cost, group Fourier transform).
@@ -216,6 +216,7 @@ claims. `z4core.py` holds the single shared definition of the physics objects
 | III      | `dsg_pachner`                 | Bell-causality ratio/restriction propositions on decorated Pachner growth                                                                                                                            |
 | III      | `dsg_qbc_nogo`                | operator QBC fails for singular rank-one dressing: TOBC dies at one Bell pair, CPOBC at two (exact obstructions 5/6 and 2/3, positive control, LI gates)                                             |
 | III      | `dsg_bc_normalform`           | BC normal form: BC-constraint space = gauge × read-local space exactly (467 = 467); gregarious pairs suffice; order-spectator rigidity (factor 4.0552, characters-only, product collapse)            |
+| III      | `dsg_bc_moduli`               | moduli of Bell-causal laws: register-factorization theorem decided exactly (84 = 84 on 1408 abstract classes), gauge collapses per-stage, RS couplings = shadow of normalization (dim 4)              |
 | III      | `qsgc_flow_fixed_points`      | the consistency equation: classification, polar form, $h$-transform                                                                                                                                  |
 | III      | `qsgc_truncation`             | the naive matching drifts; the sector DP; the emerging clock of the covariant instance                                                                                                               |
 | III      | `qsgc_phase_scan`             | classical/quantum phases, the $\gamma = 0$ critical tie, the exceptional-point transition                                                                                                            |
