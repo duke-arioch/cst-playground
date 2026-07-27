@@ -8,12 +8,17 @@ CLAIMS PINNED (proofs in the paper; campaign scripts working/bc_moduli*.py):
  Register-factorization theorem.  For decorated growth laws reading classes
    (P, q|maxP, phi), Bell causality + covariance hold iff
      w = g_n * B([P, phi]) * prod_x h_{sigma_x}(q_x+phi_x)/h_{sigma_x}(q_x),
-   sigma_x = poset class of x's closed past within P.  Decided exactly on
-   the complete abstract class space with precursors <= 3: the shifter
-   squares' solution space has dimension 84 = rank of the span (72 pattern
-   indicators + 4 register shapes x 4 potential values, overlapping by one
-   constant per shape).  The abstract shifter squares imply ALL general
-   commuting squares of the three-element web.
+   sigma_x = poset class of x's closed past within P.  The MODULUS sector is
+   decided exactly here, on the complete abstract class space with
+   precursors <= 3: the shifter squares' log-weight solution space has
+   dimension 84 = rank of the span (72 pattern indicators + 4 register
+   shapes x 4 potential values, overlapping by one constant per shape).
+   The abstract shifter squares imply ALL general commuting squares of the
+   three-element web.  The PHASE sector is covered by the paper's
+   multiplicative proof in C^x (no logarithms; the torsion of the root
+   choices is exactly the constant-times-character ambiguity of h_sigma,
+   reabsorbed into B) -- so the numerical decision plus the multiplicative
+   argument cover the full complex claim.
  Diamond-gauge lemma.  Covariance restricts the T1 gauge to per-stage
    constants (dimension 3 on the web).
  Classical shadow.  The normalization condition (equal event-weight sums

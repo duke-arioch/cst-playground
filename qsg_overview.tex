@@ -7,11 +7,15 @@
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \newcommand{\Hh}{\mathcal{H}}
+\newcommand{\rank}{\operatorname{rank}}
 
 \title{Quantum dynamics from sequential growth:\\ an overview}
 \author{Matthew Sandoz\\ \small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
 \date{Draft --- July 2026}
 
+\hypersetup{pdftitle={Quantum dynamics from sequential growth: an overview},
+  pdfauthor={Matthew Sandoz},
+  pdfsubject={Quantum sequential growth / causal set theory}}
 \begin{document}
 \maketitle
 
@@ -90,7 +94,7 @@ The computable invariants of a system are spectral: the common-modulus eigenvalu
   \fill (90:1.2) circle (1.8pt);
   \draw (90:1.2) circle (3.6pt);
   \node[font=\footnotesize, align=center] at (-0.05,1.92) {coherent qubit: multiplicity $2$, forced by an internal symmetry};
-  \node[font=\small] at (0.05,-1.95) {$\dim\Hh \;=\;$ number of modes on the selected shell, counted with multiplicity};
+  \node[font=\small] at (0.05,-1.95) {$\dim\Hh = \rank\rho \;\le\;$ number of modes on the selected shell; every smaller rank attainable};
 \end{tikzpicture}
 \caption{The conservation-law theorem as a picture. Consistent matching kernels at scale $\lambda$ live only on the modulus shell $|\mu| = \sqrt{\lambda}$ (drawn for the dominant shell, which naive truncation selects; a rank-one solution exists at every shell); everything off the selected shell decoheres away. Distinct peripheral eigenvalues are superselected records; a conjugate pair is a clock, possible only for growth with an arrow of time; an eigenvalue of multiplicity two, forced by an internal symmetry of the decoration values, carries a coherent qubit.}
 \label{fig:periph}
@@ -126,7 +130,7 @@ The numbering is the reading order, as chapters of a book; the reader impatient 
 
 \section{How to compute}
 
-The verification suite accompanying the papers (twenty-four self-checking scripts, \texttt{run\_all.py}, \texttt{numpy} only) is the laboratory of the subject: every numerical claim in the papers and research notes is asserted by a script that fails loudly on any regression. The scripts are regression-pinned numerical verifications and finite enumerations --- machine-checked instances and exhaustive small cases, not formal proofs of the universal statements, whose proofs are in the papers. Building an instance of your own is a five-step recipe:
+The verification suite accompanying the papers (twenty-four self-checking scripts, \texttt{run\_all.py}, \texttt{numpy} throughout with \texttt{scipy} in two scripts) is the laboratory of the subject: every numerical claim in the papers and research notes is asserted by a script that fails loudly on any regression. The scripts are regression-pinned numerical verifications and finite enumerations --- machine-checked instances and exhaustive small cases, not formal proofs of the universal statements, whose proofs are in the papers. Building an instance of your own is a five-step recipe:
 
 \begin{enumerate}
 \item \emph{Pick a carrier and a move set.} A finite abelian group $G$ for the decorations, and growth moves whose events read only bounded local data --- frontier locality is what keeps the interface space $\Sigma$ finite.

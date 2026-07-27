@@ -126,8 +126,9 @@ choices in the chain are minimality choices, and those are argued separately
    eigenvectors of the transfer operator (the shell the normalization
    selects), and the Hilbert space can have dimension $\ge 2$ *only if* that
    shell is degenerate — its dimension is the kernel's rank, at most the
-   shell's. Degeneracy doesn't happen by accident — it must be protected by
-   a symmetry, i.e. by a conservation law of the matter.
+   shell's. Robust degeneracy doesn't happen by accident — generically it
+   must be protected by a symmetry, i.e. by a conservation law of the matter
+   (fine-tuned accidental degeneracy exists but is not stable).
 7. **Hence the clock — the cheapest degeneracy is free, and it costs an
    arrow.** For $\mathbb{Z}_4$ decorations the only value symmetry is charge
    conjugation $J$; a $J$-closed ensemble with a *complex* leading eigenvalue
@@ -259,8 +260,10 @@ charge, and charge conjugation acting as a literal mirror of the picture).
 
 ## Requirements and notes
 
-- Python 3.8+ and `numpy` (the only non-stdlib dependency; `matplotlib` is
-  optional, used only by the diagram renderer). No installation step.
+- Python 3.8+ and `numpy`; `scipy` is used by two scripts
+  (`dsg_qbc_nogo.py`, `dsg_bc_normalform.py`) for bounded-away minimization
+  pins, and `matplotlib` is optional, used only by the diagram renderer.
+  No installation step.
 - Every script that samples randomly is seeded; outputs are reproducible run
   to run. Numerical checks assert against tolerances (typically $10^{-9}$ to
   $10^{-12}$), not exact equality.
