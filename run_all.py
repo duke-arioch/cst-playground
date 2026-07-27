@@ -31,6 +31,7 @@ SUITE = [
         "dsg_rideout_sorkin.py",
         "dsg_pachner.py",
         "dsg_qbc_nogo.py",
+        "dsg_bc_normalform.py",
     ]),
     ("Paper III: consistency theory (fixed-point equation)", [
         "qsgc_flow_fixed_points.py",
