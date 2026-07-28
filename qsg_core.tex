@@ -7,6 +7,7 @@
 \usepackage{booktabs}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,decorations.markings}
+\usepackage{decoratedcausets}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -80,9 +81,12 @@ This class is not an ansatz: it is \emph{all} operators that are rank-$\le 1$ pe
 \begin{theorem}[Time-ordered Bell causality fails at the first diamond]\label{thm:tobc}
 Let a quantum vector measure have linearly independent three-element vectors. Then no scalar-plus-rank-one transition operators satisfy the per-parent operator sum rule together with the time-ordered identity at the single related Bell pair
 \[
-\bigl(\text{from } \mathrm{c}_2:\ \text{add above the minimal element},\ \text{add disjoint}\bigr)
-\ \text{related to}\
+\begin{gathered}
+\bigl(\text{from } \mathrm{c}_2:\ \text{add above the minimal element},\
+      \ \text{add disjoint}\bigr)\\[-1pt]
+\text{related to}\quad
 \bigl(\text{from } \bullet:\ \text{add above},\ \text{add disjoint}\bigr).
+\end{gathered}
 \]
 \end{theorem}
 
@@ -124,6 +128,9 @@ extended to $\mathfrak{A}_N$ by biadditivity, with $Z_N$ fixed by $D_N(\Omega_N,
 
 For any PSD $\rho$, the unnormalized functional \eqref{eq:D} is Hermitian, biadditive, and strongly positive: writing $\rho = C^{\dagger}C$, the vector measure $v_\alpha = Z_N^{-1/2}\sum_{\gamma\in\alpha} W(\gamma)\, C\, e_{\sigma(\gamma)}$ exhibits $D_N$ as a Gram form, and the Gel'fand--Naimark--Segal construction~\cite{DJS} gives $\Hh \simeq \ran(C)$ restricted to reachable sectors, so that $\dim \Hh = \rank\rho$ there; under the normalizability hypothesis $D_N$ is normalized as well. The form \eqref{eq:D} has a graphical reading: $D(\gamma,\gamma')$ is the weight of the \emph{doubled} history obtained by reflecting $\gamma$ and gluing it to $\gamma'$ along their shared interface, with $\rho$ the gluing rule (Figure~\ref{fig:double}).
 
+\medskip
+\noindent\emph{Operational future equivalence.} Two history prefixes $h,h'$ are future equivalent if there is a bijection between their allowed continuations under which the conditional multipliers $W(h\eta)/W(h)$ and $W(h'\eta')/W(h')$ agree. The minimal Markov interface is the quotient by this equivalence. Thus an interface retains exactly the record the future law can read, not the complete microscopic decoration history.
+
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}[scale=0.72]
@@ -157,7 +164,7 @@ Familiar constructions are the choices of $\rho$: the product form $D = \overlin
 The operator content is now derived, not postulated. In general the stage interface spaces grow, so the correct object is the \emph{transfer cocycle}: with $T_m(\sigma',\sigma) = \sum_{e:\sigma\to\sigma'} w(e)$ the stage-$m$ transfer map and $A_{N,n} := T_{N-1}\cdots T_n$, collect amplitudes on the interface as $\nu_{h_n} := W(h_n)\, A_{N,n}\, e_{\sigma(h_n)}$, so that $v_{\cyl(h_n)} = Z_N^{-1/2} C \nu_{h_n}$.
 
 \begin{proposition}[The sum rule, on state]\label{prop:msr}
-Additivity across children, $\sum_e \nu_{h_n e} = \nu_{h_n}$, holds exactly and independently of $\rho$: it is the cocycle property $A_{N,n} = A_{N,n+1} T_n$. The single-event operators are the weighted matrix units $M_e = w(e)E_{\sigma(e),\sigma}$: rank-one partial isometries, singular, and non-commuting under an explicit chaining condition --- $M_e M_{e'} \neq M_{e'} M_e$ whenever the sector indices chain in one order but not the reverse, as happens on the instances once $\rank\rho \geq 2$ puts more than one sector in play. In the \emph{stationary special case} --- $\Sigma$ fixed and finite, a single square transfer operator $T$, verified invertible on the reachable sectors (nowhere-zero weights alone do not imply it) --- the dressed transition operators $\hat A^{(e)}_n = T^{\,N-n-1} M_e\, T^{-(N-n)}$ satisfy $\hat A^{(e)}_n \nu_{h_n} = \nu_{h_n e}$, with $\sum_{e} \hat A^{(e)}_n = \mathbb 1$ over \emph{all} stage-$n$ events, while the \emph{per-parent} sum is the conjugated projector $T^{\,N-n}P_{\sigma}T^{-(N-n)}$: the identity on the parent's collected state --- the only vector the decoherence functional evaluates it on --- and not on the full space. For growing interfaces the same statements hold sector by sector with $A_{N,n}$ in place of powers of $T$, without inverse dressing.
+Additivity across children, $\sum_e \nu_{h_n e} = \nu_{h_n}$, holds exactly and independently of $\rho$: it is the cocycle property $A_{N,n} = A_{N,n+1} T_n$. The single-event operators are the weighted matrix units $M_e = w(e)E_{\sigma(e),\sigma}$: rank-one scalar multiples of partial isometries, singular, and non-commuting under an explicit chaining condition --- $M_e M_{e'} \neq M_{e'} M_e$ whenever the sector indices chain in one order but not the reverse, as happens on the instances once $\rank\rho \geq 2$ puts more than one sector in play. In the \emph{stationary special case} --- $\Sigma$ fixed and finite, a single square transfer operator $T$, verified invertible on the reachable sectors (nowhere-zero weights alone do not imply it) --- the dressed transition operators $\hat A^{(e)}_n = T^{\,N-n-1} M_e\, T^{-(N-n)}$ satisfy $\hat A^{(e)}_n \nu_{h_n} = \nu_{h_n e}$, with $\sum_{e} \hat A^{(e)}_n = \mathbb 1$ over \emph{all} stage-$n$ events, while the \emph{per-parent} sum is the conjugated projector $T^{\,N-n}P_{\sigma}T^{-(N-n)}$: the identity on the parent's collected state --- the only vector the decoherence functional evaluates it on --- and not on the full space. For growing interfaces the same statements hold sector by sector with $A_{N,n}$ in place of powers of $T$, without inverse dressing.
 \end{proposition}
 
 The proposition is the constructive face of Section~\ref{sec:onstate}: per-parent MSR holds on state; as an operator identity it is exactly the promotion \eqref{eq:msr33} makes. One honesty note: for general $\rho$ the $M_e$ act on the interface space $\ell^2(\Sigma)$ and need not descend to the GNS histories space (individual $M_e$ need not preserve $\ker\rho$; this fails at the percent level on instances), so the non-commutative transition algebra is ambient structure, of which only physical combinations act on $\Hh$. For record matching $\rho = \mathbb 1$ the kernel is trivial and the caveat evaporates: the algebra acts on $\Hh$ itself (Theorem~\ref{thm:sufficiency}(iii)).
@@ -202,6 +209,46 @@ For a decorated growth law with nowhere-zero product-form factors (per-link fact
 An order-spectator linked into a register $x$ with decoration $\psi$ shifts $q_x \mapsto q_x + \psi$; invariance of the Bell ratio against a gregarious partner for all $\psi$ makes $r_\varphi(q) := c(q+\varphi)/c(q)$ constant in $q$. Then $c(q) = c(0)\chi(q)$ with $\chi(q+\varphi) = \chi(q)r_\varphi$, so $r$ is a homomorphism into $\mathbb{C}^{\times}$; summing $\log|r_\varphi|$ around the cyclic orbit of any $\varphi$ gives $|G_\varphi|\cdot\log|r_\varphi| = 0$, so $|c|$ is constant and $\chi$ a character. The per-element costs telescope to $\prod_x c(q_x^{\mathrm{fin}}) = c(0)^{V}\prod_{\ell}\chi(\varphi_\ell)^2$, a pure per-link factor, and the collapse follows as in Section~\ref{sec:model}.
 \end{proof}
 
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.92]
+  \begin{scope}
+    \dcvertex[0]{lx}{0,0}
+    \dcvertex[1]{ly}{0,1.65}
+    \dcnewlink*[1]{lx}{ly}
+    \node[font=\scriptsize,left=3pt] at (lx) {$x:q=0$};
+    \node[font=\scriptsize,right=3pt] at (ly) {new $y$};
+    \node[draw,rounded corners=3pt,fill=blue!4,font=\small,align=center]
+      at (0,-0.75) {$r_1(0)=c(1)/c(0)$};
+  \end{scope}
+  \node[font=\Large] at (2.55,0.85) {$\longleftrightarrow$};
+  \node[font=\scriptsize,gray] at (2.55,0.38) {order-related};
+  \begin{scope}[xshift=5.1cm]
+    \dcvertex[1]{rx}{0,0}
+    \dcvertex[1]{rs}{-1.0,1.1}
+    \dcvertex[1]{ry}{1.0,1.65}
+    \dclink*[1]{rx}{rs}
+    \dcnewlink*[1]{rx}{ry}
+    \node[font=\scriptsize,left=3pt] at (rx) {$x:q=1$};
+    \node[font=\scriptsize,left=3pt,gray] at (rs) {$s$ spectator};
+    \node[font=\scriptsize,right=3pt] at (ry) {new $y$};
+    \node[draw,rounded corners=3pt,fill=red!4,font=\small,align=center]
+      at (0,-0.75) {$r_1(1)=c(2)/c(1)$};
+  \end{scope}
+  \node[draw,rounded corners=4pt,fill=yellow!10,align=center,font=\small,
+    text width=4.8cm] at (2.55,-2.45)
+    {Order-only Bell causality calls the transitions related and demands
+     $r_1(0)=r_1(1)$.  The conservation law says they read different states.};
+  \draw[-{Stealth},gray] (1.35,-0.85) -- (1.85,-1.72);
+  \draw[-{Stealth},gray] (3.75,-0.85) -- (3.25,-1.72);
+\end{tikzpicture}
+\caption{The locality fork in $\Zfour$.  The decorated-Hasse convention uses link
+styles for $\varphi$ and vertex colours for $q$; arrowheads are decoration data, not causal
+direction.  The element $s$ is not below the new element $y$, so it is an order-theoretic
+spectator, but its link shifts the charge on $x$, which the new transition reads.}
+\label{fig:localityfork}
+\end{figure}
+
 Classical-form Bell causality thus forbids exactly the register reads that a nontrivial histories Hilbert space requires (Section~\ref{sec:model}); within this class of models, the register-aware refinement is forced, not chosen for convenience.
 
 \subsection{The moduli of Bell-causal covariant laws}\label{sec:moduli}
@@ -218,20 +265,27 @@ Two events at a common parent, applied in either order, traverse the same pair o
 
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[scale=1.15, every node/.style={font=\small}]
-  \node (C)  at (0,0)   {$C$};
-  \node (Ce) at (-1.7,1.35) {$C_e$};
-  \node (Cs) at (1.7,1.35)  {$C_s$};
-  \node (D)  at (0,2.7) {$D$};
-  \draw[->] (C) -- (Ce) node[midway, left=2pt]  {$f(P,\,q,\,\varphi)$};
-  \draw[->] (C) -- (Cs) node[midway, right=2pt] {$f(\sigma_x;\,q_x,\,\psi)$};
-  \draw[->] (Ce) -- (D) node[midway, left=2pt]  {$f(\sigma_x;\,q_x{+}\varphi_x,\,\psi)$};
-  \draw[->] (Cs) -- (D) node[midway, right=2pt] {$f(P,\,q{+}\psi\delta_x,\,\varphi)$};
-  \node[gray, align=center, font=\footnotesize] at (0,1.32) {same decorated\\ configuration $D$};
-  \node[align=left, anchor=west, font=\footnotesize, text width=5.1cm] at (3.1,1.35)
-    {the \emph{shifter square} at register $x$: the event $e$ (reading $q_x$, adding link $\varphi_x$) against the single-register event $s$ at $x$ (shape $\sigma_x$, new link $\psi$, shifting $q_x \mapsto q_x + \psi$). Gauge factors cancel (both orders traverse the same stages); the product of weights along either path is equal --- Eq.~\eqref{eq:shifter}.};
+\begin{tikzpicture}[node distance=2.2cm,>=Stealth]
+  \node[draw,circle,fill=white,minimum size=7mm] (q) {$q$};
+  \node[draw,circle,fill=blue!9,minimum size=8mm,right of=q] (qp) {$q+\varphi$};
+  \node[draw,circle,fill=red!8,minimum size=8mm,above of=q] (qs) {$q+\psi$};
+  \node[draw,circle,fill=violet!8,minimum size=10mm,above of=qp] (qps)
+    {$q+\varphi+\psi$};
+  \draw[->,thick] (q) -- (qp) node[midway,below,font=\scriptsize] {$f(q,\varphi)$};
+  \draw[->,thick] (q) -- (qs) node[midway,left,font=\scriptsize] {$f(q,\psi)$};
+  \draw[->,thick] (qp) -- (qps)
+    node[midway,right,font=\scriptsize] {$f(q+\varphi,\psi)$};
+  \draw[->,thick] (qs) -- (qps)
+    node[midway,above,font=\scriptsize] {$f(q+\psi,\varphi)$};
+  \node[draw,rounded corners=3pt,fill=green!6,align=center,font=\footnotesize,
+    text width=4.7cm] at (5.85,1.1)
+    {Both birth orders create the same decorated state.\\[3pt]
+     Closed square $\Longrightarrow$
+     $\displaystyle f(q,\varphi)=A(\varphi)\frac{h(q+\varphi)}{h(q)}$.};
 \end{tikzpicture}
-\caption{The commuting square that decides the moduli. Order-covariance makes the two path products equal; running over all registers and shifts, these squares generate every covariance constraint on the law.}
+\caption{The one-register face of the shifter square.  Order-covariance makes the two
+path products equal; applying the same square at every register gives Eq.~\eqref{eq:shifter}
+and forces the potential-ratio dependence.}
 \label{fig:shifter}
 \end{figure}
 
@@ -278,10 +332,10 @@ Take the Rideout--Sorkin process itself~\cite{RideoutSorkin}: elements added one
 \begin{enumerate}
 \item[(i)] \emph{Covariance} --- the costs telescope, so the history weight depends only on the final decorated causal set (sixteen multiply-reached three-element classes, zero discrepancy).
 \item[(ii)] \emph{Interface sufficiency} --- the future reads the past only through $\sigma = (\text{causal set}, \{q_x\})$, so decoration-distinct histories with equal $\sigma$ genuinely interfere (Figure~\ref{fig:diamond}), and the histories Hilbert space counts charge sectors ($1, 5, 41$ at stages one through three), not decorations.
-\item[(iii)] \emph{Operators} --- the $M_e$ are rank-one weighted partial isometries between charge sectors, singular and non-commuting, whose per-stage sums reproduce the transfer operator; all determined by the finitely many scalars $(\beta, \gamma)$ and the combinatorics --- the singular route of Section~\ref{sec:onstate}, entered without parameter proliferation.
+\item[(iii)] \emph{Operators} --- the $M_e$ are rank-one weighted matrix units between charge sectors, singular and non-commuting, whose per-stage sums reproduce the transfer operator; all determined by the finitely many scalars $(\beta, \gamma)$ and the combinatorics --- the singular route of Section~\ref{sec:onstate}, entered without parameter proliferation.
 \item[(iv)] \emph{Bell causality} --- the literal ratio condition of~\cite{RideoutSorkin} (their Eq.~(17)) holds exactly for decorated Bell pairs under register-aware spectators, while a stage-dependent coupling violates it at the percent level, and an order-theoretic spectator into a read register shifts the Bell ratio by the exact closed-form factor $4.0552$ --- the rigidity of Proposition~\ref{prop:rigid} in action.
 \end{enumerate}
-One negative finding completes the picture: with link factors alone (no charge costs) the decoration sector is a product measure and $\sigma$ trivializes to the bare causal set --- consistently with Proposition~\ref{prop:rigid}, the minimal quantum-bearing structure is decoration \emph{plus} a conservation-reading factor.
+One negative finding completes the picture: with link factors alone (no charge costs), conditional continuation multipliers do not read past decorations, so all decorations over a fixed causet are operationally future equivalent and the minimal interface trivializes to the bare causal set. Consistently with Proposition~\ref{prop:rigid}, the minimal quantum-bearing structure is decoration \emph{plus} a conservation-reading factor.
 
 \subsection{The sufficiency theorem}\label{sec:sufficiency}
 
@@ -291,7 +345,7 @@ The pieces assemble into the affirmative counterpart of the no-go: a precise sta
 Let $G$ be a finite abelian group and consider decorated causal-set growth with weights of the form \eqref{eq:moduli} (nowhere-zero, normalizable at stage $N$) and record matching $\rho = \mathbb 1$ on the interface $\sigma = (\text{causet}, \{q_x\})$. Then at every truncation stage $N$:
 \begin{enumerate}
 \item[\textup{(i)}] $D_N$ is a Hermitian, biadditive, normalized, strongly positive decoherence functional, and the sum rule holds exactly on the cylinder vectors --- no global operator identity is invoked anywhere.
-\item[\textup{(ii)}] $\dim\Hh_N$ equals the number of reachable interfaces, and distinct decorated histories $\gamma \neq \gamma'$ with $\sigma(\gamma) = \sigma(\gamma')$ genuinely interfere: $\mu(\{\gamma,\gamma'\}) = Z_N^{-1}|W(\gamma) + W(\gamma')|^2$ carries the cross term $2Z_N^{-1}\operatorname{Re}\bigl(\overline{W(\gamma)}W(\gamma')\bigr) \neq 0$, exactly as distinct paths to a common endpoint interfere in path-integral quantum mechanics.
+\item[\textup{(ii)}] $\dim\Hh_N$ equals the number of reachable interfaces, and distinct decorated histories $\gamma \neq \gamma'$ with $\sigma(\gamma) = \sigma(\gamma')$ are coherent because $D_N(\gamma,\gamma')=Z_N^{-1}\overline{W(\gamma)}W(\gamma')\neq0$. Their union measure $Z_N^{-1}|W(\gamma)+W(\gamma')|^2$ contains the usual interference cross term, which changes the classical sum whenever its real part is nonzero.
 \item[\textup{(iii)}] The single-event operators $M_e = w(e)\,|\sigma'\rangle\langle\sigma|$ are rank-one and singular, and --- because $\ker\rho = 0$ for record matching --- they act on the histories Hilbert space \emph{itself}, with $[M_f, M_e] \neq 0$ whenever the sectors chain in one order only ($M_f M_e \neq 0 = M_e M_f$). The non-commutative algebra is physical, not ambient.
 \item[\textup{(iv)}] If instead no factor reads an accumulated register ($h_\tau$ constant in \eqref{eq:moduli}), the future weight law is independent of past decorations, every decorated history over a fixed causet produces a vector proportional to the same interface vector, and the decoration fibre has Gram rank one: the interface reduces to the bare causal set.
 \end{enumerate}
@@ -299,7 +353,7 @@ In particular, decorations plus a future-read conservation law suffice for a fin
 \end{theorem}
 
 \begin{proof}
-(i) is the Gram-form argument of Section~\ref{sec:gds} with $\rho = \mathbb 1$, the normalizability hypothesis, and cylinder additivity $|\cyl(h)\rangle = \sum_e |\cyl(he)\rangle$. (ii) Interface basis vectors are orthonormal for $\rho = \mathbb 1$, so $\dim\Hh_N$ counts reachable interfaces; the interference display is immediate from $D_N(\gamma,\gamma') = Z_N^{-1}\overline{W(\gamma)}W(\gamma')$ with nowhere-zero weights. (iii) $\ker\rho = 0$, so the GNS space is $\ell^2$ of the reachable interfaces and the matrix units act on it; the chaining witness is explicit on the instance (item (iii) above). (iv) With $h_\tau$ constant, \eqref{eq:moduli} reads only data created by the event itself, so continuation weights are decoration-independent given the causet; all decorated histories over a causet have proportional continuation amplitude vectors, and the fibre Gram has rank one.
+(i) is the Gram-form argument of Section~\ref{sec:gds} with $\rho = \mathbb 1$, the normalizability hypothesis, and cylinder additivity $|\cyl(h)\rangle = \sum_e |\cyl(he)\rangle$. (ii) Interface basis vectors are orthonormal for $\rho = \mathbb 1$, so $\dim\Hh_N$ counts reachable interfaces; coherence is immediate from the nonzero off-diagonal element of $D_N$. (iii) $\ker\rho = 0$, so the GNS space is $\ell^2$ of the reachable interfaces and the matrix units act on it; the chaining witness is explicit on the instance (item (iii) above). (iv) With $h_\tau$ constant, \eqref{eq:moduli} reads only data created by the event itself, so conditional continuation multipliers are decoration-independent given the causet; operational future equivalence identifies the decorated prefixes, their continuation amplitude vectors are proportional, and the fibre Gram has rank one.
 \end{proof}
 
 \begin{remark}[The missing all-stage ingredient]\label{rem:allstage}
@@ -312,59 +366,43 @@ on the stage kernels $K_n$: imposed and solved, it would promote the family $\{D
 
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[scale=1.0,
-  cv/.style={circle, draw, inner sep=1.7pt},
-  q0/.style={cv, fill=white},
-  q1/.style={cv, fill=blue!55},
-  q2/.style={cv, fill=black},
-  q3/.style={cv, fill=red!55},
-  phi1/.style={postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrow{Stealth}}}},
-  phi2/.style={dash pattern=on 2.6pt off 1.6pt},
-  phi3/.style={postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrowreversed{Stealth}}}},
-  lab/.style={font=\scriptsize, fill=white, inner sep=0.5pt}]
+\begin{tikzpicture}[scale=0.88]
   \begin{scope}
-    \coordinate (v0) at (0,0);
-    \coordinate (v1) at (-0.95,1.15);
-    \coordinate (v2) at (0.95,1.15);
-    \coordinate (v3) at (0,2.3);
-    \draw[phi1] (v0) -- (v1) node[lab, pos=0.5] {$1$};
-    \draw       (v0) -- (v2) node[lab, pos=0.5] {$0$};
-    \draw[phi2] (v1) -- (v3) node[lab, pos=0.5] {$2$};
-    \draw[phi3] (v2) -- (v3) node[lab, pos=0.5] {$3$};
-    \node[q1] at (v0) {}; \node[q3] at (v1) {}; \node[q3] at (v2) {}; \node[q1] at (v3) {};
-    \node[font=\small, gray] at (0,-0.5) {history $A$};
+    \dcvertex[1]{a0}{0,0}
+    \dcvertex[3]{a1}{-0.9,1.05}
+    \dcvertex[3]{a2}{0.9,1.05}
+    \dcvertex[1]{a3}{0,2.1}
+    \dclink*[1]{a0}{a1}
+    \dclink*[0]{a0}{a2}
+    \dclink*[2]{a1}{a3}
+    \dclink*[3]{a2}{a3}
+    \node[font=\small, gray] at (0,2.48) {history $A$};
   \end{scope}
-  \node[align=center, font=\small] at (2.75,1.55)
-    {$\sigma(A)=\sigma(B)$\\[1pt] {\footnotesize same causet, same charges}\\ {\footnotesize $(q_x) = (1,3,3,1)$}};
-  \node[align=center, font=\small] at (2.75,0.45) {$A \neq B$:\; they \emph{interfere}};
-  \begin{scope}[xshift=5.5cm]
-    \coordinate (v0) at (0,0);
-    \coordinate (v1) at (-0.95,1.15);
-    \coordinate (v2) at (0.95,1.15);
-    \coordinate (v3) at (0,2.3);
-    \draw[phi2] (v0) -- (v1) node[lab, pos=0.5] {$2$};
-    \draw[phi3] (v0) -- (v2) node[lab, pos=0.5] {$3$};
-    \draw[phi1] (v1) -- (v3) node[lab, pos=0.5] {$1$};
-    \draw       (v2) -- (v3) node[lab, pos=0.5] {$0$};
-    \node[q1] at (v0) {}; \node[q3] at (v1) {}; \node[q3] at (v2) {}; \node[q1] at (v3) {};
-    \node[font=\small, gray] at (0,-0.5) {history $B$};
+  \begin{scope}[xshift=5.0cm]
+    \dcvertex[1]{b0}{0,0}
+    \dcvertex[3]{b1}{-0.9,1.05}
+    \dcvertex[3]{b2}{0.9,1.05}
+    \dcvertex[1]{b3}{0,2.1}
+    \dclink*[2]{b0}{b1}
+    \dclink*[3]{b0}{b2}
+    \dclink*[1]{b1}{b3}
+    \dclink*[0]{b2}{b3}
+    \node[font=\small, gray] at (0,2.48) {history $B$};
   \end{scope}
-  \begin{scope}[yshift=-1.45cm]
-    \node[font=\scriptsize, anchor=west] at (-1.45,0) {links $\varphi$:};
-    \draw       (-0.25,0) -- (0.35,0);  \node[font=\scriptsize] at (0.6,0) {$0$};
-    \draw[phi1] (1.0,0) -- (1.6,0);     \node[font=\scriptsize] at (1.85,0) {$1$};
-    \draw[phi2] (2.25,0) -- (2.85,0);   \node[font=\scriptsize] at (3.1,0) {$2$};
-    \draw[phi3] (3.5,0) -- (4.1,0);     \node[font=\scriptsize] at (4.35,0) {$3$};
-    \node[font=\scriptsize, anchor=west] at (4.9,0) {charges $q$:};
-    \node[q0] at (6.3,0) {};  \node[font=\scriptsize] at (6.6,0) {$0$};
-    \node[q1] at (7.0,0) {};  \node[font=\scriptsize] at (7.3,0) {$1$};
-    \node[q2] at (7.7,0) {};  \node[font=\scriptsize] at (8.0,0) {$2$};
-    \node[q3] at (8.4,0) {};  \node[font=\scriptsize] at (8.7,0) {$3$};
-    \node[font=\scriptsize, gray, anchor=north west, text width=10.4cm, align=left] at (-1.45,-0.35)
-      {$J$ (charge conjugation): reverse every arrowhead and swap blue $\leftrightarrow$ red --- a mirror symmetry of the diagram. Time runs upward; arrowheads are decoration data, not causal direction.};
-  \end{scope}
+  \node[draw, rounded corners=4pt, fill=blue!5, align=center, inner sep=6pt]
+    (iface) at (2.5,-1.05) {$|\sigma\rangle$\\same causet, same charges\\$(q_x)=(1,3,3,1)$};
+  \draw[-{Stealth},blue!60!black,thick] (a0.south) -- (iface.west)
+    node[midway,below left,font=\scriptsize] {$W(A)$};
+  \draw[-{Stealth},blue!60!black,thick] (b0.south) -- (iface.east)
+    node[midway,below right,font=\scriptsize] {$W(B)$};
+  \node[draw, rounded corners=4pt, fill=green!6, align=center, inner sep=5pt]
+    (future) at (2.5,-2.85) {one continuation law\\all $33$ tested weights agree};
+  \draw[-{Stealth},thick] (iface) -- (future);
 \end{tikzpicture}
-\caption{Decorated Hasse diagrams: the interference the matching kernel matches. Two decorated histories of the four-element diamond: the link decorations differ --- and the configurations are inequivalent under diamond automorphisms and under $J$ --- but the interface $\sigma = (\text{causal set}, \{q_x\})$ is identical, and all $33$ continuation weights agree exactly. The future cannot distinguish $A$ from $B$: they interfere, and the histories Hilbert space is spanned by charge sectors, not decorations.}
+\caption{The source of interference.  Histories $A$ and $B$ are inequivalent decorated
+four-element diamonds, but operational future equivalence compresses them to the same
+charge interface.  Their amplitudes occupy one histories-space state, and the future uses
+one continuation law; all $33$ continuation weights agree exactly on the tested instance.}
 \label{fig:diamond}
 \end{figure}
 
@@ -373,7 +411,9 @@ on the stage kernels $K_n$: imposed and solved, it would promote the family $\{D
 Every numbered claim above carries a regression check in the public suite~\cite{program} --- validity rests on the proofs; the checks guard the numbers against regression (\texttt{numpy} throughout; \texttt{scipy} in one script for minimization pins; every random draw seeded).
 
 \begin{center}
+\begingroup
 \small
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lll}
 \toprule
 Claim & Script & Checks \\
@@ -395,6 +435,7 @@ independent reimplementation & \texttt{indep\_moduli\_check.py} & from-scratch r
 & & class-space decision; same four numbers \\
 \bottomrule
 \end{tabular}
+\endgroup
 \end{center}
 
 \emph{Relation to~\cite{SrivastavaSurya}.} The results extend their analysis in one direction and reframe it in another. The extension: Theorem~\ref{thm:tobc} shows that dropping the invertibility hypothesis does not reopen the operator route at its minimal singular level, so their no-go conclusion is robust there --- and the proof localizes the obstruction to the very first Bell pair their own derivations (Eqs.~(56)--(57)) build on. The reframing: the operator identities the framework postulates live off the physical states, where no decoherence functional adjudicates them; specifying dynamics by on-state data --- weights, interface, kernel --- makes the sum rule and positivity automatic, turns covariance and Bell causality into conditions on the weights, and shifts the substantive questions to the law, where Theorem~\ref{thm:registers} answers the existence-and-uniqueness question completely for register-reading laws. What this paper does \emph{not} claim: that higher-rank operator dressings are impossible (Remark~\ref{rem:scope}), or any of the program-level results on truncation consistency and its spectral consequences~\cite{program}, which stand or fall separately.

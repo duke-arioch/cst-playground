@@ -1,0 +1,795 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{decoratedcausets}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\Kk}{\mathcal K}
+\newcommand{\Zfour}{\mathbb Z_4}
+\newcommand{\cyl}{\operatorname{cyl}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\id}{\mathbb 1}
+
+\title{Conserved decorations as a minimal quantum extension\\of causal-set growth}
+\author{Matthew Sandoz\\\small Independent Researcher \quad \texttt{matthew.sandoz@gmail.com}}
+\date{Draft --- July 2026}
+
+\hypersetup{
+  pdftitle={Conserved decorations as a minimal quantum extension of causal-set growth},
+  pdfauthor={Matthew Sandoz},
+  pdfsubject={Quantum sequential growth, decorated causal sets, and conservation laws}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We isolate and prove a precise version of the proposal that causal-set growth acquires
+nontrivial quantum structure when elementary growth events carry finite internal data and
+a conservation law compresses that data into a state read by the future.  At every finite
+stage, a decorated growth law with a conserved interface and identity matching kernel
+defines an unnormalized strongly positive decoherence functional; when its total vector is
+nonzero, normalization gives a decoherence functional.  Distinct decorated
+histories reaching the same interface interfere, multiple interfaces give a histories
+Hilbert space of dimension greater than one, and the elementary sector maps are singular
+and noncommuting.  Decorations without a conservation read collapse operationally to a
+rank-one decoration fibre.  The original order-theoretic spectator condition of classical
+Bell causality forces conservation-dependent costs to trivialize, whereas a register-aware
+spectator condition is equivalent to read-locality.  Adding strict order-covariance then
+forces every charge dependence of a register-reading law to be a potential ratio.  We
+finish by stating the exact
+kernel recursion required to turn the finite-stage construction into a single consistent
+all-stage quantum measure.  The results establish quantum compatibility and sharp
+structural constraints; they do not by themselves establish a continuum limit or a
+phenomenologically viable theory of quantum gravity.
+\end{abstract}
+
+\noindent\emph{Companion note.} This is the self-contained expository companion of the core paper of this program (\texttt{public/qsg\_core.pdf} in~\cite{program}, ``On-state quantum sequential growth: interface models and Bell-causal laws''): the results here are those of that paper's constructive half, with the same hardened hypotheses, re-derived in a single narrative organized around the conservation mechanism. The core paper additionally contains the operator-sum-rule analysis, the first-diamond obstruction, and the claim-by-claim verification map, and where the two texts differ its statements govern.
+
+\medskip
+\noindent\fbox{\parbox{0.94\textwidth}{\small
+\textbf{The claim in one line.}
+Bare decorations only multiply possibilities.  A conservation law makes different
+decorated histories arrive at the same future-readable state; their amplitudes must then
+be added, and that is where interference enters.  Covariance and locality do not leave the
+resulting weights arbitrary: they force the potential-ratio law proved below.}}
+
+\section{Question and scope}
+
+Classical sequential growth assigns probabilities to the birth of new causal-set elements
+and constrains those probabilities by a Markov sum rule, discrete general covariance, and
+Bell causality~\cite{RideoutSorkin}.  Complex sequential growth replaces probabilities by
+scalar amplitudes, but its decoherence functional has rank one.  Srivastava and
+Surya~\cite{SrivastavaSurya} ask whether operator-valued transitions can produce a
+noncommutative quantum sequential growth law.  Their most natural operator orderings of
+quantum Bell causality become commutative under an invertibility assumption.
+
+The constructive question addressed here is narrower and complementary:
+\begin{quote}
+What is the smallest persistent information that can be added to causal-set growth so that
+distinct histories can merge into the same physical state, interfere, and still obey a
+covariant local law?
+\end{quote}
+Our candidate is a finite decoration on each newly created link together with an accumulated
+charge that later events can read.  The charge is an \emph{interface}: it remembers less than
+the decorated history, but enough to affect the future.  All statements through
+Section~\ref{sec:consistency} are finite-stage statements.  Section~\ref{sec:consistency}
+separates the additional condition needed for one measure across all stages.
+
+\section{Decorated growth and the conserved interface}
+
+Let $P$ be a rooted growth tree.  A node is a finite naturally labelled causal set and an
+edge $e:C\to C'$ adds one new maximal element.  Fix a finite abelian group $G$, written
+additively.  Each new covering link $x\prec y$ carries a decoration
+$\varphi_{xy}\in G$.  In the figures $G=\Zfour$; arrowheads and dashes encode decorations,
+not causal direction.
+
+\begin{definition}[Conserved charge and interface]
+For every element $x$, let
+\begin{equation}\label{eq:charge}
+q_x=\sum_{\ell\ni x}\varphi_\ell\in G
+\end{equation}
+be the accumulated charge on the decorated links incident on $x$.  The future-readable
+interface of a decorated configuration $C$ is
+\begin{equation}\label{eq:interface}
+\sigma(C)=\bigl([\underline C],\{q_x:x\in C\}\bigr),
+\end{equation}
+where $[\underline C]$ is the isomorphism class of the underlying undecorated causal set,
+with the charges transported by the isomorphism.
+\end{definition}
+
+When an event adds $y$ above a down-set $P_e$, a new link of decoration $\varphi_x$ is
+created for each $x\in\max P_e$.  Thus $q_x\mapsto q_x+\varphi_x$ and
+$q_y=\sum_x\varphi_x$.  Figure~\ref{fig:growth} shows one step.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.92]
+  \begin{pgfonlayer}{dcbg}
+    \fill[blue!8, rounded corners=6pt] (-1.45,-0.4) rectangle (1.45,1.55);
+  \end{pgfonlayer}
+  \dcvertex[3]{g0}{0,0}
+  \dcvertex[0]{g1}{-0.9,1.15}
+  \dcvertex[3]{g2}{0.9,1.15}
+  \dcvertex[0]{gs}{2.25,0}
+  \dcvertex[0]{gy}{0,2.45}
+  \dclink*[1]{g0}{g1}
+  \dclink*[2]{g0}{g2}
+  \dcnewlink*[3]{g1}{gy}
+  \dcnewlink*[1]{g2}{gy}
+  \node[font=\scriptsize, above=3pt] at (gy) {$y:\ q_y=3+1=0$};
+  \node[font=\scriptsize, gray, below=4pt] at (gs) {spectator};
+  \node[font=\scriptsize, blue!50!black] at (0.0,0.65) {$P_e$};
+  \begin{scope}[xshift=6.65cm,yshift=1.1cm]
+    \node[draw, rounded corners=4pt, fill=blue!4, inner sep=7pt,
+      text width=5.3cm, align=left, font=\small] {
+      \textbf{Local update}\par\smallskip
+      $q_x\longmapsto q_x+\varphi_x$ for $x\in\max P_e$;\par
+      $q_y=\sum_x\varphi_x$;\par\smallskip
+      $\displaystyle
+      \begin{aligned}
+      w_e(C)&=g_n B([P_e,\varphi])\\[-1pt]
+      &\quad\times\prod_{x\in\max P_e}
+      \frac{h_{\tau_x}(q_x+\varphi_x)}{h_{\tau_x}(q_x)}.
+      \end{aligned}$
+    };
+  \end{scope}
+\end{tikzpicture}
+\caption{A conserved decorated growth event.  The bare order says where the new element
+may attach; the decorations say which finite event types occurred; the accumulated charges
+are the compressed record handed to the future.  The isolated element is absent from every
+factor of the transition weight.  Vertex colours show the charges \emph{after} the event.}
+\label{fig:growth}
+\end{figure}
+
+For a history $\gamma=e_1\cdots e_N$, write
+\begin{equation}\label{eq:historyweight}
+W(\gamma)=\prod_{k=1}^{N}w_{e_k}(C_{k-1}),
+\end{equation}
+and assume throughout that every displayed weight is nonzero.
+
+\section{Finite-stage quantum compatibility}
+
+Let $\Sigma_N$ be the finite set of reachable interfaces at stage $N$ and let
+$\Hh_N=\ell^2(\Sigma_N)$ with orthonormal basis $\{|s\rangle:s\in\Sigma_N\}$.  We make the
+matching rule explicit rather than leaving it implicit.  This is the finite-stage
+strongly-positive histories construction of quantum measure theory~\cite{SorkinQM,DJS}.
+
+\begin{definition}[Identity-matched decoherence functional]
+For a fine history $\gamma\in\Omega_N$, set
+\begin{equation}\label{eq:historyvector}
+|\gamma\rangle=W(\gamma)|\sigma(\gamma)\rangle.
+\end{equation}
+For an event $A\subseteq\Omega_N$, set $|A\rangle=\sum_{\gamma\in A}|\gamma\rangle$ and
+\begin{equation}\label{eq:D}
+\widetilde D_N(A,B)=\langle A|B\rangle,
+\qquad
+Z_N=\widetilde D_N(\Omega_N,\Omega_N).
+\end{equation}
+Normalizability, $Z_N>0$, is a standing hypothesis.  It is not automatic: with complex
+weights, the amplitude sums can cancel in every interface sector.  Under this hypothesis
+set $D_N=Z_N^{-1}\widetilde D_N$.
+Equivalently, the matching kernel is
+$\rho_N(s,t)=\delta_{s,t}$ on reachable interface sectors.
+\end{definition}
+
+\begin{theorem}[Finite-stage quantum compatibility]\label{thm:finite}
+For every finite $N$, $\widetilde D_N$ is Hermitian, biadditive, and strongly positive.
+If the normalizability hypothesis $Z_N>0$ holds, $D_N$ is normalized as well.  Under that
+hypothesis:
+\begin{enumerate}
+\item cylinder vectors are exactly additive across children;
+\item two distinct histories with the same interface have nonzero off-diagonal
+decoherence and hence are coherent;
+\item $\dim\Hh_N=|\Sigma_N|$, so two reachable interfaces already exclude rank-one
+complex sequential growth;
+\item on the graded interface space $\Kk=\bigoplus_n\ell^2(\Sigma_n)$, elementary growth
+events act by singular rank-one weighted matrix units, and composable asymmetric events
+generate a noncommutative algebra.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Hermiticity and biadditivity follow from the inner product and the event sum.  For events
+$A_1,\dots,A_r$ and scalars $z_1,\dots,z_r$,
+\[
+\sum_{i,j}\overline{z_i}\widetilde D_N(A_i,A_j)z_j
+=\left\|\sum_i z_i|A_i\rangle\right\|^2\geq0,
+\]
+which is strong positivity.  When $Z_N>0$, multiplication by $Z_N^{-1}$ preserves it and
+normalizes the total event to one.
+
+Fix a history prefix $h$.  The terminal histories extending $h$ are the disjoint union of
+those extending its children $he$, and therefore
+\[
+|\cyl(h)\rangle
+=\sum_{\gamma\supset h}|\gamma\rangle
+=\sum_e\sum_{\gamma\supset he}|\gamma\rangle
+=\sum_e|\cyl(he)\rangle.
+\]
+This is the Markov sum rule on the physical vectors, with no promotion to a global operator
+identity.
+
+If $\gamma\neq\gamma'$ and $\sigma(\gamma)=\sigma(\gamma')$, then
+\begin{equation}\label{eq:offdiag}
+D_N(\gamma,\gamma')
+=Z_N^{-1}\overline{W(\gamma)}W(\gamma')\neq0.
+\end{equation}
+The quantum measure of their union is
+\[
+\mu_N(\{\gamma,\gamma'\})
+=Z_N^{-1}|W(\gamma)+W(\gamma')|^2,
+\]
+which contains the usual interference cross term.  Since all weights are nonzero, every
+reachable interface basis vector occurs in the span of fine-history vectors; hence
+$\dim\Hh_N=|\Sigma_N|$.
+
+Finally, for an event $e:s\to s'$ define, on $\Kk$ and extended by zero elsewhere,
+\begin{equation}\label{eq:matrixunit}
+M_e=w(e)|s'\rangle\langle s|.
+\end{equation}
+This is a rank-one weighted matrix unit and is singular when $\dim\Kk>1$.  If
+$e:s_0\to s_1$ and $f:s_1\to s_2$ are composable while the reverse sector match is absent,
+then
+$M_fM_e=w(f)w(e)|s_2\rangle\langle s_0|\neq0$ but $M_eM_f=0$.  Thus
+$[M_f,M_e]\neq0$.  For an explicit witness in Figure~\ref{fig:growth}, take $e$ to be the
+displayed birth of $y$ and $f$ a subsequent decorated birth above $y$: on the graded space,
+$M_fM_e$ maps the pre-$e$ sector to the post-$f$ sector, whereas $M_eM_f=0$ by stage and
+sector mismatch.
+\end{proof}
+
+The mechanism is visible without algebra.  In Figure~\ref{fig:merge}, the complete
+decorated histories differ, but their underlying causet and all charges agree.  The future
+receives one state, not two classical records, and their amplitudes add in that state.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.88]
+  \begin{scope}
+    \dcvertex[1]{a0}{0,0}
+    \dcvertex[3]{a1}{-0.9,1.05}
+    \dcvertex[3]{a2}{0.9,1.05}
+    \dcvertex[1]{a3}{0,2.1}
+    \dclink*[1]{a0}{a1}
+    \dclink*[0]{a0}{a2}
+    \dclink*[2]{a1}{a3}
+    \dclink*[3]{a2}{a3}
+    \node[font=\small, gray] at (0,2.48) {history $A$};
+  \end{scope}
+  \begin{scope}[xshift=5.0cm]
+    \dcvertex[1]{b0}{0,0}
+    \dcvertex[3]{b1}{-0.9,1.05}
+    \dcvertex[3]{b2}{0.9,1.05}
+    \dcvertex[1]{b3}{0,2.1}
+    \dclink*[2]{b0}{b1}
+    \dclink*[3]{b0}{b2}
+    \dclink*[1]{b1}{b3}
+    \dclink*[0]{b2}{b3}
+    \node[font=\small, gray] at (0,2.48) {history $B$};
+  \end{scope}
+  \node[draw, rounded corners=4pt, fill=blue!5, align=center, inner sep=6pt]
+    (iface) at (2.5,-1.05) {$|\sigma\rangle$\\same causet, same charges};
+  \draw[-{Stealth},blue!60!black,thick] (a0.south) -- (iface.west)
+    node[midway,below left,font=\scriptsize] {$W(A)$};
+  \draw[-{Stealth},blue!60!black,thick] (b0.south) -- (iface.east)
+    node[midway,below right,font=\scriptsize] {$W(B)$};
+  \node[draw, rounded corners=4pt, fill=green!6, align=center, inner sep=5pt]
+    (future) at (2.5,-2.75) {one continuation law\\for the interface};
+  \draw[-{Stealth},thick] (iface) -- (future);
+\end{tikzpicture}
+\caption{The source of interference.  Microscopic decorated histories $A$ and $B$ are
+inequivalent, but conservation compresses them to the same future-readable interface.
+With identity matching, $D_N(A,B)=Z_N^{-1}\overline{W(A)}W(B)\neq0$.}
+\label{fig:merge}
+\end{figure}
+
+\section{Covariance forces telescoping charge costs}
+
+For an event $e$ with precursor $P_e$, let $\tau_x$ denote the isomorphism class of the
+closed past of $x$ inside $P_e$.  This shape does not change when future incomparable
+elements attach to $x$.
+
+\begin{theorem}[Sufficiency of the potential-ratio law]\label{thm:covariance}
+Assume the transition weights have the form
+\begin{equation}\label{eq:potentiallaw}
+w_e(C)=g_n B([P_e,\varphi])
+\prod_{x\in\max P_e}
+\frac{h_{\tau_x}(q_x+\varphi_x)}{h_{\tau_x}(q_x)},
+\end{equation}
+where $g_n$, $B$, and every $h_\tau$ are nonzero and $B$ depends only on the
+isomorphism class of the precursor and its newly created link pattern.  Then the history
+weight depends only on the final decorated causal set, not on its natural labelling.
+\end{theorem}
+
+\begin{proof}
+The factor $\prod_n g_n$ depends only on the number of births.  For each final element
+$y$, its precursor $P_y$ is its intrinsic causal past and its new decorations are precisely
+the decorations on the links entering $y$.  Hence $\prod_yB([P_y,\varphi_y])$ is intrinsic.
+
+Fix an element $x$ and list, in any natural growth order, the decorations subsequently
+attached to it as $\varphi_1,\dots,\varphi_r$.  Its charge factors telescope:
+\[
+\frac{h(q_x+\varphi_1)}{h(q_x)}
+\frac{h(q_x+\varphi_1+\varphi_2)}{h(q_x+\varphi_1)}\cdots
+\frac{h(q_x+\sum_{i=1}^r\varphi_i)}
+     {h(q_x+\sum_{i=1}^{r-1}\varphi_i)}
+=\frac{h(q_x^{\mathrm{fin}})}{h(q_x^{\mathrm{initial}})}.
+\]
+Because $G$ is abelian, the final charge is independent of the order of attachment.
+Multiplying over elements leaves only intrinsic final data.  Therefore every natural
+labelling of the same final decorated causal set has the same history weight.
+\end{proof}
+
+\section{Why decorations alone are insufficient}
+
+The previous construction uses two ingredients: decorations create alternatives, and a
+charge read makes a compressed record of those alternatives affect the future.  The second
+ingredient is essential.
+
+\begin{definition}[Operational future equivalence]
+Two history prefixes $h,h'$ are future equivalent if there is a bijection between their
+allowed continuations under which all conditional continuation multipliers
+$W(h\eta)/W(h)$ and $W(h'\eta')/W(h')$ agree.  The minimal Markov interface is the quotient
+by this equivalence.
+\end{definition}
+
+\begin{proposition}[Decoration-only collapse]\label{prop:collapse}
+Suppose a history weight is a product of creation factors
+\begin{equation}\label{eq:linkonly}
+W(\gamma)=\prod_{e\in\gamma}b([P_e,\varphi_e]),
+\end{equation}
+where $b$ may read the joint precursor and link pattern created by one event, but no future
+availability or transition factor reads any past decoration.  Then all
+decorations over a fixed underlying causal set are future equivalent.  In the minimal
+interface their fine-history vectors are collinear, so the decoration fibre has Gram rank
+one.
+\end{proposition}
+
+\begin{proof}
+After a history prefix is fixed, every future multiplier in \eqref{eq:linkonly} depends only
+on the bare precursor and decorations created in that continuation.  It is independent of
+all past decorations.
+Thus any two decorated prefixes with the same underlying causal set have identical weighted
+continuation trees and are future equivalent.  The minimal interface therefore forgets the
+past decorations.  Under identity matching on that quotient, every decorated history over
+the same bare causal set is a nonzero scalar multiple of the same interface basis vector.
+Their Gram matrix has rank one.
+\end{proof}
+
+\begin{remark}
+One can artificially retain the full decoration record in a larger interface, but then it is
+not selected by the future dynamics.  Proposition~\ref{prop:collapse} is an operational
+minimality statement: conservation is what makes the internal record dynamically
+necessary.
+\end{remark}
+
+\section{Two notions of spectator}
+
+Classical Bell causality calls an element a spectator when it is outside the new element's
+causal past~\cite{RideoutSorkin}; its ratio form has a zero-safe product extension
+\cite{VaradarajanRideout,DowkerSurya}.  With conserved internal data, such an element can still
+alter a register read by the transition.  It is then a geometric spectator but a dynamical
+participant.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=1.0]
+  \begin{scope}
+    \dcvertex[0]{lx}{0,0}
+    \dcvertex[1]{ly}{0,1.65}
+    \dcnewlink*[1]{lx}{ly}
+    \node[font=\scriptsize,left=3pt] at (lx) {$x:q=0$};
+    \node[font=\scriptsize,right=3pt] at (ly) {new $y$};
+    \node[draw,rounded corners=3pt,fill=blue!4,font=\small,align=center]
+      at (0,-0.75) {$r_1(0)=c(1)/c(0)$};
+  \end{scope}
+  \node[font=\Large] at (2.55,0.85) {$\longleftrightarrow$};
+  \node[font=\scriptsize,gray] at (2.55,0.38) {order-related};
+  \begin{scope}[xshift=5.1cm]
+    \dcvertex[1]{rx}{0,0}
+    \dcvertex[1]{rs}{-1.0,1.1}
+    \dcvertex[1]{ry}{1.0,1.65}
+    \dclink*[1]{rx}{rs}
+    \dcnewlink*[1]{rx}{ry}
+    \node[font=\scriptsize,left=3pt] at (rx) {$x:q=1$};
+    \node[font=\scriptsize,left=3pt,gray] at (rs) {$s$ spectator};
+    \node[font=\scriptsize,right=3pt] at (ry) {new $y$};
+    \node[draw,rounded corners=3pt,fill=red!4,font=\small,align=center]
+      at (0,-0.75) {$r_1(1)=c(2)/c(1)$};
+  \end{scope}
+  \node[draw,rounded corners=4pt,fill=yellow!10,align=center,font=\small,
+    text width=4.8cm] at (2.55,-2.45)
+    {Order-only Bell causality calls the two transitions related and demands
+     $r_1(0)=r_1(1)$.  Conservation says the transition reads different states.};
+  \draw[-{Stealth},gray] (1.35,-0.85) -- (1.85,-1.72);
+  \draw[-{Stealth},gray] (3.75,-0.85) -- (3.25,-1.72);
+\end{tikzpicture}
+\caption{The locality fork, shown in $\Zfour$.  The element $s$ is not below the new
+element $y$, so it is an order-theoretic spectator.  Nevertheless its decorated link shifts
+the charge on $x$, which the new transition reads.}
+\label{fig:spectator}
+\end{figure}
+
+Consider the product-form charge cost
+\begin{equation}\label{eq:rdef}
+r_\varphi(q)=\frac{c(q+\varphi)}{c(q)}.
+\end{equation}
+
+\begin{theorem}[Order-spectator rigidity]\label{thm:rigidity}
+Assume that, for every $q,\varphi,\psi\in G$, an order-theoretic spectator can shift a read
+register $q\mapsto q+\psi$ without changing the precursor of the event under comparison.
+If the classical ratio form of Bell causality holds for all such spectators, then
+\begin{equation}\label{eq:character}
+c(q)=c(0)\chi(q),
+\end{equation}
+where $\chi:G\to\mathbb C^\times$ is a character.  Consequently $|c(q)|$ is constant and
+the conserved-charge cost can be absorbed into per-link character factors.  A separate
+creation factor may still correlate the links born in a single event, but it reads no
+accumulated charge.
+\end{theorem}
+
+\begin{proof}
+Compare the event reading $q$ with a gregarious partner.  Adding the spectator shift
+$\psi$ leaves the two transitions Bell related in the order-theoretic sense.  Ratio
+invariance gives
+\[
+r_\varphi(q+\psi)=r_\varphi(q)
+\qquad\text{for every }q,\varphi,\psi.
+\]
+Thus $r_\varphi(q)$ is independent of $q$; call it $R(\varphi)$.  Then
+\[
+R(\varphi+\psi)
+=\frac{c(q+\varphi+\psi)}{c(q)}
+=R(\psi)R(\varphi),
+\]
+so $R$ is a character and $c(q)=c(0)R(q)$ follows by setting the base point to zero.
+The image of a finite group in $\mathbb C^\times$ is finite, hence consists of roots of
+unity and has modulus one.
+
+If each link contributes the same decoration to the charges at its two endpoints, then
+\[
+\prod_x c(q_x)
+=c(0)^{|C|}\prod_x\chi\!\left(\sum_{\ell\ni x}\varphi_\ell\right)
+=c(0)^{|C|}\prod_\ell\chi(\varphi_\ell)^2.
+\]
+Thus the charge-dependent part is a product of per-link factors.  Any remaining creation
+factor can depend jointly on the new event's link pattern, but the future no longer depends
+on accumulated charge, so Proposition~\ref{prop:collapse} applies.
+\end{proof}
+
+The theorem does not say that conservation is inconsistent.  It says that locality must
+refer to the complete state read by the dynamics.
+
+\begin{definition}[Register-aware spectator]
+A modification is a register-aware spectator for two events when it changes neither
+event's availability, precursor data, newly created data, nor any register read and updated
+by either event.
+\end{definition}
+
+\begin{theorem}[Bell causality is read-locality]\label{thm:normal}
+Assume nonzero event weights, an available gregarious event $\omega_C$ at every
+configuration, and suppose every event instance can be reduced to its minimal read closure
+by a sequence of register-aware spectator removals.
+Then register-aware ratio Bell causality holds if and only if
+\begin{equation}\label{eq:normal}
+w_e(C)=g(C)f([e]),
+\end{equation}
+where $g(C)$ is nonzero and $f([e])$ depends only on the isomorphism class of the complete
+read-and-update data of the event.
+\end{theorem}
+
+\begin{proof}
+If \eqref{eq:normal} holds, the common factor $g(C)$ cancels from every same-parent ratio.
+A register-aware spectator changes neither $[e]$ nor $[e']$, so the ratio
+$f([e])/f([e'])$ is unchanged.
+
+Conversely, pair $e$ with the gregarious event $\omega_C$.  By the reduction hypothesis,
+spectator invariance transports their ratio from $C$ to the minimal read closure $B_{[e]}$:
+\[
+\frac{w_e(C)}{w_{\omega}(C)}
+=\frac{w_e(B_{[e]})}{w_{\omega}(B_{[e]})}
+=:f([e]).
+\]
+Covariance makes this definition independent of the representative of the closure class.
+Setting $g(C)=w_\omega(C)$ proves \eqref{eq:normal} for every event instance.  Substitution
+then compares any related pair directly.
+\end{proof}
+
+\begin{remark}[Closure classes versus register classes]\label{rem:descent}
+The class $[e]$ in Theorem~\ref{thm:normal} is a complete read closure.  It retains the
+feeder structure behind every register, because deleting a feeder changes the charge and is
+not a register-aware spectator move.  The factorization theorem below therefore has an
+additional scope hypothesis: the law is \emph{register-reading}, meaning that $f([e])$
+descends to the coarser data $(P,q|_{\max P},\varphi)$.  This holds for the models considered
+here, but it does not follow from Theorem~\ref{thm:normal} alone.
+\end{remark}
+
+\section{The commuting square forces a potential}
+
+Theorem~\ref{thm:normal} leaves the dependence on a read register unrestricted.  Strict
+order-covariance supplies the missing equation.  If two incomparable additions shift the
+same register by $\varphi$ and $\psi$, either birth order reaches the same decorated
+configuration.  Therefore
+\begin{equation}\label{eq:square}
+f(q,\varphi)f(q+\varphi,\psi)
+=f(q,\psi)f(q+\psi,\varphi).
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=2.2cm,>=Stealth]
+  \node[draw,circle,fill=white,minimum size=7mm] (q) {$q$};
+  \node[draw,circle,fill=blue!9,minimum size=8mm,right of=q] (qp) {$q+\varphi$};
+  \node[draw,circle,fill=red!8,minimum size=8mm,above of=q] (qs) {$q+\psi$};
+  \node[draw,circle,fill=violet!8,minimum size=10mm,above of=qp] (qps)
+    {$q+\varphi+\psi$};
+  \draw[->,thick] (q) -- (qp) node[midway,below,font=\scriptsize] {$f(q,\varphi)$};
+  \draw[->,thick] (q) -- (qs) node[midway,left,font=\scriptsize] {$f(q,\psi)$};
+  \draw[->,thick] (qp) -- (qps)
+    node[midway,right,font=\scriptsize] {$f(q+\varphi,\psi)$};
+  \draw[->,thick] (qs) -- (qps)
+    node[midway,above,font=\scriptsize] {$f(q+\psi,\varphi)$};
+  \node[draw,rounded corners=3pt,fill=green!6,align=center,font=\footnotesize,
+    text width=4.7cm] at (5.85,1.1)
+    {Covariance: both paths create the same final decorated state.\\[3pt]
+     Closed square $\Longrightarrow$
+     $\displaystyle f(q,\varphi)=A(\varphi)\frac{h(q+\varphi)}{h(q)}$.};
+\end{tikzpicture}
+\caption{The covariance square.  Multiplicative flatness forces conserved-charge costs to
+be potential ratios.}
+\label{fig:square}
+\end{figure}
+
+\begin{lemma}[One-register integration]\label{lem:integration}
+Let $G$ be finite abelian and let $f:G\times G\to\mathbb C^\times$ satisfy
+\eqref{eq:square} for all $q,\varphi,\psi$.  Then there are nonzero functions
+$A,h:G\to\mathbb C^\times$ such that
+\begin{equation}\label{eq:onepotential}
+f(q,\varphi)=A(\varphi)\frac{h(q+\varphi)}{h(q)}.
+\end{equation}
+The freedom in $h$ is multiplication by a nonzero constant and a character of $G$, with
+the corresponding change absorbed into $A$.
+\end{lemma}
+
+\begin{proof}
+Choose generators $g_1,\dots,g_r$ for a cyclic decomposition
+$G\cong\bigoplus_i\mathbb Z_{n_i}$.  Equation~\eqref{eq:square} says that the product of
+edge weights is unchanged when adjacent generator steps are exchanged.  For a generator
+$g_i$, set
+\[
+C_i(q)=\prod_{k=0}^{n_i-1}f(q+kg_i,g_i).
+\]
+Apply \eqref{eq:square} at $q+kg_i$ with increments $g_i$ and $\psi$, and multiply over
+$k$.  The factors $\prod_k f(q+kg_i,\psi)$ occur on both sides with a cyclic index shift,
+so they cancel and give $C_i(q)=C_i(q+\psi)$.  Hence the cycle product is independent of
+the base point.
+
+Choose $c_i\in\mathbb C^\times$ whose $n_i$th power is that cycle product, and normalize
+the $g_i$-edge weight by $c_i$.  The normalized product around every generator cycle is
+one, and \eqref{eq:square} gives product one around every generator commutation square.
+These cycles and squares generate the relations of the chosen presentation of $G$.
+Consequently the normalized product along a path from $0$ to $q$ is path independent;
+call it $h(q)/h(0)$.  This gives \eqref{eq:onepotential} for generator increments.
+
+For arbitrary $\varphi$, equation~\eqref{eq:square} with each generator shows that
+$f(q,\varphi)h(q)/h(q+\varphi)$ is invariant under every generator translation of $q$.
+It is therefore constant in $q$; call the constant $A(\varphi)$.  Different choices of
+the roots $c_i$ multiply $h$ by a character, and changing $h(0)$ multiplies it by a
+constant.  These are exactly the stated reparameterizations.
+\end{proof}
+
+\begin{theorem}[Register-factorization necessity]\label{thm:factorization}
+Assume Theorem~\ref{thm:normal}, the register-reading descent of
+Remark~\ref{rem:descent}, strict order-covariance, and shifter completeness: for
+every event, every register $x$ it reads, and every $\psi\in G$, an incomparable event is
+available that shifts only $q_x$ by $\psi$.  Then the transition weights necessarily have
+the potential-ratio form \eqref{eq:potentiallaw}.  Conversely, every law of that form is
+register-aware Bell causal and strictly order-covariant.
+\end{theorem}
+
+\begin{proof}
+First compare an arbitrary event with a shifter acting on one register $x$.  Equality of
+the two birth orders gives
+\begin{equation}\label{eq:shifter}
+f(P,q,\varphi)f_x(q_x+\varphi_x,\psi)
+=f(P,q+\psi\delta_x,\varphi)f_x(q_x,\psi).
+\end{equation}
+Lemma~\ref{lem:integration} writes the single-register factor as
+$f_x(q_x,\psi)=A_x(\psi)h_{\tau_x}(q_x+\psi)/h_{\tau_x}(q_x)$.  Substitute this in
+\eqref{eq:shifter}.  The quantity
+\[
+f(P,q,\varphi)
+\prod_{x\in\max P}
+\frac{h_{\tau_x}(q_x)}{h_{\tau_x}(q_x+\varphi_x)}
+\]
+is invariant under $q_x\mapsto q_x+\psi$ for every register and every $\psi$.  Hence it is
+independent of all charges; denote it by $B([P,\varphi])$.
+
+It remains to control the gauge $g(C)$ in \eqref{eq:normal}.  Compare any event with a
+gregarious event in their commuting square.  The gregarious event changes no register, so
+all $f$-terms agree between the two orders and covariance forces the gauges on the two
+intermediate children to agree.  Thus all children of a common parent have the same gauge.
+To prove same-stage connectivity, take any configuration with at least one relation and
+choose a maximal element $y$ carrying a covering link.  Delete $y$ to obtain its parent
+$Q$.  From the same parent, re-add $y$ gregariously and undecorated; the resulting sibling
+has strictly fewer relations.  Repeating this replacement reaches the decoration-free
+antichain.  Hence the sibling graph at each stage is connected and $g(C)=g_n$.  This proves
+necessity.  For a general growth process, the corresponding sibling connectivity must be
+assumed.
+
+For sufficiency, register-aware spectators change none of the factors in a same-parent
+ratio, and $g_n$ cancels.  Order-covariance follows from the telescoping proof of
+Theorem~\ref{thm:covariance}.
+\end{proof}
+
+\begin{corollary}[The minimal-enrichment chain]
+Within the stated hypotheses:
+\[
+\begin{array}{c}
+\text{bare causet + creation-only decorations}
+\\[2pt]\Downarrow\\[-1pt]
+\text{decoration fibre has rank one}
+\end{array}
+\qquad
+\begin{array}{c}
+\text{decorations + conserved future-readable charge}
+\\[2pt]\Downarrow\\[-1pt]
+\text{interface collisions, interference, }\dim\Hh>1
+\end{array}
+\]
+and the simultaneous demands of register-aware Bell causality and strict covariance reduce
+the allowed charge dependence exactly to potential ratios.
+\end{corollary}
+
+\section{The all-stage consistency condition}\label{sec:consistency}
+
+The finite-stage construction does not automatically define one decoherence functional on
+the cylinder algebra.  This is a separate, exact condition.  Let $\rho_n$ be a positive
+semidefinite kernel on the stage-$n$ interface space and define the transfer matrix
+\begin{equation}\label{eq:transfer}
+T_n(s',s)=\sum_{e:s\to s'}w(e).
+\end{equation}
+Stagewise quantum sequential growth functionals were developed by Gudder
+\cite{Gudder1,Gudder2}; the transfer-kernel viewpoint has a fixed-background relative in
+the quantal random walk~\cite{MOS}, while a general positive final kernel plays the role of
+a final boundary condition in time-neutral generalized quantum mechanics~\cite{GMH}.
+
+\begin{proposition}[Kernel recursion]\label{prop:consistency}
+The normalized decoherence functionals at consecutive stages agree on every pair of
+stage-$n$ cylinder events if and only if
+\begin{equation}\label{eq:kernelrecursion}
+T_n^\dagger\rho_{n+1}T_n
+=\lambda_n\rho_n,
+\qquad
+\lambda_n=\frac{Z_{n+1}}{Z_n}>0.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Let histories $\gamma,\gamma'$ terminate in interface sectors $s,t$.  Their stage-$n$
+decoherence is
+\[
+Z_n^{-1}\overline{W(\gamma)}W(\gamma')\rho_n(s,t).
+\]
+At stage $n+1$, the same cylinder events are the disjoint unions over children $e$ of $s$
+and $f$ of $t$.  Biadditivity gives
+\[
+\frac{\overline{W(\gamma)}W(\gamma')}{Z_{n+1}}
+\sum_{e,f}\overline{w(e)}w(f)\rho_{n+1}(s_e,t_f)
+=\frac{\overline{W(\gamma)}W(\gamma')}{Z_{n+1}}
+\bigl(T_n^\dagger\rho_{n+1}T_n\bigr)(s,t).
+\]
+Equality with the stage-$n$ expression for all reachable $s,t$ is precisely
+\eqref{eq:kernelrecursion}.
+\end{proof}
+
+\begin{remark}
+The identity kernel used in Theorem~\ref{thm:finite} is a transparent finite-stage choice,
+but it is consistent across stages only when $T_n^\dagger T_n$ is proportional to the
+identity on the relevant sectors.  In general one must solve \eqref{eq:kernelrecursion} for
+a sequence of kernels.  This is the precise remaining step between a finite-stage
+quantum-compatible model and an all-stage quantum sequential growth theory.
+\end{remark}
+
+\subsection*{Verification and data availability}
+The proofs above are the basis of the claims.  Existing finite checks provide regression
+coverage for the concrete constructions: \texttt{dsg\_rideout\_sorkin.py} checks covariance,
+interface collisions, and noncommuting matrix units;
+\texttt{dsg\_bc\_normalform.py} checks the Bell-causality normal form, order-spectator
+rigidity, and decoration collapse; and \texttt{dsg\_bc\_moduli.py}, together with the
+independent reimplementation \texttt{working/indep\_moduli\_check.py}, checks the finite
+register-factorization decision and gauge dimension.  Code and data are archived in the
+program repository~\cite{program}.
+
+\section{Conclusion}
+
+The argument establishes a sharp structural picture.  Decorations by themselves are only
+extra labels.  Conservation makes them persistent without preserving the complete
+microscopic record: distinct decorated histories can reach the same charge interface, and
+the decoherence functional then adds their amplitudes.  This produces strong positivity,
+interference, a multidimensional histories space, and singular noncommuting sector maps at
+finite stage.
+
+The same mechanism clarifies the locality problem.  An element outside a new element's
+causal past can still alter a conserved register used by the transition.  Order-only Bell
+causality therefore trivializes the charge read; register-aware Bell causality instead says
+that only dynamically unread data are spectators.  Under that definition, locality is
+equivalent to read-locality, and covariance integrates the charge dependence into potential
+ratios.  Thus the combination ``richer events plus conservation'' is not merely compatible
+with quantum-measure kinematics: under explicit hypotheses, it is constrained to a
+classifiable form.
+
+What has not been shown is equally clear.  The construction does not yet select the group
+$G$, explain the physical origin of its charge, establish a continuum regime, or produce
+phenomenological observables.  Nor does finite-stage positivity replace the kernel recursion
+of Proposition~\ref{prop:consistency}.  These are the next dynamical questions, rather than
+ambiguities in the finite-stage mechanism proved here.
+
+\begin{thebibliography}{99}
+\bibitem{RideoutSorkin}
+D.~P.~Rideout and R.~D.~Sorkin,
+``Classical sequential growth dynamics for causal sets,''
+Phys.\ Rev.\ D \textbf{61}, 024002 (2000).
+
+\bibitem{SrivastavaSurya}
+R.~Srivastava and S.~Surya,
+``Implementing Bell causality in quantum sequential growth,''
+arXiv:2603.25503 [gr-qc] (2026).
+
+\bibitem{SorkinQM}
+R.~D.~Sorkin,
+``Quantum mechanics as quantum measure theory,''
+Mod.\ Phys.\ Lett.\ A \textbf{9}, 3119 (1994).
+
+\bibitem{DJS}
+F.~Dowker, S.~Johnston, and R.~D.~Sorkin,
+``Hilbert spaces from path integrals,''
+J.\ Phys.\ A \textbf{43}, 275302 (2010).
+
+\bibitem{VaradarajanRideout}
+M.~Varadarajan and D.~Rideout,
+``A general solution for classical sequential growth dynamics of causal sets,''
+Phys.\ Rev.\ D \textbf{73}, 104021 (2006).
+
+\bibitem{DowkerSurya}
+F.~Dowker and S.~Surya,
+``Observables in extended percolation models of causal set cosmology,''
+Class.\ Quantum Grav.\ \textbf{23}, 1381 (2006).
+
+\bibitem{Gudder1}
+S.~Gudder, ``Discrete quantum gravity,'' arXiv:1108.6036 (2011).
+
+\bibitem{Gudder2}
+S.~Gudder, ``A covariant causal set approach to discrete quantum gravity,''
+arXiv:1305.5184 (2013).
+
+\bibitem{MOS}
+X.~Martin, D.~O'Connor, and R.~D.~Sorkin,
+``Random walk in generalized quantum theory,''
+Phys.\ Rev.\ D \textbf{71}, 024029 (2005); gr-qc/0403085.
+
+\bibitem{GMH}
+M.~Gell-Mann and J.~B.~Hartle,
+``Time symmetry and asymmetry in quantum mechanics and quantum cosmology,''
+in \emph{Physical Origins of Time Asymmetry}, gr-qc/9304023.
+
+\bibitem{program}
+M.~Sandoz, \emph{Quantum dynamics from sequential growth},
+\url{https://github.com/duke-arioch/cst-playground},
+DOI: 10.5281/zenodo.20671990 (2026).
+\end{thebibliography}
+
+\end{document}
