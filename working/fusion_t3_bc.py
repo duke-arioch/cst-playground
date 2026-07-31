@@ -391,4 +391,42 @@ chk.is_true("Vec_Klein total-charge reads do not exhaust Z(Vec_Klein)",
             "%d vs %d" % (KLEIN_TOTAL_CHARGES, KLEIN_CENTER_SECTORS))
 
 
+print("\n=== E. sector functions are not yet the constant-times-character torsion ===")
+# A scalar assignment c_a to simple objects is a tensor automorphism of the
+# identity only if c_1=1 and c_c=c_a*c_b whenever N_ab^c>0.  Fibonacci has
+# tau*tau = 1 + tau, so c_tau^2=1 and c_tau^2=c_tau.  Nonzero c_tau is forced
+# to 1: its universal grading, and hence its identity-functor torsion, is
+# trivial even though there are two total-charge sectors.
+roots4 = (1.0 + 0.0j, -1.0 + 0.0j, 1.0j, -1.0j)
+fib_monoidal = [
+    c_tau for c_tau in roots4
+    if abs(c_tau * c_tau - 1.0) < 1e-12
+    and abs(c_tau * c_tau - c_tau) < 1e-12
+]
+chk.near("Fibonacci monoidal scalar torsion is trivial", len(fib_monoidal), 1, tol=0.1)
+chk.is_true("the unique Fibonacci tensor scalar has c_tau=1",
+            abs(fib_monoidal[0] - 1.0) < 1e-12)
+chk.is_true("two Fibonacci sector reads reduce to one monoidal torsion class",
+            combined_diagonal_dim == 2 and len(fib_monoidal) == 1)
+
+# Pointed anchors: the same fusion-composition equation is precisely the
+# character equation chi(a*b)=chi(a)chi(b).
+z2_characters = []
+for c1 in roots4:
+    values = (1.0 + 0.0j, c1)
+    if all(abs(values[a ^ b] - values[a] * values[b]) < 1e-12
+           for a, b in itertools.product(range(2), repeat=2)):
+        z2_characters.append(values)
+klein_characters = []
+for c1, c2, c3 in itertools.product(roots4, repeat=3):
+    values = (1.0 + 0.0j, c1, c2, c3)
+    if all(abs(values[a ^ b] - values[a] * values[b]) < 1e-12
+           for a, b in itertools.product(range(4), repeat=2)):
+        klein_characters.append(values)
+chk.near("Vec_Z2 monoidal scalar torsion recovers its two characters",
+         len(z2_characters), 2, tol=0.1)
+chk.near("Vec_Klein monoidal scalar torsion recovers its four characters",
+         len(klein_characters), 4, tol=0.1)
+
+
 chk.finish()
