@@ -35,14 +35,23 @@ Checks (all exact to ~1e-12, absolute residuals):
      sphere give EQUAL interface states (filling-independence = Branch A).
   7. transfer factorization: the shell transfer matrix T reproduces the grown
      state, Z_after = T Z_before (read locality of the growth weights).
-  8. exact all-stage consistency: with half-density event weights (sqrt(d) per
-     buried edge, D^{-1} per buried vertex), the pulled-back kernel obeys
+  8. exact consistency on vertex-burying shells: with half-density event
+     weights (sqrt(d) per buried edge, D^{-1} per buried vertex), the
+     pulled-back kernel obeys
      T^dag (w_a w_a^dag) T = (1/D^2) w_b w_b^dag  EXACTLY, for two independent
      shell types (pillow return and vertex swap), at Fib, Z2, Klein.
      After the per-buried-vertex normalization D the recursion K_n = T^dag
      K_{n+1} T holds with lambda = 1: the normalized TV growth weights are
      already the h-transformed (drift-free) weights -- contrast the decorated-RS
      truncation drift 49.4 -> 22.2 (memory/qsg_core Remark 5.2).
+     CONVENTION NOTE (2026-07-31, working/fusion_selection_exponents.py):
+     both shells here are vertex-burying 3->1 compositions, exactly the
+     sub-family where half density is exact.  The broader elementary-move
+     audit shows edge exponents (p_state,p_event) = (1,1) (FULL density)
+     are the unique convention consistent across 1->3, 2->2, AND 3->1;
+     half density fails the elementary 1->3 and 2->2 equations.  This
+     check's numbers are correct as statements about its shells; do not
+     read them as selecting half density in general.
   9. interference display: the raw decoherence functional between the two rank-4
      and rank-3 fillings has nonzero cross term; on the sphere sector it is
      PROPORTIONAL (rank-1 kernel = dim V_TV(S^2) = 1): the consistency
