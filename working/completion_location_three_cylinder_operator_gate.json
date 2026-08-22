@@ -1,0 +1,437 @@
+{
+  "experiment": "joint two-completion three-cylinder operator gate",
+  "root_support_read_patterns": {
+    "0": [
+      false,
+      false
+    ],
+    "1": [
+      false,
+      false
+    ],
+    "2": [
+      false,
+      false
+    ],
+    "3": [
+      false,
+      false
+    ],
+    "7": [
+      true,
+      false
+    ],
+    "11": [
+      false,
+      true
+    ],
+    "15": [
+      true,
+      true
+    ]
+  },
+  "active_supports": [
+    7,
+    11,
+    15
+  ],
+  "persistent_ideal_certificate": {
+    "canonical_parent_states_checked": 49,
+    "supports_checked": [
+      7,
+      11,
+      15
+    ],
+    "all_three_remain_ideals": true,
+    "all_stage_reason": "sequential growth adds maximal events and never places a new event below an old one, so every old ideal remains an ideal"
+  },
+  "all_stage_completeness": {
+    "csg_weights": [
+      "W_7=W_11 because both supports have (rho,m)=(3,1)",
+      "W_15 has (rho,m)=(4,2)"
+    ],
+    "operators": [
+      "K_7=Z_4 A/W_7",
+      "K_11=Z_4 B/W_7",
+      "K_15=-Z_4(A+B)/W_15"
+    ],
+    "identity": "p_X(7)K_7+p_X(11)K_11+p_X(15)K_15=(Z_4/Z_X)[A+B-(A+B)]=0",
+    "holds_for_every_future_parent_and_positive_csg_law": true,
+    "uniform_ideal_control": "all three cylinders have equal probability 1/number_of_ideals, so the same triangle cancels"
+  },
+  "qutrit_weyl_realization": {
+    "definition": "P|k>=|-k>, A=(Z+Z^dagger)/2+(X-X^dagger)/(2i), B=PAP, C=-(A+B)",
+    "exchange_is_involution_residual": 0.0,
+    "first_to_second_residual": 0.0,
+    "second_to_first_residual": 0.0,
+    "shared_fixed_residual": 0.0,
+    "operator_triangle_residual": 0.0,
+    "first_second_commutator_frobenius_norm": 3.0,
+    "generated_complex_algebra_dimension": 9
+  },
+  "commuting_control": {
+    "definition": "A=diag(1,-1,0), B=PAP, C=-(A+B)",
+    "exchange_is_involution_residual": 0.0,
+    "first_to_second_residual": 0.0,
+    "second_to_first_residual": 0.0,
+    "shared_fixed_residual": 0.0,
+    "operator_triangle_residual": 0.0,
+    "first_second_commutator_frobenius_norm": 0.0,
+    "generated_complex_algebra_dimension": 3
+  },
+  "baseline_instrument_audits": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "active_root_probabilities": {
+        "7": "1/7",
+        "11": "1/7",
+        "15": "1/7"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.07142857142857142,
+      "tested_epsilon": 0.03571428571428571,
+      "minimum_effect_eigenvalue": 0.07142857142857142,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 6.661338147750939e-16,
+      "active_effect_commutator_frobenius_norm": 0.003826530612244896,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": true
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "active_root_probabilities": {
+        "7": "2/9",
+        "11": "2/9",
+        "15": "1/9"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.05555555555555555,
+      "tested_epsilon": 0.027777777777777776,
+      "minimum_effect_eigenvalue": 0.04938271604938271,
+      "effect_completeness_residual": 2.220446049250313e-16,
+      "Lueder_completeness_residual": 4.440892098500626e-16,
+      "active_effect_commutator_frobenius_norm": 0.0023148148148148164,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": true
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "active_root_probabilities": {
+        "7": "1/4",
+        "11": "1/4",
+        "15": "1/4"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.125,
+      "tested_epsilon": 0.0625,
+      "minimum_effect_eigenvalue": 0.0625,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 4.440892098500626e-16,
+      "active_effect_commutator_frobenius_norm": 0.011718750000000002,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": true
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "active_root_probabilities": {
+        "7": "2/9",
+        "11": "2/9",
+        "15": "4/9"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.17082984561695183,
+      "tested_epsilon": 0.08541492280847592,
+      "minimum_effect_eigenvalue": 0.012345679012345678,
+      "effect_completeness_residual": 1.1102230246251565e-16,
+      "Lueder_completeness_residual": 4.440892098500626e-16,
+      "active_effect_commutator_frobenius_norm": 0.021887127115133694,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": true
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "active_root_probabilities": {
+        "7": "13/54",
+        "11": "13/54",
+        "15": "10/27"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.18506566608503108,
+      "tested_epsilon": 0.09253283304251554,
+      "minimum_effect_eigenvalue": 0.018518518518518517,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 2.220446049250313e-16,
+      "active_effect_commutator_frobenius_norm": 0.025686975572622173,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": true
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2"
+      ],
+      "active_root_probabilities": {
+        "7": "1/4",
+        "11": "1/4",
+        "15": "11/40"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.1375,
+      "tested_epsilon": 0.06875,
+      "minimum_effect_eigenvalue": 0.025,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 4.440892098500626e-16,
+      "active_effect_commutator_frobenius_norm": 0.014179687500000001,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": true
+    }
+  ],
+  "commuting_control_baseline_audits": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "active_root_probabilities": {
+        "7": "1/7",
+        "11": "1/7",
+        "15": "1/7"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.07142857142857142,
+      "tested_epsilon": 0.03571428571428571,
+      "minimum_effect_eigenvalue": 0.07142857142857142,
+      "effect_completeness_residual": 2.220446049250313e-16,
+      "Lueder_completeness_residual": 2.220446049250313e-16,
+      "active_effect_commutator_frobenius_norm": 0.0,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": false
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "active_root_probabilities": {
+        "7": "2/9",
+        "11": "2/9",
+        "15": "1/9"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.05555555555555555,
+      "tested_epsilon": 0.027777777777777776,
+      "minimum_effect_eigenvalue": 0.04938271604938271,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 0.0,
+      "active_effect_commutator_frobenius_norm": 0.0,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": false
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "active_root_probabilities": {
+        "7": "1/4",
+        "11": "1/4",
+        "15": "1/4"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.125,
+      "tested_epsilon": 0.0625,
+      "minimum_effect_eigenvalue": 0.0625,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 0.0,
+      "active_effect_commutator_frobenius_norm": 0.0,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": false
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "active_root_probabilities": {
+        "7": "2/9",
+        "11": "2/9",
+        "15": "4/9"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.2222222222222222,
+      "tested_epsilon": 0.1111111111111111,
+      "minimum_effect_eigenvalue": 0.012345679012345678,
+      "effect_completeness_residual": 1.1102230246251565e-16,
+      "Lueder_completeness_residual": 1.1102230246251565e-16,
+      "active_effect_commutator_frobenius_norm": 0.0,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": false
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "active_root_probabilities": {
+        "7": "13/54",
+        "11": "13/54",
+        "15": "10/27"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.18518518518518517,
+      "tested_epsilon": 0.09259259259259259,
+      "minimum_effect_eigenvalue": 0.018518518518518517,
+      "effect_completeness_residual": 1.1102230246251565e-16,
+      "Lueder_completeness_residual": 0.0,
+      "active_effect_commutator_frobenius_norm": 0.0,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": false
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2"
+      ],
+      "active_root_probabilities": {
+        "7": "1/4",
+        "11": "1/4",
+        "15": "11/40"
+      },
+      "operator_completeness_residual": 0.0,
+      "symmetric_positivity_bound_on_abs_epsilon": 0.1375,
+      "tested_epsilon": 0.06875,
+      "minimum_effect_eigenvalue": 0.025,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 2.220446049250313e-16,
+      "active_effect_commutator_frobenius_norm": 0.0,
+      "strictly_positive_complete_instrument": true,
+      "strictly_positive_noncommuting_instrument": false
+    }
+  ],
+  "decision": {
+    "third_intrinsic_cylinder_exists": true,
+    "joint_read_patterns_are_2_only_3_only_both": true,
+    "three_channel_operator_solution_dimension": 2,
+    "noncommuting_exchange_covariant_qutrit_realization_exists": true,
+    "positive_complete_Lueder_realization_exists_every_baseline": true,
+    "all_stage_bell_local_completeness_proved": true,
+    "commuting_exchange_covariant_control_also_exists": true,
+    "noncommutativity_selected_by_geometry_and_completeness": false,
+    "result": "the second completion supplies exactly the missing third cylinder and permits a positive noncommutative M3 archive, but intrinsic cylinder geometry alone does not select it over a commuting realization"
+  },
+  "scope": {
+    "derived": "the three cylinder supports, their read incidence, Bell-local weights, two-dimensional operator nullspace and completion-exchange action",
+    "compatible_but_not_selected": "the particular Weyl-qutrit point inside that operator nullspace"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "the operator triangle is solved exactly before constructing effects"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the joint operator algebra and commutator are invariant under simultaneous archive conjugation"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN_WITH_SCOPE",
+      "note": "the second public completion register is restored intrinsically; the Weyl matrix realization is labelled compatible rather than derived"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "the three channels are intrinsic old ideals and persist under all spectator births"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "a strict positive epsilon interval and nonzero effect commutators are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "COMMUTING_CONTROL_PASSES",
+      "note": "cylinder geometry permits but does not force quantum noncommutativity"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "read incidence, covariance, positivity, completeness and algebra dimension are explicit gates"
+    }
+  }
+}

@@ -1,0 +1,2885 @@
+{
+  "experiment": "strong and jump-chain lumpability of the unread access core",
+  "nonterminal_marked_state_count": 49,
+  "access_core_component_count_through_horizon": 117,
+  "partition_definitions": {
+    "access_core_only": "locality-derived dependency-closed core",
+    "access_core_plus_raw_stage": "core plus total causet cardinality",
+    "access_core_plus_unread_population": "core plus d-only and neither archive-future populations",
+    "access_core_plus_local_causal_shell": "core plus small intrinsic order/link/interval shell tuple"
+  },
+  "baseline_rows": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "partition_audits": [
+        {
+          "partition": "access_core_only",
+          "total_block_count_on_nonterminal_states": 16,
+          "nontrivial_block_count": 3,
+          "nonterminal_states_in_nontrivial_blocks": 36,
+          "state_pair_comparisons": 345,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "93/266",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/7",
+              "self_mass": "5/7"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "total_variation": "2/11",
+            "differing_targets": [
+              {
+                "target_component": 0,
+                "left_probability": "5/7",
+                "right_probability": "7/11"
+              },
+              {
+                "target_component": 1,
+                "left_probability": "1/7",
+                "right_probability": "1/11"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/7",
+                "right_probability": "1/11"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "1/11"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "1/11"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/7",
+              "self_mass": "5/7"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "total_variation": "1/2",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "1/2",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/2",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_raw_stage",
+          "total_block_count_on_nonterminal_states": 20,
+          "nontrivial_block_count": 4,
+          "nonterminal_states_in_nontrivial_blocks": 33,
+          "state_pair_comparisons": 228,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "93/266",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "2/11",
+            "differing_targets": [
+              {
+                "target_component": 0,
+                "left_probability": "7/11",
+                "right_probability": "2/3"
+              },
+              {
+                "target_component": 1,
+                "left_probability": "1/11",
+                "right_probability": "1/9"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/11",
+                "right_probability": "1/9"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "1/11",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/11",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "1/9"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/2",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "1/4",
+                "right_probability": "1/3"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/4",
+                "right_probability": "1/3"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "1/3"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_unread_population",
+          "total_block_count_on_nonterminal_states": 25,
+          "nontrivial_block_count": 6,
+          "nonterminal_states_in_nontrivial_blocks": 30,
+          "state_pair_comparisons": 103,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "93/266",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "13/66",
+            "differing_targets": [
+              {
+                "target_component": 0,
+                "left_probability": "7/11",
+                "right_probability": "2/3"
+              },
+              {
+                "target_component": 1,
+                "left_probability": "1/11",
+                "right_probability": "1/12"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/11",
+                "right_probability": "1/12"
+              },
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "1/12"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "1/12"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "1/11",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/11",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/2",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_local_causal_shell",
+          "total_block_count_on_nonterminal_states": 47,
+          "nontrivial_block_count": 1,
+          "nonterminal_states_in_nontrivial_blocks": 3,
+          "state_pair_comparisons": 3,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "67/231",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "8/21",
+              "self_mass": "13/21"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "total_variation": "25/231",
+            "differing_targets": [
+              {
+                "target_component": 0,
+                "left_probability": "13/21",
+                "right_probability": "7/11"
+              },
+              {
+                "target_component": 1,
+                "left_probability": "1/21",
+                "right_probability": "1/22"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/21",
+                "right_probability": "1/22"
+              },
+              {
+                "target_component": 5,
+                "left_probability": "2/21",
+                "right_probability": "1/11"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "2/21",
+                "right_probability": "1/11"
+              },
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "1/22"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "1/22"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "1/21",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "8/21",
+              "self_mass": "13/21"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "4/11",
+              "self_mass": "7/11"
+            },
+            "total_variation": "1/4",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        }
+      ],
+      "probabilistic_refinements": [
+        {
+          "mode": "strong",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        },
+        {
+          "mode": "jump",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "partition_audits": [
+        {
+          "partition": "access_core_only",
+          "total_block_count_on_nonterminal_states": 16,
+          "nontrivial_block_count": 3,
+          "nonterminal_states_in_nontrivial_blocks": 36,
+          "state_pair_comparisons": 345,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "5/27",
+          "maximum_jump_total_variation": "5/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/9",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "2/9",
+                "right_probability": "4/27"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/9",
+                "right_probability": "2/27"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "2/27"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "1/27"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/3",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "2/3",
+                "right_probability": "4/9"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/3",
+                "right_probability": "2/9"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "2/9"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "1/9"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_raw_stage",
+          "total_block_count_on_nonterminal_states": 20,
+          "nontrivial_block_count": 4,
+          "nonterminal_states_in_nontrivial_blocks": 33,
+          "state_pair_comparisons": 228,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "5/27",
+          "maximum_jump_total_variation": "5/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/9",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "2/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "1/9"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/3",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "2/9",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/9",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "1/3"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_unread_population",
+          "total_block_count_on_nonterminal_states": 25,
+          "nontrivial_block_count": 6,
+          "nonterminal_states_in_nontrivial_blocks": 30,
+          "state_pair_comparisons": 103,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "5/27",
+          "maximum_jump_total_variation": "5/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/9",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "2/27"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "1/27"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "2/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/27",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/3",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "2/9"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "1/9"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "2/9",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/9",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_local_causal_shell",
+          "total_block_count_on_nonterminal_states": 47,
+          "nontrivial_block_count": 1,
+          "nonterminal_states_in_nontrivial_blocks": 3,
+          "state_pair_comparisons": 3,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "5/27",
+          "maximum_jump_total_variation": "5/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/27",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "2/81"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "1/81"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "2/81",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "1/81",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/3",
+              "self_mass": "2/3"
+            },
+            "total_variation": "1/9",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "2/27"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "1/27"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "2/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "1/27",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        }
+      ],
+      "probabilistic_refinements": [
+        {
+          "mode": "strong",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        },
+        {
+          "mode": "jump",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "partition_audits": [
+        {
+          "partition": "access_core_only",
+          "total_block_count_on_nonterminal_states": 16,
+          "nontrivial_block_count": 3,
+          "nonterminal_states_in_nontrivial_blocks": 36,
+          "state_pair_comparisons": 345,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "3/8",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/4",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "1/4",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/4",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/2",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "1/2",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "1/2",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_raw_stage",
+          "total_block_count_on_nonterminal_states": 20,
+          "nontrivial_block_count": 4,
+          "nonterminal_states_in_nontrivial_blocks": 33,
+          "state_pair_comparisons": 228,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "3/8",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/4",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/2",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "1/2"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_unread_population",
+          "total_block_count_on_nonterminal_states": 25,
+          "nontrivial_block_count": 6,
+          "nonterminal_states_in_nontrivial_blocks": 30,
+          "state_pair_comparisons": 103,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "3/8",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/4",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/2",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "1/4"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "1/4",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_local_causal_shell",
+          "total_block_count_on_nonterminal_states": 47,
+          "nontrivial_block_count": 1,
+          "nonterminal_states_in_nontrivial_blocks": 3,
+          "state_pair_comparisons": 3,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "3/8",
+          "maximum_jump_total_variation": "3/4",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/8",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "1/16"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "1/16"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "1/16",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "1/16",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "1/2",
+              "self_mass": "1/2"
+            },
+            "total_variation": "1/4",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "1/8"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "1/8",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        }
+      ],
+      "probabilistic_refinements": [
+        {
+          "mode": "strong",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        },
+        {
+          "mode": "jump",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "partition_audits": [
+        {
+          "partition": "access_core_only",
+          "total_block_count_on_nonterminal_states": 16,
+          "nontrivial_block_count": 3,
+          "nonterminal_states_in_nontrivial_blocks": 36,
+          "state_pair_comparisons": 345,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "16/27",
+          "maximum_jump_total_variation": "8/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "4/9",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "2/9",
+                "right_probability": "2/27"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "4/9",
+                "right_probability": "4/27"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "4/27"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "8/27"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "2/3",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "1/3",
+                "right_probability": "1/9"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "2/3",
+                "right_probability": "2/9"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "2/9"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "4/9"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_raw_stage",
+          "total_block_count_on_nonterminal_states": 20,
+          "nontrivial_block_count": 4,
+          "nonterminal_states_in_nontrivial_blocks": 33,
+          "state_pair_comparisons": 228,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "16/27",
+          "maximum_jump_total_variation": "8/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "4/9",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "4/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "8/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "4/9"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "2/3",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "2/9",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "4/9",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "2/3"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_unread_population",
+          "total_block_count_on_nonterminal_states": 25,
+          "nontrivial_block_count": 6,
+          "nonterminal_states_in_nontrivial_blocks": 30,
+          "state_pair_comparisons": 103,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "16/27",
+          "maximum_jump_total_variation": "8/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "4/9",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "4/27"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "8/27"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "4/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "8/27",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "2/3",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "2/9"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "4/9"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "2/9",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "4/9",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_local_causal_shell",
+          "total_block_count_on_nonterminal_states": 47,
+          "nontrivial_block_count": 1,
+          "nonterminal_states_in_nontrivial_blocks": 3,
+          "state_pair_comparisons": 3,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "16/27",
+          "maximum_jump_total_variation": "8/9",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "8/27",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "8/81"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "16/81"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "8/81",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "16/81",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "2/3",
+              "self_mass": "1/3"
+            },
+            "total_variation": "4/9",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "4/27"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "8/27"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "4/27",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "8/27",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        }
+      ],
+      "probabilistic_refinements": [
+        {
+          "mode": "strong",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        },
+        {
+          "mode": "jump",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        }
+      ]
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "partition_audits": [
+        {
+          "partition": "access_core_only",
+          "total_block_count_on_nonterminal_states": 16,
+          "nontrivial_block_count": 3,
+          "nonterminal_states_in_nontrivial_blocks": 36,
+          "state_pair_comparisons": 345,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "88/171",
+          "maximum_jump_total_variation": "172/205",
+          "first_strong_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "11/18",
+              "self_mass": "7/18"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "total_variation": "913/2466",
+            "differing_targets": [
+              {
+                "target_component": 0,
+                "left_probability": "7/18",
+                "right_probability": "54/137"
+              },
+              {
+                "target_component": 1,
+                "left_probability": "13/54",
+                "right_probability": "13/137"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "10/27",
+                "right_probability": "20/137"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "20/137"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "30/137"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "11/18",
+              "self_mass": "7/18"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "total_variation": "50/83",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "13/33",
+                "right_probability": "13/83"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "20/33",
+                "right_probability": "20/83"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "20/83"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "30/83"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_raw_stage",
+          "total_block_count_on_nonterminal_states": 20,
+          "nontrivial_block_count": 4,
+          "nonterminal_states_in_nontrivial_blocks": 33,
+          "state_pair_comparisons": 228,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "86/171",
+          "maximum_jump_total_variation": "172/205",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "total_variation": "50/137",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "20/137",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "30/137",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "50/137"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "total_variation": "50/83",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "20/83",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "30/83",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "50/83"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_unread_population",
+          "total_block_count_on_nonterminal_states": 25,
+          "nontrivial_block_count": 6,
+          "nonterminal_states_in_nontrivial_blocks": 30,
+          "state_pair_comparisons": 103,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "86/171",
+          "maximum_jump_total_variation": "172/205",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "total_variation": "50/137",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "20/137"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "30/137"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "20/137",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "30/137",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "83/137",
+              "self_mass": "54/137"
+            },
+            "total_variation": "50/83",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "20/83"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "30/83"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "20/83",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "30/83",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_local_causal_shell",
+          "total_block_count_on_nonterminal_states": 47,
+          "nontrivial_block_count": 1,
+          "nonterminal_states_in_nontrivial_blocks": 3,
+          "state_pair_comparisons": 3,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "86/171",
+          "maximum_jump_total_variation": "172/205",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "205/342",
+              "self_mass": "137/342"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "205/342",
+              "self_mass": "137/342"
+            },
+            "total_variation": "4/19",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "5/57"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "7/57"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "5/57",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "7/57",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "205/342",
+              "self_mass": "137/342"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "205/342",
+              "self_mass": "137/342"
+            },
+            "total_variation": "72/205",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "6/41"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "42/205"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "6/41",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "42/205",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        }
+      ],
+      "probabilistic_refinements": [
+        {
+          "mode": "strong",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        },
+        {
+          "mode": "jump",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        }
+      ]
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2"
+      ],
+      "partition_audits": [
+        {
+          "partition": "access_core_only",
+          "total_block_count_on_nonterminal_states": 16,
+          "nontrivial_block_count": 3,
+          "nonterminal_states_in_nontrivial_blocks": 36,
+          "state_pair_comparisons": 345,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "107/220",
+          "maximum_jump_total_variation": "107/128",
+          "first_strong_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "21/40",
+              "self_mass": "19/40"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "total_variation": "31/92",
+            "differing_targets": [
+              {
+                "target_component": 0,
+                "left_probability": "19/40",
+                "right_probability": "10/23"
+              },
+              {
+                "target_component": 1,
+                "left_probability": "1/4",
+                "right_probability": "5/46"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "11/40",
+                "right_probability": "11/92"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "11/92"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "5/23"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0"
+            ],
+            "left": {
+              "mask": 204,
+              "stage": 4,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "21/40",
+              "self_mass": "19/40"
+            },
+            "right": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "total_variation": "31/52",
+            "differing_targets": [
+              {
+                "target_component": 1,
+                "left_probability": "10/21",
+                "right_probability": "5/26"
+              },
+              {
+                "target_component": 2,
+                "left_probability": "11/21",
+                "right_probability": "11/52"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "0",
+                "right_probability": "11/52"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "0",
+                "right_probability": "5/13"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_raw_stage",
+          "total_block_count_on_nonterminal_states": 20,
+          "nontrivial_block_count": 4,
+          "nonterminal_states_in_nontrivial_blocks": 33,
+          "state_pair_comparisons": 228,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "107/220",
+          "maximum_jump_total_variation": "107/128",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "total_variation": "31/92",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "11/92",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "5/23",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "31/92"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "5"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "right": {
+              "mask": 525212,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "total_variation": "31/52",
+            "differing_targets": [
+              {
+                "target_component": 7,
+                "left_probability": "11/52",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "5/13",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 12,
+                "left_probability": "0",
+                "right_probability": "31/52"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_unread_population",
+          "total_block_count_on_nonterminal_states": 25,
+          "nontrivial_block_count": 6,
+          "nonterminal_states_in_nontrivial_blocks": 30,
+          "state_pair_comparisons": 103,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "107/220",
+          "maximum_jump_total_variation": "107/128",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "total_variation": "31/92",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "11/92"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "5/23"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "11/92",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "5/23",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "1"
+            ],
+            "left": {
+              "mask": 924,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "right": {
+              "mask": 412,
+              "stage": 5,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "13/23",
+              "self_mass": "10/23"
+            },
+            "total_variation": "31/52",
+            "differing_targets": [
+              {
+                "target_component": 5,
+                "left_probability": "0",
+                "right_probability": "11/52"
+              },
+              {
+                "target_component": 6,
+                "left_probability": "0",
+                "right_probability": "5/13"
+              },
+              {
+                "target_component": 7,
+                "left_probability": "11/52",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 10,
+                "left_probability": "5/13",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        },
+        {
+          "partition": "access_core_plus_local_causal_shell",
+          "total_block_count_on_nonterminal_states": 47,
+          "nontrivial_block_count": 1,
+          "nonterminal_states_in_nontrivial_blocks": 3,
+          "state_pair_comparisons": 3,
+          "strong_lumpable_nontrivial_blocks": 0,
+          "jump_lumpable_nontrivial_blocks": 0,
+          "waiting_time_only_failure_blocks": 0,
+          "all_nontrivial_blocks_strongly_lumpable": false,
+          "all_nontrivial_blocks_jump_lumpable": false,
+          "maximum_strong_total_variation": "107/220",
+          "maximum_jump_total_variation": "107/128",
+          "first_strong_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "32/55",
+              "self_mass": "23/55"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "32/55",
+              "self_mass": "23/55"
+            },
+            "total_variation": "9/44",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "1/11"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "5/44"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "1/11",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "5/44",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "first_jump_witness": {
+            "block_key": [
+              "0",
+              "0",
+              "2",
+              "0",
+              "0",
+              "2",
+              "2",
+              "0",
+              "0"
+            ],
+            "left": {
+              "mask": 2844,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "32/55",
+              "self_mass": "23/55"
+            },
+            "right": {
+              "mask": 828,
+              "stage": 6,
+              "completion": 2,
+              "component": 0,
+              "exit_mass": "32/55",
+              "self_mass": "23/55"
+            },
+            "total_variation": "45/128",
+            "differing_targets": [
+              {
+                "target_component": 24,
+                "left_probability": "0",
+                "right_probability": "5/32"
+              },
+              {
+                "target_component": 26,
+                "left_probability": "0",
+                "right_probability": "25/128"
+              },
+              {
+                "target_component": 47,
+                "left_probability": "5/32",
+                "right_probability": "0"
+              },
+              {
+                "target_component": 48,
+                "left_probability": "25/128",
+                "right_probability": "0"
+              }
+            ]
+          },
+          "vacuous_pass_guard": "a global pass requires at least one block with two states"
+        }
+      ],
+      "probabilistic_refinements": [
+        {
+          "mode": "strong",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        },
+        {
+          "mode": "jump",
+          "iterations_to_stability": 2,
+          "initial_access_core_blocks": 117,
+          "refined_blocks_all_states": 166,
+          "refined_blocks_on_49_nonterminal_states": 49,
+          "access_components_split": 16,
+          "maximum_refined_subblocks_within_one_access_component": 27,
+          "nonterminal_state_count": 49
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "access_core_is_strongly_lumpable_for_every_baseline": false,
+    "access_core_jump_chain_is_lumpable_for_every_baseline": false,
+    "raw_stage_repairs_jump_lumpability_for_every_baseline": false,
+    "tested_local_causal_shell_repairs_jump_lumpability_for_every_baseline": false,
+    "access_core_has_autonomous_markov_dynamics": false,
+    "access_core_has_autonomous_update_chain_with_environmental_clock": false,
+    "if_all_fail": "the dependency-closed access core is a valid locality state but not a sufficient dynamical state; surrounding causal geometry remains an environment"
+  },
+  "scope": "exact one-step scalar CSG laws on the 49 nonterminal canonical marked states through stage six; terminal states are targets only; refinement is finite-horizon and may over-resolve boundary distinctions",
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "all aggregated transition measures and comparisons are exact rational values"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "probabilities are aggregated by the locality-derived access-core components"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "Markov autonomy is tested rather than imposed"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "stage-aware and stage-free partitions are reported separately on canonical marked causets"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "exact equality and total-variation witnesses replace fitted tolerances"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "nontrivial block and state-pair coverage prevents singleton partitions from counting as evidence"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "one unequal target-core measure rejects the corresponding lumpability claim"
+    }
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "experiment": "exact rational stage-seven extension of persistent joint-read response",
+  "baseline": {
+    "name": "uniform_support_control",
+    "kind": "uniform"
+  },
+  "source_horizon": 7,
+  "target_horizon": 6,
+  "source_variable_count": 1622,
+  "fixed_target_variable_count": 203,
+  "persistent_target_profile": [
+    {
+      "coefficient": "1",
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ]
+    }
+  ],
+  "modular_source_rows": [
+    {
+      "prime": 1000000007,
+      "source_rank": 1582,
+      "source_nullity": 40
+    },
+    {
+      "prime": 1000000009,
+      "source_rank": 1582,
+      "source_nullity": 40
+    }
+  ],
+  "zero_new_class_extension": {
+    "linear_violation_count": 47,
+    "first_witness": {
+      "row": 856,
+      "residual": "-1/10"
+    }
+  },
+  "rational_affine_solve": {
+    "consistent": true,
+    "unknown_variable_count": 1419,
+    "pivot_count": 1381,
+    "free_dimension": 38,
+    "maximum_pivot_row_width": 23
+  },
+  "rational_solution_summary": {
+    "nonzero_class_count": 28,
+    "distinct_value_count": 4,
+    "maximum_absolute_numerator": 2,
+    "maximum_denominator": 1,
+    "value_histogram": {
+      "-2": 1,
+      "-1": 16,
+      "1": 10,
+      "2": 1
+    }
+  },
+  "active_extension_class_ledger": [
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 6,
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 4,
+      "sample_occurrences": [
+        [
+          6,
+          549654332,
+          31
+        ],
+        [
+          7,
+          2225029791356,
+          31
+        ],
+        [
+          7,
+          8691392060,
+          31
+        ],
+        [
+          7,
+          2216372219484,
+          31
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 6,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 0,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 2,
+      "sample_occurrences": [
+        [
+          6,
+          549654332,
+          63
+        ],
+        [
+          7,
+          8691392060,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 2,
+      "sample_occurrences": [
+        [
+          7,
+          8692448892,
+          31
+        ],
+        [
+          7,
+          2216372747900,
+          31
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 2,
+      "sample_occurrences": [
+        [
+          7,
+          17348963964,
+          31
+        ],
+        [
+          7,
+          2216372219516,
+          31
+        ]
+      ]
+    },
+    {
+      "coefficient": "2",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          26006535804,
+          31
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_total": 3,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 3,
+      "sample_occurrences": [
+        [
+          7,
+          2216439856764,
+          31
+        ],
+        [
+          7,
+          2216439856764,
+          47
+        ],
+        [
+          7,
+          8826666620,
+          31
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 5,
+      "support_size": 5,
+      "old_support_size": 4,
+      "boundary_incidence_total": 3,
+      "boundary_incidence_counts": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 2,
+      "sample_occurrences": [
+        [
+          7,
+          2216406040188,
+          47
+        ],
+        [
+          7,
+          8691400316,
+          31
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 2,
+      "sample_occurrences": [
+        [
+          7,
+          26006535804,
+          63
+        ],
+        [
+          7,
+          26006535804,
+          95
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          2225029791356,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8692448892,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          17348963964,
+          95
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8691392060,
+          95
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          17348963964,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8691400316,
+          95
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8692448892,
+          95
+        ]
+      ]
+    },
+    {
+      "coefficient": "1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 1,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8826666620,
+          95
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          2216372219484,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          2216372219516,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          2216406040188,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          2216372747900,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8826666620,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8691400316,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 6,
+      "support_size": 6,
+      "old_support_size": 4,
+      "boundary_incidence_total": 2,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          2216439856764,
+          63
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 7,
+      "support_size": 7,
+      "old_support_size": 4,
+      "boundary_incidence_total": 0,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8691392060,
+          127
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 7,
+      "support_size": 7,
+      "old_support_size": 4,
+      "boundary_incidence_total": 0,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          17348963964,
+          127
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 7,
+      "support_size": 7,
+      "old_support_size": 4,
+      "boundary_incidence_total": 0,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8691400316,
+          127
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 7,
+      "support_size": 7,
+      "old_support_size": 4,
+      "boundary_incidence_total": 0,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8692448892,
+          127
+        ]
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "minimum_occurrence_stage": 7,
+      "core_stage": 7,
+      "support_size": 7,
+      "old_support_size": 4,
+      "boundary_incidence_total": 0,
+      "boundary_incidence_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_pattern": [
+        true,
+        true
+      ],
+      "occurrence_count": 1,
+      "sample_occurrences": [
+        [
+          7,
+          8826666620,
+          127
+        ]
+      ]
+    }
+  ],
+  "maximum_absolute_potential": "2",
+  "strict_factor_positivity_radius": "1/2",
+  "exact_polynomial_sewing_audit": {
+    "spacelike_two_birth_comparison_count": 4464,
+    "exact_polynomial_violation_count": 0,
+    "maximum_residual_numerator": 0,
+    "first_witness": null,
+    "unique_stage_six_direction_passes_sequential_sewing": true
+  },
+  "geometry_response_audit": {
+    "epsilon": "1/4",
+    "selected_qutrit_mode_expectation": "-1/2",
+    "responding_parent_count": 13,
+    "responding_outcome_count": 38,
+    "maximum_absolute_geometry_probability_shift": "1/44",
+    "maximum_relative_geometry_probability_shift": "1/4",
+    "maximum_unread_outcome_leakage": "0",
+    "maximum_probability_normalization_residual": "0",
+    "first_response": {
+      "stage": 6,
+      "parent_mask": 549654332,
+      "support": 31,
+      "baseline_probability": "1/9",
+      "response_probability": "7/72",
+      "shift": "-1/72"
+    }
+  },
+  "decision": {
+    "exact_rational_linear_extension_exists": true,
+    "read_locality_and_linear_sewing_pass": true,
+    "quadratic_and_cubic_sewing_pass": true,
+    "positive_interval_nonempty": true,
+    "all_stage_law_proved": false
+  }
+}

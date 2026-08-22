@@ -1,0 +1,4489 @@
+{
+  "experiment": "exact ablation of the relative logical access-port signature",
+  "declared_feature_blocks": [
+    {
+      "name": "completion_in_precursor",
+      "kind": "top",
+      "source": "includes_completion"
+    },
+    {
+      "name": "other_completion_in_precursor",
+      "kind": "top",
+      "source": "includes_other_completion"
+    },
+    {
+      "name": "core_size_increase",
+      "kind": "profile",
+      "source": 2
+    },
+    {
+      "name": "retained_dependency_count",
+      "kind": "profile",
+      "source": 3
+    },
+    {
+      "name": "source_core_precursor_intersection_size",
+      "kind": "profile",
+      "source": 4
+    },
+    {
+      "name": "retained_dependencies_in_precursor_count",
+      "kind": "profile",
+      "source": 5
+    },
+    {
+      "name": "source_core_precursor_archive_categories",
+      "kind": "profile",
+      "source": 6
+    },
+    {
+      "name": "retained_dependency_archive_categories",
+      "kind": "profile",
+      "source": 7
+    }
+  ],
+  "readable_transition_occurrence_count": 282,
+  "scalar_baselines": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform"
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ]
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ]
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2"
+      ]
+    }
+  ],
+  "generic_screen_baseline": "generic_positive_1_2_3_5_7_11_13",
+  "generic_screen_prime": 1000003,
+  "search_levels": [
+    {
+      "block_count": 0,
+      "syntactic_subsets_tested": 1,
+      "distinct_induced_partitions": 1,
+      "generic_modular_pass_count": 0,
+      "all_baseline_exact_pass_count": 0,
+      "subsets": [
+        {
+          "blocks": [],
+          "partition_fingerprint": "cd5e0090595e6e20",
+          "morphism_class_count": 1,
+          "coefficient_rank_mod_screen_prime": 117,
+          "augmented_rank_mod_screen_prime": 118,
+          "consistent_mod_screen_prime": false
+        }
+      ]
+    },
+    {
+      "block_count": 1,
+      "syntactic_subsets_tested": 8,
+      "distinct_induced_partitions": 6,
+      "generic_modular_pass_count": 0,
+      "all_baseline_exact_pass_count": 0,
+      "subsets": [
+        {
+          "blocks": [
+            "completion_in_precursor"
+          ],
+          "partition_fingerprint": "cd5e0090595e6e20",
+          "morphism_class_count": 1,
+          "coefficient_rank_mod_screen_prime": 117,
+          "augmented_rank_mod_screen_prime": 118,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor"
+          ],
+          "partition_fingerprint": "bf9ef5c8c12e2b58",
+          "morphism_class_count": 2,
+          "coefficient_rank_mod_screen_prime": 118,
+          "augmented_rank_mod_screen_prime": 119,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "91b6e637ed66bd8d",
+          "morphism_class_count": 4,
+          "coefficient_rank_mod_screen_prime": 120,
+          "augmented_rank_mod_screen_prime": 121,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "19a4409ce950c626",
+          "morphism_class_count": 11,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        }
+      ]
+    },
+    {
+      "block_count": 2,
+      "syntactic_subsets_tested": 28,
+      "distinct_induced_partitions": 13,
+      "generic_modular_pass_count": 0,
+      "all_baseline_exact_pass_count": 0,
+      "subsets": [
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor"
+          ],
+          "partition_fingerprint": "bf9ef5c8c12e2b58",
+          "morphism_class_count": 2,
+          "coefficient_rank_mod_screen_prime": 118,
+          "augmented_rank_mod_screen_prime": 119,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "core_size_increase"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "91b6e637ed66bd8d",
+          "morphism_class_count": 4,
+          "coefficient_rank_mod_screen_prime": 120,
+          "augmented_rank_mod_screen_prime": 121,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "19a4409ce950c626",
+          "morphism_class_count": 11,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "core_size_increase"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "9425a4acc1ee89f6",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "0e671f0b3fb78f6f",
+          "morphism_class_count": 16,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "fcf88723fe051afd",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "0e671f0b3fb78f6f",
+          "morphism_class_count": 16,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "8b15658ceee02ce6",
+          "morphism_class_count": 13,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependencies_in_precursor_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "3c95132c100e9259",
+          "morphism_class_count": 20,
+          "coefficient_rank_mod_screen_prime": 134,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": false
+        }
+      ]
+    },
+    {
+      "block_count": 3,
+      "syntactic_subsets_tested": 56,
+      "distinct_induced_partitions": 14,
+      "generic_modular_pass_count": 12,
+      "all_baseline_exact_pass_count": 12,
+      "subsets": [
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor",
+            "core_size_increase"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor",
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "9425a4acc1ee89f6",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "0e671f0b3fb78f6f",
+          "morphism_class_count": 16,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "other_completion_in_precursor",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "fcf88723fe051afd",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "core_size_increase",
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "core_size_increase",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "core_size_increase",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "core_size_increase",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "core_size_increase",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependency_count",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependency_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependency_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "source_core_precursor_intersection_size",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "0e671f0b3fb78f6f",
+          "morphism_class_count": 16,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "source_core_precursor_intersection_size",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "8b15658ceee02ce6",
+          "morphism_class_count": 13,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "retained_dependencies_in_precursor_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "completion_in_precursor",
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "3c95132c100e9259",
+          "morphism_class_count": 20,
+          "coefficient_rank_mod_screen_prime": 134,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "core_size_increase",
+            "retained_dependency_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "core_size_increase",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "b20830a2280a3681",
+          "morphism_class_count": 12,
+          "coefficient_rank_mod_screen_prime": 128,
+          "augmented_rank_mod_screen_prime": 128,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "core_size_increase",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "core_size_increase",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "085062dfc92c6fb1",
+          "morphism_class_count": 23,
+          "coefficient_rank_mod_screen_prime": 135,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            5,
+            5,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "core_size_increase",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "fcf88723fe051afd",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "b20830a2280a3681",
+          "morphism_class_count": 12,
+          "coefficient_rank_mod_screen_prime": 128,
+          "augmented_rank_mod_screen_prime": 128,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependency_count",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "09fc15df03292229",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependency_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "085062dfc92c6fb1",
+          "morphism_class_count": 23,
+          "coefficient_rank_mod_screen_prime": 135,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            5,
+            5,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependency_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "fcf88723fe051afd",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "b20830a2280a3681",
+          "morphism_class_count": 12,
+          "coefficient_rank_mod_screen_prime": 128,
+          "augmented_rank_mod_screen_prime": 128,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "source_core_precursor_intersection_size",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "0e671f0b3fb78f6f",
+          "morphism_class_count": 16,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "source_core_precursor_intersection_size",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "283fb31331c65aec",
+          "morphism_class_count": 16,
+          "coefficient_rank_mod_screen_prime": 132,
+          "augmented_rank_mod_screen_prime": 132,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "085062dfc92c6fb1",
+          "morphism_class_count": 23,
+          "coefficient_rank_mod_screen_prime": 135,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            5,
+            5,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "retained_dependencies_in_precursor_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "fcf88723fe051afd",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "other_completion_in_precursor",
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "7c89bfb046474db5",
+          "morphism_class_count": 28,
+          "coefficient_rank_mod_screen_prime": 138,
+          "augmented_rank_mod_screen_prime": 138,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            8,
+            8,
+            8,
+            8,
+            6,
+            6
+          ]
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependency_count",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "28350ec191016b18",
+          "morphism_class_count": 3,
+          "coefficient_rank_mod_screen_prime": 119,
+          "augmented_rank_mod_screen_prime": 120,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependency_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependency_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "source_core_precursor_intersection_size",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "085062dfc92c6fb1",
+          "morphism_class_count": 23,
+          "coefficient_rank_mod_screen_prime": 135,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            5,
+            5,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "source_core_precursor_intersection_size",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "8b15658ceee02ce6",
+          "morphism_class_count": 13,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "retained_dependencies_in_precursor_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "core_size_increase",
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "3c95132c100e9259",
+          "morphism_class_count": 20,
+          "coefficient_rank_mod_screen_prime": 134,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count"
+          ],
+          "partition_fingerprint": "76047b979a7d1b35",
+          "morphism_class_count": 9,
+          "coefficient_rank_mod_screen_prime": 125,
+          "augmented_rank_mod_screen_prime": 126,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "085062dfc92c6fb1",
+          "morphism_class_count": 23,
+          "coefficient_rank_mod_screen_prime": 135,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            5,
+            5,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "source_core_precursor_intersection_size",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "8b15658ceee02ce6",
+          "morphism_class_count": 13,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "de18a22789c1f8b9",
+          "morphism_class_count": 15,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "retained_dependencies_in_precursor_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "cc2ef09c65ace8fa",
+          "morphism_class_count": 6,
+          "coefficient_rank_mod_screen_prime": 122,
+          "augmented_rank_mod_screen_prime": 123,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "retained_dependency_count",
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "3c95132c100e9259",
+          "morphism_class_count": 20,
+          "coefficient_rank_mod_screen_prime": 134,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories"
+          ],
+          "partition_fingerprint": "085062dfc92c6fb1",
+          "morphism_class_count": 23,
+          "coefficient_rank_mod_screen_prime": 135,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            5,
+            5,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size",
+            "retained_dependencies_in_precursor_count",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "8b15658ceee02ce6",
+          "morphism_class_count": 13,
+          "coefficient_rank_mod_screen_prime": 129,
+          "augmented_rank_mod_screen_prime": 130,
+          "consistent_mod_screen_prime": false
+        },
+        {
+          "blocks": [
+            "source_core_precursor_intersection_size",
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "7c89bfb046474db5",
+          "morphism_class_count": 28,
+          "coefficient_rank_mod_screen_prime": 138,
+          "augmented_rank_mod_screen_prime": 138,
+          "consistent_mod_screen_prime": true,
+          "exact_consistent_for_every_baseline": true,
+          "projected_u_dimensions": [
+            8,
+            8,
+            8,
+            8,
+            6,
+            6
+          ]
+        },
+        {
+          "blocks": [
+            "retained_dependencies_in_precursor_count",
+            "source_core_precursor_archive_categories",
+            "retained_dependency_archive_categories"
+          ],
+          "partition_fingerprint": "3c95132c100e9259",
+          "morphism_class_count": 20,
+          "coefficient_rank_mod_screen_prime": 134,
+          "augmented_rank_mod_screen_prime": 135,
+          "consistent_mod_screen_prime": false
+        }
+      ]
+    }
+  ],
+  "minimal_universal_candidates": [
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "source_core_precursor_intersection_size"
+      ],
+      "partition_fingerprint": "b20830a2280a3681",
+      "morphism_class_count": 12,
+      "class_multiplicity_histogram": {
+        "3": 1,
+        "5": 1,
+        "8": 1,
+        "13": 2,
+        "16": 1,
+        "21": 1,
+        "26": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size"
+      ],
+      "partition_fingerprint": "b20830a2280a3681",
+      "morphism_class_count": 12,
+      "class_multiplicity_histogram": {
+        "3": 1,
+        "5": 1,
+        "8": 1,
+        "13": 2,
+        "16": 1,
+        "21": 1,
+        "26": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "retained_dependency_count",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count"
+      ],
+      "partition_fingerprint": "b20830a2280a3681",
+      "morphism_class_count": 12,
+      "class_multiplicity_histogram": {
+        "3": 1,
+        "5": 1,
+        "8": 1,
+        "13": 2,
+        "16": 1,
+        "21": 1,
+        "26": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 129,
+          "coefficient_rank": 128,
+          "augmented_rank": 128,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "source_core_precursor_intersection_size",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "283fb31331c65aec",
+      "morphism_class_count": 16,
+      "class_multiplicity_histogram": {
+        "2": 2,
+        "3": 1,
+        "5": 1,
+        "6": 2,
+        "9": 1,
+        "13": 3,
+        "16": 1,
+        "26": 1,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 132,
+          "augmented_rank": 132,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 132,
+          "augmented_rank": 132,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "other_completion_in_precursor",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "core_size_increase",
+        "source_core_precursor_intersection_size",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "source_core_precursor_intersection_size",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    }
+  ],
+  "preferred_minimal_candidate": {
+    "blocks": [
+      "other_completion_in_precursor",
+      "core_size_increase",
+      "source_core_precursor_intersection_size"
+    ],
+    "partition_fingerprint": "b20830a2280a3681",
+    "morphism_class_count": 12,
+    "class_multiplicity_histogram": {
+      "3": 1,
+      "5": 1,
+      "8": 1,
+      "13": 2,
+      "16": 1,
+      "21": 1,
+      "26": 1,
+      "35": 1,
+      "44": 1,
+      "49": 2
+    },
+    "consistent_for_every_baseline": true,
+    "projected_u_dimensions": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_audits": [
+      {
+        "name": "uniform_support_control",
+        "kind": "uniform",
+        "equation_count": 333,
+        "total_variable_count": 129,
+        "coefficient_rank": 128,
+        "augmented_rank": 128,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 0
+      },
+      {
+        "name": "transitive_percolation_t_1_over_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/16",
+          "1/32",
+          "1/64"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 129,
+        "coefficient_rank": 128,
+        "augmented_rank": 128,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 0
+      },
+      {
+        "name": "transitive_percolation_t_1",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 129,
+        "coefficient_rank": 128,
+        "augmented_rank": 128,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 0
+      },
+      {
+        "name": "transitive_percolation_t_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 129,
+        "coefficient_rank": 128,
+        "augmented_rank": 128,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 0
+      },
+      {
+        "name": "generic_positive_1_2_3_5_7_11_13",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "7",
+          "11",
+          "13"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 129,
+        "coefficient_rank": 128,
+        "augmented_rank": 128,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 0
+      },
+      {
+        "name": "generic_positive_3_1_4_1_5_9_2",
+        "kind": "csg",
+        "couplings": [
+          "3",
+          "1",
+          "4",
+          "1",
+          "5",
+          "9",
+          "2"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 129,
+        "coefficient_rank": 128,
+        "augmented_rank": 128,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 0
+      }
+    ]
+  },
+  "finite_census_feature_identities": {
+    "completion_in_precursor_is_constant_true": true,
+    "one_embedding_profile_per_occurrence": true,
+    "core_size_increase_equals_one_plus_retained_dependency_count": true,
+    "all_retained_dependencies_lie_in_precursor": true
+  },
+  "leave_one_block_out_audits": [
+    {
+      "omitted_block": "completion_in_precursor",
+      "blocks": [
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "omitted_block": "other_completion_in_precursor",
+      "blocks": [
+        "completion_in_precursor",
+        "core_size_increase",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "omitted_block": "core_size_increase",
+      "blocks": [
+        "completion_in_precursor",
+        "other_completion_in_precursor",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "omitted_block": "retained_dependency_count",
+      "blocks": [
+        "completion_in_precursor",
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "omitted_block": "source_core_precursor_intersection_size",
+      "blocks": [
+        "completion_in_precursor",
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "retained_dependency_count",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "omitted_block": "retained_dependencies_in_precursor_count",
+      "blocks": [
+        "completion_in_precursor",
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "source_core_precursor_archive_categories",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "7c89bfb046474db5",
+      "morphism_class_count": 28,
+      "class_multiplicity_histogram": {
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        8,
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 136,
+          "augmented_rank": 136,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 8
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 145,
+          "coefficient_rank": 138,
+          "augmented_rank": 138,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 6
+        }
+      ]
+    },
+    {
+      "omitted_block": "source_core_precursor_archive_categories",
+      "blocks": [
+        "completion_in_precursor",
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "retained_dependency_archive_categories"
+      ],
+      "partition_fingerprint": "283fb31331c65aec",
+      "morphism_class_count": 16,
+      "class_multiplicity_histogram": {
+        "2": 2,
+        "3": 1,
+        "5": 1,
+        "6": 2,
+        "9": 1,
+        "13": 3,
+        "16": 1,
+        "26": 1,
+        "35": 2,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 131,
+          "augmented_rank": 131,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 1
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 132,
+          "augmented_rank": 132,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 133,
+          "coefficient_rank": 132,
+          "augmented_rank": 132,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 0
+        }
+      ]
+    },
+    {
+      "omitted_block": "retained_dependency_archive_categories",
+      "blocks": [
+        "completion_in_precursor",
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "retained_dependency_count",
+        "source_core_precursor_intersection_size",
+        "retained_dependencies_in_precursor_count",
+        "source_core_precursor_archive_categories"
+      ],
+      "partition_fingerprint": "085062dfc92c6fb1",
+      "morphism_class_count": 23,
+      "class_multiplicity_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2,
+        "9": 1,
+        "10": 2,
+        "13": 1,
+        "21": 1,
+        "35": 1,
+        "44": 1,
+        "49": 2
+      },
+      "consistent_for_every_baseline": true,
+      "projected_u_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "baseline_audits": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 134,
+          "augmented_rank": 134,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 5
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2"
+          ],
+          "equation_count": 333,
+          "total_variable_count": 140,
+          "coefficient_rank": 135,
+          "augmented_rank": 135,
+          "factorization_consistent": true,
+          "universal_morphism_coefficient_affine_dimension": 4
+        }
+      ]
+    }
+  ],
+  "full_signature_control": {
+    "blocks": [
+      "completion_in_precursor",
+      "other_completion_in_precursor",
+      "core_size_increase",
+      "retained_dependency_count",
+      "source_core_precursor_intersection_size",
+      "retained_dependencies_in_precursor_count",
+      "source_core_precursor_archive_categories",
+      "retained_dependency_archive_categories"
+    ],
+    "partition_fingerprint": "7c89bfb046474db5",
+    "morphism_class_count": 28,
+    "class_multiplicity_histogram": {
+      "1": 4,
+      "2": 5,
+      "3": 6,
+      "6": 3,
+      "9": 2,
+      "10": 2,
+      "13": 2,
+      "35": 2,
+      "49": 2
+    },
+    "consistent_for_every_baseline": true,
+    "projected_u_dimensions": [
+      8,
+      8,
+      8,
+      8,
+      6,
+      6
+    ],
+    "baseline_audits": [
+      {
+        "name": "uniform_support_control",
+        "kind": "uniform",
+        "equation_count": 333,
+        "total_variable_count": 145,
+        "coefficient_rank": 136,
+        "augmented_rank": 136,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 8
+      },
+      {
+        "name": "transitive_percolation_t_1_over_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/16",
+          "1/32",
+          "1/64"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 145,
+        "coefficient_rank": 136,
+        "augmented_rank": 136,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 8
+      },
+      {
+        "name": "transitive_percolation_t_1",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 145,
+        "coefficient_rank": 136,
+        "augmented_rank": 136,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 8
+      },
+      {
+        "name": "transitive_percolation_t_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 145,
+        "coefficient_rank": 136,
+        "augmented_rank": 136,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 8
+      },
+      {
+        "name": "generic_positive_1_2_3_5_7_11_13",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "7",
+          "11",
+          "13"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 145,
+        "coefficient_rank": 138,
+        "augmented_rank": 138,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 6
+      },
+      {
+        "name": "generic_positive_3_1_4_1_5_9_2",
+        "kind": "csg",
+        "couplings": [
+          "3",
+          "1",
+          "4",
+          "1",
+          "5",
+          "9",
+          "2"
+        ],
+        "equation_count": 333,
+        "total_variable_count": 145,
+        "coefficient_rank": 138,
+        "augmented_rank": 138,
+        "factorization_consistent": true,
+        "universal_morphism_coefficient_affine_dimension": 6
+      }
+    ],
+    "prior_morphism_class_count": 28,
+    "prior_projected_u_dimensions": [
+      8,
+      8,
+      8,
+      8,
+      6,
+      6
+    ],
+    "reproduces_prior_result": true
+  },
+  "decision": {
+    "full_signature_control_passes": true,
+    "minimal_within_declared_eight_block_vocabulary": true,
+    "minimum_block_count": 3,
+    "minimal_universal_subset_count": 12,
+    "distinct_minimal_universal_partitions": 4,
+    "essential_blocks_across_all_minimal_subsets": [],
+    "blocks_used_by_at_least_one_minimal_subset": [
+      "other_completion_in_precursor",
+      "core_size_increase",
+      "retained_dependency_count",
+      "source_core_precursor_intersection_size",
+      "retained_dependencies_in_precursor_count",
+      "source_core_precursor_archive_categories",
+      "retained_dependency_archive_categories"
+    ],
+    "maximally_compressed_minimal_subset_count": 3,
+    "maximally_compressed_morphism_class_count": 12,
+    "essential_blocks_across_maximally_compressed_subsets": [
+      "other_completion_in_precursor",
+      "source_core_precursor_intersection_size"
+    ],
+    "preferred_minimal_interface": {
+      "blocks": [
+        "other_completion_in_precursor",
+        "core_size_increase",
+        "source_core_precursor_intersection_size"
+      ],
+      "morphism_class_count": 12,
+      "projected_u_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_extension_selected": true,
+    "interpretive_limit": "minimality is proved only for subsets of the declared logical-port blocks and through the finite stage-six marked-state census"
+  },
+  "scope": "all subsets of eight canonical logical access-port feature blocks; exact two-prime rank verification for every generic-screen survivor on all six scalar baselines; readable marked transitions through stage six",
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "exact coefficient and augmented ranks decide every accepted candidate"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "blocks are projections of canonical precursor reads and invariant compatible-embedding profile sets"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN_WITH_SCOPE",
+      "note": "minimality is restricted to the declared eight-block vocabulary and finite census"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "natural labels are already quotiented and embeddings are unique in this census"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "class counts and affine dimensions are reported exactly"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "identical occurrence partitions are cached and the full signature is an independent positive control"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "failure on any baseline rejects a subset"
+    }
+  }
+}

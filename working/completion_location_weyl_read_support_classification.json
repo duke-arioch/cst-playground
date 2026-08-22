@@ -1,0 +1,1272 @@
+{
+  "experiment": "completion-read to Weyl-subalgebra support classification",
+  "unconditional_CST_layer": {
+    "root_read_patterns": {
+      "7": "first completion only",
+      "11": "second completion only",
+      "15": "both completions"
+    },
+    "what_is_derived": "Boolean access to the relevant completion record and operator completeness",
+    "what_is_not_derived": "a homomorphism from that Boolean access lattice to qutrit Weyl subalgebras",
+    "completeness_support_theorem": "Writing the centered weighted effects as A_7+A_11+A_15=0 gives A_15=-(A_7+A_11). Therefore a Weyl mode invisible to both single-completion reads cannot appear only in the both-completion response.",
+    "consequence_for_diamond_mode": "the (1,1) diamond mode responds iff at least one single-completion read is assigned access to its Weyl line"
+  },
+  "conditional_minimal_closed_read_model": {
+    "axiom": "each nontrivial single-completion read is a minimal subgroup-spanned Weyl *-subalgebra (one of four qutrit MASAs)",
+    "Weyl_lines": [
+      {
+        "name": "second_axis",
+        "representative": [
+          0,
+          1
+        ],
+        "elements": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "first_axis",
+        "representative": [
+          1,
+          0
+        ],
+        "elements": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "diamond_diagonal",
+        "representative": [
+          1,
+          1
+        ],
+        "elements": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "anti_diagonal",
+        "representative": [
+          1,
+          2
+        ],
+        "elements": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    "GL2_size": 48,
+    "involution_count": 14,
+    "ordered_line_assignments": 16,
+    "same_line_assignments": 4,
+    "distinct_line_assignments": 12,
+    "responding_noncommutative_assignments": 6,
+    "inert_noncommutative_assignments": 6,
+    "responding_commuting_same_line_assignments": 1,
+    "classification_rows": [
+      {
+        "first_read_line": "second_axis",
+        "first_representative": [
+          0,
+          1
+        ],
+        "second_read_line": "second_axis",
+        "second_representative": [
+          0,
+          1
+        ],
+        "single_read_lines_distinct": false,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": false,
+        "exchange_involution_count": 8,
+        "orientation_preserving_exchange_count": 2,
+        "orientation_reversing_exchange_count": 6,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 3,
+        "canonical_even_generator_commutator_norm": 0.0
+      },
+      {
+        "first_read_line": "second_axis",
+        "first_representative": [
+          0,
+          1
+        ],
+        "second_read_line": "first_axis",
+        "second_representative": [
+          1,
+          0
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 6.000000000000001
+      },
+      {
+        "first_read_line": "second_axis",
+        "first_representative": [
+          0,
+          1
+        ],
+        "second_read_line": "diamond_diagonal",
+        "second_representative": [
+          1,
+          1
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 6.0
+      },
+      {
+        "first_read_line": "second_axis",
+        "first_representative": [
+          0,
+          1
+        ],
+        "second_read_line": "anti_diagonal",
+        "second_representative": [
+          1,
+          2
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 6.0
+      },
+      {
+        "first_read_line": "first_axis",
+        "first_representative": [
+          1,
+          0
+        ],
+        "second_read_line": "second_axis",
+        "second_representative": [
+          0,
+          1
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 6.000000000000001
+      },
+      {
+        "first_read_line": "first_axis",
+        "first_representative": [
+          1,
+          0
+        ],
+        "second_read_line": "first_axis",
+        "second_representative": [
+          1,
+          0
+        ],
+        "single_read_lines_distinct": false,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": false,
+        "exchange_involution_count": 8,
+        "orientation_preserving_exchange_count": 2,
+        "orientation_reversing_exchange_count": 6,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 3,
+        "canonical_even_generator_commutator_norm": 0.0
+      },
+      {
+        "first_read_line": "first_axis",
+        "first_representative": [
+          1,
+          0
+        ],
+        "second_read_line": "diamond_diagonal",
+        "second_representative": [
+          1,
+          1
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 5.999999999999999
+      },
+      {
+        "first_read_line": "first_axis",
+        "first_representative": [
+          1,
+          0
+        ],
+        "second_read_line": "anti_diagonal",
+        "second_representative": [
+          1,
+          2
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 5.999999999999999
+      },
+      {
+        "first_read_line": "diamond_diagonal",
+        "first_representative": [
+          1,
+          1
+        ],
+        "second_read_line": "second_axis",
+        "second_representative": [
+          0,
+          1
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 6.0
+      },
+      {
+        "first_read_line": "diamond_diagonal",
+        "first_representative": [
+          1,
+          1
+        ],
+        "second_read_line": "first_axis",
+        "second_representative": [
+          1,
+          0
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 5.999999999999999
+      },
+      {
+        "first_read_line": "diamond_diagonal",
+        "first_representative": [
+          1,
+          1
+        ],
+        "second_read_line": "diamond_diagonal",
+        "second_representative": [
+          1,
+          1
+        ],
+        "single_read_lines_distinct": false,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": false,
+        "exchange_involution_count": 8,
+        "orientation_preserving_exchange_count": 2,
+        "orientation_reversing_exchange_count": 6,
+        "exchange_involutions": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 3,
+        "canonical_even_generator_commutator_norm": 0.0
+      },
+      {
+        "first_read_line": "diamond_diagonal",
+        "first_representative": [
+          1,
+          1
+        ],
+        "second_read_line": "anti_diagonal",
+        "second_representative": [
+          1,
+          2
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 5.999999999999999
+      },
+      {
+        "first_read_line": "anti_diagonal",
+        "first_representative": [
+          1,
+          2
+        ],
+        "second_read_line": "second_axis",
+        "second_representative": [
+          0,
+          1
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 6.0
+      },
+      {
+        "first_read_line": "anti_diagonal",
+        "first_representative": [
+          1,
+          2
+        ],
+        "second_read_line": "first_axis",
+        "second_representative": [
+          1,
+          0
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 5.999999999999999
+      },
+      {
+        "first_read_line": "anti_diagonal",
+        "first_representative": [
+          1,
+          2
+        ],
+        "second_read_line": "diamond_diagonal",
+        "second_representative": [
+          1,
+          1
+        ],
+        "single_read_lines_distinct": true,
+        "diamond_mode_visible_to_a_single_read": true,
+        "diamond_response_allowed_by_completeness": true,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": true,
+        "exchange_involution_count": 2,
+        "orientation_preserving_exchange_count": 0,
+        "orientation_reversing_exchange_count": 2,
+        "exchange_involutions": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 9,
+        "canonical_even_generator_commutator_norm": 5.999999999999999
+      },
+      {
+        "first_read_line": "anti_diagonal",
+        "first_representative": [
+          1,
+          2
+        ],
+        "second_read_line": "anti_diagonal",
+        "second_representative": [
+          1,
+          2
+        ],
+        "single_read_lines_distinct": false,
+        "diamond_mode_visible_to_a_single_read": false,
+        "diamond_response_allowed_by_completeness": false,
+        "noncommutativity_forced_if_both_centered_reads_nonzero": false,
+        "exchange_involution_count": 8,
+        "orientation_preserving_exchange_count": 2,
+        "orientation_reversing_exchange_count": 6,
+        "exchange_involutions": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "first_read_operator_system_dimension": 3,
+        "second_read_operator_system_dimension": 3,
+        "joint_generated_algebra_dimension": 3,
+        "canonical_even_generator_commutator_norm": 0.0
+      }
+    ],
+    "theorems": {
+      "same_line": "the two reads generate one three-dimensional MASA and commute",
+      "distinct_lines": "the two MASAs generate M3; any two nonzero centered Hermitian line elements fail to commute",
+      "response": "diamond backreaction occurs exactly in assignments containing the diamond line"
+    }
+  },
+  "named_controls": {
+    "existing_triangle_exchange_inversion": {
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "line_action": {
+        "second_axis": "second_axis",
+        "first_axis": "first_axis",
+        "diamond_diagonal": "diamond_diagonal",
+        "anti_diagonal": "anti_diagonal"
+      },
+      "interpretation": "fixes every Weyl line and therefore cannot itself identify two distinct completion reads with complementary MASAs"
+    },
+    "coordinate_swap": {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "determinant": 2,
+      "first_axis_image": "second_axis",
+      "second_axis_image": "first_axis",
+      "axis_model_diamond_response": false,
+      "axis_model_generates_M3": true,
+      "interpretation": "the theta P/Q clock-shift identification is quantum but Fourier-transverse to the diamond mode"
+    },
+    "responding_quantum_example": {
+      "first_line": "diamond_diagonal",
+      "second_line": "first_axis",
+      "exchange_involutions": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "generates_M3": true,
+      "diamond_response": true,
+      "interpretation": "a responding noncommutative assignment exists, but selecting its relative line alignment is extra data"
+    },
+    "equivariant_linear_incidence_bridge": {
+      "completion_exchange": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "theta_support_reflection": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "intertwiner_count": 4,
+      "intertwiners": [
+        {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "determinant": 1,
+          "first_completion_image": "second_axis",
+          "second_completion_image": "first_axis",
+          "image_pair_contains_diamond_line": false,
+          "image_lines_distinct": true
+        },
+        {
+          "matrix": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "determinant": 1,
+          "first_completion_image": "second_axis",
+          "second_completion_image": "first_axis",
+          "image_pair_contains_diamond_line": false,
+          "image_lines_distinct": true
+        },
+        {
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "determinant": 2,
+          "first_completion_image": "first_axis",
+          "second_completion_image": "second_axis",
+          "image_pair_contains_diamond_line": false,
+          "image_lines_distinct": true
+        },
+        {
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "determinant": 2,
+          "first_completion_image": "first_axis",
+          "second_completion_image": "second_axis",
+          "image_pair_contains_diamond_line": false,
+          "image_lines_distinct": true
+        }
+      ],
+      "all_send_completion_axes_to_theta_axes": true,
+      "any_contains_diamond_line": false,
+      "interpretation": "conditional on a linear exchange-equivariant identification of completion records with the theta P/Q support plane, every allowed map selects the inert complementary-axis orbit"
+    }
+  },
+  "audit": {
+    "maximum_single_line_dimension_residual": 0,
+    "distinct_pairs_failing_to_generate_M3": 0,
+    "same_pair_nonzero_canonical_commutator_failures": 0,
+    "distinct_pair_zero_canonical_commutator_failures": 0
+  },
+  "decision": {
+    "both_only_diamond_mode_allowed_by_completeness": false,
+    "raw_CST_read_lattice_selects_a_Weyl_line_assignment": false,
+    "minimal_distinct_read_algebras_force_M3": true,
+    "minimal_distinct_read_algebras_force_diamond_response": false,
+    "responding_quantum_assignments_exist": true,
+    "inert_quantum_assignments_exist": true,
+    "current_theta_clock_shift_alignment_responds": false,
+    "equivariant_linear_completion_to_theta_bridge_responds": false,
+    "conditional_inertness_under_linear_exchange_equivariant_bridge": true,
+    "general_inertness_theorem_from_current_postulates": false,
+    "missing_datum": "whether the linear exchange-equivariant completion-to-theta incidence bridge is a physical identification rather than merely the minimal candidate",
+    "verdict": "Completeness forbids the joint diamond mode from entering through the both-only cylinder. A response requires one single-completion read to carry the diamond Weyl line. Distinct minimal read algebras force noncommutative M3, but the raw access lattice does not choose their alignment. Moreover, all four linear maps intertwining completion exchange with the certified theta reflection select the complementary axes and are inert. A responding alignment therefore lies outside the minimal exchange-equivariant bridge."
+  },
+  "premortem": {
+    "analytical_test_first": "exact support theorem",
+    "observable": "Hilbert-Schmidt mode visibility",
+    "smuggled_assumption": "raw read lattice separated from conditional subalgebra closure",
+    "algorithmic_artifact": "complete finite F3 census",
+    "effect_size": "support zero/nonzero",
+    "simplest_alternative": "relative Weyl alignment remains free",
+    "falsifier": "derive the missing incidence functor"
+  },
+  "pass": true
+}

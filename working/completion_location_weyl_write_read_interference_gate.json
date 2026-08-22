@@ -1,0 +1,256 @@
+{
+  "experiment": "Weyl write-exchange loop x later cylinder-read interference",
+  "analytic_identity": {
+    "write_orders": "U=W_g W_h, V=W_h W_g",
+    "central_loop": "U=chi(g,h)V",
+    "archive_output": "U rho U^dagger = V rho V^dagger",
+    "complete_interferometer": "L_+/-=(U+/-V)/2, so p(s,+/-)=|chi+/-1|^2 p(s)/4",
+    "consequence": "the order port detects chi but factorizes from every later archive-only cylinder POVM"
+  },
+  "quantum_triangle": {
+    "name": "noncommuting M3 cylinder triangle",
+    "baselines": [
+      {
+        "name": "uniform_support_control",
+        "kind": "uniform",
+        "epsilon": 0.03571428571428571,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.07142857142857142,
+        "maximum_conditional_cylinder_residual": 1.1102230246251565e-16
+      },
+      {
+        "name": "transitive_percolation_t_1_over_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/16",
+          "1/32",
+          "1/64"
+        ],
+        "epsilon": 0.027777777777777776,
+        "effect_completeness_residual": 2.220446049250313e-16,
+        "minimum_effect_eigenvalue": 0.04938271604938271,
+        "maximum_conditional_cylinder_residual": 1.3877787807814457e-16
+      },
+      {
+        "name": "transitive_percolation_t_1",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "epsilon": 0.0625,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.0625,
+        "maximum_conditional_cylinder_residual": 1.6653345369377348e-16
+      },
+      {
+        "name": "transitive_percolation_t_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "epsilon": 0.08541492280847592,
+        "effect_completeness_residual": 1.1102230246251565e-16,
+        "minimum_effect_eigenvalue": 0.012345679012345678,
+        "maximum_conditional_cylinder_residual": 2.7755575615628914e-16
+      },
+      {
+        "name": "generic_positive_1_2_3_5_7_11_13",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "7",
+          "11",
+          "13"
+        ],
+        "epsilon": 0.09253283304251554,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.018518518518518517,
+        "maximum_conditional_cylinder_residual": 2.220446049250313e-16
+      },
+      {
+        "name": "generic_positive_3_1_4_1_5_9_2",
+        "kind": "csg",
+        "couplings": [
+          "3",
+          "1",
+          "4",
+          "1",
+          "5",
+          "9",
+          "2"
+        ],
+        "epsilon": 0.06875,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.025,
+        "maximum_conditional_cylinder_residual": 2.220446049250313e-16
+      }
+    ],
+    "test_states": 19,
+    "ordered_write_pairs_per_baseline": 81,
+    "tested_state_pair_baseline_cells": 9234,
+    "nontrivial_ordered_write_pairs_counted_with_baseline_multiplicity": 288,
+    "maximum_projective_loop_residual": 9.550499576785472e-16,
+    "maximum_order_output_density_residual": 5.11975649256e-16,
+    "maximum_retained_record_cylinder_marginal_residual": 1.1102230246251565e-16,
+    "largest_order_port_probability_shift_from_trivial_loop": 0.7500000000000003,
+    "maximum_complete_port_factorization_residual": 2.7755575615628914e-16,
+    "maximum_complete_port_cylinder_marginal_residual": 1.6653345369377348e-16,
+    "maximum_conditional_cylinder_distribution_residual": 2.7755575615628914e-16,
+    "maximum_order_port_cylinder_correlation": 1.6653345369377348e-16,
+    "minimum_effect_eigenvalue": 0.012345679012345678,
+    "maximum_required_residual": 9.550499576785472e-16,
+    "pass": true
+  },
+  "commuting_control": {
+    "name": "diagonal commuting cylinder control",
+    "baselines": [
+      {
+        "name": "uniform_support_control",
+        "kind": "uniform",
+        "epsilon": 0.03571428571428571,
+        "effect_completeness_residual": 2.220446049250313e-16,
+        "minimum_effect_eigenvalue": 0.07142857142857142,
+        "maximum_conditional_cylinder_residual": 1.1102230246251565e-16
+      },
+      {
+        "name": "transitive_percolation_t_1_over_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/16",
+          "1/32",
+          "1/64"
+        ],
+        "epsilon": 0.027777777777777776,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.04938271604938271,
+        "maximum_conditional_cylinder_residual": 1.1102230246251565e-16
+      },
+      {
+        "name": "transitive_percolation_t_1",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "epsilon": 0.0625,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.0625,
+        "maximum_conditional_cylinder_residual": 1.6653345369377348e-16
+      },
+      {
+        "name": "transitive_percolation_t_2",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "epsilon": 0.1111111111111111,
+        "effect_completeness_residual": 1.1102230246251565e-16,
+        "minimum_effect_eigenvalue": 0.012345679012345678,
+        "maximum_conditional_cylinder_residual": 2.7755575615628914e-16
+      },
+      {
+        "name": "generic_positive_1_2_3_5_7_11_13",
+        "kind": "csg",
+        "couplings": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "7",
+          "11",
+          "13"
+        ],
+        "epsilon": 0.09259259259259259,
+        "effect_completeness_residual": 1.1102230246251565e-16,
+        "minimum_effect_eigenvalue": 0.018518518518518517,
+        "maximum_conditional_cylinder_residual": 2.7755575615628914e-16
+      },
+      {
+        "name": "generic_positive_3_1_4_1_5_9_2",
+        "kind": "csg",
+        "couplings": [
+          "3",
+          "1",
+          "4",
+          "1",
+          "5",
+          "9",
+          "2"
+        ],
+        "epsilon": 0.06875,
+        "effect_completeness_residual": 0.0,
+        "minimum_effect_eigenvalue": 0.025,
+        "maximum_conditional_cylinder_residual": 1.6653345369377348e-16
+      }
+    ],
+    "test_states": 19,
+    "ordered_write_pairs_per_baseline": 81,
+    "tested_state_pair_baseline_cells": 9234,
+    "nontrivial_ordered_write_pairs_counted_with_baseline_multiplicity": 288,
+    "maximum_projective_loop_residual": 9.550499576785472e-16,
+    "maximum_order_output_density_residual": 5.11975649256e-16,
+    "maximum_retained_record_cylinder_marginal_residual": 1.1102230246251565e-16,
+    "largest_order_port_probability_shift_from_trivial_loop": 0.7500000000000003,
+    "maximum_complete_port_factorization_residual": 2.7755575615628914e-16,
+    "maximum_complete_port_cylinder_marginal_residual": 2.220446049250313e-16,
+    "maximum_conditional_cylinder_distribution_residual": 2.7755575615628914e-16,
+    "maximum_order_port_cylinder_correlation": 1.1102230246251565e-16,
+    "minimum_effect_eigenvalue": 0.012345679012345678,
+    "maximum_required_residual": 9.550499576785472e-16,
+    "pass": true
+  },
+  "decision": {
+    "intrinsic_Weyl_write_loop_exists": true,
+    "loop_has_order_one_interferometer_signal": true,
+    "later_noncommuting_cylinder_read_detects_loop_phase": false,
+    "complete_ports_change_cylinder_growth_marginal": false,
+    "commuting_control_is_excluded": false,
+    "reason": "the Weyl commutator is central, so the order degree of freedom factorizes from the final archive state",
+    "what_would_be_new_physics": "discarding/postselecting an order port, identifying a port with a geometric child, or supplying a joint order-archive effect",
+    "verdict": "The write loop carries a genuine phase and a complete order interferometer can read it, but the phase cannot backreact through the existing cylinder POVM. The noncommuting triangle and commuting control give the same null geometric result."
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: central factorization proved and enumerated",
+    "observable": "CLEAN: complete cylinder marginal is the physical decision observable",
+    "smuggled_assumption": "CLEAN: no port discarded or geometrically reinterpreted",
+    "algorithmic_artifact": "CLEAN: all finite group pairs are exact",
+    "effect_size": "CLEAN: port signal is order one while cylinder redistribution is zero",
+    "simplest_alternative": "CLEAN: phase lives only in the order factor",
+    "falsifier": "CLEAN: any nonzero complete-port cylinder redistribution"
+  },
+  "pass": true
+}

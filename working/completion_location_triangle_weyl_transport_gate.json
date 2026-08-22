@@ -1,0 +1,92 @@
+{
+  "experiment": "three-cylinder triangle x support-Weyl transport gate",
+  "certified_archive_input": {
+    "group": "Z3 x Z3",
+    "Weyl_convention": "W_(f,p)=X^f Z^p",
+    "cocycle": "sigma(g,h)=omega^(p_g f_h)",
+    "completion_exchange_action": "(f,p)->(-f,-p)"
+  },
+  "quantum_triangle": {
+    "name": "exchange-covariant noncommuting qutrit triangle",
+    "archive_required_transport": {
+      "operator_triangle_residual": 0.0,
+      "transported_triangle_residual": 2.237726045655905e-16,
+      "projective_Weyl_product_residual": 8.151100658358536e-16,
+      "adjoint_composition_residual": 6.661338147750939e-16,
+      "completion_exchange_transport_square_residual": 3.002224531865041e-16,
+      "minimum_test_effect_eigenvalue": 0.25,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 8.881784197001252e-16,
+      "positive_sqrt_transport_covariance_residual": 5.558049685633556e-16,
+      "transported_Lueder_completeness_residual": 9.992007221626409e-16,
+      "maximum_residual": 9.992007221626409e-16,
+      "pass": true
+    },
+    "fixed_frame_tests": {
+      "Weyl_invariance_residual": 3.0,
+      "worst_best_three_outcome_permutation_residual": 1.4999999999999998,
+      "nonidentity_frames_with_no_exact_outcome_permutation": 8,
+      "Weyl_twirl_to_trace_residual": 9.868649107779169e-17,
+      "twirled_centered_response_norm": 1.221183023420714e-16,
+      "nontrivial_fixed_frame_read_pass": false
+    },
+    "algebra_tests": {
+      "first_second_commutator_frobenius_norm": 3.0,
+      "generated_algebra_dimension": 9,
+      "commutant_dimension": 1,
+      "Weyl_adjoint_orbit_linear_span_dimension": 4,
+      "maximum_cross_frame_orbit_commutator_frobenius_norm": 3.0,
+      "irreducible_read_postulate_pass": true
+    }
+  },
+  "commuting_control": {
+    "name": "exchange-covariant diagonal commuting control",
+    "archive_required_transport": {
+      "operator_triangle_residual": 0.0,
+      "transported_triangle_residual": 0.0,
+      "projective_Weyl_product_residual": 8.151100658358536e-16,
+      "adjoint_composition_residual": 6.661338147750939e-16,
+      "completion_exchange_transport_square_residual": 2.220446049250313e-16,
+      "minimum_test_effect_eigenvalue": 0.25,
+      "effect_completeness_residual": 0.0,
+      "Lueder_completeness_residual": 2.220446049250313e-16,
+      "positive_sqrt_transport_covariance_residual": 2.2887833992611187e-16,
+      "transported_Lueder_completeness_residual": 2.220446049250313e-16,
+      "maximum_residual": 8.151100658358536e-16,
+      "pass": true
+    },
+    "fixed_frame_tests": {
+      "Weyl_invariance_residual": 3.0,
+      "worst_best_three_outcome_permutation_residual": 1.0000000000000004,
+      "nonidentity_frames_with_no_exact_outcome_permutation": 6,
+      "Weyl_twirl_to_trace_residual": 9.868649107779169e-17,
+      "twirled_centered_response_norm": 1.221183023420714e-16,
+      "nontrivial_fixed_frame_read_pass": false
+    },
+    "algebra_tests": {
+      "first_second_commutator_frobenius_norm": 0.0,
+      "generated_algebra_dimension": 3,
+      "commutant_dimension": 3,
+      "Weyl_adjoint_orbit_linear_span_dimension": 2,
+      "maximum_cross_frame_orbit_commutator_frobenius_norm": 0.0,
+      "irreducible_read_postulate_pass": false
+    }
+  },
+  "decision": {
+    "functorial_transport_and_interchanger_squares": "BOTH PASS",
+    "three_public_cylinder_labels_close_under_full_Weyl_action": false,
+    "discarding_the_frame_by_full_Weyl_invariance": "KILLS BOTH CENTERED RESPONSES",
+    "irreducibility_would_select_M3": true,
+    "irreducibility_is_derived_by_archive_functoriality": false,
+    "noncommutativity_selected_by_the_certified_combined_structure": false,
+    "verdict": "The projective Weyl cocycle is visible in vector transport but its phase cancels in adjoint transport of effects. Consequently the noncommuting triangle and the commuting control obey the same archive functoriality and completion-exchange squares. Demanding a fixed Weyl-invariant read instead twirls either centered response to zero. Only an additional irreducibility/faithful-read axiom selects M3, so this coupling does not yet derive quantum noncommutativity from CST."
+  },
+  "premortem": {
+    "analytical_identity": "Ad(W_g)Ad(W_h)=Ad(W_(g+h)) because the projective cocycle is central",
+    "public_label_check": "all six permutations of the three fixed cylinder outcomes were tested",
+    "commuting_control": "carried through every archive-required square",
+    "smuggled_assumption_check": "irreducibility is reported as an optional postulate, not a consequence",
+    "falsifier": "selection required the commuting control to fail an independently certified archive square"
+  },
+  "pass": true
+}

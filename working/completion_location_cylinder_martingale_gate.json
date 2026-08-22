@@ -1,0 +1,198 @@
+{
+  "experiment": "all-stage cylinder martingale and operator-algebra audit",
+  "port_identification_lemma": {
+    "root_order": "K2,2 with lower events 0,1 and completion events 2,3",
+    "marked_completion": 2,
+    "other_completion": 3,
+    "minimal_ideal_with_marked_only": 7,
+    "minimal_ideal_with_both_completions": 15,
+    "required_domain_guard": "c = marked completion lies in precursor",
+    "guard_was_constant_true_in_finite_census": true,
+    "proof_steps": [
+      "impose c=1: the precursor contains marked completion 2 and hence its ancestors 0,1",
+      "b=0 with i=3 therefore fixes the source-core intersection to {0,1,2}",
+      "b=1 with i=4 therefore fixes the source-core intersection to {0,1,2,3}",
+      "d=1 means zero retained dependencies; dependency closure therefore forbids any precursor event outside the source core",
+      "the two guarded active ports consequently force supports 7 and 15 at every stage"
+    ],
+    "uses_dependency_closure_definition": true,
+    "finite_census_supports": [
+      7,
+      15
+    ],
+    "finite_census_active_occurrences": 792,
+    "finite_census_contains_newborn_support": false,
+    "finite_census_matches_lemma": true,
+    "unguarded_three_coordinate_all_stage_identification_proved": false,
+    "unguarded_failure_mode": "a future incidence-span read could omit the marked completion while sharing (b,d,i); the finite census does not exclude it",
+    "guarded_four_field_all_stage_identification_proved": true
+  },
+  "csg_normalization_certificate": [
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "canonical_parent_states_checked": 49,
+      "normalization_equals_lambda_n_0": true
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "canonical_parent_states_checked": 49,
+      "normalization_equals_lambda_n_0": true
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "canonical_parent_states_checked": 49,
+      "normalization_equals_lambda_n_0": true
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "canonical_parent_states_checked": 49,
+      "normalization_equals_lambda_n_0": true
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "canonical_parent_states_checked": 49,
+      "normalization_equals_lambda_n_0": true
+    }
+  ],
+  "martingale_definition": {
+    "increments": [
+      "+1/q_- on support 7",
+      "-1/q_+ on support 15",
+      "0 on every other transition"
+    ],
+    "conditional_mean": "0 exactly at every parent",
+    "quadratic_variation_rate": "Z_4^2 (1/W_- + 1/W_+) / lambda(n,0)",
+    "general_limit_variance": "Z_4^2 (1/W_- + 1/W_+) sum_{n=4}^infinity 1/lambda(n,0)"
+  },
+  "transitive_percolation": [
+    {
+      "t": "1/2",
+      "lambda_n_0": "(1+1/2)^n",
+      "root_normalization": "81/16",
+      "root_weights": [
+        "9/8",
+        "9/16"
+      ],
+      "stage4_variance": "27/2",
+      "cumulative_variance_through_parent_stage7": "65/2",
+      "remaining_variance_after_parent_stage7": "8",
+      "limiting_variance": "81/2",
+      "finite_positive_limit": true
+    },
+    {
+      "t": "1",
+      "lambda_n_0": "(1+1)^n",
+      "root_normalization": "16",
+      "root_weights": [
+        "4",
+        "4"
+      ],
+      "stage4_variance": "8",
+      "cumulative_variance_through_parent_stage7": "15",
+      "remaining_variance_after_parent_stage7": "1",
+      "limiting_variance": "16",
+      "finite_positive_limit": true
+    },
+    {
+      "t": "2",
+      "lambda_n_0": "(1+2)^n",
+      "root_normalization": "81",
+      "root_weights": [
+        "18",
+        "36"
+      ],
+      "stage4_variance": "27/4",
+      "cumulative_variance_through_parent_stage7": "10",
+      "remaining_variance_after_parent_stage7": "1/8",
+      "limiting_variance": "81/8",
+      "finite_positive_limit": true
+    }
+  ],
+  "generic_prefixes": [
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "root_normalization": "54",
+      "root_weights": [
+        "13",
+        "20"
+      ],
+      "quadratic_variation_constant": "24057/65",
+      "exact_variance_through_parent_stage6": "359964/33839",
+      "continuation_assumption": "all later couplings are nonnegative",
+      "t2_positive": true,
+      "tail_bound_from_parent_stage7": "2673/65",
+      "finite_nonzero_limit_for_every_nonnegative_continuation": true
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "root_normalization": "40",
+      "root_weights": [
+        "10",
+        "11"
+      ],
+      "quadratic_variation_constant": "3360/11",
+      "exact_variance_through_parent_stage6": "34356/2783",
+      "continuation_assumption": "all later couplings are nonnegative",
+      "t2_positive": true,
+      "tail_bound_from_parent_stage7": "280/11",
+      "finite_nonzero_limit_for_every_nonnegative_continuation": true
+    }
+  ],
+  "convergence_classification": {
+    "nonnegative_couplings_with_any_tk_positive_for_k_at_least_2": "finite nonzero quadratic variation; L2 convergence to a nondegenerate boundary random variable",
+    "only_t0_and_t1_available_with_t1_positive": "lambda(n,0) grows linearly and quadratic variation diverges logarithmically",
+    "only_t0_positive": "quadratic variation diverges linearly"
+  },
+  "operator_completeness_no_go": {
+    "two_active_channel_equation": "p_- K_- + p_+ K_+ = 0",
+    "positive_probability_solution": "K_+ = -(p_-/p_+) K_-",
+    "bell_causal_ratio": "p_-/p_+ = W_-/W_+ is spectator independent",
+    "commutator": "[K_-,K_+] = 0",
+    "noncommuting_two_channel_instrument_possible": false,
+    "fixed_seed_consequence": "the unique extension remains in span{I,A}; all archive increments are proportional to the seed generator A",
+    "minimum_escape_routes": [
+      "activate at least three channels with an operator-valued zero-sum relation",
+      "or introduce state-dependent archive transport/conjugation as additional physical structure"
+    ]
+  },
+  "decision": {
+    "all_stage_three_coordinate_identification_proved": false,
+    "all_stage_identification_with_marked_completion_guard_proved": true,
+    "strictly_positive_csg_archive_freezes_to_boundary_variable": true,
+    "boundary_variable_nontrivial": true,
+    "minimal_two_channel_archive_is_noncommutative": false,
+    "minimal_law_is_classical_abelian_martingale": true,
+    "minimal_law_alone_reaches_quantum_gravity": false,
+    "next_required_structural_change": "a third active archive channel or a derived state-dependent transport capable of supporting noncommuting operators"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "normalization and variance are evaluated by exact identities rather than simulation"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "predictable quadratic variation is intrinsic to the martingale filtration"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN_WITH_SCOPE",
+      "note": "nonnegative CSG couplings and the dependency-closed core definition are explicit"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "the law and variance depend on cylinder ideals and CSG normalization, not natural labels"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "exact finite positive limiting variances are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLASSICAL_SCORE_CONFIRMED",
+      "note": "two-channel operator completeness forces an Abelian archive"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "the port lemma, convergence class and commutator are explicit pass/fail statements"
+    }
+  }
+}

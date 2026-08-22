@@ -1,0 +1,3358 @@
+{
+  "experiment": "exact Bell-family classification of joint-read diamond response",
+  "ansatz": "W_s=w_s(I+epsilon f_[intrinsic read class] H); normalize by the parent operator sum; unread normalized effects require f_s=sum_t p_t f_t",
+  "exact_Bell_identity": "parent normalizers cancel from ratios and the intrinsic factors for A and B are unchanged under spectator deletion",
+  "constant_solution_is_gauge": "f_class=constant multiplies every unnormalized outcome by the same archive operator and cancels completely on normalization",
+  "maximum_parent_stage": 7,
+  "parent_counts": {
+    "4": 1,
+    "5": 5,
+    "6": 32,
+    "7": 243
+  },
+  "intrinsic_read_class_count": 1622,
+  "class_count_by_minimum_stage": {
+    "4": 5,
+    "5": 25,
+    "6": 173,
+    "7": 1419
+  },
+  "both_read_class_count_by_minimum_stage": {
+    "4": 1,
+    "5": 9,
+    "6": 79,
+    "7": 766
+  },
+  "same_stage_nonfull_both_read_witnesses": [],
+  "rank_census": [
+    {
+      "horizon": 4,
+      "variable_count": 5,
+      "stacked_equation_count": 48,
+      "stacked_modular_ranks": [
+        4,
+        4
+      ],
+      "stacked_nullities": [
+        1,
+        1
+      ],
+      "stacked_physical_nullities_after_constant_gauge": [
+        0,
+        0
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "variable_count": 5,
+          "equation_count": 6,
+          "modular_ranks": [
+            4,
+            4
+          ],
+          "nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "horizon": 5,
+      "variable_count": 30,
+      "stacked_equation_count": 400,
+      "stacked_modular_ranks": [
+        29,
+        29
+      ],
+      "stacked_nullities": [
+        1,
+        1
+      ],
+      "stacked_physical_nullities_after_constant_gauge": [
+        0,
+        0
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "variable_count": 30,
+          "equation_count": 50,
+          "modular_ranks": [
+            25,
+            25
+          ],
+          "nullities": [
+            5,
+            5
+          ],
+          "physical_nullities_after_constant_gauge": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "horizon": 6,
+      "variable_count": 203,
+      "stacked_equation_count": 3600,
+      "stacked_modular_ranks": [
+        201,
+        201
+      ],
+      "stacked_nullities": [
+        2,
+        2
+      ],
+      "stacked_physical_nullities_after_constant_gauge": [
+        1,
+        1
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "variable_count": 203,
+          "equation_count": 450,
+          "modular_ranks": [
+            151,
+            151
+          ],
+          "nullities": [
+            52,
+            52
+          ],
+          "physical_nullities_after_constant_gauge": [
+            51,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "horizon": 7,
+      "variable_count": 1622,
+      "stacked_equation_count": 37176,
+      "stacked_modular_ranks": [
+        1587,
+        1587
+      ],
+      "stacked_nullities": [
+        35,
+        35
+      ],
+      "stacked_physical_nullities_after_constant_gauge": [
+        34,
+        34
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "variable_count": 1622,
+          "equation_count": 4647,
+          "modular_ranks": [
+            1047,
+            1047
+          ],
+          "nullities": [
+            575,
+            575
+          ],
+          "physical_nullities_after_constant_gauge": [
+            574,
+            574
+          ]
+        }
+      ]
+    }
+  ],
+  "unique_stage_six_direction": {
+    "horizon": 6,
+    "variable_count": 203,
+    "equation_count_including_gauge_fix": 3601,
+    "exact_physical_direction_dimension": 1,
+    "integer_coefficient_value_set": [
+      -1,
+      0,
+      1
+    ],
+    "maximum_absolute_integer_coefficient": 1,
+    "active_class_count": 2,
+    "active_classes": [
+      {
+        "coefficient": "1",
+        "core_stage": 5,
+        "support_size": 5,
+        "old_support_size": 4,
+        "boundary_incidence_counts": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "boundary_incidence_total": 2,
+        "read_pattern": [
+          true,
+          true
+        ],
+        "occurrence_count_through_stage_6": 1,
+        "sample_occurrences": [
+          {
+            "stage": 6,
+            "parent_mask": 1852,
+            "support": 47,
+            "full_parent": false,
+            "both_readable": true
+          }
+        ]
+      },
+      {
+        "coefficient": "-1",
+        "core_stage": 5,
+        "support_size": 5,
+        "old_support_size": 4,
+        "boundary_incidence_counts": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "boundary_incidence_total": 1,
+        "read_pattern": [
+          true,
+          true
+        ],
+        "occurrence_count_through_stage_6": 1,
+        "sample_occurrences": [
+          {
+            "stage": 6,
+            "parent_mask": 1852,
+            "support": 31,
+            "full_parent": false,
+            "both_readable": true
+          }
+        ]
+      }
+    ],
+    "uniform_baseline_responding_parent_count": 1,
+    "uniform_baseline_response_rows": [
+      {
+        "parent_mask": 1852,
+        "mean_potential": "0",
+        "nonzero_response_count": 2,
+        "responses": [
+          {
+            "support": 31,
+            "relative_response": "-1",
+            "both_readable": true,
+            "full_parent": false
+          },
+          {
+            "support": 47,
+            "relative_response": "1",
+            "both_readable": true,
+            "full_parent": false
+          }
+        ]
+      }
+    ],
+    "strict_positive_epsilon_control": "1/2",
+    "strict_positive_factor_lower_bound": "1/2"
+  },
+  "unique_stage_six_sequential_sewing": {
+    "spacelike_two_birth_comparison_count": 2376,
+    "exact_polynomial_violation_count": 24,
+    "maximum_residual_numerator": 1,
+    "first_witness": {
+      "base_stage": 5,
+      "parent_mask": 924,
+      "support_A": 1,
+      "support_B": 31,
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "f_A": "0",
+      "f_B": "0",
+      "f_B_after_A": "-1",
+      "f_A_after_B": "0",
+      "mean_after_A": "0",
+      "mean_after_B": "0",
+      "polynomial_residual_coefficients": [
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    "unique_stage_six_direction_passes_sequential_sewing": false
+  },
+  "linear_sewing_row_counts_by_resulting_parent_stage": {
+    "5": 152,
+    "6": 2112,
+    "7": 32296
+  },
+  "bell_locality_plus_sequential_sewing_rank_census": [
+    {
+      "horizon": 4,
+      "variable_count": 5,
+      "locality_equation_count": 48,
+      "linear_sewing_equation_count": 0,
+      "combined_modular_ranks": [
+        4,
+        4
+      ],
+      "combined_nullities": [
+        1,
+        1
+      ],
+      "physical_nullities_after_constant_gauge": [
+        0,
+        0
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "locality_equation_count": 6,
+          "linear_sewing_equation_count": 0,
+          "combined_modular_ranks": [
+            4,
+            4
+          ],
+          "combined_nullities": [
+            1,
+            1
+          ],
+          "physical_nullities_after_constant_gauge": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "horizon": 5,
+      "variable_count": 30,
+      "locality_equation_count": 400,
+      "linear_sewing_equation_count": 152,
+      "combined_modular_ranks": [
+        29,
+        29
+      ],
+      "combined_nullities": [
+        1,
+        1
+      ],
+      "physical_nullities_after_constant_gauge": [
+        0,
+        0
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "locality_equation_count": 50,
+          "linear_sewing_equation_count": 19,
+          "combined_modular_ranks": [
+            28,
+            28
+          ],
+          "combined_nullities": [
+            2,
+            2
+          ],
+          "physical_nullities_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "horizon": 6,
+      "variable_count": 203,
+      "locality_equation_count": 3600,
+      "linear_sewing_equation_count": 2264,
+      "combined_modular_ranks": [
+        202,
+        202
+      ],
+      "combined_nullities": [
+        1,
+        1
+      ],
+      "physical_nullities_after_constant_gauge": [
+        0,
+        0
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "locality_equation_count": 450,
+          "linear_sewing_equation_count": 283,
+          "combined_modular_ranks": [
+            196,
+            196
+          ],
+          "combined_nullities": [
+            7,
+            7
+          ],
+          "physical_nullities_after_constant_gauge": [
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "horizon": 7,
+      "variable_count": 1622,
+      "locality_equation_count": 37176,
+      "linear_sewing_equation_count": 34560,
+      "combined_modular_ranks": [
+        1621,
+        1621
+      ],
+      "combined_nullities": [
+        1,
+        1
+      ],
+      "physical_nullities_after_constant_gauge": [
+        0,
+        0
+      ],
+      "baseline_results": [
+        {
+          "name": "uniform_support_control",
+          "kind": "uniform",
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1_over_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "transitive_percolation_t_2",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "1"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "7",
+            "11",
+            "13",
+            "17"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "1"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        },
+        {
+          "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+          "kind": "csg",
+          "couplings": [
+            "3",
+            "1",
+            "4",
+            "1",
+            "5",
+            "9",
+            "2",
+            "17"
+          ],
+          "locality_equation_count": 4647,
+          "linear_sewing_equation_count": 4320,
+          "combined_modular_ranks": [
+            1582,
+            1582
+          ],
+          "combined_nullities": [
+            40,
+            40
+          ],
+          "physical_nullities_after_constant_gauge": [
+            39,
+            39
+          ]
+        }
+      ]
+    }
+  ],
+  "baseline_selected_stage_five_directions": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -1,
+        0,
+        1
+      ],
+      "maximum_absolute_integer_coefficient": 1,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-1",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64",
+        "1/128"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -2,
+        0,
+        9
+      ],
+      "maximum_absolute_integer_coefficient": 9,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-2/9",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -1,
+        0,
+        4
+      ],
+      "maximum_absolute_integer_coefficient": 4,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-1/4",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64",
+        "128"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -2,
+        0,
+        9
+      ],
+      "maximum_absolute_integer_coefficient": 9,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-2/9",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "1"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -20,
+        0,
+        83
+      ],
+      "maximum_absolute_integer_coefficient": 83,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-20/83",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "17"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -20,
+        0,
+        83
+      ],
+      "maximum_absolute_integer_coefficient": 83,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-20/83",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "1"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -11,
+        0,
+        52
+      ],
+      "maximum_absolute_integer_coefficient": 52,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-11/52",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "17"
+      ],
+      "active_class_count": 2,
+      "integer_coefficient_value_set": [
+        -11,
+        0,
+        52
+      ],
+      "maximum_absolute_integer_coefficient": 52,
+      "active_classes": [
+        {
+          "coefficient": "1",
+          "core_stage": 4,
+          "support_size": 4,
+          "old_support_size": 4,
+          "boundary_incidence_total": 2,
+          "read_pattern": [
+            true,
+            true
+          ]
+        },
+        {
+          "coefficient": "-11/52",
+          "core_stage": 5,
+          "support_size": 5,
+          "old_support_size": 4,
+          "boundary_incidence_total": 0,
+          "read_pattern": [
+            true,
+            true
+          ]
+        }
+      ],
+      "exact_polynomial_sewing_audit": {
+        "spacelike_two_birth_comparison_count": 21,
+        "exact_polynomial_violation_count": 0,
+        "maximum_residual_numerator": 0,
+        "first_witness": null,
+        "unique_stage_six_direction_passes_sequential_sewing": true
+      }
+    }
+  ],
+  "baseline_selected_stage_five_extension_gate": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64",
+        "1/128"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64",
+        "128"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "1"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "17"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "1"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "17"
+      ],
+      "horizons": [
+        {
+          "horizon": 6,
+          "variable_count": 203,
+          "coefficient_ranks": [
+            197,
+            197
+          ],
+          "augmented_ranks": [
+            198,
+            198
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        },
+        {
+          "horizon": 7,
+          "variable_count": 1622,
+          "coefficient_ranks": [
+            1583,
+            1583
+          ],
+          "augmented_ranks": [
+            1584,
+            1584
+          ],
+          "consistent": false,
+          "extension_dimensions": null
+        }
+      ],
+      "extends_through_stage_7": false
+    }
+  ],
+  "per_baseline_projective_persistence_gate": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64",
+        "1/128"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64",
+        "128"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13__t7_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "1"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13__t7_17",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "17"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2__t7_1",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "1"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2__t7_17",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "17"
+      ],
+      "transitions": [
+        {
+          "source_horizon": 6,
+          "target_horizon": 5,
+          "source_solution_nullities": [
+            7,
+            7
+          ],
+          "zero_restriction_nullities": [
+            6,
+            6
+          ],
+          "restriction_image_dimensions": [
+            1,
+            1
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            0,
+            0
+          ]
+        },
+        {
+          "source_horizon": 7,
+          "target_horizon": 6,
+          "source_solution_nullities": [
+            40,
+            40
+          ],
+          "zero_restriction_nullities": [
+            38,
+            38
+          ],
+          "restriction_image_dimensions": [
+            2,
+            2
+          ],
+          "physical_restriction_image_dimensions_after_constant_gauge": [
+            1,
+            1
+          ]
+        }
+      ],
+      "only_constant_gauge_persists_backward": false
+    }
+  ],
+  "persistent_stage_six_modular_profile": {
+    "name": "uniform_support_control",
+    "kind": "uniform",
+    "source_horizon": 7,
+    "target_horizon": 6,
+    "prime_profiles": [
+      {
+        "prime": 1000000007,
+        "source_rank": 1582,
+        "source_nullity": 40,
+        "gauged_restriction_rank": 1,
+        "active_target_class_count": 2,
+        "distinct_nonzero_residues": 2
+      },
+      {
+        "prime": 1000000009,
+        "source_rank": 1582,
+        "source_nullity": 40,
+        "gauged_restriction_rank": 1,
+        "active_target_class_count": 2,
+        "distinct_nonzero_residues": 2
+      }
+    ],
+    "active_support_agrees_between_primes": true,
+    "active_classes": [
+      {
+        "normalized_residues": [
+          1,
+          1
+        ],
+        "core_stage": 5,
+        "support_size": 5,
+        "old_support_size": 4,
+        "boundary_incidence_total": 1,
+        "boundary_incidence_counts": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "read_pattern": [
+          true,
+          true
+        ]
+      },
+      {
+        "normalized_residues": [
+          1000000006,
+          1000000008
+        ],
+        "core_stage": 6,
+        "support_size": 6,
+        "old_support_size": 4,
+        "boundary_incidence_total": 0,
+        "boundary_incidence_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "read_pattern": [
+          true,
+          true
+        ]
+      }
+    ],
+    "integer_plus_minus_one_lift_exists": true,
+    "exact_integer_lift_audit": {
+      "spacelike_two_birth_comparison_count": 297,
+      "exact_polynomial_violation_count": 0,
+      "maximum_residual_numerator": 0,
+      "first_witness": null,
+      "unique_stage_six_direction_passes_sequential_sewing": true,
+      "read_locality_exact_lift_passes": true
+    }
+  },
+  "root_constraint_ablation": {
+    "root_locality_rows_removed": true,
+    "variable_count": 1622,
+    "equation_count": 37128,
+    "modular_ranks": [
+      1587,
+      1587
+    ],
+    "nullities": [
+      35,
+      35
+    ],
+    "physical_nullities_after_constant_gauge": [
+      34,
+      34
+    ]
+  },
+  "decision": {
+    "intrinsic_read_class_determines_read_pattern": true,
+    "same_stage_nonfull_both_read_class_count": 0,
+    "every_tested_baseline_has_only_constant_gauge_at_stage_7": false,
+    "universal_extended_baseline_stack_has_only_constant_gauge": false,
+    "nonzero_exact_Bell_local_both_read_backreaction_exists_for_at_least_one_baseline": true,
+    "nonzero_baseline_independent_backreaction_exists": true,
+    "nonzero_backreaction_survives_linear_sequential_sewing": false,
+    "baseline_selected_linear_directions_survive_sewing": true,
+    "baseline_selected_stage_five_directions_pass_exact_polynomial_sewing": true,
+    "baseline_selected_stage_five_directions_extend_through_stage_7": false,
+    "only_constant_gauge_persists_under_tested_horizon_restrictions": false,
+    "baseline_independent_bell_plus_sewing_physical_nullity_zero_through_stage_7": true,
+    "all_depth_no_go_proved": false,
+    "isolated_fixed_coupling_nonlinear_solutions_excluded": false,
+    "uniform_persistent_stage_six_integer_lift_passes_exact_read_locality_and_sewing": true,
+    "stage_seven_has_nontrivial_projective_image_on_stage_six": true,
+    "finite_horizon_supports_inductive_all_depth_no_go": false,
+    "scope": "conditional on the derived minimal interface in which the diamond Weyl mode is invisible to zero- and single-completion reads, and on the established register-aware Bell normal form",
+    "next": "construct an exact rational stage-seven extension of the persistent uniform stage-six profile and solve its quadratic and cubic sewing constraints"
+  },
+  "premortem": {
+    "analytical_test_first": "the finite system tests the triangular induction suggested by Bell locality and the unique root joint-read class",
+    "observable": "intrinsic precursor plus retained old archive and exact two-record read pattern",
+    "no_smuggling": "the both-read-only restriction is reported as the scope of the previously derived minimal interface",
+    "artifact_control": "ambient new spectators are deleted before canonical read classes are formed",
+    "effect_size": "exact modular nullity over two primes",
+    "alternative": "the parent-context direction is excluded by the Bell normal form and separately fails the exact Bell cross identity",
+    "falsifier": "physical nullity above zero or a same-stage nonfull jointly readable class"
+  }
+}

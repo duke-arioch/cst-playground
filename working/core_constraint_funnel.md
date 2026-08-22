@@ -5013,3 +5013,750 @@ Strong lumpability would give autonomous core dynamics including no-op waiting
 times.  Jump-chain lumpability alone would mean the core evolves autonomously
 when a readable update occurs, while unread geometry controls only the clock.
 Failure of both would require coupling the access core to an environment state.
+
+## The access core is read-local but not dynamically autonomous
+
+Exact transition measures were compared on the 49 nonterminal canonical marked
+states.  Strong lumpability includes unread self/no-op probability; jump-chain
+lumpability conditions on a readable core update.
+
+Both fail for every baseline.  The nonvacuous comparison ledger is
+
+```text
+partition                         blocks  nontrivial  pairs  strong/jump passes
+access core                           16       3       345          0 / 0
+core + raw stage                      20       4       228          0 / 0
+core + unread populations            25       6       103          0 / 0
+core + local causal shell            47       1         3          0 / 0.
+```
+
+Uniform-growth witnesses already give jump total variation `1/2` for same-core,
+same-stage states and `1/4` for states sharing the strongest tested shell tuple.
+The differing measures have different target-core support, so spectators change
+which dependency-closed updates are available, not only the waiting probability.
+
+Starting from the 117 access components, both strong and jump probabilistic
+refinement stabilize in two iterations and split all 49 nonterminal states:
+
+```text
+refined nonterminal blocks              49
+access components split                 16
+maximum subblocks inside one core       27.
+```
+
+The corrected architecture is therefore
+
+```text
+full decorated causet       complete Markov state
+dependency-closed core      exact read-local subsystem
+unread causal geometry      dynamical environment
+autonomous core clock       NO
+autonomous core jump chain  NO.
+```
+
+This does not re-establish S&S inertness.  Nonzero register-aware backreaction
+remains consistent on the full decorated state.  It rejects only the stronger
+projection to an autonomous compacted-log dynamics.
+
+Further state compression is now counterindicated.  The next useful target is
+law compression: classify readable transitions by their access-core update
+morphism—source core, precursor/core intersection, retained unread dependencies
+and target core—and test whether the archive operator depends universally on
+that morphism while the scalar CSG factor carries the environmental geometry.
+That factorization could replace the proliferating causal coefficients without
+discarding the environment that the lumpability gate proved relevant.
+
+## A 28-port relative operator compresses the full response law
+
+All 282 readable transition occurrences have unique source-core and target-core
+embeddings and a unique compatible inclusion.  Their precursor/core
+intersection and retained unread dependencies therefore define canonical
+access-update morphisms without an embedding choice.
+
+Two normalizations were tested:
+
+```text
+additive coefficient   F_e=p_e I+epsilon u_mu A
+relative operator      F_e=p_e[I+epsilon u_mu A].
+```
+
+The additive convention fails for every compressed dictionary, including the
+143 absolute source-core/target-core edges.  It passes only when all 282
+transition occurrences receive independent coefficients.  The obstruction is
+the parent-dependent scalar normalization: repeated core edges can have
+different `p_e`, so their absolute increments cannot remain identical.
+
+The relative convention passes every gate and every baseline.  Its smallest
+predeclared interface, the logical access port, has only 28 classes.  It records
+whether the precursor contains the two completion events, how it intersects
+the current access core, how much the core grows, and which unread dependencies
+become retained.  It does not use absolute core identity, `(rho,m)`, or the
+full causal environment.
+
+The exact compression ledger is
+
+```text
+description                         classes    coefficient dimension
+transition occurrences                282              66
+absolute core edges                    143              66
+source-aware morphisms                 141              65
+causal dependency morphisms             93              28
+CSG precursor ports                     36              10
+logical access ports                    28           8 symmetric / 6 generic.
+```
+
+Normalization has therefore selected the architecture
+
+```text
+F_e=p_e[I+epsilon u_mu(e) A],
+sum_e p_e u_mu(e)=0.
+```
+
+The scalar CST law carries environmental geometry and parent normalization;
+the dimensionless archive operator depends on a local transaction-like access
+port.  This both respects the non-lumpability of the core subsystem and avoids
+one free response coefficient per full causal context.
+
+This is the strongest dynamical compression obtained so far.  It does not yet
+select a unique law: six directions remain for generic positive CSG baselines,
+eight for the more symmetric controls, plus the overall physical amplitude and
+sign.
+
+The next gate should ablate the fields of the 28-class logical-port signature
+to find the minimal sufficient interface.  Once fixed, composition, positivity
+and boundary/state selection can be applied directly to the resulting six-
+dimensional generic coefficient space.
+
+## Three transaction coordinates are minimal and remove all coefficient freedom
+
+All subsets of the eight logical-port fields were searched in increasing
+cardinality.  No zero-, one-, or two-field signature factors the relative
+response.  At three fields, 12 syntactic subsets pass all six baselines; after
+deduplicating equivalent occurrence partitions these represent four distinct
+interfaces.
+
+The maximally compressed interface is
+
+```text
+b   precursor contains the other cycle-completion event
+d   increase in dependency-closed core size
+i   size of precursor intersection with the source access core.
+```
+
+It realizes only 12 port classes.  Three syntactic encodings are identical in
+this census because
+
+```text
+d = 1 + retained dependency count
+all retained dependencies already lie in the precursor.
+```
+
+The marked completion itself lies in every readable precursor and supplies no
+additional information.  Archive-category vectors are also unnecessary for
+the maximally compressed solution.
+
+For each of the uniform, three transitive-percolation and two generic positive
+CSG baselines, the exact system has 129 variables and rank/augmented rank
+`128/128`.  Its projected port-coefficient dimension is zero.  Thus, once the
+original seed normalization and sign are fixed, the three-coordinate interface
+selects a unique relative response continuation for each scalar baseline.  The
+full 28-class control reproduces its old `8/6` dimensions exactly, so the new
+uniqueness comes from genuine interface minimization rather than changed
+constraints.
+
+The selected architecture is now
+
+```text
+F_e = p_e [I + epsilon u(b_e,d_e,i_e) A]
+
+b_e   cross-channel flag
+d_e   dependency-closed write footprint
+i_e   existing-core read footprint.
+```
+
+This is the cleanest bridge yet between CST growth and the compacted-log
+interpretation: the full causet remains the Markov environment, while the
+decoration couples through a minimal logical transaction port.  The result is
+finite-depth, not yet a general theorem.
+
+The next gate is constructive: solve the 12 exact port coefficients, look for
+a closed formula in `(b,d,i)`, and carry the same interface one birth farther.
+Survival would supply a candidate local law; failure would expose the first
+additional coordinate demanded by longer causal histories.
+
+## The unique port law is a transported two-cylinder contrast
+
+The 12 exact coefficients collapse to two nonzero entries:
+
+```text
+u(b,d,i) = q_-^{-1} 1[(b,d,i)=(0,1,3)]
+           - q_+^{-1} 1[(b,d,i)=(1,1,4)],
+```
+
+where `q_±` are the scalar root probabilities of the two seed moves.  All
+other port coefficients vanish.  A cubic-polynomial search needs 12 monomials
+for the 12 data points and is rejected as interpolation; the two indicators
+are the actual closed form.
+
+The gate was extended one parent birth farther.  Its census contains 3,533
+canonical eight-event states, 1,097 unread-quotient components, 3,635 readable
+transition occurrences and 20 transaction-port classes.  Eight classes are
+new.  Their coefficients are all zero, while the same two active coefficients
+remain the unique exact solution for every fully specified baseline and for
+two exact continuations of each finite generic prefix.
+
+The active channels are not confined to the root.  Each occurs once in every
+parent: `1,6,42,347` times per channel at stages four through seven.  Across all
+792 active occurrences their supports remain literally the old ideals `7` and
+`15`; none contains a newborn spectator.
+
+This gives an analytic explanation.  Old ideals persist forever under maximal
+sequential births.  Their unnormalized CSG weights remain fixed while a parent
+changes only the common normalization:
+
+```text
+p_X(S_±)=W(S_±)/Z_X,
+u_±=± Z_4/W(S_±),
+p_X(S_-)u_-+p_X(S_+)u_+=0.
+```
+
+Thus the literal two-cylinder law is relatively complete at every stage for
+arbitrary positive CSG couplings.  For the two finite generic prefixes the new
+`t_7` was not guessed: two exact samples certify the degree-one unnormalized
+completeness identity for every `t_7`.  The finite census proves through the
+eight-event layer that `(b,d,i)` identifies exactly those cylinders; a general
+port-identification lemma remains to be written.
+
+The result is both stronger and narrower than a generic topology-sensitive
+growth correction.  It is a closed Bell-causal archive martingale transported
+through all spectator geometry.  The next crux is whether this martingale has
+nontrivial cumulative variation and a genuinely quantum realization, or is
+merely a classical score/coboundary in operator notation.  Prove the all-stage
+port lemma, compute its predictable quadratic variation, and then test
+noncommuting archive reads.
+
+## The cylinder martingale freezes to an Abelian boundary memory
+
+The all-stage port proof requires one correction.  The varying coordinates
+`(b,d,i)` identify supports `7,15` throughout the finite census, but an
+arbitrarily late incidence-span read could in principle omit the marked
+completion while sharing those values.  Adding the domain guard
+
+```text
+c = marked completion belongs to the precursor
+```
+
+closes the proof.  `c=1` on every finite occurrence already tested, so the
+guard changes no class count or coefficient.  With it, ideal closure forces
+the old ancestors `{0,1}`, `b/i` select `{0,1,2}` or `{0,1,2,3}`, and `d=1`
+excludes external dependencies.  The honest interface is three varying
+coordinates plus one Boolean guard.
+
+For a CSG law, parent normalization is shape-independent:
+
+```text
+Z_n=lambda(n,0)=sum_k C(n,k)t_k.
+```
+
+The cylinder contrast is a martingale with deterministic variance rate
+
+```text
+v_n=Z_4^2(1/W_-+1/W_+)/lambda(n,0).
+```
+
+For transitive percolation this sums exactly to
+
+```text
+Var(M_infinity)=(1+t)^4/t^3,
+
+t=1/2,1,2  ->  81/2, 16, 81/8.
+```
+
+Any nonnegative CSG sequence with some `t_k>0`, `k>=2`, has summable variance.
+In particular every strictly positive CSG law yields a finite, nonzero limit:
+the archive retains a genuine random boundary variable, but fresh bulk
+fluctuations freeze out.
+
+The noncommutativity gate is decisive.  With only two active channels,
+operator completeness says
+
+```text
+p_-K_-+p_+K_+=0
+=> K_+=-(p_-/p_+)K_-
+=> [K_-,K_+]=0.
+```
+
+Thus the minimal law escapes scalar inertness and produces conserved boundary
+memory, but it is an Abelian classical martingale rather than quantum gravity.
+This is an exact structural no-go, not a failed parameter fit.
+
+The next minimal gate is a third intrinsic Bell-local cylinder channel.  Three
+channels can leave a two-dimensional operator solution space and hence support
+noncommuting archive generators.  The alternative is a derived state-dependent
+transport/conjugation, but postulating one would reintroduce an external frame.
+
+## The second completion supplies the third cylinder, but does not select M3
+
+Restoring both public completion registers reveals exactly three intrinsic
+read cylinders:
+
+```text
+7    reads completion 2 only
+11   reads completion 3 only
+15   reads both.
+```
+
+The four other root ideals read neither.  All three active ideals persist under
+every future maximal birth.  Their operator-valued completion equation has two
+free directions:
+
+```text
+K_7=A/q_7,
+K_11=B/q_11,
+K_15=-(A+B)/q_15.
+```
+
+For every later CSG parent, Bell causality factors the sum as
+
+```text
+(Z_4/Z_X)[A+B-(A+B)]=0.
+```
+
+Using the fixed qutrit Weyl shift/clock and the inversion `P|k>=|-k>`, one
+exchange-covariant choice has `B=PAP`, commutator norm `3`, and generated
+algebra dimension `9=M3`.  It has a strict positive epsilon interval for all
+six scalar baselines; its positive square roots form complete Lueder
+instruments and its active effects remain noncommuting.
+
+This removes the two-channel obstruction with no invented geometric field:
+the missing channel was the other completion register deliberately suppressed
+by the marked-location quotient.
+
+Selection still fails.  A diagonal commuting pair related by the same
+completion exchange passes operator completeness, covariance, positivity and
+Lueder completeness for every baseline.  Hence
+
+```text
+noncommutative CST archive exists          YES
+third intrinsic channel                    YES
+all-stage Bell-locality                     YES
+noncommutativity selected                   NO.
+```
+
+The next selector should not be another cylinder statistic.  Couple this
+operator triangle to the independently derived support-intersection Weyl
+cocycle/incidence-flow transport and impose its functorial interchanger
+squares.  If the commuting control fails while a transverse Weyl pair passes,
+the combined CST structure finally selects quantum noncommutativity; if both
+pass, it remains a boundary choice.
+
+## Weyl transport does not select the noncommuting cylinder read
+
+The three-cylinder triangle was coupled to the certified `Z3 x Z3` Weyl
+archive in all nine frames.  All 81 projective compositions, all three
+operators, the completion-exchange square, positivity, positive-square-root
+covariance and Lueder completeness were tested.  The noncommuting `M3`
+realization and the diagonal commuting control both pass, with maximum
+residuals `9.99e-16` and `8.15e-16`.
+
+The negative result is a theorem.  Since
+
+```text
+W_g W_h = sigma(g,h) W_(g+h),
+```
+
+adjoint transport obeys
+
+```text
+Ad(W_g) Ad(W_h) = Ad(W_(g+h));
+```
+
+the central projective phase cancels.  Functorial conjugation consequently
+preserves every operator triangle and cannot distinguish commuting from
+noncommuting entries.
+
+Demanding a frame-independent Weyl-invariant read does not help.  The qutrit
+Weyl twirl sends every traceless centered response to zero.  Neither fixed
+three-outcome cylinder set closes under the full Weyl action, even after all
+outcome permutations are allowed.  Hence
+
+```text
+transported frame retained        both triangles survive
+full frame invariance imposed      both centered reads vanish.
+```
+
+An irreducible-read axiom would separate them: the quantum pair generates
+`M3` with scalar commutant, while the control generates a three-dimensional
+diagonal algebra.  But irreducibility is not derived by archive functoriality
+and cannot be used as a selector without being declared new physics.
+
+This identifies the conceptual mismatch.  Cylinder operators are growth
+*reads/effects*; Weyl incidence flows are archive *updates/transports*.
+Covariance alone does not identify the two.  The next non-ad-hoc gate must look
+for intrinsic coherently composable write morphisms and an amplitude-level
+exchange loop whose Weyl phase can affect a later growth read.  If CST supplies
+no such coherent-path observable, the quantum carrier remains compatible
+boundary data rather than dynamically selected structure.
+
+## The intrinsic Weyl write loop factorizes from cylinder growth
+
+The amplitude-level test was run without assuming coherent erasure.  For all
+`81` ordered Weyl-write pairs,
+
+```text
+U=W_g W_h,
+V=W_h W_g,
+U=chi(g,h)V.
+```
+
+The commutator character is nontrivial, but centrality gives
+
+```text
+U rho U^dagger = V rho V^dagger
+```
+
+for every archive state.  Thus no later archive-only effect can distinguish
+the two orders.
+
+A complete balanced order interferometer does see the phase:
+
+```text
+L_+/-=(U+/-V)/2,
+p(s,+/-)=|chi+/-1|^2 p(s)/4.
+```
+
+For nontrivial loops the order-port probability changes by `0.75`, but the
+port and cylinder outcome factor exactly.  Summing both ports changes the
+cylinder marginal by at most `2.22e-16`; conditioning on either port also
+leaves its normalized cylinder distribution unchanged.  This was checked for
+all six scalar baselines and 19 qutrit states with both the noncommuting `M3`
+triangle and the diagonal control.
+
+Hence
+
+```text
+projective write phase exists                    YES
+complete interferometer can read it              YES
+existing cylinder growth can read it             NO
+noncommutativity selected                         NO.
+```
+
+Postselecting a port, identifying a port with a geometric child, or supplying
+a joint order/archive effect would create backreaction, but each is additional
+physics.  The bare central-loop route is therefore closed.
+
+The remaining nontrivial amplitude object is the earlier decorated-diamond
+kernel, whose overlap `z(g)` depends on the conserved final interface rather
+than being a single central phase.  It redistributes interface sectors while
+preserving total normalization.  The next honest bridge is to test whether
+that already-selected redistribution acts canonically and Bell-locally on the
+three future cylinder effects without choosing an arbitrary encoding
+`g -> rho_g`.
+
+## The decorated-diamond qutrit is Fourier-transverse to the cylinders
+
+The selected overlap was inverted directly as a twisted Weyl characteristic
+function,
+
+```text
+rho_z=(1/3) sum_g z(g) D_g^dagger,
+z(g)=Tr(rho_z D_g).
+```
+
+All `81` Hermitian cube-root Weyl sections were enumerated for each of the two
+oriented cocycle classes.  Every inversion is a positive rank-two qutrit
+density with spectrum `(0,1/2,1/2)`.  There are three distinct densities per
+orientation; 27 are completion-exchange invariant and none is invariant under
+the whole tested `S3` unitary action.
+
+The ambiguity does not affect the cylinder prediction.  The exact Weyl
+supports are
+
+```text
+diamond density perturbation       {(1,1),(2,2)}
+noncommuting cylinder triangle      {(1,0),(2,0),(0,1),(0,2)}
+commuting cylinder control          {(0,1),(0,2)}.
+```
+
+Their intersections are empty.  Consequently every centered cylinder Born
+pairing vanishes.  Across both orientations, every section and all six scalar
+baselines, the largest noncommuting response from the maximally mixed state is
+`8.33e-17`; the commuting response is `5.55e-17`.  The cylinder predictions
+are section independent to `1.11e-16` and equal the original scalar CSG law.
+
+Thus
+
+```text
+diamond overlap has a qutrit realization          YES
+existing cylinder triangle reads it                NO
+canonical nontrivial backreaction                   NO.
+```
+
+This is a Fourier selection rule, not a weak numerical effect.  It closes the
+direct bridge for the existing compatible triangle but not yet for every
+exchange-covariant triangle, because that triangle's phase-space alignment
+was never derived.  The remaining loophole is now exact: classify the Weyl
+modes available to the `first-only`, `second-only`, and `both` cylinder reads
+under register-aware locality, completion exchange and operator completeness.
+If joint diagonal modes are excluded, inertness is general; if they survive,
+the classification constructs the only admissible responding triangle.
+
+## Minimal exchange-equivariant read algebras force M3 but not backreaction
+
+The raw completion-access ledger does not itself map Boolean completion
+records to Weyl coordinates.  Separating that issue exposes an unconditional
+completeness theorem.  If `A_7,A_11,A_15` are the centered weighted effects,
+
+```text
+A_7+A_11+A_15=0
+=> A_15=-(A_7+A_11).
+```
+
+A mode invisible to both single-completion reads therefore cannot enter only
+through the both-completion cylinder.  The diagonal diamond mode responds only
+if at least one single read already carries its Weyl line.
+
+Conditionally assigning each single read a minimal subgroup-spanned Weyl
+`*`-subalgebra gives four qutrit MASAs.  The complete 16-assignment census is
+
+```text
+same line                                      4
+distinct lines                                12
+distinct and diamond-responsive                6
+distinct and diamond-inert                      6.
+```
+
+Same-line reads commute.  Any two distinct Weyl-line MASAs generate `M3`, and
+any two nonzero centered Hermitian line elements fail to commute.  Thus a
+responding distinct-line assignment would force quantum noncommutativity, but
+the abstract read lattice leaves an equally large inert quantum class.
+
+The actual causal exchange removes that freedom in the minimal linear bridge.
+The completion swap and theta reflection are
+
+```text
+C=[[0,1],[1,0]],
+s=[[0,2],[2,0]].
+```
+
+Among all 48 elements of `GL(2,3)`, exactly four invertible maps satisfy
+`T C=s T`.  Every one sends the two completion basis lines to the complementary
+theta clock/shift axes.  None includes the diamond line.  Hence, conditional
+on the natural linear exchange-equivariant completion-to-theta identification,
+
+```text
+qutrit M3 kinematics       FORCED
+diamond backreaction       FORBIDDEN.
+```
+
+This is not yet an unconditional theorem because CST has not proved that the
+two representations must be identified by such a functor.  It does show that
+every minimal symmetry-respecting candidate is inert.  A responding alignment
+would require nonlinear/non-equivariant gluing, a different interface carrier,
+or explicit boundary data.  Rotating the present cylinder triangle merely to
+obtain a signal is therefore no longer a principled move.
+
+## Consolidated minimal model: a passive topological qutrit over CST
+
+The surviving pieces have been assembled into one finite proof-carrying toy
+model.  Its state data are a CST diamond, a conserved `Z3 x Z3` interface, two
+natural birth-order histories at fixed interface and the projective qutrit
+forced by the support cocycle.
+
+The past quantum measure is the classified diamond kernel,
+
+```text
+D[(o,g),(o',g')]
+ = delta_(g,g') p_g/2 [[1,z(g)],[z(g)*,1]]_(o,o'),
+```
+
+and the next seven-outcome CST birth is
+
+```text
+D_total[(s,alpha),(s',beta)]
+ = delta_(s,s') q_s D[alpha,beta],
+```
+
+for any tested positive scalar CSG baseline `q_s`.  On the qutrit this is the
+scalar effect family `E_s=q_s I_3`.
+
+All 36 combinations of six diamond cells and six CSG baselines pass:
+
+```text
+maximum positivity/marginal/spectator residual   2.22e-16
+minimum decoration interference shift             1.0
+generated qutrit algebra dimension                 9
+maximum induced geometry shift                     5.55e-17.
+```
+
+The model therefore contains causal growth, incidence-flow conservation,
+strongly positive order-one decorated interference and a genuinely
+noncommutative qutrit observable algebra.  Pulling back the future birth gives
+the diamond kernel, while its geometry marginal is exactly the original CSG
+law.
+
+Its honest classification is
+
+```text
+passive topological qutrit sector over conserved decorated CST.
+```
+
+It lies outside the classical S&S assumptions on decorated histories, but it
+is not yet quantum gravity because the quantum sector does not change geometry.
+
+The next justified backreaction test is higher-order geometry, not an arbitrary
+rotation and not yet a cosmological state.  The completeness theorem specifies
+the target: find the earliest parent with at least two distinct both-readable
+cylinder outcomes.  A pair can carry opposite joint diagonal-mode responses;
+one such outcome cannot.  If the finite CST census supplies no pair, or if
+exchange covariance kills it, the local route is exhausted and a boundary
+state/effect becomes the honest remaining physical input.
+
+## Higher-order joint-read capacity appears immediately—but Bell causality bites
+
+The exact register-aware census through seven-event parents finds that the
+root obstruction is only depth one:
+
+```text
+parent stage                    4      5       6        7
+unordered parent classes       1      5      32      243
+classes with >=2 joint orbits   0      5      32      243
+maximum centered dimension      0      1       3        7.
+```
+
+Completion exchange and newborn relabeling are already quotiented.  The pass
+has a structural explanation: after any later birth, the old archive stem and
+the full current parent are distinct precursor ideals and both contain the two
+completion records.  Thus every later parent has an exchange-even centered
+joint-read direction.
+
+That direction is operational, not merely formal.  Opposite perturbations by
+the exchange-even diamond Weyl mode give positive complete qutrit effects.  In
+the uniform five-event witness, `epsilon=1/28` leaves minimum effect eigenvalue
+`1/28` and shifts a geometry probability by `1/56` for the selected conserved
+qutrit state.  This is the first explicit nonzero local geometry response in
+the consolidated model.
+
+The obvious promotion to an all-stage law fails the required control.  Giving
+the old stem a positive coefficient and the full parent a negative coefficient
+violates spectator-removal Bell causality at stage six.  The exact Bell
+cross-product contains an unavoidable `-epsilon^2` term; scalar CSG passes at
+`epsilon=0`, but every nonzero boundary-pair response fails as an identity.
+
+The surviving question is therefore no longer whether enough read support
+exists.  It does.  The next gate is to solve the register-aware Bell-family
+equations on all jointly readable exchange-even outcome orbits and only then
+impose sequential sewing.  A nonzero solution gives a credible local
+backreaction law; a zero solution turns the passive qutrit conclusion into a
+Bell-causal all-depth result.
+
+## Bell locality opens directions; sequential sewing closes them through stage 7
+
+The Bell-family gate uses intrinsic read classes: order precursors plus the
+retained archive and every boundary incidence that alters a read charge
+register.  This distinction was essential.  Erasing order-theoretic spectators
+that touch a register merged readable and unreadable events and failed an
+explicit invariant check.
+
+For the corrected classes, Bell locality and exact unread-effect locality give
+
+```text
+horizon                         4      5      6       7
+intrinsic read classes          5     30    203    1622
+physical Bell nullity           0      0      1      34.
+```
+
+The unique stage-six direction is not a lookup artifact.  It has only two
+nonzero coefficients, `-1,+1`, on both-readable precursors distinguished by
+one versus two boundary incidences.  It is universal across the extended
+baseline family and has a nonempty positive interval.
+
+It nevertheless fails 24 of 2,376 exact spacelike two-birth comparisons; the
+first defect is already linear.  Imposing all sequential sewing rows on the
+full spaces yields combined ranks
+
+```text
+horizon                         4      5      6       7
+variables                       5     30    203    1622
+Bell + sewing rank              4     29    202    1621
+physical nullity                0      0      0       0.
+```
+
+Both prime-field audits agree.  The only remaining vector is the constant
+normalization gauge, which has no physical effect.  This is an exact
+finite-depth no-go for analytic, baseline-independent backreaction of the
+both-read-only diamond mode.  It is not yet an all-depth theorem and does not
+exclude an isolated fixed-coupling nonlinear solution.
+
+The next justified task is to prove the repeated `rank = classes - 1` pattern
+inductively using the gregarious birth and spacelike sewing squares.  If that
+proof closes, the minimal decorated-CST interface supports a conserved passive
+qutrit but requires a genuinely new local activation record, a different read
+interface, or boundary/nonlocal input to make geometry respond.
+
+## Correction: the zero sewn intersection was baseline-independent, not absolute
+
+Separating the scalar baselines changes the conclusion.  Requiring one common
+response law for every CSG baseline leaves only gauge, but a fundamental model
+may co-select its scalar law and quantum correction.  For each baseline
+separately, Bell locality plus linear sewing has physical dimensions
+
+```text
+horizon                         4      5      6       7
+per-baseline physical nullity   0      1      6      39.
+```
+
+The unique stage-five directions are exact polynomial solutions but none
+extends to stage six.  They are cutoff-boundary modes.  The projective map from
+stage-seven solutions to stage-six classes is different: its physical image
+has dimension one for every tested baseline.
+
+For the uniform baseline, the persistent stage-six profile is exactly
+
+```text
++1  on one both-readable five-event core with one boundary incidence,
+-1  on its complete both-readable six-event partner,
+ 0  elsewhere.
+```
+
+Both modular primes recover the same two-class support and residues.  The
+integer lift passes exact read locality and all 297 linear/quadratic/cubic
+sewing comparisons through stage six.  Thus the attempted all-depth no-go is
+withdrawn: a delayed, baseline-selected backreaction branch exists and has a
+nontrivial linear projective image one horizon farther.
+
+The next gate is to construct an exact rational stage-seven extension of this
+uniform `+1,-1` profile and impose its nonlinear sewing equations.  Until that
+passes, the branch is a strong candidate rather than an all-depth law.
+
+## The persistent branch extends exactly through stage 7
+
+The stage-seven gate fixes all 203 stage-six class values and solves for 1,419
+new intrinsic classes.  The zero extension fails 47 linear equations, but
+exact sparse elimination produces a 38-dimensional rational affine family.
+The free-zero representative is unusually small:
+
+```text
+active classes                         28 / 1622
+coefficient values                    {-2,-1,+1,+2}
+strict positivity radius              |epsilon| < 1/2.
+```
+
+It passes exact read locality and all 4,464 spacelike two-birth comparisons
+with zero linear, quadratic or cubic residual.  At `epsilon=1/4` in the
+selected qutrit state, 13 parent classes and 38 cylinders respond; the maximum
+absolute probability shift is `1/44`, the maximum relative shift is `1/4`, and
+unread leakage and normalization residuals are exactly zero.
+
+This is the first finite multi-horizon construction in the funnel that is
+simultaneously positive, register-aware Bell-local, read-local, sequentially
+covariant and genuinely quantum-to-geometric.  It supports delayed activation:
+the conserved qutrit archive affects geometry only after later events create
+the appropriate durable register-incidence pattern.
+
+The remaining weakness is selection rather than consistency.  Uniform CSG,
+the coupling magnitude/sign, and a unique point in the 38-dimensional family
+are not derived.  Before attempting the much larger stage-eight census, search
+for a compact intrinsic formula for the 28-class representative (or a more
+symmetric extension) in terms of core size, boundary incidence and retained
+dependency morphology.
