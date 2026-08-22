@@ -1,0 +1,491 @@
+{
+  "experiment": "charge-to-qutrit encoding feasibility",
+  "instrument_point": {
+    "scale": 0.57,
+    "lambda": 0.52
+  },
+  "constraints": {
+    "Born_read": "Tr(E_phi rho_q)=P_CST(phi|q)",
+    "covariance": "rho_(q+g)=U_g rho_q U_g^dagger",
+    "instrument_effect_covariance": "E_(phi+g)=U_g E_phi U_g^dagger"
+  },
+  "POVM": {
+    "completeness_residual": 8.121767085755589e-17,
+    "Hermitian_design_shape": [
+      9,
+      9
+    ],
+    "Hermitian_design_rank": 7,
+    "Hermitian_design_singular_values": [
+      0.7392875046585076,
+      0.3693821520825062,
+      0.36938215208250613,
+      0.07530892395874696,
+      0.07530892395874694,
+      0.07530892395874687,
+      0.07530892395874687,
+      2.3775560583013516e-17,
+      0.0
+    ],
+    "informationally_complete": false,
+    "effect_translation_covariance_residual": 0.1885084795665124
+  },
+  "individual_reconstruction": {
+    "maximum_probability_residual": 0.04358043492417062,
+    "maximum_trace_residual": 0.19155320854470204,
+    "minimum_state_eigenvalue": -0.7173666290209805,
+    "rows": [
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "probability_residual": 0.040101313575301015,
+        "trace_residual": 0.19155320854470204,
+        "minimum_eigenvalue": -0.36373691750181625,
+        "eigenvalues": [
+          -0.36373691750181625,
+          -0.3637369175018139,
+          1.9190270435483323
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "probability_residual": 0.04358043492417055,
+        "trace_residual": 0.1035010800815539,
+        "minimum_eigenvalue": -0.7173666290209794,
+        "eigenvalues": [
+          -0.7173666290209794,
+          -0.09151661909210511,
+          1.7053821680315306
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "probability_residual": 0.04358043492417062,
+        "trace_residual": 0.10350108008155412,
+        "minimum_eigenvalue": -0.7173666290209801,
+        "eigenvalues": [
+          -0.7173666290209801,
+          -0.09151661909210573,
+          1.705382168031532
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "probability_residual": 0.04358043492417053,
+        "trace_residual": 0.10350108008155401,
+        "minimum_eigenvalue": -0.7173666290209799,
+        "eigenvalues": [
+          -0.7173666290209799,
+          -0.09151661909210562,
+          1.705382168031531
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "probability_residual": 0.006812317691346437,
+        "trace_residual": 0.03254061263985486,
+        "minimum_eigenvalue": -0.2087234540227083,
+        "eigenvalues": [
+          -0.2087234540227083,
+          0.14721155488539647,
+          1.0940525117771673
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "probability_residual": 0.04358043492417049,
+        "trace_residual": 0.10350108008155412,
+        "minimum_eigenvalue": -0.7173666290209791,
+        "eigenvalues": [
+          -0.7173666290209791,
+          -0.09151661909210511,
+          1.7053821680315306
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "probability_residual": 0.0435804349241705,
+        "trace_residual": 0.10350108008155401,
+        "minimum_eigenvalue": -0.7173666290209785,
+        "eigenvalues": [
+          -0.7173666290209785,
+          -0.09151661909210607,
+          1.7053821680315306
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "probability_residual": 0.04358043492417055,
+        "trace_residual": 0.10350108008155401,
+        "minimum_eigenvalue": -0.7173666290209805,
+        "eigenvalues": [
+          -0.7173666290209805,
+          -0.09151661909210498,
+          1.705382168031532
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "probability_residual": 0.006812317691346444,
+        "trace_residual": 0.032540612639855526,
+        "minimum_eigenvalue": -0.2087234540227082,
+        "eigenvalues": [
+          -0.2087234540227082,
+          0.14721155488539625,
+          1.0940525117771671
+        ]
+      }
+    ]
+  },
+  "covariance": {
+    "necessary_target_probability_residual": 0.8175995940614695,
+    "reconstructed_state_residual": 1.5296555873673672,
+    "by_shift": {
+      "(0, 0)": {
+        "effect_residual": 0.0,
+        "target_probability_residual": 0.0,
+        "reconstructed_state_residual": 0.0
+      },
+      "(0, 1)": {
+        "effect_residual": 0.1885084795665124,
+        "target_probability_residual": 0.8175995940614695,
+        "reconstructed_state_residual": 1.5296555873673672
+      },
+      "(0, 2)": {
+        "effect_residual": 0.1885084795665124,
+        "target_probability_residual": 0.8175995940614695,
+        "reconstructed_state_residual": 1.5296555873673672
+      },
+      "(1, 0)": {
+        "effect_residual": 0.1885084795665124,
+        "target_probability_residual": 0.8175995940614694,
+        "reconstructed_state_residual": 1.5296555873673663
+      },
+      "(1, 1)": {
+        "effect_residual": 8.694409141350492e-17,
+        "target_probability_residual": 0.8175995940614695,
+        "reconstructed_state_residual": 1.529655587367367
+      },
+      "(1, 2)": {
+        "effect_residual": 0.1885084795665124,
+        "target_probability_residual": 0.8175995940614695,
+        "reconstructed_state_residual": 1.5296555873673663
+      },
+      "(2, 0)": {
+        "effect_residual": 0.1885084795665124,
+        "target_probability_residual": 0.8175995940614694,
+        "reconstructed_state_residual": 1.529655587367366
+      },
+      "(2, 1)": {
+        "effect_residual": 0.1885084795665124,
+        "target_probability_residual": 0.8175995940614695,
+        "reconstructed_state_residual": 1.5296555873673665
+      },
+      "(2, 2)": {
+        "effect_residual": 8.694409141350492e-17,
+        "target_probability_residual": 0.8175995940614695,
+        "reconstructed_state_residual": 1.5296555873673667
+      }
+    },
+    "effect_covariant_shifts": [
+      "(0, 0)",
+      "(1, 1)",
+      "(2, 2)"
+    ]
+  },
+  "weaker_noncovariant_family_scan": {
+    "rows": [
+      {
+        "scale": 0.1,
+        "lambda": 0.1,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.0031720860654680097,
+        "maximum_probability_residual": 0.07983551996955651,
+        "minimum_reconstructed_eigenvalue": -15.307260055663237
+      },
+      {
+        "scale": 0.1,
+        "lambda": 0.31,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.009833466802950849,
+        "maximum_probability_residual": 0.07983551996955661,
+        "minimum_reconstructed_eigenvalue": -4.787837532528851
+      },
+      {
+        "scale": 0.1,
+        "lambda": 0.52,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.01649484754043367,
+        "maximum_probability_residual": 0.07983551996955657,
+        "minimum_reconstructed_eigenvalue": -2.764871662695294
+      },
+      {
+        "scale": 0.1,
+        "lambda": 0.73,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.023156228277916507,
+        "maximum_probability_residual": 0.07983551996955661,
+        "minimum_reconstructed_eigenvalue": -1.9058039645468086
+      },
+      {
+        "scale": 0.1,
+        "lambda": 0.9,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.02854877458921213,
+        "maximum_probability_residual": 0.07983551996955679,
+        "minimum_reconstructed_eigenvalue": -1.5039966390636015
+      },
+      {
+        "scale": 0.1,
+        "lambda": 1.0,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.031720860654680036,
+        "maximum_probability_residual": 0.07983551996955696,
+        "minimum_reconstructed_eigenvalue": -1.3314558463561068
+      },
+      {
+        "scale": 0.23,
+        "lambda": 0.1,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.006848879916555525,
+        "maximum_probability_residual": 0.07010691596993705,
+        "minimum_reconstructed_eigenvalue": -8.012983103473747
+      },
+      {
+        "scale": 0.23,
+        "lambda": 0.31,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.02123152774132215,
+        "maximum_probability_residual": 0.07010691596993708,
+        "minimum_reconstructed_eigenvalue": -2.4191404380277284
+      },
+      {
+        "scale": 0.23,
+        "lambda": 0.52,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.035614175566088736,
+        "maximum_probability_residual": 0.07010691596993716,
+        "minimum_reconstructed_eigenvalue": -1.3434014639034988
+      },
+      {
+        "scale": 0.23,
+        "lambda": 0.73,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.04999682339085532,
+        "maximum_probability_residual": 0.07010691596993715,
+        "minimum_reconstructed_eigenvalue": -0.8865808036589604
+      },
+      {
+        "scale": 0.23,
+        "lambda": 0.9,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.06163991924899976,
+        "maximum_probability_residual": 0.0701069159699371,
+        "minimum_reconstructed_eigenvalue": -0.6729144207720966
+      },
+      {
+        "scale": 0.23,
+        "lambda": 1.0,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.06848879916555527,
+        "maximum_probability_residual": 0.07010691596993712,
+        "minimum_reconstructed_eigenvalue": -0.5811635622383264
+      },
+      {
+        "scale": 0.57,
+        "lambda": 0.1,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.014482485376682086,
+        "maximum_probability_residual": 0.04358043492417058,
+        "minimum_reconstructed_eigenvalue": -4.9854049587949225
+      },
+      {
+        "scale": 0.57,
+        "lambda": 0.31,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.04489570466771449,
+        "maximum_probability_residual": 0.043580434924170554,
+        "minimum_reconstructed_eigenvalue": -1.4057599080167766
+      },
+      {
+        "scale": 0.57,
+        "lambda": 0.52,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.07530892395874687,
+        "maximum_probability_residual": 0.04358043492417062,
+        "minimum_reconstructed_eigenvalue": -0.7173666290209805
+      },
+      {
+        "scale": 0.57,
+        "lambda": 0.73,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.10572214324977926,
+        "maximum_probability_residual": 0.0435804349241706,
+        "minimum_reconstructed_eigenvalue": -0.42503523657071046
+      },
+      {
+        "scale": 0.57,
+        "lambda": 0.9,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.13034236839013882,
+        "maximum_probability_residual": 0.04358043492417079,
+        "minimum_reconstructed_eigenvalue": -0.28830457470508186
+      },
+      {
+        "scale": 0.57,
+        "lambda": 1.0,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.14482485376682092,
+        "maximum_probability_residual": 0.04358043492417054,
+        "minimum_reconstructed_eigenvalue": -0.22959081990395835
+      },
+      {
+        "scale": 1.11,
+        "lambda": 0.1,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.022348034630827022,
+        "maximum_probability_residual": 0.07779225973715993,
+        "minimum_reconstructed_eigenvalue": -4.656245597722636
+      },
+      {
+        "scale": 1.11,
+        "lambda": 0.31,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.06927890735556375,
+        "maximum_probability_residual": 0.07779225973716006,
+        "minimum_reconstructed_eigenvalue": -1.2193857359303621
+      },
+      {
+        "scale": 1.11,
+        "lambda": 0.52,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.11620978008030051,
+        "maximum_probability_residual": 0.07779225973715996,
+        "minimum_reconstructed_eigenvalue": -0.5860627143579199
+      },
+      {
+        "scale": 1.11,
+        "lambda": 0.73,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.1631406528050372,
+        "maximum_probability_residual": 0.07779225973716002,
+        "minimum_reconstructed_eigenvalue": -0.3171173216353755
+      },
+      {
+        "scale": 1.11,
+        "lambda": 0.9,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.20113231167744322,
+        "maximum_probability_residual": 0.07779225973715996,
+        "minimum_reconstructed_eigenvalue": -0.19132487339901116
+      },
+      {
+        "scale": 1.11,
+        "lambda": 1.0,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.22348034630827013,
+        "maximum_probability_residual": 0.07779225973716018,
+        "minimum_reconstructed_eigenvalue": -0.1373081162151605
+      },
+      {
+        "scale": 2.03,
+        "lambda": 0.1,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.028955482628383537,
+        "maximum_probability_residual": 0.1328356614682858,
+        "minimum_reconstructed_eigenvalue": -6.28441971170455
+      },
+      {
+        "scale": 2.03,
+        "lambda": 0.31,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.08976199614798903,
+        "maximum_probability_residual": 0.13283566146828565,
+        "minimum_reconstructed_eigenvalue": -1.760610349148695
+      },
+      {
+        "scale": 2.03,
+        "lambda": 0.52,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.1505685096675945,
+        "maximum_probability_residual": 0.1328356614682857,
+        "minimum_reconstructed_eigenvalue": -0.8906470101956471
+      },
+      {
+        "scale": 2.03,
+        "lambda": 0.73,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.21137502318719986,
+        "maximum_probability_residual": 0.13283566146828607,
+        "minimum_reconstructed_eigenvalue": -0.5212105237909277
+      },
+      {
+        "scale": 2.03,
+        "lambda": 0.9,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.260599343655452,
+        "maximum_probability_residual": 0.1328356614682856,
+        "minimum_reconstructed_eigenvalue": -0.3484158920545412
+      },
+      {
+        "scale": 2.03,
+        "lambda": 1.0,
+        "design_rank": 7,
+        "smallest_retained_singular_value": 0.28955482628383544,
+        "maximum_probability_residual": 0.13283566146828563,
+        "minimum_reconstructed_eigenvalue": -0.2742158443089161
+      }
+    ],
+    "best_maximum_probability_residual": 0.04358043492417054,
+    "best_minimum_reconstructed_eigenvalue": -0.1373081162151605,
+    "Born_range_projector_spread": 0.16132911795071836,
+    "maximum_residual_range": 0.08925522654411552,
+    "any_grid_point_Born_feasible": false,
+    "scope": "finite diagnostic grid, not a continuous-parameter no-go"
+  },
+  "decision": {
+    "POVM_informationally_complete": false,
+    "each_chain_mark_law_has_qutrit_state": false,
+    "POVM_translation_covariance": false,
+    "chain_mark_laws_obey_required_translation_covariance": false,
+    "reconstructed_states_obey_translation_covariance": false,
+    "covariant_charge_to_qutrit_encoding_exists": false,
+    "conditional_poststate_gate_needed": false
+  },
+  "premortem": {
+    "analytical_test_first": "performed: informational completeness makes the Born-state reconstruction unique, so positivity and covariance are decidable without numerical SDP optimization",
+    "observable": "fixed existing POVM and exact CST one-edge mark laws",
+    "new_assumption": "the canonical instrument translation U_g is tested explicitly; no alternative representation is silently substituted",
+    "algorithm": "linear algebra on exact finite tables, no sampling",
+    "effect_size": "report eigenvalue and covariance margins",
+    "alternative_explanation": "failure can be POVM-range or covariance; they are separated",
+    "falsifier": "any negative reconstructed eigenvalue or nonzero necessary covariance residual rules out the proposed bridge"
+  },
+  "interpretation": "The POVM measurement map has rank seven.  At least one target mark law lies outside its linear range, so no Hermitian operator, and therefore no positive density matrix, can reproduce all CST probabilities.  Least-squares reconstructions are additionally nonpositive.  The canonical instrument action is not covariant under the full incidence translation group.  Conditional post-state compatibility is tested only if these necessary gates pass."
+}

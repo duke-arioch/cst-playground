@@ -1,0 +1,164 @@
+{
+  "experiment": "causal-separator predictive-memory audit",
+  "observable": "rank of N_ABC C4 N_BCD^T across the shared BC chart",
+  "rows": {
+    "positive_physical_bond16": {
+      "cross_hankel_rank": 4,
+      "cross_hankel_singular_values": [
+        2.036175559771262,
+        0.5061981209817892,
+        0.3887517573217299,
+        0.18277862121167482,
+        3.9086639933247984e-16,
+        1.2504271303095862e-16
+      ],
+      "left_chart_gram_rank": 4,
+      "right_chart_gram_rank": 4,
+      "left_chart_singular_values": [
+        2.1464101615137725,
+        1.4535898384862234,
+        1.2000000000000002,
+        1.2000000000000002,
+        7.357957598393512e-16,
+        2.9819896284948233e-16
+      ],
+      "right_chart_singular_values": [
+        2.1464101615137747,
+        1.4535898384862243,
+        1.1999999999999997,
+        1.1999999999999984,
+        5.772362379555866e-16,
+        2.0673028621604346e-16
+      ],
+      "shared_separator_sector_ranks": [
+        3,
+        3
+      ],
+      "shared_separator_sector_singular_values": [
+        [
+          1.018158055127977,
+          0.26671718996430965,
+          0.2341213364308473
+        ],
+        [
+          1.0181580551279756,
+          0.2667171899643089,
+          0.23412133643084657
+        ]
+      ],
+      "natural_label_covariance_residual": 1.1102230246251565e-16,
+      "rank_distribution_over_24_natural_labels": {
+        "4": 24
+      },
+      "fits_nine_dimensional_cut_memory": true
+    },
+    "negative_physical_bond16": {
+      "cross_hankel_rank": 6,
+      "cross_hankel_singular_values": [
+        1.5185830150420727,
+        0.5000000000000002,
+        0.3802829018240763,
+        0.24387635737023297,
+        0.19126470588235153,
+        0.191088235294116
+      ],
+      "left_chart_gram_rank": 6,
+      "right_chart_gram_rank": 6,
+      "left_chart_singular_values": [
+        1.6249999999999962,
+        1.2499999999999951,
+        0.8749999999999971,
+        0.8749999999999964,
+        0.874999999999996,
+        0.5000000000000001
+      ],
+      "right_chart_singular_values": [
+        1.6249999999999973,
+        1.249999999999997,
+        0.8749999999999994,
+        0.8749999999999983,
+        0.8749999999999978,
+        0.5000000000000003
+      ],
+      "shared_separator_sector_ranks": [
+        3,
+        3
+      ],
+      "shared_separator_sector_singular_values": [
+        [
+          1.0070375688845818,
+          0.28407689982888235,
+          0.21803933094429978
+        ],
+        [
+          1.0070375688845805,
+          0.284076899828884,
+          0.21803933094429886
+        ]
+      ],
+      "natural_label_covariance_residual": 1.1102230246251565e-16,
+      "rank_distribution_over_24_natural_labels": {
+        "6": 24
+      },
+      "fits_nine_dimensional_cut_memory": true
+    },
+    "negative_physical_serial_bond9": {
+      "cross_hankel_rank": 6,
+      "cross_hankel_singular_values": [
+        1.518642081432145,
+        0.5074649902811986,
+        0.39599843981569044,
+        0.28261982003106695,
+        0.1948726612662019,
+        0.1715686652438275
+      ],
+      "left_chart_gram_rank": 6,
+      "right_chart_gram_rank": 6,
+      "left_chart_singular_values": [
+        1.6262710036342314,
+        1.2531251653137816,
+        0.9332487492289484,
+        0.8987218654480329,
+        0.8019534707322977,
+        0.4866797456427086
+      ],
+      "right_chart_singular_values": [
+        1.6262710036342314,
+        1.2531251653137814,
+        0.9332487492289481,
+        0.8987218654480325,
+        0.8019534707322978,
+        0.48667974564270844
+      ],
+      "shared_separator_sector_ranks": [
+        3,
+        3
+      ],
+      "shared_separator_sector_singular_values": [
+        [
+          1.0029087640685022,
+          0.2759868776623645,
+          0.2409082714401667
+        ],
+        [
+          1.0029087640685024,
+          0.2759868776623645,
+          0.2409082714401665
+        ]
+      ],
+      "natural_label_covariance_residual": 1.1102230246251565e-16,
+      "rank_distribution_over_24_natural_labels": {
+        "6": 24
+      },
+      "fits_nine_dimensional_cut_memory": true
+    }
+  },
+  "decision": {
+    "separator_rank_natural_label_invariant": true,
+    "all_physical_representatives_fit_m9_at_separator": true,
+    "serial_mpo_rank_is_intrinsic_capacity": false,
+    "separator_rank_is_complete_dynamics": false,
+    "negative_representative_cross_hankel_difference": 0.03685383309131113
+  },
+  "scope": "This is a gauge-invariant predictive quotient of the tested local order algebra. It does not yet prove closure of the full decorated physical algebra or construct a stationary growth rule."
+}

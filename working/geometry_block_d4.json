@@ -1,0 +1,323 @@
+{
+  "experiment": "geometry-block-controlled factorized D4",
+  "group": "Z3 x Z3",
+  "dimensions": [
+    1,
+    10,
+    181,
+    4912
+  ],
+  "event_counts": [
+    10,
+    271,
+    14788
+  ],
+  "fit_information": [
+    "recursion stages 1-3",
+    "stage-2 coherence anatomy"
+  ],
+  "sealed_holdouts": [
+    "stage-4 recursion",
+    "stage-3 coherence anatomy"
+  ],
+  "block_only_ablation": {
+    "model": "geometry_block_only",
+    "parameters": [
+      6.0,
+      -7.5,
+      -3.0
+    ],
+    "optimizer_success": true,
+    "restart_losses": [
+      0.00400467936718861,
+      0.00400467936718861,
+      0.00400467936718861
+    ],
+    "feature_mix": 0.977576829306498,
+    "cross_geometry_mix": 0.0,
+    "past_coefficient": -7.5,
+    "grandparent_coefficient": -3.0,
+    "metric_strength": 0.3245829295836398,
+    "metric_channel": {
+      "metric": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "fixed_residual": 1.1102230246251565e-16,
+      "unital_scalar_residual": 1.4933190860093315e-17,
+      "perron_eigenvalue": 0.9999999999999997,
+      "fixed_multiplicity": 1,
+      "spectral_gap": 0.0050000000000002265,
+      "spectrum": [
+        [
+          0.9949999999999993,
+          0.0
+        ],
+        [
+          0.9999999999999997,
+          0.0
+        ],
+        [
+          0.9949999999999998,
+          0.0
+        ],
+        [
+          0.9899999999999998,
+          0.0
+        ]
+      ],
+      "shape_scales": [
+        1.0,
+        0.15335496684492847,
+        0.023517745856009107,
+        0.03421811831166603,
+        0.005247518399181385
+      ],
+      "shape_strengths": [
+        0.25091594613187146,
+        0.25091594613187146,
+        0.25091594613187146,
+        0.25091594613187146,
+        0.25091594613187146
+      ]
+    },
+    "train_residuals": [
+      0.0,
+      0.06124339452605867
+    ],
+    "train_lambdas": [
+      4.504016652577633,
+      4.832961283575543
+    ],
+    "training_anatomy": {
+      "diagonal_fraction": 1.0,
+      "same_geometry_offdiagonal_fraction": 1.8549811268334308e-20,
+      "nontrivial_same_geometry_offdiagonal_fraction": 1.8549811268334308e-20,
+      "cross_geometry_fraction": 0.0
+    },
+    "exact_training_anatomy": {
+      "diagonal_fraction": 0.9590954336393283,
+      "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "cross_geometry_fraction": 0.035111336628519216
+    },
+    "stage4_residual": 0.08272878841390117,
+    "stage4_lambda": 5.378191152406018,
+    "stage4_diagnostics": {
+      "rank": 4912,
+      "min_eigenvalue_lower_bound": 0.02242317069350197,
+      "max_eigenvalue_bound": 370.58143750932766,
+      "condition_bound": 16526.71883805972,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ],
+      "global_multiset_count": 4129
+    },
+    "j_residual_stage3": 1.3479392505256264e-23,
+    "heldout_candidate_anatomy": {
+      "diagonal_fraction": 0.9999999999999998,
+      "same_geometry_offdiagonal_fraction": 1.8606049508188e-20,
+      "nontrivial_same_geometry_offdiagonal_fraction": 1.8606049508188e-20,
+      "cross_geometry_fraction": 0.0
+    },
+    "heldout_exact_anatomy": {
+      "diagonal_fraction": 0.47528379145166055,
+      "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "cross_geometry_fraction": 0.002664090305559887
+    },
+    "same_geometry_retention_ratio": 3.564021456481339e-20,
+    "nontrivial_same_geometry_retention_ratio": 3.564021456481339e-20
+  },
+  "weak_cross_model": {
+    "model": "geometry_block_with_weak_cross",
+    "parameters": [
+      6.0,
+      2.0,
+      -7.5,
+      -3.0
+    ],
+    "optimizer_success": true,
+    "restart_losses": [
+      0.003477951079278973,
+      0.003477951079278973,
+      0.003477951079278973,
+      0.003477951079278973
+    ],
+    "feature_mix": 0.977576829306498,
+    "cross_geometry_mix": 0.1761594155955765,
+    "past_coefficient": -7.5,
+    "grandparent_coefficient": -3.0,
+    "metric_strength": 0.3245829295836398,
+    "metric_channel": {
+      "metric": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "fixed_residual": 1.1102230246251565e-16,
+      "unital_scalar_residual": 1.4933190860093315e-17,
+      "perron_eigenvalue": 0.9999999999999997,
+      "fixed_multiplicity": 1,
+      "spectral_gap": 0.0050000000000002265,
+      "spectrum": [
+        [
+          0.9949999999999993,
+          0.0
+        ],
+        [
+          0.9999999999999997,
+          0.0
+        ],
+        [
+          0.9949999999999998,
+          0.0
+        ],
+        [
+          0.9899999999999998,
+          0.0
+        ]
+      ],
+      "shape_scales": [
+        1.0,
+        0.15335496684492847,
+        0.023517745856009107,
+        0.03421811831166603,
+        0.005247518399181385
+      ],
+      "shape_strengths": [
+        0.25091594613187146,
+        0.25091594613187146,
+        0.25091594613187146,
+        0.25091594613187146,
+        0.25091594613187146
+      ]
+    },
+    "train_residuals": [
+      1.7281996314491223e-16,
+      0.056956223778111575
+    ],
+    "train_lambdas": [
+      4.741185987577078,
+      5.368438482184138
+    ],
+    "training_anatomy": {
+      "diagonal_fraction": 0.9985468376943222,
+      "same_geometry_offdiagonal_fraction": 1.8522855381821732e-20,
+      "nontrivial_same_geometry_offdiagonal_fraction": 1.8522855381821732e-20,
+      "cross_geometry_fraction": 0.0014531623056778862
+    },
+    "exact_training_anatomy": {
+      "diagonal_fraction": 0.9590954336393283,
+      "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "cross_geometry_fraction": 0.035111336628519216
+    },
+    "stage4_residual": 0.07665491513949925,
+    "stage4_lambda": 6.32766118769676,
+    "stage4_diagnostics": {
+      "rank": 4912,
+      "min_eigenvalue_lower_bound": 0.02242317069350197,
+      "max_eigenvalue_bound": 372.264679648228,
+      "condition_bound": 16601.78592655975,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ],
+      "global_multiset_count": 4129
+    },
+    "j_residual_stage3": 3.469446951953614e-18,
+    "heldout_candidate_anatomy": {
+      "diagonal_fraction": 0.9984723910103712,
+      "same_geometry_offdiagonal_fraction": 3.1209523875873817e-18,
+      "nontrivial_same_geometry_offdiagonal_fraction": 3.1209523875873817e-18,
+      "cross_geometry_fraction": 0.0015276089896288645
+    },
+    "heldout_exact_anatomy": {
+      "diagonal_fraction": 0.47528379145166055,
+      "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "cross_geometry_fraction": 0.002664090305559887
+    },
+    "same_geometry_retention_ratio": 5.978239103966218e-18,
+    "nontrivial_same_geometry_retention_ratio": 5.978239103966218e-18
+  },
+  "physical_clock": {
+    "mu": [
+      0.2589701769307199,
+      -0.7832898534236816
+    ],
+    "modulus": 0.8249900284342963,
+    "branch_multiplicity": 2,
+    "conjugate_multiplicity": 2,
+    "s3_characters": {
+      "1": 2.000000000000001,
+      "2": 2.3129646346357427e-18,
+      "3": -1.0
+    },
+    "same_clock_m2_residual": 5.433012216509093e-15,
+    "cross_clock_phase": [
+      -0.8029247418841179,
+      -0.5960804130906486
+    ],
+    "cross_clock_residual": 4.561781277365411e-15,
+    "j_residual": 0.0
+  },
+  "physical_m2_residual": 5.433012216509093e-15,
+  "heldout_cross_geometry_ratio": 0.5734073602688259,
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "min_metric_gap": 0.001,
+    "max_physical_m2_residual": 1e-10,
+    "min_same_geometry_retention": 0.1,
+    "min_nontrivial_same_geometry_retention": 0.1,
+    "cross_geometry_ratio_range": [
+      0.1,
+      10.0
+    ],
+    "max_condition": 100000000.0,
+    "max_j_residual": 1e-10
+  },
+  "geometry_block_d4_pass": false,
+  "bateman_turok_test_ready": false
+}

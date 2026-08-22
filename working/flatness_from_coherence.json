@@ -1,0 +1,74 @@
+{
+  "experiment": "flatness from coherence on a filled diamond cube",
+  "cell_counts": {
+    "vertices": 8,
+    "edges": 12,
+    "diamond_faces": 6,
+    "filled_3_cells": 1
+  },
+  "coboundary_ranks": {
+    "d0": 7,
+    "d1": 5,
+    "d2": 1
+  },
+  "complex_residuals_mod3": {
+    "d1_d0": 0,
+    "d2_d1": 0
+  },
+  "coherent_face_fluxes": 243,
+  "realized_face_fluxes": 243,
+  "image_equals_coherent_kernel": true,
+  "flat_connections": 2187,
+  "pure_gauge_connections": 2187,
+  "flat_equals_pure_gauge": true,
+  "connection_gauge_classes": 243,
+  "curved_coherent_gauge_classes": 242,
+  "explicit_witness": {
+    "connection": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "diamond_flux": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "coherence_residual": [
+      0
+    ],
+    "nonflat": true
+  },
+  "independent_associator_sectors": [
+    {
+      "orientation": 0,
+      "pentagon_residual": 0.0,
+      "group_pentagon_exponent_residual": 0
+    },
+    {
+      "orientation": 1,
+      "pentagon_residual": 0.0,
+      "group_pentagon_exponent_residual": 0
+    },
+    {
+      "orientation": 2,
+      "pentagon_residual": 0.0,
+      "group_pentagon_exponent_residual": 0
+    }
+  ],
+  "associators_pass": true,
+  "combined_curved_coherent_models": 726,
+  "verdict": "Pentagon/triple-overlap coherence supplies a Bianchi identity, not flatness. Even the contractible filled cube has 243 coherent diamond-flux fields and 242 non-flat gauge classes. The three already-certified associator sectors coexist independently with all of them. Flatness requires an additional zero-curvature action, constraint, or coupling equation; it is not a consequence of the present coherence data."
+}

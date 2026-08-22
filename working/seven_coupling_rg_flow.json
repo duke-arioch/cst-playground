@@ -1,0 +1,327 @@
+{
+  "experiment": "seven-coupling RG coordinates and fixed points",
+  "coordinate_names": [
+    "C",
+    "Q",
+    "CQ",
+    "N1_first",
+    "N2_first",
+    "N3_second",
+    "N4_second"
+  ],
+  "coordinate_meaning": {
+    "C": "Z3 heat/curvature harmonic",
+    "Q": "collective qutrit phase-frame response",
+    "CQ": "microscopic curvature-quantum product",
+    "N1_first": "leading first-subdivision disturbance residual",
+    "N2_first": "second first-subdivision disturbance residual",
+    "N3_second": "leading genuinely second-layer memory residual",
+    "N4_second": "second genuinely second-layer memory residual"
+  },
+  "basis_orthonormality_residual": 6.661338147750939e-16,
+  "generated_span_residual": 8.391301222645286e-16,
+  "first_layer_singular_values": [
+    1.590933869440875,
+    0.11643745081633962,
+    2.2391518486746283e-15,
+    1.4729502182254881e-15,
+    1.1451274539468364e-15,
+    1.031602648532126e-15,
+    7.388712114073833e-16,
+    7.25544535687695e-16
+  ],
+  "second_layer_singular_values": [
+    2.7742292967243474,
+    0.2841754525790985,
+    1.228929880482481e-14,
+    6.8282580895091556e-15,
+    5.687033011382891e-15,
+    5.506516695458782e-15,
+    4.094501319225481e-15,
+    3.933091290018745e-15
+  ],
+  "positivity_cone": {
+    "definition": "I3/9 + sum_i c_i B_i(h) >= 0 for all nine outcomes",
+    "coordinate_axis_intervals": {
+      "C": [
+        -0.4082482904638631,
+        0.8164965809277261
+      ],
+      "Q": [
+        -0.2886751345948128,
+        0.5773502691896252
+      ],
+      "CQ": [
+        -0.20412414523193145,
+        0.40824829046386274
+      ],
+      "N1_first": [
+        -0.16743296993148746,
+        0.3348659398629749
+      ],
+      "N2_first": [
+        -0.23678597686551595,
+        0.4735719537310306
+      ],
+      "N3_second": [
+        -0.23604445609436914,
+        0.47208891218873816
+      ],
+      "N4_second": [
+        -0.3338172711316374,
+        0.667634542263273
+      ]
+    }
+  },
+  "convex_closure_control": {
+    "affinely_independent_anchors": 8,
+    "convex_mixtures": 45,
+    "pair_composites": 2025,
+    "distance_outside_rank7_span": 8.104288765941033e-16,
+    "combined_affine_rank": 7
+  },
+  "fixed_point_controls": [
+    {
+      "name": "uniform",
+      "coordinates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_effect_eigenvalue": 0.1111111111111111,
+      "input_span_residual": 0.0,
+      "output_span_residual": 0.0,
+      "direct_fixed_residual": 0.0,
+      "fixed_residual_after_Z3_doubling_rescale": 0.0,
+      "output_coordinates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "flat scalar",
+      "coordinates": [
+        0.816496580927726,
+        1.5407439555097887e-33,
+        -2.311115933264683e-33,
+        1.232595164407831e-32,
+        0.0,
+        9.020562075079397e-17,
+        -2.168404344971009e-18
+      ],
+      "minimum_effect_eigenvalue": 0.0,
+      "input_span_residual": 1.1775693440128312e-16,
+      "output_span_residual": 1.6653345369377348e-16,
+      "direct_fixed_residual": 5.551115123125783e-17,
+      "fixed_residual_after_Z3_doubling_rescale": 5.551115123125783e-17,
+      "output_coordinates": [
+        0.8164965809277258,
+        -1.0785207688568521e-32,
+        -2.6963019221421302e-33,
+        0.0,
+        -2.465190328815662e-32,
+        1.1796119636642288e-16,
+        3.469446951953614e-18
+      ]
+    },
+    {
+      "name": "flat sharp basis",
+      "coordinates": [
+        0.816496580927726,
+        0.577350269189626,
+        0.816496580927726,
+        9.71445146547012e-17,
+        2.7755575615628914e-17,
+        1.5748109508358523e-16,
+        7.380692433118851e-18
+      ],
+      "minimum_effect_eigenvalue": -1.9731789399706232e-16,
+      "input_span_residual": 2.62939777700634e-16,
+      "output_span_residual": 1.22667189654359e-15,
+      "direct_fixed_residual": 0.5773502691896261,
+      "fixed_residual_after_Z3_doubling_rescale": 3.3314413694398487e-16,
+      "output_coordinates": [
+        0.8164965809277263,
+        1.734723475976807e-16,
+        2.0816681711721685e-16,
+        0.9954232236032459,
+        0.09556466873967102,
+        6.93712614364501e-17,
+        2.332471584732309e-17
+      ]
+    },
+    {
+      "name": "uniform-curvature sharp quantum",
+      "coordinates": [
+        0.0,
+        0.5773502691896258,
+        -6.938893903907228e-18,
+        5.204170427930421e-17,
+        2.7321894746634712e-17,
+        6.781566438436427e-18,
+        -4.267085826882436e-18
+      ],
+      "minimum_effect_eigenvalue": -6.549370676442777e-17,
+      "input_span_residual": 1.0400628116116342e-16,
+      "output_span_residual": 1.962392111571418e-09,
+      "direct_fixed_residual": 0.13353893637373468,
+      "fixed_residual_after_Z3_doubling_rescale": 0.07407407486636734,
+      "output_coordinates": [
+        9.442638571370465e-18,
+        -1.0016239660598503e-10,
+        -1.4323708538710456e-10,
+        0.09558604099846413,
+        0.1670339647852635,
+        -1.5021548971615258e-11,
+        2.7866755463987053e-10
+      ]
+    }
+  ],
+  "uniform_linearization": {
+    "jacobian": [
+      [
+        8.498374722028626e-12,
+        -6.609847005953909e-12,
+        -6.609847005953908e-12,
+        2.832791573980247e-12,
+        -7.554110863947324e-12,
+        -1.2621774483536189e-23,
+        1.2275430153929155e-11
+      ],
+      [
+        5.837664902116263e-27,
+        -6.562007732975994e-17,
+        7.743125746347449e-18,
+        -8.15149462394416e-14,
+        5.228549832837764e-13,
+        -3.735317093266675e-18,
+        -1.7713046639238702e-18
+      ],
+      [
+        -1.0509738482436128e-39,
+        3.633827728977188e-18,
+        -3.919677235277145e-17,
+        5.6748362720017925e-14,
+        5.912566712823375e-13,
+        -1.3854718106448858e-18,
+        1.0257923696802965e-17
+      ],
+      [
+        -4.925426713721984e-27,
+        3.724956379313892e-13,
+        -1.3169963223773355e-13,
+        -4.5049309320500793e-17,
+        -2.5560282931405856e-17,
+        -8.419466450216787e-18,
+        -1.531212334081278e-17
+      ],
+      [
+        -2.9383787684510913e-27,
+        6.509499200607628e-13,
+        -2.301351703911759e-13,
+        -1.0617046998263463e-17,
+        -8.987051714367422e-18,
+        2.0032046146211756e-18,
+        -4.438010572261935e-19
+      ],
+      [
+        -5.679798517591285e-23,
+        -1.8198909079839513e-12,
+        -4.650427284515248e-12,
+        -3.3907832192182136e-12,
+        3.5152825175930344e-12,
+        3.204034271504108e-12,
+        6.345818894051482e-12
+      ],
+      [
+        2.7610131682735413e-24,
+        3.3763829664294063e-12,
+        -4.883325913819261e-12,
+        2.133542913441277e-12,
+        -4.443154423150075e-12,
+        1.3308743511250303e-12,
+        3.816554457104308e-12
+      ]
+    ],
+    "eigenvalues": [
+      {
+        "real": 8.49837472198283e-12,
+        "imag": 0.0,
+        "modulus": 8.49837472198283e-12
+      },
+      {
+        "real": 6.432490557920143e-12,
+        "imag": 0.0,
+        "modulus": 6.432490557920143e-12
+      },
+      {
+        "real": 5.881251313875363e-13,
+        "imag": 0.0,
+        "modulus": 5.881251313875363e-13
+      },
+      {
+        "real": -4.080372523528329e-13,
+        "imag": 0.0,
+        "modulus": 4.080372523528329e-13
+      },
+      {
+        "real": 4.079287065571993e-13,
+        "imag": 0.0,
+        "modulus": 4.079287065571993e-13
+      },
+      {
+        "real": -3.8634034273330657e-17,
+        "imag": 2.4287055310527905e-15,
+        "modulus": 2.4290127923028012e-15
+      },
+      {
+        "real": -3.8634034273330657e-17,
+        "imag": -2.4287055310527905e-15,
+        "modulus": 2.4290127923028012e-15
+      }
+    ],
+    "distance_outside_rank7_span": 2.3603556859865383e-16,
+    "relevant_count": 0,
+    "marginal_count": 0
+  },
+  "boundary_fixed_point_inward_scalings": {
+    "flat scalar": [
+      {
+        "direction": "turn on heat/curvature width",
+        "norm_scaling": 1.9999990000332515,
+        "input_output_alignment": 1.0000000000000002,
+        "output_span_residual": 5.887846720064156e-17
+      },
+      {
+        "direction": "turn on qutrit read",
+        "norm_scaling": 1.0000000693502234e-06,
+        "input_output_alignment": 0.9999999304562368,
+        "output_span_residual": 2.970572177939335e-16
+      }
+    ],
+    "flat sharp basis": [
+      {
+        "direction": "turn on heat/curvature width",
+        "norm_scaling": 1.8257410674211187,
+        "input_output_alignment": 0.9128709587492247,
+        "output_span_residual": 5.877307108432538e-15
+      },
+      {
+        "direction": "soften qutrit read",
+        "norm_scaling": 1.9999989999766636,
+        "input_output_alignment": 1.0,
+        "output_span_residual": 1.4059212620842996e-15
+      }
+    ]
+  },
+  "verdict": "The seven coordinates give a physical chart and an exact LMI positivity definition. The convex-mixture control determines whether the rank-seven trajectory span is a genuine closed theory space. Fixed-point and Jacobian controls then identify the coarse-graining endpoints and relevant directions wherever the map stays inside that chart."
+}

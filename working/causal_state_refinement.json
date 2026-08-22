@@ -1,0 +1,758 @@
+{
+  "experiment": "exact unlabelled causal-state refinement",
+  "maximum_stage": 8,
+  "unlabelled_causet_counts": [
+    1,
+    2,
+    5,
+    16,
+    63,
+    318,
+    2045,
+    16999
+  ],
+  "known_count_check": [
+    1,
+    2,
+    5,
+    16,
+    63,
+    318,
+    2045,
+    16999
+  ],
+  "edge_observable": "intrinsic newborn h_sigma shape",
+  "base_observable": "complete multiset of vertex h_sigma shapes",
+  "equivalences": {
+    "support": "colored future transition support only",
+    "counting": "colored future transition support with canonical multiplicity"
+  },
+  "finite_horizon_refinement": [
+    {
+      "horizon": 2,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    },
+    {
+      "horizon": 3,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 2,
+          "future_only_counting": 2
+        },
+        "3": {
+          "states": 5,
+          "h_sigma_inventory": 5,
+          "support_refinement": 5,
+          "counting_refinement": 5,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    },
+    {
+      "horizon": 4,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 2,
+          "future_only_counting": 2
+        },
+        "3": {
+          "states": 5,
+          "h_sigma_inventory": 5,
+          "support_refinement": 5,
+          "counting_refinement": 5,
+          "future_only_support": 5,
+          "future_only_counting": 5
+        },
+        "4": {
+          "states": 16,
+          "h_sigma_inventory": 13,
+          "support_refinement": 13,
+          "counting_refinement": 13,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    },
+    {
+      "horizon": 5,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 2,
+          "future_only_counting": 2
+        },
+        "3": {
+          "states": 5,
+          "h_sigma_inventory": 5,
+          "support_refinement": 5,
+          "counting_refinement": 5,
+          "future_only_support": 5,
+          "future_only_counting": 5
+        },
+        "4": {
+          "states": 16,
+          "h_sigma_inventory": 13,
+          "support_refinement": 15,
+          "counting_refinement": 16,
+          "future_only_support": 5,
+          "future_only_counting": 13
+        },
+        "5": {
+          "states": 63,
+          "h_sigma_inventory": 32,
+          "support_refinement": 32,
+          "counting_refinement": 32,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    },
+    {
+      "horizon": 6,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 2,
+          "future_only_counting": 2
+        },
+        "3": {
+          "states": 5,
+          "h_sigma_inventory": 5,
+          "support_refinement": 5,
+          "counting_refinement": 5,
+          "future_only_support": 5,
+          "future_only_counting": 5
+        },
+        "4": {
+          "states": 16,
+          "h_sigma_inventory": 13,
+          "support_refinement": 15,
+          "counting_refinement": 16,
+          "future_only_support": 6,
+          "future_only_counting": 16
+        },
+        "5": {
+          "states": 63,
+          "h_sigma_inventory": 32,
+          "support_refinement": 36,
+          "counting_refinement": 61,
+          "future_only_support": 5,
+          "future_only_counting": 32
+        },
+        "6": {
+          "states": 318,
+          "h_sigma_inventory": 67,
+          "support_refinement": 67,
+          "counting_refinement": 67,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    },
+    {
+      "horizon": 7,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 2,
+          "future_only_counting": 2
+        },
+        "3": {
+          "states": 5,
+          "h_sigma_inventory": 5,
+          "support_refinement": 5,
+          "counting_refinement": 5,
+          "future_only_support": 5,
+          "future_only_counting": 5
+        },
+        "4": {
+          "states": 16,
+          "h_sigma_inventory": 13,
+          "support_refinement": 15,
+          "counting_refinement": 16,
+          "future_only_support": 6,
+          "future_only_counting": 16
+        },
+        "5": {
+          "states": 63,
+          "h_sigma_inventory": 32,
+          "support_refinement": 36,
+          "counting_refinement": 63,
+          "future_only_support": 6,
+          "future_only_counting": 63
+        },
+        "6": {
+          "states": 318,
+          "h_sigma_inventory": 67,
+          "support_refinement": 72,
+          "counting_refinement": 240,
+          "future_only_support": 5,
+          "future_only_counting": 76
+        },
+        "7": {
+          "states": 2045,
+          "h_sigma_inventory": 123,
+          "support_refinement": 123,
+          "counting_refinement": 123,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    },
+    {
+      "horizon": 8,
+      "stage_class_counts": {
+        "1": {
+          "states": 1,
+          "h_sigma_inventory": 1,
+          "support_refinement": 1,
+          "counting_refinement": 1,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        },
+        "2": {
+          "states": 2,
+          "h_sigma_inventory": 2,
+          "support_refinement": 2,
+          "counting_refinement": 2,
+          "future_only_support": 2,
+          "future_only_counting": 2
+        },
+        "3": {
+          "states": 5,
+          "h_sigma_inventory": 5,
+          "support_refinement": 5,
+          "counting_refinement": 5,
+          "future_only_support": 5,
+          "future_only_counting": 5
+        },
+        "4": {
+          "states": 16,
+          "h_sigma_inventory": 13,
+          "support_refinement": 15,
+          "counting_refinement": 16,
+          "future_only_support": 6,
+          "future_only_counting": 16
+        },
+        "5": {
+          "states": 63,
+          "h_sigma_inventory": 32,
+          "support_refinement": 36,
+          "counting_refinement": 63,
+          "future_only_support": 6,
+          "future_only_counting": 63
+        },
+        "6": {
+          "states": 318,
+          "h_sigma_inventory": 67,
+          "support_refinement": 72,
+          "counting_refinement": 317,
+          "future_only_support": 6,
+          "future_only_counting": 317
+        },
+        "7": {
+          "states": 2045,
+          "h_sigma_inventory": 123,
+          "support_refinement": 129,
+          "counting_refinement": 927,
+          "future_only_support": 5,
+          "future_only_counting": 169
+        },
+        "8": {
+          "states": 16999,
+          "h_sigma_inventory": 207,
+          "support_refinement": 207,
+          "counting_refinement": 207,
+          "future_only_support": 1,
+          "future_only_counting": 1
+        }
+      }
+    }
+  ],
+  "horizon_8_summary": [
+    {
+      "stage": 1,
+      "states": 1,
+      "h_sigma_inventory": {
+        "classes": 1,
+        "maximum_class_size": 1,
+        "singleton_classes": 1,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "support_refinement": {
+        "classes": 1,
+        "maximum_class_size": 1,
+        "singleton_classes": 1,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "counting_refinement": {
+        "classes": 1,
+        "maximum_class_size": 1,
+        "singleton_classes": 1,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_support": {
+        "classes": 1,
+        "maximum_class_size": 1,
+        "singleton_classes": 1,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_counting": {
+        "classes": 1,
+        "maximum_class_size": 1,
+        "singleton_classes": 1,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      }
+    },
+    {
+      "stage": 2,
+      "states": 2,
+      "h_sigma_inventory": {
+        "classes": 2,
+        "maximum_class_size": 1,
+        "singleton_classes": 2,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "support_refinement": {
+        "classes": 2,
+        "maximum_class_size": 1,
+        "singleton_classes": 2,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "counting_refinement": {
+        "classes": 2,
+        "maximum_class_size": 1,
+        "singleton_classes": 2,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_support": {
+        "classes": 2,
+        "maximum_class_size": 1,
+        "singleton_classes": 2,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_counting": {
+        "classes": 2,
+        "maximum_class_size": 1,
+        "singleton_classes": 2,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      }
+    },
+    {
+      "stage": 3,
+      "states": 5,
+      "h_sigma_inventory": {
+        "classes": 5,
+        "maximum_class_size": 1,
+        "singleton_classes": 5,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "support_refinement": {
+        "classes": 5,
+        "maximum_class_size": 1,
+        "singleton_classes": 5,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "counting_refinement": {
+        "classes": 5,
+        "maximum_class_size": 1,
+        "singleton_classes": 5,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_support": {
+        "classes": 5,
+        "maximum_class_size": 1,
+        "singleton_classes": 5,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_counting": {
+        "classes": 5,
+        "maximum_class_size": 1,
+        "singleton_classes": 5,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      }
+    },
+    {
+      "stage": 4,
+      "states": 16,
+      "h_sigma_inventory": {
+        "classes": 13,
+        "maximum_class_size": 2,
+        "singleton_classes": 10,
+        "singleton_state_fraction": 0.625,
+        "compression_ratio_classes_per_state": 0.8125
+      },
+      "support_refinement": {
+        "classes": 15,
+        "maximum_class_size": 2,
+        "singleton_classes": 14,
+        "singleton_state_fraction": 0.875,
+        "compression_ratio_classes_per_state": 0.9375
+      },
+      "counting_refinement": {
+        "classes": 16,
+        "maximum_class_size": 1,
+        "singleton_classes": 16,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_support": {
+        "classes": 6,
+        "maximum_class_size": 8,
+        "singleton_classes": 4,
+        "singleton_state_fraction": 0.25,
+        "compression_ratio_classes_per_state": 0.375
+      },
+      "future_only_counting": {
+        "classes": 16,
+        "maximum_class_size": 1,
+        "singleton_classes": 16,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      }
+    },
+    {
+      "stage": 5,
+      "states": 63,
+      "h_sigma_inventory": {
+        "classes": 32,
+        "maximum_class_size": 5,
+        "singleton_classes": 13,
+        "singleton_state_fraction": 0.20634920634920634,
+        "compression_ratio_classes_per_state": 0.5079365079365079
+      },
+      "support_refinement": {
+        "classes": 36,
+        "maximum_class_size": 5,
+        "singleton_classes": 19,
+        "singleton_state_fraction": 0.30158730158730157,
+        "compression_ratio_classes_per_state": 0.5714285714285714
+      },
+      "counting_refinement": {
+        "classes": 63,
+        "maximum_class_size": 1,
+        "singleton_classes": 63,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      },
+      "future_only_support": {
+        "classes": 6,
+        "maximum_class_size": 43,
+        "singleton_classes": 3,
+        "singleton_state_fraction": 0.047619047619047616,
+        "compression_ratio_classes_per_state": 0.09523809523809523
+      },
+      "future_only_counting": {
+        "classes": 63,
+        "maximum_class_size": 1,
+        "singleton_classes": 63,
+        "singleton_state_fraction": 1.0,
+        "compression_ratio_classes_per_state": 1.0
+      }
+    },
+    {
+      "stage": 6,
+      "states": 318,
+      "h_sigma_inventory": {
+        "classes": 67,
+        "maximum_class_size": 17,
+        "singleton_classes": 12,
+        "singleton_state_fraction": 0.03773584905660377,
+        "compression_ratio_classes_per_state": 0.21069182389937108
+      },
+      "support_refinement": {
+        "classes": 72,
+        "maximum_class_size": 17,
+        "singleton_classes": 17,
+        "singleton_state_fraction": 0.05345911949685535,
+        "compression_ratio_classes_per_state": 0.22641509433962265
+      },
+      "counting_refinement": {
+        "classes": 317,
+        "maximum_class_size": 2,
+        "singleton_classes": 316,
+        "singleton_state_fraction": 0.9937106918238994,
+        "compression_ratio_classes_per_state": 0.9968553459119497
+      },
+      "future_only_support": {
+        "classes": 6,
+        "maximum_class_size": 250,
+        "singleton_classes": 3,
+        "singleton_state_fraction": 0.009433962264150943,
+        "compression_ratio_classes_per_state": 0.018867924528301886
+      },
+      "future_only_counting": {
+        "classes": 317,
+        "maximum_class_size": 2,
+        "singleton_classes": 316,
+        "singleton_state_fraction": 0.9937106918238994,
+        "compression_ratio_classes_per_state": 0.9968553459119497
+      }
+    },
+    {
+      "stage": 7,
+      "states": 2045,
+      "h_sigma_inventory": {
+        "classes": 123,
+        "maximum_class_size": 85,
+        "singleton_classes": 9,
+        "singleton_state_fraction": 0.004400977995110024,
+        "compression_ratio_classes_per_state": 0.060146699266503664
+      },
+      "support_refinement": {
+        "classes": 129,
+        "maximum_class_size": 85,
+        "singleton_classes": 15,
+        "singleton_state_fraction": 0.007334963325183374,
+        "compression_ratio_classes_per_state": 0.06308068459657702
+      },
+      "counting_refinement": {
+        "classes": 927,
+        "maximum_class_size": 15,
+        "singleton_classes": 498,
+        "singleton_state_fraction": 0.24352078239608801,
+        "compression_ratio_classes_per_state": 0.45330073349633254
+      },
+      "future_only_support": {
+        "classes": 5,
+        "maximum_class_size": 1721,
+        "singleton_classes": 2,
+        "singleton_state_fraction": 0.0009779951100244498,
+        "compression_ratio_classes_per_state": 0.0024449877750611247
+      },
+      "future_only_counting": {
+        "classes": 169,
+        "maximum_class_size": 70,
+        "singleton_classes": 41,
+        "singleton_state_fraction": 0.020048899755501223,
+        "compression_ratio_classes_per_state": 0.08264058679706601
+      }
+    },
+    {
+      "stage": 8,
+      "states": 16999,
+      "h_sigma_inventory": {
+        "classes": 207,
+        "maximum_class_size": 577,
+        "singleton_classes": 8,
+        "singleton_state_fraction": 0.0004706159185834461,
+        "compression_ratio_classes_per_state": 0.012177186893346667
+      },
+      "support_refinement": {
+        "classes": 207,
+        "maximum_class_size": 577,
+        "singleton_classes": 8,
+        "singleton_state_fraction": 0.0004706159185834461,
+        "compression_ratio_classes_per_state": 0.012177186893346667
+      },
+      "counting_refinement": {
+        "classes": 207,
+        "maximum_class_size": 577,
+        "singleton_classes": 8,
+        "singleton_state_fraction": 0.0004706159185834461,
+        "compression_ratio_classes_per_state": 0.012177186893346667
+      },
+      "future_only_support": {
+        "classes": 1,
+        "maximum_class_size": 16999,
+        "singleton_classes": 0,
+        "singleton_state_fraction": 0.0,
+        "compression_ratio_classes_per_state": 5.882698982293076e-05
+      },
+      "future_only_counting": {
+        "classes": 1,
+        "maximum_class_size": 16999,
+        "singleton_classes": 0,
+        "singleton_state_fraction": 0.0,
+        "compression_ratio_classes_per_state": 5.882698982293076e-05
+      }
+    }
+  ],
+  "first_full_separation_horizon": {
+    "1": {
+      "support": 2,
+      "counting": 2
+    },
+    "2": {
+      "support": 3,
+      "counting": 3
+    },
+    "3": {
+      "support": 4,
+      "counting": 4
+    },
+    "4": {
+      "support": null,
+      "counting": 6
+    },
+    "5": {
+      "support": null,
+      "counting": 7
+    },
+    "6": {
+      "support": null,
+      "counting": null
+    },
+    "7": {
+      "support": null,
+      "counting": null
+    }
+  },
+  "one_step_growth": [
+    {
+      "stage": 2,
+      "states": 2,
+      "support_classes": 2,
+      "counting_classes": 2,
+      "future_only_support_classes": 2,
+      "future_only_counting_classes": 2
+    },
+    {
+      "stage": 3,
+      "states": 5,
+      "support_classes": 5,
+      "counting_classes": 5,
+      "future_only_support_classes": 5,
+      "future_only_counting_classes": 5
+    },
+    {
+      "stage": 4,
+      "states": 16,
+      "support_classes": 15,
+      "counting_classes": 16,
+      "future_only_support_classes": 5,
+      "future_only_counting_classes": 13
+    },
+    {
+      "stage": 5,
+      "states": 63,
+      "support_classes": 36,
+      "counting_classes": 61,
+      "future_only_support_classes": 5,
+      "future_only_counting_classes": 32
+    },
+    {
+      "stage": 6,
+      "states": 318,
+      "support_classes": 72,
+      "counting_classes": 240,
+      "future_only_support_classes": 5,
+      "future_only_counting_classes": 76
+    },
+    {
+      "stage": 7,
+      "states": 2045,
+      "support_classes": 129,
+      "counting_classes": 927,
+      "future_only_support_classes": 5,
+      "future_only_counting_classes": 169
+    }
+  ],
+  "first_h_sigma_collision_split": {
+    "coarse_class_size": 2,
+    "canonical_mask_representatives": [
+      72,
+      192
+    ]
+  },
+  "lumpability_residual": 0,
+  "decision": {
+    "h_sigma_inventory_is_predictively_sufficient": false,
+    "qualitative_support_stabilization_candidate": true,
+    "multiplicity_state_stabilization_observed": false,
+    "future_only_counting_reaches_full_identity_in_window": true,
+    "infinite_memory_proved": false
+  },
+  "verdict": "Exact future refinement rapidly separates h_sigma collisions. Future transition support alone is highly compressible: one-step support stabilizes at five classes in the tested stages and deeper support uses six. Canonical transition multiplicity has the opposite behavior, reconstructing all causets through stage five and 317 of 318 at stage six with two-step lookahead. Thus a finite qualitative support carrier remains viable, but exact multiplicity-sensitive probabilities retain nearly the full causet. This is finite-window evidence, not an infinite-memory proof. Decorations can only add to this structural distinction.",
+  "pass": true
+}

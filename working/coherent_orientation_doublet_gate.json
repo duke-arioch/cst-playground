@@ -1,0 +1,210 @@
+{
+  "experiment": "minimal coherent conjugate-orientation Weyl doublet",
+  "tensor": "D_g=|+><+| tensor W_g + |-><-| tensor conjugate(W_g)",
+  "orientation_interchanger": "R(g,h)=diag(chi(g,h) I3, conjugate(chi(g,h)) I3), chi=omega^(p_g f_h-p_h f_g)",
+  "projective_and_exchange_audit": {
+    "plus_projective_residual": 1.2519816037736372e-15,
+    "minus_projective_residual": 1.2519816037736372e-15,
+    "exchange_interchanger_residual": 1.336885555457667e-15,
+    "nontrivial_exchange_phases": [
+      [
+        -0.5,
+        -0.866025403784
+      ],
+      [
+        -0.5,
+        0.866025403784
+      ]
+    ]
+  },
+  "bicharacter_and_braid_audit": {
+    "bicharacter_hexagon_residual": 6.497413668604471e-16,
+    "three_event_braid_residual": 1.5700924586837752e-16
+  },
+  "antiunitary_J_residual": 0.0,
+  "effect_classification": {
+    "exchange_commutant": {
+      "constraint_rank": 18,
+      "complex_dimension": 18,
+      "smallest_singular_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "exchange_commutant_interpretation": "M3 direct-sum M3; every offdiagonal orientation block is forbidden",
+    "joint_transport_exchange_commutant": {
+      "constraint_rank": 34,
+      "complex_dimension": 2,
+      "smallest_singular_values": [
+        7.4469062506158525e-16,
+        7.446906250615857e-16,
+        3.975405334968167,
+        3.975405334968167,
+        3.975405334968167,
+        3.975405334968167,
+        3.9754053349681686,
+        3.975405334968169
+      ]
+    },
+    "joint_commutant_interpretation": "C direct-sum C; adding J leaves only the scalar identity",
+    "J_invariant_joint_effect_real_dimension": 1
+  },
+  "intertwiner_classification": {
+    "plus_to_plus": {
+      "constraint_rank": 8,
+      "complex_dimension": 1,
+      "smallest_singular_value": 5.069559329006411e-16
+    },
+    "minus_to_plus": {
+      "constraint_rank": 9,
+      "complex_dimension": 0,
+      "smallest_singular_value": 3.1311096399349174
+    },
+    "interpretation": "a covariant linear eraser may retain one orientation but cannot coherently identify both"
+  },
+  "raw_mark_probabilities": [
+    0.8606331241147467,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675
+  ],
+  "intrinsic_archive_channel": {
+    "full_channel_fixed_space_dimension": 2,
+    "orientation_offdiagonal_spectral_radius": 0.89547484308606,
+    "orientation_coherence_is_fixed": false,
+    "largest_full_channel_eigenvalue_moduli": [
+      1.0,
+      1.0,
+      0.8954748430860603,
+      0.8954748430860602,
+      0.89547484308606,
+      0.8954748430860598,
+      0.8954748430860598,
+      0.8954748430860594
+    ]
+  },
+  "retained_leg_control": {
+    "event_probability_factors": [
+      0.9999999999999999,
+      0.9999999999999998,
+      0.9999999999999998,
+      0.9999999999999999,
+      0.9999999999999998,
+      0.9999999999999998,
+      0.9999999999999999,
+      0.9999999999999998,
+      0.9999999999999998
+    ],
+    "maximum_factor_residual_from_one": 2.220446049250313e-16,
+    "dressed_probability_residual_from_raw": 0.0
+  },
+  "coherent_boundary_control": {
+    "single_event_probability_factors": [
+      0.9999999999999997,
+      0.49999999999999983,
+      0.4999999999999996,
+      0.9999999999999997,
+      0.4999999999999999,
+      0.4999999999999996,
+      0.9999999999999997,
+      0.4999999999999998,
+      0.49999999999999967
+    ],
+    "exact_action_line_indices_including_zero": [
+      0,
+      3,
+      6
+    ],
+    "line_factor_residual_from_one": 3.3306690738754696e-16,
+    "transverse_factor_residual_from_one_half": 3.885780586188048e-16,
+    "explicit_causal_action_covariance_residual": 2.7755575615628914e-16,
+    "stored_coordinate_swapped_orbit_residual": 0.5,
+    "maximum_exchange_effect_residual": 0.8660254037844384,
+    "maximum_unrepaired_order_probability_difference": 0.75,
+    "order_probability_witness": {
+      "left_label": 1,
+      "right_label": 5,
+      "left_element": [
+        0,
+        1
+      ],
+      "right_element": [
+        1,
+        2
+      ],
+      "left_then_right_probability": 0.2499999999999993,
+      "right_then_left_probability": 0.9999999999999993
+    },
+    "interpretation": "the offdiagonal orientation read creates interference, but is not an observable on the sewn cylinder"
+  },
+  "inherited_scalar_gate": {
+    "positive_two_orbit_stationarity_is_analytically_forbidden": true,
+    "source": "causal_s3_orbit_stationarity_gate.json"
+  },
+  "decision": {
+    "conjugate_orientation_doublet_is_exactly_sewn": true,
+    "antiunitary_J_exchanges_orientations": true,
+    "exchange_invariant_effects_are_orientation_block_diagonal": true,
+    "nonzero_linear_intertwiner_between_conjugate_projective_sectors_exists": false,
+    "fully_covariant_J_invariant_effect_space_is_scalar": true,
+    "retained_orientation_leg_changes_probabilities": false,
+    "coherent_orientation_read_changes_single_event_weights": true,
+    "coherent_read_is_covariant_under_explicit_causal_action": true,
+    "stored_coordinate_swapped_orbits_are_valid_for_phase_sensitive_read": false,
+    "coherent_orientation_read_is_sewing_invariant": false,
+    "intrinsic_channel_preserves_orientation_coherence": false,
+    "coherent_single_event_reweighting_inherits_positive_scalar_H3_failure": true,
+    "minimal_stationary_coherent_doublet_repairs_dynamics": false,
+    "context_dependent_intertwiner_or_chart_read_needed_next": true
+  },
+  "scope": {
+    "closed": "the minimal stationary conjugate-orientation doublet with a single cylinder effect respecting every certified exchange interchanger",
+    "not_closed": [
+      "a causal-context-dependent inter-sector intertwiner",
+      "a chart-dependent effect transported as part of the cylinder data",
+      "a larger fusion leg whose exchange action has an offdiagonal invariant"
+    ],
+    "cost_of_enlargement": "each surviving option changes the intertwiner/read law, not merely the Weyl carrier multiplicity"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "exchange commutants and intertwiners are classified before any CST fit"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "a physical cylinder effect must be invariant under every exchange comparison map"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "the orientation doublet and coherent boundary control are separately labelled as carrier enlargement and added read"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "all 81 label exchanges are audited rather than choosing one ordering or coordinate chart"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "exact commutant dimensions, spectral radius and maximum exchange residuals are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "the orthogonally retained-leg classical-mixture control is computed explicitly"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "a nonzero invariant offdiagonal effect or conjugate-sector intertwiner would reopen the minimal doublet"
+    }
+  }
+}

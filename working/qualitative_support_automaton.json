@@ -1,0 +1,802 @@
+{
+  "scope": {
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "tested_transitions": [
+      "4->5",
+      "5->6",
+      "6->7",
+      "7->8"
+    ],
+    "tested_parent_rows": 2442,
+    "tested_canonical_edges": 43118,
+    "tested_precursor_moves": 54686
+  },
+  "one_step_theorem": {
+    "direct_enumeration_mismatches": 0,
+    "number_of_types": 5,
+    "types": [
+      {
+        "type": "Q1",
+        "available_births": [
+          "isolated",
+          "one-parent shallow",
+          "multi-parent shallow"
+        ],
+        "signature": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "type": "Q2",
+        "available_births": [
+          "isolated",
+          "one-parent shallow",
+          "multi-parent shallow",
+          "one-parent deep"
+        ],
+        "signature": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "Q3",
+        "available_births": [
+          "isolated",
+          "one-parent shallow",
+          "multi-parent shallow",
+          "one-parent deep",
+          "multi-parent deep"
+        ],
+        "signature": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "Q4",
+        "available_births": [
+          "isolated",
+          "one-parent shallow",
+          "one-parent deep"
+        ],
+        "signature": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "Q5",
+        "available_births": [
+          "isolated",
+          "one-parent shallow",
+          "one-parent deep",
+          "multi-parent deep"
+        ],
+        "signature": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "two_step_stability": {
+    "types_per_stage": {
+      "4": 6,
+      "5": 6,
+      "6": 6,
+      "7": 6,
+      "8": 6
+    },
+    "union_type_count": 6,
+    "common_type_count": 6,
+    "identical_type_sets_all_stages": true,
+    "structural_classification_mismatches": 0,
+    "structural_mismatch_witnesses": [],
+    "types": [
+      {
+        "type": "T1",
+        "intrinsic_name": "antichain",
+        "own_one_step_types": [
+          "Q1"
+        ],
+        "defining_row_into_Q": [
+          {
+            "birth": "isolated",
+            "child_type": "Q1"
+          },
+          {
+            "birth": "one-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "multi-parent shallow",
+            "child_type": "Q2"
+          },
+          {
+            "birth": "multi-parent shallow",
+            "child_type": "Q3"
+          }
+        ],
+        "member_count_stages_4_to_8": 5,
+        "invariant_ranges": {
+          "relations": [
+            0,
+            0
+          ],
+          "hasse_edges": [
+            0,
+            0
+          ],
+          "minimal": [
+            4,
+            8
+          ],
+          "maximal": [
+            4,
+            8
+          ],
+          "height": [
+            1,
+            1
+          ],
+          "width": [
+            4,
+            8
+          ],
+          "components": [
+            4,
+            8
+          ],
+          "hasse_cycle_rank": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "T2",
+        "intrinsic_name": "one-top cone over an antichain",
+        "own_one_step_types": [
+          "Q2"
+        ],
+        "defining_row_into_Q": [
+          {
+            "birth": "isolated",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "multi-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q2"
+          }
+        ],
+        "member_count_stages_4_to_8": 5,
+        "invariant_ranges": {
+          "relations": [
+            3,
+            7
+          ],
+          "hasse_edges": [
+            3,
+            7
+          ],
+          "minimal": [
+            3,
+            7
+          ],
+          "maximal": [
+            1,
+            1
+          ],
+          "height": [
+            2,
+            2
+          ],
+          "width": [
+            3,
+            7
+          ],
+          "components": [
+            1,
+            1
+          ],
+          "hasse_cycle_rank": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "T3",
+        "intrinsic_name": "antichain feeding a chain of length at least two",
+        "own_one_step_types": [
+          "Q2"
+        ],
+        "defining_row_into_Q": [
+          {
+            "birth": "isolated",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "multi-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q2"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q3"
+          }
+        ],
+        "member_count_stages_4_to_8": 15,
+        "invariant_ranges": {
+          "relations": [
+            5,
+            27
+          ],
+          "hasse_edges": [
+            3,
+            7
+          ],
+          "minimal": [
+            2,
+            6
+          ],
+          "maximal": [
+            1,
+            1
+          ],
+          "height": [
+            3,
+            7
+          ],
+          "width": [
+            2,
+            6
+          ],
+          "components": [
+            1,
+            1
+          ],
+          "hasse_cycle_rank": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "T4",
+        "intrinsic_name": "multi-root mixed order",
+        "own_one_step_types": [
+          "Q3"
+        ],
+        "defining_row_into_Q": [
+          {
+            "birth": "isolated",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "multi-parent shallow",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "multi-parent deep",
+            "child_type": "Q3"
+          }
+        ],
+        "member_count_stages_4_to_8": 16969,
+        "invariant_ranges": {
+          "relations": [
+            1,
+            26
+          ],
+          "hasse_edges": [
+            1,
+            16
+          ],
+          "minimal": [
+            2,
+            7
+          ],
+          "maximal": [
+            1,
+            7
+          ],
+          "height": [
+            2,
+            7
+          ],
+          "width": [
+            2,
+            7
+          ],
+          "components": [
+            1,
+            7
+          ],
+          "hasse_cycle_rank": [
+            0,
+            9
+          ]
+        }
+      },
+      {
+        "type": "T5",
+        "intrinsic_name": "chain",
+        "own_one_step_types": [
+          "Q4"
+        ],
+        "defining_row_into_Q": [
+          {
+            "birth": "isolated",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent shallow",
+            "child_type": "Q5"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q4"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q5"
+          }
+        ],
+        "member_count_stages_4_to_8": 5,
+        "invariant_ranges": {
+          "relations": [
+            6,
+            28
+          ],
+          "hasse_edges": [
+            3,
+            7
+          ],
+          "minimal": [
+            1,
+            1
+          ],
+          "maximal": [
+            1,
+            1
+          ],
+          "height": [
+            4,
+            8
+          ],
+          "width": [
+            1,
+            1
+          ],
+          "components": [
+            1,
+            1
+          ],
+          "hasse_cycle_rank": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "T6",
+        "intrinsic_name": "rooted non-chain",
+        "own_one_step_types": [
+          "Q5"
+        ],
+        "defining_row_into_Q": [
+          {
+            "birth": "isolated",
+            "child_type": "Q3"
+          },
+          {
+            "birth": "one-parent shallow",
+            "child_type": "Q5"
+          },
+          {
+            "birth": "one-parent deep",
+            "child_type": "Q5"
+          },
+          {
+            "birth": "multi-parent deep",
+            "child_type": "Q5"
+          }
+        ],
+        "member_count_stages_4_to_8": 2442,
+        "invariant_ranges": {
+          "relations": [
+            3,
+            27
+          ],
+          "hasse_edges": [
+            3,
+            16
+          ],
+          "minimal": [
+            1,
+            1
+          ],
+          "maximal": [
+            1,
+            7
+          ],
+          "height": [
+            2,
+            7
+          ],
+          "width": [
+            2,
+            7
+          ],
+          "components": [
+            1,
+            1
+          ],
+          "hasse_cycle_rank": [
+            0,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  "stage_counts": [
+    {
+      "stage": 4,
+      "causets": 16,
+      "one_step": {
+        "Q1": 1,
+        "Q2": 2,
+        "Q3": 8,
+        "Q4": 1,
+        "Q5": 4
+      },
+      "two_step": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 1,
+        "T4": 8,
+        "T5": 1,
+        "T6": 4
+      }
+    },
+    {
+      "stage": 5,
+      "causets": 63,
+      "one_step": {
+        "Q1": 1,
+        "Q2": 3,
+        "Q3": 43,
+        "Q4": 1,
+        "Q5": 15
+      },
+      "two_step": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 2,
+        "T4": 43,
+        "T5": 1,
+        "T6": 15
+      }
+    },
+    {
+      "stage": 6,
+      "causets": 318,
+      "one_step": {
+        "Q1": 1,
+        "Q2": 4,
+        "Q3": 250,
+        "Q4": 1,
+        "Q5": 62
+      },
+      "two_step": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 3,
+        "T4": 250,
+        "T5": 1,
+        "T6": 62
+      }
+    },
+    {
+      "stage": 7,
+      "causets": 2045,
+      "one_step": {
+        "Q1": 1,
+        "Q2": 5,
+        "Q3": 1721,
+        "Q4": 1,
+        "Q5": 317
+      },
+      "two_step": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 4,
+        "T4": 1721,
+        "T5": 1,
+        "T6": 317
+      }
+    },
+    {
+      "stage": 8,
+      "causets": 16999,
+      "one_step": {
+        "Q1": 1,
+        "Q2": 6,
+        "Q3": 14947,
+        "Q4": 1,
+        "Q5": 2044
+      },
+      "two_step": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 5,
+        "T4": 14947,
+        "T5": 1,
+        "T6": 2044
+      }
+    }
+  ],
+  "quotient_gate": {
+    "support_closed": true,
+    "counting_closed": false,
+    "table": [
+      {
+        "parent_type": "T1",
+        "distinct_support_rows": 1,
+        "rows": [
+          [
+            {
+              "birth": "isolated",
+              "child_type": "T1"
+            },
+            {
+              "birth": "one-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "multi-parent shallow",
+              "child_type": "T2"
+            },
+            {
+              "birth": "multi-parent shallow",
+              "child_type": "T4"
+            }
+          ]
+        ],
+        "distinct_counting_rows": 4
+      },
+      {
+        "parent_type": "T2",
+        "distinct_support_rows": 1,
+        "rows": [
+          [
+            {
+              "birth": "isolated",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "multi-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T3"
+            }
+          ]
+        ],
+        "distinct_counting_rows": 4
+      },
+      {
+        "parent_type": "T3",
+        "distinct_support_rows": 1,
+        "rows": [
+          [
+            {
+              "birth": "isolated",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "multi-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T3"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T4"
+            }
+          ]
+        ],
+        "distinct_counting_rows": 10
+      },
+      {
+        "parent_type": "T4",
+        "distinct_support_rows": 1,
+        "rows": [
+          [
+            {
+              "birth": "isolated",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "multi-parent shallow",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T4"
+            },
+            {
+              "birth": "multi-parent deep",
+              "child_type": "T4"
+            }
+          ]
+        ],
+        "distinct_counting_rows": 214
+      },
+      {
+        "parent_type": "T5",
+        "distinct_support_rows": 1,
+        "rows": [
+          [
+            {
+              "birth": "isolated",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent shallow",
+              "child_type": "T6"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T5"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T6"
+            }
+          ]
+        ],
+        "distinct_counting_rows": 4
+      },
+      {
+        "parent_type": "T6",
+        "distinct_support_rows": 1,
+        "rows": [
+          [
+            {
+              "birth": "isolated",
+              "child_type": "T4"
+            },
+            {
+              "birth": "one-parent shallow",
+              "child_type": "T6"
+            },
+            {
+              "birth": "one-parent deep",
+              "child_type": "T6"
+            },
+            {
+              "birth": "multi-parent deep",
+              "child_type": "T6"
+            }
+          ]
+        ],
+        "distinct_counting_rows": 54
+      }
+    ],
+    "support_nonclosure_witnesses": []
+  }
+}

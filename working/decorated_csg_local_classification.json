@@ -1,0 +1,2171 @@
+{
+  "experiment": "Bell-local decorated CSG weight classification",
+  "scope": {
+    "maximum_causet_stage": 7,
+    "decoration_group": "F_3^2",
+    "decoration_group_order": 9,
+    "automorphism_group": "GL(2,3)",
+    "automorphism_group_order": 48,
+    "symplectic_archive_covariance_group": "SL(2,3)",
+    "symplectic_archive_covariance_group_order": 24,
+    "maximum_parent_star_size_classified": 4
+  },
+  "assumption_audit": {
+    "classical_positive_weights_only": true,
+    "exact_precursor_variables": [
+      "varpi=|I|",
+      "m=number of maximal elements"
+    ],
+    "decoration_kernel": "general positive orbit-constant distribution; both GL(2,3) and symplectic SL(2,3) audited",
+    "GL_vs_SL_choice": "GL is natural for additive incidence labels; SL preserves the Heisenberg symplectic form. Determinant-2 maps require flux orientation reversal/conjugation in the coherent archive.",
+    "product_edge_kernel_is_required": false,
+    "conservation_is_deterministic_incidence_update": true,
+    "quantum_archive_selection_tested_here": false
+  },
+  "geometry_CSG": {
+    "formula": "lambda(varpi,m)=sum_{k=m}^{varpi} C(varpi-m,k-m)t_k",
+    "causets_checked": 2450,
+    "birth_events_checked": 54723,
+    "coefficientwise_sum_rule_mismatches": 0,
+    "sum_rule_witnesses": [],
+    "positive_coupling_moduli_after_scale_fix": 7
+  },
+  "Bell_causality": {
+    "precursor_pairs_checked": 694941,
+    "local_signature_mismatches_after_spectator_removal": 0,
+    "passes": true
+  },
+  "h_sigma_sufficiency_control": {
+    "h_sigma_is_sufficient_for_general_CSG_weights": false,
+    "first_collision": {
+      "stage": 3,
+      "parent_mask": 0,
+      "h_sigma": [
+        2,
+        0
+      ],
+      "first_exact_signature": {
+        "varpi": 2,
+        "m": 2,
+        "lambda_coefficients": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "second_exact_signature": {
+        "varpi": 3,
+        "m": 3,
+        "lambda_coefficients": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "reason": "h_sigma truncates m at 2 and omits varpi; lambda depends on both exactly"
+  },
+  "decoration_orbit_simplexes": {
+    "0": {
+      "tuple_count": 1,
+      "orbit_count": 1,
+      "normalized_positive_simplex_dimension": 0,
+      "orbits": [
+        {
+          "representative": [],
+          "size": 1,
+          "zero_entries": 0,
+          "span_rank": 0,
+          "total_flux_zero": true
+        }
+      ]
+    },
+    "1": {
+      "tuple_count": 9,
+      "orbit_count": 2,
+      "normalized_positive_simplex_dimension": 1,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 1,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        }
+      ]
+    },
+    "2": {
+      "tuple_count": 81,
+      "orbit_count": 5,
+      "normalized_positive_simplex_dimension": 4,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 2,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 16,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        }
+      ]
+    },
+    "3": {
+      "tuple_count": 729,
+      "orbit_count": 11,
+      "normalized_positive_simplex_dimension": 10,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 3,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 2,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": true
+        }
+      ]
+    },
+    "4": {
+      "tuple_count": 6561,
+      "orbit_count": 25,
+      "normalized_positive_simplex_dimension": 24,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 4,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 32,
+          "zero_entries": 3,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 2,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 2,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 2,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 32,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 96,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "size": 192,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 32,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 192,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "size": 384,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        }
+      ]
+    }
+  },
+  "symplectic_decoration_orbit_simplexes": {
+    "0": {
+      "tuple_count": 1,
+      "orbit_count": 1,
+      "normalized_positive_simplex_dimension": 0,
+      "orbits": [
+        {
+          "representative": [],
+          "size": 1,
+          "zero_entries": 0,
+          "span_rank": 0,
+          "total_flux_zero": true
+        }
+      ]
+    },
+    "1": {
+      "tuple_count": 9,
+      "orbit_count": 2,
+      "normalized_positive_simplex_dimension": 1,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 1,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        }
+      ]
+    },
+    "2": {
+      "tuple_count": 81,
+      "orbit_count": 5,
+      "normalized_positive_simplex_dimension": 4,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 2,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 16,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        }
+      ]
+    },
+    "3": {
+      "tuple_count": 729,
+      "orbit_count": 12,
+      "normalized_positive_simplex_dimension": 11,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 3,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 2,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 72,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 72,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": true
+        }
+      ]
+    },
+    "4": {
+      "tuple_count": 6561,
+      "orbit_count": 30,
+      "normalized_positive_simplex_dimension": 29,
+      "orbits": [
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "size": 1,
+          "zero_entries": 4,
+          "span_rank": 0,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 32,
+          "zero_entries": 3,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 2,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 48,
+          "zero_entries": 2,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 2,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 32,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 96,
+          "zero_entries": 1,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "size": 192,
+          "zero_entries": 1,
+          "span_rank": 2,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "size": 8,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 32,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 96,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 96,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "size": 24,
+          "zero_entries": 0,
+          "span_rank": 1,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "size": 288,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "size": 144,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": true
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "size": 576,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "size": 192,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        },
+        {
+          "representative": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "size": 192,
+          "zero_entries": 0,
+          "span_rank": 2,
+          "total_flux_zero": false
+        }
+      ]
+    }
+  },
+  "decoration_dimension_ledger": {
+    "GL_general_normalized_star_kernel_moduli_m_0_to_4": 39,
+    "SL_general_normalized_star_kernel_moduli_m_0_to_4": 45,
+    "shared_iid_edge_kernel_moduli": 1,
+    "iid_reduction_requires_extra_independence_axiom": true
+  },
+  "incidence_conservation": {
+    "rule": "q_parent_i += phi_i; q_new=sum_i phi_i",
+    "all_decoration_tuples_remain_in_incidence_image": true,
+    "abelian_overlap_commutation_checks": 729,
+    "abelian_overlap_commutation_mismatches": 0,
+    "constraints_on_normalized_decoration_orbit_weights": 0
+  },
+  "coupling_selection_gate": {
+    "constraints_mixing_t_k_with_decoration_parameters": 0,
+    "CSG_t_directions_removed_by_conservation_covariance_or_Bell": 0,
+    "decoration_directions_removed_by_CSG_sum_rule": 0,
+    "geometry_and_decoration_factorize": true,
+    "conservation_selects_standard_CSG_subfamily": false
+  },
+  "interpretation": {
+    "positive_result": "Arbitrary positive CSG couplings combine consistently with a normalized Bell-local conserved decoration kernel.",
+    "negative_result": "Incidence conservation supplies closure and commuting updates but does not select either the t_k or the local orbit weights.",
+    "next_gate": "Only an additional principle linking the coherent M9 archive to Bell-local precursor observables could reduce the independent geometry and decoration moduli."
+  }
+}

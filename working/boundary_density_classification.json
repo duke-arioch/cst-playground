@@ -1,0 +1,191 @@
+{
+  "experiment": "minimal register-local covariant boundary density classification",
+  "intrinsic_causal_shapes": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "analytic_family": {
+    "seed": "rho_d=(1-lambda_d)I/3+lambda_d |+><+|, -1/2<=lambda_d<=1",
+    "reflection_identification": "lambda_1=lambda_2",
+    "density_moduli_per_shape": 2,
+    "effect_moduli_per_shape_including_curvature_prior": 3,
+    "five_shape_density_moduli": 10,
+    "five_shape_effect_moduli": 15
+  },
+  "tetrahedron_bijection": {
+    "maximum_reconstruction_residual": 3.3306690738754696e-16,
+    "simplex_normalization_residual": 2.220446049250313e-16,
+    "minimum_sampled_mass": 0.0005351960239702414,
+    "interpretation": "The boundary prior plus its two density sharpnesses are exactly a reparameterization of the old three-coupling tetrahedron, not an additional selection law."
+  },
+  "density_gates": {
+    "worst_trace_residual": 2.2887833992611187e-16,
+    "minimum_sampled_eigenvalue": 0.0024694520479333648,
+    "S3_covariance_residual": 2.2887833992611187e-16,
+    "effect_normalization_residual": 4.449557262054371e-16,
+    "Bell_spectator_residual": 3.330946310050629e-16,
+    "maximally_mixed_invariant_density_residual": 4.440900568822021e-16,
+    "selector_rank_from_these_gates": 0
+  },
+  "gluing": {
+    "weak_closure_residual": 2.7755575615628914e-16,
+    "weak_gluing_moduli_per_shape": 3,
+    "strong_fixed_points": {
+      "flat_sharp_S": {
+        "point": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "boundary_coordinates": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "RG_residual": 0.0,
+        "Kraus_commutant_dimension": 3
+      },
+      "uniform_U": {
+        "point": [
+          0.2222222222222222,
+          0.1111111111111111,
+          0.4444444444444444,
+          0.2222222222222222
+        ],
+        "boundary_coordinates": [
+          0.3333333333333333,
+          0.0,
+          0.0
+        ],
+        "RG_residual": 1.3877787807814457e-17,
+        "Kraus_commutant_dimension": 9
+      },
+      "flat_scalar_D": {
+        "point": [
+          0.6666666666666666,
+          0.3333333333333333,
+          0.0,
+          0.0
+        ],
+        "boundary_coordinates": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "RG_residual": 5.551115123125783e-17,
+        "Kraus_commutant_dimension": 9
+      }
+    },
+    "strong_fixed_count_per_shape": 3,
+    "independent_five_shape_fixed_assignments": 243,
+    "uniform_shape_law_fixed_choices": 3,
+    "primitive_full_archive_transfer_fixed_point_exists": false
+  },
+  "shape_state_autonomy": {
+    "census": [
+      {
+        "stage": 2,
+        "unlabelled_causets": 2,
+        "shape_inventory_classes": 2,
+        "ambiguous_inventory_classes": 0
+      },
+      {
+        "stage": 3,
+        "unlabelled_causets": 5,
+        "shape_inventory_classes": 5,
+        "ambiguous_inventory_classes": 0
+      },
+      {
+        "stage": 4,
+        "unlabelled_causets": 16,
+        "shape_inventory_classes": 13,
+        "ambiguous_inventory_classes": 3
+      },
+      {
+        "stage": 5,
+        "unlabelled_causets": 63,
+        "shape_inventory_classes": 32,
+        "ambiguous_inventory_classes": 19
+      },
+      {
+        "stage": 6,
+        "unlabelled_causets": 318,
+        "shape_inventory_classes": 67,
+        "ambiguous_inventory_classes": 55
+      }
+    ],
+    "first_counterexample": {
+      "stage": 4,
+      "shape_inventory": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "representatives": [
+        {
+          "canonical_mask": 72,
+          "future_shape_histogram": [
+            1,
+            2,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "canonical_mask": 192,
+          "future_shape_histogram": [
+            1,
+            2,
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    "h_sigma_inventory_is_sufficient_gluing_state": false
+  },
+  "decision": {
+    "normalization_covariance_and_Bell_select_density": false,
+    "weak_gluing_selects_density": false,
+    "strong_gluing_selects_unique_density": false,
+    "strong_gluing_supports_full_quantum_archive_transfer": false,
+    "intrinsic_shape_index_alone_supplies_action": false
+  },
+  "verdict": "The smallest register-local S3-covariant positive boundary density has two sharpness moduli per intrinsic causal shape. Adding the curvature prior gives exactly the old tetrahedral three-coupling family. Normalization, Bell factorization and weak canonical gluing have rank zero as selectors. Strong RG fixedness leaves S,U,D rather than one density, and none has the scalar-only Kraus commutant needed for full qutrit transfer. Because the five causal shapes are symmetry scalars, indexing by h_sigma multiplies rather than removes the moduli. Moreover, h_sigma inventories fail to determine future local moves from stage four onward. A sufficient causal-boundary state and a positive action on it are genuinely additional dynamical data.",
+  "maximum_passing_residual": 4.449557262054371e-16,
+  "classification_pass": true
+}

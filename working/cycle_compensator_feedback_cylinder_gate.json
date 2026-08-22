@@ -1,0 +1,317 @@
+{
+  "experiment": "first feedback cylinder for the sharp cycle compensator",
+  "algebra": {
+    "A_involution_residual": 0.0,
+    "sharp_effect_completeness_residual": 0.0,
+    "sharp_effect_idempotence_residual": 0.0,
+    "exchange_label_pair": [
+      1,
+      3
+    ],
+    "exchange_pairing_exponent": 1,
+    "A_exchange_invariance_residual": 7.411976303881047e-16
+  },
+  "complete_port_cylinder": {
+    "baseline_support_probabilities": [
+      0.37,
+      0.63
+    ],
+    "global_completeness_residual": 0.0,
+    "one_step_geometry_marginal_residual": 5.551115123125783e-17,
+    "two_step_geometry_marginal_residual": 8.326672684688674e-17,
+    "two_order_probability_residual": 0.0,
+    "two_order_class_operator_residual": 1.0079427240564227e-17,
+    "rows": [
+      {
+        "polarization": -0.8,
+        "first_support": 0,
+        "second_support": 0,
+        "forward_probability": 0.13689999999999994,
+        "reverse_probability": 0.13689999999999994,
+        "baseline_probability": 0.1369
+      },
+      {
+        "polarization": -0.8,
+        "first_support": 0,
+        "second_support": 1,
+        "forward_probability": 0.23309999999999997,
+        "reverse_probability": 0.23309999999999997,
+        "baseline_probability": 0.2331
+      },
+      {
+        "polarization": -0.8,
+        "first_support": 1,
+        "second_support": 0,
+        "forward_probability": 0.23309999999999997,
+        "reverse_probability": 0.23309999999999997,
+        "baseline_probability": 0.2331
+      },
+      {
+        "polarization": -0.8,
+        "first_support": 1,
+        "second_support": 1,
+        "forward_probability": 0.3969,
+        "reverse_probability": 0.3969,
+        "baseline_probability": 0.39690000000000003
+      },
+      {
+        "polarization": 0.0,
+        "first_support": 0,
+        "second_support": 0,
+        "forward_probability": 0.13689999999999994,
+        "reverse_probability": 0.13689999999999994,
+        "baseline_probability": 0.1369
+      },
+      {
+        "polarization": 0.0,
+        "first_support": 0,
+        "second_support": 1,
+        "forward_probability": 0.23309999999999995,
+        "reverse_probability": 0.23309999999999995,
+        "baseline_probability": 0.2331
+      },
+      {
+        "polarization": 0.0,
+        "first_support": 1,
+        "second_support": 0,
+        "forward_probability": 0.23309999999999995,
+        "reverse_probability": 0.23309999999999995,
+        "baseline_probability": 0.2331
+      },
+      {
+        "polarization": 0.0,
+        "first_support": 1,
+        "second_support": 1,
+        "forward_probability": 0.3969,
+        "reverse_probability": 0.3969,
+        "baseline_probability": 0.39690000000000003
+      },
+      {
+        "polarization": 0.7,
+        "first_support": 0,
+        "second_support": 0,
+        "forward_probability": 0.13689999999999994,
+        "reverse_probability": 0.13689999999999994,
+        "baseline_probability": 0.1369
+      },
+      {
+        "polarization": 0.7,
+        "first_support": 0,
+        "second_support": 1,
+        "forward_probability": 0.23309999999999992,
+        "reverse_probability": 0.23309999999999992,
+        "baseline_probability": 0.2331
+      },
+      {
+        "polarization": 0.7,
+        "first_support": 1,
+        "second_support": 0,
+        "forward_probability": 0.23309999999999992,
+        "reverse_probability": 0.23309999999999992,
+        "baseline_probability": 0.2331
+      },
+      {
+        "polarization": 0.7,
+        "first_support": 1,
+        "second_support": 1,
+        "forward_probability": 0.3969,
+        "reverse_probability": 0.3969,
+        "baseline_probability": 0.39690000000000003
+      }
+    ],
+    "interpretation": "retaining both ports for every support produces decorated outcome correlations but leaves every geometric support probability equal to the scalar baseline"
+  },
+  "minimal_positive_feedback_family": {
+    "family": "F0=p I+g A, F1=(1-p) I-g A; positivity requires |g|<=min(p,1-p)",
+    "rows": [
+      {
+        "baseline": 0.37,
+        "coupling": 0.0,
+        "positivity_bound": 0.37,
+        "minimum_effect_eigenvalue": 0.37,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 0.0,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.36999999999999994,
+          0.36999999999999994,
+          0.36999999999999994
+        ],
+        "response_range": 0.0,
+        "hypothetical_chart_U_as_support_swap_residual": 0.2600000000000001
+      },
+      {
+        "baseline": 0.37,
+        "coupling": 0.0925,
+        "positivity_bound": 0.37,
+        "minimum_effect_eigenvalue": 0.27749999999999997,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 2.7755575615628914e-17,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.2775,
+          0.36999999999999994,
+          0.46249999999999997
+        ],
+        "response_range": 0.18499999999999994,
+        "hypothetical_chart_U_as_support_swap_residual": 0.2600000000000001
+      },
+      {
+        "baseline": 0.37,
+        "coupling": 0.185,
+        "positivity_bound": 0.37,
+        "minimum_effect_eigenvalue": 0.18500000000000003,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 5.551115123125783e-17,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.18499999999999997,
+          0.36999999999999994,
+          0.555
+        ],
+        "response_range": 0.3700000000000001,
+        "hypothetical_chart_U_as_support_swap_residual": 0.37
+      },
+      {
+        "baseline": 0.37,
+        "coupling": 0.37,
+        "positivity_bound": 0.37,
+        "minimum_effect_eigenvalue": 0.0,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 0.0,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.0,
+          0.36999999999999994,
+          0.7399999999999999
+        ],
+        "response_range": 0.7399999999999999,
+        "hypothetical_chart_U_as_support_swap_residual": 0.74
+      },
+      {
+        "baseline": 0.5,
+        "coupling": 0.0,
+        "positivity_bound": 0.5,
+        "minimum_effect_eigenvalue": 0.5,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 0.0,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.49999999999999994,
+          0.49999999999999994,
+          0.49999999999999994
+        ],
+        "response_range": 0.0,
+        "hypothetical_chart_U_as_support_swap_residual": 2.220446049250313e-16
+      },
+      {
+        "baseline": 0.5,
+        "coupling": 0.125,
+        "positivity_bound": 0.5,
+        "minimum_effect_eigenvalue": 0.375,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 0.0,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.375,
+          0.49999999999999994,
+          0.6249999999999999
+        ],
+        "response_range": 0.2499999999999999,
+        "hypothetical_chart_U_as_support_swap_residual": 0.25
+      },
+      {
+        "baseline": 0.5,
+        "coupling": 0.25,
+        "positivity_bound": 0.5,
+        "minimum_effect_eigenvalue": 0.25,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 0.0,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.24999999999999997,
+          0.49999999999999994,
+          0.75
+        ],
+        "response_range": 0.5,
+        "hypothetical_chart_U_as_support_swap_residual": 0.5
+      },
+      {
+        "baseline": 0.5,
+        "coupling": 0.5,
+        "positivity_bound": 0.5,
+        "minimum_effect_eigenvalue": 0.0,
+        "completeness_residual": 0.0,
+        "blocked_span_closure_residual": 0.0,
+        "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+          0.0,
+          0.49999999999999994,
+          0.9999999999999999
+        ],
+        "response_range": 0.9999999999999999,
+        "hypothetical_chart_U_as_support_swap_residual": 1.0
+      }
+    ],
+    "maximum_blocking_span_residual": 5.551115123125783e-17,
+    "maximum_Bell_spectator_factor_residual": 0.0,
+    "sharp_port_to_geometry_assignment": {
+      "baseline": 0.5,
+      "coupling": 0.5,
+      "support0_probabilities_at_A_polarization_minus1_0_plus1": [
+        0.0,
+        0.49999999999999994,
+        0.9999999999999999
+      ],
+      "response_range": 0.9999999999999999,
+      "hypothetical_chart_U_as_support_swap_residual": 1.0
+    },
+    "hypothetical_chart_as_support_swap_solution": {
+      "F0": "I/2",
+      "F1": "I/2",
+      "coupling": 0.0,
+      "derivation": "normalization gives a0+a1=1 and b0+b1=0; support exchange with U^*AU=A gives a0=a1 and b0=b1; hence a0=a1=1/2 and b0=b1=0"
+    },
+    "inequivalent_supports": "nonzero g is positive, Bell-local and closed under this two-step blocking, but symmetry does not determine its value or sign"
+  },
+  "decision": {
+    "complete_sharp_read_changes_decorated_outcomes": true,
+    "complete_sharp_read_changes_geometry_marginal": false,
+    "complete_port_feedback_is_exactly_inert_through_two_steps": true,
+    "sharp_port_assignment_can_create_geometry_feedback": true,
+    "actual_geometric_support_swap_representation_is_derived": false,
+    "sharp_assignment_passes_hypothetical_chart_as_support_swap_control": false,
+    "hypothetical_chart_as_support_swap_would_force_inert_effects": true,
+    "inequivalent_geometry_feedback_family_exists": true,
+    "inequivalent_geometry_feedback_coupling_is_selected": false,
+    "parameter_free_nontrivial_feedback_cylinder_passes": false,
+    "stage5_full_growth_census_licensed": false,
+    "reason_stage5_census_not_licensed": "complete ports are inert and nontrivial support effects leave g free; moreover the actual action on geometric support orbits has not yet been derived, so a stage-five run would propagate unselected positive data"
+  },
+  "scope": {
+    "established": "the derived sharp read supplies quantum decorated-record dynamics but does not by itself select a nontrivial geometric growth preference",
+    "open": "derive geometry-conditioned positive data or an inequivalent-support principle that fixes the coefficient g and an initial A-polarization"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "complete-port cancellation and the two-support affine classification are solved before a stage-five census"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "decorated port outcomes and undecorated geometric supports are kept distinct"
+    },
+    "3_smuggled_assumptions": {
+      "status": "FLAG_RESOLVED_BY_CLASSIFICATION",
+      "note": "the map from sharp ports to geometry was not derived; it is tested as a separate positive family rather than assumed"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "both birth orders and the exact causal exchange map are audited"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "the complete-port effect is exactly zero, while the unselected family has response range 2|g|"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "ordinary POVM completeness explains the inert geometry marginal"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "a nonzero complete-port geometry residual or a covariant sharp support assignment would reverse the verdict"
+    }
+  }
+}

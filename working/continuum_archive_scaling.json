@@ -1,0 +1,111 @@
+{
+  "experiment": "continuum geometry to M9-visible archive scaling",
+  "dimension": 4,
+  "rows": [
+    {
+      "N": 128,
+      "p": 0.0284423828125,
+      "m": 2.281891168599465,
+      "theta_A_half": 0.7436730363087634,
+      "theta_A_quarter": 0.5257398639962436,
+      "N_times_p": 3.640625,
+      "N_times_q_A_half": 0.9331903521884084,
+      "N_times_q_A_quarter": 1.7266033076386755
+    },
+    {
+      "N": 256,
+      "p": 0.0181884765625,
+      "m": 2.6680489321998757,
+      "theta_A_half": 0.7743538511650466,
+      "theta_A_quarter": 0.5689211049403633,
+      "N_times_p": 4.65625,
+      "N_times_q_A_half": 1.0506648805127516,
+      "N_times_q_A_quarter": 2.007211105121433
+    },
+    {
+      "N": 512,
+      "p": 0.0106201171875,
+      "m": 3.0354503694827244,
+      "theta_A_half": 0.7981575143201529,
+      "theta_A_quarter": 0.6050679607078744,
+      "N_times_p": 5.4375,
+      "N_times_q_A_half": 1.0975185158841685,
+      "N_times_q_A_quarter": 2.147442963650933
+    },
+    {
+      "N": 1024,
+      "p": 0.0064697265625,
+      "m": 3.5132679894812338,
+      "theta_A_half": 0.8222181903844112,
+      "theta_A_quarter": 0.6434774345887107,
+      "N_times_p": 6.625,
+      "N_times_q_A_half": 1.1778044887032755,
+      "N_times_q_A_quarter": 2.361961995849792
+    },
+    {
+      "N": 2048,
+      "p": 0.00366709604859352,
+      "m": 3.910715004224842,
+      "theta_A_half": 0.8383655704189992,
+      "theta_A_quarter": 0.6705364688706569,
+      "N_times_p": 7.510212707519529,
+      "N_times_q_A_half": 1.2139089470119029,
+      "N_times_q_A_quarter": 2.4743411981518486
+    },
+    {
+      "N": 4096,
+      "p": 0.002078078836202621,
+      "m": 4.323640960809103,
+      "theta_A_half": 0.8527042060582135,
+      "theta_A_quarter": 0.6959832057921493,
+      "N_times_p": 8.511810913085936,
+      "N_times_q_A_half": 1.2537539463253555,
+      "N_times_q_A_quarter": 2.5877334666997847
+    }
+  ],
+  "fits": {
+    "geometry": {
+      "formula": "N p(N)=a log(N)+b",
+      "slope": 1.405816362754379,
+      "intercept": -3.1935912214006525,
+      "R_squared": 0.9983006793476007
+    },
+    "Bell_local_Hasse_parent_count": {
+      "formula": "E[m|m>0]=alpha log(N)+beta",
+      "slope": 0.5941663185537123,
+      "intercept": -0.6236889931810776,
+      "R_squared": 0.9989358177929191
+    },
+    "star_geometry_relation": {
+      "formula": "E[m|m>0]=u Np+v",
+      "slope": 0.4224169717895772,
+      "intercept": 0.727482365001932,
+      "R_squared": 0.999539740092929
+    },
+    "M9_visible_q_A_half": {
+      "formula": "Nq=C+B/log(N)",
+      "asymptotic_C": 1.6991206719820053,
+      "B": -3.679905022540696,
+      "R_squared": 0.9924449464569404
+    },
+    "M9_visible_q_A_quarter": {
+      "formula": "Nq=C+B/log(N)",
+      "asymptotic_C": 3.783521166949683,
+      "B": -9.970282706116754,
+      "R_squared": 0.9957159912519521
+    }
+  },
+  "analytic_chain": [
+    "p(N)=Theta(log(N)/N) along fixed 4D ordering fraction",
+    "m(N)=Theta(log(N)) for the Bell-local newborn Hasse star",
+    "holding E[c^m|m>0]=A with c=(9theta-1)/8 forces 1-theta=Theta(1/log(N))",
+    "therefore q=p(1-theta)=Theta(1/N)"
+  ],
+  "assumption_boundary": {
+    "derived": "the measured p and m scaling and the exact star Fourier law c^m",
+    "additional_continuum_condition": "choose a nonzero retained scalar archive mode A",
+    "not_selected": "the value of A, so the limiting coefficient C in q~C/N remains free",
+    "covariance_note": "m is the precursor maximal-parent count and is Bell-local; no birth-label block length is used"
+  },
+  "interpretation": "the geometry and decoration run oppositely: relations become rarer while present links become increasingly zero-mark biased, leaving a finite O(1) number Nq of M9-visible nontrivial activations per stage"
+}

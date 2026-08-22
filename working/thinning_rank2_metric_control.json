@@ -1,0 +1,145 @@
+{
+  "experiment": "rank-two moment-lift metric control",
+  "rows": [
+    {
+      "s": 0.02,
+      "euclidean_fit": {
+        "rank": 2,
+        "scheme": "euclidean",
+        "objective": 1.776218966650362e-09,
+        "TV": 4.429120684706046e-05,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "weights": [
+          0.9608032550802273,
+          0.0391967449197727
+        ],
+        "nodes": [
+          0.019778447964858316,
+          0.028531532190644762
+        ],
+        "normalized_nodes": [
+          0.9829489987707931,
+          1.41795964223383
+        ],
+        "normalized_log_moments_delta2_to_delta8": [
+          0.007101355953170518,
+          0.023947963523610838,
+          0.053905183056794925,
+          0.10103802071260404,
+          0.1699066136445211,
+          0.2651111075331727,
+          0.39059787476895735
+        ],
+        "effective_rank_weights_above_1e-4": 2,
+        "at_node_bound": false,
+        "top_three_log_moment_spread": 0.21285887999123076,
+        "all_start_objectives": [
+          1.776218966650362e-09,
+          1.779856187306491e-09,
+          1.7800031768753543e-09,
+          1.871848752688681e-09,
+          2.2121156744396776e-09
+        ],
+        "successful_starts": 5
+      },
+      "Hellinger_Euclidean_max_log_moment_separation": 0.07138484031606751,
+      "Hellinger_Euclidean_delta6_separation": 0.009372499376148369
+    },
+    {
+      "s": 0.05,
+      "euclidean_fit": {
+        "rank": 2,
+        "scheme": "euclidean",
+        "objective": 1.484491745475117e-07,
+        "TV": 0.0005220111283241471,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "weights": [
+          0.9896629177601324,
+          0.010337082239867566
+        ],
+        "nodes": [
+          0.05001993607856217,
+          0.11275990884941954
+        ],
+        "normalized_nodes": [
+          0.9872001646240661,
+          2.225444678783793
+        ],
+        "normalized_log_moments_delta2_to_delta8": [
+          0.015563744295410409,
+          0.06398593023721588,
+          0.17689713925581074,
+          0.4002445993837309,
+          0.7755499106887989,
+          1.3080347709361604,
+          1.9617719471900905
+        ],
+        "effective_rank_weights_above_1e-4": 2,
+        "at_node_bound": false,
+        "top_three_log_moment_spread": 0.9904659303121477,
+        "all_start_objectives": [
+          1.484491745475117e-07,
+          1.4950250610550853e-07,
+          1.4950255966126875e-07,
+          1.507310487526135e-07,
+          1.513994946443201e-07
+        ],
+        "successful_starts": 5
+      },
+      "Hellinger_Euclidean_max_log_moment_separation": 1.1547711503925697,
+      "Hellinger_Euclidean_delta6_separation": 0.42689181668648146
+    },
+    {
+      "s": 0.1,
+      "euclidean_fit": {
+        "rank": 2,
+        "scheme": "euclidean",
+        "objective": 1.9011315105655832e-06,
+        "TV": 0.002727816843583173,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "weights": [
+          0.993734269469049,
+          0.006265730530951
+        ],
+        "nodes": [
+          0.10098560861014295,
+          0.30207151223500384
+        ],
+        "normalized_nodes": [
+          0.987677214523964,
+          2.9543729438032424
+        ],
+        "normalized_log_moments_delta2_to_delta8": [
+          0.023797889055990673,
+          0.11245416743636216,
+          0.35276424107418336,
+          0.8519672408062373,
+          1.6270642402658613,
+          2.581753114086462,
+          3.618075612711909
+        ],
+        "effective_rank_weights_above_1e-4": 2,
+        "at_node_bound": false,
+        "top_three_log_moment_spread": 0.0004601265616628325,
+        "all_start_objectives": [
+          1.9011315105655832e-06,
+          1.901131511748472e-06,
+          1.9011315121692773e-06,
+          1.9011315154514452e-06,
+          1.9011315351456526e-06
+        ],
+        "successful_starts": 5
+      },
+      "Hellinger_Euclidean_max_log_moment_separation": 2.5825989264358356,
+      "Hellinger_Euclidean_delta6_separation": 1.138828559928852
+    }
+  ],
+  "decision": {
+    "maximum_Euclidean_multistart_log_moment_spread": 0.9904659303121477,
+    "maximum_metric_delta6_separation": 1.138828559928852,
+    "rank2_metric_robust": false
+  }
+}

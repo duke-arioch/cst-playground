@@ -15,10 +15,11 @@ categorical coherence or a legal growth-consistency relation?
 
 ## Answer on the finite sphere web
 
-The holonomy is compatible with product Bell causality and closure covariance,
-but it is removed by the full-edge-density elementary `1 -> 3` Turaev--Viro
-kernel recursion.  No separate F/pentagon identity is needed for this scalar
-support hole.
+The holonomy is compatible with product Bell causality and closure covariance.
+A particular exact nontrivial phase representative is rejected by the
+full-edge-density elementary `1 -> 3` Turaev--Viro kernel recursion, and the
+entire holonomy direction is removed infinitesimally at the TV point.  No
+separate F/pentagon identity is needed for this local scalar obstruction.
 
 The executable test constructs an exact cochain over `F_101` which annihilates
 all canonical parallel/rectangle relations and evaluates to one on the
@@ -44,12 +45,29 @@ the local relations and elementary consistency equations.  Thus no
 infinitesimal representative of the nontrivial holonomy survives modulo
 configuration and closure potentials.
 
-The finite-web conclusion is therefore
+The initial tangent calculation established
 
 ```text
-PBC + closure covariance + full elementary kernel consistency
-    => categorical read-local normal form.
+support-complete PBC + linearized elementary kernel consistency
+    => infinitesimal categorical read-local normal form at the TV law.
 ```
+
+`fusion_t3_exact_converse.py` now completes both missing exact steps under an
+explicit **support-complete PBC** hypothesis.  Unit-pivot elimination proves
+that the integral quotient is exactly `Z`, with the hexagon primitive and no
+Smith torsion.  The exact nonlinear pullbacks reduce to nine patterns in three
+nonzero sums `A,B,C`; their untwisted equations give `k=1` and `A=B=C`, while
+the twisted equation gives `zeta=1`.  Thus no isolated nontrivial phases
+survive.
+
+The qualification has shifted: the sampled physical PBC rows plus parallel
+covariance and kernel consistency have tangent rank 3721, whereas adding all
+support rectangles raises it to 4069.  `fusion_t3_geometric_completion.py`
+finds the exact 348-row deficit and supplies legal relative-coning shells for
+every marked context.  They complete the theorem under closure-preserving
+relative-shell invariance, a Markov-boundary locality principle.  Strict
+edge-disjoint PBC alone retains the deficit; the distinction is now an
+explicit model fork rather than an unresolved computation.
 
 ## Essential scope qualification
 
@@ -65,27 +83,24 @@ Consequently, if the intended theory imposes only those half-density
 holonomy remains unclassified.  The allowed stage maps and density convention
 must be stated together.
 
-## Direct comparison with the state-sum arm
+## Reconciliation with the state-sum arm
 
-`notes_fusion_growth_findings_e1_e3.md` currently states both that the
-half-density component law is the binding all-stage convention and that
-full-density single-event weights fail pointwise.  Its cited E1 consistency
-evidence, however, consists of checks 8a/8b on two vertex-burying `3 -> 1`
-shells.  The exponent audit reproduces those successes but finds a different
-answer when representatives of `1 -> 3` and `2 -> 2` are also required to be
-rank-one pullback maps: half density fails them, while full density passes all
-four tested representatives.
+The state-sum arm independently reproduced and accepted the exponent audit.
+Its earlier assertion that half density was forced has been retracted:
+checks 8a/8b cover two vertex-burying `3 -> 1` shells, while representatives
+of `1 -> 3` and `2 -> 2` distinguish the convention.  Half density fails the
+latter maps; full density passes all four tested representatives.
 
-This is an unresolved definition/convention fork, not a numerical
-disagreement about checks 8a/8b.  Before merging the two arms, the referee
-should decide whether:
+There is no remaining numerical dispute.  There remains a model-definition
+choice between:
 
 1. only vertex-burying/coarse-graining shells are stage restrictions, in
    which case E1's half-density statement is exact with that narrower scope
    and the present hexagon remains open; or
 2. every elementary boundary move is required to satisfy the same pullback
    recursion, in which case the tested rank-one kernel selects full edge
-   density and its `1 -> 3` equation fills the hexagon.
+   density and, under support-complete PBC, its `1 -> 3` equation fills the
+   hexagon exactly.
 
 The phrase "all-stage consistency" should not be used without making that
 choice explicit.  The hexagon conclusion is conditional on branch 2.
@@ -104,6 +119,13 @@ New findings and their executable evidence:
 5. `working/fusion_selection_note.md` -- interpretation of the density and
    stage-map fork.
 6. `working/fusion_selection_exponents.py` -- executable density audit.
+7. `working/fusion_t3_exact_converse.py` -- integral saturation and exact
+   nonlinear holonomy decision.
+8. `working/fusion_t3_exact_converse.md` -- theorem and proof with scope.
+9. `working/fusion_t3_geometric_completion.py` -- exact deficit and legal
+   relative-shell covariance squares.
+10. `working/fusion_t3_geometric_completion.md` -- geometric theorem and
+    strict-versus-Markov locality fork.
 
 Tracked dependencies, included only for reproduction rather than new review:
 

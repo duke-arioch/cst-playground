@@ -1,0 +1,153 @@
+{
+  "experiment": "identity-boundary phase classification through horizon six",
+  "group": "Z3xZ3",
+  "reachable_state_counts": {
+    "1": 1,
+    "2": 10,
+    "3": 181,
+    "4": 4912
+  },
+  "raw_event_counts_through_stage3": {
+    "1": 10,
+    "2": 271,
+    "3": 14788
+  },
+  "stage2_raw_event_count": {
+    "antichain": 100,
+    "neutral_chain": 19
+  },
+  "horizon6_method": {
+    "stage5_state_space_enumerated": false,
+    "raw_stage4_events_accumulated": 1206475,
+    "cached_geometry_count": 159,
+    "cached_ideal_charge_tuple_count": 716,
+    "convolution_validation_state_count": 243,
+    "maximum_strength_validation_residual": 5.9543481256696396e-12
+  },
+  "stage1_grouped_laws": {
+    "2": {
+      "horizon": 2,
+      "unlinked_empty_precursor": 0.46254853413093955,
+      "neutral_linked_mark": 0.46254853413093955,
+      "nonneutral_linked_marks": 0.07490293173812085,
+      "total_linked": 0.5374514658690603,
+      "unlinked_to_linked_odds": 0.8606331241147467,
+      "unlinked_to_neutral_link_odds": 1.0,
+      "normalization_residual": 0.0
+    },
+    "3": {
+      "horizon": 3,
+      "unlinked_empty_precursor": 0.538834173786866,
+      "neutral_linked_mark": 0.373541215635899,
+      "nonneutral_linked_marks": 0.08762461057723502,
+      "total_linked": 0.461165826213134,
+      "unlinked_to_linked_odds": 1.1684173959972406,
+      "unlinked_to_neutral_link_odds": 1.442502597389635,
+      "normalization_residual": 0.0
+    },
+    "4": {
+      "horizon": 4,
+      "unlinked_empty_precursor": 0.5946071087605969,
+      "neutral_linked_mark": 0.2978113087288828,
+      "nonneutral_linked_marks": 0.10758158251052041,
+      "total_linked": 0.4053928912394032,
+      "unlinked_to_linked_odds": 1.4667428107649128,
+      "unlinked_to_neutral_link_odds": 1.9965900935679606,
+      "normalization_residual": 0.0
+    },
+    "5": {
+      "horizon": 5,
+      "unlinked_empty_precursor": 0.6388822387423846,
+      "neutral_linked_mark": 0.23128217239061705,
+      "nonneutral_linked_marks": 0.1298355888669984,
+      "total_linked": 0.3611177612576154,
+      "unlinked_to_linked_odds": 1.7691797725967198,
+      "unlinked_to_neutral_link_odds": 2.7623496966439927,
+      "normalization_residual": 0.0
+    },
+    "6": {
+      "horizon": 6,
+      "unlinked_empty_precursor": 0.676454402479948,
+      "neutral_linked_mark": 0.1742032112747472,
+      "nonneutral_linked_marks": 0.14934238624530471,
+      "total_linked": 0.3235455975200519,
+      "unlinked_to_linked_odds": 2.090754464486337,
+      "unlinked_to_neutral_link_odds": 3.883133941848339,
+      "normalization_residual": 0.0
+    }
+  },
+  "unlinked_to_linked_odds": [
+    0.8606331241147467,
+    1.1684173959972406,
+    1.4667428107649128,
+    1.7691797725967198,
+    2.090754464486337
+  ],
+  "odds_increments": [
+    0.3077842718824939,
+    0.29832541476767216,
+    0.302436961831807,
+    0.3215746918896172
+  ],
+  "linear_odds_fit": {
+    "intercept": 0.24674349065492776,
+    "slope_per_horizon": 0.3061005057342659,
+    "r_squared": 0.9998361482969874,
+    "maximum_absolute_residual": 0.008066246729537374,
+    "prediction": [
+      0.8589445021234595,
+      1.1650450078577255,
+      1.4711455135919913,
+      1.7772460193262571,
+      2.083346525060523
+    ]
+  },
+  "antichain_to_neutral_chain_future_weight_ratio": [
+    1.0,
+    1.4425025973896348,
+    1.9965900935679606,
+    2.762349696643992,
+    3.883133941848339
+  ],
+  "decision": {
+    "fast_convolution_matches_raw_enumeration": true,
+    "unlinked_probability_monotone_through_horizon6": true,
+    "total_linked_probability_monotone_decreasing": true,
+    "unlinked_odds_increment_stable_within_10pct": true,
+    "linear_odds_fit_above_0_999": true,
+    "nontrivial_identity_boundary_plateau_observed": false,
+    "edgeless_limit_proved": false,
+    "identity_boundary_currently_selects_viable_nontrivial_growth": false
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "the order-ideal inclusion bias is identified before extrapolation"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the first-birth grouped law is an exact covariant cylinder probability"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "only the previously declared identity terminal metric is used"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "horizon six is summed exactly, without sampling or optimizer choices"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "probability masses, odds, increments and fit residuals are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "raw future-branch entropy is treated as the null explanation"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "a plateau or reversal at horizon six would reject the edgeless-drift diagnosis"
+    }
+  },
+  "interpretation": "The identity completion is a canonical finite-horizon choice, but its first-birth law is being driven toward the less-related stem by the larger future order-ideal entropy. The finite data diagnose the direction strongly but do not prove the infinite-horizon limit."
+}

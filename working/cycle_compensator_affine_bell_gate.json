@@ -1,0 +1,243 @@
+{
+  "experiment": "affine register-aware Bell gate for sharp cycle compensator",
+  "effect": "E_pm=(I +/- (|+><-| tensor X_R + h.c.))/2",
+  "affine_operator_gate": {
+    "affine_relation": "v=Q+R-u mod 3",
+    "rows": [
+      {
+        "charge_difference": 0,
+        "outcome": 0,
+        "affine_unitarity_residual": 0.0,
+        "shift_global_to_local_residual": 0.0,
+        "shift_Bell_factor_residual": 0.0,
+        "shift_operator_Schmidt_rank": 1,
+        "clock_negative_Bell_factor_residual": 0.5,
+        "clock_negative_operator_Schmidt_rank": 3
+      },
+      {
+        "charge_difference": 0,
+        "outcome": 1,
+        "affine_unitarity_residual": 0.0,
+        "shift_global_to_local_residual": 0.0,
+        "shift_Bell_factor_residual": 0.0,
+        "shift_operator_Schmidt_rank": 1,
+        "clock_negative_Bell_factor_residual": 0.5,
+        "clock_negative_operator_Schmidt_rank": 3
+      },
+      {
+        "charge_difference": 1,
+        "outcome": 0,
+        "affine_unitarity_residual": 0.0,
+        "shift_global_to_local_residual": 0.0,
+        "shift_Bell_factor_residual": 0.0,
+        "shift_operator_Schmidt_rank": 1,
+        "clock_negative_Bell_factor_residual": 0.5,
+        "clock_negative_operator_Schmidt_rank": 3
+      },
+      {
+        "charge_difference": 1,
+        "outcome": 1,
+        "affine_unitarity_residual": 0.0,
+        "shift_global_to_local_residual": 0.0,
+        "shift_Bell_factor_residual": 0.0,
+        "shift_operator_Schmidt_rank": 1,
+        "clock_negative_Bell_factor_residual": 0.5,
+        "clock_negative_operator_Schmidt_rank": 3
+      },
+      {
+        "charge_difference": 2,
+        "outcome": 0,
+        "affine_unitarity_residual": 0.0,
+        "shift_global_to_local_residual": 0.0,
+        "shift_Bell_factor_residual": 0.0,
+        "shift_operator_Schmidt_rank": 1,
+        "clock_negative_Bell_factor_residual": 0.5,
+        "clock_negative_operator_Schmidt_rank": 3
+      },
+      {
+        "charge_difference": 2,
+        "outcome": 1,
+        "affine_unitarity_residual": 0.0,
+        "shift_global_to_local_residual": 0.0,
+        "shift_Bell_factor_residual": 0.0,
+        "shift_operator_Schmidt_rank": 1,
+        "clock_negative_Bell_factor_residual": 0.5,
+        "clock_negative_operator_Schmidt_rank": 3
+      }
+    ],
+    "maximum_shift_global_to_local_residual": 0.0,
+    "maximum_shift_Bell_factor_residual": 0.0,
+    "shift_operator_Schmidt_rank": 1,
+    "clock_negative_minimum_Bell_failure": 0.5,
+    "clock_negative_operator_Schmidt_ranks": [
+      3
+    ],
+    "local_Lueder_completeness_residual": 0.0,
+    "retained_outcome_Stinespring_isometry_residual": 0.0,
+    "affine_Lueder_instrument_factor_residual": 0.0,
+    "local_channel_Choi_partial_transpose_negativity": 1.0,
+    "local_channel_is_not_entanglement_breaking": true
+  },
+  "actual_growth_event_support_census": {
+    "raw_decorated_cycle_creating_events": 7290,
+    "distinct_geometric_cycle_creating_moves": 90,
+    "raw_Hasse_cycle_support_outside_newborn_past": 3645,
+    "cycles_not_containing_newborn": 0,
+    "events_with_H1_dimension_other_than_one": 0,
+    "outside_ideal_spectator_vertices_checked": 3645,
+    "raw_Hasse_cycle_support_inside_newborn_past": false,
+    "register_reconstruction_failures": 0,
+    "newborn_links_only_false_passes": 0,
+    "all_cycle_characters_reconstruct_from_event_registers": true,
+    "reconstruction_classes": [
+      {
+        "parent_mask": 36,
+        "ideal": 3,
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "cycle_vector": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "read_names": [
+          "q_0",
+          "q_1",
+          "phi_0_3",
+          "phi_1_3"
+        ],
+        "reconstruction_coefficients": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "raw_Hasse_support_inside_ideal": false,
+        "raw_decorated_events": 3645
+      },
+      {
+        "parent_mask": 6,
+        "ideal": 7,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "cycle_vector": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "read_names": [
+          "q_0",
+          "q_1",
+          "q_2",
+          "phi_1_3",
+          "phi_2_3"
+        ],
+        "reconstruction_coefficients": [
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "raw_Hasse_support_inside_ideal": true,
+        "raw_decorated_events": 3645
+      }
+    ]
+  },
+  "inherited_full_charge_cycle_census": {
+    "scalar_character_rows": 19683,
+    "scalar_read_classes": 729,
+    "scalar_fibre_sizes": [
+      9
+    ],
+    "old_holonomy_covers_Z3_squared": true,
+    "affine_relation_residual": 0,
+    "full_Z3xZ3_rows_by_cartesian_factorization": 387420489,
+    "full_Z3xZ3_read_classes": 531441,
+    "full_spectator_decompositions_per_read": 729
+  },
+  "decision": {
+    "affine_charge_cycle_relation_certified": true,
+    "all_7290_cycle_creating_births_audited": true,
+    "raw_Hasse_cycle_is_always_inside_event_past": false,
+    "cycle_character_is_inside_register_aware_read_closure": true,
+    "sharp_shift_compensator_effect_is_Bell_local": true,
+    "sharp_local_Lueder_instrument_is_Bell_local": true,
+    "retained_outcome_birth_is_isometric": true,
+    "nonselective_local_channel_preserves_quantum_entanglement": true,
+    "clock_negative_control_detects_spectator_leakage": true,
+    "full_affine_register_aware_Bell_gate_passes": true,
+    "sharpness_postulate_still_required_for_eta_one": true,
+    "stage4_blocking_test_licensed": true,
+    "fundamental_dynamics_completed": false
+  },
+  "scope": {
+    "established": "the sharp compensator effect and its read-local Lueder/Stinespring instrument are invisible to every unread affine old-holonomy spectator; on every cycle-creating stage-four birth the cycle character is reconstructible from precursor charge registers and newborn links",
+    "conditional_input": "eta=1 uses the additional sharp-read postulate; Bell locality does not select sharpness",
+    "next": "construct the first cycle-aware stage-four blocking/cylinder test with the local instrument frozen"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "operator factorization on the affine fibre is proved before any large-stage blocking"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "although half the raw Hasse cycles include a vertex outside the precursor ideal, exact F3 row-span tests show that their character is already compressed into the allowed precursor charge registers; newborn links alone fail as required"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "sharpness and the local Lueder update are explicit postulates, separately tested from the effect"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "raw graph support and register support are reported separately; the Bell verdict uses only the latter"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "exact residuals, operator-Schmidt ranks and Choi negativity are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "a clock compensator is run as a nontrivial spectator-leakage control"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "any support violation, Schmidt rank above one or affine instrument residual rejects the Bell completion"
+    }
+  }
+}

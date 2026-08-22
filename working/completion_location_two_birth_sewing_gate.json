@@ -1,0 +1,663 @@
+{
+  "experiment": "global two-birth sewing of completion-location compensated-cycle feedback",
+  "linearized_effect": "F_e=p_e I+epsilon g_e A",
+  "spacelike_sewing_equation": "g_first/p_first + g_second/p_second = g'_first/p'_first + g'_second/p'_second",
+  "constraint_counts_before_exchange": {
+    "completeness": 20,
+    "child_covariance": 0,
+    "parent_covariance": 126
+  },
+  "homogeneous_pre_exchange_rank": 44,
+  "second_step_readability_table": [
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 0,
+      "all_second_support_count": 14,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 1,
+      "all_second_support_count": 12,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 2,
+      "all_second_support_count": 12,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 3,
+      "all_second_support_count": 11,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 7,
+      "all_second_support_count": 9,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 11,
+      "all_second_support_count": 9,
+      "readable_second_supports": [
+        7,
+        15,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 2,
+      "first_support": 15,
+      "all_second_support_count": 8,
+      "readable_second_supports": [
+        7,
+        15,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 0,
+      "all_second_support_count": 14,
+      "readable_second_supports": [
+        11,
+        15,
+        27,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 1,
+      "all_second_support_count": 12,
+      "readable_second_supports": [
+        11,
+        15,
+        27,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 2,
+      "all_second_support_count": 12,
+      "readable_second_supports": [
+        11,
+        15,
+        27,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 3,
+      "all_second_support_count": 11,
+      "readable_second_supports": [
+        11,
+        15,
+        27,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 7,
+      "all_second_support_count": 9,
+      "readable_second_supports": [
+        11,
+        15,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 11,
+      "all_second_support_count": 9,
+      "readable_second_supports": [
+        11,
+        15,
+        27,
+        31
+      ]
+    },
+    {
+      "parent_mask": 204,
+      "completion_location": 3,
+      "first_support": 15,
+      "all_second_support_count": 8,
+      "readable_second_supports": [
+        11,
+        15,
+        31
+      ]
+    },
+    {
+      "parent_mask": 2190,
+      "completion_location": 3,
+      "first_support": 0,
+      "all_second_support_count": 12,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 2190,
+      "completion_location": 3,
+      "first_support": 1,
+      "all_second_support_count": 11,
+      "readable_second_supports": [
+        7,
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 2190,
+      "completion_location": 3,
+      "first_support": 3,
+      "all_second_support_count": 9,
+      "readable_second_supports": [
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 2190,
+      "completion_location": 3,
+      "first_support": 5,
+      "all_second_support_count": 9,
+      "readable_second_supports": [
+        15,
+        23,
+        31
+      ]
+    },
+    {
+      "parent_mask": 2190,
+      "completion_location": 3,
+      "first_support": 7,
+      "all_second_support_count": 8,
+      "readable_second_supports": [
+        15,
+        31
+      ]
+    },
+    {
+      "parent_mask": 2190,
+      "completion_location": 3,
+      "first_support": 15,
+      "all_second_support_count": 7,
+      "readable_second_supports": [
+        7,
+        15,
+        31
+      ]
+    }
+  ],
+  "baseline_rows": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "exchange_diamond_count": 77,
+      "exchange_rows_with_nonzero_first_step_mismatch": 31,
+      "coefficient_rank": 59,
+      "augmented_rank": 60,
+      "nonzero_stage4_direction_extends": false,
+      "homogeneous_sewn_nullity": 12,
+      "affine_extension_dimension_if_consistent": null,
+      "parent_blocks": [
+        {
+          "parent_mask": 204,
+          "variable_count": 52,
+          "coefficient_rank": 45,
+          "augmented_rank": 45,
+          "nonzero_stage4_direction_extends": true
+        },
+        {
+          "parent_mask": 2190,
+          "variable_count": 19,
+          "coefficient_rank": 14,
+          "augmented_rank": 15,
+          "nonzero_stage4_direction_extends": false
+        }
+      ],
+      "direct_unread_exchange_certificates": [
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            3,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "6",
+          "both_second_order_responses_forbidden_by_locality": true
+        },
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            5,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "6",
+          "both_second_order_responses_forbidden_by_locality": true
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32"
+      ],
+      "exchange_diamond_count": 77,
+      "exchange_rows_with_nonzero_first_step_mismatch": 31,
+      "coefficient_rank": 59,
+      "augmented_rank": 60,
+      "nonzero_stage4_direction_extends": false,
+      "homogeneous_sewn_nullity": 12,
+      "affine_extension_dimension_if_consistent": null,
+      "parent_blocks": [
+        {
+          "parent_mask": 204,
+          "variable_count": 52,
+          "coefficient_rank": 45,
+          "augmented_rank": 45,
+          "nonzero_stage4_direction_extends": true
+        },
+        {
+          "parent_mask": 2190,
+          "variable_count": 19,
+          "coefficient_rank": 14,
+          "augmented_rank": 15,
+          "nonzero_stage4_direction_extends": false
+        }
+      ],
+      "direct_unread_exchange_certificates": [
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            3,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "27/2",
+          "both_second_order_responses_forbidden_by_locality": true
+        },
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            5,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "27/2",
+          "both_second_order_responses_forbidden_by_locality": true
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "exchange_diamond_count": 77,
+      "exchange_rows_with_nonzero_first_step_mismatch": 31,
+      "coefficient_rank": 59,
+      "augmented_rank": 60,
+      "nonzero_stage4_direction_extends": false,
+      "homogeneous_sewn_nullity": 12,
+      "affine_extension_dimension_if_consistent": null,
+      "parent_blocks": [
+        {
+          "parent_mask": 204,
+          "variable_count": 52,
+          "coefficient_rank": 45,
+          "augmented_rank": 45,
+          "nonzero_stage4_direction_extends": true
+        },
+        {
+          "parent_mask": 2190,
+          "variable_count": 19,
+          "coefficient_rank": 14,
+          "augmented_rank": 15,
+          "nonzero_stage4_direction_extends": false
+        }
+      ],
+      "direct_unread_exchange_certificates": [
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            3,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "8",
+          "both_second_order_responses_forbidden_by_locality": true
+        },
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            5,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "8",
+          "both_second_order_responses_forbidden_by_locality": true
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "exchange_diamond_count": 77,
+      "exchange_rows_with_nonzero_first_step_mismatch": 31,
+      "coefficient_rank": 59,
+      "augmented_rank": 60,
+      "nonzero_stage4_direction_extends": false,
+      "homogeneous_sewn_nullity": 12,
+      "affine_extension_dimension_if_consistent": null,
+      "parent_blocks": [
+        {
+          "parent_mask": 204,
+          "variable_count": 52,
+          "coefficient_rank": 45,
+          "augmented_rank": 45,
+          "nonzero_stage4_direction_extends": true
+        },
+        {
+          "parent_mask": 2190,
+          "variable_count": 19,
+          "coefficient_rank": 14,
+          "augmented_rank": 15,
+          "nonzero_stage4_direction_extends": false
+        }
+      ],
+      "direct_unread_exchange_certificates": [
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            3,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "27/4",
+          "both_second_order_responses_forbidden_by_locality": true
+        },
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            5,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "27/4",
+          "both_second_order_responses_forbidden_by_locality": true
+        }
+      ]
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11"
+      ],
+      "exchange_diamond_count": 77,
+      "exchange_rows_with_nonzero_first_step_mismatch": 31,
+      "coefficient_rank": 59,
+      "augmented_rank": 60,
+      "nonzero_stage4_direction_extends": false,
+      "homogeneous_sewn_nullity": 12,
+      "affine_extension_dimension_if_consistent": null,
+      "parent_blocks": [
+        {
+          "parent_mask": 204,
+          "variable_count": 52,
+          "coefficient_rank": 45,
+          "augmented_rank": 45,
+          "nonzero_stage4_direction_extends": true
+        },
+        {
+          "parent_mask": 2190,
+          "variable_count": 19,
+          "coefficient_rank": 14,
+          "augmented_rank": 15,
+          "nonzero_stage4_direction_extends": false
+        }
+      ],
+      "direct_unread_exchange_certificates": [
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            3,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "27/4",
+          "both_second_order_responses_forbidden_by_locality": true
+        },
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            5,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "27/4",
+          "both_second_order_responses_forbidden_by_locality": true
+        }
+      ]
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9"
+      ],
+      "exchange_diamond_count": 77,
+      "exchange_rows_with_nonzero_first_step_mismatch": 31,
+      "coefficient_rank": 59,
+      "augmented_rank": 60,
+      "nonzero_stage4_direction_extends": false,
+      "homogeneous_sewn_nullity": 12,
+      "affine_extension_dimension_if_consistent": null,
+      "parent_blocks": [
+        {
+          "parent_mask": 204,
+          "variable_count": 52,
+          "coefficient_rank": 45,
+          "augmented_rank": 45,
+          "nonzero_stage4_direction_extends": true
+        },
+        {
+          "parent_mask": 2190,
+          "variable_count": 19,
+          "coefficient_rank": 14,
+          "augmented_rank": 15,
+          "nonzero_stage4_direction_extends": false
+        }
+      ],
+      "direct_unread_exchange_certificates": [
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            3,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "8",
+          "both_second_order_responses_forbidden_by_locality": true
+        },
+        {
+          "parent_mask": 2190,
+          "completion_location": 3,
+          "first_support_pair": [
+            5,
+            7
+          ],
+          "left_first_coefficient": "0",
+          "right_first_coefficient": "1",
+          "left_relative_response": "0",
+          "right_relative_response": "8",
+          "both_second_order_responses_forbidden_by_locality": true
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "marked_two_birth_variable_count": 71,
+    "first_history_count": 20,
+    "locality_implemented_by_omitting_unread_coefficients": true,
+    "exact_automorphism_covariance_imposed": true,
+    "all_spacelike_birth_exchange_diamonds_imposed": true,
+    "nonzero_stage4_direction_extends_for_every_tested_baseline": false,
+    "nonzero_stage4_direction_extends_for_no_tested_baseline": true,
+    "zero_feedback_control_remains_consistent": true,
+    "global_sewing_selects_a_unique_nonzero_ray": false,
+    "current_compensated_cycle_backreaction_survives_two_birth_sewing": false,
+    "K22_nonzero_direction_survives_all_tested_baselines": true,
+    "diamond_nonzero_direction_survives_all_tested_baselines": false,
+    "diamond_has_baseline_independent_unread_exchange_certificate": true,
+    "causal_orientation_must_distinguish_feedback_laws": true
+  },
+  "interpretation_rule": "rank(A)=rank([A|b]) means the nonzero stage-four direction has a globally sewn second-step extension; a rank gap means only epsilon=0 can satisfy the tested linearized exchange system",
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "the gate is a finite exact affine linear system"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "relative response g/p is the baseline-independent quantity that adds along a cylinder once a positive CSG baseline is fixed"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN_WITH_BASELINE_SCAN",
+      "note": "uniform support is only a control; three transitive-percolation and two generic positive CSG laws are audited separately"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "both natural orders of every incomparable birth pair and all exact marked automorphisms are imposed"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "consistency and nullity are exact ranks over two prime fields"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "the zero-feedback solution is retained as the explicit homogeneous control"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "equal coefficient and augmented ranks would demonstrate a sewn nonzero extension"
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "experiment": "minimal nonunitary projective tensor with intrinsic Perron boundaries",
+  "theorem": "for any finite-group projective representation, G=sum_g T_g^dagger T_g is positive and T_h^dagger G T_h=G; the nondegenerate twisted group algebra is M3, so its irreducible block is the Weyl qutrit",
+  "intrinsic_boundaries": {
+    "left": "L=(H^-1)^dagger H^-1",
+    "right": "R=H H^dagger/3",
+    "identity": "Tr[L T_alpha R T_beta^dagger]=Tr[W_alpha W_beta^dagger]/3"
+  },
+  "raw_mark_probabilities": [
+    0.8606331241147467,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675,
+    0.017420859485656675
+  ],
+  "similarity_audits": [
+    {
+      "name": "diagonal_mild",
+      "transform_condition_number": 2.45960311115695,
+      "maximum_projective_residual": 3.2330182483522125e-15,
+      "maximum_Euclidean_unitarity_defect": 5.049647464412947,
+      "left_Perron_residual": 5.551115123125783e-17,
+      "right_Perron_residual": 1.110252427870999e-16,
+      "left_fixed_space_dimension": 1,
+      "right_fixed_space_dimension": 1,
+      "Perron_normalization_residual": 2.220446049250313e-16,
+      "intrinsic_event_probability_residual": 3.469446951953614e-18,
+      "Euclidean_read_probability_residual": 0.022431021928423858,
+      "two_event_kernel_vs_unitary_residual": 1.1102230246251565e-16,
+      "two_event_kernel_minimum_eigenvalue": -1.426175380867665e-17,
+      "intrinsic_event_probabilities": [
+        0.8606331241147467,
+        0.01742085948565667,
+        0.01742085948565667,
+        0.01742085948565668,
+        0.01742085948565667,
+        0.01742085948565667,
+        0.01742085948565667,
+        0.01742085948565667,
+        0.01742085948565667
+      ],
+      "Euclidean_event_probabilities": [
+        0.8606331241147466,
+        0.017420859485656675,
+        0.01742085948565667,
+        0.03985188141408053,
+        0.03985188141408051,
+        0.039851881414080505,
+        0.02952548302824732,
+        0.02952548302824732,
+        0.029525483028247312
+      ]
+    },
+    {
+      "name": "fourier_conditioned",
+      "transform_condition_number": 7.028687580589294,
+      "maximum_projective_residual": 3.0201331455116262e-15,
+      "maximum_Euclidean_unitarity_defect": 16.406222131319154,
+      "left_Perron_residual": 1.33227788059247e-15,
+      "right_Perron_residual": 4.440966989404381e-16,
+      "left_fixed_space_dimension": 1,
+      "right_fixed_space_dimension": 1,
+      "Perron_normalization_residual": 5.579154144963496e-16,
+      "intrinsic_event_probability_residual": 1.1102230246251565e-16,
+      "Euclidean_read_probability_residual": 0.2715961284984976,
+      "two_event_kernel_vs_unitary_residual": 1.8779934000573927e-16,
+      "two_event_kernel_minimum_eigenvalue": -1.47694431859424e-17,
+      "intrinsic_event_probabilities": [
+        0.8606331241147468,
+        0.017420859485656658,
+        0.017420859485656682,
+        0.017420859485656665,
+        0.017420859485656647,
+        0.017420859485656644,
+        0.01742085948565665,
+        0.017420859485656644,
+        0.017420859485656654
+      ],
+      "Euclidean_event_probabilities": [
+        0.8606331241147466,
+        0.2890169879841543,
+        0.10580321248174673,
+        0.01742085948565667,
+        0.28901698798415426,
+        0.1058032124817467,
+        0.01742085948565667,
+        0.2890169879841543,
+        0.10580321248174673
+      ]
+    },
+    {
+      "name": "complex_shear",
+      "transform_condition_number": 2.01956853503132,
+      "maximum_projective_residual": 1.3780300886286245e-15,
+      "maximum_Euclidean_unitarity_defect": 1.234320726514932,
+      "left_Perron_residual": 2.2215299868541707e-16,
+      "right_Perron_residual": 1.1102234715163488e-16,
+      "left_fixed_space_dimension": 1,
+      "right_fixed_space_dimension": 1,
+      "Perron_normalization_residual": 3.469446951953614e-18,
+      "intrinsic_event_probability_residual": 1.1102230246251565e-16,
+      "Euclidean_read_probability_residual": 0.01045844522047441,
+      "two_event_kernel_vs_unitary_residual": 2.220759721246694e-16,
+      "two_event_kernel_minimum_eigenvalue": -2.5687026052535827e-17,
+      "intrinsic_event_probabilities": [
+        0.8606331241147466,
+        0.01742085948565667,
+        0.01742085948565667,
+        0.01742085948565668,
+        0.01742085948565667,
+        0.01742085948565667,
+        0.01742085948565668,
+        0.01742085948565667,
+        0.01742085948565667
+      ],
+      "Euclidean_event_probabilities": [
+        0.8606331241147466,
+        0.025955724080163018,
+        0.027879304706131085,
+        0.02391338489497924,
+        0.02186662586000179,
+        0.027518526915246103,
+        0.022511889905736417,
+        0.02657018493365021,
+        0.022503509186750655
+      ]
+    },
+    {
+      "name": "combined_strong",
+      "transform_condition_number": 20.039515245099494,
+      "maximum_projective_residual": 3.238850910599065e-14,
+      "maximum_Euclidean_unitarity_defect": 164.12389246685092,
+      "left_Perron_residual": 8.913062605179835e-15,
+      "right_Perron_residual": 1.0300572399251707e-14,
+      "left_fixed_space_dimension": 1,
+      "right_fixed_space_dimension": 1,
+      "Perron_normalization_residual": 1.0934428697813141e-15,
+      "intrinsic_event_probability_residual": 3.774758283725532e-15,
+      "Euclidean_read_probability_residual": 2.2543868076717057,
+      "two_event_kernel_vs_unitary_residual": 2.9018113786385924e-15,
+      "two_event_kernel_minimum_eigenvalue": -3.296731824080902e-17,
+      "intrinsic_event_probabilities": [
+        0.8606331241147505,
+        0.01742085948565692,
+        0.017420859485656803,
+        0.017420859485656692,
+        0.017420859485656658,
+        0.017420859485656574,
+        0.017420859485656772,
+        0.017420859485656796,
+        0.01742085948565661
+      ],
+      "Euclidean_event_probabilities": [
+        0.8606331241147469,
+        2.2718076671573626,
+        0.4610200413044627,
+        0.023913384894979236,
+        2.258248460355013,
+        0.46105594622342083,
+        0.02251188990573642,
+        2.268031148731779,
+        0.41741883449142747
+      ]
+    }
+  ],
+  "summary": {
+    "worst_intrinsic_event_probability_residual": 3.774758283725532e-15,
+    "worst_two_event_kernel_vs_unitary_residual": 2.9018113786385924e-15,
+    "largest_Euclidean_false_probability_residual": 2.2543868076717057
+  },
+  "inherited_horizon3_obstruction": {
+    "condition": "sum_signature lambda(signature)*signed_coefficient = 0",
+    "strictly_positive_lambdas": true,
+    "coefficients": [
+      {
+        "lambda_signature": [
+          0,
+          0
+        ],
+        "signed_cross_product_coefficient": 2.7755575615628914e-17
+      },
+      {
+        "lambda_signature": [
+          1,
+          1
+        ],
+        "signed_cross_product_coefficient": -0.12072774463571767
+      },
+      {
+        "lambda_signature": [
+          2,
+          2
+        ],
+        "signed_cross_product_coefficient": 0.0
+      },
+      {
+        "lambda_signature": [
+          2,
+          1
+        ],
+        "signed_cross_product_coefficient": -0.12072774463571762
+      }
+    ],
+    "all_nonzero_terms_have_one_sign": true
+  },
+  "decision": {
+    "twisted_group_algebra_is_M3": true,
+    "minimal_irreducible_dimension_is_three": true,
+    "all_nonunitary_tensors_preserve_projective_sewing": true,
+    "intrinsic_Perron_pair_exists_and_is_unique": true,
+    "Perron_contraction_removes_all_similarity_dependence": true,
+    "Euclidean_metric_can_fake_backreaction": true,
+    "horizon3_stationarity_obstruction_persists": true,
+    "all_finite_dimensional_exact_projective_representations_are_unitarizable": true,
+    "minimal_nonunitary_projective_tensor_repairs_dynamics": false
+  },
+  "scope": {
+    "closed": "every finite-dimensional pure tensor furnishing the exact certified projective representation, when contracted with its intrinsic invariant/Perron metric",
+    "not_closed": [
+      "multiple tensors/Kraus legs per public label",
+      "causal-context-dependent tensors",
+      "relaxing exact projective multiplication to a new associator/intertwiner law"
+    ],
+    "cost_of_enlargement": "each option introduces new dynamical coefficients beyond the classified Weyl carrier"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "unitarizability and the exact Perron pair are tested before fitting"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "event probabilities and the full two-event Gram kernel use the intrinsic positive metric"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "one pure tensor per label is explicitly scoped as the minimal ansatz"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "four unrelated nonunitary gauges are compared after intrinsic Perron contraction"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "intrinsic zero is contrasted with the Euclidean-metric false effect"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "the boring similarity-gauge explanation is the primary hypothesis"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "any Perron-contracted kernel dependence on H would reopen the minimal route"
+    }
+  }
+}

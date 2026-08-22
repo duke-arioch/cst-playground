@@ -1,0 +1,454 @@
+{
+  "experiment": "positive density on the intrinsic six-state carrier",
+  "premortem": {
+    "analytical_test_first": "clean",
+    "observable_well_defined": "clean",
+    "no_smuggled_dynamics": "clean: equal-outcome channel is labelled as a modelling choice",
+    "physical_vs_algorithmic": "clean: exact lift tested separately",
+    "effect_size": "exact residuals and density masses",
+    "simplest_alternative": "tested: stationary state is the trivial absorbing T4 state",
+    "falsifier": "a faithful fixed density or a positive solution of the antichain equations"
+  },
+  "abstract_carrier": {
+    "type_order": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ],
+    "type_names": {
+      "T1": "antichain",
+      "T2": "one-top cone over an antichain",
+      "T3": "antichain feeding a chain of length at least two",
+      "T4": "multi-root mixed order",
+      "T5": "chain",
+      "T6": "rooted non-chain"
+    },
+    "equal_qualitative_outcome_channel": [
+      [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.2,
+        0.8,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ]
+    ],
+    "row_stochastic_residual": 0.0,
+    "eigenvalues": [
+      {
+        "real": 1.0,
+        "imag": 0.0
+      },
+      {
+        "real": 0.75,
+        "imag": 0.0
+      },
+      {
+        "real": 0.25,
+        "imag": 0.0
+      },
+      {
+        "real": 0.25,
+        "imag": 0.0
+      },
+      {
+        "real": 0.2,
+        "imag": 0.0
+      },
+      {
+        "real": 0.0,
+        "imag": 0.0
+      }
+    ],
+    "closed_communicating_classes_for_strictly_positive_edges": [
+      "T4"
+    ],
+    "stationary_density_diagonal": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "stationary_residual": 0.0,
+    "fixed_eigenvalue_multiplicity": 1,
+    "faithful_full_support_stationary_density_exists": false,
+    "mean_absorption_steps_equal_outcome_channel": {
+      "T1": 1.7708333333333333,
+      "T2": 1.3125,
+      "T3": 1.25,
+      "T5": 4.0,
+      "T6": 4.0
+    }
+  },
+  "exact_lift_gate": {
+    "precursor_formula_mismatches": 0,
+    "antichain_rows": [
+      {
+        "stage": 4,
+        "observed_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 4,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 10
+        },
+        "expected_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 4,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 10
+        },
+        "canonical_support_row": [
+          {
+            "shape": [
+              0,
+              0
+            ],
+            "child_type": "T1"
+          },
+          {
+            "shape": [
+              1,
+              0
+            ],
+            "child_type": "T4"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T2"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T4"
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "observed_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 5,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 25
+        },
+        "expected_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 5,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 25
+        },
+        "canonical_support_row": [
+          {
+            "shape": [
+              0,
+              0
+            ],
+            "child_type": "T1"
+          },
+          {
+            "shape": [
+              1,
+              0
+            ],
+            "child_type": "T4"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T2"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T4"
+          }
+        ]
+      },
+      {
+        "stage": 6,
+        "observed_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 6,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 56
+        },
+        "expected_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 6,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 56
+        },
+        "canonical_support_row": [
+          {
+            "shape": [
+              0,
+              0
+            ],
+            "child_type": "T1"
+          },
+          {
+            "shape": [
+              1,
+              0
+            ],
+            "child_type": "T4"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T2"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T4"
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "observed_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 7,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 119
+        },
+        "expected_precursor_counts": {
+          "shape_0_to_T1": 1,
+          "shape_1_to_T4": 7,
+          "shape_2_to_T2": 1,
+          "shape_2_to_T4": 119
+        },
+        "canonical_support_row": [
+          {
+            "shape": [
+              0,
+              0
+            ],
+            "child_type": "T1"
+          },
+          {
+            "shape": [
+              1,
+              0
+            ],
+            "child_type": "T4"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T2"
+          },
+          {
+            "shape": [
+              2,
+              0
+            ],
+            "child_type": "T4"
+          }
+        ]
+      }
+    ],
+    "precursor_obstruction_equations": [
+      {
+        "n_to_n_plus_1": "4->5",
+        "coefficient_w_10": 1,
+        "coefficient_w_20": 15
+      },
+      {
+        "n_to_n_plus_1": "5->6",
+        "coefficient_w_10": 1,
+        "coefficient_w_20": 31
+      },
+      {
+        "n_to_n_plus_1": "6->7",
+        "coefficient_w_10": 1,
+        "coefficient_w_20": 63
+      }
+    ],
+    "precursor_positive_solution_exists": false,
+    "canonical_edge_obstruction": "w_(2,0) = 0",
+    "canonical_edge_positive_solution_exists": false,
+    "conclusion": "No strictly-positive stage-independent weighting depending only on newborn h_sigma makes the six-state carrier an autonomous quotient of exact causet growth."
+  },
+  "finite_stage_density_marginals": [
+    {
+      "stage": 4,
+      "exact_equal_precursor": [
+        0.015625,
+        0.015625,
+        0.025,
+        0.6854166666666667,
+        0.041666666666666664,
+        0.21666666666666665
+      ],
+      "qualitative_channel": [
+        0.015625,
+        0.015625,
+        0.025,
+        0.6854166666666667,
+        0.041666666666666664,
+        0.21666666666666665
+      ],
+      "total_variation": 0.0,
+      "exact_T4_mass": 0.6854166666666667,
+      "qualitative_T4_mass": 0.6854166666666667
+    },
+    {
+      "stage": 5,
+      "exact_equal_precursor": [
+        0.0009765625,
+        0.0009765625,
+        0.005902777777777778,
+        0.7738239914021162,
+        0.008333333333333333,
+        0.2099867724867725
+      ],
+      "qualitative_channel": [
+        0.00390625,
+        0.00390625,
+        0.008906250000000001,
+        0.78953125,
+        0.010416666666666666,
+        0.18333333333333332
+      ],
+      "total_variation": 0.02665343915343927,
+      "exact_T4_mass": 0.7738239914021162,
+      "qualitative_T4_mass": 0.78953125
+    },
+    {
+      "stage": 6,
+      "exact_equal_precursor": [
+        3.0517578125e-05,
+        3.0517578125e-05,
+        0.0008262940592903827,
+        0.8045929045122424,
+        0.001388888888888889,
+        0.19313087738332824
+      ],
+      "qualitative_channel": [
+        0.0009765625,
+        0.0009765625,
+        0.0027578125000000003,
+        0.8499765625000001,
+        0.0026041666666666665,
+        0.14270833333333333
+      ],
+      "total_variation": 0.050422544049994994,
+      "exact_T4_mass": 0.8045929045122424,
+      "qualitative_T4_mass": 0.8499765625000001
+    },
+    {
+      "stage": 7,
+      "exact_equal_precursor": [
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        9.43037460012414e-05,
+        0.8206311792292384,
+        0.0001984126984126984,
+        0.1790751506520309
+      ],
+      "qualitative_channel": [
+        0.000244140625,
+        0.000244140625,
+        0.0007957031250000001,
+        0.8897316406250001,
+        0.0006510416666666666,
+        0.10833333333333332
+      ],
+      "total_variation": 0.07074181731869778,
+      "exact_T4_mass": 0.8206311792292384,
+      "qualitative_T4_mass": 0.8897316406250001
+    },
+    {
+      "stage": 8,
+      "exact_equal_precursor": [
+        3.725290298461914e-09,
+        3.725290298461914e-09,
+        9.784934087463341e-06,
+        0.8310147118021524,
+        2.48015873015873e-05,
+        0.16895069422587508
+      ],
+      "qualitative_channel": [
+        6.103515625e-05,
+        6.103515625e-05,
+        0.00022017578125000002,
+        0.9179194726562501,
+        0.00016276041666666666,
+        0.08157552083333332
+      ],
+      "total_variation": 0.08737517339254325,
+      "exact_T4_mass": 0.8310147118021524,
+      "qualitative_T4_mass": 0.9179194726562501
+    }
+  ],
+  "interpretation": {
+    "positive_abstract_density_exists": true,
+    "growth_selects_unique_abstract_stationary_density": true,
+    "selected_density_is_nontrivial_or_faithful": false,
+    "six_state_carrier_is_autonomous_exact_dynamics": false,
+    "six_state_carrier_is_valid_geometry_driven_control_layer": true,
+    "required_architecture": "full causet geometry/multiplicity x six-state qualitative control x M9 coherent archive"
+  }
+}

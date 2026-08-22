@@ -1,0 +1,83 @@
+{
+  "experiment": "overlapping theta sewing on K2,4",
+  "homology": {
+    "incidence_rank": 5,
+    "h1_dimension": 3,
+    "s4_basis_changes": 24,
+    "minimal_branch_memory_dimension": 4,
+    "protected_commutant_dimension": 1,
+    "intertwiner_residual": 6.740105962128839e-16
+  },
+  "global_frame": {
+    "outcomes": 27,
+    "operator_span_rank": 13,
+    "completeness_residual": 6.662458390388707e-16,
+    "s4_covariance_residual": 2.797157557069881e-17,
+    "local_marginal_residual": 5.56769669688397e-17
+  },
+  "sewing": {
+    "possible_independent_local_pairs": 81,
+    "compatible_shared_holonomy_pairs": 27,
+    "constraint": "right coordinate of first theta equals left coordinate of second"
+  },
+  "sequential_local_control": [
+    {
+      "lambda": 0.0,
+      "channel_order_defect": 0.0,
+      "worst_kraus_order_defect": 0.0
+    },
+    {
+      "lambda": 0.25,
+      "channel_order_defect": 0.0008177014311905391,
+      "worst_kraus_order_defect": 0.003177275467663155
+    },
+    {
+      "lambda": 0.5,
+      "channel_order_defect": 0.012345679012345685,
+      "worst_kraus_order_defect": 0.012345679012345727
+    },
+    {
+      "lambda": 0.75,
+      "channel_order_defect": 0.0674684659030598,
+      "worst_kraus_order_defect": 0.028860769627550943
+    },
+    {
+      "lambda": 1.0,
+      "channel_order_defect": 0.4444444396765908,
+      "worst_kraus_order_defect": 0.07407407407407417
+    }
+  ],
+  "global_collective_family": [
+    {
+      "lambda": 0.0,
+      "tp_residual": 6.661338147750939e-16,
+      "s4_covariance_residual": 0.0,
+      "bell_negativity": 1.500000000000001
+    },
+    {
+      "lambda": 0.25,
+      "tp_residual": 4.440892098500626e-16,
+      "s4_covariance_residual": 6.992893892674703e-18,
+      "bell_negativity": 1.42173294280422
+    },
+    {
+      "lambda": 0.5,
+      "tp_residual": 5.551115123125783e-16,
+      "s4_covariance_residual": 1.3985787785349405e-17,
+      "bell_negativity": 1.2135254915624214
+    },
+    {
+      "lambda": 0.75,
+      "tp_residual": 4.440892098500626e-16,
+      "s4_covariance_residual": 1.8683543625880677e-17,
+      "bell_negativity": 0.8635408641494977
+    },
+    {
+      "lambda": 1.0,
+      "tp_residual": 6.661338147750939e-16,
+      "s4_covariance_residual": 2.797157557069881e-17,
+      "bell_negativity": 1.2370719959136855e-08
+    }
+  ],
+  "verdict": "K2,4 has rank-three homology and forces a minimal four-branch M4 memory.  A global 27-outcome Z3^3 phase frame is exactly S4 covariant and has the two overlapping qutrit three-MUB families as marginals for every lambda.  Sewing correlates their labels through the shared holonomy, retaining only 27 of 81 local outcome pairs. Thus the correct construction is one global collective instrument, not two independent local measurements.  Larger-network sewing does not select lambda; it selects the correlation/colimit rule and raises the protected branch memory from M3 to M4."
+}

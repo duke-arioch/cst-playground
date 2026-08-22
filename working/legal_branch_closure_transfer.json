@@ -1,0 +1,71 @@
+{
+  "experiment": "legal branch growth and top-closure transfer",
+  "append_only": {
+    "k24_natural_labelings": 24,
+    "completed_k23_is_stem": false,
+    "completed_k23_prefix_count": 0,
+    "fan4_prefix_count": 24,
+    "legal_sequence": "fan3 -> fan4 -> K2,4"
+  },
+  "homology_dimensions": {
+    "fan3": 0,
+    "fan4": 0,
+    "theta3": 2,
+    "theta4": 3
+  },
+  "top_closure": {
+    "sample_rows": [
+      {
+        "lambda": 0.0,
+        "v3_isometry_residual": 3.3306690738754696e-16,
+        "v4_isometry_residual": 6.661338147750939e-16
+      },
+      {
+        "lambda": 0.25,
+        "v3_isometry_residual": 2.220446049250313e-16,
+        "v4_isometry_residual": 1.5543122344752192e-15
+      },
+      {
+        "lambda": 0.5,
+        "v3_isometry_residual": 6.661338147750939e-16,
+        "v4_isometry_residual": 1.3322676295501878e-15
+      },
+      {
+        "lambda": 0.75,
+        "v3_isometry_residual": 2.220446049250313e-16,
+        "v4_isometry_residual": 6.661338147750939e-16
+      },
+      {
+        "lambda": 1.0,
+        "v3_isometry_residual": 6.661338147750939e-16,
+        "v4_isometry_residual": 7.771561172376096e-16
+      }
+    ],
+    "probability_marginal_residual": 5.551115123125783e-17,
+    "metric_adjoint_pass_count": 5,
+    "lambda_selected": false
+  },
+  "projection_control": [
+    {
+      "lambda": 0.0,
+      "relative_residual": 1.6653345369377346e-16
+    },
+    {
+      "lambda": 0.25,
+      "relative_residual": 0.009284819317067641
+    },
+    {
+      "lambda": 0.5,
+      "relative_residual": 0.029781311430302895
+    },
+    {
+      "lambda": 0.75,
+      "relative_residual": 0.06007739572677389
+    },
+    {
+      "lambda": 1.0,
+      "relative_residual": 0.1339745955122182
+    }
+  ],
+  "verdict": "A completed K2,3 theta is not a stem of K2,4 and cannot grow into it by an append-only CST move.  Legal branch addition occurs in the open fan, where H1 is still zero; the common future top then creates all cycle memory at once.  The resulting n=3 and n=4 rectangular Stinespring closure maps are isometries for every lambda, and their probability effects marginalize exactly.  A projected post-state M4-to-M3 square fails away from lambda=0, but that square is not a legal growth requirement because it deletes the newborn branch. Therefore legal branch closure does not select lambda."
+}

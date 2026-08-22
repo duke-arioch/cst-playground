@@ -1,0 +1,88 @@
+{
+  "experiment": "S3-covariant CP backreaction on fixed-charge cycle flux",
+  "povm": {
+    "effect_spectrum": [
+      -1.1102230246251565e-16,
+      0.6666666666666666
+    ],
+    "completeness_residual": 3.1401849173675503e-16,
+    "effect_span_rank": 3,
+    "rotation_covariance": 4.47545209131181e-16,
+    "reflection_covariance": 4.47545209131181e-16
+  },
+  "tube_instrument": {
+    "tp_residual": 4.441164687599188e-16,
+    "unital_residual": 4.441164687599188e-16,
+    "min_choi_eigenvalue": -7.414146200805331e-16,
+    "expectation_intertwining": 1.4266845487522566e-17
+  },
+  "complete_diamond": {
+    "raw_path_defect": 1.0000000000000002,
+    "outcome_resolved_residuals": [
+      2.7757831164824657e-17,
+      3.922714512756477e-17,
+      4.614268837584354e-17
+    ],
+    "outcome_effect_residual": 1.7031641708026955e-16,
+    "formula_residual": 5.584560661084178e-17,
+    "summed_path_residual": 1.1029108624149315e-16,
+    "tp_residuals": [
+      6.661386660206579e-16,
+      7.771561172376096e-16
+    ]
+  },
+  "backreaction": {
+    "aligned_response": [
+      [
+        0.6666666666666666,
+        0.16666666666666652,
+        0.1666666666666669
+      ],
+      [
+        0.16666666666666652,
+        0.6666666666666663,
+        0.16666666666666644
+      ],
+      [
+        0.1666666666666669,
+        0.16666666666666644,
+        0.6666666666666663
+      ]
+    ],
+    "maximally_mixed_response": [
+      0.3333333333333333,
+      0.33333333333333326,
+      0.33333333333333326
+    ],
+    "total_variation_from_uniform": 0.3333333333333333,
+    "mutual_information_bits": 0.3333333333333336,
+    "post_outcome_fidelity": 0.9999999999999997,
+    "fixed_charge_flux_labels": [
+      0,
+      1,
+      2
+    ]
+  },
+  "memory_tradeoff": {
+    "family_residual": 7.216449660063518e-16,
+    "formula": {
+      "total_variation": "eta/3",
+      "bell_negativity": "sqrt(1-eta^2)/2"
+    },
+    "extremal_eta_1_negativity": 2.982835064686428e-17,
+    "identity_eta_0_negativity": 0.4999999999999998,
+    "strict_quantum_backreaction_interval": "0 < eta < 1",
+    "balanced_benchmark": {
+      "eta": 0.7071067811865475,
+      "total_variation": 0.2357022603955158,
+      "bell_negativity": 0.3535533905932738
+    }
+  },
+  "controls": {
+    "uniform_signal": 1.3877787807814457e-16,
+    "over_sharp_min_eigenvalue": -0.03333333333333338,
+    "tube_left_path_defect": 0.5794960065881987,
+    "bad_orbit_normalization": 1.0
+  },
+  "scope": "This proves a local positive normalized S3-covariant instrument whose tube-right state changes the relative weights of complete fixed-charge cycle-flux histories, outcome by outcome independently of linear extension. The extremal eta=1 instrument is entanglement breaking; persistent quantum backreaction requires 0<eta<1, and the theory has not yet fixed eta. It also does not yet prove extension to an arbitrary causet or all Rideout--Sorkin/S&S axioms."
+}

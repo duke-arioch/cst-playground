@@ -1,0 +1,1074 @@
+{
+  "experiment": "Bell-local transitive-percolation criticality",
+  "group": "Z3xZ3",
+  "geometry_amplitude": "sqrt(lambda_t(varpi,m)), lambda_t=t^m(1+t)^(varpi-m)",
+  "selection_protocol": {
+    "training_horizons": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "sealed_horizon": 6,
+    "training_target": "zero linear slope of log unlinked/linked odds",
+    "holdout_max_absolute_log_odds_drift": 0.02,
+    "nontrivial_unlinked_probability_window": [
+      0.1,
+      0.9
+    ],
+    "scan_t_min": 0.03,
+    "scan_t_max": 30.0,
+    "scan_count": 61
+  },
+  "training_scan": [
+    {
+      "t": 0.03,
+      "training_log_odds_slope": -0.0059723458272311555,
+      "training_linearity_residual": 0.00017628617464104934,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9663160967319525,
+        0.9661322805289275,
+        0.9659365674757088,
+        0.9657279277865247
+      ]
+    },
+    {
+      "t": 0.033660553629058905,
+      "training_log_odds_slope": -0.006658600255748401,
+      "training_linearity_residual": 0.0002163909914210116,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9623607384612398,
+        0.962133956336662,
+        0.9618909933329013,
+        0.9616303183869942
+      ]
+    },
+    {
+      "t": 0.03776776235382502,
+      "training_log_odds_slope": -0.00741597033944706,
+      "training_linearity_residual": 0.00026467047353095907,
+      "unlinked_probabilities_h2_to_h5": [
+        0.957961125236327,
+        0.9576820076623961,
+        0.9573809841702803,
+        0.9570557975200101
+      ]
+    },
+    {
+      "t": 0.04237612633868264,
+      "training_log_odds_slope": -0.008249334047402069,
+      "training_linearity_residual": 0.0003223879538847285,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9530723231047697,
+        0.9527297154027355,
+        0.9523576049533922,
+        0.9519526959182837
+      ]
+    },
+    {
+      "t": 0.047546795773833396,
+      "training_log_odds_slope": -0.00916303622909885,
+      "training_linearity_residual": 0.00039082367939213825,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9476460613887316,
+        0.9472267820551974,
+        0.9467680000564122,
+        0.9462649562909542
+      ]
+    },
+    {
+      "t": 0.053348382301167674,
+      "training_log_odds_slope": -0.010160511011069953,
+      "training_linearity_residual": 0.00047117931782336697,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9416307858237,
+        0.9411193910895391,
+        0.9405554504127874,
+        0.9399321795971565
+      ]
+    },
+    {
+      "t": 0.05985786944906639,
+      "training_log_odds_slope": -0.011243787839105837,
+      "training_linearity_residual": 0.0005644339017045752,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9349718032358817,
+        0.9343503772548121,
+        0.9336595693453434,
+        0.9328898522311906
+      ]
+    },
+    {
+      "t": 0.06716163415705019,
+      "training_log_odds_slope": -0.012412861186276724,
+      "training_linearity_residual": 0.0006711383299471407,
+      "unlinked_probabilities_h2_to_h5": [
+        0.927611539558434,
+        0.9268595373348556,
+        0.9260166804620537,
+        0.9250698226736811
+      ]
+    },
+    {
+      "t": 0.07535659294528742,
+      "training_log_odds_slope": -0.013664907497330906,
+      "training_linearity_residual": 0.0007911363546106998,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9194899350155423,
+        0.9185841142475872,
+        0.9175604278434704,
+        0.9164011108382114
+      ]
+    },
+    {
+      "t": 0.0845514879379336,
+      "training_log_odds_slope": -0.01499334141154788,
+      "training_linearity_residual": 0.0009232038491564509,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9105450016221581,
+        0.9094594896651512,
+        0.9082226740047596,
+        0.9068111458840421
+      ]
+    },
+    {
+      "t": 0.09486832980505137,
+      "training_log_odds_slope": -0.016386718775167338,
+      "training_linearity_residual": 0.0010646067266510961,
+      "unlinked_probabilities_h2_to_h5": [
+        0.9007135683406147,
+        0.8994201206841898,
+        0.8979347429341387,
+        0.896227534276842
+      ]
+    },
+    {
+      "t": 0.10644401677007263,
+      "training_log_odds_slope": -0.017827518504558146,
+      "training_linearity_residual": 0.0012105928856498416,
+      "unlinked_probabilities_h2_to_h5": [
+        0.8899322378019581,
+        0.8884007534469879,
+        0.8866290613130381,
+        0.8845804526679133
+      ]
+    },
+    {
+      "t": 0.11943215116604919,
+      "training_log_odds_slope": -0.019290870452069928,
+      "training_linearity_residual": 0.00135385630316609,
+      "unlinked_probabilities_h2_to_h5": [
+        0.8781385748700962,
+        0.8763379397719387,
+        0.8742412375651751,
+        0.8718057307329267
+      ]
+    },
+    {
+      "t": 0.13400507764528893,
+      "training_log_odds_slope": -0.02074334187023696,
+      "training_linearity_residual": 0.0014840418077943784,
+      "unlinked_probabilities_h2_to_h5": [
+        0.8652725409016425,
+        0.8631718704925152,
+        0.8607125920656034,
+        0.8578486271762183
+      ]
+    },
+    {
+      "t": 0.1503561700881817,
+      "training_log_odds_slope": -0.02214194765138401,
+      "training_linearity_residual": 0.001587394465315528,
+      "unlinked_probabilities_h2_to_h5": [
+        0.8512781777706918,
+        0.8488485201635165,
+        0.8459931094515278,
+        0.8426681988195057
+      ]
+    },
+    {
+      "t": 0.1687023975571047,
+      "training_log_odds_slope": -0.023433601525460635,
+      "training_linearity_residual": 0.0016466912184094351,
+      "unlinked_probabilities_h2_to_h5": [
+        0.836105532156223,
+        0.8333220713703289,
+        0.8300447239317524,
+        0.8262420156376596
+      ]
+    },
+    {
+      "t": 0.18928720334405796,
+      "training_log_odds_slope": -0.024555263664792996,
+      "training_linearity_residual": 0.0016809764069303235,
+      "unlinked_probabilities_h2_to_h5": [
+        0.8197127930628764,
+        0.8165575532638809,
+        0.8128447725846473,
+        0.80857079474257
+      ]
+    },
+    {
+      "t": 0.21238373531524138,
+      "training_log_odds_slope": -0.02543504657878438,
+      "training_linearity_residual": 0.0016795456454417046,
+      "unlinked_probabilities_h2_to_h5": [
+        0.8020685943107505,
+        0.7985335897158571,
+        0.7943893669621701,
+        0.7896823448984277
+      ]
+    },
+    {
+      "t": 0.23829847041728444,
+      "training_log_odds_slope": -0.025994495850602144,
+      "training_linearity_residual": 0.0016040790596336674,
+      "unlinked_probabilities_h2_to_h5": [
+        0.7831544096074866,
+        0.7792451110368114,
+        0.774696353688418,
+        0.7696340842821424
+      ]
+    },
+    {
+      "t": 0.2673752814401237,
+      "training_log_odds_slope": -0.026152149661029914,
+      "training_linearity_residual": 0.0014375738124410287,
+      "unlinked_probabilities_h2_to_h5": [
+        0.7629669423353268,
+        0.7587058449349883,
+        0.7538074804888845,
+        0.748513387293214
+      ]
+    },
+    {
+      "t": 0.29999999999999993,
+      "training_log_odds_slope": -0.025828298805433907,
+      "training_linearity_residual": 0.0011650548843793462,
+      "unlinked_probabilities_h2_to_h5": [
+        0.7415203876515072,
+        0.7369503745031105,
+        0.7317893791351455,
+        0.7264351942243411
+      ]
+    },
+    {
+      "t": 0.33660553629058904,
+      "training_log_odds_slope": -0.024950636248503213,
+      "training_linearity_residual": 0.0007756100690434753,
+      "unlinked_probabilities_h2_to_h5": [
+        0.7188484239419497,
+        0.7140355415855995,
+        0.7087330423993783,
+        0.7035367037570408
+      ]
+    },
+    {
+      "t": 0.3776776235382502,
+      "training_log_odds_slope": -0.0234602463984735,
+      "training_linearity_residual": 0.0008908730405892129,
+      "unlinked_probabilities_h2_to_h5": [
+        0.6950057776256302,
+        0.6900409902918662,
+        0.6847516181399506,
+        0.679969514591897
+      ]
+    },
+    {
+      "t": 0.42376126338682635,
+      "training_log_odds_slope": -0.02131720220828031,
+      "training_linearity_residual": 0.0018229206995592495,
+      "unlinked_probabilities_h2_to_h5": [
+        0.6700692034234637,
+        0.6650686922778473,
+        0.6599765600611422,
+        0.6558901613484835
+      ]
+    },
+    {
+      "t": 0.47546795773833417,
+      "training_log_odds_slope": -0.018504977205328985,
+      "training_linearity_residual": 0.002871203367861952,
+      "unlinked_probabilities_h2_to_h5": [
+        0.6441377346398878,
+        0.6392413723694186,
+        0.6345524275900001,
+        0.6314504245692225
+      ]
+    },
+    {
+      "t": 0.5334838230116767,
+      "training_log_odds_slope": -0.01503298089997698,
+      "training_linearity_residual": 0.004000253561828315,
+      "unlinked_probabilities_h2_to_h5": [
+        0.6173320867296661,
+        0.6126998534017507,
+        0.6086308631477859,
+        0.6067889262944121
+      ]
+    },
+    {
+      "t": 0.5985786944906638,
+      "training_log_odds_slope": -0.010936787167500931,
+      "training_linearity_residual": 0.005167749078024864,
+      "unlinked_probabilities_h2_to_h5": [
+        0.5897931425317442,
+        0.5855994496614316,
+        0.5823644341786387,
+        0.5820252825995493
+      ]
+    },
+    {
+      "t": 0.671616341570502,
+      "training_log_odds_slope": -0.006275993693293135,
+      "training_linearity_residual": 0.006329203724418725,
+      "unlinked_probabilities_h2_to_h5": [
+        0.5616795067569866,
+        0.5581056414430828,
+        0.5559010628717432,
+        0.5572575322317577
+      ]
+    },
+    {
+      "t": 0.7535659294528742,
+      "training_log_odds_slope": -0.0011300382770922796,
+      "training_linearity_residual": 0.007443156511745222,
+      "unlinked_probabilities_h2_to_h5": [
+        0.5331641858001459,
+        0.5303893405877801,
+        0.5293796619351003,
+        0.5325628626057065
+      ]
+    },
+    {
+      "t": 0.8455148793793363,
+      "training_log_odds_slope": 0.004407389683708823,
+      "training_linearity_residual": 0.008475932909550258,
+      "unlinked_probabilities_h2_to_h5": [
+        0.5044305197158889,
+        0.5026220938271054,
+        0.502927371105591,
+        0.5080010151548816
+      ]
+    },
+    {
+      "t": 0.9486832980505137,
+      "training_log_odds_slope": 0.010234536118531694,
+      "training_linearity_residual": 0.009405121640314956,
+      "unlinked_probabilities_h2_to_h5": [
+        0.4756675579635775,
+        0.4749715604075248,
+        0.4766584992004837,
+        0.4836193342025555
+      ]
+    },
+    {
+      "t": 1.0644401677007262,
+      "training_log_odds_slope": 0.016247562095390772,
+      "training_linearity_residual": 0.010221176006786847,
+      "unlinked_probabilities_h2_to_h5": [
+        0.44706512098721807,
+        0.4475975456507291,
+        0.4506749882363744,
+        0.4594582986910754
+      ]
+    },
+    {
+      "t": 1.194321511660492,
+      "training_log_odds_slope": 0.022345659563812466,
+      "training_linearity_residual": 0.010926932516497012,
+      "unlinked_probabilities_h2_to_h5": [
+        0.41880881900347633,
+        0.4206487846916955,
+        0.42506799145677027,
+        0.43555651999702527
+      ]
+    },
+    {
+      "t": 1.3400507764528895,
+      "training_log_odds_slope": 0.02843488923026599,
+      "training_linearity_residual": 0.01153524027195535,
+      "unlinked_probabilities_h2_to_h5": [
+        0.39107530340579955,
+        0.3942605683264658,
+        0.3999200357528822,
+        0.4119545117501223
+      ]
+    },
+    {
+      "t": 1.5035617008818172,
+      "training_log_odds_slope": 0.03443060009219378,
+      "training_linearity_residual": 0.012065220763144091,
+      "unlinked_probabilities_h2_to_h5": [
+        0.3640280043824212,
+        0.3685532045977698,
+        0.3753072312914683,
+        0.38869692588258536
+      ]
+    },
+    {
+      "t": 1.687023975571047,
+      "training_log_odds_slope": 0.04025853582867481,
+      "training_linearity_residual": 0.012537870703875686,
+      "unlinked_probabilities_h2_to_h5": [
+        0.3378135637723341,
+        0.34363123105156995,
+        0.35130108079554345,
+        0.36583330210865045
+      ]
+    },
+    {
+      "t": 1.8928720334405797,
+      "training_log_odds_slope": 0.04585491093079541,
+      "training_linearity_residual": 0.012971761830379958,
+      "unlinked_probabilities_h2_to_h5": [
+        0.3125591109765168,
+        0.3195832427555484,
+        0.3279695939541533,
+        0.34341762761440375
+      ]
+    },
+    {
+      "t": 2.123837353152414,
+      "training_log_odds_slope": 0.05116582994864937,
+      "training_linearity_residual": 0.0133794969272375,
+      "unlinked_probabilities_h2_to_h5": [
+        0.28837045990912824,
+        0.2964821821088411,
+        0.30537758883304356,
+        0.32150712145580385
+      ]
+    },
+    {
+      "t": 2.382984704172845,
+      "training_log_odds_slope": 0.05614642705975961,
+      "training_linearity_residual": 0.013765388853890559,
+      "unlinked_probabilities_h2_to_h5": [
+        0.2653312349590525,
+        0.2743859438265335,
+        0.2835862256784024,
+        0.3001606519296208
+      ]
+    },
+    {
+      "t": 2.6737528144012375,
+      "training_log_odds_slope": 0.06076003643783738,
+      "training_linearity_residual": 0.014124586801048444,
+      "unlinked_probabilities_h2_to_h5": [
+        0.24350287124447673,
+        0.25333817391309793,
+        0.26265194317435026,
+        0.27943709980698156
+      ]
+    },
+    {
+      "t": 2.9999999999999996,
+      "training_log_odds_slope": 0.06497759281546688,
+      "training_linearity_residual": 0.014443628781580786,
+      "unlinked_probabilities_h2_to_h5": [
+        0.22292538463159253,
+        0.233369175335545,
+        0.24262503992382947,
+        0.25939384431783946
+      ]
+    },
+    {
+      "t": 3.366055362905892,
+      "training_log_odds_slope": 0.06877733627159124,
+      "training_linearity_residual": 0.01470219128679151,
+      "unlinked_probabilities_h2_to_h5": [
+        0.20361877312642945,
+        0.21449686690224892,
+        0.22354816377479986,
+        0.240085420042554
+      ]
+    },
+    {
+      "t": 3.776776235382502,
+      "training_log_odds_slope": 0.07214478337474352,
+      "training_linearity_residual": 0.014875663743601164,
+      "unlinked_probabilities_h2_to_h5": [
+        0.18558489393484334,
+        0.19672776948824228,
+        0.20545494707214088,
+        0.2215623063633069
+      ]
+    },
+    {
+      "t": 4.237612633868261,
+      "training_log_odds_slope": 0.07507284852831746,
+      "training_linearity_residual": 0.014938109799471633,
+      "unlinked_probabilities_h2_to_h5": [
+        0.1688096582568892,
+        0.18005801218127782,
+        0.18836897092513014,
+        0.2038697816509489
+      ]
+    },
+    {
+      "t": 4.7546795773833415,
+      "training_log_odds_slope": 0.07756196415341902,
+      "training_linearity_residual": 0.014865187563726234,
+      "unlinked_probabilities_h2_to_h5": [
+        0.15326539586747173,
+        0.16447435984879713,
+        0.17230317168399878,
+        0.1870467961089265
+      ]
+    },
+    {
+      "t": 5.334838230116768,
+      "training_log_odds_slope": 0.07962005471726052,
+      "training_linearity_residual": 0.014636672272706486,
+      "unlinked_probabilities_h2_to_h5": [
+        0.13891326017138844,
+        0.14995526469912848,
+        0.15725973201861257,
+        0.17112486952589004
+      ]
+    },
+    {
+      "t": 5.985786944906642,
+      "training_log_odds_slope": 0.08126225754787288,
+      "training_linearity_residual": 0.014238335002087377,
+      "unlinked_probabilities_h2_to_h5": [
+        0.1257055680835201,
+        0.13647194030609244,
+        0.14323043775569655,
+        0.15612707693285682
+      ]
+    },
+    {
+      "t": 6.71616341570502,
+      "training_log_odds_slope": 0.08251033837056364,
+      "training_linearity_residual": 0.013663055243259059,
+      "unlinked_probabilities_h2_to_h5": [
+        0.11358799455570692,
+        0.12398945012768209,
+        0.13019743611191134,
+        0.1420672238961568
+      ]
+    },
+    {
+      "t": 7.535659294528745,
+      "training_log_odds_slope": 0.08339180685762937,
+      "training_linearity_residual": 0.014920396197862562,
+      "unlinked_probabilities_h2_to_h5": [
+        0.10250156631083494,
+        0.1124677961758149,
+        0.11813430322720186,
+        0.12894932146218793
+      ]
+    },
+    {
+      "t": 8.455148793793363,
+      "training_log_odds_slope": 0.08393878557861575,
+      "training_linearity_residual": 0.016935895857386196,
+      "unlinked_probabilities_h2_to_h5": [
+        0.09238442158680382,
+        0.1018629888187212,
+        0.107007317827613,
+        0.11676744791811647
+      ]
+    },
+    {
+      "t": 9.486832980505136,
+      "training_log_odds_slope": 0.08418671770224755,
+      "training_linearity_residual": 0.018911606810365633,
+      "unlinked_probabilities_h2_to_h5": [
+        0.08317332141155752,
+        0.0921280765239307,
+        0.09677684027017427,
+        0.10550603932294123
+      ]
+    },
+    {
+      "t": 10.644401677007268,
+      "training_log_odds_slope": 0.0841730126089831,
+      "training_linearity_residual": 0.020834644090535814,
+      "unlinked_probabilities_h2_to_h5": [
+        0.07480491271793584,
+        0.0832141147702105,
+        0.08739870808926134,
+        0.09514059677468899
+      ]
+    },
+    {
+      "t": 11.943215116604918,
+      "training_log_odds_slope": 0.08393572604110901,
+      "training_linearity_residual": 0.022694003019671616,
+      "unlinked_probabilities_h2_to_h5": [
+        0.0672167545205435,
+        0.07507105596466147,
+        0.07882557642464322,
+        0.0856387490297094
+      ]
+    },
+    {
+      "t": 13.400507764528903,
+      "training_log_odds_slope": 0.08351235669937655,
+      "training_linearity_residual": 0.024480565262715803,
+      "unlinked_probabilities_h2_to_h5": [
+        0.06034812578004058,
+        0.06764854632323955,
+        0.0710081509111504,
+        0.07696157401096143
+      ]
+    },
+    {
+      "t": 15.035617008818173,
+      "training_log_odds_slope": 0.0829388193024427,
+      "training_linearity_residual": 0.02618707293069633,
+      "unlinked_probabilities_h2_to_h5": [
+        0.05414063800693079,
+        0.06089662056852726,
+        0.06389627917230929,
+        0.06906506622462905
+      ]
+    },
+    {
+      "t": 16.87023975571047,
+      "training_log_odds_slope": 0.08224862978064472,
+      "training_linearity_residual": 0.02780806742433839,
+      "unlinked_probabilities_h2_to_h5": [
+        0.04853867770345384,
+        0.054766290300975615,
+        0.057439883332926454,
+        0.06190163845768056
+      ]
+    },
+    {
+      "t": 18.928720334405806,
+      "training_log_odds_slope": 0.08147231521747798,
+      "training_linearity_residual": 0.029339793373295286,
+      "unlinked_probabilities_h2_to_h5": [
+        0.04348970399253697,
+        0.04921002649571281,
+        0.05158972910932123,
+        0.055421561244962274
+      ]
+    },
+    {
+      "t": 21.23837353152414,
+      "training_log_odds_slope": 0.08063704185549399,
+      "training_linearity_residual": 0.030780071337678905,
+      "unlinked_probabilities_h2_to_h5": [
+        0.0389444257620124,
+        0.04418214043276866,
+        0.046298036837696704,
+        0.0495742668755033
+      ]
+    },
+    {
+      "t": 23.82984704172846,
+      "training_log_odds_slope": 0.07976644019178612,
+      "training_linearity_residual": 0.032128145412475995,
+      "unlinked_probabilities_h2_to_h5": [
+        0.03485688080320714,
+        0.03963907031958493,
+        0.04151894647073103,
+        0.044309470710103445
+      ]
+    },
+    {
+      "t": 26.737528144012373,
+      "training_log_odds_slope": 0.07888059713381178,
+      "training_linearity_residual": 0.033384513320707576,
+      "unlinked_probabilities_h2_to_h5": [
+        0.031184437099028205,
+        0.03553958288334,
+        0.03720885256057655,
+        0.03957808705058481
+      ]
+    },
+    {
+      "t": 30.0,
+      "training_log_odds_slope": 0.07799618088854776,
+      "training_linearity_residual": 0.0345507470300932,
+      "unlinked_probabilities_h2_to_h5": [
+        0.027887733885869015,
+        0.03184490036632659,
+        0.03332662710303168,
+        0.03533293706714011
+      ]
+    }
+  ],
+  "training_root_brackets": [
+    [
+      0.7535659294528742,
+      0.8455148793793363
+    ]
+  ],
+  "frozen_roots": [
+    0.7719469878702877
+  ],
+  "incremental_training_critical_roots": [
+    {
+      "horizon_increment": [
+        2,
+        3
+      ],
+      "roots": [
+        1.0137611534865016
+      ]
+    },
+    {
+      "horizon_increment": [
+        3,
+        4
+      ],
+      "roots": [
+        0.8237812254795128
+      ]
+    },
+    {
+      "horizon_increment": [
+        4,
+        5
+      ],
+      "roots": [
+        0.6131044661728948
+      ]
+    }
+  ],
+  "sealed_evaluation": [
+    {
+      "role": "root_0_low_control",
+      "t": 0.5403628915092014,
+      "is_frozen_training_root": false,
+      "training_log_odds_slope": -0.014607105803241389,
+      "training_linearity_residual": 0.004129092402564205,
+      "training_laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.6143009077234632,
+          "neutral_linked_mark": 0.3319454147541777,
+          "nonneutral_linked_marks": 0.053753677522358975,
+          "total_linked": 0.3856990922765367,
+          "unlinked_to_linked_odds": 1.592694719859555,
+          "log_unlinked_to_linked_odds": 0.4654273740566636,
+          "normalization_residual": 1.1102230246251565e-16
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.6097086552798188,
+          "neutral_linked_mark": 0.31839768526626167,
+          "nonneutral_linked_marks": 0.07189365945391947,
+          "total_linked": 0.3902913447201811,
+          "unlinked_to_linked_odds": 1.5621885125762873,
+          "log_unlinked_to_linked_odds": 0.44608773080400194,
+          "normalization_residual": 1.1102230246251565e-16
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.6057220826078158,
+          "neutral_linked_mark": 0.2983230000526909,
+          "nonneutral_linked_marks": 0.09595491733949343,
+          "total_linked": 0.3942779173921843,
+          "unlinked_to_linked_odds": 1.5362820383504006,
+          "log_unlinked_to_linked_odds": 0.4293652365873357,
+          "normalization_residual": 0.0
+        },
+        "5": {
+          "horizon": 5,
+          "unlinked_empty_precursor": 0.6040361639175809,
+          "neutral_linked_mark": 0.27170832664044536,
+          "nonneutral_linked_marks": 0.12425550944197378,
+          "total_linked": 0.39596383608241914,
+          "unlinked_to_linked_odds": 1.5254831600122487,
+          "log_unlinked_to_linked_odds": 0.42231118611808105,
+          "normalization_residual": 0.0
+        }
+      },
+      "sealed_horizon6_law": {
+        "horizon": 6,
+        "unlinked_empty_precursor": 0.606178336693795,
+        "neutral_linked_mark": 0.24093727746868393,
+        "nonneutral_linked_marks": 0.15288438583752106,
+        "total_linked": 0.393821663306205,
+        "unlinked_to_linked_odds": 1.5392203963713342,
+        "log_unlinked_to_linked_odds": 0.43127605212226006,
+        "normalization_residual": 0.0
+      },
+      "sealed_h5_to_h6_log_odds_drift": 0.008964866004179006,
+      "sewing": {
+        "marked_V_residual": 6.938893903907228e-18,
+        "mixed_link_unlinked_residual": 0.0,
+        "chain_mask": 2
+      },
+      "passes_holdout_gate": true
+    },
+    {
+      "role": "root_0_frozen",
+      "t": 0.7719469878702877,
+      "is_frozen_training_root": true,
+      "training_log_odds_slope": -8.478407528627448e-17,
+      "training_linearity_residual": 0.007666992221950969,
+      "training_laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.5271613428319382,
+          "neutral_linked_mark": 0.40694061072077076,
+          "nonneutral_linked_marks": 0.06589804644729116,
+          "total_linked": 0.47283865716806195,
+          "unlinked_to_linked_odds": 1.1148863039016883,
+          "log_unlinked_to_linked_odds": 0.1087524301179311,
+          "normalization_residual": 0.0
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.5245755138835647,
+          "neutral_linked_mark": 0.3846368753378215,
+          "nonneutral_linked_marks": 0.09078761077861369,
+          "total_linked": 0.4754244861164352,
+          "unlinked_to_linked_odds": 1.1033834587878002,
+          "log_unlinked_to_linked_odds": 0.09838133061440726,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.5238328257600443,
+          "neutral_linked_mark": 0.35252343460532487,
+          "nonneutral_linked_marks": 0.12364373963463078,
+          "total_linked": 0.47616717423995564,
+          "unlinked_to_linked_odds": 1.1001027666305876,
+          "log_unlinked_to_linked_odds": 0.09540359965018026,
+          "normalization_residual": 0.0
+        },
+        "5": {
+          "horizon": 5,
+          "unlinked_empty_precursor": 0.527408748126364,
+          "neutral_linked_mark": 0.3129594563266291,
+          "nonneutral_linked_marks": 0.15963179554700702,
+          "total_linked": 0.4725912518736361,
+          "unlinked_to_linked_odds": 1.1159934637710671,
+          "log_unlinked_to_linked_odds": 0.1097450071060065,
+          "normalization_residual": 0.0
+        }
+      },
+      "sealed_horizon6_law": {
+        "horizon": 6,
+        "unlinked_empty_precursor": 0.5361108579069155,
+        "neutral_linked_mark": 0.2716528842172386,
+        "nonneutral_linked_marks": 0.1922362578758459,
+        "total_linked": 0.4638891420930845,
+        "unlinked_to_linked_odds": 1.1556874461168976,
+        "log_unlinked_to_linked_odds": 0.14469535836078257,
+        "normalization_residual": 0.0
+      },
+      "sealed_h5_to_h6_log_odds_drift": 0.034950351254776066,
+      "sewing": {
+        "marked_V_residual": 1.4304896245381992e-17,
+        "mixed_link_unlinked_residual": 0.0,
+        "chain_mask": 2
+      },
+      "passes_holdout_gate": false
+    },
+    {
+      "role": "root_0_high_control",
+      "t": 1.003531084231374,
+      "is_frozen_training_root": false,
+      "training_log_odds_slope": 0.013153192259494462,
+      "training_linearity_residual": 0.009817741218614007,
+      "training_laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.46167237857135823,
+          "neutral_linked_mark": 0.4633025826273925,
+          "nonneutral_linked_marks": 0.07502503880124918,
+          "total_linked": 0.5383276214286417,
+          "unlinked_to_linked_odds": 0.857604849155145,
+          "log_unlinked_to_linked_odds": -0.15361183434955974,
+          "normalization_residual": 0.0
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.4615637450080017,
+          "neutral_linked_mark": 0.43325856418652503,
+          "nonneutral_linked_marks": 0.10517769080547316,
+          "total_linked": 0.5384362549919982,
+          "unlinked_to_linked_odds": 0.8572300634080836,
+          "log_unlinked_to_linked_odds": -0.15404894435972227,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.46393204196363114,
+          "neutral_linked_mark": 0.3914619941297237,
+          "nonneutral_linked_marks": 0.14460596390664515,
+          "total_linked": 0.5360679580363689,
+          "unlinked_to_linked_odds": 0.8654351281561884,
+          "log_unlinked_to_linked_odds": -0.14452286020077038,
+          "normalization_residual": 0.0
+        },
+        "5": {
+          "horizon": 5,
+          "unlinked_empty_precursor": 0.4717941714414069,
+          "neutral_linked_mark": 0.3431031703422763,
+          "nonneutral_linked_marks": 0.1851026582163169,
+          "total_linked": 0.5282058285585932,
+          "unlinked_to_linked_odds": 0.8932013732769163,
+          "log_unlinked_to_linked_odds": -0.11294322153756214,
+          "normalization_residual": 0.0
+        }
+      },
+      "sealed_horizon6_law": {
+        "horizon": 6,
+        "unlinked_empty_precursor": 0.48486729575577225,
+        "neutral_linked_mark": 0.2960067012013231,
+        "nonneutral_linked_marks": 0.21912600304290475,
+        "total_linked": 0.5151327042442279,
+        "unlinked_to_linked_odds": 0.9412473557995911,
+        "log_unlinked_to_linked_odds": -0.060549309115442,
+        "normalization_residual": 0.0
+      },
+      "sealed_h5_to_h6_log_odds_drift": 0.052393912422120145,
+      "sewing": {
+        "marked_V_residual": 1.5515838457795457e-17,
+        "mixed_link_unlinked_residual": 0.0,
+        "chain_mask": 2
+      },
+      "passes_holdout_gate": false
+    }
+  ],
+  "control_summary": [
+    {
+      "root_index": 0,
+      "low_holdout_drift": 0.008964866004179006,
+      "high_holdout_drift": 0.052393912422120145,
+      "opposite_holdout_signs": false
+    }
+  ],
+  "post_holdout_running_coupling_diagnostic": {
+    "eligible_for_certification": false,
+    "grid": [
+      {
+        "t": 0.12,
+        "h5_to_h6_log_odds_drift": -0.02499613011185775,
+        "horizon5_unlinked_probability": 0.8712543872525053,
+        "horizon6_unlinked_probability": 0.8684244526096867
+      },
+      {
+        "t": 0.13979916609008552,
+        "h5_to_h6_log_odds_drift": -0.027420927309729448,
+        "horizon5_unlinked_probability": 0.852411133952453,
+        "horizon6_unlinked_probability": 0.8489279648571243
+      },
+      {
+        "t": 0.1628650569956944,
+        "h5_to_h6_log_odds_drift": -0.029319139256624105,
+        "horizon5_unlinked_probability": 0.8313989398808522,
+        "horizon6_unlinked_probability": 0.8272491132548747
+      },
+      {
+        "t": 0.18973665961010275,
+        "h5_to_h6_log_odds_drift": -0.030315747070335908,
+        "horizon5_unlinked_probability": 0.8081938277638624,
+        "horizon6_unlinked_probability": 0.8034504299147693
+      },
+      {
+        "t": 0.2210418899184232,
+        "h5_to_h6_log_odds_drift": -0.029995829890155257,
+        "horizon5_unlinked_probability": 0.7828518498932514,
+        "horizon6_unlinked_probability": 0.7777094695372022
+      },
+      {
+        "t": 0.2575122656797671,
+        "h5_to_h6_log_odds_drift": -0.027968064105737156,
+        "horizon5_unlinked_probability": 0.7555199639730932,
+        "horizon6_unlinked_probability": 0.7503171532711579
+      },
+      {
+        "t": 0.29999999999999993,
+        "h5_to_h6_log_odds_drift": -0.023948104335051568,
+        "horizon5_unlinked_probability": 0.7264351942243411,
+        "horizon6_unlinked_probability": 0.7216503387049149
+      },
+      {
+        "t": 0.3494979152252139,
+        "h5_to_h6_log_odds_drift": -0.01783906895403764,
+        "horizon5_unlinked_probability": 0.6959087173097289,
+        "horizon6_unlinked_probability": 0.6921204787755227
+      },
+      {
+        "t": 0.407162642489236,
+        "h5_to_h6_log_odds_drift": -0.009778847182240313,
+        "horizon5_unlinked_probability": 0.6642956538148294,
+        "horizon6_unlinked_probability": 0.662111411199575
+      },
+      {
+        "t": 0.4743416490252569,
+        "h5_to_h6_log_odds_drift": -0.0001312461681898247,
+        "horizon5_unlinked_probability": 0.631956564515716,
+        "horizon6_unlinked_probability": 0.6319260377735125
+      },
+      {
+        "t": 0.5526047247960579,
+        "h5_to_h6_log_odds_drift": 0.01058015242090432,
+        "horizon5_unlinked_probability": 0.5992204349997288,
+        "horizon6_unlinked_probability": 0.6017586265467383
+      },
+      {
+        "t": 0.6437806641994178,
+        "h5_to_h6_log_odds_drift": 0.021771632455150902,
+        "horizon5_unlinked_probability": 0.5663589781212838,
+        "horizon6_unlinked_probability": 0.5716980900061962
+      },
+      {
+        "t": 0.75,
+        "h5_to_h6_log_odds_drift": 0.03289569972135667,
+        "horizon5_unlinked_probability": 0.5335780156441049,
+        "horizon6_unlinked_probability": 0.5417550816949183
+      }
+    ],
+    "sign_change_brackets": [
+      [
+        0.4743416490252569,
+        0.5526047247960579
+      ]
+    ],
+    "linearly_interpolated_h5_to_h6_roots": [
+      0.47530060211809816
+    ]
+  },
+  "horizon6_raw_stage4_events": 1206475,
+  "decision": {
+    "training_phase_scan_has_drift_sign_change": true,
+    "frozen_critical_candidate_exists": true,
+    "fine_decorated_sewing_at_candidates": true,
+    "sealed_horizon6_candidate_passes_2pct_log_odds_gate": false,
+    "bracketing_controls_have_opposite_holdout_drift": false,
+    "nontrivial_Bell_local_critical_point_certified": false,
+    "critical_parameter_derived_uniquely_from_current_axioms": false
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "CSG path covariance and the fine amplitude square are checked before interpreting the scan"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the selected observable is a covariant first-birth cylinder law"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "the one-parameter family is the previously classified transitive-percolation control, not a new arbitrary feature"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "the critical parameter is frozen before exact horizon six is evaluated"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "a 2 percent log-odds holdout gate and non-extreme probability window are declared"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "low/high controls must show the two opposite entropic phases"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "horizon-six drift above the gate rejects the trained critical point"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "experiment": "triangular finite-CSG diagonal positivity certificate",
+  "identity": "P(R=L=k)/P(R=L=0)=F_k(t1,...,tk), with F_k linear in tk",
+  "N": 7,
+  "Minkowski_trials": 200000,
+  "target_diagonal_probabilities_k0_to_k6": [
+    0.2503237613316466,
+    0.22324281349847241,
+    0.17793122759296573,
+    0.12484436955293435,
+    0.07961278644752566,
+    0.04243648527698469,
+    0.019550684273949587
+  ],
+  "reconstruction": [
+    {
+      "k": 1,
+      "target_probability": 0.22324281349847241,
+      "target_ratio_to_antichain": 0.891816311447576,
+      "lower_coupling_contribution": 0.0,
+      "linear_coefficient_of_t_k": 21.0,
+      "reconstructed_t_k": 0.04246744340226553,
+      "positive": true,
+      "monomial_count": 21,
+      "monomial_types": 1,
+      "target_probability_binomial_standard_error": 0.0009311430065241286
+    },
+    {
+      "k": 2,
+      "target_probability": 0.17793122759296573,
+      "target_ratio_to_antichain": 0.710804386473044,
+      "lower_coupling_contribution": 0.25248772487744764,
+      "linear_coefficient_of_t_k": 35.0,
+      "reconstructed_t_k": 0.013094761759874183,
+      "positive": true,
+      "monomial_count": 175,
+      "monomial_types": 2,
+      "target_probability_binomial_standard_error": 0.000855195024074117
+    },
+    {
+      "k": 3,
+      "target_probability": 0.12484436955293435,
+      "target_ratio_to_antichain": 0.4987315981862853,
+      "lower_coupling_contribution": 0.2409051761678885,
+      "linear_coefficient_of_t_k": 35.0,
+      "reconstructed_t_k": 0.007366469200525623,
+      "positive": true,
+      "monomial_count": 770,
+      "monomial_types": 3,
+      "target_probability_binomial_standard_error": 0.0007391151904265826
+    },
+    {
+      "k": 4,
+      "target_probability": 0.07961278644752566,
+      "target_ratio_to_antichain": 0.3180392705191459,
+      "lower_coupling_contribution": 0.1663800587362069,
+      "linear_coefficient_of_t_k": 21.0,
+      "reconstructed_t_k": 0.007221867227758999,
+      "positive": true,
+      "monomial_count": 2016,
+      "monomial_types": 5,
+      "target_probability_binomial_standard_error": 0.0006052874964906607
+    },
+    {
+      "k": 5,
+      "target_probability": 0.04243648527698469,
+      "target_ratio_to_antichain": 0.16952639674010747,
+      "lower_coupling_contribution": 0.09554343514990789,
+      "linear_coefficient_of_t_k": 7.0,
+      "reconstructed_t_k": 0.010568994512885654,
+      "positive": true,
+      "monomial_count": 3367,
+      "monomial_types": 7,
+      "target_probability_binomial_standard_error": 0.00045075287017567035
+    },
+    {
+      "k": 6,
+      "target_probability": 0.019550684273949587,
+      "target_ratio_to_antichain": 0.07810159199408745,
+      "lower_coupling_contribution": 0.043535928830138626,
+      "linear_coefficient_of_t_k": 1.0,
+      "reconstructed_t_k": 0.03456566316394882,
+      "positive": true,
+      "monomial_count": 3763,
+      "monomial_types": 11,
+      "target_probability_binomial_standard_error": 0.0003095840355894497
+    }
+  ],
+  "reconstructed_couplings_t0_to_t6": [
+    1.0,
+    0.04246744340226553,
+    0.013094761759874183,
+    0.007366469200525623,
+    0.007221867227758999,
+    0.010568994512885654,
+    0.03456566316394882
+  ],
+  "first_positivity_failure": null,
+  "normalization_equation": {
+    "target_antichain_probability": 0.2503237613316466,
+    "predicted_antichain_probability_after_ratio_reconstruction": 0.21918711654212789,
+    "residual": -0.03113664478951869,
+    "target_binomial_standard_error": 0.0009686634499257816,
+    "absolute_residual_in_standard_errors": 32.143924488845286,
+    "model_diagonal_probabilities_k0_to_k6": [
+      0.21918711654212789,
+      0.19547464579143053,
+      0.15579916389652287,
+      0.10931554093489897,
+      0.0697101106522533,
+      0.037158002079240735,
+      0.017118862746534985
+    ],
+    "multinomial_bootstrap": {
+      "replicates": 5000,
+      "mean_residual": -0.031134929903967292,
+      "standard_deviation": 0.00022609482265016737,
+      "mean_in_standard_deviations_from_zero": -137.70739877640557,
+      "quantiles_0.05_2.5_97.5_99.95_percent": [
+        -0.0318270480943136,
+        -0.03158708623954523,
+        -0.03070540722261636,
+        -0.030434211101185275
+      ],
+      "fraction_negative": 1.0,
+      "fraction_with_negative_reconstructed_coupling": 0.0
+    }
+  },
+  "clipped_boundary_control": {
+    "couplings": [
+      1.0,
+      0.04246744340226553,
+      0.013094761759874183,
+      0.007366469200525623,
+      0.007221867227758999,
+      0.010568994512885654,
+      0.03456566316394882
+    ],
+    "TV_to_Minkowski_joint_histogram": 0.1247673529971599,
+    "moments": {
+      "relation_density": 0.12545853766879983,
+      "link_density": 0.10808940704491724,
+      "aggregate_empty_interval_fraction": 0.8615548136728991,
+      "mean_per_causet_empty_interval_fraction": 0.7253794779935793,
+      "normalization_residual": 2.220446049250313e-16
+    },
+    "note": "diagnostic only; clipping changes later triangular equations"
+  },
+  "decision": {
+    "Minkowski_diagonal_reproducible_within_five_standard_errors": false,
+    "finite_N_positive_CSG_diagonal_obstruction_found": false,
+    "finite_N_CSG_diagonal_normalization_obstruction_found": true,
+    "sampling_uncertainty_fully_certified": false,
+    "multinomial_bootstrap_99.9_percent_interval_excludes_zero": true,
+    "bare_N7_Minkowski_diagonal_no_go_supported": true,
+    "randomly_thinned_large_N_CSG_no_go_proved": false,
+    "infinite_N_no_go_proved": false
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "experiment": "theta Hasse cycle-basis covariance",
+  "homology": {
+    "incidence_rank": 4,
+    "h1_dimension": 2,
+    "path_automorphisms": 6,
+    "induced_matrices": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    ],
+    "dual_holonomy_matrices": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    ],
+    "shear_count": 4
+  },
+  "memory_classification": {
+    "covariant_character_multisets_by_dimension": {
+      "2": 0,
+      "3": 18,
+      "4": 0
+    },
+    "canonical_path_characters": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "canonical_path_qutrit_adjoint_faithful": true,
+    "two_qubit_implementable_basis_changes": 2,
+    "two_qubit_failed_permutations": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "two_tube_covariant_qutrit_corners": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "preferred_corner": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "preferred_corner_excluded_weight": [
+      2,
+      1
+    ],
+    "preferred_corner_matches_path_qutrit_up_to_shift": true,
+    "qutrit_intertwiner_residual": 6.740105962128839e-16,
+    "qutrit_commutant_dimension": 1
+  },
+  "qutrit_backreaction": {
+    "outcomes": 9,
+    "completeness_residual": 4.440945031386155e-16,
+    "sic_overlap_residual": 3.608224830031759e-16,
+    "path_covariance": 3.7238012298709097e-16,
+    "aligned_diagonal_probability": 0.3333333333333332,
+    "aligned_offdiagonal_probability": 0.08333333333333329,
+    "total_variation": 0.2222222222222224,
+    "mutual_information_bits": 0.2516291673878234
+  },
+  "verdict": "Theta-graph path permutations realize genuine H1 basis changes. Two cycle-tied Fibonacci qubits are faithful in one basis but their full factorized M4 fails these shears. Exactly two rank-three coordinate corners are covariant M3 sectors; the preferred one is obtained by excluding an oppositely signed joint weight and is exactly the path qutrit up to a global character. Thus two Fibonacci tubes can supply the minimal basis-covariant qutrit if gluing projects out one correlated joint weight. The qutrit supports a positive normalized nine-outcome Hesse-SIC backreaction instrument covariant under every path permutation."
+}

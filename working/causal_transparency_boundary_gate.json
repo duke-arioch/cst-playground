@@ -1,0 +1,291 @@
+{
+  "experiment": "causal-transparency Heisenberg boundary gate",
+  "postulate": "undecorated birth is vacuum-condensable with trivial twist and trivial character on the causal invariant line",
+  "center_selection": {
+    "twist_one_labels": [
+      0
+    ],
+    "support_restriction_residual_across_labels": 0.0
+  },
+  "causal_polarization": {
+    "group_orbits": [
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "nonzero_orbits": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "invariant_line_indices": [
+      0,
+      1,
+      2
+    ],
+    "invariant_line_elements": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "line_closure_residual": 0,
+    "trivial_character_vector_real": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "trivial_character_vector_imag": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "stabilizer_eigenvalue_residual": 0.0,
+    "boundary_label_weights": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "line_weight_residual": 0.0
+  },
+  "line_algebra_audit": {
+    "line_operator_span_rank": 3,
+    "full_Weyl_operator_span_rank": 9,
+    "line_maximum_commutator": 0.0,
+    "full_maximum_commutator": 1.7320508075688774,
+    "line_algebra_is_commutative": true,
+    "full_archive_algebra_is_M3": true
+  },
+  "transverse_mark_probability": 0.10452515691394006,
+  "one_link_archive_blocking": {
+    "mark_probabilities": [
+      0.8606331241147467,
+      0.017420859485656675,
+      0.017420859485656675,
+      0.017420859485656675,
+      0.017420859485656675,
+      0.017420859485656675,
+      0.017420859485656675,
+      0.017420859485656675,
+      0.017420859485656675
+    ],
+    "fixed_effect_dimension": 1,
+    "nontrivial_spectral_radius": 0.8432122646290912,
+    "candidate_one_step_ray_residual": 0.07391044725843493,
+    "candidate_is_fixed_ray": false,
+    "iterations": [
+      {
+        "steps": 0,
+        "frobenius_distance_to_identity_over_3": 0.816496580927726
+      },
+      {
+        "steps": 1,
+        "frobenius_distance_to_identity_over_3": 0.6884799310659769
+      },
+      {
+        "steps": 2,
+        "frobenius_distance_to_identity_over_3": 0.5805347218258223
+      },
+      {
+        "steps": 3,
+        "frobenius_distance_to_identity_over_3": 0.4895139974865703
+      },
+      {
+        "steps": 4,
+        "frobenius_distance_to_identity_over_3": 0.41276420638828976
+      },
+      {
+        "steps": 5,
+        "frobenius_distance_to_identity_over_3": 0.3480478412264988
+      },
+      {
+        "steps": 6,
+        "frobenius_distance_to_identity_over_3": 0.2934782083998619
+      },
+      {
+        "steps": 7,
+        "frobenius_distance_to_identity_over_3": 0.24746442472413577
+      },
+      {
+        "steps": 8,
+        "frobenius_distance_to_identity_over_3": 0.20866503798677338
+      },
+      {
+        "steps": 9,
+        "frobenius_distance_to_identity_over_3": 0.1759489192297423
+      },
+      {
+        "steps": 10,
+        "frobenius_distance_to_identity_over_3": 0.14836228664275186
+      }
+    ]
+  },
+  "archive_charge_ledger_audit": {
+    "events_checked": 15069,
+    "mismatches": 0,
+    "identity": "sum_vertex_charges=-sum_edge_decorations over Z3^2; line membership is therefore the terminal Weyl-projector weight",
+    "passes": true
+  },
+  "finite_horizon_test": {
+    "boundary_laws": {
+      "2": {
+        "horizon": 2,
+        "unlinked_empty_precursor": 0.49007984713296127,
+        "neutral_linked_mark": 0.49007984713296127,
+        "nonneutral_linked_marks": 0.019840305734077503,
+        "total_linked": 0.5099201528670387,
+        "log_unlinked_linked": -0.03968581929350411,
+        "log_neutral_nonneutral": 3.206852819440055
+      },
+      "3": {
+        "horizon": 3,
+        "unlinked_empty_precursor": 0.5580811059081318,
+        "neutral_linked_mark": 0.40561193638175835,
+        "nonneutral_linked_marks": 0.036306957710109805,
+        "total_linked": 0.44191889409186813,
+        "log_unlinked_linked": 0.2333779351984502,
+        "log_neutral_nonneutral": 2.413387485434256
+      },
+      "4": {
+        "horizon": 4,
+        "unlinked_empty_precursor": 0.6092092295918796,
+        "neutral_linked_mark": 0.33421709663837895,
+        "nonneutral_linked_marks": 0.05657367376974145,
+        "total_linked": 0.3907907704081204,
+        "log_unlinked_linked": 0.4439894685390208,
+        "log_neutral_nonneutral": 1.7762470224994111
+      }
+    },
+    "identity_control_laws": {
+      "2": {
+        "horizon": 2,
+        "unlinked_empty_precursor": 0.46254853413093955,
+        "neutral_linked_mark": 0.46254853413093955,
+        "nonneutral_linked_marks": 0.07490293173812085,
+        "total_linked": 0.5374514658690603,
+        "log_unlinked_linked": -0.15008696975902663,
+        "log_neutral_nonneutral": 1.8205584583201642
+      },
+      "3": {
+        "horizon": 3,
+        "unlinked_empty_precursor": 0.538834173786866,
+        "neutral_linked_mark": 0.373541215635899,
+        "nonneutral_linked_marks": 0.08762461057723502,
+        "total_linked": 0.461165826213134,
+        "log_unlinked_linked": 0.15565018015498505,
+        "log_neutral_nonneutral": 1.449966447098382
+      },
+      "4": {
+        "horizon": 4,
+        "unlinked_empty_precursor": 0.5946071087605969,
+        "neutral_linked_mark": 0.2978113087288828,
+        "nonneutral_linked_marks": 0.10758158251052041,
+        "total_linked": 0.4053928912394032,
+        "log_unlinked_linked": 0.3830441673391169,
+        "log_neutral_nonneutral": 1.018210626951649
+      }
+    },
+    "boundary_log_ratio_drifts_from_horizon2": {
+      "3": {
+        "log_unlinked_linked": 0.2730637544919543,
+        "log_neutral_nonneutral": -0.7934653340057989
+      },
+      "4": {
+        "log_unlinked_linked": 0.48367528783252495,
+        "log_neutral_nonneutral": -1.4306057969406438
+      }
+    },
+    "maximum_boundary_log_ratio_drift": 1.4306057969406438
+  },
+  "decision": {
+    "causal_transparency_selects_unique_center_label_m0": true,
+    "three_center_labels_have_identical_support_restriction": true,
+    "causal_S3_has_unique_invariant_nonzero_line": true,
+    "invariant_orbit_sizes": [
+      2,
+      6
+    ],
+    "line_is_additive_subgroup": true,
+    "trivial_stabilizer_projector_is_rank_one": true,
+    "boundary_read_is_nontrivial": true,
+    "boundary_read_filters_exactly_to_invariant_line": true,
+    "candidate_boundary_effect_is_archive_fixed_ray": false,
+    "archive_channel_has_unique_fixed_effect": true,
+    "transverse_mark_probability_is_strictly_positive": true,
+    "stabilizing_projector_requires_removing_transverse_marks": true,
+    "removing_transverse_marks_collapses_to_commuting_line_algebra": true,
+    "finite_horizon_cylinder_law_is_projectively_stationary": false,
+    "archive_terminal_label_matches_incidence_ledger": true,
+    "causal_transparency_boundary_principle_completes_dynamics": false
+  },
+  "scope": {
+    "established": "the transparency postulate conditionally selects a unique nontrivial finite-boundary stabilizer effect",
+    "failed": "that effect is neither a fixed ray of local archive blocking nor a projectively stationary CST cylinder law",
+    "interpretation": "it is a terminal postselection; maintaining it at every scale would require repeated projection or modified bulk dynamics"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "center twists, causal orbits, fixed effects and one-step blocking are tested before any fit"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the archive effect and fully resolved first-birth cylinder ratios are explicit"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "causal transparency is labelled an additional bridge postulate"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "the boundary effect is tested under intrinsic archive blocking and exact CST future sums"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "support filtering, spectral contraction and log-ratio drift are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "identity boundary laws are retained as the no-postselection control"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "failure of fixed-ray or 0.02 cylinder stationarity rejects completion by transparency alone"
+    }
+  }
+}

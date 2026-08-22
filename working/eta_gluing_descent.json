@@ -1,0 +1,115 @@
+{
+  "experiment": "eta-trine descent through Fibonacci theta gluing",
+  "sample_rows": [
+    {
+      "eta": 0.0,
+      "range_leakage": 0.0,
+      "quotient_dependence": 0.0,
+      "center_residual": 0.0,
+      "p_to_q": 0.0,
+      "q_to_p": 0.0,
+      "hs_self_adjoint_residual": 0.0,
+      "tp_metric_adjoint_residual": 4.440892098500626e-16,
+      "unital_fixed_density_residual": 4.440892098500626e-16,
+      "effect_completeness": 4.47545209131181e-16,
+      "effect_covariance": 1.8503717077085938e-17,
+      "effect_bijection": true,
+      "coarse_channel_covariance": 0.0
+    },
+    {
+      "eta": 0.25,
+      "range_leakage": 0.03124999999999997,
+      "quotient_dependence": 0.03124999999999997,
+      "center_residual": 0.012551935211175825,
+      "p_to_q": 0.010500693908024288,
+      "q_to_p": 0.03150208172407286,
+      "hs_self_adjoint_residual": 4.731079126648772e-17,
+      "tp_metric_adjoint_residual": 9.059397744954443e-16,
+      "unital_fixed_density_residual": 9.059397744954443e-16,
+      "effect_completeness": 4.47545209131181e-16,
+      "effect_covariance": 0.020833333333333332,
+      "effect_bijection": true,
+      "coarse_channel_covariance": 0.04348117903813863
+    },
+    {
+      "eta": 0.5,
+      "range_leakage": 0.125,
+      "quotient_dependence": 0.125,
+      "center_residual": 0.04736717274537651,
+      "p_to_q": 0.04316243270259355,
+      "q_to_p": 0.1294872981077807,
+      "hs_self_adjoint_residual": 9.261746180929782e-17,
+      "tp_metric_adjoint_residual": 4.1177675932470316e-16,
+      "unital_fixed_density_residual": 3.5153870696296004e-16,
+      "effect_completeness": 4.47545209131181e-16,
+      "effect_covariance": 0.027777777777777776,
+      "effect_bijection": true,
+      "coarse_channel_covariance": 0.1640846996117678
+    },
+    {
+      "eta": 0.75,
+      "range_leakage": 0.28124999999999994,
+      "quotient_dependence": 0.28124999999999994,
+      "center_residual": 0.09142223535572075,
+      "p_to_q": 0.10330202870564201,
+      "q_to_p": 0.3099060861169261,
+      "hs_self_adjoint_residual": 1.2552410564976902e-16,
+      "tp_metric_adjoint_residual": 1.1572208207423472e-15,
+      "unital_fixed_density_residual": 1.0653645731586657e-15,
+      "effect_completeness": 4.47545209131181e-16,
+      "effect_covariance": 0.020833333333333336,
+      "effect_bijection": true,
+      "coarse_channel_covariance": 0.3166959131552562
+    },
+    {
+      "eta": 1.0,
+      "range_leakage": 0.4999999999999997,
+      "quotient_dependence": 0.4999999999999997,
+      "center_residual": 2.885308384603624e-16,
+      "p_to_q": 0.24999999999999986,
+      "q_to_p": 0.7499999999999996,
+      "hs_self_adjoint_residual": 1.443056392650231e-16,
+      "tp_metric_adjoint_residual": 1.4781167395346575e-15,
+      "unital_fixed_density_residual": 1.556790371420627e-15,
+      "effect_completeness": 4.47545209131181e-16,
+      "effect_covariance": 3.296522366252803e-16,
+      "effect_bijection": true,
+      "coarse_channel_covariance": 9.524563974886987e-16
+    }
+  ],
+  "scan": {
+    "points": 101,
+    "dynamical_descent_etas": [
+      0.0
+    ],
+    "weight_covariant_etas": [
+      0.0,
+      1.0
+    ],
+    "natural_metric_adjoint_pass_count": 101
+  },
+  "extremal_sic": {
+    "trace_residual": 1.1102230246251565e-16,
+    "ranks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "span_rank": 7,
+    "sic_overlap_residual": 0.25000000000000006,
+    "min_overlap": -7.394070738993901e-17,
+    "max_overlap": 0.3333333333333337,
+    "overlap_counts": {
+      "0.333333333333": 27,
+      "0.000000000000": 3,
+      "-0.000000000000": 6
+    }
+  },
+  "verdict": "The natural Hilbert-Schmidt metric-adjoint and invariant-density identities pass for every eta, so they cannot select the coupling. The product local Lueder dynamics descends through M3+C only at eta=0; nonzero eta leaks between the qutrit and central channel. Intermediate eta also breaks theta covariance.  However, at eta=1 the nine product-trine outcome effects restricted to M3 are exactly three mutually unbiased qutrit bases and are theta covariant.  They span only seven operator directions and are not the Hesse SIC. Thus the extremal growth weights survive but their local post-measurement dynamics must be replaced by a collective qutrit instrument.  Fixing its sharpness needs an independently derived nontrivial CST boundary metric/density."
+}

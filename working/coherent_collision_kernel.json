@@ -1,0 +1,1108 @@
+{
+  "experiment": "coherent same-child collision exponential kernel",
+  "kernel_definition": "Within each geometry block, A(q,q') sums cross terms between overlapping raw growth histories that bury into the same canonical child, restricted to incidence-neighbor parents. The positive kernel is exp(tau A), stabilized by one stage-global scalar shift.",
+  "controls": {
+    "orthogonal": "retain only identical raw event labels",
+    "aligned": "erase phases but coherently align all same-child histories",
+    "aligned_negative": "opposite exponential orientation of aligned",
+    "coherent": "retain physical growth amplitudes and burial collisions",
+    "coherent_negative": "opposite exponential orientation of coherent"
+  },
+  "dimensions": [
+    1,
+    10,
+    181,
+    4912
+  ],
+  "event_counts": [
+    10,
+    271,
+    14788
+  ],
+  "fit_information": [
+    "recursion stages 1-3",
+    "stage-2 coherence anatomy"
+  ],
+  "sealed_holdouts": [
+    "stage-4 recursion",
+    "stage-3 coherence anatomy"
+  ],
+  "collision_gate_source": "coherent_collision_gate.json",
+  "plan_diagnostics": {
+    "1": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "collision": {
+          "state_count": 1,
+          "incidence_neighbor_pairs": 0,
+          "pairs_with_shared_child": 0,
+          "pairs_with_cross_event_term": 0,
+          "shared_canonical_children": 0,
+          "raw_history_uses": 0,
+          "colliding_history_pairs": 0,
+          "cross_event_history_pairs": 0,
+          "coherent_matrix_norm": 0.0,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 0.0,
+          "cross_event_relative_norm": 0.0,
+          "imaginary_relative_norm": 0.0,
+          "active_negative_real_fraction": 0.0,
+          "active_complex_fraction": 0.0,
+          "hermitian_residual": 0.0
+        }
+      }
+    ],
+    "2": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "collision": {
+          "state_count": 1,
+          "incidence_neighbor_pairs": 0,
+          "pairs_with_shared_child": 0,
+          "pairs_with_cross_event_term": 0,
+          "shared_canonical_children": 0,
+          "raw_history_uses": 0,
+          "colliding_history_pairs": 0,
+          "cross_event_history_pairs": 0,
+          "coherent_matrix_norm": 0.0,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 0.0,
+          "cross_event_relative_norm": 0.0,
+          "imaginary_relative_norm": 0.0,
+          "active_negative_real_fraction": 0.0,
+          "active_complex_fraction": 0.0,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2,
+        "dimension": 9,
+        "collision": {
+          "state_count": 9,
+          "incidence_neighbor_pairs": 36,
+          "pairs_with_shared_child": 36,
+          "pairs_with_cross_event_term": 36,
+          "shared_canonical_children": 36,
+          "raw_history_uses": 1296,
+          "colliding_history_pairs": 36,
+          "cross_event_history_pairs": 36,
+          "coherent_matrix_norm": 1.2384334079746246,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 1.2384334079746246,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      }
+    ],
+    "3": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "collision": {
+          "state_count": 1,
+          "incidence_neighbor_pairs": 0,
+          "pairs_with_shared_child": 0,
+          "pairs_with_cross_event_term": 0,
+          "shared_canonical_children": 0,
+          "raw_history_uses": 0,
+          "colliding_history_pairs": 0,
+          "cross_event_history_pairs": 0,
+          "coherent_matrix_norm": 0.0,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 0.0,
+          "cross_event_relative_norm": 0.0,
+          "imaginary_relative_norm": 0.0,
+          "active_negative_real_fraction": 0.0,
+          "active_complex_fraction": 0.0,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 6,
+        "dimension": 45,
+        "collision": {
+          "state_count": 45,
+          "incidence_neighbor_pairs": 324,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 324,
+          "raw_history_uses": 64800,
+          "colliding_history_pairs": 324,
+          "cross_event_history_pairs": 324,
+          "coherent_matrix_norm": 5.136795910828605,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 5.136795910828605,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000002,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 32,
+        "dimension": 9,
+        "collision": {
+          "state_count": 9,
+          "incidence_neighbor_pairs": 36,
+          "pairs_with_shared_child": 36,
+          "pairs_with_cross_event_term": 36,
+          "shared_canonical_children": 36,
+          "raw_history_uses": 12960,
+          "colliding_history_pairs": 36,
+          "cross_event_history_pairs": 36,
+          "coherent_matrix_norm": 1.2384334079746246,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 1.2384334079746246,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 36,
+        "dimension": 45,
+        "collision": {
+          "state_count": 45,
+          "incidence_neighbor_pairs": 324,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 1620,
+          "raw_history_uses": 64800,
+          "colliding_history_pairs": 5508,
+          "cross_event_history_pairs": 5508,
+          "coherent_matrix_norm": 34.73247108659409,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 34.73247108659409,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 38,
+        "dimension": 81,
+        "collision": {
+          "state_count": 81,
+          "incidence_neighbor_pairs": 648,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 324,
+          "raw_history_uses": 23328,
+          "colliding_history_pairs": 324,
+          "cross_event_history_pairs": 324,
+          "coherent_matrix_norm": 4.8475095918169835,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 4.8475095918169835,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000006,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      }
+    ],
+    "4": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "collision": {
+          "state_count": 1,
+          "incidence_neighbor_pairs": 0,
+          "pairs_with_shared_child": 0,
+          "pairs_with_cross_event_term": 0,
+          "shared_canonical_children": 0,
+          "raw_history_uses": 0,
+          "colliding_history_pairs": 0,
+          "cross_event_history_pairs": 0,
+          "coherent_matrix_norm": 0.0,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 0.0,
+          "cross_event_relative_norm": 0.0,
+          "imaginary_relative_norm": 0.0,
+          "active_negative_real_fraction": 0.0,
+          "active_complex_fraction": 0.0,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 14,
+        "dimension": 165,
+        "collision": {
+          "state_count": 165,
+          "incidence_neighbor_pairs": 1620,
+          "pairs_with_shared_child": 1620,
+          "pairs_with_cross_event_term": 1620,
+          "shared_canonical_children": 1620,
+          "raw_history_uses": 3004128,
+          "colliding_history_pairs": 1620,
+          "cross_event_history_pairs": 1620,
+          "coherent_matrix_norm": 13.700804785145731,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 13.700804785145731,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000001,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 72,
+        "dimension": 45,
+        "collision": {
+          "state_count": 45,
+          "incidence_neighbor_pairs": 324,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 324,
+          "raw_history_uses": 222912,
+          "colliding_history_pairs": 396,
+          "cross_event_history_pairs": 396,
+          "coherent_matrix_norm": 6.192167039873124,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 6.192167039873124,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7499999999999999,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 192,
+        "dimension": 45,
+        "collision": {
+          "state_count": 45,
+          "incidence_neighbor_pairs": 324,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 324,
+          "raw_history_uses": 648000,
+          "colliding_history_pairs": 324,
+          "cross_event_history_pairs": 324,
+          "coherent_matrix_norm": 5.136795910828605,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 5.136795910828605,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000002,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 200,
+        "dimension": 729,
+        "collision": {
+          "state_count": 729,
+          "incidence_neighbor_pairs": 8748,
+          "pairs_with_shared_child": 8748,
+          "pairs_with_cross_event_term": 8748,
+          "shared_canonical_children": 55404,
+          "raw_history_uses": 4094064,
+          "colliding_history_pairs": 55404,
+          "cross_event_history_pairs": 55404,
+          "coherent_matrix_norm": 74.24931260447046,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 74.24931260447046,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7499999999999998,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 204,
+        "dimension": 225,
+        "collision": {
+          "state_count": 225,
+          "incidence_neighbor_pairs": 2916,
+          "pairs_with_shared_child": 2916,
+          "pairs_with_cross_event_term": 2916,
+          "shared_canonical_children": 14580,
+          "raw_history_uses": 1061424,
+          "colliding_history_pairs": 49572,
+          "cross_event_history_pairs": 49572,
+          "coherent_matrix_norm": 117.61877628419194,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 117.61877628419194,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 206,
+        "dimension": 405,
+        "collision": {
+          "state_count": 405,
+          "incidence_neighbor_pairs": 4536,
+          "pairs_with_shared_child": 2916,
+          "pairs_with_cross_event_term": 2916,
+          "shared_canonical_children": 2916,
+          "raw_history_uses": 641520,
+          "colliding_history_pairs": 2916,
+          "cross_event_history_pairs": 2916,
+          "coherent_matrix_norm": 16.43870482403384,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 16.43870482403384,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2048,
+        "dimension": 9,
+        "collision": {
+          "state_count": 9,
+          "incidence_neighbor_pairs": 36,
+          "pairs_with_shared_child": 36,
+          "pairs_with_cross_event_term": 36,
+          "shared_canonical_children": 36,
+          "raw_history_uses": 129600,
+          "colliding_history_pairs": 36,
+          "cross_event_history_pairs": 36,
+          "coherent_matrix_norm": 1.2384334079746246,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 1.2384334079746246,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2062,
+        "dimension": 729,
+        "collision": {
+          "state_count": 729,
+          "incidence_neighbor_pairs": 8748,
+          "pairs_with_shared_child": 5832,
+          "pairs_with_cross_event_term": 5832,
+          "shared_canonical_children": 5832,
+          "raw_history_uses": 2676888,
+          "colliding_history_pairs": 5832,
+          "cross_event_history_pairs": 5832,
+          "coherent_matrix_norm": 20.566241425443742,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 20.566241425443742,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000002,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2176,
+        "dimension": 45,
+        "collision": {
+          "state_count": 45,
+          "incidence_neighbor_pairs": 324,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 1944,
+          "raw_history_uses": 648000,
+          "colliding_history_pairs": 5904,
+          "cross_event_history_pairs": 5904,
+          "coherent_matrix_norm": 35.51777721953376,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 35.51777721953376,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.75,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2184,
+        "dimension": 165,
+        "collision": {
+          "state_count": 165,
+          "incidence_neighbor_pairs": 1620,
+          "pairs_with_shared_child": 1620,
+          "pairs_with_cross_event_term": 1620,
+          "shared_canonical_children": 29700,
+          "raw_history_uses": 3004128,
+          "colliding_history_pairs": 662580,
+          "cross_event_history_pairs": 662580,
+          "coherent_matrix_norm": 1014.1206764354201,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 1014.1206764354201,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000001,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2190,
+        "dimension": 405,
+        "collision": {
+          "state_count": 405,
+          "incidence_neighbor_pairs": 5832,
+          "pairs_with_shared_child": 2916,
+          "pairs_with_cross_event_term": 2916,
+          "shared_canonical_children": 14580,
+          "raw_history_uses": 1166400,
+          "colliding_history_pairs": 49572,
+          "cross_event_history_pairs": 49572,
+          "coherent_matrix_norm": 104.82713719527985,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 104.82713719527985,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7499999999999999,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2240,
+        "dimension": 81,
+        "collision": {
+          "state_count": 81,
+          "incidence_neighbor_pairs": 648,
+          "pairs_with_shared_child": 324,
+          "pairs_with_cross_event_term": 324,
+          "shared_canonical_children": 324,
+          "raw_history_uses": 233280,
+          "colliding_history_pairs": 324,
+          "cross_event_history_pairs": 324,
+          "coherent_matrix_norm": 4.8475095918169835,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 4.8475095918169835,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000006,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2248,
+        "dimension": 729,
+        "collision": {
+          "state_count": 729,
+          "incidence_neighbor_pairs": 8748,
+          "pairs_with_shared_child": 5832,
+          "pairs_with_cross_event_term": 5832,
+          "shared_canonical_children": 52488,
+          "raw_history_uses": 2676888,
+          "colliding_history_pairs": 52488,
+          "cross_event_history_pairs": 52488,
+          "coherent_matrix_norm": 72.81123044593842,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 72.81123044593842,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000001,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2252,
+        "dimension": 405,
+        "collision": {
+          "state_count": 405,
+          "incidence_neighbor_pairs": 4536,
+          "pairs_with_shared_child": 1620,
+          "pairs_with_cross_event_term": 1620,
+          "shared_canonical_children": 1620,
+          "raw_history_uses": 641520,
+          "colliding_history_pairs": 1620,
+          "cross_event_history_pairs": 1620,
+          "coherent_matrix_norm": 10.839360968885043,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 10.839360968885043,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7499999999999999,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      },
+      {
+        "mask": 2254,
+        "dimension": 729,
+        "collision": {
+          "state_count": 729,
+          "incidence_neighbor_pairs": 8748,
+          "pairs_with_shared_child": 2916,
+          "pairs_with_cross_event_term": 2916,
+          "shared_canonical_children": 2916,
+          "raw_history_uses": 314928,
+          "colliding_history_pairs": 2916,
+          "cross_event_history_pairs": 2916,
+          "coherent_matrix_norm": 14.542528775450961,
+          "orthogonal_label_matrix_norm": 0.0,
+          "cross_event_matrix_norm": 14.542528775450961,
+          "cross_event_relative_norm": 1.0,
+          "imaginary_relative_norm": 0.7500000000000001,
+          "active_negative_real_fraction": 0.75,
+          "active_complex_fraction": 0.75,
+          "hermitian_residual": 0.0
+        }
+      }
+    ]
+  },
+  "variants": {
+    "orthogonal": {
+      "model": "orthogonal",
+      "parameters": [
+        1.700955068263707,
+        -1.6488653767561257,
+        -5.915256865892925
+      ],
+      "optimizer_success": true,
+      "restart_losses": [
+        0.09178999224821968,
+        0.09178999224822049,
+        0.09178999224822078,
+        0.09178999224822137,
+        0.09178999224823997
+      ],
+      "feature_mix": 0.8287462425368558,
+      "cross_geometry_mix": 0.0322524712237736,
+      "collision_time": 0.002697966694214818,
+      "train_residuals": [
+        3.9490248333365823e-19,
+        0.28699472561984146
+      ],
+      "train_lambdas": [
+        2.1963947419787644,
+        5.0086685434376275
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 1.0,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.9732708856607688,
+          "rank": 10,
+          "condition": 1.2746318084002242
+        },
+        {
+          "min_eigenvalue": 0.9732708856607495,
+          "rank": 181,
+          "condition": 5.970835732044177
+        }
+      ],
+      "training_anatomy": {
+        "diagonal_fraction": 0.9936110708976539,
+        "same_geometry_offdiagonal_fraction": 0.005111143281876623,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.005111143281876623,
+        "cross_geometry_fraction": 0.0012777858204691558
+      },
+      "exact_training_anatomy": {
+        "diagonal_fraction": 0.9590954336393283,
+        "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "cross_geometry_fraction": 0.035111336628519216
+      },
+      "stage4_residual": 0.7528174530787466,
+      "stage4_lambda": 14.131479274398098,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.1712537574631442,
+        "max_eigenvalue_bound": 132.2666805199607,
+        "condition_bound": 772.3432319342016,
+        "block_dimensions": [
+          729,
+          729,
+          729,
+          729,
+          405,
+          405,
+          405,
+          225,
+          165,
+          165,
+          81,
+          45,
+          45,
+          45,
+          9,
+          1
+        ],
+        "collision_generator_max_eigenvalue": 0.0
+      },
+      "heldout_candidate_anatomy": {
+        "diagonal_fraction": 0.8860533609246348,
+        "same_geometry_offdiagonal_fraction": 0.03676510343646869,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.03676510343646869,
+        "cross_geometry_fraction": 0.07718153563888804
+      },
+      "heldout_exact_anatomy": {
+        "diagonal_fraction": 0.47528379145166055,
+        "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "cross_geometry_fraction": 0.002664090305559887
+      },
+      "same_geometry_retention_ratio": 0.07042420124684011,
+      "nontrivial_same_geometry_retention_ratio": 0.07042420124684011,
+      "cross_geometry_ratio": 28.971065837299953,
+      "j_residual_stage3": 0.0
+    },
+    "aligned": {
+      "model": "aligned",
+      "parameters": [
+        0.56232255462583,
+        -1.3004538922485194,
+        -17.999999995461007
+      ],
+      "optimizer_success": true,
+      "restart_losses": [
+        0.09178999389746414,
+        0.09178999959683645,
+        0.09179000183599863,
+        0.09179000457784868,
+        0.09179001050456786
+      ],
+      "feature_mix": 0.6242499688267218,
+      "cross_geometry_mix": 0.042817727509184646,
+      "collision_time": 1.5229979813841403e-08,
+      "train_residuals": [
+        9.872563038186539e-19,
+        0.28699467514978483
+      ],
+      "train_lambdas": [
+        2.196394529549964,
+        5.008667276117323
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 1.0,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.9732710229069081,
+          "rank": 10,
+          "condition": 1.274630247327992
+        },
+        {
+          "min_eigenvalue": 0.9732707958899277,
+          "rank": 181,
+          "condition": 5.970808540635472
+        }
+      ],
+      "training_anatomy": {
+        "diagonal_fraction": 0.9936111412624014,
+        "same_geometry_offdiagonal_fraction": 0.005111087075919995,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.005111087075919995,
+        "cross_geometry_fraction": 0.0012777716616783504
+      },
+      "exact_training_anatomy": {
+        "diagonal_fraction": 0.9590954336393283,
+        "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "cross_geometry_fraction": 0.035111336628519216
+      },
+      "stage4_residual": 0.7528177106829615,
+      "stage4_lambda": 14.131435260971228,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.3757500311732782,
+        "max_eigenvalue_bound": 132.2659474236052,
+        "condition_bound": 352.00515356074686,
+        "block_dimensions": [
+          729,
+          729,
+          729,
+          729,
+          405,
+          405,
+          405,
+          225,
+          165,
+          165,
+          81,
+          45,
+          45,
+          45,
+          9,
+          1
+        ],
+        "collision_generator_max_eigenvalue": 347.0926196863345
+      },
+      "heldout_candidate_anatomy": {
+        "diagonal_fraction": 0.8860544500964718,
+        "same_geometry_offdiagonal_fraction": 0.03676475360663933,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.03676475360663933,
+        "cross_geometry_fraction": 0.07718079629689004
+      },
+      "heldout_exact_anatomy": {
+        "diagonal_fraction": 0.47528379145166055,
+        "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "cross_geometry_fraction": 0.002664090305559887
+      },
+      "same_geometry_retention_ratio": 0.07042353114165878,
+      "nontrivial_same_geometry_retention_ratio": 0.07042353114165878,
+      "cross_geometry_ratio": 28.97078831592748,
+      "j_residual_stage3": 7.771561172376096e-16
+    },
+    "aligned_negative": {
+      "model": "aligned_negative",
+      "parameters": [
+        0.6068541902875144,
+        -1.3206672299034246,
+        -17.99999999997955
+      ],
+      "optimizer_success": true,
+      "restart_losses": [
+        0.09178999310589882,
+        0.09178999399623089,
+        0.09178999530424291,
+        0.09179000193614574,
+        0.09179000551129553
+      ],
+      "feature_mix": 0.6342784094898357,
+      "cross_geometry_mix": 0.042141461045759124,
+      "collision_time": 1.5229979745024073e-08,
+      "train_residuals": [
+        2.1719632761395054e-18,
+        0.2869948364484398
+      ],
+      "train_lambdas": [
+        2.196395128473531,
+        5.008669122173733
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 1.0,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.9732705764732907,
+          "rank": 10,
+          "condition": 1.274635017910702
+        },
+        {
+          "min_eigenvalue": 0.9732703741746631,
+          "rank": 181,
+          "condition": 5.970895079967181
+        }
+      ],
+      "training_anatomy": {
+        "diagonal_fraction": 0.9936109266330396,
+        "same_geometry_offdiagonal_fraction": 0.00511125860628496,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.00511125860628496,
+        "cross_geometry_fraction": 0.0012778147606755145
+      },
+      "exact_training_anatomy": {
+        "diagonal_fraction": 0.9590954336393283,
+        "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "cross_geometry_fraction": 0.035111336628519216
+      },
+      "stage4_residual": 0.7528167350737406,
+      "stage4_lambda": 14.131485171384613,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.3657215905101643,
+        "max_eigenvalue_bound": 132.26817614758414,
+        "condition_bound": 361.66357026686967,
+        "block_dimensions": [
+          729,
+          729,
+          729,
+          729,
+          405,
+          405,
+          405,
+          225,
+          165,
+          165,
+          81,
+          45,
+          45,
+          45,
+          9,
+          1
+        ],
+        "collision_generator_max_eigenvalue": 119.72259460522066
+      },
+      "heldout_candidate_anatomy": {
+        "diagonal_fraction": 0.8860510501622432,
+        "same_geometry_offdiagonal_fraction": 0.03676584738809609,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.03676584738809609,
+        "cross_geometry_fraction": 0.07718310244966689
+      },
+      "heldout_exact_anatomy": {
+        "diagonal_fraction": 0.47528379145166055,
+        "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "cross_geometry_fraction": 0.002664090305559887
+      },
+      "same_geometry_retention_ratio": 0.07042562629924656,
+      "nontrivial_same_geometry_retention_ratio": 0.07042562629924656,
+      "cross_geometry_ratio": 28.97165395954776,
+      "j_residual_stage3": 9.992007221626409e-16
+    },
+    "coherent": {
+      "model": "coherent",
+      "parameters": [
+        0.567250562434487,
+        -1.3027031634974222,
+        -17.999999668600793
+      ],
+      "optimizer_success": true,
+      "restart_losses": [
+        0.09178999480474306,
+        0.09178999547283612,
+        0.09178999573045184,
+        0.09178999750642594,
+        0.09179000701238131
+      ],
+      "feature_mix": 0.6253659447422847,
+      "cross_geometry_mix": 0.04274208609686756,
+      "collision_time": 1.5229984791916672e-08,
+      "train_residuals": [
+        7.898048188630008e-19,
+        0.28699484915155987
+      ],
+      "train_lambdas": [
+        2.196395153012749,
+        5.0086686754914505
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 1.0,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.9732705428950621,
+          "rank": 10,
+          "condition": 1.2746353051537584
+        },
+        {
+          "min_eigenvalue": 0.9732703160279425,
+          "rank": 181,
+          "condition": 5.970900197624673
+        }
+      ],
+      "training_anatomy": {
+        "diagonal_fraction": 0.993610913748284,
+        "same_geometry_offdiagonal_fraction": 0.005111268990622422,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.005111268990622422,
+        "cross_geometry_fraction": 0.0012778172610935891
+      },
+      "exact_training_anatomy": {
+        "diagonal_fraction": 0.9590954336393283,
+        "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "cross_geometry_fraction": 0.035111336628519216
+      },
+      "stage4_residual": 0.7528166438449341,
+      "stage4_lambda": 14.131464735647793,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.3746340552577153,
+        "max_eigenvalue_bound": 132.26830465147037,
+        "condition_bound": 353.06001361910734,
+        "block_dimensions": [
+          729,
+          729,
+          729,
+          729,
+          405,
+          405,
+          405,
+          225,
+          165,
+          165,
+          81,
+          45,
+          45,
+          45,
+          9,
+          1
+        ],
+        "collision_generator_max_eigenvalue": 347.09261968633484
+      },
+      "heldout_candidate_anatomy": {
+        "diagonal_fraction": 0.8860508262773588,
+        "same_geometry_offdiagonal_fraction": 0.036765921045744436,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.036765921045744436,
+        "cross_geometry_fraction": 0.07718325267689159
+      },
+      "heldout_exact_anatomy": {
+        "diagonal_fraction": 0.47528379145166055,
+        "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "cross_geometry_fraction": 0.002664090305559887
+      },
+      "same_geometry_retention_ratio": 0.07042576739176544,
+      "nontrivial_same_geometry_retention_ratio": 0.07042576739176544,
+      "cross_geometry_ratio": 28.971710349237096,
+      "j_residual_stage3": 9.992007221626409e-16
+    },
+    "coherent_negative": {
+      "model": "coherent_negative",
+      "parameters": [
+        5.392178032710723,
+        -1.8456946138906234,
+        -6.409062502280614
+      ],
+      "optimizer_success": true,
+      "restart_losses": [
+        0.09178492347404547,
+        0.09178492542660763,
+        0.09178496664282386,
+        0.09178502801791193,
+        0.09178556460857645
+      ],
+      "feature_mix": 0.9755592076391684,
+      "cross_geometry_mix": 0.02727583831744507,
+      "collision_time": 0.001646567431923202,
+      "train_residuals": [
+        1.185783166669939e-18,
+        0.2869540017683601
+      ],
+      "train_lambdas": [
+        2.1944022204942444,
+        4.952696340849907
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 1.0,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.9713278543500776,
+          "rank": 10,
+          "condition": 1.2757141211128342
+        },
+        {
+          "min_eigenvalue": 0.9331159033620563,
+          "rank": 181,
+          "condition": 6.19493122175798
+        }
+      ],
+      "training_anatomy": {
+        "diagonal_fraction": 0.9936518810356634,
+        "same_geometry_offdiagonal_fraction": 0.0050804033732019015,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.0050804033732019015,
+        "cross_geometry_fraction": 0.0012677155911344554
+      },
+      "exact_training_anatomy": {
+        "diagonal_fraction": 0.9590954336393283,
+        "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+        "cross_geometry_fraction": 0.035111336628519216
+      },
+      "stage4_residual": 0.74520234015108,
+      "stage4_lambda": 12.110533437530812,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.02444079236083163,
+        "max_eigenvalue_bound": 131.67775770902105,
+        "condition_bound": 5387.62229002221,
+        "block_dimensions": [
+          729,
+          729,
+          729,
+          729,
+          405,
+          405,
+          405,
+          225,
+          165,
+          165,
+          81,
+          45,
+          45,
+          45,
+          9,
+          1
+        ],
+        "collision_generator_max_eigenvalue": 119.72259460522064
+      },
+      "heldout_candidate_anatomy": {
+        "diagonal_fraction": 0.8848454323614912,
+        "same_geometry_offdiagonal_fraction": 0.03719899941036884,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.03719899941036884,
+        "cross_geometry_fraction": 0.0779555682281467
+      },
+      "heldout_exact_anatomy": {
+        "diagonal_fraction": 0.47528379145166055,
+        "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+        "cross_geometry_fraction": 0.002664090305559887
+      },
+      "same_geometry_retention_ratio": 0.07125533660428418,
+      "nontrivial_same_geometry_retention_ratio": 0.07125533660428418,
+      "cross_geometry_ratio": 29.261608762081174,
+      "j_residual_stage3": 1.4432899320127035e-15
+    }
+  },
+  "physical_clock": {
+    "mu": [
+      0.2589701769307199,
+      -0.7832898534236816
+    ],
+    "modulus": 0.8249900284342963,
+    "branch_multiplicity": 2,
+    "conjugate_multiplicity": 2,
+    "s3_characters": {
+      "1": 2.000000000000001,
+      "2": 2.3129646346357427e-18,
+      "3": -1.0
+    },
+    "same_clock_m2_residual": 5.433012216509093e-15,
+    "cross_clock_phase": [
+      -0.8029247418841179,
+      -0.5960804130906486
+    ],
+    "cross_clock_residual": 4.561781277365411e-15,
+    "j_residual": 0.0
+  },
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "min_same_geometry_retention": 0.1,
+    "min_nontrivial_same_geometry_retention": 0.1,
+    "cross_geometry_ratio_range": [
+      0.1,
+      10.0
+    ],
+    "max_condition": 100000000.0,
+    "max_j_residual": 1e-10,
+    "max_physical_m2_residual": 1e-10,
+    "min_improvement_over_orthogonal": 0.01
+  },
+  "verdicts": {
+    "aligned": false,
+    "aligned_negative": false,
+    "coherent": false,
+    "coherent_negative": false
+  },
+  "coherent_collision_pass": false,
+  "next_control": "no phase randomization: coherent kernel already rejected"
+}

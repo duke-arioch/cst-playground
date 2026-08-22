@@ -1,0 +1,207 @@
+{
+  "experiment": "projective and exchangeable gluing of decorated CSG stars",
+  "assumption_ladder": [
+    {
+      "level": "finite projectivity",
+      "meaning": "D_m is the marginal of D_(m+1)",
+      "derived_consequence": "lower stars are fixed by a chosen top-level star",
+      "does_not_imply": "iid edges"
+    },
+    {
+      "level": "infinite exchangeability",
+      "meaning": "one consistent symmetric family for all m",
+      "derived_consequence": "de Finetti mixture of iid edge laws",
+      "does_not_imply": "a single iid component"
+    },
+    {
+      "level": "extremality/ergodicity",
+      "meaning": "no hidden global mixture or superselection variable",
+      "derived_consequence": "one iid edge law",
+      "status": "additional physical postulate"
+    },
+    {
+      "level": "shared marked link channel",
+      "meaning": "the same stationary local mechanism generates geometry and marks",
+      "derived_consequence": "transitive percolation plus iid decorations",
+      "status": "additional cross-sector postulate"
+    }
+  ],
+  "finite_projective_orbit_polytopes": {
+    "GL(2,3)": {
+      "orbit_counts": {
+        "0": 1,
+        "1": 2,
+        "2": 5,
+        "3": 11,
+        "4": 25
+      },
+      "variables_all_levels": 44,
+      "independent_levelwise_normalized_moduli": 39,
+      "normalization_equations": 5,
+      "marginal_equations": 19,
+      "modular_ranks": [
+        20,
+        20
+      ],
+      "projective_affine_dimensions": [
+        24,
+        24
+      ],
+      "top_level_simplex_dimension": 24,
+      "dimension_matches_top_level_marginal": true
+    },
+    "SL(2,3)": {
+      "orbit_counts": {
+        "0": 1,
+        "1": 2,
+        "2": 5,
+        "3": 12,
+        "4": 30
+      },
+      "variables_all_levels": 50,
+      "independent_levelwise_normalized_moduli": 45,
+      "normalization_equations": 5,
+      "marginal_equations": 20,
+      "modular_ranks": [
+        21,
+        21
+      ],
+      "projective_affine_dimensions": [
+        29,
+        29
+      ],
+      "top_level_simplex_dimension": 29,
+      "dimension_matches_top_level_marginal": true
+    }
+  },
+  "exchangeability_controls": {
+    "iid_theta_one_third": {
+      "normalization_mismatches": 0,
+      "marginal_mismatches": 0,
+      "GL_orbit_mismatches": 0,
+      "passes": true
+    },
+    "correlated_two_iid_mixture": {
+      "normalization_mismatches": 0,
+      "marginal_mismatches": 0,
+      "GL_orbit_mismatches": 0,
+      "passes": true,
+      "components": [
+        {
+          "weight": "1/2",
+          "theta": "1/5"
+        },
+        {
+          "weight": "1/2",
+          "theta": "4/5"
+        }
+      ],
+      "P_zero": "1/2",
+      "P_zero_zero": "17/50",
+      "zero_indicator_covariance": "9/100",
+      "is_iid": false
+    },
+    "conclusion": "projective exchangeable gluing does not by itself select iid"
+  },
+  "geometry_moment_cone": {
+    "exchangeable_link_statement": "t_k = integral s^k dmu(s)",
+    "extreme_rays": "t_k=s^k (transitive percolation)",
+    "finite_Hankel_controls": {
+      "extremal_transitive_percolation": {
+        "sequence": [
+          "1",
+          "2/3",
+          "4/9",
+          "8/27",
+          "16/81",
+          "32/243",
+          "64/729",
+          "128/2187"
+        ],
+        "H0_minimum_eigenvalue": -7.144023224166308e-17,
+        "H1_minimum_eigenvalue": -1.2786081423388581e-17,
+        "first_log_convex_minor": "0",
+        "H0_rank": 1,
+        "H1_rank": 1
+      },
+      "two_atom_exchangeable_mixture": {
+        "sequence": [
+          "1",
+          "4/3",
+          "22/9",
+          "130/27",
+          "778/81",
+          "4666/243",
+          "27994/729",
+          "167962/2187"
+        ],
+        "H0_minimum_eigenvalue": -3.2117830790247906e-15,
+        "H1_minimum_eigenvalue": -9.834915140820269e-16,
+        "first_log_convex_minor": "2/3",
+        "H0_rank": 2,
+        "H1_rank": 2
+      },
+      "positive_CSG_but_not_moment_control": {
+        "sequence": [
+          "1",
+          "1",
+          "1/2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "H0_minimum_eigenvalue": -0.5000000000000002,
+        "H1_minimum_eigenvalue": -0.2655644370746374,
+        "first_log_convex_minor": "-1/2",
+        "H0_rank": 4,
+        "H1_rank": 3
+      }
+    },
+    "arbitrary_positive_CSG_is_automatically_a_moment_sequence": false,
+    "moment_condition_is_extra": true
+  },
+  "extremal_marked_channel": {
+    "parameters": {
+      "link_probability_p": "2/5",
+      "decoration_zero_probability_theta": "1/3",
+      "odds_t": "2/3"
+    },
+    "geometry_couplings": [
+      "1",
+      "2/3",
+      "4/9",
+      "8/27",
+      "16/81",
+      "32/243",
+      "64/729",
+      "128/2187"
+    ],
+    "transition_probability": "p^m (1-p)^(n-varpi) product_i kappa_theta(phi_i)",
+    "geometric_Markov_checks": 2450,
+    "geometric_Markov_mismatches": 0,
+    "geometric_witnesses": [],
+    "decoration_projective_check": {
+      "normalization_mismatches": 0,
+      "marginal_mismatches": 0,
+      "GL_orbit_mismatches": 0,
+      "passes": true
+    },
+    "Bell_causal": true,
+    "generally_covariant": true,
+    "incidence_conserving": true,
+    "free_parameters_after_all_stated_extra_axioms": 2
+  },
+  "selection_verdict": {
+    "finite_projectivity_selects_iid": false,
+    "infinite_exchangeability_selects_iid": false,
+    "extremality_selects_iid": true,
+    "extremal_exchangeable_geometry_selects_transitive_percolation": true,
+    "earlier_CST_axioms_imply_extremality": false,
+    "geometry_parameter_p_is_fixed": false,
+    "decoration_parameter_theta_is_fixed": false,
+    "p_and_theta_are_linked": false,
+    "minimal_consistent_extremal_model_exists": true
+  }
+}

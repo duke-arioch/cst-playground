@@ -1,0 +1,118 @@
+{
+  "experiment": "positive GL(2,3)-covariant local charge cocycle classification",
+  "variables": [
+    "q0_phi0",
+    "q0_phi_nonzero",
+    "q_nonzero_phi0",
+    "phi_equals_q",
+    "phi_equals_minus_q",
+    "q_phi_independent"
+  ],
+  "square_equation": "x(q,phi)+x(q+phi,psi)=x(q,psi)+x(q+psi,phi)",
+  "equation_count": 729,
+  "matrix_rank": 3,
+  "nullspace_basis": [
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "interpreted_basis": {
+    "constant_per_edge": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "nonzero_edge_orbit": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "charge_potential_coboundary": [
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0
+    ]
+  },
+  "candidate_basis_rank": 3,
+  "candidate_residuals": {
+    "constant_per_edge": 0,
+    "nonzero_edge_orbit": 0,
+    "charge_potential_coboundary": 0
+  },
+  "normalized_nullspace_basis": [
+    [
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "general_solution": "log f(q,phi)=a + b*1[phi!=0] + c*(1[q+phi!=0]-1[q!=0])",
+  "physical_interpretation": {
+    "a": "constant edge factor; absorb into geometry/star normalization",
+    "b": "the iid nonzero-edge modulus tested by minimal_charge_deformation_gate.py",
+    "c": "exact coboundary log F(q+phi)-log F(q); telescopes to a terminal charge potential"
+  },
+  "raw_amplitude_factorization_check": {
+    "events_checked": 15069,
+    "maximum_factorization_residual": 9.605377465441943e-16,
+    "passes": true,
+    "identity": "A_charge(event)=P(charges_after)/P(charges_before), P=product_v exp(-gamma*1[q_v!=0])"
+  },
+  "decision": {
+    "exact_square_equations_solved": true,
+    "candidate_basis_spans_full_GL_covariant_solution": true,
+    "unnormalized_solution_dimension": 3,
+    "normalized_solution_dimension": 2,
+    "genuine_nonzero_edge_bulk_moduli": 1,
+    "charge_sensitive_moduli_after_sewing": 1,
+    "charge_sensitive_modulus_is_coboundary": true,
+    "new_scalar_charge_sensitive_bulk_direction_exists": false,
+    "implemented_gamma_is_terminal_coboundary": true
+  },
+  "premortem": {
+    "analytical_first": "exact finite linear classification; no fitting",
+    "gauge_artifact_check": "the sole parent-charge direction is explicitly identified as a coboundary",
+    "falsifier": "any additional exact null vector outside the three interpreted directions"
+  }
+}

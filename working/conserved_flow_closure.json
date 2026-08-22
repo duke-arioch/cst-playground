@@ -1,0 +1,89 @@
+{
+  "experiment": "reachable-sector flow closure",
+  "group": "Z3 x Z3",
+  "modes": {
+    "neutral": {
+      "stages": {
+        "1": {
+          "state_count": 1,
+          "geometry_blocks": 1,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 0,
+          "closed_flows": 0,
+          "closure_fraction": 1.0,
+          "conservation_fraction": 1.0
+        },
+        "2": {
+          "state_count": 10,
+          "geometry_blocks": 2,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 72,
+          "closed_flows": 0,
+          "closure_fraction": 0.0,
+          "conservation_fraction": 1.0
+        },
+        "3": {
+          "state_count": 181,
+          "geometry_blocks": 5,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 2808,
+          "closed_flows": 0,
+          "closure_fraction": 0.0,
+          "conservation_fraction": 1.0
+        },
+        "4": {
+          "state_count": 4912,
+          "geometry_blocks": 16,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 121032,
+          "closed_flows": 0,
+          "closure_fraction": 0.0,
+          "conservation_fraction": 1.0
+        }
+      },
+      "closure_pass": false
+    },
+    "incidence": {
+      "stages": {
+        "1": {
+          "state_count": 1,
+          "geometry_blocks": 1,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 0,
+          "closed_flows": 0,
+          "closure_fraction": 1.0,
+          "conservation_fraction": 1.0
+        },
+        "2": {
+          "state_count": 10,
+          "geometry_blocks": 2,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 72,
+          "closed_flows": 72,
+          "closure_fraction": 1.0,
+          "conservation_fraction": 0.0
+        },
+        "3": {
+          "state_count": 181,
+          "geometry_blocks": 5,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 2808,
+          "closed_flows": 2808,
+          "closure_fraction": 1.0,
+          "conservation_fraction": 0.0
+        },
+        "4": {
+          "state_count": 4912,
+          "geometry_blocks": 16,
+          "blocks_without_hasse_edges": 1,
+          "attempted_flows": 121032,
+          "closed_flows": 121032,
+          "closure_fraction": 1.0,
+          "conservation_fraction": 0.0
+        }
+      },
+      "closure_pass": true
+    }
+  },
+  "verdict": "neutral flow invalid; incidence flow is the growth-law motion"
+}

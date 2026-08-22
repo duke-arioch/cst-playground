@@ -1,0 +1,519 @@
+{
+  "experiment": "incidence-flow graph heat kernel",
+  "interpretation": "Within each exact causet geometry, legal edge-decoration changes generate a normalized graph Laplacian. exp(-tau L) is positive definite and equals Phi(I) for the single-Kraus CP map with Kraus operator sqrt(exp(-tau L)).",
+  "scope": "This is the free incidence-propagation baseline. The verified overlap dependence of growth weights is not yet fed back as a charge-conditioned interaction.",
+  "dimensions": [
+    1,
+    10,
+    181,
+    4912
+  ],
+  "event_counts": [
+    10,
+    271,
+    14788
+  ],
+  "fit_information": [
+    "recursion stages 1-3",
+    "stage-2 coherence anatomy"
+  ],
+  "sealed_holdouts": [
+    "stage-4 recursion",
+    "stage-3 coherence anatomy"
+  ],
+  "kinematic_gate_source": "incidence_flow_kinematics.json",
+  "graph_diagnostics": {
+    "1": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "components": 1,
+        "hasse_edges": 0
+      }
+    ],
+    "2": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "components": 1,
+        "hasse_edges": 0
+      },
+      {
+        "mask": 2,
+        "dimension": 9,
+        "components": 1,
+        "hasse_edges": 1
+      }
+    ],
+    "3": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "components": 1,
+        "hasse_edges": 0
+      },
+      {
+        "mask": 6,
+        "dimension": 45,
+        "components": 1,
+        "hasse_edges": 2
+      },
+      {
+        "mask": 32,
+        "dimension": 9,
+        "components": 1,
+        "hasse_edges": 1
+      },
+      {
+        "mask": 36,
+        "dimension": 45,
+        "components": 1,
+        "hasse_edges": 2
+      },
+      {
+        "mask": 38,
+        "dimension": 81,
+        "components": 1,
+        "hasse_edges": 2
+      }
+    ],
+    "4": [
+      {
+        "mask": 0,
+        "dimension": 1,
+        "components": 1,
+        "hasse_edges": 0
+      },
+      {
+        "mask": 14,
+        "dimension": 165,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 72,
+        "dimension": 45,
+        "components": 1,
+        "hasse_edges": 2
+      },
+      {
+        "mask": 192,
+        "dimension": 45,
+        "components": 1,
+        "hasse_edges": 2
+      },
+      {
+        "mask": 200,
+        "dimension": 729,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 204,
+        "dimension": 225,
+        "components": 1,
+        "hasse_edges": 4
+      },
+      {
+        "mask": 206,
+        "dimension": 405,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 2048,
+        "dimension": 9,
+        "components": 1,
+        "hasse_edges": 1
+      },
+      {
+        "mask": 2062,
+        "dimension": 729,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 2176,
+        "dimension": 45,
+        "components": 1,
+        "hasse_edges": 2
+      },
+      {
+        "mask": 2184,
+        "dimension": 165,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 2190,
+        "dimension": 405,
+        "components": 1,
+        "hasse_edges": 4
+      },
+      {
+        "mask": 2240,
+        "dimension": 81,
+        "components": 1,
+        "hasse_edges": 2
+      },
+      {
+        "mask": 2248,
+        "dimension": 729,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 2252,
+        "dimension": 405,
+        "components": 1,
+        "hasse_edges": 3
+      },
+      {
+        "mask": 2254,
+        "dimension": 729,
+        "components": 1,
+        "hasse_edges": 3
+      }
+    ]
+  },
+  "zero_flow": {
+    "model": "zero_flow_ablation",
+    "parameters": [
+      1.6579938460500303,
+      -1.6408094687405668
+    ],
+    "optimizer_success": true,
+    "restart_losses": [
+      0.09178999224821946,
+      0.09178999224823838,
+      0.0917899922482604
+    ],
+    "feature_mix": 0.8231691465683606,
+    "cross_geometry_mix": 0.03247098962534003,
+    "heat_time": 0.0,
+    "past_rate": 0.0,
+    "grandparent_rate": 0.0,
+    "heat_time_rule": "t_n=tau",
+    "train_residuals": [
+      7.898049655181297e-19,
+      0.28699472651208885
+    ],
+    "train_lambdas": [
+      2.196394745174576,
+      5.008668550381868
+    ],
+    "train_diagnostics": [
+      {
+        "min_eigenvalue": 1.0,
+        "rank": 1,
+        "condition": 1.0
+      },
+      {
+        "min_eigenvalue": 0.9732708831818774,
+        "rank": 10,
+        "condition": 1.2746318345693948
+      },
+      {
+        "min_eigenvalue": 0.9732708831818753,
+        "rank": 181,
+        "condition": 5.970836205706021
+      }
+    ],
+    "training_anatomy": {
+      "diagonal_fraction": 0.9936110697201913,
+      "same_geometry_offdiagonal_fraction": 0.0051111442238471645,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.0051111442238471645,
+      "cross_geometry_fraction": 0.001277786055961791
+    },
+    "exact_training_anatomy": {
+      "diagonal_fraction": 0.9590954336393283,
+      "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "cross_geometry_fraction": 0.035111336628519216
+    },
+    "stage4_residual": 0.7528174474282444,
+    "stage4_lambda": 14.131479422175998,
+    "stage4_diagnostics": {
+      "rank": 4912,
+      "min_eigenvalue_lower_bound": 0.1768308534316394,
+      "max_eigenvalue_bound": 132.26669269379343,
+      "condition_bound": 747.9842466797011,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ]
+    },
+    "heldout_candidate_anatomy": {
+      "diagonal_fraction": 0.8860533421978142,
+      "same_geometry_offdiagonal_fraction": 0.03676510947871643,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.03676510947871643,
+      "cross_geometry_fraction": 0.07718154832346977
+    },
+    "heldout_exact_anatomy": {
+      "diagonal_fraction": 0.47528379145166055,
+      "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "cross_geometry_fraction": 0.002664090305559887
+    },
+    "same_geometry_retention_ratio": 0.07042421282087176,
+    "nontrivial_same_geometry_retention_ratio": 0.07042421282087176,
+    "cross_geometry_ratio": 28.971070598618184,
+    "j_residual_stage3": 0.0
+  },
+  "incidence_flow": {
+    "model": "incidence_flow_heat",
+    "parameters": [
+      6.0,
+      -10.0,
+      -3.6006737075566115,
+      0.07077452297110438,
+      -4.0
+    ],
+    "optimizer_success": true,
+    "restart_losses": [
+      0.08690658300290668,
+      0.08690658328720717,
+      0.09749079792914309,
+      0.09749080424182884,
+      0.09749082086697371
+    ],
+    "feature_mix": 0.977576829306498,
+    "cross_geometry_mix": 9.079573740486878e-06,
+    "heat_time": 0.21263645699070977,
+    "past_rate": 0.07077452297110438,
+    "grandparent_rate": -4.0,
+    "heat_time_rule": "t_n=tau",
+    "train_residuals": [
+      8.069234214195248e-19,
+      0.27731976228920396
+    ],
+    "train_lambdas": [
+      2.149799386074472,
+      4.905050723435529
+    ],
+    "train_diagnostics": [
+      {
+        "min_eigenvalue": 1.0,
+        "rank": 1,
+        "condition": 1.0
+      },
+      {
+        "min_eigenvalue": 0.9714923789780039,
+        "rank": 10,
+        "condition": 1.264097380338579
+      },
+      {
+        "min_eigenvalue": 0.9623556199475419,
+        "rank": 181,
+        "condition": 1.2788086064454005
+      }
+    ],
+    "training_anatomy": {
+      "diagonal_fraction": 0.9941827106420154,
+      "same_geometry_offdiagonal_fraction": 0.005817289217000261,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.005817289217000261,
+      "cross_geometry_fraction": 1.409845200623747e-10
+    },
+    "exact_training_anatomy": {
+      "diagonal_fraction": 0.9590954336393283,
+      "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "cross_geometry_fraction": 0.035111336628519216
+    },
+    "stage4_residual": 0.7919788629956865,
+    "stage4_lambda": 12.808390914047624,
+    "stage4_diagnostics": {
+      "rank": 4912,
+      "min_eigenvalue_lower_bound": 0.02242317069350197,
+      "max_eigenvalue_bound": 1.274047322082167,
+      "condition_bound": 56.81833936408353,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ]
+    },
+    "heldout_candidate_anatomy": {
+      "diagonal_fraction": 0.995126601874175,
+      "same_geometry_offdiagonal_fraction": 0.004873388567201965,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.004873388567201965,
+      "cross_geometry_fraction": 9.558625577232244e-09
+    },
+    "heldout_exact_anatomy": {
+      "diagonal_fraction": 0.47528379145166055,
+      "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "cross_geometry_fraction": 0.002664090305559887
+    },
+    "same_geometry_retention_ratio": 0.009335061379706158,
+    "nontrivial_same_geometry_retention_ratio": 0.009335061379706158,
+    "cross_geometry_ratio": 3.587951038027368e-06,
+    "j_residual_stage3": 1.2212453270876722e-15
+  },
+  "accumulated_incidence_flow": {
+    "model": "accumulated_incidence_flow_heat",
+    "parameters": [
+      6.0,
+      -10.0,
+      -3.5913023472176397,
+      -0.059711452619616856,
+      -2.168220282006571
+    ],
+    "optimizer_success": true,
+    "restart_losses": [
+      0.08528725966739673,
+      0.08528725970092361,
+      0.08528726028656271,
+      0.08528726090482269,
+      0.08528727178992651
+    ],
+    "feature_mix": 0.977576829306498,
+    "cross_geometry_mix": 9.079573740486878e-06,
+    "heat_time": 0.21458481476915509,
+    "past_rate": -0.059711452619616856,
+    "grandparent_rate": -2.168220282006571,
+    "heat_time_rule": "t_n=(n-1) tau",
+    "train_residuals": [
+      0.0,
+      0.2743744546957166
+    ],
+    "train_lambdas": [
+      2.149677790162442,
+      4.892449093870433
+    ],
+    "train_diagnostics": [
+      {
+        "min_eigenvalue": 1.0,
+        "rank": 1,
+        "condition": 1.0
+      },
+      {
+        "min_eigenvalue": 0.9712071043030012,
+        "rank": 10,
+        "condition": 1.2668185428247825
+      },
+      {
+        "min_eigenvalue": 0.9220640081978598,
+        "rank": 181,
+        "condition": 1.641854822480615
+      }
+    ],
+    "training_anatomy": {
+      "diagonal_fraction": 0.9940663956077339,
+      "same_geometry_offdiagonal_fraction": 0.005933604251297576,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.005933604251297576,
+      "cross_geometry_fraction": 1.4096802548938662e-10
+    },
+    "exact_training_anatomy": {
+      "diagonal_fraction": 0.9590954336393283,
+      "same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.0057932297321522976,
+      "cross_geometry_fraction": 0.035111336628519216
+    },
+    "stage4_residual": 0.7904622315705541,
+    "stage4_lambda": 12.773706490396558,
+    "stage4_diagnostics": {
+      "rank": 4912,
+      "min_eigenvalue_lower_bound": 0.02242317069350197,
+      "max_eigenvalue_bound": 1.90990571694313,
+      "condition_bound": 85.1755419895458,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ]
+    },
+    "heldout_candidate_anatomy": {
+      "diagonal_fraction": 0.9795822993962442,
+      "same_geometry_offdiagonal_fraction": 0.020417691194442936,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.020417691194442936,
+      "cross_geometry_fraction": 9.409314061922235e-09
+    },
+    "heldout_exact_anatomy": {
+      "diagonal_fraction": 0.47528379145166055,
+      "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "cross_geometry_fraction": 0.002664090305559887
+    },
+    "same_geometry_retention_ratio": 0.03911044602820232,
+    "nontrivial_same_geometry_retention_ratio": 0.03911044602820232,
+    "cross_geometry_ratio": 3.5319050717932657e-06,
+    "j_residual_stage3": 1.2212453270876722e-15
+  },
+  "physical_clock": {
+    "mu": [
+      0.2589701769307199,
+      -0.7832898534236816
+    ],
+    "modulus": 0.8249900284342963,
+    "branch_multiplicity": 2,
+    "conjugate_multiplicity": 2,
+    "s3_characters": {
+      "1": 2.000000000000001,
+      "2": 2.3129646346357427e-18,
+      "3": -1.0
+    },
+    "same_clock_m2_residual": 5.433012216509093e-15,
+    "cross_clock_phase": [
+      -0.8029247418841179,
+      -0.5960804130906486
+    ],
+    "cross_clock_residual": 4.561781277365411e-15,
+    "j_residual": 0.0
+  },
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "min_same_geometry_retention": 0.1,
+    "min_nontrivial_same_geometry_retention": 0.1,
+    "cross_geometry_ratio_range": [
+      0.1,
+      10.0
+    ],
+    "max_condition": 100000000.0,
+    "max_j_residual": 1e-10,
+    "max_physical_m2_residual": 1e-10,
+    "min_stage4_improvement_over_zero_flow": 0.01
+  },
+  "incidence_heat_kernel_pass": false,
+  "next_model": "charge-conditioned overlap-defect generator"
+}

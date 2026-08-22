@@ -1,0 +1,1579 @@
+{
+  "experiment": "marked K2,2 harmonic-generator and local-valuation gate",
+  "generator": "r(P->Q)=s(Q)-s(P)",
+  "normalization_condition": "s(P)=sum_Q p(Q|P)s(Q)",
+  "state_counts": {
+    "4": 1,
+    "5": 6,
+    "6": 42,
+    "7": 347
+  },
+  "old_archive_automorphism_count": 4,
+  "maximum_parent_stage_tested": 6,
+  "row_kind_counts_for_last_baseline": {
+    "harmonicity_stage_4": 1,
+    "harmonicity_stage_5": 6,
+    "harmonicity_stage_6": 42,
+    "seed_stage_4": 7,
+    "unread_locality_stage_4": 5,
+    "unread_locality_stage_5": 41,
+    "unread_locality_stage_6": 392
+  },
+  "baseline_rows": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "unrestricted_finite_horizon_potential": {
+        "equation_count": 494,
+        "coefficient_rank": 329,
+        "augmented_rank": 329,
+        "consistent": true,
+        "affine_dimension": 67
+      },
+      "unrestricted_training_ablation": {
+        "seed_plus_harmonicity": {
+          "equation_count": 14,
+          "coefficient_rank": 12,
+          "augmented_rank": 12,
+          "consistent": true,
+          "affine_dimension": 384
+        },
+        "seed_plus_read_locality": {
+          "equation_count": 53,
+          "coefficient_rank": 35,
+          "augmented_rank": 35,
+          "consistent": true,
+          "affine_dimension": 361
+        },
+        "seed_plus_both": {
+          "equation_count": 60,
+          "coefficient_rank": 41,
+          "augmented_rank": 41,
+          "consistent": true,
+          "affine_dimension": 355
+        }
+      },
+      "feature_basis_results": [
+        {
+          "basis": "archive_linear",
+          "feature_count": 6,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 4,
+              "augmented_rank": 4,
+              "consistent": true,
+              "affine_dimension": 2
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "causal_local_linear",
+          "feature_count": 16,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 11,
+            "augmented_rank": 12,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 10,
+              "augmented_rank": 10,
+              "consistent": true,
+              "affine_dimension": 6
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 13,
+            "augmented_rank": 14,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "archive_quadratic_compensators",
+          "feature_count": 31,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2",
+            "stage_x_stage",
+            "stage_x_c_only",
+            "stage_x_d_only",
+            "stage_x_both",
+            "stage_x_neither",
+            "c_only_x_c_only",
+            "c_only_x_d_only",
+            "c_only_x_both",
+            "c_only_x_neither",
+            "d_only_x_d_only",
+            "d_only_x_both",
+            "d_only_x_neither",
+            "both_x_both",
+            "both_x_neither",
+            "neither_x_neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 25
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 19,
+            "augmented_rank": 20,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 12,
+              "augmented_rank": 12,
+              "consistent": true,
+              "affine_dimension": 19
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 16,
+              "augmented_rank": 16,
+              "consistent": true,
+              "affine_dimension": 15
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 19,
+              "augmented_rank": 20,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 23,
+            "augmented_rank": 24,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "unrestricted_finite_horizon_potential": {
+        "equation_count": 494,
+        "coefficient_rank": 329,
+        "augmented_rank": 329,
+        "consistent": true,
+        "affine_dimension": 67
+      },
+      "unrestricted_training_ablation": {
+        "seed_plus_harmonicity": {
+          "equation_count": 14,
+          "coefficient_rank": 12,
+          "augmented_rank": 12,
+          "consistent": true,
+          "affine_dimension": 384
+        },
+        "seed_plus_read_locality": {
+          "equation_count": 53,
+          "coefficient_rank": 35,
+          "augmented_rank": 35,
+          "consistent": true,
+          "affine_dimension": 361
+        },
+        "seed_plus_both": {
+          "equation_count": 60,
+          "coefficient_rank": 41,
+          "augmented_rank": 41,
+          "consistent": true,
+          "affine_dimension": 355
+        }
+      },
+      "feature_basis_results": [
+        {
+          "basis": "archive_linear",
+          "feature_count": 6,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 4,
+              "augmented_rank": 4,
+              "consistent": true,
+              "affine_dimension": 2
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "causal_local_linear",
+          "feature_count": 16,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 11,
+            "augmented_rank": 12,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 10,
+              "augmented_rank": 11,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 10,
+              "augmented_rank": 10,
+              "consistent": true,
+              "affine_dimension": 6
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 13,
+            "augmented_rank": 14,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "archive_quadratic_compensators",
+          "feature_count": 31,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2",
+            "stage_x_stage",
+            "stage_x_c_only",
+            "stage_x_d_only",
+            "stage_x_both",
+            "stage_x_neither",
+            "c_only_x_c_only",
+            "c_only_x_d_only",
+            "c_only_x_both",
+            "c_only_x_neither",
+            "d_only_x_d_only",
+            "d_only_x_both",
+            "d_only_x_neither",
+            "both_x_both",
+            "both_x_neither",
+            "neither_x_neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 25
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 19,
+            "augmented_rank": 20,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 11,
+              "augmented_rank": 11,
+              "consistent": true,
+              "affine_dimension": 20
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 16,
+              "augmented_rank": 16,
+              "consistent": true,
+              "affine_dimension": 15
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 19,
+              "augmented_rank": 20,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 23,
+            "augmented_rank": 24,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "unrestricted_finite_horizon_potential": {
+        "equation_count": 494,
+        "coefficient_rank": 329,
+        "augmented_rank": 329,
+        "consistent": true,
+        "affine_dimension": 67
+      },
+      "unrestricted_training_ablation": {
+        "seed_plus_harmonicity": {
+          "equation_count": 14,
+          "coefficient_rank": 12,
+          "augmented_rank": 12,
+          "consistent": true,
+          "affine_dimension": 384
+        },
+        "seed_plus_read_locality": {
+          "equation_count": 53,
+          "coefficient_rank": 35,
+          "augmented_rank": 35,
+          "consistent": true,
+          "affine_dimension": 361
+        },
+        "seed_plus_both": {
+          "equation_count": 60,
+          "coefficient_rank": 41,
+          "augmented_rank": 41,
+          "consistent": true,
+          "affine_dimension": 355
+        }
+      },
+      "feature_basis_results": [
+        {
+          "basis": "archive_linear",
+          "feature_count": 6,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 4,
+              "augmented_rank": 4,
+              "consistent": true,
+              "affine_dimension": 2
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "causal_local_linear",
+          "feature_count": 16,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 11,
+            "augmented_rank": 12,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 10,
+              "augmented_rank": 11,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 10,
+              "augmented_rank": 10,
+              "consistent": true,
+              "affine_dimension": 6
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 13,
+            "augmented_rank": 14,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "archive_quadratic_compensators",
+          "feature_count": 31,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2",
+            "stage_x_stage",
+            "stage_x_c_only",
+            "stage_x_d_only",
+            "stage_x_both",
+            "stage_x_neither",
+            "c_only_x_c_only",
+            "c_only_x_d_only",
+            "c_only_x_both",
+            "c_only_x_neither",
+            "d_only_x_d_only",
+            "d_only_x_both",
+            "d_only_x_neither",
+            "both_x_both",
+            "both_x_neither",
+            "neither_x_neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 25
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 19,
+            "augmented_rank": 20,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 11,
+              "augmented_rank": 11,
+              "consistent": true,
+              "affine_dimension": 20
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 16,
+              "augmented_rank": 16,
+              "consistent": true,
+              "affine_dimension": 15
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 19,
+              "augmented_rank": 20,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 23,
+            "augmented_rank": 24,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        }
+      ]
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "unrestricted_finite_horizon_potential": {
+        "equation_count": 494,
+        "coefficient_rank": 329,
+        "augmented_rank": 329,
+        "consistent": true,
+        "affine_dimension": 67
+      },
+      "unrestricted_training_ablation": {
+        "seed_plus_harmonicity": {
+          "equation_count": 14,
+          "coefficient_rank": 12,
+          "augmented_rank": 12,
+          "consistent": true,
+          "affine_dimension": 384
+        },
+        "seed_plus_read_locality": {
+          "equation_count": 53,
+          "coefficient_rank": 35,
+          "augmented_rank": 35,
+          "consistent": true,
+          "affine_dimension": 361
+        },
+        "seed_plus_both": {
+          "equation_count": 60,
+          "coefficient_rank": 41,
+          "augmented_rank": 41,
+          "consistent": true,
+          "affine_dimension": 355
+        }
+      },
+      "feature_basis_results": [
+        {
+          "basis": "archive_linear",
+          "feature_count": 6,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 4,
+              "augmented_rank": 4,
+              "consistent": true,
+              "affine_dimension": 2
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "causal_local_linear",
+          "feature_count": 16,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 11,
+            "augmented_rank": 12,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 10,
+              "augmented_rank": 11,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 10,
+              "augmented_rank": 10,
+              "consistent": true,
+              "affine_dimension": 6
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 13,
+            "augmented_rank": 14,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "archive_quadratic_compensators",
+          "feature_count": 31,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2",
+            "stage_x_stage",
+            "stage_x_c_only",
+            "stage_x_d_only",
+            "stage_x_both",
+            "stage_x_neither",
+            "c_only_x_c_only",
+            "c_only_x_d_only",
+            "c_only_x_both",
+            "c_only_x_neither",
+            "d_only_x_d_only",
+            "d_only_x_both",
+            "d_only_x_neither",
+            "both_x_both",
+            "both_x_neither",
+            "neither_x_neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 25
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 19,
+            "augmented_rank": 20,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 11,
+              "augmented_rank": 11,
+              "consistent": true,
+              "affine_dimension": 20
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 16,
+              "augmented_rank": 16,
+              "consistent": true,
+              "affine_dimension": 15
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 19,
+              "augmented_rank": 20,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 23,
+            "augmented_rank": 24,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        }
+      ]
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "unrestricted_finite_horizon_potential": {
+        "equation_count": 494,
+        "coefficient_rank": 329,
+        "augmented_rank": 329,
+        "consistent": true,
+        "affine_dimension": 67
+      },
+      "unrestricted_training_ablation": {
+        "seed_plus_harmonicity": {
+          "equation_count": 14,
+          "coefficient_rank": 12,
+          "augmented_rank": 12,
+          "consistent": true,
+          "affine_dimension": 384
+        },
+        "seed_plus_read_locality": {
+          "equation_count": 53,
+          "coefficient_rank": 35,
+          "augmented_rank": 35,
+          "consistent": true,
+          "affine_dimension": 361
+        },
+        "seed_plus_both": {
+          "equation_count": 60,
+          "coefficient_rank": 41,
+          "augmented_rank": 41,
+          "consistent": true,
+          "affine_dimension": 355
+        }
+      },
+      "feature_basis_results": [
+        {
+          "basis": "archive_linear",
+          "feature_count": 6,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 4,
+              "augmented_rank": 4,
+              "consistent": true,
+              "affine_dimension": 2
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "causal_local_linear",
+          "feature_count": 16,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 11,
+            "augmented_rank": 12,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 10,
+              "augmented_rank": 11,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 10,
+              "augmented_rank": 10,
+              "consistent": true,
+              "affine_dimension": 6
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 13,
+            "augmented_rank": 14,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "archive_quadratic_compensators",
+          "feature_count": 31,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2",
+            "stage_x_stage",
+            "stage_x_c_only",
+            "stage_x_d_only",
+            "stage_x_both",
+            "stage_x_neither",
+            "c_only_x_c_only",
+            "c_only_x_d_only",
+            "c_only_x_both",
+            "c_only_x_neither",
+            "d_only_x_d_only",
+            "d_only_x_both",
+            "d_only_x_neither",
+            "both_x_both",
+            "both_x_neither",
+            "neither_x_neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 25
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 19,
+            "augmented_rank": 20,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 11,
+              "augmented_rank": 11,
+              "consistent": true,
+              "affine_dimension": 20
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 16,
+              "augmented_rank": 16,
+              "consistent": true,
+              "affine_dimension": 15
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 19,
+              "augmented_rank": 20,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 23,
+            "augmented_rank": 24,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        }
+      ]
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2"
+      ],
+      "unrestricted_finite_horizon_potential": {
+        "equation_count": 494,
+        "coefficient_rank": 329,
+        "augmented_rank": 329,
+        "consistent": true,
+        "affine_dimension": 67
+      },
+      "unrestricted_training_ablation": {
+        "seed_plus_harmonicity": {
+          "equation_count": 14,
+          "coefficient_rank": 12,
+          "augmented_rank": 12,
+          "consistent": true,
+          "affine_dimension": 384
+        },
+        "seed_plus_read_locality": {
+          "equation_count": 53,
+          "coefficient_rank": 35,
+          "augmented_rank": 35,
+          "consistent": true,
+          "affine_dimension": 361
+        },
+        "seed_plus_both": {
+          "equation_count": 60,
+          "coefficient_rank": 41,
+          "augmented_rank": 41,
+          "consistent": true,
+          "affine_dimension": 355
+        }
+      },
+      "feature_basis_results": [
+        {
+          "basis": "archive_linear",
+          "feature_count": 6,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 4,
+              "augmented_rank": 4,
+              "consistent": true,
+              "affine_dimension": 2
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 4,
+              "augmented_rank": 5,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 4,
+            "augmented_rank": 5,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "causal_local_linear",
+          "feature_count": 16,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 11,
+            "augmented_rank": 12,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 10,
+              "augmented_rank": 11,
+              "consistent": false,
+              "affine_dimension": null
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 10,
+              "augmented_rank": 10,
+              "consistent": true,
+              "affine_dimension": 6
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 11,
+              "augmented_rank": 12,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 13,
+            "augmented_rank": 14,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        },
+        {
+          "basis": "archive_quadratic_compensators",
+          "feature_count": 31,
+          "features": [
+            "constant",
+            "stage",
+            "c_only",
+            "d_only",
+            "both",
+            "neither",
+            "new_relations",
+            "new_links",
+            "mixed_links",
+            "new_maxima",
+            "total_relations",
+            "total_links",
+            "total_maxima",
+            "total_minima",
+            "interval_1",
+            "interval_2",
+            "stage_x_stage",
+            "stage_x_c_only",
+            "stage_x_d_only",
+            "stage_x_both",
+            "stage_x_neither",
+            "c_only_x_c_only",
+            "c_only_x_d_only",
+            "c_only_x_both",
+            "c_only_x_neither",
+            "d_only_x_d_only",
+            "d_only_x_both",
+            "d_only_x_neither",
+            "both_x_both",
+            "both_x_neither",
+            "neither_x_neither"
+          ],
+          "seed_and_root_consistency": {
+            "equation_count": 13,
+            "coefficient_rank": 6,
+            "augmented_rank": 6,
+            "consistent": true,
+            "affine_dimension": 25
+          },
+          "training_through_five_event_parents": {
+            "equation_count": 60,
+            "coefficient_rank": 19,
+            "augmented_rank": 20,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_ablation": {
+            "seed_plus_harmonicity": {
+              "equation_count": 14,
+              "coefficient_rank": 11,
+              "augmented_rank": 11,
+              "consistent": true,
+              "affine_dimension": 20
+            },
+            "seed_plus_read_locality": {
+              "equation_count": 53,
+              "coefficient_rank": 16,
+              "augmented_rank": 16,
+              "consistent": true,
+              "affine_dimension": 15
+            },
+            "seed_plus_both": {
+              "equation_count": 60,
+              "coefficient_rank": 19,
+              "augmented_rank": 20,
+              "consistent": false,
+              "affine_dimension": null
+            }
+          },
+          "held_out_six_event_parent_test": {
+            "equation_count": 494,
+            "coefficient_rank": 23,
+            "augmented_rank": 24,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_training": false,
+          "passes_held_out_without_refitting": false
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "harmonic_read_local_generator_exists_unrestricted_to_tested_horizon_for_every_baseline": true,
+    "predeclared_local_feature_bases_passing_every_held_out_test": [],
+    "small_local_valuation_selects_the_feedback": false,
+    "finite_horizon_boundary_potential_remains_possible": true,
+    "if_unrestricted_passes_but_local_bases_fail": "the response can be a Doob/boundary-state transform but is not generated by the tested small intrinsic local valuations",
+    "feedback_magnitude_selected": false,
+    "feedback_sign_selected": false
+  },
+  "scope": "exact linear response about six positive scalar baselines; old H1 line and completion event retained; local bases fixed before looking at results; stage-six parent equations are held out from the stage-five fit",
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "harmonicity, locality, and the seed response are exact finite linear identities"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the potential is evaluated on canonically marked causets carrying the old H1 line and completion event"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN_WITH_EXPLICIT_DYNAMICAL_HYPOTHESIS",
+      "note": "existence of one stage-independent potential is tested as a new law, not claimed as a consequence of CST"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "old-archive automorphisms and all newborn natural-label permutations are quotiented"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "only exact existence is tested; the overall response scale remains free"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "unrestricted boundary potentials are separated from genuinely local low-dimensional valuations"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "a coefficient/augmented rank gap rejects a basis; held-out stage-six equations are not used for fitting"
+    }
+  }
+}

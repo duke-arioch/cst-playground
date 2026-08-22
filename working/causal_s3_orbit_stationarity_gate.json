@@ -1,0 +1,616 @@
+{
+  "experiment": "causal S3 x J two-orbit scalar stationarity",
+  "amplitude": "sqrt(lambda_t(varpi,m))*r_L^(number of line marks)*r_T^(number of transverse marks)*A_raw",
+  "resolved_first_birth_categories": [
+    "unlinked_empty_precursor",
+    "neutral_linked_mark",
+    "line_linked_marks",
+    "transverse_linked_marks"
+  ],
+  "stationarity_log_ratios": [
+    [
+      "unlinked_empty_precursor",
+      "all_linked"
+    ],
+    [
+      "neutral_linked_mark",
+      "line_linked_marks"
+    ],
+    [
+      "neutral_linked_mark",
+      "transverse_linked_marks"
+    ]
+  ],
+  "symmetry_conventions": {
+    "explicit_action": [
+      3,
+      6
+    ],
+    "swapped_coordinate": [
+      1,
+      2
+    ]
+  },
+  "protocol": {
+    "analytical_gate": "horizon-three signed cross products",
+    "training": "all three independent H2-to-H3 resolved-cylinder ratios",
+    "holdout": "all three H4 ratios with t,r_L,r_T frozen",
+    "training_tolerance": 1e-09,
+    "holdout_max_log_ratio_residual": 0.02,
+    "nontrivial_unlinked_window": [
+      0.1,
+      0.9
+    ]
+  },
+  "horizon3_sign_gates": {
+    "explicit_action": {
+      "comparisons": {
+        "neutral_linked_mark_over_line_linked_marks": {
+          "terms": [
+            {
+              "geometry_signature": [
+                0,
+                0
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.015021867530329764
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015160068628599652
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.015021867530329764
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015160068628599652
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 2,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 2,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            }
+          ],
+          "all_nonzero_terms_have_one_sign": true
+        },
+        "neutral_linked_mark_over_transverse_linked_marks": {
+          "terms": [
+            {
+              "geometry_signature": [
+                0,
+                0
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -1.3877787807814457e-17
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -1.3877787807814457e-17
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.07552394094645848
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015021867530329778
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -1.3877787807814457e-17
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.07552394094645848
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015021867530329778
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 2,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 2,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            }
+          ],
+          "all_nonzero_terms_have_one_sign": true
+        }
+      },
+      "any_ratio_analytically_forbidden": true,
+      "scope": "one-sided coefficients prove impossibility; mixed signs only license the numerical root search"
+    },
+    "swapped_coordinate": {
+      "comparisons": {
+        "neutral_linked_mark_over_line_linked_marks": {
+          "terms": [
+            {
+              "geometry_signature": [
+                0,
+                0
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.015021867530329767
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015160068628599649
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.015021867530329771
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015160068628599649
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 2,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 2,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            }
+          ],
+          "all_nonzero_terms_have_one_sign": true
+        },
+        "neutral_linked_mark_over_transverse_linked_marks": {
+          "terms": [
+            {
+              "geometry_signature": [
+                0,
+                0
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -1.3877787807814457e-17
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -1.3877787807814457e-17
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.07552394094645849
+            },
+            {
+              "geometry_signature": [
+                1,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015021867530329764
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -1.3877787807814457e-17
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": -0.07552394094645849
+            },
+            {
+              "geometry_signature": [
+                2,
+                1
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": -0.015021867530329764
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 0,
+              "later_transverse_edge_count": 2,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 1,
+              "later_transverse_edge_count": 1,
+              "signed_cross_product_coefficient": 0.0
+            },
+            {
+              "geometry_signature": [
+                2,
+                2
+              ],
+              "later_line_edge_count": 2,
+              "later_transverse_edge_count": 0,
+              "signed_cross_product_coefficient": 0.0
+            }
+          ],
+          "all_nonzero_terms_have_one_sign": true
+        }
+      },
+      "any_ratio_analytically_forbidden": true,
+      "scope": "one-sided coefficients prove impossibility; mixed signs only license the numerical root search"
+    }
+  },
+  "candidates": [],
+  "best_candidate": null,
+  "full_GL_shared_modulus_control": {
+    "t": 0.004265131220184547,
+    "r_shared": 0.004023940161311227,
+    "training_residual": [
+      4.702638278786253e-11,
+      -1.0231972780161414e-07,
+      -1.0231972957797097e-07
+    ],
+    "training_max_absolute_residual": 1.0231972957797097e-07,
+    "passes": false
+  },
+  "reference_parameters_t_rL_rT": [
+    0.8,
+    0.7,
+    1.2
+  ],
+  "reference_fine_sewing_residuals": {
+    "explicit_action": 1.2509268882771003e-17,
+    "swapped_coordinate": 1.2509268882771003e-17
+  },
+  "coordinate_convention_probability_residual": 5.551115123125783e-17,
+  "decision": {
+    "resolved_horizon3_sign_gate_licenses_fit": false,
+    "interior_resolved_horizon3_root_found": false,
+    "two_orbit_modifier_preserves_fine_sewing": true,
+    "coordinate_conventions_give_same_probabilities": true,
+    "full_GL_shared_nonzero_modulus_control_fails": true,
+    "frozen_candidate_passes_resolved_horizon4": false,
+    "minimal_two_orbit_scalar_dynamics_certified": false,
+    "horizon5_licensed": false,
+    "multi_leg_tensor_gate_needed_next": true
+  },
+  "scope": {
+    "derived": "two edge moduli are the complete non-boundary positive scalar freedom under causal S3 x J and fine sewing",
+    "modelling_assumption": "transitive-percolation geometry t_k=t^k; causal symmetry itself does not choose numerical r_L,r_T",
+    "observable_warning": "line and transverse outcomes cannot be recombined after weakening GL(2,3), because they are distinct physical symmetry orbits"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "signed H3 cross products are inspected before the root search"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the cylinder resolves all four causal-orbit outcomes and uses three independent ratios"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "the S3 x J weakening and transitive-CSG ray are explicitly separated as symmetry input and modelling choice"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "the conjugate coordinate conventions must produce identical laws"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "dimensionless log-ratio holdout residuals and complete probabilities are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "the full-GL shared-modulus restriction is rerun as the boring control"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "no interior H3 root or any H4 residual above 0.02 rejects this minimal scalar model"
+    }
+  }
+}

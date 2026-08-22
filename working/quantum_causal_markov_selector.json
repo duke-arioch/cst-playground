@@ -1,0 +1,228 @@
+{
+  "experiment": "algebraic quantum causal-Markov selector",
+  "premortem_correction": "ordinary conditional mutual information is unavailable because permutation histories have no derived tensor-product separator; use intrinsic maximum-entropy completion under window compressions",
+  "state_definition": "rho=C/d on the forced support of each order Gram matrix",
+  "selector": "maximize von Neumann entropy subject to unit diagonal and certified local window compressions",
+  "markov_surrogate": "log(rho) lies in the linear span of local constraint observables",
+  "two_diamond": {
+    "positive": {
+      "forced_kernel_rank": 2,
+      "von_neumann": {
+        "support_dimension": 4,
+        "independent_local_constraints": 5,
+        "constraint_compatibility_residual": 1.8041124150158794e-16,
+        "constraint_residual": 2.6645352591003757e-15,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 6,
+        "root_refinement_evaluations": 13,
+        "dual_gradient_residual": 1.5265566588595902e-16,
+        "support_minimum_eigenvalue": 0.2023000308450817,
+        "von_neumann_entropy": 1.3550912431786242,
+        "exponential_locality_residual": 8.881784197001252e-16
+      },
+      "linear_entropy": {
+        "constraint_residual": 2.6645352591003757e-15,
+        "support_minimum_eigenvalue": 1.2000000000000004,
+        "von_neumann_entropy": 1.354978112609711
+      },
+      "von_vs_linear_frobenius": 0.04364001695460426,
+      "von_vs_inherited_frobenius": 0.04364001695460422
+    },
+    "negative": {
+      "forced_kernel_rank": 0,
+      "von_neumann": {
+        "support_dimension": 6,
+        "independent_local_constraints": 10,
+        "constraint_compatibility_residual": 2.237793284010081e-16,
+        "constraint_residual": 2.6645352591003757e-15,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 16,
+        "root_refinement_evaluations": 34,
+        "dual_gradient_residual": 2.498001805406602e-16,
+        "support_minimum_eigenvalue": 0.08329343945494477,
+        "von_neumann_entropy": 1.7300370985121845,
+        "exponential_locality_residual": 6.661338147750939e-16
+      },
+      "linear_entropy": {
+        "constraint_residual": 8.881784197001252e-16,
+        "support_minimum_eigenvalue": 0.5000000000000002,
+        "von_neumann_entropy": 1.729961778583275
+      },
+      "von_vs_linear_frobenius": 0.02985557895705598,
+      "von_vs_inherited_frobenius": 0.029855578957055994
+    },
+    "zero": {
+      "forced_kernel_rank": 0,
+      "von_neumann": {
+        "support_dimension": 6,
+        "independent_local_constraints": 10,
+        "constraint_compatibility_residual": 0.0,
+        "constraint_residual": 8.881784197001252e-16,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 0,
+        "root_refinement_evaluations": 31,
+        "dual_gradient_residual": 6.938893903907228e-17,
+        "support_minimum_eigenvalue": 0.16666666666666652,
+        "von_neumann_entropy": 1.791759469228055,
+        "exponential_locality_residual": 5.809900332973488e-16
+      },
+      "linear_entropy": {
+        "constraint_residual": 0.0,
+        "support_minimum_eigenvalue": 1.0,
+        "von_neumann_entropy": 1.7917594692280547
+      },
+      "von_vs_linear_frobenius": 1.3726143493662734e-15,
+      "von_vs_inherited_frobenius": 1.3726143493662734e-15
+    }
+  },
+  "three_diamond": {
+    "positive": {
+      "forced_kernel_rank": 3,
+      "von_neumann": {
+        "support_dimension": 21,
+        "independent_local_constraints": 42,
+        "constraint_compatibility_residual": 1.3877787807814457e-16,
+        "constraint_residual": 1.0658141036401503e-14,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 34,
+        "root_refinement_evaluations": 131,
+        "dual_gradient_residual": 1.3877787807814457e-16,
+        "support_minimum_eigenvalue": 0.040719539534620104,
+        "von_neumann_entropy": 3.0158767751931363,
+        "exponential_locality_residual": 1.7763568394002505e-15
+      },
+      "linear_entropy": {
+        "constraint_residual": 7.105427357601002e-15,
+        "support_minimum_eigenvalue": 0.973374835339774,
+        "von_neumann_entropy": 3.0158591560695727
+      },
+      "von_vs_linear_frobenius": 0.03398059087751143,
+      "reflection_residual": 2.6645352591003757e-15,
+      "left_window_residual": 1.0658141036401503e-14,
+      "right_window_residual": 7.993605777301127e-15,
+      "direct_one_window_maxent": {
+        "support_dimension": 21,
+        "independent_local_constraints": 24,
+        "constraint_compatibility_residual": 1.3877787807814457e-16,
+        "constraint_residual": 7.105427357601002e-15,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 18,
+        "root_refinement_evaluations": 51,
+        "dual_gradient_residual": 6.765421556309548e-17,
+        "support_minimum_eigenvalue": 0.04403935802720194,
+        "von_neumann_entropy": 3.031815528544203,
+        "exponential_locality_residual": 1.7763568394002505e-15
+      },
+      "direct_one_window_forced_kernel_rank": 3,
+      "direct_left_vs_selected_two_window": 0.26768280716790427,
+      "direct_right_vs_selected_two_window": 0.2676828071679037,
+      "direct_vs_hierarchical_frobenius": 1.0073702610126238
+    },
+    "negative": {
+      "forced_kernel_rank": 0,
+      "von_neumann": {
+        "support_dimension": 24,
+        "independent_local_constraints": 62,
+        "constraint_compatibility_residual": 5.898059818321144e-17,
+        "constraint_residual": 7.105427357601002e-15,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 42,
+        "root_refinement_evaluations": 253,
+        "dual_gradient_residual": 8.586881206085195e-17,
+        "support_minimum_eigenvalue": 0.02081050772315348,
+        "von_neumann_entropy": 3.157545753607696,
+        "exponential_locality_residual": 6.217248937900877e-15
+      },
+      "linear_entropy": {
+        "constraint_residual": 1.1102230246251565e-15,
+        "support_minimum_eigenvalue": 0.4994581938725184,
+        "von_neumann_entropy": 3.1575367335401268
+      },
+      "von_vs_linear_frobenius": 0.02200074058643085,
+      "reflection_residual": 3.552713678800501e-15,
+      "left_window_residual": 4.718447854656915e-15,
+      "right_window_residual": 7.105427357601002e-15,
+      "direct_one_window_maxent": {
+        "support_dimension": 24,
+        "independent_local_constraints": 30,
+        "constraint_compatibility_residual": 3.903127820947816e-16,
+        "constraint_residual": 1.7763568394002505e-14,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 26,
+        "root_refinement_evaluations": 125,
+        "dual_gradient_residual": 4.5218757440641335e-17,
+        "support_minimum_eigenvalue": 0.020832922143113265,
+        "von_neumann_entropy": 3.1593414149143335,
+        "exponential_locality_residual": 5.329070518200751e-15
+      },
+      "direct_one_window_forced_kernel_rank": 0,
+      "direct_left_vs_selected_two_window": 0.0618343049330321,
+      "direct_right_vs_selected_two_window": 0.06183430493303255,
+      "direct_vs_hierarchical_frobenius": 0.294641674098083
+    },
+    "zero": {
+      "forced_kernel_rank": 0,
+      "von_neumann": {
+        "support_dimension": 24,
+        "independent_local_constraints": 62,
+        "constraint_compatibility_residual": 5.174857383651118e-18,
+        "constraint_residual": 6.217248937900877e-15,
+        "optimizer_success": true,
+        "optimizer_message": "`xtol` termination condition is satisfied.",
+        "optimizer_iterations": 0,
+        "root_refinement_evaluations": 200,
+        "dual_gradient_residual": 6.319423320612389e-17,
+        "support_minimum_eigenvalue": 0.04166666666666657,
+        "von_neumann_entropy": 3.178053830347946,
+        "exponential_locality_residual": 4.884981308350689e-15
+      },
+      "linear_entropy": {
+        "constraint_residual": 8.881784197001252e-16,
+        "support_minimum_eigenvalue": 0.999999999999998,
+        "von_neumann_entropy": 3.1780538303479453
+      },
+      "von_vs_linear_frobenius": 6.578117802514971e-15,
+      "reflection_residual": 1.4432899320127035e-15,
+      "left_window_residual": 5.329070518200751e-15,
+      "right_window_residual": 7.105427357601002e-15,
+      "direct_one_window_maxent": {
+        "support_dimension": 24,
+        "independent_local_constraints": 30,
+        "constraint_compatibility_residual": 0.0,
+        "constraint_residual": 0.0,
+        "optimizer_success": true,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "optimizer_iterations": 0,
+        "root_refinement_evaluations": 341,
+        "dual_gradient_residual": 5.204170427930421e-17,
+        "support_minimum_eigenvalue": 0.041666666666666664,
+        "von_neumann_entropy": 3.1780538303479453,
+        "exponential_locality_residual": 8.43769498715119e-15
+      },
+      "direct_one_window_forced_kernel_rank": 0,
+      "direct_left_vs_selected_two_window": 6.661338147750939e-16,
+      "direct_right_vs_selected_two_window": 6.661338147750939e-16,
+      "direct_vs_hierarchical_frobenius": 6.897203291427409e-15
+    }
+  },
+  "decision": {
+    "ordinary_tensor_cmi_is_intrinsic": false,
+    "unique_von_neumann_maximum_entropy_completions_found": true,
+    "maximum_gate_residual": 1.7763568394002505e-14,
+    "generalized_exponential_markov_locality_passes": true,
+    "hierarchical_window_constraints_pass": true,
+    "direct_maxent_is_projectively_consistent": false,
+    "entropy_choice_changes_completion": true,
+    "maximum_von_neumann_vs_linear_distance": 0.04364001695460426,
+    "selector_derived_from_bell_causality": false,
+    "fundamental_parameter_free_selection_established": false
+  },
+  "scope": "finite order-Gram completion only; maximum entropy is tested as an explicit candidate axiom and is not derived from CST Bell causality"
+}

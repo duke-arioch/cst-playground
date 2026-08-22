@@ -1,0 +1,173 @@
+{
+  "experiment": "global decorated-CST event completeness",
+  "chain_completeness_operator": {
+    "parent_dimension": 9,
+    "event_Kraus_count": 19,
+    "child_dimension": 135,
+    "offdiagonal_residual": 0.0,
+    "diagonal_vs_direct_strength_residual": 8.881784197001252e-16,
+    "diagonal": [
+      3.323870583132873,
+      4.814932148130744,
+      4.814932148130744,
+      4.814932148130744,
+      4.814932148130744,
+      4.814932148130744,
+      4.814932148130744,
+      4.814932148130744,
+      4.814932148130744
+    ],
+    "best_scalar": 4.649258640908759,
+    "best_scalar_residual": 1.3253880577758856
+  },
+  "reachable_stage_strengths": {
+    "1": {
+      "state_count": 1,
+      "minimum": 2.1619352915664365,
+      "maximum": 2.1619352915664365,
+      "range": 0.0,
+      "distinct_rounded": [
+        2.161935291566
+      ],
+      "by_geometry": {
+        "0": {
+          "count": 1,
+          "minimum": 2.1619352915664365,
+          "maximum": 2.1619352915664365,
+          "range": 0.0
+        }
+      }
+    },
+    "2": {
+      "state_count": 10,
+      "minimum": 3.323870583132873,
+      "maximum": 4.814932148130745,
+      "range": 1.4910615649978718,
+      "distinct_rounded": [
+        3.323870583133,
+        4.794691949556,
+        4.814932148131
+      ],
+      "by_geometry": {
+        "0": {
+          "count": 1,
+          "minimum": 4.79469194955616,
+          "maximum": 4.79469194955616,
+          "range": 0.0
+        },
+        "2": {
+          "count": 9,
+          "minimum": 3.323870583132873,
+          "maximum": 4.814932148130745,
+          "range": 1.4910615649978718
+        }
+      }
+    },
+    "3": {
+      "state_count": 181,
+      "minimum": 4.4858058746993095,
+      "maximum": 14.088381056613713,
+      "range": 9.602575181914403,
+      "distinct_rounded": [
+        4.485805874699,
+        5.956627241123,
+        5.976867439697,
+        6.722398222196,
+        7.427448607546,
+        8.869763480909,
+        10.918094273744,
+        11.76265952212,
+        14.054694178434,
+        14.088381056614
+      ],
+      "by_geometry": {
+        "0": {
+          "count": 1,
+          "minimum": 10.918094273743606,
+          "maximum": 10.918094273743606,
+          "range": 0.0
+        },
+        "6": {
+          "count": 45,
+          "minimum": 5.956627241122597,
+          "maximum": 14.088381056613713,
+          "range": 8.131753815491116
+        },
+        "32": {
+          "count": 9,
+          "minimum": 7.427448607545884,
+          "maximum": 11.762659522119982,
+          "range": 4.335210914574098
+        },
+        "36": {
+          "count": 45,
+          "minimum": 5.956627241122597,
+          "maximum": 14.088381056613713,
+          "range": 8.131753815491116
+        },
+        "38": {
+          "count": 81,
+          "minimum": 4.4858058746993095,
+          "maximum": 6.7223982221961185,
+          "range": 2.236592347496809
+        }
+      }
+    }
+  },
+  "positive_CSG_weight_obstruction": {
+    "one_link_Z_neutral": 1.1619352915664347,
+    "one_link_Z_nonneutral": 1.9074660740653706,
+    "difference": 0.7455307824989359,
+    "chain_formula": "a_empty+(a_left+a_full) Z(q)",
+    "constant_with_active_linked_births": false,
+    "reason": "nonnegative a_left+a_full can vanish only when both marked linked birth families are suppressed"
+  },
+  "globally_normalized_shared_parent_square": {
+    "initial_total_strength": 2.1619352915664365,
+    "raw_amplitude_residual": 1.3877787807814457e-17,
+    "normalized_amplitude_residual": 0.008977037319781889,
+    "normalized_probability_residual": 0.000872308546940733,
+    "worst_witness": {
+      "first_mark": [
+        0,
+        0
+      ],
+      "second_mark": [
+        0,
+        2
+      ],
+      "left_amplitude": [
+        -0.02653703310004292,
+        -0.04596348961141133
+      ],
+      "right_amplitude": [
+        -0.022048514440151972,
+        -0.038189147241759244
+      ],
+      "left_probability": 0.0028168565030110906,
+      "right_probability": 0.0019445479560703577,
+      "left_intermediate_total": 3.323870583132873,
+      "right_intermediate_total": 4.814932148130745
+    }
+  },
+  "decision": {
+    "global_chain_completeness_operator_diagonal": true,
+    "global_chain_completeness_is_scalar": false,
+    "stage_only_normalization_exists_through_stage3": false,
+    "positive_charge_independent_CSG_weights_can_repair_chain": false,
+    "raw_V_square": true,
+    "globally_normalized_V_square": false,
+    "external_no_event_completion_avoided": true,
+    "global_event_completeness_gate": false
+  },
+  "premortem": {
+    "analytical_test_first": "the fixed chain formula proves positive geometry-only weights cannot remove charge dependence",
+    "observable": "sum K_e^dagger K_e over every legal raw birth record",
+    "new_assumption": "no rejection/no-event Kraus or external clock is inserted",
+    "algorithm": "exact reachable-state enumeration",
+    "effect_size": "operator and V-square residuals reported",
+    "alternative_explanation": "raw V-square control isolates normalization, not amplitudes",
+    "falsifier": "non-scalar completeness inside one geometry rejects a stage-only Markov normalization"
+  },
+  "interpretation": "Summing all legal births removes neither charge dependence nor the path defect.  The raw amplitudes remain covariant, but their squared norm is not a CSG-style stage scalar.  Operator-valued normalization reproduces the same intermediate-state defect; a no-event completion would add new clock dynamics."
+}

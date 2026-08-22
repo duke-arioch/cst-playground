@@ -1,0 +1,66 @@
+{
+  "experiment": "equivariant dual cohomology and minimal shared-edge memory",
+  "dual_classification": {
+    "strict_equivariant_representatives": 243,
+    "minimum_support": 1,
+    "sparse_representatives": 3,
+    "canonical_representative": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "all_cohomologous_mod_charge": true,
+    "joint_rank": 7,
+    "joint_read_count": 2187
+  },
+  "memory_theorem": {
+    "one_m2_best_adjoint_kernel": 3,
+    "one_m2_faithful_representations": 0,
+    "minimum_faithful_matrix_dimension": 3,
+    "m3_kernel": [
+      [
+        0,
+        0
+      ]
+    ],
+    "two_qubit_kernel": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "two_memory_sewing": {
+    "eta_benchmark": 0.7071067811865475,
+    "kraus_order_residual": 0.0,
+    "cp_order_residual": 0.0,
+    "joint_tp_residual": 4.440892098500626e-16,
+    "cycle_swap_covariance": 2.1862721678938584e-18,
+    "unequal_eta_swap_defect": 0.06031273733257033,
+    "joint_outcomes": 9,
+    "mutual_information_bits": 0.3355872842261477
+  },
+  "single_m2_control": {
+    "kraus_commutator": 0.08455098936288136,
+    "cp_map_order_defect": 0.043985120527742755,
+    "sewing_eta_grid_values": [
+      0.0
+    ]
+  },
+  "verdict": "The read obstruction is coordinate, not a loss of H1: a unique cycle-exchange-equivariant dual cohomology class resolves all nine histories per fixed charge. The genuine obstruction is memory: one M2 cannot faithfully carry Z3^2 and outcome sewing forces eta=0. One Fibonacci tube-right qubit per independent cycle gives exact outcome-resolved sewing and cycle exchange forces their eta values to agree, though it does not fix the common value."
+}

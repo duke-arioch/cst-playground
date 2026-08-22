@@ -1,0 +1,424 @@
+{
+  "experiment": "exact-distribution numerical 4-to-3 thinning classification",
+  "scope": "unlabeled distributions exact at each coupling point; constrained multistart optimization numerical",
+  "target_relation_densities": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.7
+  ],
+  "unlabeled_class_codes": [
+    0,
+    1,
+    3,
+    10,
+    11
+  ],
+  "rows": [
+    {
+      "relation_density": 0.05,
+      "closure": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          1.131366320807128e-07,
+          3.5956629706002684e-07,
+          0.11110990832092188
+        ],
+        "target_couplings": [
+          1.0,
+          3.4673494763667605e-07,
+          0.08108055713165924
+        ],
+        "source_moments": {
+          "relation_density": 0.049999999999995055,
+          "link_density": 0.04999998235768389,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "squared_probability_residual": 8.302138172269894e-18,
+        "unlabeled_TV": 2.5952261872992393e-09,
+        "source_unlabeled_probabilities": [
+          0.9249995326453119,
+          9.61172859763522e-07,
+          1.1578451966301382e-13,
+          0.07499947971824432,
+          2.6463468406697967e-08
+        ],
+        "target_unlabeled_probabilities": [
+          0.9249995342244025,
+          9.621889951897437e-07,
+          1.1120818362123393e-13,
+          0.07499947758143985,
+          2.600505114016223e-08
+        ]
+      },
+      "fixed_point": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          0.05259378214559679,
+          0.0014144245385241396,
+          1.1253517471925912e-07
+        ],
+        "target_couplings": [
+          1.0,
+          0.05259378214559679,
+          0.0014144245385241396
+        ],
+        "source_moments": {
+          "relation_density": 0.04999999999999994,
+          "link_density": 0.04840255283340974,
+          "normalization_residual": 1.1102230246251565e-16
+        },
+        "squared_probability_residual": 2.932407634664552e-09,
+        "unlabeled_TV": 5.419902999178239e-05,
+        "source_unlabeled_probabilities": [
+          0.8584951875854454,
+          0.13543559560795917,
+          0.002416627262033004,
+          0.0012266187657128157,
+          0.0024259707788496783
+        ],
+        "target_unlabeled_probabilities": [
+          0.8585147346817908,
+          0.1354576107739168,
+          0.002374742690335475,
+          0.0012143043074184662,
+          0.0024386075465383013
+        ]
+      }
+    },
+    {
+      "relation_density": 0.1,
+      "closure": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          0.00043313480081310973,
+          3.6735558739528524e-07,
+          0.24910557046944642
+        ],
+        "target_couplings": [
+          1.0,
+          0.00043330673330165047,
+          0.17581384372026435
+        ],
+        "source_moments": {
+          "relation_density": 0.10000000000000002,
+          "link_density": 0.09995676208612973,
+          "normalization_residual": 0.0
+        },
+        "squared_probability_residual": 5.167567451501081e-18,
+        "unlabeled_TV": 2.177218859690323e-09,
+        "source_unlabeled_probabilities": [
+          0.8494803099312634,
+          0.0011042556955927292,
+          1.5951014854250132e-07,
+          0.14935039930487495,
+          6.487555812010636e-05
+        ],
+        "target_unlabeled_probabilities": [
+          0.8494803111881402,
+          0.0011042566159350075,
+          1.5949394232584446e-07,
+          0.1493503986746732,
+          6.487402730934764e-05
+        ]
+      },
+      "fixed_point": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          0.11079822559897705,
+          0.006425962033162084,
+          1.1253517471925912e-07
+        ],
+        "target_couplings": [
+          1.0,
+          0.11079822559897705,
+          0.006425962033162084
+        ],
+        "source_moments": {
+          "relation_density": 0.10000000000000026,
+          "link_density": 0.09385893600935724,
+          "normalization_residual": 1.1102230246251565e-16
+        },
+        "squared_probability_residual": 1.454296992430479e-07,
+        "unlabeled_TV": 0.00037370058189801656,
+        "source_unlabeled_probabilities": [
+          0.7329642405712596,
+          0.243511568240352,
+          0.009299623293528802,
+          0.004784518511987362,
+          0.009440049382872176
+        ],
+        "target_unlabeled_probabilities": [
+          0.733092082809294,
+          0.24367590592778443,
+          0.008999619332673923,
+          0.004710821890944238,
+          0.009521570039303361
+        ]
+      }
+    },
+    {
+      "relation_density": 0.2,
+      "closure": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          2.621313868331467e-07,
+          2.7271325964263093e-06,
+          0.6666573394876132
+        ],
+        "target_couplings": [
+          1.0,
+          1.8329602018459953e-06,
+          0.4285683598958881
+        ],
+        "source_moments": {
+          "relation_density": 0.20000000000000404,
+          "link_density": 0.19999958395943293,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "squared_probability_residual": 7.339367927266597e-15,
+        "unlabeled_TV": 7.417616816218826e-08,
+        "source_unlabeled_probabilities": [
+          0.6999984005183,
+          3.823024330477329e-06,
+          2.8154164941969872e-12,
+          0.2999971523936125,
+          6.240609419089761e-07
+        ],
+        "target_unlabeled_probabilities": [
+          0.6999984242808863,
+          3.849207759185317e-06,
+          2.3518148770744965e-12,
+          0.2999971766237655,
+          5.498852372324029e-07
+        ]
+      },
+      "fixed_point": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          0.24736137667356536,
+          0.03357939249070887,
+          1.1253517471925931e-07
+        ],
+        "target_couplings": [
+          1.0,
+          0.24736137667356536,
+          0.03357939249070887
+        ],
+        "source_moments": {
+          "relation_density": 0.19999999999999998,
+          "link_density": 0.17712052323505809,
+          "normalization_residual": 0.0
+        },
+        "squared_probability_residual": 5.657365838954334e-06,
+        "unlabeled_TV": 0.002188267863439966,
+        "source_unlabeled_probabilities": [
+          0.5239413672609907,
+          0.38813812542754117,
+          0.034029208552655406,
+          0.01787043880929022,
+          0.03602085994952252
+        ],
+        "target_unlabeled_probabilities": [
+          0.5245640028494578,
+          0.3892706216947138,
+          0.03209683896032636,
+          0.01761454053817927,
+          0.03645399595732271
+        ]
+      }
+    },
+    {
+      "relation_density": 0.4,
+      "closure": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 17,
+        "source_couplings": [
+          1.0,
+          0.0004009852379041618,
+          1.1253521763825882e-07,
+          3.9927971943805227
+        ],
+        "target_couplings": [
+          1.0,
+          0.0004009977991990772,
+          1.498947760986459
+        ],
+        "source_moments": {
+          "relation_density": 0.39999999999999925,
+          "link_density": 0.3998397580116886,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "squared_probability_residual": 4.7024304544711134e-17,
+        "unlabeled_TV": 5.904094244851299e-09,
+        "source_unlabeled_probabilities": [
+          0.39987968839096555,
+          0.0004810504124927852,
+          6.430437955276189e-08,
+          0.5993987696977403,
+          0.0002404271944216474
+        ],
+        "target_unlabeled_probabilities": [
+          0.3998796920781494,
+          0.0004810526294032277,
+          6.430034856320787e-08,
+          0.5993987691044966,
+          0.0002404218876021022
+        ]
+      },
+      "fixed_point": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          0.6502990073713231,
+          0.24285539024194586,
+          0.003788657153808243
+        ],
+        "target_couplings": [
+          1.0,
+          0.6502990073713231,
+          0.24285539024194586
+        ],
+        "source_moments": {
+          "relation_density": 0.4000000000000001,
+          "link_density": 0.3178644424631328,
+          "normalization_residual": 0.0
+        },
+        "squared_probability_residual": 0.0001404126948270084,
+        "unlabeled_TV": 0.009931033923222737,
+        "source_unlabeled_probabilities": [
+          0.2384391033747787,
+          0.45871683493603765,
+          0.11048009566673311,
+          0.056768924336855604,
+          0.13559504168559497
+        ],
+        "target_unlabeled_probabilities": [
+          0.23823939394234941,
+          0.46478052419236626,
+          0.10074877117593965,
+          0.05785772098687393,
+          0.13837358970247077
+        ]
+      }
+    },
+    {
+      "relation_density": 0.7,
+      "closure": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          0.6667048025557374,
+          0.22224700525361837,
+          162754.79141900392
+        ],
+        "target_couplings": [
+          1.0,
+          0.666704379265312,
+          7.888522402274961
+        ],
+        "source_moments": {
+          "relation_density": 0.700000000000001,
+          "link_density": 0.5173876759498278,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "squared_probability_residual": 7.675986256853746e-14,
+        "unlabeled_TV": 2.6603530602596626e-07,
+        "source_unlabeled_probabilities": [
+          0.05869606204813008,
+          0.11739846533757177,
+          0.026090259887436972,
+          0.4630246232930273,
+          0.33479058943383405
+        ],
+        "target_unlabeled_probabilities": [
+          0.05869599533914293,
+          0.1173986314138288,
+          0.026090060561117963,
+          0.4630246741566557,
+          0.3347906385292545
+        ]
+      },
+      "fixed_point": {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "feasible_starts": 18,
+        "source_couplings": [
+          1.0,
+          2.447492808926377,
+          2.6660639123692413,
+          1.9269420364803187
+        ],
+        "target_couplings": [
+          1.0,
+          2.447492808926377,
+          2.6660639123692413
+        ],
+        "source_moments": {
+          "relation_density": 0.7000000000000067,
+          "link_density": 0.46896173542342573,
+          "normalization_residual": 2.220446049250313e-16
+        },
+        "squared_probability_residual": 0.00034034665623274083,
+        "unlabeled_TV": 0.019976518836917374,
+        "source_unlabeled_probabilities": [
+          0.03922031039507246,
+          0.2372040869534079,
+          0.21055384293113294,
+          0.09737705197681293,
+          0.4156447077435736
+        ],
+        "target_unlabeled_probabilities": [
+          0.033882045501940246,
+          0.24877818815314517,
+          0.20296094217418534,
+          0.09033169878997548,
+          0.4240471253807538
+        ]
+      }
+    }
+  ],
+  "decision": {
+    "closure_found_at_all_tested_densities": false,
+    "fixed_point_found_at_any_nondegenerate_density": false,
+    "closure_pass_vector": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "fixed_pass_vector": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "global_classification_proved": false
+  }
+}

@@ -319,7 +319,7 @@ question, not yet as a new coupling of the completed theory.  The next test is
 whether F/pentagon descent or additional legal shellings fill the canonical
 hexagon.  If neither does, \(\zeta\) is a candidate defect/twist parameter.
 
-### Elementary kernel consistency fills the hole
+### Elementary kernel consistency fills the support-complete hole
 
 `fusion_t3_hexagon_test.py` answers that next test on the sphere web.  It first
 constructs an exact phase representative over \(\mathbb F_{101}\): after
@@ -359,18 +359,67 @@ span: no infinitesimal representative of the nontrivial holonomy survives
 elementary 1-to-3 kernel consistency modulo configuration and closure
 potentials.
 
-Therefore, on this finite sphere web:
+`fusion_t3_exact_converse.py` upgrades this to an exact multiplicative result.
+A spanning-tree basis identifies the integral cycle lattice with
+\(\mathbb Z^{3438}\).  Unit-pivot elimination gives 3437 pivots and no
+residual rows for the canonical parallel/rectangle lattice, and 3438 pivots
+after the hexagon is adjoined.  Hence the quotient is exactly \(\mathbb Z\),
+with no Smith torsion, and the hexagon is primitive.
 
-> **PBC + closure covariance + full elementary kernel consistency imply the
-> categorical read-local normal form.**
+The primitive multiplicative law reduces the full-density pullbacks to nine
+patterns in three nonzero closure sums \(A,B,C\):
 
-No independent F/pentagon identity is needed to fill the scalar support hole
-at this stage.  The qualification is essential: the result uses the
+\[
+ (A,A),(A,B),(A,C),
+ (B,A),(B,B),(B,\zeta^{-1}C),
+ (C,A),(C,\zeta B),(C,C).
+\]
+
+If \(k\) is the nonzero E/F rate ratio, the first row forces \(k=1\) and
+\(A=B=C\); the twisted pattern then forces \(\zeta=1\).  Therefore:
+
+> **Support-complete PBC + nonzero-rate full-density elementary kernel
+> consistency imply the exact multiplicative categorical read-local normal
+> form on this finite sphere web.**
+
+Here support-complete PBC explicitly means every canonical parallel equality
+and every support-allowed configuration/closure rectangle.  This hypothesis
+is stronger than the currently sampled physical spectator comparisons.  The
+tangent ranks are 3014 for sampled PBC plus parallel covariance, 3721 after
+kernel rows, and 4069 after maximal support rectangles.  Thus the exact
+algebraic gap is closed, but a legal shelling/spectator derivation of support
+completeness remains open.
+
+No independent F/pentagon identity is needed to fill the scalar support hole.
+The density qualification is essential: the result uses the
 full-edge-density 1-to-3 recursion identified in
 `fusion_selection_exponents.py`.  If the theory retains only the currently
 tested half-density 3-to-1 restriction maps, the 1-to-3 consistency rows are
 absent and the holonomy remains unclassified.  The density/stage-definition
 fork is therefore physically consequential, not presentational.
+
+### Geometric completion by relative coning
+
+`fusion_t3_geometric_completion.py` extracts the remaining deficit under the
+actually sampled premise.  Physical edge-disjoint PBC plus canonical parallel
+covariance has rank 3014; adding the full-density kernel rows gives 3721;
+support completion gives 4069.  An exact basis has 348 rectangles, all between
+different ancestral label branches in the `after_R` context.
+
+For every marked event face, the complement in the boundary sphere is a
+triangulated disk.  Coning a triangle shelling of that disk gives a legal
+append-only shell of one-, two-, and three-face tetrahedron attachments.  It
+buries every background label outside the read face and ends on a canonical
+tetrahedral sphere.  Event-first and shell-first yield the identical final
+complex in all five marked contexts.
+
+The construction proves support completeness under **closure-preserving
+relative-shell invariance**: spectators may condition on fixed labels in the
+minimal read boundary but may neither change those labels nor create data read
+by the protected event.  This is a Markov-boundary extension of strict
+edge-disjoint PBC.  With it, the exact multiplicative normal-form theorem is
+geometrically complete.  Without it, the 348-direction physical-web deficit
+remains and must not be hidden inside the phrase “Bell causality.”
 
 ## 7. Categorical descent after PBC
 

@@ -1,0 +1,144 @@
+{
+  "experiment": "three-diamond decoherence-functional associativity",
+  "history_space": "24 orders of A,B,C,D x global Z3^4 interface",
+  "four_interface_joint": "p(aaaa)=p_high; p(h0,h1,h2,h3)=p_low/4 when every adjacent pair differs; zero otherwise",
+  "order_extensions": {
+    "positive": {
+      "target_eigenvalues": [
+        -5.721447125794682e-16,
+        -3.0043730333731136e-16,
+        1.1999999999999995,
+        1.2000000000000002,
+        1.453589838486225,
+        2.1464101615137756
+      ],
+      "target_nullity": 2,
+      "forced_global_kernel_rank": 3,
+      "allowed_global_support_dimension": 21,
+      "linear_residual_after_forced_kernel": 2.1316282072803006e-14,
+      "least_squares_minimum_eigenvalue": -4.938293415255204e-16,
+      "constraint_residual": 8.881784197001252e-15,
+      "minimum_eigenvalue_on_allowed_support": 0.9747954261272163,
+      "global_minimum_eigenvalue": -2.440649084805921e-16,
+      "iterations": 2,
+      "diagonal_residual": 2.1094237467877974e-15
+    },
+    "negative": {
+      "target_eigenvalues": [
+        0.4999999999999997,
+        0.8749999999999997,
+        0.8749999999999999,
+        0.8749999999999999,
+        1.25,
+        1.6249999999999996
+      ],
+      "target_nullity": 0,
+      "forced_global_kernel_rank": 0,
+      "allowed_global_support_dimension": 24,
+      "linear_residual_after_forced_kernel": 6.661338147750939e-15,
+      "least_squares_minimum_eigenvalue": 0.5000000000000001,
+      "constraint_residual": 7.549516567451064e-15,
+      "minimum_eigenvalue_on_allowed_support": 0.500000000000002,
+      "global_minimum_eigenvalue": 0.500000000000002,
+      "iterations": 2,
+      "diagonal_residual": 3.552713678800501e-15
+    },
+    "zero": {
+      "target_eigenvalues": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_nullity": 0,
+      "forced_global_kernel_rank": 0,
+      "allowed_global_support_dimension": 24,
+      "linear_residual_after_forced_kernel": 8.659739592076221e-15,
+      "least_squares_minimum_eigenvalue": 0.9999999999999937,
+      "constraint_residual": 0.0,
+      "minimum_eigenvalue_on_allowed_support": 1.0,
+      "global_minimum_eigenvalue": 1.0,
+      "iterations": 1,
+      "diagonal_residual": 0.0
+    }
+  },
+  "reflection_residual": 2.7755575615628914e-15,
+  "nonuniqueness": {
+    "two_diamond_alternative_extension_residual": 3.9968028886505635e-15,
+    "two_diamond_alternative_support_minimum_eigenvalue": 0.4992710889586681,
+    "two_diamond_alternative_iterations": 2,
+    "global_homogeneous_symmetric_dimension": 237,
+    "global_reflection_invariant_null_residual": 8.465450562766819e-16,
+    "global_perturbation_size": 0.1,
+    "global_perturbed_minimum_eigenvalue": 0.49758751267445145
+  },
+  "rows": [
+    {
+      "scale": 0.1,
+      "four_joint_normalization_residual": 0.0,
+      "four_joint_support_size": 27,
+      "left_associative_joint_residual": 0.0,
+      "right_associative_joint_residual": 0.0,
+      "two_sewing_orders_residual": 0.0,
+      "left_two_diamond_pullback_residual": 1.0408340855860843e-16,
+      "right_two_diamond_pullback_residual": 8.326672684688674e-17,
+      "three_one_diamond_pullback_residuals": [
+        2.0816681711721685e-16,
+        2.498001805406602e-16,
+        1.942890293094024e-16
+      ],
+      "kernel_normalization_residual": 1.5543122344752192e-15,
+      "minimum_eigenvalue": -3.7300033004150294e-18,
+      "maximum_offdiagonal": 0.005933993379155921
+    },
+    {
+      "scale": 0.57,
+      "four_joint_normalization_residual": 2.220446049250313e-16,
+      "four_joint_support_size": 27,
+      "left_associative_joint_residual": 2.7755575615628914e-17,
+      "right_associative_joint_residual": 2.7755575615628914e-17,
+      "two_sewing_orders_residual": 0.0,
+      "left_two_diamond_pullback_residual": 8.326672684688674e-17,
+      "right_two_diamond_pullback_residual": 6.245004513516506e-17,
+      "three_one_diamond_pullback_residuals": [
+        1.5265566588595902e-16,
+        1.8041124150158794e-16,
+        1.3183898417423734e-16
+      ],
+      "kernel_normalization_residual": 2.220446049250313e-16,
+      "minimum_eigenvalue": -1.0148318974592521e-18,
+      "maximum_offdiagonal": 0.004500749209403119
+    },
+    {
+      "scale": 2.0,
+      "four_joint_normalization_residual": 0.0,
+      "four_joint_support_size": 27,
+      "left_associative_joint_residual": 0.0,
+      "right_associative_joint_residual": 0.0,
+      "two_sewing_orders_residual": 0.0,
+      "left_two_diamond_pullback_residual": 4.85722573273506e-17,
+      "right_two_diamond_pullback_residual": 3.8163916471489756e-17,
+      "three_one_diamond_pullback_residuals": [
+        1.0408340855860843e-16,
+        1.1102230246251565e-16,
+        8.326672684688674e-17
+      ],
+      "kernel_normalization_residual": 8.881784197001252e-16,
+      "minimum_eigenvalue": -2.040890485476836e-18,
+      "maximum_offdiagonal": 0.002683638203160182
+    }
+  ],
+  "decision": {
+    "three_diamond_associative_extension_exists": true,
+    "maximum_gate_residual": 8.881784197001252e-15,
+    "both_two_diamond_windows_recovered": true,
+    "shared_middle_diamond_path_independent": true,
+    "strongly_positive": true,
+    "two_diamond_invisible_perturbation_extends": true,
+    "associativity_selects_unique_global_kernel": false,
+    "geometric_backreaction_established": false
+  },
+  "scope": "associative/projective consistency through three adjacent decorated diamonds; no uniqueness and no competition between different geometric children"
+}

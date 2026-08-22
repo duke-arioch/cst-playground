@@ -1,0 +1,77 @@
+{
+  "experiment": "coherent positive MPO bond-9 completion search",
+  "parameterization": "rank-9 factorization of the second canonical Lehmer unfolding; two-diamond matrix varies inside the full coherent affine cone",
+  "acceptance": "independent positivity, symmetry, diagonal, local-window, reflection and singular-rank residuals below 2e-8",
+  "rows": {
+    "positive": {
+      "attempts": [
+        {
+          "antisymmetry_residual": 0.0,
+          "c4_diagonal_residual": 2.1320726230178444e-05,
+          "two_window_agreement_residual": 9.411398942837934e-06,
+          "c3_diagonal_residual": 1.6733663412038524e-05,
+          "left_local_residual": 0.00014797358083828982,
+          "right_local_residual": 0.00016638747380781638,
+          "reflection_residual": 9.496656907748147e-06,
+          "c4_minimum_eigenvalue": -6.07809694869675e-05,
+          "c3_minimum_eigenvalue": 6.0378289269596276e-05,
+          "unfolding_rank": 9,
+          "largest_discarded_singular_value": 5.734208815537576e-16,
+          "c3_mpo_ranks": [
+            4
+          ],
+          "c4_mpo_ranks": [
+            4,
+            9
+          ],
+          "loss": 2.9930532117999394e-07,
+          "maximum_gate_residual": 0.00016638747380781638,
+          "pass": false,
+          "initial_maximum_gate_residual": 0.04508823090177469,
+          "parity_bond_split": [
+            6,
+            3
+          ],
+          "seed": 0
+        }
+      ],
+      "best": {
+        "antisymmetry_residual": 0.0,
+        "c4_diagonal_residual": 2.1320726230178444e-05,
+        "two_window_agreement_residual": 9.411398942837934e-06,
+        "c3_diagonal_residual": 1.6733663412038524e-05,
+        "left_local_residual": 0.00014797358083828982,
+        "right_local_residual": 0.00016638747380781638,
+        "reflection_residual": 9.496656907748147e-06,
+        "c4_minimum_eigenvalue": -6.07809694869675e-05,
+        "c3_minimum_eigenvalue": 6.0378289269596276e-05,
+        "unfolding_rank": 9,
+        "largest_discarded_singular_value": 5.734208815537576e-16,
+        "c3_mpo_ranks": [
+          4
+        ],
+        "c4_mpo_ranks": [
+          4,
+          9
+        ],
+        "loss": 2.9930532117999394e-07,
+        "maximum_gate_residual": 0.00016638747380781638,
+        "pass": false,
+        "initial_maximum_gate_residual": 0.04508823090177469,
+        "parity_bond_split": [
+          6,
+          3
+        ],
+        "seed": 0
+      }
+    }
+  },
+  "decision": {
+    "target_bond": 9,
+    "positive_target_bond_completion_found": false,
+    "negative_target_bond_completion_found": null,
+    "full_quantum_target_bond_completion_found": false,
+    "failure_is_a_no_go": false
+  },
+  "scope": "constructive nonconvex search; a pass is an explicit certificate, while failure of all starts is not a mathematical impossibility proof"
+}

@@ -1,0 +1,117 @@
+{
+  "experiment": "M9 archive to causal-interchanger bridge",
+  "Weyl_convention": "W_(f,p)=X^f Z^p",
+  "archive_cocycle": "sigma((f,p),(f',p'))=omega^(p f')",
+  "connection_class_residuals": {
+    "0": 1.7320508075688774,
+    "1": 6.497413668604471e-16,
+    "2": 1.7320508075688772
+  },
+  "selected_oriented_class": 1,
+  "orientation_conjugate_class": 2,
+  "cocycle_residual": 4.710277376051325e-16,
+  "commutator_bicharacter": {
+    "formula": "omega^(p f'-p' f)",
+    "alternating_form_residual": 5.551115123125783e-16,
+    "distance_from_trivial": 1.7320508075688776,
+    "orientation_conjugation_residual": 6.473657049138938e-16
+  },
+  "compressor_naturality": {
+    "probability_commutativity_residual": 3.469446951953614e-18,
+    "compressor_exchange_residual": 2.220446049250313e-16,
+    "interchanger_unitarity_residual": 4.443382351128577e-16
+  },
+  "physical_support": {
+    "active_labels": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "active_noncommuting_ordered_pairs": 24,
+    "largest_noncommuting_pair_weight": 0.0007211414003406895,
+    "example": {
+      "left": [
+        1,
+        0
+      ],
+      "right": [
+        1,
+        1
+      ],
+      "joint_weight": 0.0007211414003406894,
+      "phase": [
+        -0.5000000000000001,
+        -0.8660254037844387
+      ]
+    },
+    "noncommuting_mass_under_blocking": [
+      {
+        "events": 1,
+        "noncommuting_pair_mass": 0.012995370703535791
+      },
+      {
+        "events": 2,
+        "noncommuting_pair_mass": 0.044471120525686435
+      },
+      {
+        "events": 4,
+        "noncommuting_pair_mass": 0.13126306955991854
+      },
+      {
+        "events": 8,
+        "noncommuting_pair_mass": 0.29971025441019883
+      },
+      {
+        "events": 16,
+        "noncommuting_pair_mass": 0.4811062742648367
+      },
+      {
+        "events": 32,
+        "noncommuting_pair_mass": 0.5709254261087935
+      },
+      {
+        "events": 64,
+        "noncommuting_pair_mass": 0.5912537432014677
+      },
+      {
+        "events": 128,
+        "noncommuting_pair_mass": 0.5925865999416784
+      },
+      {
+        "events": 256,
+        "noncommuting_pair_mass": 0.5925925924713421
+      }
+    ],
+    "uniform_archive_limit": 0.592592592592593,
+    "depth_256_limit_residual": 1.2125089821068968e-10
+  },
+  "continuous_coupling_selection": false,
+  "verdict": "The fixed Weyl archive realizes exactly the nontrivial k=1 causal 2-cocycle in the chosen orientation; reflection/complex conjugation gives k=2. The k=0 product connection is excluded by the gauge-invariant commutator bicharacter whenever the generic archive support is occupied. The same interchanger is natural with M9 compression. This fixes the discrete connection class up to orientation, but it does not select the continuous tetrahedral probabilities.",
+  "maximum_passing_residual": 6.497413668604471e-16,
+  "pass": true
+}

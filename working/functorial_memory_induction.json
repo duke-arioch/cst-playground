@@ -1,0 +1,74 @@
+{
+  "experiment": "parallel-top functorial-memory induction certificate",
+  "local_theta": {
+    "affine_group_order": 6,
+    "orbit_sizes_on_Z3_squared": [
+      3,
+      3,
+      3
+    ],
+    "triangle_is_three_point_orbit": true
+  },
+  "growth": {
+    "uniform_newborn_fourier_sum": 9.000000000000002,
+    "analytic_marginal_factor": "9 / 9^t = 1 / 9^(t-1)"
+  },
+  "rows": [
+    {
+      "tops": 1,
+      "h1_rank": 2,
+      "carrier_dimension": 3,
+      "affine_rank": 2,
+      "newborn_fiber_count": 3,
+      "newborn_fiber_size": 1,
+      "inductive_lower_bound": 3
+    },
+    {
+      "tops": 2,
+      "h1_rank": 4,
+      "carrier_dimension": 9,
+      "affine_rank": 4,
+      "newborn_fiber_count": 3,
+      "newborn_fiber_size": 3,
+      "inductive_lower_bound": 9
+    },
+    {
+      "tops": 3,
+      "h1_rank": 6,
+      "carrier_dimension": 27,
+      "affine_rank": 6,
+      "newborn_fiber_count": 3,
+      "newborn_fiber_size": 9,
+      "inductive_lower_bound": 27
+    },
+    {
+      "tops": 4,
+      "h1_rank": 8,
+      "carrier_dimension": 81,
+      "affine_rank": 8,
+      "newborn_fiber_count": 3,
+      "newborn_fiber_size": 27,
+      "inductive_lower_bound": 81
+    },
+    {
+      "tops": 5,
+      "h1_rank": 10,
+      "carrier_dimension": 243,
+      "affine_rank": 10,
+      "newborn_fiber_count": 3,
+      "newborn_fiber_size": 81,
+      "inductive_lower_bound": 243
+    },
+    {
+      "tops": 6,
+      "h1_rank": 12,
+      "carrier_dimension": 729,
+      "affine_rank": 12,
+      "newborn_fiber_count": 3,
+      "newborn_fiber_size": 243,
+      "inductive_lower_bound": 729
+    }
+  ],
+  "theorem_scope": "Equivariant diagonal-character phase frames on the parallel-top K_(t+1,3) family, with exact natural inheritance and top-permutation covariance.",
+  "verdict": "The ancestral-translate lemma gives one old carrier inside a newborn fiber.  Naturality and top transitivity make the newborn coordinate carry the nondegenerate theta affine action, whose smallest orbit has size three.  Hence d_t >= 3 d_(t-1); the product T^t and I tensor |+> attain equality, so d_t = 3^t."
+}

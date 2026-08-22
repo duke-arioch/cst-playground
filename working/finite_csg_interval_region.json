@@ -1,0 +1,82 @@
+{
+  "experiment": "finite exact positive-CSG interval moment region",
+  "scope": "state census and expectation evaluation exact; Minkowski target Monte Carlo; multistart continuous boundary optimization numerical",
+  "N": 7,
+  "naturally_labelled_causet_counts": [
+    1,
+    2,
+    7,
+    40,
+    357,
+    4824,
+    96428
+  ],
+  "Minkowski_4D_target": {
+    "trials": 160000,
+    "relation_density": 0.10026964285714286,
+    "relation_density_standard_error": 0.00023888071629433362,
+    "link_density": 0.09593660714285714,
+    "link_density_standard_error": 0.00021871253074251756,
+    "aggregate_empty_interval_fraction": 0.9567861658741607,
+    "mean_per_causet_empty_interval_fraction": 0.7320001073926076
+  },
+  "TP_same_relation_density": {
+    "s": 0.09622132653042795,
+    "moments": {
+      "relation_density": 0.1002696561175436,
+      "link_density": 0.08657324720804804,
+      "aggregate_empty_interval_fraction": 0.8634042497020276,
+      "mean_per_causet_empty_interval_fraction": 0.7953307020942906,
+      "normalization_residual": 6.661338147750939e-16
+    }
+  },
+  "closest_positive_CSG_point": {
+    "objective": 1.0872184830185709e-13,
+    "success": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "log_couplings": [
+      -17.99745934459657,
+      -17.999999999999986,
+      -18.0,
+      -6.811075858603137,
+      -2.8209040339382114,
+      -1.9420884748187504
+    ],
+    "couplings_t0_to_t6": [
+      1.0,
+      1.526872307092524e-08,
+      1.5229979744712844e-08,
+      1.522997974471263e-08,
+      0.0011015071962537984,
+      0.0595520812637669,
+      0.14340414087787978
+    ],
+    "moments": {
+      "relation_density": 0.10026964077941096,
+      "link_density": 0.09593660970317254,
+      "aggregate_empty_interval_fraction": 0.9567862112344562,
+      "mean_per_causet_empty_interval_fraction": 0.37350095831423724,
+      "normalization_residual": 4.440892098500626e-16
+    },
+    "starts": 8,
+    "successful_fits": 8
+  },
+  "fixed_relation_density_link_bounds": {
+    "lower": null,
+    "upper": null,
+    "skipped_because_constructive_match_found": true
+  },
+  "independent_subset_sampler_control": {
+    "trials": 120000,
+    "relation_density": 0.10065039682539682,
+    "link_density": 0.0963702380952381,
+    "relation_residual_from_exact": 0.0003807560459858639,
+    "link_residual_from_exact": 0.0004336283920655659
+  },
+  "decision": {
+    "Minkowski_link_density_inside_numerical_fixed_relation_slice": true,
+    "closest_point_within_four_Minkowski_standard_errors": true,
+    "finite_N_classical_CSG_no_go_supported": false,
+    "infinite_N_no_go_proved": false
+  }
+}

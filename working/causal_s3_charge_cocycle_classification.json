@@ -1,0 +1,699 @@
+{
+  "experiment": "causal S3 x J positive local charge-cocycle classification",
+  "square_equation": "x(q,phi)+x(q+phi,psi)=x(q,psi)+x(q+psi,phi)",
+  "symmetry_scope": {
+    "exact_group": "affine S3 character stabilizer times inversion J",
+    "reason_for_two_conventions": "GROUP.aut_orbits and the explicit action use coordinate-swapped representatives for the invariant line",
+    "comparison_policy": "classify both conjugate actions and require invariant data to agree"
+  },
+  "explicit_action_convention": {
+    "coordinate_convention": "explicit_action",
+    "action_audit": {
+      "order": 12,
+      "contains_identity": true,
+      "closed_under_composition": true,
+      "every_action_is_additive": true
+    },
+    "label_orbits": [
+      {
+        "indices": [
+          0
+        ],
+        "elements": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "indices": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "indices": [
+          3,
+          6
+        ],
+        "elements": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    "label_orbit_sizes": [
+      1,
+      6,
+      2
+    ],
+    "pair_orbit_count": 13,
+    "pair_orbits": [
+      {
+        "size": 1,
+        "representative_indices": [
+          0,
+          0
+        ],
+        "representative_elements": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          0,
+          1
+        ],
+        "representative_elements": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          0,
+          3
+        ],
+        "representative_elements": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          1,
+          0
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          1,
+          1
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          1,
+          2
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          1,
+          3
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          1,
+          4
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          1,
+          5
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          3,
+          0
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          3,
+          1
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          3,
+          3
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          3,
+          6
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    "square_equation_count": 729,
+    "square_matrix_rank": 8,
+    "unnormalized_solution_dimension": 5,
+    "normalized_solution_dimension": 4,
+    "interpreted_basis_names": [
+      "constant_per_edge",
+      "edge_orbit_1",
+      "charge_coboundary_orbit_1",
+      "edge_orbit_2",
+      "charge_coboundary_orbit_2"
+    ],
+    "interpreted_basis_rank": 5,
+    "interpreted_basis_residuals": {
+      "constant_per_edge": 0,
+      "edge_orbit_1": 0,
+      "charge_coboundary_orbit_1": 0,
+      "edge_orbit_2": 0,
+      "charge_coboundary_orbit_2": 0
+    },
+    "interpreted_basis_spans_full_solution": true,
+    "extra_parent_charge_bulk_directions": 0,
+    "general_solution": "constant per edge + one edge modulus for each nonzero causal label orbit + an invariant terminal-potential coboundary for each nonzero causal charge orbit"
+  },
+  "swapped_coordinate_convention": {
+    "coordinate_convention": "swapped",
+    "action_audit": {
+      "order": 12,
+      "contains_identity": true,
+      "closed_under_composition": true,
+      "every_action_is_additive": true
+    },
+    "label_orbits": [
+      {
+        "indices": [
+          0
+        ],
+        "elements": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "indices": [
+          1,
+          2
+        ],
+        "elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "indices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "elements": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "label_orbit_sizes": [
+      1,
+      2,
+      6
+    ],
+    "pair_orbit_count": 13,
+    "pair_orbits": [
+      {
+        "size": 1,
+        "representative_indices": [
+          0,
+          0
+        ],
+        "representative_elements": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          0,
+          1
+        ],
+        "representative_elements": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          0,
+          3
+        ],
+        "representative_elements": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          1,
+          0
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          1,
+          1
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "representative_indices": [
+          1,
+          2
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          1,
+          3
+        ],
+        "representative_elements": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          3,
+          0
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          3,
+          1
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          3,
+          3
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          3,
+          4
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "size": 6,
+        "representative_indices": [
+          3,
+          6
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "size": 12,
+        "representative_indices": [
+          3,
+          7
+        ],
+        "representative_elements": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    "square_equation_count": 729,
+    "square_matrix_rank": 8,
+    "unnormalized_solution_dimension": 5,
+    "normalized_solution_dimension": 4,
+    "interpreted_basis_names": [
+      "constant_per_edge",
+      "edge_orbit_1",
+      "charge_coboundary_orbit_1",
+      "edge_orbit_2",
+      "charge_coboundary_orbit_2"
+    ],
+    "interpreted_basis_rank": 5,
+    "interpreted_basis_residuals": {
+      "constant_per_edge": 0,
+      "edge_orbit_1": 0,
+      "charge_coboundary_orbit_1": 0,
+      "edge_orbit_2": 0,
+      "charge_coboundary_orbit_2": 0
+    },
+    "interpreted_basis_spans_full_solution": true,
+    "extra_parent_charge_bulk_directions": 0,
+    "general_solution": "constant per edge + one edge modulus for each nonzero causal label orbit + an invariant terminal-potential coboundary for each nonzero causal charge orbit"
+  },
+  "decision": {
+    "exact_causal_S3_times_J_actions_certified": true,
+    "coordinate_conventions_give_same_classification": true,
+    "full_GL_single_nonzero_orbit_splits_under_causal_symmetry": true,
+    "independent_positive_nonzero_edge_moduli_after_normalization": 2,
+    "independent_invariant_charge_coboundaries": 2,
+    "new_parent_charge_dependent_bulk_direction_exists": false,
+    "scalar_causal_orbit_branch_exhausted_by_two_edge_moduli_and_boundary": true,
+    "multi_leg_tensor_gate_is_next_before_orbit_moduli_tested": false
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "all 729 sewing squares are solved exactly before any stationarity fit"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "edge and charge factors are quotiented by the explicit internal action, not a chosen coordinate label"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "weakening GL(2,3) to causal S3 x J is explicit and both coordinate conventions are audited"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "classification ranks and interpretations must survive conjugating the action by coordinate swap"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "this is an exact dimension count rather than a numerical effect claim"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "every parent-charge direction is tested against the boring explanation of a terminal coboundary"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "an extra null vector or disagreement between coordinate conventions falsifies the interpreted basis"
+    }
+  }
+}

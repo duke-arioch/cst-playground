@@ -1,0 +1,1236 @@
+{
+  "experiment": "multiplicity-sensitive refinement inside T4",
+  "scope": {
+    "T4_states_per_stage": {
+      "4": 8,
+      "5": 43,
+      "6": 250,
+      "7": 1721,
+      "8": 14947
+    },
+    "parent_stages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "equal_precursor_diagnostic": true
+  },
+  "ideal_lattice_identity": {
+    "statement": "J(P+_I x) = J(P) + |{K in J(P): I subseteq K}|",
+    "individual_births_checked": 47418,
+    "mismatches": 0,
+    "witnesses": []
+  },
+  "predict_next_ideal_count": [
+    {
+      "candidate": "ideal_count",
+      "include_birth_shape": false,
+      "all_stages_exact": false,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 5,
+          "violating_groups": 3,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 5,
+          "macro_values": 12,
+          "violating_groups": 11,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 6,
+          "macro_values": 26,
+          "violating_groups": 25,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 7,
+          "macro_values": 51,
+          "violating_groups": 49,
+          "predicts_next_ideal_count_exactly": false
+        }
+      ],
+      "first_failure_witness": {
+        "stage": 4,
+        "candidate_value": "10",
+        "canonical_mask_representatives": [
+          192,
+          2176
+        ],
+        "distinct_next_J_rows": 2
+      }
+    },
+    {
+      "candidate": "shape_counts",
+      "include_birth_shape": false,
+      "all_stages_exact": false,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 6,
+          "violating_groups": 2,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 5,
+          "macro_values": 20,
+          "violating_groups": 11,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 6,
+          "macro_values": 55,
+          "violating_groups": 37,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 7,
+          "macro_values": 133,
+          "violating_groups": 101,
+          "predicts_next_ideal_count_exactly": false
+        }
+      ],
+      "first_failure_witness": {
+        "stage": 4,
+        "candidate_value": "(1, 2, 1, 2, 2)",
+        "canonical_mask_representatives": [
+          200,
+          2240
+        ],
+        "distinct_next_J_rows": 2
+      }
+    },
+    {
+      "candidate": "rank_polynomial",
+      "include_birth_shape": false,
+      "all_stages_exact": false,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 7,
+          "violating_groups": 1,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 5,
+          "macro_values": 32,
+          "violating_groups": 8,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 6,
+          "macro_values": 141,
+          "violating_groups": 57,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 7,
+          "macro_values": 661,
+          "violating_groups": 355,
+          "predicts_next_ideal_count_exactly": false
+        }
+      ],
+      "first_failure_witness": {
+        "stage": 4,
+        "candidate_value": "(1, 2, 2, 2, 1)",
+        "canonical_mask_representatives": [
+          200,
+          2240
+        ],
+        "distinct_next_J_rows": 2
+      }
+    },
+    {
+      "candidate": "upper_spectrum",
+      "include_birth_shape": false,
+      "all_stages_exact": true,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 8,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 5,
+          "macro_values": 43,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 6,
+          "macro_values": 249,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 7,
+          "macro_values": 1705,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        }
+      ],
+      "first_failure_witness": null
+    },
+    {
+      "candidate": "shape_upper_spectrum",
+      "include_birth_shape": false,
+      "all_stages_exact": true,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 8,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 5,
+          "macro_values": 43,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 6,
+          "macro_values": 249,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 7,
+          "macro_values": 1705,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        }
+      ],
+      "first_failure_witness": null
+    },
+    {
+      "candidate": "size_shape_upper_profile",
+      "include_birth_shape": false,
+      "all_stages_exact": true,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 8,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 5,
+          "macro_values": 43,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 6,
+          "macro_values": 249,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 7,
+          "macro_values": 1705,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        }
+      ],
+      "first_failure_witness": null
+    }
+  ],
+  "predict_joint_birth_shape_and_next_ideal_count": [
+    {
+      "candidate": "ideal_count",
+      "include_birth_shape": true,
+      "all_stages_exact": false,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 5,
+          "violating_groups": 3,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 5,
+          "macro_values": 12,
+          "violating_groups": 11,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 6,
+          "macro_values": 26,
+          "violating_groups": 25,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 7,
+          "macro_values": 51,
+          "violating_groups": 49,
+          "predicts_next_ideal_count_exactly": false
+        }
+      ],
+      "first_failure_witness": {
+        "stage": 4,
+        "candidate_value": "10",
+        "canonical_mask_representatives": [
+          192,
+          2176
+        ],
+        "distinct_next_J_rows": 2
+      }
+    },
+    {
+      "candidate": "shape_counts",
+      "include_birth_shape": true,
+      "all_stages_exact": false,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 6,
+          "violating_groups": 2,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 5,
+          "macro_values": 20,
+          "violating_groups": 11,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 6,
+          "macro_values": 55,
+          "violating_groups": 37,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 7,
+          "macro_values": 133,
+          "violating_groups": 101,
+          "predicts_next_ideal_count_exactly": false
+        }
+      ],
+      "first_failure_witness": {
+        "stage": 4,
+        "candidate_value": "(1, 2, 1, 2, 2)",
+        "canonical_mask_representatives": [
+          200,
+          2240
+        ],
+        "distinct_next_J_rows": 2
+      }
+    },
+    {
+      "candidate": "rank_polynomial",
+      "include_birth_shape": true,
+      "all_stages_exact": false,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 7,
+          "violating_groups": 1,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 5,
+          "macro_values": 32,
+          "violating_groups": 8,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 6,
+          "macro_values": 141,
+          "violating_groups": 57,
+          "predicts_next_ideal_count_exactly": false
+        },
+        {
+          "stage": 7,
+          "macro_values": 661,
+          "violating_groups": 355,
+          "predicts_next_ideal_count_exactly": false
+        }
+      ],
+      "first_failure_witness": {
+        "stage": 4,
+        "candidate_value": "(1, 2, 2, 2, 1)",
+        "canonical_mask_representatives": [
+          200,
+          2240
+        ],
+        "distinct_next_J_rows": 2
+      }
+    },
+    {
+      "candidate": "upper_spectrum",
+      "include_birth_shape": true,
+      "all_stages_exact": true,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 8,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 5,
+          "macro_values": 43,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 6,
+          "macro_values": 249,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 7,
+          "macro_values": 1705,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        }
+      ],
+      "first_failure_witness": null
+    },
+    {
+      "candidate": "shape_upper_spectrum",
+      "include_birth_shape": true,
+      "all_stages_exact": true,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 8,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 5,
+          "macro_values": 43,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 6,
+          "macro_values": 249,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 7,
+          "macro_values": 1705,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        }
+      ],
+      "first_failure_witness": null
+    },
+    {
+      "candidate": "size_shape_upper_profile",
+      "include_birth_shape": true,
+      "all_stages_exact": true,
+      "stages": [
+        {
+          "stage": 4,
+          "macro_values": 8,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 5,
+          "macro_values": 43,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 6,
+          "macro_values": 249,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        },
+        {
+          "stage": 7,
+          "macro_values": 1705,
+          "violating_groups": 0,
+          "predicts_next_ideal_count_exactly": true
+        }
+      ],
+      "first_failure_witness": null
+    }
+  ],
+  "candidate_census": {
+    "ideal_count": [
+      {
+        "stage": 4,
+        "states": 8,
+        "macro_values": 5,
+        "compression_ratio": 0.625
+      },
+      {
+        "stage": 5,
+        "states": 43,
+        "macro_values": 12,
+        "compression_ratio": 0.27906976744186046
+      },
+      {
+        "stage": 6,
+        "states": 250,
+        "macro_values": 26,
+        "compression_ratio": 0.104
+      },
+      {
+        "stage": 7,
+        "states": 1721,
+        "macro_values": 51,
+        "compression_ratio": 0.029633933759442184
+      },
+      {
+        "stage": 8,
+        "states": 14947,
+        "macro_values": 95,
+        "compression_ratio": 0.006355790459624005
+      }
+    ],
+    "shape_counts": [
+      {
+        "stage": 4,
+        "states": 8,
+        "macro_values": 6,
+        "compression_ratio": 0.75
+      },
+      {
+        "stage": 5,
+        "states": 43,
+        "macro_values": 20,
+        "compression_ratio": 0.46511627906976744
+      },
+      {
+        "stage": 6,
+        "states": 250,
+        "macro_values": 55,
+        "compression_ratio": 0.22
+      },
+      {
+        "stage": 7,
+        "states": 1721,
+        "macro_values": 133,
+        "compression_ratio": 0.07728065078442765
+      },
+      {
+        "stage": 8,
+        "states": 14947,
+        "macro_values": 301,
+        "compression_ratio": 0.020137820298387635
+      }
+    ],
+    "rank_polynomial": [
+      {
+        "stage": 4,
+        "states": 8,
+        "macro_values": 7,
+        "compression_ratio": 0.875
+      },
+      {
+        "stage": 5,
+        "states": 43,
+        "macro_values": 32,
+        "compression_ratio": 0.7441860465116279
+      },
+      {
+        "stage": 6,
+        "states": 250,
+        "macro_values": 141,
+        "compression_ratio": 0.564
+      },
+      {
+        "stage": 7,
+        "states": 1721,
+        "macro_values": 661,
+        "compression_ratio": 0.3840790238233585
+      },
+      {
+        "stage": 8,
+        "states": 14947,
+        "macro_values": 3454,
+        "compression_ratio": 0.23108316050043487
+      }
+    ],
+    "upper_spectrum": [
+      {
+        "stage": 4,
+        "states": 8,
+        "macro_values": 8,
+        "compression_ratio": 1.0
+      },
+      {
+        "stage": 5,
+        "states": 43,
+        "macro_values": 43,
+        "compression_ratio": 1.0
+      },
+      {
+        "stage": 6,
+        "states": 250,
+        "macro_values": 249,
+        "compression_ratio": 0.996
+      },
+      {
+        "stage": 7,
+        "states": 1721,
+        "macro_values": 1705,
+        "compression_ratio": 0.9907030796048809
+      },
+      {
+        "stage": 8,
+        "states": 14947,
+        "macro_values": 14695,
+        "compression_ratio": 0.9831404295176289
+      }
+    ],
+    "shape_upper_spectrum": [
+      {
+        "stage": 4,
+        "states": 8,
+        "macro_values": 8,
+        "compression_ratio": 1.0
+      },
+      {
+        "stage": 5,
+        "states": 43,
+        "macro_values": 43,
+        "compression_ratio": 1.0
+      },
+      {
+        "stage": 6,
+        "states": 250,
+        "macro_values": 249,
+        "compression_ratio": 0.996
+      },
+      {
+        "stage": 7,
+        "states": 1721,
+        "macro_values": 1705,
+        "compression_ratio": 0.9907030796048809
+      },
+      {
+        "stage": 8,
+        "states": 14947,
+        "macro_values": 14697,
+        "compression_ratio": 0.9832742356325684
+      }
+    ],
+    "size_shape_upper_profile": [
+      {
+        "stage": 4,
+        "states": 8,
+        "macro_values": 8,
+        "compression_ratio": 1.0
+      },
+      {
+        "stage": 5,
+        "states": 43,
+        "macro_values": 43,
+        "compression_ratio": 1.0
+      },
+      {
+        "stage": 6,
+        "states": 250,
+        "macro_values": 249,
+        "compression_ratio": 0.996
+      },
+      {
+        "stage": 7,
+        "states": 1721,
+        "macro_values": 1705,
+        "compression_ratio": 0.9907030796048809
+      },
+      {
+        "stage": 8,
+        "states": 14947,
+        "macro_values": 14697,
+        "compression_ratio": 0.9832742356325684
+      }
+    ]
+  },
+  "candidate_self_closure": [
+    {
+      "candidate": "ideal_count",
+      "include_birth_shape_in_successor_observable": false,
+      "within_stage_strongly_lumpable_all": false,
+      "global_stage_independent_rows": false,
+      "stages": [
+        {
+          "stage": 4,
+          "states": 8,
+          "macro_values": 5,
+          "compression_ratio": 0.625,
+          "collision_groups": 3,
+          "violating_groups": 3,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "macro_values": 12,
+          "compression_ratio": 0.27906976744186046,
+          "collision_groups": 11,
+          "violating_groups": 11,
+          "maximum_distinct_rows_in_group": 7,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "macro_values": 26,
+          "compression_ratio": 0.104,
+          "collision_groups": 25,
+          "violating_groups": 25,
+          "maximum_distinct_rows_in_group": 24,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "macro_values": 51,
+          "compression_ratio": 0.029633933759442184,
+          "collision_groups": 49,
+          "violating_groups": 49,
+          "maximum_distinct_rows_in_group": 114,
+          "within_stage_strongly_lumpable": false
+        }
+      ],
+      "first_nonclosure_witness": {
+        "stage": 4,
+        "candidate_value": "10",
+        "canonical_mask_representatives": [
+          192,
+          2176
+        ],
+        "distinct_successor_rows": 2,
+        "successor_support_sizes": [
+          6,
+          7
+        ],
+        "total_variation_between_first_two_rows": "2/5",
+        "total_variation_float": 0.4
+      }
+    },
+    {
+      "candidate": "shape_counts",
+      "include_birth_shape_in_successor_observable": false,
+      "within_stage_strongly_lumpable_all": false,
+      "global_stage_independent_rows": false,
+      "stages": [
+        {
+          "stage": 4,
+          "states": 8,
+          "macro_values": 6,
+          "compression_ratio": 0.75,
+          "collision_groups": 2,
+          "violating_groups": 2,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "macro_values": 20,
+          "compression_ratio": 0.46511627906976744,
+          "collision_groups": 11,
+          "violating_groups": 11,
+          "maximum_distinct_rows_in_group": 5,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "macro_values": 55,
+          "compression_ratio": 0.22,
+          "collision_groups": 37,
+          "violating_groups": 37,
+          "maximum_distinct_rows_in_group": 18,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "macro_values": 133,
+          "compression_ratio": 0.07728065078442765,
+          "collision_groups": 101,
+          "violating_groups": 101,
+          "maximum_distinct_rows_in_group": 70,
+          "within_stage_strongly_lumpable": false
+        }
+      ],
+      "first_nonclosure_witness": {
+        "stage": 4,
+        "candidate_value": "(1, 2, 1, 2, 2)",
+        "canonical_mask_representatives": [
+          200,
+          2240
+        ],
+        "distinct_successor_rows": 2,
+        "successor_support_sizes": [
+          7,
+          6
+        ],
+        "total_variation_between_first_two_rows": "1/8",
+        "total_variation_float": 0.125
+      }
+    },
+    {
+      "candidate": "rank_polynomial",
+      "include_birth_shape_in_successor_observable": false,
+      "within_stage_strongly_lumpable_all": false,
+      "global_stage_independent_rows": false,
+      "stages": [
+        {
+          "stage": 4,
+          "states": 8,
+          "macro_values": 7,
+          "compression_ratio": 0.875,
+          "collision_groups": 1,
+          "violating_groups": 1,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "macro_values": 32,
+          "compression_ratio": 0.7441860465116279,
+          "collision_groups": 8,
+          "violating_groups": 8,
+          "maximum_distinct_rows_in_group": 4,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "macro_values": 141,
+          "compression_ratio": 0.564,
+          "collision_groups": 58,
+          "violating_groups": 57,
+          "maximum_distinct_rows_in_group": 8,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "macro_values": 661,
+          "compression_ratio": 0.3840790238233585,
+          "collision_groups": 358,
+          "violating_groups": 355,
+          "maximum_distinct_rows_in_group": 25,
+          "within_stage_strongly_lumpable": false
+        }
+      ],
+      "first_nonclosure_witness": {
+        "stage": 4,
+        "candidate_value": "(1, 2, 2, 2, 1)",
+        "canonical_mask_representatives": [
+          200,
+          2240
+        ],
+        "distinct_successor_rows": 2,
+        "successor_support_sizes": [
+          7,
+          7
+        ],
+        "total_variation_between_first_two_rows": "1/8",
+        "total_variation_float": 0.125
+      }
+    },
+    {
+      "candidate": "upper_spectrum",
+      "include_birth_shape_in_successor_observable": false,
+      "within_stage_strongly_lumpable_all": false,
+      "global_stage_independent_rows": false,
+      "stages": [
+        {
+          "stage": 4,
+          "states": 8,
+          "macro_values": 8,
+          "compression_ratio": 1.0,
+          "collision_groups": 0,
+          "violating_groups": 0,
+          "maximum_distinct_rows_in_group": 1,
+          "within_stage_strongly_lumpable": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "macro_values": 43,
+          "compression_ratio": 1.0,
+          "collision_groups": 0,
+          "violating_groups": 0,
+          "maximum_distinct_rows_in_group": 1,
+          "within_stage_strongly_lumpable": true
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "macro_values": 249,
+          "compression_ratio": 0.996,
+          "collision_groups": 1,
+          "violating_groups": 1,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "macro_values": 1705,
+          "compression_ratio": 0.9907030796048809,
+          "collision_groups": 16,
+          "violating_groups": 16,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        }
+      ],
+      "first_nonclosure_witness": {
+        "stage": 6,
+        "candidate_value": "((1, 1), (2, 2), (3, 1), (4, 2), (5, 1), (6, 1), (8, 2), (9, 1), (11, 1), (13, 1))",
+        "canonical_mask_representatives": [
+          537038640,
+          537071400
+        ],
+        "distinct_successor_rows": 2,
+        "successor_support_sizes": [
+          13,
+          13
+        ],
+        "total_variation_between_first_two_rows": "5/13",
+        "total_variation_float": 0.38461538461538464
+      }
+    },
+    {
+      "candidate": "shape_upper_spectrum",
+      "include_birth_shape_in_successor_observable": false,
+      "within_stage_strongly_lumpable_all": false,
+      "global_stage_independent_rows": false,
+      "stages": [
+        {
+          "stage": 4,
+          "states": 8,
+          "macro_values": 8,
+          "compression_ratio": 1.0,
+          "collision_groups": 0,
+          "violating_groups": 0,
+          "maximum_distinct_rows_in_group": 1,
+          "within_stage_strongly_lumpable": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "macro_values": 43,
+          "compression_ratio": 1.0,
+          "collision_groups": 0,
+          "violating_groups": 0,
+          "maximum_distinct_rows_in_group": 1,
+          "within_stage_strongly_lumpable": true
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "macro_values": 249,
+          "compression_ratio": 0.996,
+          "collision_groups": 1,
+          "violating_groups": 1,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "macro_values": 1705,
+          "compression_ratio": 0.9907030796048809,
+          "collision_groups": 16,
+          "violating_groups": 16,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        }
+      ],
+      "first_nonclosure_witness": {
+        "stage": 6,
+        "candidate_value": "(((0, 13), 1), ((1, 9), 1), ((1, 11), 1), ((2, 8), 1), ((3, 2), 1), ((3, 4), 1), ((3, 5), 1), ((3, 8), 1), ((4, 1), 1), ((4, 2), 1), ((4, 3), 1), ((4, 4), 1), ((4, 6), 1))",
+        "canonical_mask_representatives": [
+          537038640,
+          537071400
+        ],
+        "distinct_successor_rows": 2,
+        "successor_support_sizes": [
+          13,
+          13
+        ],
+        "total_variation_between_first_two_rows": "5/13",
+        "total_variation_float": 0.38461538461538464
+      }
+    },
+    {
+      "candidate": "size_shape_upper_profile",
+      "include_birth_shape_in_successor_observable": false,
+      "within_stage_strongly_lumpable_all": false,
+      "global_stage_independent_rows": false,
+      "stages": [
+        {
+          "stage": 4,
+          "states": 8,
+          "macro_values": 8,
+          "compression_ratio": 1.0,
+          "collision_groups": 0,
+          "violating_groups": 0,
+          "maximum_distinct_rows_in_group": 1,
+          "within_stage_strongly_lumpable": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "macro_values": 43,
+          "compression_ratio": 1.0,
+          "collision_groups": 0,
+          "violating_groups": 0,
+          "maximum_distinct_rows_in_group": 1,
+          "within_stage_strongly_lumpable": true
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "macro_values": 249,
+          "compression_ratio": 0.996,
+          "collision_groups": 1,
+          "violating_groups": 1,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "macro_values": 1705,
+          "compression_ratio": 0.9907030796048809,
+          "collision_groups": 16,
+          "violating_groups": 16,
+          "maximum_distinct_rows_in_group": 2,
+          "within_stage_strongly_lumpable": false
+        }
+      ],
+      "first_nonclosure_witness": {
+        "stage": 6,
+        "candidate_value": "(((0, 0, 13), 1), ((1, 1, 9), 1), ((1, 1, 11), 1), ((2, 2, 8), 1), ((2, 3, 8), 1), ((3, 3, 4), 1), ((3, 3, 5), 1), ((3, 4, 6), 1), ((4, 4, 3), 1), ((4, 4, 4), 1), ((5, 3, 2), 1), ((5, 4, 2), 1), ((6, 4, 1), 1))",
+        "canonical_mask_representatives": [
+          537038640,
+          537071400
+        ],
+        "distinct_successor_rows": 2,
+        "successor_support_sizes": [
+          13,
+          13
+        ],
+        "total_variation_between_first_two_rows": "5/13",
+        "total_variation_float": 0.38461538461538464
+      }
+    }
+  ],
+  "minimal_one_step_statistic": {
+    "next_J": "upper_spectrum",
+    "joint_birth_shape_and_next_J_general_sufficient_statistic": "shape_upper_spectrum",
+    "joint_birth_shape_and_next_J_empirical_minimum_stages_4_to_7": "upper_spectrum",
+    "target_partition_census": [
+      {
+        "stage": 4,
+        "next_J_minimal_classes": 8,
+        "joint_shape_next_J_minimal_classes": 8,
+        "upper_spectrum_classes": 8,
+        "upper_partition_equals_next_J_partition": true,
+        "upper_partition_equals_joint_shape_next_J_partition": true
+      },
+      {
+        "stage": 5,
+        "next_J_minimal_classes": 43,
+        "joint_shape_next_J_minimal_classes": 43,
+        "upper_spectrum_classes": 43,
+        "upper_partition_equals_next_J_partition": true,
+        "upper_partition_equals_joint_shape_next_J_partition": true
+      },
+      {
+        "stage": 6,
+        "next_J_minimal_classes": 249,
+        "joint_shape_next_J_minimal_classes": 249,
+        "upper_spectrum_classes": 249,
+        "upper_partition_equals_next_J_partition": true,
+        "upper_partition_equals_joint_shape_next_J_partition": true
+      },
+      {
+        "stage": 7,
+        "next_J_minimal_classes": 1705,
+        "joint_shape_next_J_minimal_classes": 1705,
+        "upper_spectrum_classes": 1705,
+        "upper_partition_equals_next_J_partition": true,
+        "upper_partition_equals_joint_shape_next_J_partition": true
+      }
+    ],
+    "one_step_J_refinement_partition_equals_upper_spectrum": {
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true
+    },
+    "minimality_reason": "Given J(P), the next-J distribution recovers the counts at upper volume u=J(child)-J(P); therefore upper_spectrum is minimal up to a relabelling of its bins."
+  },
+  "finite_horizon_minimal_J_future_refinement": [
+    {
+      "horizon": 5,
+      "census": [
+        {
+          "stage": 4,
+          "states": 8,
+          "classes": 8,
+          "compression_ratio": 1.0,
+          "singleton_classes": 8,
+          "states_in_singleton_classes": 8,
+          "fully_separates": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "classes": 12,
+          "compression_ratio": 0.27906976744186046,
+          "singleton_classes": 1,
+          "states_in_singleton_classes": 1,
+          "fully_separates": false
+        }
+      ]
+    },
+    {
+      "horizon": 6,
+      "census": [
+        {
+          "stage": 4,
+          "states": 8,
+          "classes": 8,
+          "compression_ratio": 1.0,
+          "singleton_classes": 8,
+          "states_in_singleton_classes": 8,
+          "fully_separates": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "classes": 43,
+          "compression_ratio": 1.0,
+          "singleton_classes": 43,
+          "states_in_singleton_classes": 43,
+          "fully_separates": true
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "classes": 26,
+          "compression_ratio": 0.104,
+          "singleton_classes": 1,
+          "states_in_singleton_classes": 1,
+          "fully_separates": false
+        }
+      ]
+    },
+    {
+      "horizon": 7,
+      "census": [
+        {
+          "stage": 4,
+          "states": 8,
+          "classes": 8,
+          "compression_ratio": 1.0,
+          "singleton_classes": 8,
+          "states_in_singleton_classes": 8,
+          "fully_separates": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "classes": 43,
+          "compression_ratio": 1.0,
+          "singleton_classes": 43,
+          "states_in_singleton_classes": 43,
+          "fully_separates": true
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "classes": 249,
+          "compression_ratio": 0.996,
+          "singleton_classes": 248,
+          "states_in_singleton_classes": 248,
+          "fully_separates": false
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "classes": 51,
+          "compression_ratio": 0.029633933759442184,
+          "singleton_classes": 2,
+          "states_in_singleton_classes": 2,
+          "fully_separates": false
+        }
+      ]
+    },
+    {
+      "horizon": 8,
+      "census": [
+        {
+          "stage": 4,
+          "states": 8,
+          "classes": 8,
+          "compression_ratio": 1.0,
+          "singleton_classes": 8,
+          "states_in_singleton_classes": 8,
+          "fully_separates": true
+        },
+        {
+          "stage": 5,
+          "states": 43,
+          "classes": 43,
+          "compression_ratio": 1.0,
+          "singleton_classes": 43,
+          "states_in_singleton_classes": 43,
+          "fully_separates": true
+        },
+        {
+          "stage": 6,
+          "states": 250,
+          "classes": 250,
+          "compression_ratio": 1.0,
+          "singleton_classes": 250,
+          "states_in_singleton_classes": 250,
+          "fully_separates": true
+        },
+        {
+          "stage": 7,
+          "states": 1721,
+          "classes": 1705,
+          "compression_ratio": 0.9907030796048809,
+          "singleton_classes": 1689,
+          "states_in_singleton_classes": 1689,
+          "fully_separates": false
+        },
+        {
+          "stage": 8,
+          "states": 14947,
+          "classes": 95,
+          "compression_ratio": 0.006355790459624005,
+          "singleton_classes": 2,
+          "states_in_singleton_classes": 2,
+          "fully_separates": false
+        }
+      ]
+    }
+  ],
+  "interpretation": {
+    "smallest_exact_one_step_variable_found": "upper_spectrum",
+    "smallest_shape_resolved_one_step_variable_found_in_window": "upper_spectrum",
+    "general_analytic_shape_resolved_sufficient_variable": "shape_upper_spectrum",
+    "fixed_small_self_markov_variable_found": false,
+    "warning": "One-step sufficiency is not self-closure. Deeper J-future refinement measures how rapidly the state expands toward the full causet over the finite window."
+  }
+}

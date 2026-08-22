@@ -1,0 +1,989 @@
+{
+  "experiment": "finite-horizon harmonic metric and boundary stability",
+  "group": "Z3xZ3",
+  "reachable_state_counts": {
+    "1": 1,
+    "2": 10,
+    "3": 181,
+    "4": 4912
+  },
+  "raw_event_counts": {
+    "1": 10,
+    "2": 271,
+    "3": 14788
+  },
+  "identity_terminal_horizons": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "stage5_state_space_enumerated": false,
+  "finite_horizon_completeness": {
+    "2": {
+      "residual": 3.3306690738754696e-16,
+      "witness": {
+        "stage": 1,
+        "state": [
+          0,
+          [
+            0
+          ]
+        ]
+      },
+      "minimum_metric": 1.0,
+      "maximum_metric": 2.1619352915664365
+    },
+    "3": {
+      "residual": 1.7763568394002505e-15,
+      "witness": {
+        "stage": 2,
+        "state": [
+          0,
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "minimum_metric": 1.0,
+      "maximum_metric": 8.898269973969185
+    },
+    "4": {
+      "residual": 9.103828801926284e-15,
+      "witness": {
+        "stage": 2,
+        "state": [
+          0,
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "minimum_metric": 1.0,
+      "maximum_metric": 68.07691526829211
+    },
+    "5": {
+      "residual": 2.3314683517128287e-14,
+      "witness": {
+        "stage": 3,
+        "state": [
+          0,
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "minimum_metric": 1.0,
+      "maximum_metric": 984.5662683701555
+    }
+  },
+  "horizon_transition_comparisons": {
+    "stage1_h2_vs_h3": {
+      "stage": 1,
+      "state_count": 1,
+      "maximum_total_variation": 0.08900731849504018,
+      "mean_total_variation": 0.08900731849504018,
+      "minimum_total_variation": 0.08900731849504018,
+      "worst_witness": {
+        "state": [
+          0,
+          [
+            0
+          ]
+        ],
+        "total_variation": 0.08900731849504018,
+        "largest_event_delta": 0.08900731849503979,
+        "event": {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability_a": 0.46254853413093927,
+          "probability_b": 0.3735412156358995
+        }
+      }
+    },
+    "stage1_h3_vs_h4": {
+      "stage": 1,
+      "state_count": 1,
+      "maximum_total_variation": 0.07572990690701656,
+      "mean_total_variation": 0.07572990690701656,
+      "minimum_total_variation": 0.07572990690701656,
+      "worst_witness": {
+        "state": [
+          0,
+          [
+            0
+          ]
+        ],
+        "total_variation": 0.07572990690701656,
+        "largest_event_delta": 0.0757299069070167,
+        "event": {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability_a": 0.3735412156358995,
+          "probability_b": 0.2978113087288828
+        }
+      }
+    },
+    "stage1_h2_vs_h4": {
+      "stage": 1,
+      "state_count": 1,
+      "maximum_total_variation": 0.1647372254020567,
+      "mean_total_variation": 0.1647372254020567,
+      "minimum_total_variation": 0.1647372254020567,
+      "worst_witness": {
+        "state": [
+          0,
+          [
+            0
+          ]
+        ],
+        "total_variation": 0.1647372254020567,
+        "largest_event_delta": 0.1647372254020565,
+        "event": {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability_a": 0.46254853413093927,
+          "probability_b": 0.2978113087288828
+        }
+      }
+    },
+    "stage2_h3_vs_h4": {
+      "stage": 2,
+      "state_count": 10,
+      "maximum_total_variation": 0.14617708121305692,
+      "mean_total_variation": 0.1368602006819845,
+      "minimum_total_variation": 0.08762460200879749,
+      "worst_witness": {
+        "state": [
+          2,
+          [
+            1,
+            1
+          ]
+        ],
+        "total_variation": 0.14617708121305692,
+        "largest_event_delta": 0.07553415283003542,
+        "event": {
+          "ideal": 3,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability_a": 0.20768724651462028,
+          "probability_b": 0.13215309368458486
+        }
+      }
+    },
+    "stage1_h4_vs_h5": {
+      "stage": 1,
+      "state_count": 1,
+      "maximum_total_variation": 0.06652913633826553,
+      "mean_total_variation": 0.06652913633826553,
+      "minimum_total_variation": 0.06652913633826553,
+      "worst_witness": {
+        "state": [
+          0,
+          [
+            0
+          ]
+        ],
+        "total_variation": 0.06652913633826553,
+        "largest_event_delta": 0.06652913633826563,
+        "event": {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability_a": 0.2978113087288828,
+          "probability_b": 0.23128217239061716
+        }
+      }
+    },
+    "stage2_h4_vs_h5": {
+      "stage": 2,
+      "state_count": 10,
+      "maximum_total_variation": 0.11482221228325273,
+      "mean_total_variation": 0.09305475297769714,
+      "minimum_total_variation": 0.08048996349915612,
+      "worst_witness": {
+        "state": [
+          0,
+          [
+            0,
+            0
+          ]
+        ],
+        "total_variation": 0.11482221228325273,
+        "largest_event_delta": 0.06491175729274579,
+        "event": {
+          "ideal": 0,
+          "decorations": [],
+          "probability_a": 0.2697223123891502,
+          "probability_b": 0.33463406968189596
+        }
+      }
+    },
+    "stage3_h4_vs_h5": {
+      "stage": 3,
+      "state_count": 181,
+      "maximum_total_variation": 0.22688070763678878,
+      "mean_total_variation": 0.1524570746031512,
+      "minimum_total_variation": 0.09830250869825621,
+      "worst_witness": {
+        "state": [
+          6,
+          [
+            6,
+            7,
+            2
+          ]
+        ],
+        "total_variation": 0.22688070763678878,
+        "largest_event_delta": 0.048746749388224805,
+        "event": {
+          "ideal": 0,
+          "decorations": [],
+          "probability_a": 0.07115060543504588,
+          "probability_b": 0.11989735482327069
+        }
+      }
+    }
+  },
+  "projective_metric_comparisons": {
+    "stage1_h2_vs_h3": {
+      "stage": 1,
+      "total_variation": 0.0,
+      "maximum_coordinate_difference": 0.0,
+      "log_ratio_range": 0.0
+    },
+    "stage1_h3_vs_h4": {
+      "stage": 1,
+      "total_variation": 0.0,
+      "maximum_coordinate_difference": 0.0,
+      "log_ratio_range": 0.0
+    },
+    "stage2_h3_vs_h4": {
+      "stage": 2,
+      "total_variation": 0.030304841638598583,
+      "maximum_coordinate_difference": 0.023291276031552927,
+      "log_ratio_range": 0.4317558201467326
+    },
+    "stage2_h4_vs_h5": {
+      "stage": 2,
+      "total_variation": 0.024314686479938438,
+      "maximum_coordinate_difference": 0.016227760275512843,
+      "log_ratio_range": 0.4408410854078597
+    },
+    "stage3_h4_vs_h5": {
+      "stage": 3,
+      "total_variation": 0.09569222345236487,
+      "maximum_coordinate_difference": 0.0013898570468156538,
+      "log_ratio_range": 0.9715513813785306
+    }
+  },
+  "terminal_boundary_sensitivity": {
+    "charge_factor_two": {
+      "stage1_transition": {
+        "stage": 1,
+        "state_count": 1,
+        "maximum_total_variation": 0.039032481455853155,
+        "mean_total_variation": 0.039032481455853155,
+        "minimum_total_variation": 0.039032481455853155,
+        "worst_witness": {
+          "state": [
+            0,
+            [
+              0
+            ]
+          ],
+          "total_variation": 0.039032481455853155,
+          "largest_event_delta": 0.02797591729168214,
+          "event": {
+            "ideal": 1,
+            "decorations": [
+              [
+                0,
+                0
+              ]
+            ],
+            "probability_a": 0.2978113087288828,
+            "probability_b": 0.3257872260205649
+          }
+        }
+      },
+      "stage2_transition": {
+        "stage": 2,
+        "state_count": 10,
+        "maximum_total_variation": 0.08122748579569987,
+        "mean_total_variation": 0.022654420019476523,
+        "minimum_total_variation": 0.0118612018677017,
+        "worst_witness": {
+          "state": [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          "total_variation": 0.08122748579569987,
+          "largest_event_delta": 0.02126891384205329,
+          "event": {
+            "ideal": 1,
+            "decorations": [
+              [
+                0,
+                0
+              ]
+            ],
+            "probability_a": 0.18348885468012535,
+            "probability_b": 0.20475776852217864
+          }
+        }
+      },
+      "stage1_projective_metric": {
+        "stage": 1,
+        "total_variation": 0.0,
+        "maximum_coordinate_difference": 0.0,
+        "log_ratio_range": 0.0
+      },
+      "stage2_projective_metric": {
+        "stage": 2,
+        "total_variation": 0.07194506588501312,
+        "maximum_coordinate_difference": 0.044473726212306997,
+        "log_ratio_range": 0.5404835682027637
+      }
+    },
+    "geometry_factor_two": {
+      "stage1_transition": {
+        "stage": 1,
+        "state_count": 1,
+        "maximum_total_variation": 0.005868717351735687,
+        "mean_total_variation": 0.005868717351735687,
+        "minimum_total_variation": 0.005868717351735687,
+        "worst_witness": {
+          "state": [
+            0,
+            [
+              0
+            ]
+          ],
+          "total_variation": 0.005868717351735687,
+          "largest_event_delta": 0.005868717351735775,
+          "event": {
+            "ideal": 0,
+            "decorations": [],
+            "probability_a": 0.5946071087605967,
+            "probability_b": 0.6004758261123325
+          }
+        }
+      },
+      "stage2_transition": {
+        "stage": 2,
+        "state_count": 10,
+        "maximum_total_variation": 0.01760595421565496,
+        "mean_total_variation": 0.0017605954215654958,
+        "minimum_total_variation": 0.0,
+        "worst_witness": {
+          "state": [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          "total_variation": 0.01760595421565496,
+          "largest_event_delta": 0.017605954215654973,
+          "event": {
+            "ideal": 0,
+            "decorations": [],
+            "probability_a": 0.2697223123891502,
+            "probability_b": 0.28732826660480515
+          }
+        }
+      },
+      "stage1_projective_metric": {
+        "stage": 1,
+        "total_variation": 0.0,
+        "maximum_coordinate_difference": 0.0,
+        "log_ratio_range": 0.0
+      },
+      "stage2_projective_metric": {
+        "stage": 2,
+        "total_variation": 0.002134739586445847,
+        "maximum_coordinate_difference": 0.002134739586445819,
+        "log_ratio_range": 0.02440394337195862
+      }
+    }
+  },
+  "harmonic_V_squares": {
+    "3": {
+      "horizon": 3,
+      "raw_residual": 1.3877787807814457e-17,
+      "transformed_residual": 6.938893903907228e-18,
+      "endpoint_mismatch_count": 0,
+      "worst_witness": {
+        "first_mark": [
+          0,
+          1
+        ],
+        "second_mark": [
+          0,
+          2
+        ],
+        "residual": 6.938893903907228e-18
+      }
+    },
+    "4": {
+      "horizon": 4,
+      "raw_residual": 1.3877787807814457e-17,
+      "transformed_residual": 6.938893903907228e-18,
+      "endpoint_mismatch_count": 0,
+      "worst_witness": {
+        "first_mark": [
+          0,
+          1
+        ],
+        "second_mark": [
+          0,
+          2
+        ],
+        "residual": 6.938893903907228e-18
+      }
+    },
+    "5": {
+      "horizon": 5,
+      "raw_residual": 1.3877787807814457e-17,
+      "transformed_residual": 6.938893903907228e-18,
+      "endpoint_mismatch_count": 0,
+      "worst_witness": {
+        "first_mark": [
+          0,
+          1
+        ],
+        "second_mark": [
+          0,
+          2
+        ],
+        "residual": 6.938893903907228e-18
+      }
+    }
+  },
+  "stage1_identity_boundary_laws": {
+    "2": {
+      "horizon": 2,
+      "unlinked_empty_precursor": 0.46254853413093927,
+      "neutral_linked_mark": 0.46254853413093927,
+      "nonneutral_linked_marks": 0.07490293173812079,
+      "total_linked": 0.5374514658690601,
+      "unlinked_to_linked_odds": 0.8606331241147466,
+      "unlinked_to_neutral_link_odds": 1.0,
+      "normalization_residual": 6.661338147750939e-16,
+      "individual_events": [
+        {
+          "ideal": 0,
+          "decorations": [],
+          "probability": 0.46254853413093927
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability": 0.46254853413093927
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              2
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              1
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              2
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              0
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              1
+            ]
+          ],
+          "probability": 0.009362866467265099
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              2
+            ]
+          ],
+          "probability": 0.009362866467265099
+        }
+      ]
+    },
+    "3": {
+      "horizon": 3,
+      "unlinked_empty_precursor": 0.5388341737868656,
+      "neutral_linked_mark": 0.3735412156358995,
+      "nonneutral_linked_marks": 0.08762461057723507,
+      "total_linked": 0.46116582621313457,
+      "unlinked_to_linked_odds": 1.1684173959972382,
+      "unlinked_to_neutral_link_odds": 1.442502597389632,
+      "normalization_residual": 2.220446049250313e-16,
+      "individual_events": [
+        {
+          "ideal": 0,
+          "decorations": [],
+          "probability": 0.5388341737868656
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability": 0.3735412156358995
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.010953076322154384
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              2
+            ]
+          ],
+          "probability": 0.010953076322154386
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.010953076322154384
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              1
+            ]
+          ],
+          "probability": 0.010953076322154384
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              2
+            ]
+          ],
+          "probability": 0.010953076322154384
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              0
+            ]
+          ],
+          "probability": 0.010953076322154384
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              1
+            ]
+          ],
+          "probability": 0.010953076322154384
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              2
+            ]
+          ],
+          "probability": 0.010953076322154384
+        }
+      ]
+    },
+    "4": {
+      "horizon": 4,
+      "unlinked_empty_precursor": 0.5946071087605967,
+      "neutral_linked_mark": 0.2978113087288828,
+      "nonneutral_linked_marks": 0.10758158251052029,
+      "total_linked": 0.4053928912394031,
+      "unlinked_to_linked_odds": 1.466742810764913,
+      "unlinked_to_neutral_link_odds": 1.9965900935679601,
+      "normalization_residual": 1.1102230246251565e-16,
+      "individual_events": [
+        {
+          "ideal": 0,
+          "decorations": [],
+          "probability": 0.5946071087605967
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability": 0.2978113087288828
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.01344769781381503
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              2
+            ]
+          ],
+          "probability": 0.01344769781381503
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.01344769781381504
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              1
+            ]
+          ],
+          "probability": 0.01344769781381504
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              2
+            ]
+          ],
+          "probability": 0.01344769781381504
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              0
+            ]
+          ],
+          "probability": 0.013447697813815034
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              1
+            ]
+          ],
+          "probability": 0.013447697813815038
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              2
+            ]
+          ],
+          "probability": 0.013447697813815036
+        }
+      ]
+    },
+    "5": {
+      "horizon": 5,
+      "unlinked_empty_precursor": 0.6388822387423835,
+      "neutral_linked_mark": 0.23128217239061716,
+      "nonneutral_linked_marks": 0.129835588866999,
+      "total_linked": 0.3611177612576162,
+      "unlinked_to_linked_odds": 1.7691797725967129,
+      "unlinked_to_neutral_link_odds": 2.7623496966439864,
+      "normalization_residual": 3.3306690738754696e-16,
+      "individual_events": [
+        {
+          "ideal": 0,
+          "decorations": [],
+          "probability": 0.6388822387423835
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              0
+            ]
+          ],
+          "probability": 0.23128217239061716
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.016229448608374875
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              0,
+              2
+            ]
+          ],
+          "probability": 0.016229448608374882
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.016229448608374875
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              1
+            ]
+          ],
+          "probability": 0.01622944860837487
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              1,
+              2
+            ]
+          ],
+          "probability": 0.016229448608374875
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              0
+            ]
+          ],
+          "probability": 0.016229448608374872
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              1
+            ]
+          ],
+          "probability": 0.016229448608374875
+        },
+        {
+          "ideal": 1,
+          "decorations": [
+            [
+              2,
+              2
+            ]
+          ],
+          "probability": 0.016229448608374875
+        }
+      ]
+    }
+  },
+  "effect_summary": {
+    "worst_completeness_residual": 2.3314683517128287e-14,
+    "worst_transformed_V_residual": 6.938893903907228e-18,
+    "adjacent_horizon_max_TV": 0.22688070763678878,
+    "terminal_stress_max_TV": 0.08122748579569987,
+    "stage1_adjacent_horizon_TV": [
+      0.08900731849504018,
+      0.07572990690701656,
+      0.06652913633826553
+    ],
+    "stage1_drift_ratios": [
+      0.8508278666010651,
+      0.8785054551823495
+    ],
+    "stage2_adjacent_horizon_TV": [
+      0.14617708121305692,
+      0.11482221228325273
+    ],
+    "stage2_latest_drift_ratio": 0.785500786651338,
+    "charge_terminal_stress_backward_ratio_stage1_over_stage2": 0.480532926428698,
+    "geometry_terminal_stress_backward_ratio_stage1_over_stage2": 0.33333707902735027
+  },
+  "decision": {
+    "finite_horizon_metric_positive": true,
+    "finite_horizon_completeness": true,
+    "harmonic_transform_preserves_fine_V_sewing": true,
+    "exact_horizon_independence_through_stage5": false,
+    "terminal_boundary_independence_through_stage4": false,
+    "fixed_early_stage_drift_decreases_each_increment": true,
+    "finite_size_evidence_for_boundary_forgetting": true,
+    "asymptotic_stabilization_established": false,
+    "fundamental_harmonic_metric_selected": false
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "finite-horizon positivity/completeness is an identity; only stability is treated as a test"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "total variation compares the same fully resolved legal event records from the same canonical state"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "identity terminal data is labeled a choice and is stress-tested against two positive alternatives"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "horizon and terminal-boundary dependence are measured explicitly"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "transition-law total variation and projective metric distances are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "terminal-boundary inheritance is the null explanation and receives its own control"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "nonzero adjacent-horizon or terminal-stress TV rejects exact finite-stage selection"
+    }
+  },
+  "interpretation": "Backward future metrics always yield a positive complete finite-horizon Doob transform and preserve raw path sewing by telescoping. The nontrivial issue is whether its transition law forgets the arbitrary future horizon and terminal metric."
+}

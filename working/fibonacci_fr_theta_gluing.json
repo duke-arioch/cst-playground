@@ -1,0 +1,47 @@
+{
+  "experiment": "Fibonacci F/R gluing for theta-network memory",
+  "derived_channels": {
+    "r_eigenphases_over_pi": [
+      0.30000000000000004,
+      -0.30000000000000004
+    ],
+    "spectral_idempotent_residual": 0.0,
+    "tube_right_action_residual": 4.473026700433623e-15,
+    "f_transport_residual": 2.220446049250313e-16
+  },
+  "gluing": {
+    "support_rank": 3,
+    "conjugate_support_rank": 3,
+    "j_pair_residual": 0.0,
+    "holonomy_commutator": 0.0,
+    "pinching_range_rank": 10,
+    "tp_residual": 0.0,
+    "unital_residual": 0.0,
+    "idempotence_residual": 0.0,
+    "complement_fate": "one-dimensional confined central sector",
+    "complement_trace": 1.0
+  },
+  "theta_covariance": {
+    "path_changes": 6,
+    "intertwiner_residual": 6.740105962128839e-16,
+    "pinching_covariance_residual": 0.0,
+    "holonomy_covariance_residual": 1.8209011484034673e-15,
+    "outcome_completeness_residual": 4.440945031386155e-16,
+    "outcome_covariance_residual": 1.2412670766236366e-16
+  },
+  "controls": {
+    "jw_holonomy_defect": 0.8660254037844388,
+    "jw_nearest_corner_distance": 0.9999999999999999,
+    "complement_schmidt_ranks_swap_cup_theta": [
+      2,
+      2,
+      1
+    ],
+    "collective_fr_algebra_dimension": 10,
+    "collective_fr_commutant_dimension": 2,
+    "collective_fr_theta_corner_residual": 0.7071067811865476,
+    "local_two_tube_algebra_dimension": 16,
+    "local_two_tube_corner_residual": 3.7604835098561245e-16
+  },
+  "verdict": "The ordinary Jones-Wenzl/swap 3+1 split is not the theta qutrit: its entangled complementary channel fails independent Z3^2 holonomy covariance. The correct combined gluing uses the spectral channel idempotents of the F-derived Fibonacci right-R action. Theta covariance selects exclusion of one mixed channel, up to its J-conjugate. Pinching by that projector is a normalized CP conditional expectation onto M3+C; the fourth state is confined and central rather than discarded. F/R alone supplies the channel projectors but does not select which mixed channel: that selection comes from the incidence-holonomy/path-covariance structure."
+}

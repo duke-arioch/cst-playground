@@ -1,0 +1,179 @@
+{
+  "experiment": "minimal coherent Weyl-qutrit stationarity gate",
+  "archive_transport": "W_(f,p)=X^f Z^p on C^3",
+  "projective_audit": {
+    "maximum_unitarity_residual": 3.3306690738754696e-16,
+    "maximum_projective_multiplication_residual": 1.2519816037736372e-15
+  },
+  "commutant": {
+    "complex_dimension": 1,
+    "singular_values": [
+      2.449489742783178,
+      2.4494897427831774,
+      2.4494897427831774,
+      2.449489742783177,
+      1.7320508075688774,
+      1.7320508075688774,
+      1.7320508075688774,
+      1.7320508075688772,
+      3.186857929215768e-16
+    ],
+    "consequence": "every fully Weyl-covariant density or effect is proportional to identity"
+  },
+  "invariant_probability_audit": {
+    "events_checked": 15069,
+    "maximum_induced_vs_raw_probability_residual": 2.220446049250313e-16,
+    "passes": true
+  },
+  "inherited_horizon3_obstruction": {
+    "condition": "sum_signature lambda(signature)*signed_coefficient = 0",
+    "strictly_positive_lambdas": true,
+    "coefficients": [
+      {
+        "lambda_signature": [
+          0,
+          0
+        ],
+        "signed_cross_product_coefficient": 2.7755575615628914e-17
+      },
+      {
+        "lambda_signature": [
+          1,
+          1
+        ],
+        "signed_cross_product_coefficient": -0.12072774463571767
+      },
+      {
+        "lambda_signature": [
+          2,
+          2
+        ],
+        "signed_cross_product_coefficient": 0.0
+      },
+      {
+        "lambda_signature": [
+          2,
+          1
+        ],
+        "signed_cross_product_coefficient": -0.12072774463571762
+      }
+    ],
+    "all_nonzero_terms_have_one_sign": true
+  },
+  "symmetry_breaking_boundary_control": {
+    "weights": [
+      {
+        "archive_label": [
+          0,
+          0
+        ],
+        "two_sided_boundary_weight": 1.0
+      },
+      {
+        "archive_label": [
+          0,
+          1
+        ],
+        "two_sided_boundary_weight": 1.0
+      },
+      {
+        "archive_label": [
+          0,
+          2
+        ],
+        "two_sided_boundary_weight": 1.0
+      },
+      {
+        "archive_label": [
+          1,
+          0
+        ],
+        "two_sided_boundary_weight": 0.0
+      },
+      {
+        "archive_label": [
+          1,
+          1
+        ],
+        "two_sided_boundary_weight": 0.0
+      },
+      {
+        "archive_label": [
+          1,
+          2
+        ],
+        "two_sided_boundary_weight": 0.0
+      },
+      {
+        "archive_label": [
+          2,
+          0
+        ],
+        "two_sided_boundary_weight": 0.0
+      },
+      {
+        "archive_label": [
+          2,
+          1
+        ],
+        "two_sided_boundary_weight": 0.0
+      },
+      {
+        "archive_label": [
+          2,
+          2
+        ],
+        "two_sided_boundary_weight": 0.0
+      }
+    ],
+    "range": 1.0,
+    "interpretation": "nonconstant only because both initial density and final effect break full Weyl covariance"
+  },
+  "decision": {
+    "minimal_nontrivial_projective_dimension_is_three": true,
+    "weyl_transport_is_projective_unitary": true,
+    "fully_covariant_archive_commutant_is_scalar": true,
+    "invariant_archive_read_leaves_all_birth_probabilities_unchanged": true,
+    "horizon3_stationarity_obstruction_persists": true,
+    "symmetry_breaking_boundary_read_can_change_weights": true,
+    "parameter_free_coherent_weyl_stationarity_repair_exists": false
+  },
+  "scope": {
+    "closed": "unitary projective qutrit transport with symmetry-selected invariant archive state/read",
+    "not_closed": [
+      "nonunitary quantum-measure-specific local tensors",
+      "explicit cosmological archive state/effect selection",
+      "the already-known nonunique global decorated decoherence-functional cone"
+    ]
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "Schur commutant and Born-weight identities are tested before any fitting"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "fully resolved decorated birth probabilities are compared event by event"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "the transport is the previously certified support-cocycle qutrit, with no new continuous coupling"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "the conclusion is an exact representation-theoretic identity"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "the claimed bulk probability change is tested against exact zero"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "a symmetry-breaking two-sided boundary read is displayed as the alternative source of reweighting"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "a nonscalar covariant commutant or changed event probability would reopen the route"
+    }
+  }
+}

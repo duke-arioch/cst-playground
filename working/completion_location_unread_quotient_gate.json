@@ -1,0 +1,2730 @@
+{
+  "experiment": "unread-edge quotient and minimal persistent register",
+  "state_count": 396,
+  "unread_transition_count": 438,
+  "readable_transition_count": 282,
+  "component_count": 117,
+  "minimum_binary_bits_to_name_components": 7,
+  "stage_component_counts": {
+    "4": 1,
+    "5": 3,
+    "6": 16,
+    "7": 117
+  },
+  "terminal_component_count": 117,
+  "component_size_histogram": {
+    "1": 101,
+    "5": 6,
+    "6": 1,
+    "7": 2,
+    "9": 4,
+    "26": 2,
+    "157": 1
+  },
+  "component_normal_form_count_histogram": {
+    "1": 117
+  },
+  "component_readable_log_ambiguity_count": 0,
+  "state_readable_log_count_cardinality_histogram": {
+    "1": 396
+  },
+  "unique_normal_form_stage_histogram": {
+    "4": 1,
+    "5": 2,
+    "6": 13,
+    "7": 101
+  },
+  "terminal_readable_birth_count_histogram": {
+    "0": 131,
+    "1": 125,
+    "2": 69,
+    "3": 22
+  },
+  "irreducible_core_unread_dependency_overhead_histogram": {
+    "0": 31,
+    "1": 52,
+    "2": 34
+  },
+  "readable_transition_self_loop_count_after_quotient": 0,
+  "distinct_nontrivial_readable_component_edges": 143,
+  "feature_invariant_audit": [
+    {
+      "basis": "archive_linear",
+      "feature_count": 6,
+      "unread_difference_rank": 2,
+      "linear_invariant_nullity_including_constant": 4,
+      "nonconstant_linear_invariant_dimension": 3,
+      "effective_nonconstant_basis_vector_count": 3,
+      "effective_nonconstant_basis_vectors": [
+        {
+          "coefficients": {
+            "c_only": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "both": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "stage": 1,
+            "d_only": -1,
+            "neither": -1
+          },
+          "distinct_value_count": 4
+        }
+      ],
+      "distinct_joint_invariant_labels_all_states": 10,
+      "distinct_joint_invariant_labels_terminal_stage": 10,
+      "joint_invariant_label_separates_every_component": false,
+      "maximum_components_sharing_one_invariant_label": 26
+    },
+    {
+      "basis": "causal_local_linear",
+      "feature_count": 16,
+      "unread_difference_rank": 11,
+      "linear_invariant_nullity_including_constant": 5,
+      "nonconstant_linear_invariant_dimension": 4,
+      "effective_nonconstant_basis_vector_count": 3,
+      "effective_nonconstant_basis_vectors": [
+        {
+          "coefficients": {
+            "c_only": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "both": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "stage": 1,
+            "d_only": -1,
+            "neither": -1
+          },
+          "distinct_value_count": 4
+        }
+      ],
+      "distinct_joint_invariant_labels_all_states": 10,
+      "distinct_joint_invariant_labels_terminal_stage": 10,
+      "joint_invariant_label_separates_every_component": false,
+      "maximum_components_sharing_one_invariant_label": 26
+    },
+    {
+      "basis": "archive_quadratic_compensators",
+      "feature_count": 31,
+      "unread_difference_rank": 18,
+      "linear_invariant_nullity_including_constant": 13,
+      "nonconstant_linear_invariant_dimension": 12,
+      "effective_nonconstant_basis_vector_count": 9,
+      "effective_nonconstant_basis_vectors": [
+        {
+          "coefficients": {
+            "c_only": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "both": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "stage": 1,
+            "d_only": -1,
+            "neither": -1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "c_only_x_c_only": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "c_only_x_both": 1
+          },
+          "distinct_value_count": 3
+        },
+        {
+          "coefficients": {
+            "stage_x_c_only": 1,
+            "c_only_x_d_only": -1,
+            "c_only_x_neither": -1
+          },
+          "distinct_value_count": 7
+        },
+        {
+          "coefficients": {
+            "both_x_both": 1
+          },
+          "distinct_value_count": 4
+        },
+        {
+          "coefficients": {
+            "stage_x_both": 1,
+            "d_only_x_both": -1,
+            "both_x_neither": -1
+          },
+          "distinct_value_count": 7
+        },
+        {
+          "coefficients": {
+            "stage_x_stage": 1,
+            "stage_x_c_only": -2,
+            "stage_x_d_only": -2,
+            "stage_x_both": -2,
+            "c_only_x_d_only": 2,
+            "d_only_x_d_only": 1,
+            "d_only_x_both": 2,
+            "neither_x_neither": -1
+          },
+          "distinct_value_count": 4
+        }
+      ],
+      "distinct_joint_invariant_labels_all_states": 10,
+      "distinct_joint_invariant_labels_terminal_stage": 10,
+      "joint_invariant_label_separates_every_component": false,
+      "maximum_components_sharing_one_invariant_label": 26
+    }
+  ],
+  "baseline_quotient_harmonic_rows": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "quotient_variable_count": 117,
+      "equation_count": 56,
+      "coefficient_rank": 50,
+      "augmented_rank": 50,
+      "consistent": true,
+      "affine_dimension": 67
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "quotient_variable_count": 117,
+      "equation_count": 56,
+      "coefficient_rank": 50,
+      "augmented_rank": 50,
+      "consistent": true,
+      "affine_dimension": 67
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "quotient_variable_count": 117,
+      "equation_count": 56,
+      "coefficient_rank": 50,
+      "augmented_rank": 50,
+      "consistent": true,
+      "affine_dimension": 67
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "quotient_variable_count": 117,
+      "equation_count": 56,
+      "coefficient_rank": 50,
+      "augmented_rank": 50,
+      "consistent": true,
+      "affine_dimension": 67
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "quotient_variable_count": 117,
+      "equation_count": 56,
+      "coefficient_rank": 50,
+      "augmented_rank": 50,
+      "consistent": true,
+      "affine_dimension": 67
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2"
+      ],
+      "quotient_variable_count": 117,
+      "equation_count": 56,
+      "coefficient_rank": 50,
+      "augmented_rank": 50,
+      "consistent": true,
+      "affine_dimension": 67
+    }
+  ],
+  "first_multi_normal_form_state_examples": [],
+  "first_ambiguous_read_log_state_examples": [],
+  "component_rows": [
+    {
+      "component_id": 0,
+      "state_count": 157,
+      "minimum_stage": 4,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "4": 1,
+        "5": 4,
+        "6": 21,
+        "7": 131
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        0
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 4,
+        "mask": 204,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 1,
+      "state_count": 26,
+      "minimum_stage": 5,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "5": 1,
+        "6": 4,
+        "7": 21
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 5,
+        "mask": 17308,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 2,
+      "state_count": 26,
+      "minimum_stage": 5,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "5": 1,
+        "6": 4,
+        "7": 21
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 5,
+        "mask": 541596,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 3,
+      "state_count": 9,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 8
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 537004844,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 4,
+      "state_count": 9,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 8
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 545393452,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 5,
+      "state_count": 9,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 8
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 537004860,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 6,
+      "state_count": 9,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 8
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 545393468,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 7,
+      "state_count": 7,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 6
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 537005884,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 8,
+      "state_count": 5,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 4
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 200508,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 9,
+      "state_count": 5,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 4
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 537071420,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 10,
+      "state_count": 7,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 6
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 545394492,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 11,
+      "state_count": 5,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 4
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 4394812,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 12,
+      "state_count": 6,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 5
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 549588796,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 13,
+      "state_count": 5,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 4
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 545460028,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 14,
+      "state_count": 5,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 4
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 12783420,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 15,
+      "state_count": 5,
+      "minimum_stage": 6,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "6": 1,
+        "7": 4
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 6,
+        "mask": 549654332,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 16,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204183116,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 17,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794117708,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 18,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338400844,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 19,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928335436,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 20,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204183132,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 21,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794117740,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 22,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338400860,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 23,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928335468,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 24,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204183164,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 25,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794117756,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 26,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338400892,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 27,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928335484,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 28,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204185180,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 29,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794121836,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 30,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8591521388,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 31,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204447324,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 32,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25771390572,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 33,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794646124,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 34,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338402908,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 35,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928339564,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 36,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8658630252,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 37,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216371957340,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 38,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338665052,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 39,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8725739116,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 40,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25905608300,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 41,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224995448428,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 42,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928863852,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 43,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2199192350300,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 44,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216372219484,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 45,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25972717164,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 46,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224995972716,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 47,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204187228,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 48,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338404956,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 49,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204185212,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 50,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794121852,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 51,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8591521404,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 52,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204447356,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 53,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25771390588,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 54,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794646140,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 55,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338402940,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 56,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928339580,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 57,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8658630268,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 58,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216371957372,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 59,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338665084,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 60,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2199058132604,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 61,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25838499452,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 62,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224995448444,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 63,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928863868,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 64,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2199192350332,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 65,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216372219516,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 66,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25972717180,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 67,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224995972732,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 68,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204189308,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 69,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794123900,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 70,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 17181458044,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 71,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204713596,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 72,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25771392636,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 73,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794648188,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 74,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 1851004,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 75,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 17181720188,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 76,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25771654780,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 77,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216204975740,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 78,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224794910332,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 79,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338407036,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 80,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928341628,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 81,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 17315675772,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 82,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216405515900,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 83,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216338931324,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 84,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 17248566908,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 85,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25905610364,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 86,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224995450492,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 87,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224928865916,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 88,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 136068732,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 89,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 17315937916,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 90,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8726003324,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 91,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25905872508,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 92,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216439070332,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 93,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216339193468,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 94,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        1
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2225029004924,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 95,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224929128060,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 96,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 17382784636,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 97,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216406040188,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 98,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25972719228,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 99,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224995974780,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 100,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8692186748,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 101,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216405778044,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 102,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 102514300,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 103,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8692448892,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 104,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8826404476,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 105,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2199192878716,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 106,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216439332476,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 107,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216372747900,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 108,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 26006273660,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 109,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 25972981372,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 110,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        2
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2225029529212,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 111,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2224996236924,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 112,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 236732028,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 113,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 8826666620,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 114,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 26006535804,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 115,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2216439856764,
+        "completion": 2
+      }
+    },
+    {
+      "component_id": 116,
+      "state_count": 1,
+      "minimum_stage": 7,
+      "maximum_stage": 7,
+      "stage_counts": {
+        "7": 1
+      },
+      "minimum_stage_state_count": 1,
+      "reverse_unread_normal_form_count": 1,
+      "readable_log_counts": [
+        3
+      ],
+      "readable_log_count_ambiguous": false,
+      "representative_minimum_state": {
+        "stage": 7,
+        "mask": 2225029791356,
+        "completion": 2
+      }
+    }
+  ],
+  "decision": {
+    "unread_edge_component_count": 117,
+    "all_states_have_unique_reverse_unread_normal_form": true,
+    "states_with_multiple_reverse_unread_normal_forms": 0,
+    "canonical_causets_with_ambiguous_readable_log_count": 0,
+    "terminal_causets_with_ambiguous_readable_log_count": 0,
+    "quotient_is_power_of_Z3_sector_count": false,
+    "terminal_component_count_is_power_of_Z3_sector_count": false,
+    "quotient_harmonic_dimensions": [
+      67,
+      67,
+      67,
+      67,
+      67,
+      67
+    ],
+    "quotient_exactly_recovers_previous_67_dimensional_family": true,
+    "small_intrinsic_linear_invariant_found": true,
+    "small_intrinsic_invariants_classify_all_components": false,
+    "small_unique_unread_reduced_core_register_supported": true,
+    "history_log_register_required_if_read_count_ambiguous": false,
+    "unread_normal_form_stage_equals_old_archive_plus_readable_birth_count": false,
+    "component_label_is_unique_unread_compacted_read_skeleton": false,
+    "component_label_is_unique_dependency_closed_access_core": true,
+    "some_irreducible_cores_retain_unread_causal_dependencies": true,
+    "readable_birth_count_equals_number_of_new_events_above_completion": true
+  },
+  "scope": "finite canonical marked-causet graph through stage seven; quotient is forced by exact unread-transition equalities, while physical interpretation of component labels is tested rather than assumed",
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "components, normal forms, path-count ambiguity and ranks are exact finite graph calculations"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "only transitions previously classified as unable to read the old H1 archive are contracted"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "the quotient follows from locality; its interpretation as a physical register is a falsifiable hypothesis"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "nodes are canonical marked causets and all newborn natural labels are quotiented"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "stage-resolved finite counts are reported without continuum extrapolation"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "unique normal forms and low-dimensional feature invariants are required before calling the quotient a small register"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "multiple normal forms, ambiguous readable logs or only the constant feature invariant reject a simple state-derived register"
+    }
+  }
+}

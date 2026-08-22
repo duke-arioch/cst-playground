@@ -1,0 +1,128 @@
+{
+  "experiment": "pointed scalar braided-hexagon feasibility",
+  "group": "Z3^3",
+  "group_order": 27,
+  "unknown_scalar_braiding_entries": 729,
+  "total_hexagon_equations": 39366,
+  "orientation_audits": [
+    {
+      "orientation": 0,
+      "triples_checked": 19683,
+      "first_hexagon_exchange_violations": 0,
+      "second_hexagon_exchange_violations": 0,
+      "first_hexagon_example": null,
+      "second_hexagon_example": null,
+      "generator_first_hexagon_rhs": {
+        "F_P_Q": 0,
+        "F_Q_P": 0
+      },
+      "scalar_braiding_feasible": true,
+      "explicit_zero_solution_residual": 0,
+      "explicit_zero_solution_equations": 39366
+    },
+    {
+      "orientation": 1,
+      "triples_checked": 19683,
+      "first_hexagon_exchange_violations": 11232,
+      "second_hexagon_exchange_violations": 11232,
+      "first_hexagon_example": {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          0,
+          1,
+          0
+        ],
+        "third": [
+          1,
+          0,
+          0
+        ],
+        "rhs": 0,
+        "swapped_rhs": 2
+      },
+      "second_hexagon_example": {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          0,
+          1,
+          0
+        ],
+        "third": [
+          1,
+          0,
+          0
+        ],
+        "rhs": 1,
+        "swapped_rhs": 2
+      },
+      "generator_first_hexagon_rhs": {
+        "F_P_Q": 1,
+        "F_Q_P": 2
+      },
+      "scalar_braiding_feasible": false,
+      "explicit_zero_solution_residual": null,
+      "explicit_zero_solution_equations": 0
+    },
+    {
+      "orientation": 2,
+      "triples_checked": 19683,
+      "first_hexagon_exchange_violations": 11232,
+      "second_hexagon_exchange_violations": 11232,
+      "first_hexagon_example": {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          0,
+          1,
+          0
+        ],
+        "third": [
+          1,
+          0,
+          0
+        ],
+        "rhs": 0,
+        "swapped_rhs": 1
+      },
+      "second_hexagon_example": {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          0,
+          1,
+          0
+        ],
+        "third": [
+          1,
+          0,
+          0
+        ],
+        "rhs": 2,
+        "swapped_rhs": 1
+      },
+      "generator_first_hexagon_rhs": {
+        "F_P_Q": 2,
+        "F_Q_P": 1
+      },
+      "scalar_braiding_feasible": false,
+      "explicit_zero_solution_residual": null,
+      "explicit_zero_solution_equations": 0
+    }
+  ],
+  "compact_certificate": "For x=F, {y,z}={P,Q}, the first-hexagon left side is symmetric in y,z, while its two right sides are +j and -j.",
+  "scope": "This excludes scalar pointed braidings. The qutrit Weyl crossings are operator-valued and require a non-pointed fusion completion before categorical hexagons are defined."
+}

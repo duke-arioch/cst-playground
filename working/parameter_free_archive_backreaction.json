@@ -1,0 +1,147 @@
+{
+  "experiment": "parameter-free archive backreaction gate",
+  "candidate": "Heisenberg central extension (g,z)(h,w)=(g+h,z+w+p_g f_h)",
+  "algebra": {
+    "order": 27,
+    "identity_residual": 0.0,
+    "inverse_residual": 0.0,
+    "associator_residual": 0.0,
+    "four_leaf_all_bracketings_residual": 0.0,
+    "central_commutator_residual": 0.0,
+    "noncommuting_ordered_group_pairs": 432
+  },
+  "Born_and_complete_port_no_go": {
+    "single_phase_probability_residual": 1.0658141036401503e-14,
+    "complete_port_effect_marginal_residual": 7.105427357601002e-15,
+    "complete_port_channel_marginal_residual": 5.334820214420312e-15,
+    "consequence": "A unit phase and any complete coherent-port refinement leave the growth CP marginal invariant. Changing its weights requires postselection or an additional positive read."
+  },
+  "probability_flow": {
+    "uniform_H27_fixed_residual": 2.0816681711721685e-17,
+    "by_scale": [
+      {
+        "events": 1,
+        "total_variation_to_uniform_H27": 0.8349054044128981,
+        "center_distribution": [
+          0.9999999999999998,
+          0.0,
+          0.0
+        ],
+        "nonzero_center_mass": 0.0,
+        "Weyl_marginal_residual": 0.0
+      },
+      {
+        "events": 2,
+        "total_variation_to_uniform_H27": 0.783836136533077,
+        "center_distribution": [
+          0.9913166522011048,
+          0.004341673899447517,
+          0.004341673899447518
+        ],
+        "nonzero_center_mass": 0.008683347798895034,
+        "Weyl_marginal_residual": 3.469446951953614e-18
+      },
+      {
+        "events": 4,
+        "total_variation_to_uniform_H27": 0.6901752480531976,
+        "center_distribution": [
+          0.9571102991108862,
+          0.02144485044455677,
+          0.021444850444556775
+        ],
+        "nonzero_center_mass": 0.04288970088911355,
+        "Weyl_marginal_residual": 2.220446049250313e-16
+      },
+      {
+        "events": 8,
+        "total_variation_to_uniform_H27": 0.5655985478323028,
+        "center_distribution": [
+          0.8600796267621934,
+          0.06996018661890296,
+          0.06996018661890296
+        ],
+        "nonzero_center_mass": 0.13992037323780593,
+        "Weyl_marginal_residual": 2.220446049250313e-16
+      },
+      {
+        "events": 16,
+        "total_variation_to_uniform_H27": 0.3535629776607271,
+        "center_distribution": [
+          0.6742680147499766,
+          0.16286599262501103,
+          0.16286599262501106
+        ],
+        "nonzero_center_mass": 0.3257319852500221,
+        "Weyl_marginal_residual": 3.885780586188048e-16
+      },
+      {
+        "events": 32,
+        "total_variation_to_uniform_H27": 0.13264288294505913,
+        "center_distribution": [
+          0.46527283389067875,
+          0.2673635830546593,
+          0.26736358305465935
+        ],
+        "nonzero_center_mass": 0.5347271661093187,
+        "Weyl_marginal_residual": 4.163336342344337e-16
+      },
+      {
+        "events": 64,
+        "total_variation_to_uniform_H27": 0.01932335507813468,
+        "center_distribution": [
+          0.3526566884114655,
+          0.3236716557942647,
+          0.32367165579426477
+        ],
+        "nonzero_center_mass": 0.6473433115885294,
+        "Weyl_marginal_residual": 6.938893903907228e-16
+      },
+      {
+        "events": 128,
+        "total_variation_to_uniform_H27": 0.0004140251600351953,
+        "center_distribution": [
+          0.3337473584933634,
+          0.33312632075331317,
+          0.3331263207533132
+        ],
+        "nonzero_center_mass": 0.6662526415066263,
+        "Weyl_marginal_residual": 1.3600232051658168e-15
+      },
+      {
+        "events": 256,
+        "total_variation_to_uniform_H27": 1.9007025366113428e-07,
+        "center_distribution": [
+          0.3333335234035768,
+          0.3333332382982014,
+          0.3333332382982014
+        ],
+        "nonzero_center_mass": 0.6666664765964028,
+        "Weyl_marginal_residual": 2.7200464103316335e-15
+      },
+      {
+        "events": 512,
+        "total_variation_to_uniform_H27": 4.848552115355176e-14,
+        "center_distribution": [
+          0.33333333333335974,
+          0.3333333333332997,
+          0.3333333333332997
+        ],
+        "nonzero_center_mass": 0.6666666666665994,
+        "Weyl_marginal_residual": 5.384581669432009e-15
+      }
+    ],
+    "worst_Weyl_marginal_residual": 5.384581669432009e-15,
+    "interpretation": "The central decoration mixes to the uniform finite-group state while the original Weyl/effect marginal is unchanged."
+  },
+  "Bell_spectator_residual": 5.551115123125783e-17,
+  "decision": {
+    "parameter_free_associative_decoration_exists": true,
+    "creates_interior_extended_fixed_point": true,
+    "changes_original_tetrahedral_RG": false,
+    "creates_nontrivial_critical_fixed_point": false,
+    "genuine_weight_backreaction_without_new_positive_data": false
+  },
+  "verdict": "The forced cocycle canonically upgrades the archive record to the order-27 Heisenberg group and gives a Bell-local associative central growth decoration. Its interior uniform fixed point is ordinary finite-group mixing. Because phases and complete interference ports leave the CP marginal exactly unchanged, this parameter-free extension does not backreact on the tetrahedral growth weights. A genuine weight selector requires new positive physical data, such as a boundary state/metric or an explicitly retained local read; the cocycle alone cannot supply it.",
+  "maximum_passing_residual": 1.0658141036401503e-14,
+  "pass": true
+}

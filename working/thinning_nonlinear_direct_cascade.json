@@ -1,0 +1,736 @@
+{
+  "experiment": "closure-independent nonlinear projected-thinning cascade",
+  "configuration": {
+    "s_values": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "perturbation": 0.1,
+    "seed": 20260822
+  },
+  "paths": [
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.02,
+          "output_t1": 0.020124204045999294,
+          "transverse": [
+            0.005991512433357826,
+            0.021232330304838953,
+            0.05200870970348426,
+            -0.030467311538451725
+          ],
+          "projection_TV": 6.050841828947122e-05,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.020124204045999294,
+          "output_t1": 0.020253066234735804,
+          "transverse": [
+            0.012158331197360539,
+            0.04299184456827554,
+            0.10250002778919942
+          ],
+          "projection_TV": 3.262604599487533e-05,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.020253066234735804,
+          "output_t1": 0.020386866236744933,
+          "transverse": [
+            0.018509249667631344,
+            0.06525693726609383
+          ],
+          "projection_TV": 1.4003219110699968e-05,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.020386866236744933,
+          "output_t1": 0.020525908844808403,
+          "transverse": [
+            0.02505308263038941
+          ],
+          "projection_TV": 3.7635233391882265e-06,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.02505308263038941,
+      "maximum_projection_TV": 6.050841828947122e-05,
+      "all_projections_succeeded": true,
+      "s": 0.02,
+      "path": "TP"
+    },
+    {
+      "scheme": "euclidean",
+      "initial_transverse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.02,
+          "output_t1": 0.02012164979486212,
+          "transverse": [
+            0.007290925702114315,
+            -0.018062254152498625,
+            -0.024255291835835635,
+            -0.030320329492681708
+          ],
+          "projection_TV": 4.8305263282563176e-05,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.02012164979486212,
+          "output_t1": 0.020248784499851118,
+          "transverse": [
+            0.013995808908334517,
+            -0.01878881832104362,
+            -0.02519332263752716
+          ],
+          "projection_TV": 2.403989796389689e-05,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.020248784499851118,
+          "output_t1": 0.020381601960936243,
+          "transverse": [
+            0.02049987472906345,
+            -0.019550547536008267
+          ],
+          "projection_TV": 9.919501777446975e-06,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.020381601960936243,
+          "output_t1": 0.02052037588172262,
+          "transverse": [
+            0.02682783491814522
+          ],
+          "projection_TV": 2.5553139207068986e-06,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.02682783491814522,
+      "maximum_projection_TV": 4.8305263282563176e-05,
+      "all_projections_succeeded": true,
+      "s": 0.02,
+      "path": "TP"
+    },
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.05000000000000001,
+          "output_t1": 0.050703950370825465,
+          "transverse": [
+            0.012883023045562325,
+            0.04482714764790785,
+            0.10691896890984331,
+            0.21545889104721283
+          ],
+          "projection_TV": 0.0006392047255050018,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.050703950370825465,
+          "output_t1": 0.05146797867092343,
+          "transverse": [
+            0.02661401466484481,
+            0.09210581563688613,
+            0.21681080300661293
+          ],
+          "projection_TV": 0.000379802768573794,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.05146797867092343,
+          "output_t1": 0.05230051572575542,
+          "transverse": [
+            0.04128731285024756,
+            0.14206993838532966
+          ],
+          "projection_TV": 0.00017934344297944132,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.05230051572575542,
+          "output_t1": 0.0532116909630823,
+          "transverse": [
+            0.05701258513696139
+          ],
+          "projection_TV": 5.338725856309716e-05,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.05701258513696139,
+      "maximum_projection_TV": 0.0006392047255050018,
+      "all_projections_succeeded": true,
+      "s": 0.05,
+      "path": "TP"
+    },
+    {
+      "scheme": "euclidean",
+      "initial_transverse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.05000000000000001,
+          "output_t1": 0.050666791056564964,
+          "transverse": [
+            0.014488855461384453,
+            0.08258775535878904,
+            1.1377435019570878,
+            -0.057196963547806234
+          ],
+          "projection_TV": 0.0005326511372398897,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.050666791056564964,
+          "output_t1": 0.051401541141163465,
+          "transverse": [
+            0.031013235715535714,
+            0.23775921049444548,
+            2.180275396769323
+          ],
+          "projection_TV": 0.000298484303999558,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.051401541141163465,
+          "output_t1": 0.052217309589066,
+          "transverse": [
+            0.052999586383655206,
+            0.5603679645779174
+          ],
+          "projection_TV": 0.0001328734939086046,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.052217309589066,
+          "output_t1": 0.05313482568698697,
+          "transverse": [
+            0.0901760151462172
+          ],
+          "projection_TV": 3.6983530915512706e-05,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.0901760151462172,
+      "maximum_projection_TV": 0.0005326511372398897,
+      "all_projections_succeeded": true,
+      "s": 0.05,
+      "path": "TP"
+    },
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.10000000000000002,
+          "output_t1": 0.10244214900753676,
+          "transverse": [
+            0.02047795267033159,
+            0.06947347450195185,
+            0.16056223926290514,
+            0.3110891613220925
+          ],
+          "projection_TV": 0.002853164384810058,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.10244214900753676,
+          "output_t1": 0.10524323547141522,
+          "transverse": [
+            0.04326356271886045,
+            0.1455205265888555,
+            0.32994062681577496
+          ],
+          "projection_TV": 0.0019227476663996855,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.10524323547141522,
+          "output_t1": 0.10849338910067305,
+          "transverse": [
+            0.0687857678066699,
+            0.2291366352192492
+          ],
+          "projection_TV": 0.0010374345239233282,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.10849338910067305,
+          "output_t1": 0.11231613466339183,
+          "transverse": [
+            0.09758536108209714
+          ],
+          "projection_TV": 0.0003602350101208568,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.09758536108209714,
+      "maximum_projection_TV": 0.002853164384810058,
+      "all_projections_succeeded": true,
+      "s": 0.1,
+      "path": "TP"
+    },
+    {
+      "scheme": "euclidean",
+      "initial_transverse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.10000000000000002,
+          "output_t1": 0.10223745205327138,
+          "transverse": [
+            0.023567381556349964,
+            0.09464473418062003,
+            0.5910789173315365,
+            3.414099388719398
+          ],
+          "projection_TV": 0.00278245662730505,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.10223745205327138,
+          "output_t1": 0.10485469885931537,
+          "transverse": [
+            0.05103549226367132,
+            0.2434881376058149,
+            1.8347900859544666
+          ],
+          "projection_TV": 0.0016842954899115629,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.10485469885931537,
+          "output_t1": 0.10797618402343227,
+          "transverse": [
+            0.08651927495428335,
+            0.6104594765941211
+          ],
+          "projection_TV": 0.0008358554343114241,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.10797618402343227,
+          "output_t1": 0.11180098332277469,
+          "transverse": [
+            0.1524368839317125
+          ],
+          "projection_TV": 0.0002559456195362509,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.1524368839317125,
+      "maximum_projection_TV": 0.00278245662730505,
+      "all_projections_succeeded": true,
+      "s": 0.1,
+      "path": "TP"
+    },
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        0.09999999999999964,
+        0.3000000000000007,
+        0.5999999999999996,
+        1.0,
+        1.5
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.05000000000000001,
+          "output_t1": 0.050854132857953774,
+          "transverse": [
+            0.11404950991991303,
+            0.3452012538477156,
+            0.6973955064416657,
+            1.1737658630728305
+          ],
+          "projection_TV": 0.0006221036866165018,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.050854132857953774,
+          "output_t1": 0.0517856774137383,
+          "transverse": [
+            0.12905966366054766,
+            0.39308246253306756,
+            0.7988210204172752
+          ],
+          "projection_TV": 0.0003690558768245992,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.0517856774137383,
+          "output_t1": 0.05280637538781363,
+          "transverse": [
+            0.14514535208849466,
+            0.443926009041407
+          ],
+          "projection_TV": 0.00017417907572522622,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.05280637538781363,
+          "output_t1": 0.05393054328543473,
+          "transverse": [
+            0.1624415510801951
+          ],
+          "projection_TV": 5.2132366846748815e-05,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.1624415510801951,
+      "maximum_projection_TV": 0.0006221036866165018,
+      "all_projections_succeeded": true,
+      "s": 0.05,
+      "path": "A+",
+      "A": 0.1,
+      "B": 0.0
+    },
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        -0.09999999999999964,
+        -0.3000000000000007,
+        -0.5999999999999996,
+        -1.0,
+        -1.5
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.05000000000000001,
+          "output_t1": 0.05056773002764522,
+          "transverse": [
+            -0.08758332707598449,
+            -0.25306460687900945,
+            -0.47596383919257335,
+            -0.7184910985296291
+          ],
+          "projection_TV": 0.0006547526991103578,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.05056773002764522,
+          "output_t1": 0.05118262773670937,
+          "transverse": [
+            -0.07438107217809264,
+            -0.20384386455338088,
+            -0.35071612161904575
+          ],
+          "projection_TV": 0.0003893848037369189,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.05118262773670937,
+          "output_t1": 0.05185091559581506,
+          "transverse": [
+            -0.06031222745067133,
+            -0.15214081338973706
+          ],
+          "projection_TV": 0.00018382438968545672,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.05185091559581506,
+          "output_t1": 0.052579980819478955,
+          "transverse": [
+            -0.04528356524205801
+          ],
+          "projection_TV": 5.442017908433472e-05,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": -0.04528356524205801,
+      "maximum_projection_TV": 0.0006547526991103578,
+      "all_projections_succeeded": true,
+      "s": 0.05,
+      "path": "A-",
+      "A": -0.1,
+      "B": 0.0
+    },
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        0.0,
+        0.09999999999999964,
+        0.40000000000000036,
+        1.0,
+        2.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.05000000000000001,
+          "output_t1": 0.05070383984801649,
+          "transverse": [
+            0.01627530782282438,
+            0.15390171510464512,
+            0.5128486410942159,
+            1.1837220511166002
+          ],
+          "projection_TV": 0.0006384802535192961,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.05070383984801649,
+          "output_t1": 0.051472990237169225,
+          "transverse": [
+            0.03362880165120341,
+            0.2107831893762686,
+            0.6302217285492535
+          ],
+          "projection_TV": 0.00037897697461837033,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.051472990237169225,
+          "output_t1": 0.05231717044402877,
+          "transverse": [
+            0.052189279498615626,
+            0.270977189622144
+          ],
+          "projection_TV": 0.00017874738560979736,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.05231717044402877,
+          "output_t1": 0.05324818760822236,
+          "transverse": [
+            0.07210914974924343
+          ],
+          "projection_TV": 5.31757393126078e-05,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.07210914974924343,
+      "maximum_projection_TV": 0.0006384802535192961,
+      "all_projections_succeeded": true,
+      "s": 0.05,
+      "path": "B+",
+      "A": 0.0,
+      "B": 0.1
+    },
+    {
+      "scheme": "hellinger",
+      "initial_transverse": [
+        0.0,
+        -0.09999999999999964,
+        -0.40000000000000036,
+        -1.0,
+        -2.0
+      ],
+      "stages": [
+        {
+          "map": "7->6",
+          "input_t1": 0.05000000000000001,
+          "output_t1": 0.050704046272554384,
+          "transverse": [
+            0.009803222165460923,
+            -0.06097079802275829,
+            -0.2793803291044892,
+            -0.6478347139099796
+          ],
+          "projection_TV": 0.0006398394717144627,
+          "projection_success": true
+        },
+        {
+          "map": "6->5",
+          "input_t1": 0.050704046272554384,
+          "output_t1": 0.05146343523889451,
+          "transverse": [
+            0.02035523621782165,
+            -0.019453808739353207,
+            -0.15756417701732417
+          ],
+          "projection_TV": 0.00038054066295029504,
+          "projection_success": true
+        },
+        {
+          "map": "5->4",
+          "input_t1": 0.05146343523889451,
+          "output_t1": 0.052285650541513816,
+          "transverse": [
+            0.031743075315881164,
+            0.024772212281494177
+          ],
+          "projection_TV": 0.00017986759587249274,
+          "projection_success": true
+        },
+        {
+          "map": "4->3",
+          "input_t1": 0.052285650541513816,
+          "output_t1": 0.05317963649526564,
+          "transverse": [
+            0.044067537681804936
+          ],
+          "projection_TV": 5.357162700429991e-05,
+          "projection_success": true
+        }
+      ],
+      "final_delta2": 0.044067537681804936,
+      "maximum_projection_TV": 0.0006398394717144627,
+      "all_projections_succeeded": true,
+      "s": 0.05,
+      "path": "B-",
+      "A": 0.0,
+      "B": -0.1
+    }
+  ],
+  "nonlinear_vs_affine": [
+    {
+      "s": 0.02,
+      "scheme": "hellinger",
+      "direct_final_delta2": 0.02505308263038941,
+      "affine_final_delta2": 0.02479378054954641,
+      "difference": 0.0002593020808430019
+    },
+    {
+      "s": 0.02,
+      "scheme": "euclidean",
+      "direct_final_delta2": 0.02682783491814522,
+      "affine_final_delta2": 0.02691343529129025,
+      "difference": -8.560037314502694e-05
+    },
+    {
+      "s": 0.05,
+      "scheme": "hellinger",
+      "direct_final_delta2": 0.05701258513696139,
+      "affine_final_delta2": 0.05573408047807131,
+      "difference": 0.0012785046588900811
+    },
+    {
+      "s": 0.05,
+      "scheme": "euclidean",
+      "direct_final_delta2": 0.0901760151462172,
+      "affine_final_delta2": 0.07511979451235608,
+      "difference": 0.015056220633861125
+    },
+    {
+      "s": 0.1,
+      "scheme": "hellinger",
+      "direct_final_delta2": 0.09758536108209714,
+      "affine_final_delta2": 0.09389032112118459,
+      "difference": 0.003695039960912555
+    },
+    {
+      "s": 0.1,
+      "scheme": "euclidean",
+      "direct_final_delta2": 0.1524368839317125,
+      "affine_final_delta2": 0.1271079295262437,
+      "difference": 0.025328954405468812
+    }
+  ],
+  "perturbation_response": [
+    {
+      "path": "A+",
+      "final_delta2_difference": 0.1054289659432337,
+      "absolute_response_ratio": 1.054289659432337
+    },
+    {
+      "path": "A-",
+      "final_delta2_difference": -0.1022961503790194,
+      "absolute_response_ratio": 1.022961503790194
+    },
+    {
+      "path": "B+",
+      "final_delta2_difference": 0.015096564612282037,
+      "absolute_response_ratio": 0.15096564612282037
+    },
+    {
+      "path": "B-",
+      "final_delta2_difference": -0.012945047455156455,
+      "absolute_response_ratio": 0.12945047455156455
+    }
+  ],
+  "metric_final_delta2_separation": {
+    "0.02": 0.0017747522877558097,
+    "0.05": 0.03316343000925581,
+    "0.1": 0.054851522849615364
+  },
+  "controls": {
+    "normalization_residual": 1.1102230246251565e-15,
+    "projection_failure_count": 0,
+    "maximum_projection_TV": 0.002853164384810058
+  },
+  "decision": {
+    "finite_nonlinear_TP_drift_confirmed": true,
+    "all_tested_low_order_perturbations_contract_in_final_delta2": false,
+    "maximum_nonlinear_affine_final_delta2_difference_Hellinger": 0.003695039960912555,
+    "maximum_metric_final_delta2_separation": 0.054851522849615364,
+    "infinite_nonlinear_trajectory_established": false,
+    "reason": "the direct cascade is well-defined but loses one coupling per step; iteration at fixed dimension requires an additional lift/closure rule"
+  }
+}

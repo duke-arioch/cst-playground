@@ -1,0 +1,125 @@
+{
+  "experiment": "canonical public-record-aware coarse-graining gate",
+  "microscopic_control": {
+    "p": "2/5",
+    "theta": "1/3",
+    "odds_t": "2/3"
+  },
+  "lossless_outcome_resolved_composition": {
+    "coarse_record": "(r,H): present-link count and total F_3^2 mark",
+    "probability_formula": "binom(n,r)(1-p)^(n-r)p^r kappa_theta^(*r)(H)",
+    "exact_path_formula_residual": "0",
+    "associativity_residual": "0",
+    "SL_2_3_covariance_mismatches": 0,
+    "public_outcome_counts_by_block_size": {
+      "1": 10,
+      "2": 19,
+      "3": 28,
+      "4": 37,
+      "5": 46,
+      "6": 55
+    },
+    "expected_count_formula": "E[r]/n=p",
+    "one_link_zero_formula": "P(H=0|r=1)=theta",
+    "recovered_parameters": {
+      "1": [
+        "2/5",
+        "1/3"
+      ],
+      "2": [
+        "2/5",
+        "1/3"
+      ],
+      "3": [
+        "2/5",
+        "1/3"
+      ],
+      "4": [
+        "2/5",
+        "1/3"
+      ],
+      "5": [
+        "2/5",
+        "1/3"
+      ],
+      "6": [
+        "2/5",
+        "1/3"
+      ]
+    },
+    "hidden_M9_compression_residual": "0",
+    "hidden_total_mark_support": 9,
+    "selector_rank_on_p_theta": 0,
+    "parameter_identifiability_rank": 2,
+    "closure_verdict": "exactly associative, but the public alphabet grows as 1+9n; there is no canonical return to one effective link"
+  },
+  "post_induced_CSG_cosmic_RG": {
+    "map": "M^N t_k = sum_(l=0)^N binom(N,l)t_(k+l)",
+    "transitive_percolation": "t_k=t^k",
+    "projective_scale_factors_N_1_to_6": [
+      "5/3",
+      "25/9",
+      "125/27",
+      "625/81",
+      "3125/243",
+      "15625/729"
+    ],
+    "normalized_fixed_line_residual": "0",
+    "p_after": "p",
+    "theta_after": "theta",
+    "selector_rank_on_p_theta": 0,
+    "nonextremal_moment_mixture_change": "301325255/77262336",
+    "interpretation": "the canonical CST map selects the transitive-percolation form but leaves its p coordinate, and the iid mark law, unchanged"
+  },
+  "lossy_single_link_quotient_controls": {
+    "mark_zero_convolution": "F(theta)=theta^2+(1-theta)^2/8",
+    "mark_fixed_polynomial": "F(theta)-theta=(theta-1)(9theta-1)/8",
+    "series": {
+      "map": "p'=p^2, theta'=F(theta)",
+      "presence_fixed_polynomial": "p(p-1)"
+    },
+    "parallel": {
+      "map": "p'=2p-p^2; theta'=[2p(1-p)theta+p^2F(theta)]/p'",
+      "presence_fixed_polynomial": "p(1-p)"
+    },
+    "common_primitive_fixed_point": [
+      "1",
+      "1/9"
+    ],
+    "common_primitive_series_residual": [
+      "0",
+      "0"
+    ],
+    "common_primitive_parallel_residual": [
+      "0",
+      "0"
+    ],
+    "archive_q_at_common_primitive": "8/9",
+    "physical_warning": "series drives p to 0 and parallel drives p to 1; their shared nonmixing/dense endpoints are quotient artifacts, not an interior CST selector",
+    "equal_series_parallel_mixture": {
+      "map": "p'=p; theta'=(1-p)theta+pF(theta)",
+      "uniform_mark_fixed_controls": {
+        "1/5": [
+          "1/5",
+          "1/9"
+        ],
+        "2/5": [
+          "2/5",
+          "1/9"
+        ],
+        "4/5": [
+          "4/5",
+          "1/9"
+        ]
+      },
+      "selector_result": "theta=1/9 on the primitive branch; p remains free",
+      "assumption_cost": "equal stochastic weighting of two inequivalent causal quotients"
+    }
+  },
+  "decision": {
+    "second_selector_found": false,
+    "canonical_fixed_family_dimension": 2,
+    "reason": "lossless public composition preserves both parameters but grows the record; the established CST cosmic RG fixes the functional form and leaves p and theta; single-link closure requires an extra quotient choice",
+    "next_target": "a physical criticality or continuum observable that supplies a scale condition, not another kinematic blocking identity"
+  }
+}

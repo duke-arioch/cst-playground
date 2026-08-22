@@ -1,0 +1,3257 @@
+{
+  "experiment": "simple boundary observables for marked K2,2 feedback",
+  "terminal_stage": 7,
+  "terminal_marked_state_count": 347,
+  "single_observable_count_including_constant_control": 19,
+  "dictionary_groups": {
+    "existence_predicates": [
+      "any_c_only_future",
+      "any_d_only_future",
+      "any_common_future",
+      "c_future_strictly_larger",
+      "c_future_not_smaller",
+      "any_c_only_maximal_frontier",
+      "any_common_maximal_frontier",
+      "all_new_events_above_c"
+    ],
+    "marked_future_counts": [
+      "c_only_count",
+      "d_only_count",
+      "common_future_count",
+      "c_minus_d_count",
+      "new_relation_count",
+      "interval_1_count"
+    ],
+    "next_step_probability_masses": [
+      "next_archive_read_mass",
+      "next_c_not_d_precursor_mass",
+      "next_c_and_d_precursor_mass",
+      "next_reconstruct_without_c_mass"
+    ],
+    "predicates_plus_counts": [
+      "any_c_only_future",
+      "any_d_only_future",
+      "any_common_future",
+      "c_future_strictly_larger",
+      "c_future_not_smaller",
+      "any_c_only_maximal_frontier",
+      "any_common_maximal_frontier",
+      "all_new_events_above_c",
+      "c_only_count",
+      "d_only_count",
+      "common_future_count",
+      "c_minus_d_count",
+      "new_relation_count",
+      "interval_1_count"
+    ],
+    "all_predeclared_observables": [
+      "any_c_only_future",
+      "any_d_only_future",
+      "any_common_future",
+      "c_future_strictly_larger",
+      "c_future_not_smaller",
+      "any_c_only_maximal_frontier",
+      "any_common_maximal_frontier",
+      "all_new_events_above_c",
+      "c_only_count",
+      "d_only_count",
+      "common_future_count",
+      "c_minus_d_count",
+      "new_relation_count",
+      "interval_1_count",
+      "next_archive_read_mass",
+      "next_c_not_d_precursor_mass",
+      "next_c_and_d_precursor_mass",
+      "next_reconstruct_without_c_mass"
+    ]
+  },
+  "stage_7_to_8_coupling_extension": {
+    "uniform_support_control": "uniform",
+    "transitive_percolation_t_1_over_2": "1/128",
+    "transitive_percolation_t_1": "1",
+    "transitive_percolation_t_2": "128",
+    "generic_positive_1_2_3_5_7_11_13": "17",
+    "generic_positive_3_1_4_1_5_9_2": "6"
+  },
+  "baseline_rows": [
+    {
+      "name": "uniform_support_control",
+      "kind": "uniform",
+      "single_observable_results": [
+        {
+          "observable": "constant_zero_response_control",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        },
+        {
+          "observable": "any_c_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 357,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-489598960489/4517106834240"
+          }
+        },
+        {
+          "observable": "any_d_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 340,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-489598960489/4517106834240"
+          }
+        },
+        {
+          "observable": "any_common_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-368891680823/2258553417120"
+          }
+        },
+        {
+          "observable": "c_future_strictly_larger",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 342,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-284405848673/4517106834240"
+          }
+        },
+        {
+          "observable": "c_future_not_smaller",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 353,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "284405848673/4517106834240"
+          }
+        },
+        {
+          "observable": "any_c_only_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-23180288959/301140455616"
+          }
+        },
+        {
+          "observable": "any_common_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-368891680823/2258553417120"
+          }
+        },
+        {
+          "observable": "all_new_events_above_c",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 45,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-141/2288"
+          }
+        },
+        {
+          "observable": "c_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-51817653715/301140455616"
+          }
+        },
+        {
+          "observable": "d_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-51817653715/301140455616"
+          }
+        },
+        {
+          "observable": "common_future_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-291745415371/1129276708560"
+          }
+        },
+        {
+          "observable": "c_minus_d_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 237,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 11,
+            "difference": "-285661/231660"
+          }
+        },
+        {
+          "observable": "new_relation_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 423,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "205355911613/645300976320"
+          }
+        },
+        {
+          "observable": "interval_1_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-247035418633/376425569520"
+          }
+        },
+        {
+          "observable": "next_archive_read_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2260508125823730275011/26843056611696209364480"
+          }
+        },
+        {
+          "observable": "next_c_not_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2446399139219179470191/362381264257898826420480"
+          }
+        },
+        {
+          "observable": "next_c_and_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-11228184223760471696983/144952505703159530568192"
+          }
+        },
+        {
+          "observable": "next_reconstruct_without_c_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        }
+      ],
+      "dictionary_span_results": [
+        {
+          "dictionary": "existence_predicates",
+          "observable_count": 8,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 3
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 3
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 1,
+            "child_mask": 796,
+            "rank_at_gap": 6,
+            "augmented_rank_at_gap": 7,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "marked_future_counts",
+          "observable_count": 6,
+          "observables": [
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 1
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 1
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 780,
+            "rank_at_gap": 5,
+            "augmented_rank_at_gap": 6,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "next_step_probability_masses",
+          "observable_count": 4,
+          "observables": [
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 4,
+            "parent_mask": 204,
+            "parent_vertex_count": 4,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 396,
+            "rank_at_gap": 2,
+            "augmented_rank_at_gap": 3,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "predicates_plus_counts",
+          "observable_count": 14,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 9
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 9
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 525212,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12586812,
+            "rank_at_gap": 12,
+            "augmented_rank_at_gap": 13,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "all_predeclared_observables",
+          "observable_count": 18,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count",
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 13
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 5,
+            "augmented_rank": 5,
+            "consistent": true,
+            "affine_dimension": 13
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 525212,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12586812,
+            "rank_at_gap": 14,
+            "augmented_rank_at_gap": 15,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        }
+      ],
+      "single_observables_passing": [],
+      "dictionaries_passing_full_span": []
+    },
+    {
+      "name": "transitive_percolation_t_1_over_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64",
+        "1/128"
+      ],
+      "single_observable_results": [
+        {
+          "observable": "constant_zero_response_control",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        },
+        {
+          "observable": "any_c_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 357,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-8/81"
+          }
+        },
+        {
+          "observable": "any_d_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 340,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-8/81"
+          }
+        },
+        {
+          "observable": "any_common_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2792/19683"
+          }
+        },
+        {
+          "observable": "c_future_strictly_larger",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 342,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-920/19683"
+          }
+        },
+        {
+          "observable": "c_future_not_smaller",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 353,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "920/19683"
+          }
+        },
+        {
+          "observable": "any_c_only_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-404/6561"
+          }
+        },
+        {
+          "observable": "any_common_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2792/19683"
+          }
+        },
+        {
+          "observable": "all_new_events_above_c",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 45,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-95/729"
+          }
+        },
+        {
+          "observable": "c_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-4504/19683"
+          }
+        },
+        {
+          "observable": "d_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-4504/19683"
+          }
+        },
+        {
+          "observable": "common_future_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-5027/19683"
+          }
+        },
+        {
+          "observable": "c_minus_d_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 237,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 11,
+            "difference": "-353/243"
+          }
+        },
+        {
+          "observable": "new_relation_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 433,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 5,
+            "support": 0,
+            "difference": "-11/27"
+          }
+        },
+        {
+          "observable": "interval_1_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-164408/177147"
+          }
+        },
+        {
+          "observable": "next_archive_read_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-4504/59049"
+          }
+        },
+        {
+          "observable": "next_c_not_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "51464/4782969"
+          }
+        },
+        {
+          "observable": "next_c_and_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-416288/4782969"
+          }
+        },
+        {
+          "observable": "next_reconstruct_without_c_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        }
+      ],
+      "dictionary_span_results": [
+        {
+          "dictionary": "existence_predicates",
+          "observable_count": 8,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 17308,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 8458044,
+            "rank_at_gap": 7,
+            "augmented_rank_at_gap": 8,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "marked_future_counts",
+          "observable_count": 6,
+          "observables": [
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 4196124,
+            "rank_at_gap": 5,
+            "augmented_rank_at_gap": 6,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "next_step_probability_masses",
+          "observable_count": 4,
+          "observables": [
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 4,
+            "parent_mask": 204,
+            "parent_vertex_count": 4,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 396,
+            "rank_at_gap": 2,
+            "augmented_rank_at_gap": 3,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "predicates_plus_counts",
+          "observable_count": 14,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12652348,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "all_predeclared_observables",
+          "observable_count": 18,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count",
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12652348,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        }
+      ],
+      "single_observables_passing": [],
+      "dictionaries_passing_full_span": []
+    },
+    {
+      "name": "transitive_percolation_t_1",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "single_observable_results": [
+        {
+          "observable": "constant_zero_response_control",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        },
+        {
+          "observable": "any_c_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 357,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-1/16"
+          }
+        },
+        {
+          "observable": "any_d_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 340,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-1/16"
+          }
+        },
+        {
+          "observable": "any_common_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-13/64"
+          }
+        },
+        {
+          "observable": "c_future_strictly_larger",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 342,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-15/512"
+          }
+        },
+        {
+          "observable": "c_future_not_smaller",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 353,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "15/512"
+          }
+        },
+        {
+          "observable": "any_c_only_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "1/64"
+          }
+        },
+        {
+          "observable": "any_common_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-13/64"
+          }
+        },
+        {
+          "observable": "all_new_events_above_c",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 45,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-21/64"
+          }
+        },
+        {
+          "observable": "c_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-89/512"
+          }
+        },
+        {
+          "observable": "d_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-89/512"
+          }
+        },
+        {
+          "observable": "common_future_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-287/512"
+          }
+        },
+        {
+          "observable": "c_minus_d_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 237,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 11,
+            "difference": "-47/32"
+          }
+        },
+        {
+          "observable": "new_relation_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 350,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 5,
+            "support": 0,
+            "difference": "-5/8"
+          }
+        },
+        {
+          "observable": "interval_1_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 432,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-489/512"
+          }
+        },
+        {
+          "observable": "next_archive_read_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-89/1024"
+          }
+        },
+        {
+          "observable": "next_c_not_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "761/16384"
+          }
+        },
+        {
+          "observable": "next_c_and_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2185/16384"
+          }
+        },
+        {
+          "observable": "next_reconstruct_without_c_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        }
+      ],
+      "dictionary_span_results": [
+        {
+          "dictionary": "existence_predicates",
+          "observable_count": 8,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 17308,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 8458044,
+            "rank_at_gap": 7,
+            "augmented_rank_at_gap": 8,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "marked_future_counts",
+          "observable_count": 6,
+          "observables": [
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 4196124,
+            "rank_at_gap": 5,
+            "augmented_rank_at_gap": 6,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "next_step_probability_masses",
+          "observable_count": 4,
+          "observables": [
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 4,
+            "parent_mask": 204,
+            "parent_vertex_count": 4,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 396,
+            "rank_at_gap": 2,
+            "augmented_rank_at_gap": 3,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "predicates_plus_counts",
+          "observable_count": 14,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12652348,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "all_predeclared_observables",
+          "observable_count": 18,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count",
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12652348,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        }
+      ],
+      "single_observables_passing": [],
+      "dictionaries_passing_full_span": []
+    },
+    {
+      "name": "transitive_percolation_t_2",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64",
+        "128"
+      ],
+      "single_observable_results": [
+        {
+          "observable": "constant_zero_response_control",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        },
+        {
+          "observable": "any_c_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 357,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2/81"
+          }
+        },
+        {
+          "observable": "any_d_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 340,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2/81"
+          }
+        },
+        {
+          "observable": "any_common_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-3052/19683"
+          }
+        },
+        {
+          "observable": "c_future_strictly_larger",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 342,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-262/19683"
+          }
+        },
+        {
+          "observable": "c_future_not_smaller",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 353,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "262/19683"
+          }
+        },
+        {
+          "observable": "any_c_only_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "430/6561"
+          }
+        },
+        {
+          "observable": "any_common_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-3052/19683"
+          }
+        },
+        {
+          "observable": "all_new_events_above_c",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 45,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-416/729"
+          }
+        },
+        {
+          "observable": "c_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-1478/19683"
+          }
+        },
+        {
+          "observable": "d_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-1478/19683"
+          }
+        },
+        {
+          "observable": "common_future_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-16396/19683"
+          }
+        },
+        {
+          "observable": "c_minus_d_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 237,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 11,
+            "difference": "-331/243"
+          }
+        },
+        {
+          "observable": "new_relation_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 433,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 5,
+            "support": 0,
+            "difference": "-22/27"
+          }
+        },
+        {
+          "observable": "interval_1_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-148600/177147"
+          }
+        },
+        {
+          "observable": "next_archive_read_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2956/59049"
+          }
+        },
+        {
+          "observable": "next_c_not_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "187292/4782969"
+          }
+        },
+        {
+          "observable": "next_c_and_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-426728/4782969"
+          }
+        },
+        {
+          "observable": "next_reconstruct_without_c_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        }
+      ],
+      "dictionary_span_results": [
+        {
+          "dictionary": "existence_predicates",
+          "observable_count": 8,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 17308,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 8458044,
+            "rank_at_gap": 7,
+            "augmented_rank_at_gap": 8,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "marked_future_counts",
+          "observable_count": 6,
+          "observables": [
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 4196124,
+            "rank_at_gap": 5,
+            "augmented_rank_at_gap": 6,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "next_step_probability_masses",
+          "observable_count": 4,
+          "observables": [
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 4,
+            "parent_mask": 204,
+            "parent_vertex_count": 4,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 396,
+            "rank_at_gap": 2,
+            "augmented_rank_at_gap": 3,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "predicates_plus_counts",
+          "observable_count": 14,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12652348,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "all_predeclared_observables",
+          "observable_count": 18,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count",
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 12652348,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        }
+      ],
+      "single_observables_passing": [],
+      "dictionaries_passing_full_span": []
+    },
+    {
+      "name": "generic_positive_1_2_3_5_7_11_13",
+      "kind": "csg",
+      "couplings": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13",
+        "17"
+      ],
+      "single_observable_results": [
+        {
+          "observable": "constant_zero_response_control",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        },
+        {
+          "observable": "any_c_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 357,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-7414/210843"
+          }
+        },
+        {
+          "observable": "any_d_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 340,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-7414/210843"
+          }
+        },
+        {
+          "observable": "any_common_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-120020/632529"
+          }
+        },
+        {
+          "observable": "c_future_strictly_larger",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 342,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-22025/1265058"
+          }
+        },
+        {
+          "observable": "c_future_not_smaller",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 353,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "22025/1265058"
+          }
+        },
+        {
+          "observable": "any_c_only_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "71503/1265058"
+          }
+        },
+        {
+          "observable": "any_common_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-120020/632529"
+          }
+        },
+        {
+          "observable": "all_new_events_above_c",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 45,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-34133/70281"
+          }
+        },
+        {
+          "observable": "c_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-45995/421686"
+          }
+        },
+        {
+          "observable": "d_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-45995/421686"
+          }
+        },
+        {
+          "observable": "common_future_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-159740/210843"
+          }
+        },
+        {
+          "observable": "c_minus_d_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 237,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 11,
+            "difference": "-11075/7809"
+          }
+        },
+        {
+          "observable": "new_relation_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 433,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 5,
+            "support": 0,
+            "difference": "-35275/46854"
+          }
+        },
+        {
+          "observable": "interval_1_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-572327/632529"
+          }
+        },
+        {
+          "observable": "next_archive_read_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-2784287/39216798"
+          }
+        },
+        {
+          "observable": "next_c_not_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "929047/18576378"
+          }
+        },
+        {
+          "observable": "next_c_and_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-21355238/176475591"
+          }
+        },
+        {
+          "observable": "next_reconstruct_without_c_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        }
+      ],
+      "dictionary_span_results": [
+        {
+          "dictionary": "existence_predicates",
+          "observable_count": 8,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 17308,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 8458044,
+            "rank_at_gap": 7,
+            "augmented_rank_at_gap": 8,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "marked_future_counts",
+          "observable_count": 6,
+          "observables": [
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 4196124,
+            "rank_at_gap": 5,
+            "augmented_rank_at_gap": 6,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "next_step_probability_masses",
+          "observable_count": 4,
+          "observables": [
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 4,
+            "parent_mask": 204,
+            "parent_vertex_count": 4,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 396,
+            "rank_at_gap": 2,
+            "augmented_rank_at_gap": 3,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "predicates_plus_counts",
+          "observable_count": 14,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 4261660,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "all_predeclared_observables",
+          "observable_count": 18,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count",
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 4261660,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        }
+      ],
+      "single_observables_passing": [],
+      "dictionaries_passing_full_span": []
+    },
+    {
+      "name": "generic_positive_3_1_4_1_5_9_2",
+      "kind": "csg",
+      "couplings": [
+        "3",
+        "1",
+        "4",
+        "1",
+        "5",
+        "9",
+        "2",
+        "6"
+      ],
+      "single_observable_results": [
+        {
+          "observable": "constant_zero_response_control",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        },
+        {
+          "observable": "any_c_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 357,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-60199/809600"
+          }
+        },
+        {
+          "observable": "any_d_only_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 340,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-60199/809600"
+          }
+        },
+        {
+          "observable": "any_common_future",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-67081/404800"
+          }
+        },
+        {
+          "observable": "c_future_strictly_larger",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 342,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-32261/809600"
+          }
+        },
+        {
+          "observable": "c_future_not_smaller",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 353,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "32261/809600"
+          }
+        },
+        {
+          "observable": "any_c_only_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "4231/161920"
+          }
+        },
+        {
+          "observable": "any_common_maximal_frontier",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 351,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-67081/404800"
+          }
+        },
+        {
+          "observable": "all_new_events_above_c",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 45,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-308133/809600"
+          }
+        },
+        {
+          "observable": "c_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-6173/36800"
+          }
+        },
+        {
+          "observable": "d_only_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-6173/36800"
+          }
+        },
+        {
+          "observable": "common_future_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-462127/809600"
+          }
+        },
+        {
+          "observable": "c_minus_d_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 237,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 11,
+            "difference": "-28473/20240"
+          }
+        },
+        {
+          "observable": "new_relation_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 433,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 5,
+            "support": 0,
+            "difference": "-884/1265"
+          }
+        },
+        {
+          "observable": "interval_1_count",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 436,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-1841/1840"
+          }
+        },
+        {
+          "observable": "next_archive_read_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-9137891/138441600"
+          }
+        },
+        {
+          "observable": "next_c_not_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "1916303/46147200"
+          }
+        },
+        {
+          "observable": "next_c_and_d_precursor_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 438,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": {
+            "stage": 4,
+            "support": 0,
+            "difference": "-37217/346104"
+          }
+        },
+        {
+          "observable": "next_reconstruct_without_c_mass",
+          "seed_ray_match": false,
+          "seed_scale_if_matched": null,
+          "unread_locality_violation_count": 0,
+          "passes_seed_and_all_unread_locality": false,
+          "first_unread_violation": null
+        }
+      ],
+      "dictionary_span_results": [
+        {
+          "dictionary": "existence_predicates",
+          "observable_count": 8,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 3,
+            "augmented_rank": 3,
+            "consistent": true,
+            "affine_dimension": 5
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 7,
+            "augmented_rank": 8,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 17308,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 8458044,
+            "rank_at_gap": 7,
+            "augmented_rank_at_gap": 8,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "marked_future_counts",
+          "observable_count": 6,
+          "observables": [
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 2
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 5,
+            "augmented_rank": 6,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 396,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 11,
+            "child_mask": 4196124,
+            "rank_at_gap": 5,
+            "augmented_rank_at_gap": 6,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "next_step_probability_masses",
+          "observable_count": 4,
+          "observables": [
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 2,
+            "augmented_rank": 3,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 4,
+            "parent_mask": 204,
+            "parent_vertex_count": 4,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 396,
+            "rank_at_gap": 2,
+            "augmented_rank_at_gap": 3,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "predicates_plus_counts",
+          "observable_count": 14,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 10
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 12,
+            "augmented_rank": 13,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 4261660,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        },
+        {
+          "dictionary": "all_predeclared_observables",
+          "observable_count": 18,
+          "observables": [
+            "any_c_only_future",
+            "any_d_only_future",
+            "any_common_future",
+            "c_future_strictly_larger",
+            "c_future_not_smaller",
+            "any_c_only_maximal_frontier",
+            "any_common_maximal_frontier",
+            "all_new_events_above_c",
+            "c_only_count",
+            "d_only_count",
+            "common_future_count",
+            "c_minus_d_count",
+            "new_relation_count",
+            "interval_1_count",
+            "next_archive_read_mass",
+            "next_c_not_d_precursor_mass",
+            "next_c_and_d_precursor_mass",
+            "next_reconstruct_without_c_mass"
+          ],
+          "seed_span": {
+            "equation_count": 7,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "seed_plus_root_unread_locality": {
+            "equation_count": 12,
+            "coefficient_rank": 4,
+            "augmented_rank": 4,
+            "consistent": true,
+            "affine_dimension": 14
+          },
+          "training_through_stage_5_locality": {
+            "equation_count": 53,
+            "coefficient_rank": 10,
+            "augmented_rank": 11,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "full_through_stage_6_locality": {
+            "equation_count": 445,
+            "coefficient_rank": 14,
+            "augmented_rank": 15,
+            "consistent": false,
+            "affine_dimension": null
+          },
+          "passes_full_dictionary_span": false,
+          "selected_single_boundary_condition": false,
+          "first_incremental_locality_gap": {
+            "stage": 5,
+            "parent_mask": 541596,
+            "parent_vertex_count": 5,
+            "completion": 2,
+            "unread_support": 0,
+            "child_mask": 4261660,
+            "rank_at_gap": 10,
+            "augmented_rank_at_gap": 11,
+            "note": "first gap in deterministic row order; this locates the obstruction but is not a unique minimal certificate"
+          }
+        }
+      ],
+      "single_observables_passing": [],
+      "dictionaries_passing_full_span": []
+    }
+  ],
+  "decision": {
+    "single_predeclared_boundary_observables_passing_every_baseline": [],
+    "predeclared_dictionary_spans_passing_every_baseline": [],
+    "simple_boundary_observable_selects_feedback": false,
+    "boundary_dictionary_is_sufficient_but_not_selected": false,
+    "if_no_single_or_dictionary_passes": "the tested simple terminal order observables do not explain the harmonic boundary freedom; enrich persistent state before enlarging the terminal dictionary",
+    "finite_horizon_only": true
+  },
+  "scope": "finite stage-seven boundary conditions propagated exactly backward; single observables are selection tests, while fitted dictionary spans are diagnostic only",
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "all backward expectations and ray/locality comparisons are exact rational calculations"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "terminal observables use only canonical marked causets, the old H1 line, and the completion event"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN_WITH_EXPLICIT_BOUNDARY_CANDIDATES",
+      "note": "each predicate is a proposed state choice, not a consequence of CST"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "natural labels are quotiented before observables are assigned"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "exact ray membership is tested; no finite-horizon magnitude is extrapolated"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "single predicates and the constant zero-response control precede fitted dictionary spans"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "any seed-ray mismatch or unread transition response rejects a single candidate"
+    }
+  }
+}

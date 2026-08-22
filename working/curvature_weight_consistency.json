@@ -1,0 +1,88 @@
+{
+  "experiment": "Z3 curvature-weight consistency",
+  "reflection_invariant_fixed_law_classification": {
+    "polynomial": "b(1-3b)=0",
+    "solutions": [
+      {
+        "b": 0.0,
+        "probabilities": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "name": "flat delta"
+      },
+      {
+        "b": 0.3333333333333333,
+        "probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "name": "uniform"
+      }
+    ],
+    "convolution_idempotency_residual": 0.0,
+    "verdict": "No nontrivial curved scale-independent fixed law exists."
+  },
+  "running_law": {
+    "family": "p_t(0)=(1+2 exp(-kappa t))/3; p_t(+-1)=(1-exp(-kappa t))/3",
+    "interpretation": "unique continuous reflection-invariant Z3 convolution semigroup up to rate kappa",
+    "semigroup_residual": 3.3306690738754696e-16,
+    "sampled_positivity_floor": 0.0
+  },
+  "filled_cube": {
+    "coherent_flux_sectors": 243,
+    "face_order_residual": 2.168404344971009e-19,
+    "disjoint_spectator_Bell_ratio_residual": 1.1102230246251565e-16,
+    "rows": [
+      {
+        "area": 0.1,
+        "partition_function": 0.6992077573960175,
+        "curved_probability": 0.03483268792460634,
+        "entropy_nats": 0.27716609508977263,
+        "single_face_weights": [
+          0.9365582786906397,
+          0.03172086065468016,
+          0.03172086065468016
+        ]
+      },
+      {
+        "area": 0.5,
+        "partition_function": 0.36652471224524263,
+        "curved_probability": 0.560326900225492,
+        "entropy_nats": 3.090928046659074,
+        "single_face_weights": [
+          0.737687106475089,
+          0.13115644676245553,
+          0.13115644676245553
+        ]
+      },
+      {
+        "area": 1.0,
+        "partition_function": 0.3349858347844442,
+        "curved_probability": 0.8880091845700906,
+        "entropy_nats": 4.7136848882421685,
+        "single_face_weights": [
+          0.5785862941142949,
+          0.21070685294285255,
+          0.21070685294285255
+        ]
+      },
+      {
+        "area": 2.0,
+        "partition_function": 0.3333374294749022,
+        "curved_probability": 0.9826784715899743,
+        "entropy_nats": 5.387167501963835,
+        "single_face_weights": [
+          0.42355685549107513,
+          0.28822157225446243,
+          0.28822157225446243
+        ]
+      }
+    ]
+  },
+  "lambda_relation": "No relation to the interface sharpness lambda follows. Kappa/area controls curvature weights; lambda controls the read-local quantum effect. A later coupled consistency square would be required to tie them together.",
+  "scope": "This proves local convolution/subdivision consistency and unnormalized face-order independence. It is not yet a normalized all-causet sequential-growth measure or a propagation theorem.",
+  "verdict": "Subdivision consistency selects the Z3 heat-kernel form, not a numerical coupling. A fixed nontrivial curved law is impossible; curvature requires a running area/scale parameter."
+}

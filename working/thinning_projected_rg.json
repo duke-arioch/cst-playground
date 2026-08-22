@@ -1,0 +1,2479 @@
+{
+  "experiment": "linearized uniform-thinning plus best-CSG projection",
+  "analytic_4_to_3_control": {
+    "scheme": "diagonal probability reconstruction",
+    "jacobian_exact": "-18*(6*s**8 + 36*s**7 + 71*s**6 - 2*s**5 - 241*s**4 - 412*s**3 - 298*s**2 - 98*s - 12)/((3*s**3 + 14*s**2 + 20*s + 6)*(18*s**6 + 141*s**5 + 458*s**4 + 772*s**3 + 674*s**2 + 264*s + 36))",
+    "jacobian_sparse_series": "1 - 5*s/2 + 6*s**2 - 1877*s**3/108 + 4420*s**4/81 + O(s**5)",
+    "TP_transverse_drift_sparse_series": "log(144) - 2*log(3) - 2*log(4) + 2*s/3 - 31*s**2/18 + 443*s**3/81 - 11221*s**4/648 + O(s**5)"
+  },
+  "configuration": {
+    "source_sizes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "s_values": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "finite_difference_epsilons": [
+      0.02,
+      0.04
+    ],
+    "projection_schemes": [
+      "hellinger",
+      "euclidean"
+    ],
+    "transverse_coordinates": "delta_k=log(t_k)-k log(t_1)",
+    "top_direction_rule": "delta_(N-1)=0 in source"
+  },
+  "cells": [
+    {
+      "source_size": 4,
+      "target_size": 3,
+      "s": 0.02,
+      "scheme": "hellinger",
+      "transverse_dimension": 1,
+      "highest_source_direction_held_geometric": 3,
+      "baseline_projection": {
+        "success": true,
+        "objective": 2.386616944759852e-09,
+        "TV": 3.592196094751157e-06,
+        "projected_couplings": [
+          1.0,
+          0.02012906501316265,
+          0.00040770529983453856
+        ],
+        "transverse_drift": [
+          0.006215026810727053
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9600258739846934
+            ]
+          ],
+          "singular_values": [
+            0.9600258739846934
+          ],
+          "largest_singular_value": 0.9600258739846934,
+          "eigenvalues": [
+            {
+              "real": 0.9600258739846934,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9600258739846934
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.959996002403718
+            ]
+          ],
+          "singular_values": [
+            0.959996002403718
+          ],
+          "largest_singular_value": 0.959996002403718,
+          "eigenvalues": [
+            {
+              "real": 0.959996002403718,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.959996002403718
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 2.9871580975449064e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 4,
+      "target_size": 3,
+      "s": 0.02,
+      "scheme": "euclidean",
+      "transverse_dimension": 1,
+      "highest_source_direction_held_geometric": 3,
+      "baseline_projection": {
+        "success": true,
+        "objective": 7.872724446600138e-12,
+        "TV": 2.4304261779754127e-06,
+        "projected_couplings": [
+          1.0,
+          0.020128348109620935,
+          0.00040814155114829844
+        ],
+        "transverse_drift": [
+          0.007355702997999813
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9584023254144647
+            ]
+          ],
+          "singular_values": [
+            0.9584023254144647
+          ],
+          "largest_singular_value": 0.9584023254144647,
+          "eigenvalues": [
+            {
+              "real": 0.9584023254144647,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9584023254144647
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9579758786370407
+            ]
+          ],
+          "singular_values": [
+            0.9579758786370407
+          ],
+          "largest_singular_value": 0.9579758786370407,
+          "eigenvalues": [
+            {
+              "real": 0.9579758786370407,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9579758786370407
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0004264467774239833,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 4,
+      "target_size": 3,
+      "s": 0.05,
+      "scheme": "hellinger",
+      "transverse_dimension": 1,
+      "highest_source_direction_held_geometric": 3,
+      "baseline_projection": {
+        "success": true,
+        "objective": 7.49083092500798e-08,
+        "TV": 4.805319834562025e-05,
+        "projected_couplings": [
+          1.0,
+          0.05077038885879631,
+          0.0026141235619662672
+        ],
+        "transverse_drift": [
+          0.01405758606545593
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9056070479531941
+            ]
+          ],
+          "singular_values": [
+            0.9056070479531941
+          ],
+          "largest_singular_value": 0.9056070479531941,
+          "eigenvalues": [
+            {
+              "real": 0.9056070479531941,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9056070479531941
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9055937513178347
+            ]
+          ],
+          "singular_values": [
+            0.9055937513178347
+          ],
+          "largest_singular_value": 0.9055937513178347,
+          "eigenvalues": [
+            {
+              "real": 0.9055937513178347,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9055937513178347
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 1.3296635359427711e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 4,
+      "target_size": 3,
+      "s": 0.05,
+      "scheme": "euclidean",
+      "transverse_dimension": 1,
+      "highest_source_direction_held_geometric": 3,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.4659866171604065e-09,
+        "TV": 3.317410923632958e-05,
+        "projected_couplings": [
+          1.0,
+          0.050759689504071906,
+          0.0026207298297337305
+        ],
+        "transverse_drift": [
+          0.017003067158471552
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9006712679075601
+            ]
+          ],
+          "singular_values": [
+            0.9006712679075601
+          ],
+          "largest_singular_value": 0.9006712679075601,
+          "eigenvalues": [
+            {
+              "real": 0.9006712679075601,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9006712679075601
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9006507350371229
+            ]
+          ],
+          "singular_values": [
+            0.9006507350371229
+          ],
+          "largest_singular_value": 0.9006507350371229,
+          "eigenvalues": [
+            {
+              "real": 0.9006507350371229,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9006507350371229
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 2.0532870437239836e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 4,
+      "target_size": 3,
+      "s": 0.1,
+      "scheme": "hellinger",
+      "transverse_dimension": 1,
+      "highest_source_direction_held_geometric": 3,
+      "baseline_projection": {
+        "success": true,
+        "objective": 8.496143521734348e-07,
+        "TV": 0.00030106747893738836,
+        "projected_couplings": [
+          1.0,
+          0.10287306323289144,
+          0.010840679838554256
+        ],
+        "transverse_drift": [
+          0.02406932394434147
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8268384809396956
+            ]
+          ],
+          "singular_values": [
+            0.8268384809396956
+          ],
+          "largest_singular_value": 0.8268384809396956,
+          "eigenvalues": [
+            {
+              "real": 0.8268384809396956,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8268384809396956
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8268109454451555
+            ]
+          ],
+          "singular_values": [
+            0.8268109454451555
+          ],
+          "largest_singular_value": 0.8268109454451555,
+          "eigenvalues": [
+            {
+              "real": 0.8268109454451555,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8268109454451555
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 2.7535494540043004e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 4,
+      "target_size": 3,
+      "s": 0.1,
+      "scheme": "euclidean",
+      "transverse_dimension": 1,
+      "highest_source_direction_held_geometric": 3,
+      "baseline_projection": {
+        "success": true,
+        "objective": 6.091001344989933e-08,
+        "TV": 0.00021386161066773435,
+        "projected_couplings": [
+          1.0,
+          0.10279326760833706,
+          0.010891049199089321
+        ],
+        "transverse_drift": [
+          0.03025683510294286
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8177780799856649
+            ]
+          ],
+          "singular_values": [
+            0.8177780799856649
+          ],
+          "largest_singular_value": 0.8177780799856649,
+          "eigenvalues": [
+            {
+              "real": 0.8177780799856649,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8177780799856649
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8177490369774554
+            ]
+          ],
+          "singular_values": [
+            0.8177490369774554
+          ],
+          "largest_singular_value": 0.8177490369774554,
+          "eigenvalues": [
+            {
+              "real": 0.8177490369774554,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8177490369774554
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 2.9043008209495014e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 5,
+      "target_size": 4,
+      "s": 0.02,
+      "scheme": "hellinger",
+      "transverse_dimension": 2,
+      "highest_source_direction_held_geometric": 4,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.014731568653395e-08,
+        "TV": 1.3590237230439e-05,
+        "projected_couplings": [
+          1.0,
+          0.02012741945045047,
+          0.00040760790106651214,
+          8.33365213038704e-06
+        ],
+        "transverse_drift": [
+          0.006139611085989927,
+          0.021807958439822528
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9603581488552226,
+              0.014322272794964341
+            ],
+            [
+              -0.00920038548706259,
+              0.9709455478199125
+            ]
+          ],
+          "singular_values": [
+            0.971604089862728,
+            0.9598428507089501
+          ],
+          "largest_singular_value": 0.971604089862728,
+          "eigenvalues": [
+            {
+              "real": 0.9656518483375676,
+              "imaginary": 0.010185635795332687
+            },
+            {
+              "real": 0.9656518483375676,
+              "imaginary": -0.010185635795332687
+            }
+          ],
+          "spectral_radius": 0.9657055655707467
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9603478634921614,
+              0.014311032911995536
+            ],
+            [
+              -0.009137143026927141,
+              0.9708247290879601
+            ]
+          ],
+          "singular_values": [
+            0.9714998552207013,
+            0.9598150852505546
+          ],
+          "largest_singular_value": 0.9714998552207013,
+          "eigenvalues": [
+            {
+              "real": 0.9655862962900608,
+              "imaginary": 0.010164682798880515
+            },
+            {
+              "real": 0.9655862962900608,
+              "imaginary": -0.010164682798880515
+            }
+          ],
+          "spectral_radius": 0.9656397963834956
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0001372184332260532,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 5,
+      "target_size": 4,
+      "s": 0.02,
+      "scheme": "euclidean",
+      "transverse_dimension": 2,
+      "highest_source_direction_held_geometric": 4,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.0892936805950544e-10,
+        "TV": 9.726885043605233e-06,
+        "projected_couplings": [
+          1.0,
+          0.020126039632696022,
+          0.000408033663975699,
+          8.000330966221102e-06
+        ],
+        "transverse_drift": [
+          0.007320719269054088,
+          -0.01880525162972546
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9581594064643761,
+              0.015994086748416514
+            ],
+            [
+              -0.03685413454452835,
+              -1.4079332100180864e-05
+            ]
+          ],
+          "singular_values": [
+            0.9590011083104272,
+            0.0006005811416310057
+          ],
+          "largest_singular_value": 0.9590011083104272,
+          "eigenvalues": [
+            {
+              "real": 0.9575438319722391,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.000601495160036887,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9575438319722391
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9581450629045363,
+              0.01599628887585247
+            ],
+            [
+              -0.03672065373927502,
+              -1.3200389692435976e-05
+            ]
+          ],
+          "singular_values": [
+            0.9589816944109162,
+            0.0005993297891514263
+          ],
+          "largest_singular_value": 0.9589816944109162,
+          "eigenvalues": [
+            {
+              "real": 0.9575316251110455,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.0006002374037982488,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9575316251110455
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.00013427019395590743,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 5,
+      "target_size": 4,
+      "s": 0.05,
+      "scheme": "hellinger",
+      "transverse_dimension": 2,
+      "highest_source_direction_held_geometric": 4,
+      "baseline_projection": {
+        "success": true,
+        "objective": 3.156872312407988e-07,
+        "TV": 0.00016809885558469968,
+        "projected_couplings": [
+          1.0,
+          0.05074740483050379,
+          0.0026107045131644694,
+          0.0001370709421095226
+        ],
+        "transverse_drift": [
+          0.013654431768851616,
+          0.047672455592886465
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9074418462573064,
+              0.03355047566697689
+            ],
+            [
+              -0.02652580515736247,
+              0.9355447861111532
+            ]
+          ],
+          "singular_values": [
+            0.9364665610624865,
+            0.9074989718601114
+          ],
+          "largest_singular_value": 0.9364665610624865,
+          "eigenvalues": [
+            {
+              "real": 0.9214933161842298,
+              "imaginary": 0.026315576630045995
+            },
+            {
+              "real": 0.9214933161842298,
+              "imaginary": -0.026315576630045995
+            }
+          ],
+          "spectral_radius": 0.9218689935915952
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9074251643331976,
+              0.033556457234262815
+            ],
+            [
+              -0.026496735752457035,
+              0.9355325178440177
+            ]
+          ],
+          "singular_values": [
+            0.9364581178802601,
+            0.9074777281523274
+          ],
+          "largest_singular_value": 0.9364581178802601,
+          "eigenvalues": [
+            {
+              "real": 0.9214788410886077,
+              "imaginary": 0.02629887354582572
+            },
+            {
+              "real": 0.9214788410886077,
+              "imaginary": -0.02629887354582572
+            }
+          ],
+          "spectral_radius": 0.9218540477341208
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 3.6188484621918516e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 5,
+      "target_size": 4,
+      "s": 0.05,
+      "scheme": "euclidean",
+      "transverse_dimension": 2,
+      "highest_source_direction_held_geometric": 4,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.5799658773385404e-08,
+        "TV": 0.00012402085394716924,
+        "projected_couplings": [
+          1.0,
+          0.05072647247274679,
+          0.00261409268590281,
+          0.0001566627757983048
+        ],
+        "transverse_drift": [
+          0.01577652339143043,
+          0.18250710788481506
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.903330485193532,
+              0.033577550066188344
+            ],
+            [
+              -0.15564330307897833,
+              0.8154877565353935
+            ]
+          ],
+          "singular_values": [
+            0.9397949004592938,
+            0.7894074241300238
+          ],
+          "largest_singular_value": 0.9397949004592938,
+          "eigenvalues": [
+            {
+              "real": 0.8594091208644627,
+              "imaginary": 0.0574198097965718
+            },
+            {
+              "real": 0.8594091208644627,
+              "imaginary": -0.0574198097965718
+            }
+          ],
+          "spectral_radius": 0.8613251834133862
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9033062265826342,
+              0.033582352404504245
+            ],
+            [
+              -0.15528501741539635,
+              0.8180941913738637
+            ]
+          ],
+          "singular_values": [
+            0.9401495162129745,
+            0.7915809138261506
+          ],
+          "largest_singular_value": 0.9401495162129745,
+          "eigenvalues": [
+            {
+              "real": 0.8607002089782488,
+              "imaginary": 0.05830577537327014
+            },
+            {
+              "real": 0.8607002089782488,
+              "imaginary": -0.05830577537327014
+            }
+          ],
+          "spectral_radius": 0.8626728309023529
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0026310611407900993,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 5,
+      "target_size": 4,
+      "s": 0.1,
+      "scheme": "hellinger",
+      "transverse_dimension": 2,
+      "highest_source_direction_held_geometric": 4,
+      "baseline_projection": {
+        "success": true,
+        "objective": 3.50141643662502e-06,
+        "TV": 0.0009356782475896835,
+        "projected_couplings": [
+          1.0,
+          0.10271892911077,
+          0.010794559331618814,
+          0.0011713989113820188
+        ],
+        "transverse_drift": [
+          0.022804691461331572,
+          0.07771999961526976
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8326168398548939,
+              0.06109437396828454
+            ],
+            [
+              -0.06088488354782928,
+              0.8923442382440028
+            ]
+          ],
+          "singular_values": [
+            0.8944981495319325,
+            0.8347703837561427
+          ],
+          "largest_singular_value": 0.8944981495319325,
+          "eigenvalues": [
+            {
+              "real": 0.8624805390494481,
+              "imaginary": 0.053177846091240905
+            },
+            {
+              "real": 0.8624805390494481,
+              "imaginary": -0.053177846091240905
+            }
+          ],
+          "spectral_radius": 0.8641183735773301
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8325897528386861,
+              0.061104167782977115
+            ],
+            [
+              -0.06085247059524068,
+              0.8923295178337454
+            ]
+          ],
+          "singular_values": [
+            0.8944827649113045,
+            0.834742469689911
+          ],
+          "largest_singular_value": 0.8944827649113045,
+          "eigenvalues": [
+            {
+              "real": 0.8624596353362157,
+              "imaginary": 0.05316135525778135
+            },
+            {
+              "real": 0.8624596353362157,
+              "imaginary": -0.05316135525778135
+            }
+          ],
+          "spectral_radius": 0.864096494771922
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 4.579208694666565e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 5,
+      "target_size": 4,
+      "s": 0.1,
+      "scheme": "euclidean",
+      "transverse_dimension": 2,
+      "highest_source_direction_held_geometric": 4,
+      "baseline_projection": {
+        "success": true,
+        "objective": 4.6493663802022626e-07,
+        "TV": 0.0007496998269055367,
+        "projected_couplings": [
+          1.0,
+          0.1025743359686286,
+          0.010812882488694373,
+          0.0013144089904421397
+        ],
+        "transverse_drift": [
+          0.02731799591290862,
+          0.1971343915730861
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8243974628248996,
+              0.06118331018776235
+            ],
+            [
+              -0.18008011790788814,
+              0.7967672203774923
+            ]
+          ],
+          "singular_values": [
+            0.8805419873629212,
+            0.7584769178969224
+          ],
+          "largest_singular_value": 0.8805419873629212,
+          "eigenvalues": [
+            {
+              "real": 0.8105823416011959,
+              "imaginary": 0.10405306404994287
+            },
+            {
+              "real": 0.8105823416011959,
+              "imaginary": -0.10405306404994287
+            }
+          ],
+          "spectral_radius": 0.8172336095963377
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8243688781188196,
+              0.06119419208648891
+            ],
+            [
+              -0.179993898325026,
+              0.7967687031865789
+            ]
+          ],
+          "singular_values": [
+            0.8804723464737209,
+            0.7585086639339869
+          ],
+          "largest_singular_value": 0.8804723464737209,
+          "eigenvalues": [
+            {
+              "real": 0.8105687906526995,
+              "imaginary": 0.1040391213651145
+            },
+            {
+              "real": 0.8105687906526995,
+              "imaginary": -0.1040391213651145
+            }
+          ],
+          "spectral_radius": 0.8172183937936081
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 9.149599080440616e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 6,
+      "target_size": 5,
+      "s": 0.02,
+      "scheme": "hellinger",
+      "transverse_dimension": 3,
+      "highest_source_direction_held_geometric": 5,
+      "baseline_projection": {
+        "success": true,
+        "objective": 2.6992453603856177e-08,
+        "TV": 3.2147279021594934e-05,
+        "projected_couplings": [
+          1.0,
+          0.02012579878298404,
+          0.00040751200431178667,
+          8.329282187966346e-06,
+          1.7295841599793428e-07
+        ],
+        "transverse_drift": [
+          0.00606536348704001,
+          0.021525018744345203,
+          0.05279642024465403
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.960683902305548,
+              0.01419293617443973,
+              -2.3496519396815074e-06
+            ],
+            [
+              -0.00923178386922352,
+              0.971145263507811,
+              0.007535705812555804
+            ],
+            [
+              -0.009250119167436566,
+              0.046285416498337284,
+              0.47044160952305347
+            ]
+          ],
+          "singular_values": [
+            0.9733012018689694,
+            0.9604337621825983,
+            0.46922820298530965
+          ],
+          "largest_singular_value": 0.9733012018689694,
+          "eigenvalues": [
+            {
+              "real": 0.9662642437492082,
+              "imaginary": 0.0100852796559782
+            },
+            {
+              "real": 0.9662642437492082,
+              "imaginary": -0.0100852796559782
+            },
+            {
+              "real": 0.4697422878379953,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9663168743295174
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9606875212761823,
+              0.014183431050696083,
+              -1.807663918551583e-06
+            ],
+            [
+              -0.009257178186627968,
+              0.9702292230963749,
+              0.0076031087508754425
+            ],
+            [
+              -0.006858761969841254,
+              0.04341440484951775,
+              0.47057929865006454
+            ]
+          ],
+          "singular_values": [
+            0.9722653589677848,
+            0.9603491971593674,
+            0.46948498587819815
+          ],
+          "largest_singular_value": 0.9722653589677848,
+          "eigenvalues": [
+            {
+              "real": 0.965789590733094,
+              "imaginary": 0.01032453692497092
+            },
+            {
+              "real": 0.965789590733094,
+              "imaginary": -0.01032453692497092
+            },
+            {
+              "real": 0.4699168615564336,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9658447751223342
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0038502827468585832,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 6,
+      "target_size": 5,
+      "s": 0.02,
+      "scheme": "euclidean",
+      "transverse_dimension": 3,
+      "highest_source_direction_held_geometric": 5,
+      "baseline_projection": {
+        "success": true,
+        "objective": 5.616325815986204e-10,
+        "TV": 2.3464549812446884e-05,
+        "projected_couplings": [
+          1.0,
+          0.0201237810533635,
+          0.000407894698067163,
+          8.19589042001658e-06,
+          1.3757889954025738e-07
+        ],
+        "transverse_drift": [
+          0.007204542733207475,
+          0.0056813812549929565,
+          -0.175656164414967
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9584352069549551,
+              0.01767008855524388,
+              -3.0202493839226463e-07
+            ],
+            [
+              -0.03446637471546943,
+              -2.485319048339818e-05,
+              -4.587476176709515e-07
+            ],
+            [
+              -0.050764180042195406,
+              -0.00023708087351081986,
+              -6.117608197797608e-07
+            ]
+          ],
+          "singular_values": [
+            0.9605594257144455,
+            0.0009259689787180088,
+            5.939773116574411e-08
+          ],
+          "largest_singular_value": 0.9605594257144455,
+          "eigenvalues": [
+            {
+              "real": 0.9577993824358728,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.0006104499256386111,
+              "imaginary": 0.0
+            },
+            {
+              "real": -9.035785943113907e-08,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9577993824358728
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9584282709153458,
+              0.017664499854230797,
+              -3.020853789337252e-07
+            ],
+            [
+              -0.03455318446174971,
+              -2.4134449305712735e-05,
+              -4.58839477524009e-07
+            ],
+            [
+              -0.050773244998536526,
+              -0.00023751301609920006,
+              -6.118832551749165e-07
+            ]
+          ],
+          "singular_values": [
+            0.9605559992928667,
+            0.0009269450185940476,
+            6.104281467906352e-08
+          ],
+          "largest_singular_value": 0.9605559992928667,
+          "eigenvalues": [
+            {
+              "real": 0.9577910405053305,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.0006125767134907812,
+              "imaginary": 0.0
+            },
+            {
+              "real": -9.263603554189382e-08,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9577910405053305
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 8.773910783289982e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 6,
+      "target_size": 5,
+      "s": 0.05,
+      "scheme": "hellinger",
+      "transverse_dimension": 3,
+      "highest_source_direction_held_geometric": 5,
+      "baseline_projection": {
+        "success": true,
+        "objective": 8.338238246000204e-07,
+        "TV": 0.0003683603760463821,
+        "projected_couplings": [
+          1.0,
+          0.05072526845411736,
+          0.002607406547034843,
+          0.0001366939466543586,
+          7.39330890461463e-06
+        ],
+        "transverse_drift": [
+          0.01326299008683307,
+          0.04622720563533278,
+          0.11038923489303798
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9092139119980969,
+              0.03292291089995736,
+              7.714673566638908e-07
+            ],
+            [
+              -0.02675620544283497,
+              0.9370432430279241,
+              0.034200269256245974
+            ],
+            [
+              -0.031783745233537886,
+              0.09230802634281332,
+              0.8800947838905948
+            ]
+          ],
+          "singular_values": [
+            0.9795359068555796,
+            0.9121832621911532,
+            0.8367905103808984
+          ],
+          "largest_singular_value": 0.9795359068555796,
+          "eigenvalues": [
+            {
+              "real": 0.9465086577599706,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9348615954503325,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8449816857063127,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9465086577599706
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9091983651462132,
+              0.032927267829807594,
+              1.2186782472056734e-06
+            ],
+            [
+              -0.026745430678776216,
+              0.9369987609509023,
+              0.03420393368389618
+            ],
+            [
+              -0.031893050361953,
+              0.09222856884847364,
+              0.879870186884002
+            ]
+          ],
+          "singular_values": [
+            0.9794071143008672,
+            0.9121812736395458,
+            0.836635898785511
+          ],
+          "largest_singular_value": 0.9794071143008672,
+          "eigenvalues": [
+            {
+              "real": 0.946025139519374,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9352374044365064,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8448047690252375,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.946025139519374
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.00026659704810919527,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 6,
+      "target_size": 5,
+      "s": 0.05,
+      "scheme": "euclidean",
+      "transverse_dimension": 3,
+      "highest_source_direction_held_geometric": 5,
+      "baseline_projection": {
+        "success": true,
+        "objective": 6.161105906416407e-08,
+        "TV": 0.00028889276698292217,
+        "projected_couplings": [
+          1.0,
+          0.05069521540106736,
+          0.0026086317520767257,
+          0.00014435712214501344,
+          4.579620612786337e-05
+        ],
+        "transverse_drift": [
+          0.014918059225207614,
+          0.10255091722318177,
+          1.9363856685919476
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9048657936441717,
+              0.03302400162807917,
+              0.0004247978892424342
+            ],
+            [
+              -0.07828428482095084,
+              0.8862466205460162,
+              -1.6444198891463202e-05
+            ],
+            [
+              -0.11785605815206601,
+              0.016332718491973708,
+              -6.099765119671474e-05
+            ]
+          ],
+          "singular_values": [
+            0.9282801426284326,
+            0.8740063845393274,
+            6.088790358903571e-06
+          ],
+          "largest_singular_value": 0.9282801426284326,
+          "eigenvalues": [
+            {
+              "real": 0.8955287785918841,
+              "imaginary": 0.04999796904966496
+            },
+            {
+              "real": 0.8955287785918841,
+              "imaginary": -0.04999796904966496
+            },
+            {
+              "real": -6.140644776082538e-06,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8969234026355667
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9048491092518818,
+              0.033028896412201636,
+              0.0004249118452981371
+            ],
+            [
+              -0.07830481498920516,
+              0.8862558752232408,
+              -1.6468556229831677e-05
+            ],
+            [
+              -0.1178777826394084,
+              0.01630491442383697,
+              -6.096816742573452e-05
+            ]
+          ],
+          "singular_values": [
+            0.9282786522006438,
+            0.874004513246503,
+            6.032993169829523e-06
+          ],
+          "largest_singular_value": 0.9282786522006438,
+          "eigenvalues": [
+            {
+              "real": 0.8955250503489796,
+              "imaginary": 0.05001098208464687
+            },
+            {
+              "real": 0.8955250503489796,
+              "imaginary": -0.05001098208464687
+            },
+            {
+              "real": -6.084390261704091e-06,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8969204056835887
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 4.532657852265025e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 6,
+      "target_size": 5,
+      "s": 0.1,
+      "scheme": "hellinger",
+      "transverse_dimension": 3,
+      "highest_source_direction_held_geometric": 5,
+      "baseline_projection": {
+        "success": true,
+        "objective": 9.04289467649674e-06,
+        "TV": 0.0018347736934742173,
+        "projected_couplings": [
+          1.0,
+          0.10257552495928171,
+          0.010751571493264863,
+          0.0011615632629887395,
+          0.00013121964768558
+        ],
+        "transverse_drift": [
+          0.021608496042982317,
+          0.07347922796447204,
+          0.1699857524658306
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8381145100021747,
+              0.059117397447283615,
+              1.4510540125023397e-05
+            ],
+            [
+              -0.06138044842924906,
+              0.8962059808328426,
+              0.060721547782582874
+            ],
+            [
+              -0.08834880813819446,
+              0.14532772011683903,
+              0.8140391469950714
+            ]
+          ],
+          "singular_values": [
+            0.97539164162109,
+            0.8472207679156363,
+            0.7341553864851382
+          ],
+          "largest_singular_value": 0.97539164162109,
+          "eigenvalues": [
+            {
+              "real": 0.8999839270114662,
+              "imaginary": 0.026099765677246357
+            },
+            {
+              "real": 0.8999839270114662,
+              "imaginary": -0.026099765677246357
+            },
+            {
+              "real": 0.7483917838071559,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9003622974377521
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8380892030710907,
+              0.05912805158660994,
+              1.4688902161275053e-05
+            ],
+            [
+              -0.06134686811583023,
+              0.8961899099339643,
+              0.06073208390979801
+            ],
+            [
+              -0.08840431125773929,
+              0.14537318684522127,
+              0.8140104614083432
+            ]
+          ],
+          "singular_values": [
+            0.9753978228055808,
+            0.8472148257481418,
+            0.7340883197538406
+          ],
+          "largest_singular_value": 0.9753978228055808,
+          "eigenvalues": [
+            {
+              "real": 0.8999781507032976,
+              "imaginary": 0.026083886291176375
+            },
+            {
+              "real": 0.8999781507032976,
+              "imaginary": -0.026083886291176375
+            },
+            {
+              "real": 0.7483332730068029,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9003560633812483
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 9.0672967473133e-05,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 6,
+      "target_size": 5,
+      "s": 0.1,
+      "scheme": "euclidean",
+      "transverse_dimension": 3,
+      "highest_source_direction_held_geometric": 5,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.2205218929456712e-06,
+        "TV": 0.0016057740577281687,
+        "projected_couplings": [
+          1.0,
+          0.10238941162088738,
+          0.01075230900231447,
+          0.0012115904425204808,
+          0.0003873990874130998
+        ],
+        "transverse_drift": [
+          0.02530919116598529,
+          0.1210945544337303,
+          1.2598327327864478
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8298943070342846,
+              0.05955218403184137,
+              1.960989726157436e-06
+            ],
+            [
+              -0.12344811235400766,
+              0.8593137972030762,
+              0.05827951753734073
+            ],
+            [
+              -0.6226330412214542,
+              0.0072156641959475465,
+              0.2810368470157254
+            ]
+          ],
+          "singular_values": [
+            1.0657059798363198,
+            0.8556957097737382,
+            0.21929081187632954
+          ],
+          "largest_singular_value": 1.0657059798363198,
+          "eigenvalues": [
+            {
+              "real": 0.2738452899107051,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8481998306711902,
+              "imaginary": 0.10395979156384327
+            },
+            {
+              "real": 0.8481998306711902,
+              "imaginary": -0.10395979156384327
+            }
+          ],
+          "spectral_radius": 0.85454700924679
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8298805963504186,
+              0.05955442356827545,
+              -3.1030323199843224e-06
+            ],
+            [
+              -0.12304642530266419,
+              0.8593529115104692,
+              0.058377912392537645
+            ],
+            [
+              -0.6249587854104899,
+              0.007608788389423804,
+              0.2790487628528515
+            ]
+          ],
+          "singular_values": [
+            1.0668129272741402,
+            0.8558155998899898,
+            0.21742536625157785
+          ],
+          "largest_singular_value": 1.0668129272741402,
+          "eigenvalues": [
+            {
+              "real": 0.27182391097580183,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8482291798689688,
+              "imaginary": 0.10387479947953124
+            },
+            {
+              "real": 0.8482291798689688,
+              "imaginary": -0.10387479947953124
+            }
+          ],
+          "spectral_radius": 0.8545658052766307
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0031126988144507665,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 7,
+      "target_size": 6,
+      "s": 0.02,
+      "scheme": "hellinger",
+      "transverse_dimension": 4,
+      "highest_source_direction_held_geometric": 6,
+      "baseline_projection": {
+        "success": true,
+        "objective": 5.7468747261437333e-08,
+        "TV": 6.050841828947122e-05,
+        "projected_couplings": [
+          1.0,
+          0.020124204045999294,
+          0.0004074173363253536,
+          8.324865398288974e-06,
+          1.7276745832790458e-07,
+          3.201560959017127e-09
+        ],
+        "transverse_drift": [
+          0.005991512433357826,
+          0.021232330304838953,
+          0.05200870970348426,
+          -0.030467311538451725
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9610272027573918,
+              0.014074918707884798,
+              -1.100301161294226e-06,
+              -3.0067581757720063e-07
+            ],
+            [
+              -0.0093418390808786,
+              0.9714096506627357,
+              0.014458493168056918,
+              -3.698480144365135e-06
+            ],
+            [
+              -0.008420183100632528,
+              0.043414906153316224,
+              0.9415017274221782,
+              0.015587966537733422
+            ],
+            [
+              -0.06199622336282573,
+              0.0002621245687173257,
+              0.0006230504755677657,
+              0.0029498638709490876
+            ]
+          ],
+          "singular_values": [
+            0.9892499863469942,
+            0.9636709955273957,
+            0.9235233722186601,
+            0.0029333156102323114
+          ],
+          "largest_singular_value": 0.9892499863469942,
+          "eigenvalues": [
+            {
+              "real": 0.002939785940155315,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9776966070492182,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9689936289165891,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9272584228072922,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9776966070492182
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9610161088364211,
+              0.014076318766775842,
+              -9.281078128253739e-08,
+              2.637350560164009e-07
+            ],
+            [
+              -0.009306897354655064,
+              0.9714073700898274,
+              0.014839360380403122,
+              7.905352994441728e-06
+            ],
+            [
+              -0.008305125557406257,
+              0.04322745591633925,
+              0.941988785814396,
+              0.01563570555704885
+            ],
+            [
+              -0.06205978934001877,
+              0.0002539303229909251,
+              0.0006700662233960486,
+              0.0029267482106298814
+            ]
+          ],
+          "singular_values": [
+            0.9894624082275479,
+            0.9636589810876737,
+            0.9237920147508596,
+            0.0029094591920213455
+          ],
+          "largest_singular_value": 0.9894624082275479,
+          "eigenvalues": [
+            {
+              "real": 0.0029158890808146376,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9784318774467639,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9685951707308078,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9273960756928875,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9784318774467639
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0006642893126330269,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 7,
+      "target_size": 6,
+      "s": 0.02,
+      "scheme": "euclidean",
+      "transverse_dimension": 4,
+      "highest_source_direction_held_geometric": 6,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.8478444842841227e-09,
+        "TV": 4.8305263282563176e-05,
+        "projected_couplings": [
+          1.0,
+          0.02012164979486212,
+          0.00040784353367453584,
+          8.00103962006433e-06,
+          1.6000015559273021e-07,
+          3.200000002783128e-09
+        ],
+        "transverse_drift": [
+          0.007290925702114315,
+          -0.018062254152498625,
+          -0.024255291835835635,
+          -0.030320329492681708
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.959205796906204,
+              0.019511387368020827,
+              0.0001249860132723768,
+              -7.909761734481435e-09
+            ],
+            [
+              -0.06127023477859872,
+              -3.007052744585792e-05,
+              -3.919053703782538e-06,
+              -1.209135014335061e-08
+            ],
+            [
+              -0.05065846665379681,
+              -0.00045793054592735416,
+              -1.0641482184325923e-05,
+              -1.6124790391813804e-08
+            ],
+            [
+              -0.06280912853062759,
+              -0.0005740142964505424,
+              -1.3471699400469106e-05,
+              -2.0156054603148732e-08
+            ]
+          ],
+          "singular_values": [
+            0.9647383281879189,
+            0.0015092015679608335,
+            7.761305880541926e-06,
+            1.4114248521539524e-10
+          ],
+          "largest_singular_value": 0.9647383281879189,
+          "eigenvalues": [
+            {
+              "real": 0.9579512935891095,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.0012197291787779422,
+              "imaginary": 0.0
+            },
+            {
+              "real": -5.9582564670871825e-06,
+              "imaginary": 0.0
+            },
+            {
+              "real": 2.2909905937020284e-10,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9579512935891095
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9592091513541345,
+              0.010312620709795883,
+              0.00012496311428966678,
+              3.694853423219513e-07
+            ],
+            [
+              -0.060972101886203056,
+              1.6140485568966412,
+              -3.874061582642696e-06,
+              -8.557308195378255e-08
+            ],
+            [
+              -0.05068571580792991,
+              0.007864742608743036,
+              -1.0908809922050011e-05,
+              -3.7218774728842163e-07
+            ],
+            [
+              -0.06302624983467453,
+              0.00041351302404457613,
+              -1.3521155084461611e-05,
+              -8.794498462805223e-08
+            ]
+          ],
+          "singular_values": [
+            1.615559039084966,
+            0.9620973285782981,
+            6.833205910231064e-06,
+            2.3284244184157168e-07
+          ],
+          "largest_singular_value": 1.615559039084966,
+          "eigenvalues": [
+            {
+              "real": 0.9601642334412406,
+              "imaginary": 0.0
+            },
+            {
+              "real": 1.613086868521059,
+              "imaginary": 0.0
+            },
+            {
+              "real": -4.72816744563607e-06,
+              "imaginary": 0.0
+            },
+            {
+              "real": 3.3770101560153584e-07,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 1.613086868521059
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 1.6141266405375112,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 7,
+      "target_size": 6,
+      "s": 0.05,
+      "scheme": "hellinger",
+      "transverse_dimension": 4,
+      "highest_source_direction_held_geometric": 6,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.764140631706613e-06,
+        "TV": 0.0006392047255050018,
+        "projected_couplings": [
+          1.0,
+          0.050703950370825465,
+          0.0026042256932764154,
+          0.00013633067127777297,
+          7.355318871732999e-06,
+          4.157014996633109e-07
+        ],
+        "transverse_drift": [
+          0.012883023045562325,
+          0.04482714764790785,
+          0.10691896890984331,
+          0.21545889104721283
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.9109428537266373,
+              0.03230659363495647,
+              4.617171467380388e-06,
+              -1.5805342590269333e-06
+            ],
+            [
+              -0.027045645801315743,
+              0.9384229589479709,
+              0.03362969701412588,
+              -2.0283263646447836e-05
+            ],
+            [
+              -0.03247106154669055,
+              0.08942309880470845,
+              0.8828188944109527,
+              0.033082520952865124
+            ],
+            [
+              -0.04001087446474649,
+              0.12571842528714683,
+              0.12358593528776218,
+              0.7921090749547943
+            ]
+          ],
+          "singular_values": [
+            1.0257432960714816,
+            0.9148600228977453,
+            0.8474273397438555,
+            0.7454798333842928
+          ],
+          "largest_singular_value": 1.0257432960714816,
+          "eigenvalues": [
+            {
+              "real": 0.7607520643963872,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9708625022984566,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9240187197322554,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8686604956132573,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9708625022984566
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9109192863365534,
+              0.03231359595186056,
+              1.2951555494744582e-06,
+              -1.0374790582190485e-06
+            ],
+            [
+              -0.027001882801358512,
+              0.9384091252545801,
+              0.033650220901537686,
+              -3.393348264602025e-05
+            ],
+            [
+              -0.03263388462282357,
+              0.08930470344412633,
+              0.8830868674195802,
+              0.03351511792186734
+            ],
+            [
+              -0.041385421573014725,
+              0.12956905303276312,
+              0.12237013824336618,
+              0.7930149348195137
+            ]
+          ],
+          "singular_values": [
+            1.0270547792744034,
+            0.9148794736508028,
+            0.8469106233357445,
+            0.746017208667011
+          ],
+          "largest_singular_value": 1.0270547792744034,
+          "eigenvalues": [
+            {
+              "real": 0.7617032841648386,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9713672433058131,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9238998266107992,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8684598597487776,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9713672433058131
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.004395255025250404,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 7,
+      "target_size": 6,
+      "s": 0.05,
+      "scheme": "euclidean",
+      "transverse_dimension": 4,
+      "highest_source_direction_held_geometric": 6,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.4515848164051576e-07,
+        "TV": 0.0005326511372398897,
+        "projected_couplings": [
+          1.0,
+          0.050666791056564964,
+          0.0026045891607339154,
+          0.00014126598589397985,
+          2.0559347278915522e-05,
+          3.1533826338743574e-07
+        ],
+        "transverse_drift": [
+          0.014488855461384453,
+          0.08258775535878904,
+          1.1377435019570878,
+          -0.057196963547806234
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.90651730749709,
+              0.03250939172085854,
+              -4.3087555745557893e-07,
+              2.4934545539423425e-06
+            ],
+            [
+              -0.06931601429056578,
+              0.9043858824667073,
+              0.03252291633986104,
+              0.00014432711639145168
+            ],
+            [
+              -0.3734977847294374,
+              0.0034555751999842954,
+              0.31732521792222634,
+              0.005642264195726554
+            ],
+            [
+              -0.12153289005500945,
+              0.007342331603599206,
+              -0.033185983874872704,
+              -0.002614944223422455
+            ]
+          ],
+          "singular_values": [
+            1.0021775551299523,
+            0.9009283774911957,
+            0.2945217359120877,
+            0.0019758891969423173
+          ],
+          "largest_singular_value": 1.0021775551299523,
+          "eigenvalues": [
+            {
+              "real": 0.9061144231301326,
+              "imaginary": 0.054023738494733645
+            },
+            {
+              "real": 0.9061144231301326,
+              "imaginary": -0.054023738494733645
+            },
+            {
+              "real": 0.31540641288052473,
+              "imaginary": 0.0
+            },
+            {
+              "real": -0.0020217954781877913,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9077234777868204
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.9062815192249829,
+              0.03250616475920509,
+              -3.75503307337155e-06,
+              7.625808984279558e-07
+            ],
+            [
+              -0.07001848670853406,
+              0.9044975421022006,
+              0.03255480895159035,
+              2.2578191183342255e-05
+            ],
+            [
+              -0.1154297568290108,
+              0.006800712411436649,
+              0.31881828234354703,
+              0.012457489052608572
+            ],
+            [
+              -0.14549820516680523,
+              0.009211399593023195,
+              -0.015008232569191371,
+              0.005661693476910479
+            ]
+          ],
+          "singular_values": [
+            0.9404667154184838,
+            0.8936423185600578,
+            0.3163086471295933,
+            0.006172403414798827
+          ],
+          "largest_singular_value": 0.9404667154184838,
+          "eigenvalues": [
+            {
+              "real": 0.9057617623983858,
+              "imaginary": 0.04984154088872827
+            },
+            {
+              "real": 0.9057617623983858,
+              "imaginary": -0.04984154088872827
+            },
+            {
+              "real": 0.31745419944674963,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.006281312904119149,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9071320462982183
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.2600698252627274,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 7,
+      "target_size": 6,
+      "s": 0.1,
+      "scheme": "hellinger",
+      "transverse_dimension": 4,
+      "highest_source_direction_held_geometric": 6,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.8694384483326346e-05,
+        "TV": 0.002853164384810058,
+        "projected_couplings": [
+          1.0,
+          0.10244214900753676,
+          0.010711513085710419,
+          0.0011524125730575574,
+          0.00012931414008943295,
+          1.539918399946012e-05
+        ],
+        "transverse_drift": [
+          0.02047795267033159,
+          0.06947347450195185,
+          0.16056223926290514,
+          0.3110891613220925
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.8433534487774619,
+              0.05722373342802456,
+              2.123623397132235e-05,
+              3.4908802515332127e-07
+            ],
+            [
+              -0.06178784775330293,
+              0.8998311596698949,
+              0.05921419435581665,
+              3.701415844936662e-05
+            ],
+            [
+              -0.08989650340835986,
+              0.1378390901363602,
+              0.8213526308999519,
+              0.05670651193057097
+            ],
+            [
+              -0.1284095279129538,
+              0.17990732709973756,
+              0.1839446154001223,
+              0.7028483739857982
+            ]
+          ],
+          "singular_values": [
+            1.0581645803858366,
+            0.8574020879787213,
+            0.7517655583957126,
+            0.6270100301386898
+          ],
+          "largest_singular_value": 1.0581645803858366,
+          "eigenvalues": [
+            {
+              "real": 0.6469828918400128,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.9468583257947923,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8824771600144536,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.7910672356838484,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.9468583257947923
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8433315399995034,
+              0.05722625666700898,
+              1.7610438740600642e-05,
+              -2.6538649056107033e-07
+            ],
+            [
+              -0.06176100630801429,
+              0.8998021356102504,
+              0.059228864000959724,
+              3.4854511687942846e-05
+            ],
+            [
+              -0.08992100082458876,
+              0.1377918332751582,
+              0.8214059944314345,
+              0.056721764220313275
+            ],
+            [
+              -0.128058234561923,
+              0.17864349622815912,
+              0.1847885920040815,
+              0.703327290292477
+            ]
+          ],
+          "singular_values": [
+            1.0579999517012895,
+            0.8574539462969448,
+            0.752076780393227,
+            0.6271879283816212
+          ],
+          "largest_singular_value": 1.0579999517012895,
+          "eigenvalues": [
+            {
+              "real": 0.647000264626601,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.946985054001515,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.8823576313674487,
+              "imaginary": 0.0
+            },
+            {
+              "real": 0.7915240103380976,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.946985054001515
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.0016341753478364728,
+      "projection_failure_count": 0
+    },
+    {
+      "source_size": 7,
+      "target_size": 6,
+      "s": 0.1,
+      "scheme": "euclidean",
+      "transverse_dimension": 4,
+      "highest_source_direction_held_geometric": 6,
+      "baseline_projection": {
+        "success": true,
+        "objective": 1.8754456146109496e-06,
+        "TV": 0.00278245662730505,
+        "projected_couplings": [
+          1.0,
+          0.10223745205327138,
+          0.010701760287078553,
+          0.0011747183109312154,
+          0.00019730694955846645,
+          0.0003394490619177379
+        ],
+        "transverse_drift": [
+          0.023567381556349964,
+          0.09464473418062003,
+          0.5910789173315365,
+          3.414099388719398
+        ]
+      },
+      "jacobians": {
+        "0.02": {
+          "matrix": [
+            [
+              0.834957272016279,
+              0.05797183365656711,
+              -1.4847419205210599e-05,
+              9.582411182318396e-05
+            ],
+            [
+              -0.1064464812868815,
+              0.8825356535005158,
+              0.05817185561649563,
+              -2.274736259355592e-05
+            ],
+            [
+              -0.2961195587380505,
+              0.024602827516062575,
+              0.5355901011146358,
+              -5.331554486787127e-05
+            ],
+            [
+              -0.29298239947916915,
+              0.005840852638794303,
+              0.04895516191474325,
+              -6.957245555216929e-05
+            ]
+          ],
+          "singular_values": [
+            0.9799505997270822,
+            0.8711989473282118,
+            0.4880838746855614,
+            3.226583360319951e-05
+          ],
+          "largest_singular_value": 0.9799505997270822,
+          "eigenvalues": [
+            {
+              "real": 0.864849913041837,
+              "imaginary": 0.09076376725473735
+            },
+            {
+              "real": 0.864849913041837,
+              "imaginary": -0.09076376725473735
+            },
+            {
+              "real": 0.523347600786568,
+              "imaginary": 0.0
+            },
+            {
+              "real": -3.397269436413248e-05,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8695995822990862
+        },
+        "0.04": {
+          "matrix": [
+            [
+              0.8350596051206916,
+              0.05798125649192354,
+              -1.8692471803749555e-05,
+              9.742848482430233e-05
+            ],
+            [
+              -0.10390863768625636,
+              0.8825203450512298,
+              0.05810046343130981,
+              -1.966688818466622e-05
+            ],
+            [
+              -0.3875824349789836,
+              0.024601079263919523,
+              0.538526573518161,
+              -5.1480381846324974e-05
+            ],
+            [
+              -0.33022671011794236,
+              0.005837118675078301,
+              0.05028573233984979,
+              -6.756417563202888e-05
+            ]
+          ],
+          "singular_values": [
+            1.0286673700410767,
+            0.876257518043975,
+            0.4692185561054173,
+            2.657221983458939e-05
+          ],
+          "largest_singular_value": 1.0286673700410767,
+          "eigenvalues": [
+            {
+              "real": 0.8662108210858731,
+              "imaginary": 0.09464564349568962
+            },
+            {
+              "real": 0.8662108210858731,
+              "imaginary": -0.09464564349568962
+            },
+            {
+              "real": 0.5236455837694834,
+              "imaginary": 0.0
+            },
+            {
+              "real": -2.8266426782030814e-05,
+              "imaginary": 0.0
+            }
+          ],
+          "spectral_radius": 0.8713661597738207
+        }
+      },
+      "step_size_matrix_difference_Frobenius": 0.09884050933949197,
+      "projection_failure_count": 0
+    }
+  ],
+  "scheme_comparisons": [
+    {
+      "source_size": 4,
+      "s": 0.02,
+      "scheme_matrix_difference_Frobenius": 0.0016235485702287278,
+      "hellinger_largest_singular_value": 0.9600258739846934,
+      "euclidean_largest_singular_value": 0.9584023254144647
+    },
+    {
+      "source_size": 4,
+      "s": 0.05,
+      "scheme_matrix_difference_Frobenius": 0.004935780045633997,
+      "hellinger_largest_singular_value": 0.9056070479531941,
+      "euclidean_largest_singular_value": 0.9006712679075601
+    },
+    {
+      "source_size": 4,
+      "s": 0.1,
+      "scheme_matrix_difference_Frobenius": 0.009060400954030712,
+      "hellinger_largest_singular_value": 0.8268384809396956,
+      "euclidean_largest_singular_value": 0.8177780799856649
+    },
+    {
+      "source_size": 5,
+      "s": 0.02,
+      "scheme_matrix_difference_Frobenius": 0.97135727558201,
+      "hellinger_largest_singular_value": 0.971604089862728,
+      "euclidean_largest_singular_value": 0.9590011083104272
+    },
+    {
+      "source_size": 5,
+      "s": 0.05,
+      "scheme_matrix_difference_Frobenius": 0.1763573719551103,
+      "hellinger_largest_singular_value": 0.9364665610624865,
+      "euclidean_largest_singular_value": 0.9397949004592938
+    },
+    {
+      "source_size": 5,
+      "s": 0.1,
+      "scheme_matrix_difference_Frobenius": 0.15300338658610455,
+      "hellinger_largest_singular_value": 0.8944981495319325,
+      "euclidean_largest_singular_value": 0.8805419873629212
+    },
+    {
+      "source_size": 6,
+      "s": 0.02,
+      "scheme_matrix_difference_Frobenius": 1.0812426946441847,
+      "hellinger_largest_singular_value": 0.9733012018689694,
+      "euclidean_largest_singular_value": 0.9605594257144455
+    },
+    {
+      "source_size": 6,
+      "s": 0.05,
+      "scheme_matrix_difference_Frobenius": 0.8912239952370089,
+      "hellinger_largest_singular_value": 0.9795359068555796,
+      "euclidean_largest_singular_value": 0.9282801426284326
+    },
+    {
+      "source_size": 6,
+      "s": 0.1,
+      "scheme_matrix_difference_Frobenius": 0.7706576321939606,
+      "hellinger_largest_singular_value": 0.97539164162109,
+      "euclidean_largest_singular_value": 1.0657059798363198
+    },
+    {
+      "source_size": 7,
+      "s": 0.02,
+      "scheme_matrix_difference_Frobenius": 1.3553750888575027,
+      "hellinger_largest_singular_value": 0.9892499863469942,
+      "euclidean_largest_singular_value": 0.9647383281879189
+    },
+    {
+      "source_size": 7,
+      "s": 0.05,
+      "scheme_matrix_difference_Frobenius": 1.0601954216434508,
+      "hellinger_largest_singular_value": 1.0257432960714816,
+      "euclidean_largest_singular_value": 1.0021775551299523
+    },
+    {
+      "source_size": 7,
+      "s": 0.1,
+      "scheme_matrix_difference_Frobenius": 0.8439769811519655,
+      "hellinger_largest_singular_value": 1.0581645803858366,
+      "euclidean_largest_singular_value": 0.9799505997270822
+    }
+  ],
+  "controls": {
+    "maximum_baseline_projection_TV": 0.002853164384810058,
+    "maximum_step_size_matrix_difference_Frobenius": 1.6141266405375112,
+    "maximum_scheme_matrix_difference_Frobenius": 1.3553750888575027,
+    "normalization_residual": 1.1102230246251565e-15,
+    "projection_failure_count": 0
+  }
+}

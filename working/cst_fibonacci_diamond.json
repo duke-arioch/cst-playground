@@ -1,0 +1,40 @@
+{
+  "experiment": "exact CST x Fibonacci-tube two-event diamond",
+  "incidence": {
+    "edge_sectors": 81,
+    "reachable_charge_sectors": 81,
+    "residual": 0
+  },
+  "overlap": {
+    "f_unitarity_residual": 1.1102230246251565e-16,
+    "yang_baxter_residual": 3.554447978966673e-16,
+    "raw_unitary_path_defect": 1.2720196495140692,
+    "raw_observable_path_defect": 1.2720196495140694,
+    "post_expectation_residual": 2.674221306590262e-16
+  },
+  "retained_algebra": {
+    "range_rank": 7,
+    "right_m2_commutator": 2.0,
+    "fixed_residual": 3.2487068343022356e-16,
+    "coherent_charge_residual": 2.1544120232613906e-16
+  },
+  "locality": {
+    "disjoint_commutator": 1.1102230246251565e-16
+  },
+  "clock": {
+    "root_count": 4,
+    "hankel_rank": 4,
+    "period": 15,
+    "j_closure_residual": 1.1102230246251565e-16,
+    "factorization_residual": 6.497413668604471e-16,
+    "history_residual": 8.08254562088053e-16
+  },
+  "controls": {
+    "no_left_erasure": 1.2720196495140694,
+    "right_contamination": 0.12191645721608192,
+    "z3_fibonacci_period_mismatch": 1.175570504584946,
+    "noncentral_charge_coherence_modulus": 0.4999999999999998,
+    "central_charge_coherence_modulus": 0.9999999999999999
+  },
+  "interpretation": "The direct-product event passes exactly. Incidence conservation, coherent charge memory, and the right tube algebra coexist because all recoupling acts on the erased left tube index. The first allowed charge-tube couplings must be central characters; noncentral charge-controlled left transport decoheres the clock, while direct Z3-to-Fibonacci-R identification also fails period covariance."
+}

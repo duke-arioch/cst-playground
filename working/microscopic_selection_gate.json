@@ -1,0 +1,86 @@
+{
+  "experiment": "microscopic equilibrium and bare-order selection gate",
+  "unread_channel_controls": {
+    "worst_unital_residual": 1.3322676295501878e-15,
+    "worst_trace_preserving_residual": 1.3322676295501878e-15,
+    "worst_Hilbert_Schmidt_detailed_balance_residual": 9.444396614417939e-17,
+    "selector_rank": 0
+  },
+  "bare_order_reversal": {
+    "definition": "sum_(a,b) ||K_a K_b-K_b K_a||_F^2",
+    "coefficient_delta0_squared_delta1_squared": 16.00000000000001,
+    "coefficient_delta1_fourth": 8.000000000000005,
+    "same_fibre_projector_residual": 6.378940088170766e-31,
+    "analytic_formula_residual": 4.884981308350689e-15,
+    "zero_locus": "delta1=0 iff r=2s",
+    "maximum_plane_defect": 4.379804696093496e-30,
+    "minimum_sampled_off_plane_defect": 2.000440986097754e-08
+  },
+  "distinguished_points": {
+    "flat_sharp_S": {
+      "point": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "canonical_RG_residual": 0.0,
+      "bare_order_reversal_defect": 4.358991771612439e-16,
+      "Kraus_commutant_dimension": 3
+    },
+    "uniform_U": {
+      "point": [
+        0.2222222222222222,
+        0.1111111111111111,
+        0.4444444444444444,
+        0.2222222222222222
+      ],
+      "canonical_RG_residual": 1.3877787807814457e-17,
+      "bare_order_reversal_defect": 0.0,
+      "Kraus_commutant_dimension": 9
+    },
+    "flat_scalar_D": {
+      "point": [
+        0.6666666666666666,
+        0.3333333333333333,
+        0.0,
+        0.0
+      ],
+      "canonical_RG_residual": 5.551115123125783e-17,
+      "bare_order_reversal_defect": 0.0,
+      "Kraus_commutant_dimension": 9
+    },
+    "generic_archive_transfer": {
+      "point": [
+        0.1771707206740284,
+        0.48721948185357805,
+        0.08949594599263831,
+        0.24611385147975537
+      ],
+      "canonical_RG_residual": 0.3605145308426654,
+      "bare_order_reversal_defect": 0.1169583363318221,
+      "Kraus_commutant_dimension": 1
+    },
+    "reversible_nontrivial_read": {
+      "point": [
+        0.45,
+        0.15,
+        0.2666666666666667,
+        0.1333333333333333
+      ],
+      "canonical_RG_residual": 0.1998897265438566,
+      "bare_order_reversal_defect": 9.850125946488496e-33,
+      "Kraus_commutant_dimension": 3
+    }
+  },
+  "decision": {
+    "all_three_canonical_fixed_points_are_bare_reversible": true,
+    "any_canonical_fixed_point_has_scalar_commutant": false,
+    "generic_archive_transfer_point_has_scalar_commutant": true,
+    "generic_archive_transfer_point_is_order_sensitive": true,
+    "equilibrium_or_reversal_selects_unique_point": false,
+    "fixed_plus_bare_reversal_plus_full_quantum_transfer_exists": false
+  },
+  "verdict": "Unitality and Hilbert-Schmidt detailed balance are identities. Bare causal-order equality cuts the tetrahedron to r=2s but contains all three RG fixed points. None of those points has a scalar Kraus commutant, whereas the generic full-archive-transfer instrument does and is necessarily order-sensitive. The desired dynamics therefore requires a coherent causal interchanger, not microscopic equilibrium or literal commuting growth.",
+  "pass": true
+}

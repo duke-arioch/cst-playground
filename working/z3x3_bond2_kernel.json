@@ -1,0 +1,209 @@
+{
+  "group": "Z3 x Z3",
+  "dimensions": [
+    1,
+    10,
+    181,
+    4912
+  ],
+  "transfer_ranks": [
+    1,
+    10,
+    181
+  ],
+  "event_counts": [
+    10,
+    271,
+    14788
+  ],
+  "sewing_residual": 9.436057165634892e-07,
+  "sewn_beta": 0.22609491981454827,
+  "fit_stages": [
+    1,
+    2,
+    3
+  ],
+  "held_out_stage": 4,
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "require_full_rank": true,
+    "require_j_residual_below": 1e-10
+  },
+  "product_ablation": {
+    "model": "product_D1",
+    "parameter_count": 4,
+    "parameters": [
+      0.6573878167575099,
+      1.349694589579922,
+      -2.447319963053824,
+      -6.0
+    ],
+    "orbit_masses": [
+      0.32860606025407535,
+      0.6566600263814576,
+      0.014733913364466927
+    ],
+    "geometry_mix": 0.0024231706935020788,
+    "tau": 0.0,
+    "bond_strength": 0.0,
+    "train_residuals": [
+      4.6517956129489565e-18,
+      0.263599145606576
+    ],
+    "train_lambdas": [
+      2.9833184779622735,
+      8.316485971847273
+    ],
+    "stage4_residual": 0.8101690097956259,
+    "stage4_lambda": 31.239028693529075,
+    "train_diagnostics": [
+      {
+        "min_eigenvalue": 0.9999999999999997,
+        "rank": 1,
+        "condition": 1.0
+      },
+      {
+        "min_eigenvalue": 0.043713283814570875,
+        "rank": 10,
+        "condition": 66.62922242682363
+      },
+      {
+        "min_eigenvalue": 0.0007201283168405007,
+        "rank": 181,
+        "condition": 11953.785911056862
+      }
+    ],
+    "stage4_diagnostics": {
+      "min_eigenvalue_lower_bound": 0.00024004277228013702,
+      "max_eigenvalue_upper_bound": 25.89575825321519,
+      "block_min_eigenvalue": 0.00024062584978744097,
+      "block_max_eigenvalue": 25.443585604407136,
+      "rank": 4912,
+      "condition_upper_bound": 107879.76662340025,
+      "charge_multiset_count": 255,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ]
+    },
+    "full_rank": true,
+    "j_residual_stage3": 2.177609210827499e-17,
+    "optimizer_success": true,
+    "restart_losses": [
+      0.06948450956451685,
+      0.06948450956452493,
+      0.09259947102018583,
+      0.09259947102018583,
+      0.09259947102018583,
+      0.10349975792492923,
+      0.10349975792493316,
+      0.10349975792497178
+    ]
+  },
+  "bond2": {
+    "model": "correlated_D2",
+    "parameter_count": 6,
+    "parameters": [
+      0.6145339617407425,
+      1.3068408717990296,
+      -2.4901574348433284,
+      -6.0,
+      -1.371784374143582,
+      -0.0002904439624919839
+    ],
+    "orbit_masses": [
+      0.3286059513184594,
+      0.656659898810539,
+      0.014734149871001743
+    ],
+    "geometry_mix": 0.0024231706935020788,
+    "tau": 0.1982850727793574,
+    "bond_strength": -0.0002759217566086769,
+    "train_residuals": [
+      2.3258982683397732e-18,
+      0.2635991456067807
+    ],
+    "train_lambdas": [
+      2.983317885549746,
+      8.316484495267057
+    ],
+    "stage4_residual": 0.8101690035869957,
+    "stage4_lambda": 31.239022114639255,
+    "train_diagnostics": [
+      {
+        "min_eigenvalue": 1.0,
+        "rank": 1,
+        "condition": 1.0
+      },
+      {
+        "min_eigenvalue": 0.04371397765279568,
+        "rank": 10,
+        "condition": 66.62813312791911
+      },
+      {
+        "min_eigenvalue": 0.00072015126293582,
+        "rank": 181,
+        "condition": 11953.396421467225
+      }
+    ],
+    "stage4_diagnostics": {
+      "min_eigenvalue_lower_bound": 0.00024005042097863282,
+      "max_eigenvalue_upper_bound": 25.895733381727435,
+      "block_min_eigenvalue": 0.0002406335170650592,
+      "block_max_eigenvalue": 25.443561166346015,
+      "rank": 4912,
+      "condition_upper_bound": 107876.22565357819,
+      "charge_multiset_count": 255,
+      "block_dimensions": [
+        729,
+        729,
+        729,
+        729,
+        405,
+        405,
+        405,
+        225,
+        165,
+        165,
+        81,
+        45,
+        45,
+        45,
+        9,
+        1
+      ]
+    },
+    "full_rank": true,
+    "j_residual_stage3": 2.220446049250313e-16,
+    "optimizer_success": true,
+    "restart_losses": [
+      0.06948450956462478,
+      0.0694845095651064,
+      0.06948450956596165,
+      0.0694845095674542,
+      0.06956940710999457,
+      0.09259947102018583,
+      0.09259947102018583,
+      0.09259947102018587,
+      0.0925994710201863,
+      0.09259947102018978,
+      0.10349975792492112,
+      0.10349975792495442
+    ]
+  },
+  "bond2_pass": false
+}

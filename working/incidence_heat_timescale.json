@@ -1,0 +1,38 @@
+{
+  "experiment": "free-incidence heat coherence timescale",
+  "interpretation": "Times are independently chosen so the pure within-geometry heat kernel matches the exact same-geometry coherence at each stage. A stationary semigroup predicts ratio 1; one heat step per growth step predicts ratio 2.",
+  "variants": [
+    {
+      "label": "uniform rates",
+      "past_rate": 0.0,
+      "grandparent_rate": 0.0,
+      "exact_same_geometry": {
+        "2": 0.0057932297321522976,
+        "3": 0.5220521182427798
+      },
+      "fitted_heat_times": {
+        "2": 0.20792043395640714,
+        "3": 2.2044661655787054
+      },
+      "required_time_ratio_stage3_to_stage2": 10.602450772303104,
+      "stage3_fraction_at_stationary_time": 0.00340637495189976,
+      "stage3_fraction_at_linear_accumulated_time": 0.015016576318534376
+    },
+    {
+      "label": "optimized accumulated-flow rates",
+      "past_rate": -0.059711452619616856,
+      "grandparent_rate": -2.168220282006571,
+      "exact_same_geometry": {
+        "2": 0.0057932297321522976,
+        "3": 0.5220521182427798
+      },
+      "fitted_heat_times": {
+        "2": 0.2079204339564069,
+        "3": 1.9557460776903803
+      },
+      "required_time_ratio_stage3_to_stage2": 9.40622352731539,
+      "stage3_fraction_at_stationary_time": 0.004390372359547347,
+      "stage3_fraction_at_linear_accumulated_time": 0.01988300512103858
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "experiment": "full positive CSG sequence stationarity",
+  "group": "Z3xZ3",
+  "geometry_weight": "lambda(varpi,m)=sum_{k=m}^varpi C(varpi-m,k-m)t_k, t_k>0, t_0=1",
+  "acceptance": {
+    "maximum_absolute_log_ratio_residual": 1e-08,
+    "nontrivial_unlinked_probability_window": [
+      0.1,
+      0.9
+    ],
+    "couplings_must_be_strictly_inside_bounds": true,
+    "full_target_ratios": [
+      "unlinked/linked",
+      "neutral/nonneutral conditioned on linked"
+    ]
+  },
+  "equation_count": {
+    "at_horizon_N": "2(N-2) stationarity equations",
+    "unknowns": "N-1 positive couplings t_1,...,t_(N-1)",
+    "overdetermined_from_horizon": 4
+  },
+  "contraction_validation": {
+    "reference_sequence": "t_k=0.8^k",
+    "maximum_cached_vs_dense_residual": 4.163336342344337e-16,
+    "passes": true
+  },
+  "horizon3_decoration_ratio_obstruction": {
+    "condition": "sum_signature lambda(signature)*signed_coefficient = 0",
+    "strictly_positive_lambdas": true,
+    "coefficients": [
+      {
+        "lambda_signature": [
+          0,
+          0
+        ],
+        "signed_cross_product_coefficient": 2.7755575615628914e-17
+      },
+      {
+        "lambda_signature": [
+          1,
+          1
+        ],
+        "signed_cross_product_coefficient": -0.12072774463571767
+      },
+      {
+        "lambda_signature": [
+          2,
+          2
+        ],
+        "signed_cross_product_coefficient": 0.0
+      },
+      {
+        "lambda_signature": [
+          2,
+          1
+        ],
+        "signed_cross_product_coefficient": -0.12072774463571762
+      }
+    ],
+    "all_nonzero_terms_have_one_sign": true
+  },
+  "full_stationarity": [
+    {
+      "maximum_horizon": 3,
+      "target": "full_two_ratio",
+      "unknown_positive_couplings": 2,
+      "stationarity_equations": 2,
+      "couplings_t0_through_tmax": [
+        1.0,
+        0.0001000000000028483,
+        0.00010000000000331478
+      ],
+      "residual_vector": [
+        -2.819742839221817e-07,
+        -0.000223556308082129
+      ],
+      "l2_residual": 0.0002235564859108511,
+      "maximum_absolute_residual": 0.000223556308082129,
+      "optimizer_success": true,
+      "optimizer_message": "`gtol` termination condition is satisfied.",
+      "parameters_interior": false,
+      "nontrivial_baseline": false,
+      "laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.9998838199702077,
+          "neutral_linked_mark": 9.998838199986873e-05,
+          "nonneutral_linked_marks": 1.6191647792404832e-05,
+          "total_linked": 0.00011618002979227356,
+          "log_unlinked_linked": 9.060253402188673,
+          "log_neutral_nonneutral": 1.8205584583201642
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.9998838199374518,
+          "neutral_linked_mark": 9.998529466625521e-05,
+          "nonneutral_linked_marks": 1.6194767881997684e-05,
+          "total_linked": 0.00011618006254825289,
+          "log_unlinked_linked": 9.060253120214389,
+          "log_neutral_nonneutral": 1.820334902012082
+        }
+      },
+      "restart_best_norms": [
+        0.0002235564859108511,
+        0.00022355648591395973,
+        0.00022355648591440382,
+        0.00022355648591462586,
+        0.0002235564859177345,
+        0.00022355648593105716,
+        0.0002235564859468223,
+        0.00022355648595614818
+      ],
+      "passes_exact_stationarity_gate": false,
+      "fine_V_sewing_residual": 1.6940658945086007e-21
+    },
+    {
+      "maximum_horizon": 4,
+      "target": "full_two_ratio",
+      "unknown_positive_couplings": 3,
+      "stationarity_equations": 4,
+      "couplings_t0_through_tmax": [
+        1.0,
+        0.0001000000000003424,
+        0.000100000000000363,
+        0.00010000000000039444
+      ],
+      "residual_vector": [
+        -2.819742839221817e-07,
+        -0.00022355630807591176,
+        -5.108712164414442e-06,
+        -0.0008729508313156664
+      ],
+      "l2_residual": 0.0009011363688281152,
+      "maximum_absolute_residual": 0.0008729508313156664,
+      "optimizer_success": true,
+      "optimizer_message": "`gtol` termination condition is satisfied.",
+      "parameters_interior": false,
+      "nontrivial_baseline": false,
+      "laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.9998838199702105,
+          "neutral_linked_mark": 9.998838199736341e-05,
+          "nonneutral_linked_marks": 1.6191647791999134e-05,
+          "total_linked": 0.00011618002978936253,
+          "log_unlinked_linked": 9.060253402213732,
+          "log_neutral_nonneutral": 1.8205584583201642
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.9998838199374547,
+          "neutral_linked_mark": 9.998529466375004e-05,
+          "nonneutral_linked_marks": 1.619476788159182e-05,
+          "total_linked": 0.00011618006254534186,
+          "log_unlinked_linked": 9.060253120239448,
+          "log_neutral_nonneutral": 1.8203349020120883
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.9998838193767479,
+          "neutral_linked_mark": 9.997672422942129e-05,
+          "nonneutral_linked_marks": 1.620389902283194e-05,
+          "total_linked": 0.00011618062325225322,
+          "log_unlinked_linked": 9.060248293501568,
+          "log_neutral_nonneutral": 1.8196855074888485
+        }
+      },
+      "restart_best_norms": [
+        0.0009011363688281152,
+        0.0009011363688327476,
+        0.0009011363688368948,
+        0.00090113636883743,
+        0.0009011363689476473,
+        0.0009011363689590188,
+        0.0009011363711176691,
+        0.0009011363714653525
+      ],
+      "passes_exact_stationarity_gate": false,
+      "fine_V_sewing_residual": 1.2705494208814505e-21
+    },
+    {
+      "maximum_horizon": 5,
+      "target": "full_two_ratio",
+      "unknown_positive_couplings": 4,
+      "stationarity_equations": 6,
+      "couplings_t0_through_tmax": [
+        1.0,
+        0.00010000000000000026,
+        0.0001000000000000008,
+        0.00010000000000000098,
+        0.00010000000000000063
+      ],
+      "residual_vector": [
+        -2.819742839221817e-07,
+        -0.00022355630807524562,
+        -5.108712164414442e-06,
+        -0.0008729508313127798,
+        -2.5632341056791574e-05,
+        -0.0027015377257837425
+      ],
+      "l2_residual": 0.0028479834718551705,
+      "maximum_absolute_residual": 0.0027015377257837425,
+      "optimizer_success": true,
+      "optimizer_message": "`gtol` termination condition is satisfied.",
+      "parameters_interior": false,
+      "nontrivial_baseline": false,
+      "laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.9998838199702109,
+          "neutral_linked_mark": 9.998838199702135e-05,
+          "nonneutral_linked_marks": 1.6191647791943745e-05,
+          "total_linked": 0.00011618002978896509,
+          "log_unlinked_linked": 9.060253402217153,
+          "log_neutral_nonneutral": 1.8205584583201642
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.9998838199374551,
+          "neutral_linked_mark": 9.998529466340801e-05,
+          "nonneutral_linked_marks": 1.619476788153641e-05,
+          "total_linked": 0.00011618006254494442,
+          "log_unlinked_linked": 9.06025312024287,
+          "log_neutral_nonneutral": 1.820334902012089
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.9998838193767481,
+          "neutral_linked_mark": 9.997672422907927e-05,
+          "nonneutral_linked_marks": 1.620389902277646e-05,
+          "total_linked": 0.00011618062325185574,
+          "log_unlinked_linked": 9.060248293504989,
+          "log_neutral_nonneutral": 1.8196855074888514
+        },
+        "5": {
+          "horizon": 5,
+          "unlinked_empty_precursor": 0.9998838169925529,
+          "neutral_linked_mark": 9.995326089946774e-05,
+          "nonneutral_linked_marks": 1.622974654781782e-05,
+          "total_linked": 0.00011618300744728557,
+          "log_unlinked_linked": 9.060227769876096,
+          "log_neutral_nonneutral": 1.8178569205943804
+        }
+      },
+      "restart_best_norms": [
+        0.0028479834718551705,
+        0.0028479834718551705,
+        0.0028479834718551705,
+        0.002847983471855188,
+        0.002847983471855188,
+        0.0028479834718553813,
+        0.0028479834718553986,
+        0.0028479834718553986
+      ],
+      "passes_exact_stationarity_gate": false,
+      "fine_V_sewing_residual": 1.7462031549538564e-21
+    }
+  ],
+  "total_only_controls": [
+    {
+      "maximum_horizon": 3,
+      "target": "total_only_control",
+      "unknown_positive_couplings": 2,
+      "stationarity_equations": 1,
+      "couplings_t0_through_tmax": [
+        1.0,
+        0.37720887019019883,
+        0.38239969934910006
+      ],
+      "residual_vector": [
+        -2.120525977034049e-14
+      ],
+      "l2_residual": 2.120525977034049e-14,
+      "maximum_absolute_residual": 2.120525977034049e-14,
+      "optimizer_success": true,
+      "optimizer_message": "`gtol` termination condition is satisfied.",
+      "parameters_interior": true,
+      "nontrivial_baseline": true,
+      "laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.6952689665355848,
+          "neutral_linked_mark": 0.2622616213451951,
+          "nonneutral_linked_marks": 0.04246941211922017,
+          "total_linked": 0.30473103346441527,
+          "log_unlinked_linked": 0.8248692428596051,
+          "log_neutral_nonneutral": 1.820558458320164
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.6952689665355802,
+          "neutral_linked_mark": 0.2495607317675486,
+          "nonneutral_linked_marks": 0.055170301696871205,
+          "total_linked": 0.30473103346441976,
+          "log_unlinked_linked": 0.8248692428595839,
+          "log_neutral_nonneutral": 1.5092775037047828
+        }
+      },
+      "restart_best_norms": [
+        2.120525977034049e-14,
+        3.6193270602780103e-14,
+        3.8191672047105385e-14,
+        4.318767565791859e-14,
+        5.1458837191376006e-14,
+        5.517808432387028e-14,
+        5.728750807065808e-14,
+        7.382983113757291e-14
+      ],
+      "passes_exact_stationarity_gate": true,
+      "fine_V_sewing_residual": 5.204170427930421e-18
+    },
+    {
+      "maximum_horizon": 4,
+      "target": "total_only_control",
+      "unknown_positive_couplings": 3,
+      "stationarity_equations": 2,
+      "couplings_t0_through_tmax": [
+        1.0,
+        1.6623786617404543,
+        1.6852549096573661,
+        5.256739989277136
+      ],
+      "residual_vector": [
+        5.551115123125783e-16,
+        -4.440892098500626e-16
+      ],
+      "l2_residual": 7.108895957933346e-16,
+      "maximum_absolute_residual": 5.551115123125783e-16,
+      "optimizer_success": true,
+      "optimizer_message": "`gtol` termination condition is satisfied.",
+      "parameters_interior": true,
+      "nontrivial_baseline": true,
+      "laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.3411133982566895,
+          "neutral_linked_mark": 0.5670596344956942,
+          "nonneutral_linked_marks": 0.09182696724761635,
+          "total_linked": 0.6588866017433106,
+          "log_unlinked_linked": -0.658336475224058,
+          "log_neutral_nonneutral": 1.8205584583201642
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.3411133982566896,
+          "neutral_linked_mark": 0.5268540426607103,
+          "nonneutral_linked_marks": 0.13203255908260006,
+          "total_linked": 0.6588866017433104,
+          "log_unlinked_linked": -0.6583364752240575,
+          "log_neutral_nonneutral": 1.3838749993955495
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.3411133982566894,
+          "neutral_linked_mark": 0.46766283798778674,
+          "nonneutral_linked_marks": 0.1912237637555238,
+          "total_linked": 0.6588866017433106,
+          "log_unlinked_linked": -0.6583364752240585,
+          "log_neutral_nonneutral": 0.8943033243134834
+        }
+      },
+      "restart_best_norms": [
+        7.108895957933346e-16,
+        4.751962059186864e-15,
+        1.4024010996605554e-14,
+        2.1970427256238366e-14,
+        2.8065594842496753e-14,
+        2.924020580966372e-14,
+        4.14220327218178e-14,
+        4.652778538930976e-14
+      ],
+      "passes_exact_stationarity_gate": true,
+      "fine_V_sewing_residual": 2.7755575615628914e-17
+    },
+    {
+      "maximum_horizon": 5,
+      "target": "total_only_control",
+      "unknown_positive_couplings": 4,
+      "stationarity_equations": 3,
+      "couplings_t0_through_tmax": [
+        1.0,
+        0.05188271622638785,
+        0.052596682251590976,
+        0.055113740641079066,
+        0.003302770998846915
+      ],
+      "residual_vector": [
+        6.701306176637445e-13,
+        -5.613287612504791e-13,
+        5.608846720406291e-13
+      ],
+      "l2_residual": 1.0386320995749713e-12,
+      "maximum_absolute_residual": 6.701306176637445e-13,
+      "optimizer_success": true,
+      "optimizer_message": "`gtol` termination condition is satisfied.",
+      "parameters_interior": true,
+      "nontrivial_baseline": false,
+      "laws": {
+        "2": {
+          "horizon": 2,
+          "unlinked_empty_precursor": 0.9431432157857204,
+          "neutral_linked_mark": 0.04893283182545341,
+          "nonneutral_linked_marks": 0.007923952388826132,
+          "total_linked": 0.056856784214279546,
+          "log_unlinked_linked": 2.8086825952011387,
+          "log_neutral_nonneutral": 1.8205584583201642
+        },
+        "3": {
+          "horizon": 3,
+          "unlinked_empty_precursor": 0.9431432157857564,
+          "neutral_linked_mark": 0.04826920193917807,
+          "nonneutral_linked_marks": 0.008587582275065547,
+          "total_linked": 0.056856784214243616,
+          "log_unlinked_linked": 2.808682595201809,
+          "log_neutral_nonneutral": 1.7264764779720005
+        },
+        "4": {
+          "horizon": 4,
+          "unlinked_empty_precursor": 0.9431432157856903,
+          "neutral_linked_mark": 0.04671276236589176,
+          "nonneutral_linked_marks": 0.010144021848417898,
+          "total_linked": 0.05685678421430966,
+          "log_unlinked_linked": 2.8086825952005774,
+          "log_neutral_nonneutral": 1.5271328598865317
+        },
+        "5": {
+          "horizon": 5,
+          "unlinked_empty_precursor": 0.9431432157857504,
+          "neutral_linked_mark": 0.04396140633697446,
+          "nonneutral_linked_marks": 0.012895377877275025,
+          "total_linked": 0.05685678421424948,
+          "log_unlinked_linked": 2.8086825952016996,
+          "log_neutral_nonneutral": 1.2264431772364912
+        }
+      },
+      "restart_best_norms": [
+        1.0386320995749713e-12,
+        0.0006327024859550936,
+        0.0006327024859552883,
+        0.000632702485955296,
+        0.0006327024859555401,
+        0.0006327024859557175,
+        0.0006327024859559845,
+        0.0006327024859577956
+      ],
+      "passes_exact_stationarity_gate": false,
+      "fine_V_sewing_residual": 1.734723475976807e-18
+    }
+  ],
+  "decision": {
+    "full_cylinder_stationarity_through_horizon3": false,
+    "full_cylinder_stationarity_through_horizon4": false,
+    "full_cylinder_stationarity_through_horizon5": false,
+    "total_only_equations_fit_each_horizon": true,
+    "total_only_nontrivial_fit_each_horizon": false,
+    "horizon3_positive_decoration_stationarity_analytically_forbidden": true,
+    "fine_decorated_sewing_preserved": true,
+    "first_failed_full_stationarity_horizon": 3,
+    "closed_positive_predictive_CSG_sequence_found": false,
+    "horizon6_holdout_licensed": false
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "the equation count exposes overdetermination from horizon four"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "both independent ratios of the covariant first-birth cylinder are used"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "only the previously classified positive CSG couplings are varied"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "multiple deterministic restarts and an exact total-only control separate optimization from structural failure"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "log-ratio residuals and the full cylinder laws are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "the total-only control diagnoses one-parameter-per-horizon fitting"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "failure before horizon five blocks any horizon-six pattern claim"
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "experiment": "incidence-cycle inverse-character compensator",
+  "candidate": "A=|+><-| tensor X_cycle + |-><+| tensor X_cycle^dagger; E_pm(eta)=(I +/- eta A)/2",
+  "algebra_audit": {
+    "pairing": "s(g,h)=p_g f_h-p_h f_g mod 3",
+    "label_pairs_checked": 81,
+    "nonzero_pairing_count": 48,
+    "bare_orientation_coherence_exchange_residual": 1.7320508075688774,
+    "compensated_observable_exchange_residual": 1.286871710911443e-15,
+    "combined_bicharacter_hexagon_residual": 1.9205676687421755e-15,
+    "combined_three_event_braid_residual": 1.5700924586837752e-16,
+    "antiunitary_J_residual": 0.0,
+    "compensator_eigenvalues": [
+      -1.0,
+      -1.0,
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "compensator_involution_residual": 0.0,
+    "povm_family": [
+      {
+        "eta": 0.0,
+        "plus_minimum_eigenvalue": 0.5,
+        "minus_minimum_eigenvalue": 0.5,
+        "completeness_residual": 0.0,
+        "plus_idempotence_residual": 0.25,
+        "minus_idempotence_residual": 0.25
+      },
+      {
+        "eta": 0.25,
+        "plus_minimum_eigenvalue": 0.375,
+        "minus_minimum_eigenvalue": 0.375,
+        "completeness_residual": 0.0,
+        "plus_idempotence_residual": 0.234375,
+        "minus_idempotence_residual": 0.234375
+      },
+      {
+        "eta": 0.5,
+        "plus_minimum_eigenvalue": 0.25,
+        "minus_minimum_eigenvalue": 0.25,
+        "completeness_residual": 0.0,
+        "plus_idempotence_residual": 0.1875,
+        "minus_idempotence_residual": 0.1875
+      },
+      {
+        "eta": 0.75,
+        "plus_minimum_eigenvalue": 0.125,
+        "minus_minimum_eigenvalue": 0.125,
+        "completeness_residual": 0.0,
+        "plus_idempotence_residual": 0.109375,
+        "minus_idempotence_residual": 0.109375
+      },
+      {
+        "eta": 1.0,
+        "plus_minimum_eigenvalue": 0.0,
+        "minus_minimum_eigenvalue": 0.0,
+        "completeness_residual": 0.0,
+        "plus_idempotence_residual": 0.0,
+        "minus_idempotence_residual": 0.0
+      }
+    ],
+    "positive_eta_interval": [
+      -1.0,
+      1.0
+    ],
+    "disjoint_support_cycle_exchange_residual": 0.0,
+    "charged_operator": "|+><-| tensor X_cycle; its Hermitian sum with the adjoint is the compensator"
+  },
+  "incidence_pairing_source": {
+    "source": "support_weyl_yang_baxter.json",
+    "alternating_forms": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "nonzero_form_count": 2,
+    "unique_up_to_orientation": true,
+    "interpretation": "the incidence support representation fixes the symplectic pairing up to the conjugate orientations already retained in the doublet"
+  },
+  "growth_cycle_census": {
+    "state_census": {
+      "1": {
+        "state_count": 1,
+        "states_with_cycle_memory": 0,
+        "maximum_H1_dimension": 0
+      },
+      "2": {
+        "state_count": 10,
+        "states_with_cycle_memory": 0,
+        "maximum_H1_dimension": 0
+      },
+      "3": {
+        "state_count": 181,
+        "states_with_cycle_memory": 0,
+        "maximum_H1_dimension": 0
+      },
+      "4": {
+        "state_count": 4912,
+        "states_with_cycle_memory": 630,
+        "maximum_H1_dimension": 1
+      }
+    },
+    "event_census": {
+      "1_to_2": {
+        "raw_decorated_events": 10,
+        "cycle_creating_events": 0,
+        "events_with_preexisting_cycle_register": 0
+      },
+      "2_to_3": {
+        "raw_decorated_events": 271,
+        "cycle_creating_events": 0,
+        "events_with_preexisting_cycle_register": 0
+      },
+      "3_to_4": {
+        "raw_decorated_events": 14788,
+        "cycle_creating_events": 7290,
+        "events_with_preexisting_cycle_register": 0
+      }
+    },
+    "first_stage_with_nonzero_H1": 4,
+    "horizon3_stationarity_uses_only_acyclic_stages": true
+  },
+  "inherited_horizon3_obstruction": true,
+  "decision": {
+    "incidence_pairing_is_unique_up_to_orientation": true,
+    "cycle_shift_carries_inverse_orientation_exchange_character": true,
+    "composite_coherent_effect_is_exchange_invariant": true,
+    "composite_effect_is_J_invariant": true,
+    "composite_effect_passes_hexagon_and_braid": true,
+    "positive_two_outcome_effect_family_exists": true,
+    "strict_disjoint_spectator_control_passes": true,
+    "full_affine_register_aware_Bell_gate_passed": false,
+    "compensator_strength_eta_is_selected": false,
+    "sharp_projective_read_conditionally_selects_absolute_eta_one": true,
+    "cycle_register_exists_before_stage4": false,
+    "compensator_can_modify_horizon2_to_horizon3_obstruction": false,
+    "inherited_positive_scalar_horizon3_obstruction_persists": true,
+    "cycle_compensator_is_new_consistent_local_algebraic_observable": true,
+    "cycle_compensator_completes_fundamental_growth_dynamics": false,
+    "acyclic_precursor_compensator_or_revised_stationarity_principle_needed": true
+  },
+  "scope": {
+    "established": "decorated cycle memory supplies exactly the inverse exchange character needed to make orientation coherence a local invariant",
+    "not_established": [
+      "a principle selecting eta",
+      "a coherent initial state dynamically generated on the composite register",
+      "the full affine register-aware Bell census on cycle-creating births",
+      "a repair of the acyclic horizon-three cylinder law"
+    ],
+    "locality": "the cycle factor is admitted only once the bounded causal past contains the supporting H1 generator; disjoint supports act trivially"
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "exchange charge cancellation, positivity and activation stage are computed before a growth fit"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "the composite effect is invariant under the full combined exchange map and reads an explicit H1 qutrit"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "eta and the availability of a cycle register are explicitly left unselected rather than called derived"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "all label pairs/triples and the exact finite growth census are used; no natural order is chosen"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "the full eta interval and exact first activation stage are reported"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "the bare-orientation and disjoint-support controls separate genuine character cancellation from a tautological phase assignment"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "failure of invariance, positivity, Bell support locality or activation before the required obstruction rejects the completion"
+    }
+  }
+}

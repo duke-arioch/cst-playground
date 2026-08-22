@@ -1,0 +1,179 @@
+{
+  "experiment": "factorized D4 physical x metric carrier",
+  "ansatz": "id_M2_physical tensor R_M2_metric",
+  "target_metric_gap": 0.005,
+  "metric_strength_parameter": 0.3245829295836238,
+  "metric_channel": {
+    "fixed_dimension": 1,
+    "spectral_gap": 0.0050000000000000044,
+    "fixed_residual": 3.885780586188048e-16,
+    "trace_preservation_residual": 4.440892098500626e-16,
+    "pauli_contractions": [
+      0.9950000000000003,
+      0.9900000000000004,
+      0.9950000000000004
+    ],
+    "spectrum": [
+      [
+        0.9999999999999994,
+        0.0
+      ],
+      [
+        0.9950000000000002,
+        0.0
+      ],
+      [
+        0.9899999999999992,
+        0.0
+      ],
+      [
+        0.9949999999999999,
+        0.0
+      ]
+    ]
+  },
+  "d4_channel": {
+    "fixed_dimension": 4,
+    "expected_fixed_algebra": "M2_physical tensor I_metric",
+    "m2_fixed_residual": 3.141660900736667e-16,
+    "multiplication_residual": 0.0,
+    "spectrum": [
+      [
+        0.9999999999999994,
+        0.0
+      ],
+      [
+        0.9950000000000002,
+        0.0
+      ],
+      [
+        0.9899999999999997,
+        0.0
+      ],
+      [
+        0.9949999999999997,
+        0.0
+      ],
+      [
+        0.999999999999999,
+        0.0
+      ],
+      [
+        0.9900000000000007,
+        0.0
+      ],
+      [
+        0.9950000000000007,
+        0.0
+      ],
+      [
+        0.9950000000000003,
+        0.0
+      ],
+      [
+        0.9999999999999994,
+        0.0
+      ],
+      [
+        0.9950000000000002,
+        0.0
+      ],
+      [
+        0.9949999999999994,
+        0.0
+      ],
+      [
+        0.99,
+        0.0
+      ],
+      [
+        0.9899999999999999,
+        0.0
+      ],
+      [
+        0.9950000000000002,
+        0.0
+      ],
+      [
+        1.0000000000000004,
+        0.0
+      ],
+      [
+        0.9950000000000004,
+        0.0
+      ]
+    ]
+  },
+  "actual_clock_embedding": {
+    "mu": [
+      0.2589701769307199,
+      -0.7832898534236816
+    ],
+    "modulus": 0.8249900284342963,
+    "branch_multiplicity": 2,
+    "conjugate_multiplicity": 2,
+    "s3_characters": {
+      "1": 2.000000000000001,
+      "2": 2.3129646346357427e-18,
+      "3": -1.0
+    },
+    "same_clock_m2_residual": 5.433012216509093e-15,
+    "cross_clock_phase": [
+      -0.8029247418841179,
+      -0.5960804130906486
+    ],
+    "cross_clock_residual": 4.561781277365411e-15,
+    "j_residual": 0.0
+  },
+  "combined_clock_m2_residual": 5.433012216509093e-15,
+  "cst_metric": {
+    "train_residuals": [
+      2.4925884607383e-21,
+      0.0026420119931860986
+    ],
+    "extended_d4_train_residuals": [
+      2.754036578365914e-21,
+      0.002642011993186144
+    ],
+    "stage4_residual": 0.025527217002843973,
+    "stage4_lambda": 17.41775554947493,
+    "extended_d4_stage4_residual": 0.025527217002843976,
+    "stage4_diagnostics": {
+      "rank": 4912,
+      "min_eigenvalue_lower_bound": 0.02242317069350197,
+      "max_eigenvalue": 198.21742979734918,
+      "condition_bound": 8839.848409787595,
+      "joint_multiset_count": 4129
+    }
+  },
+  "coherence": {
+    "observable": "normalized Hilbert-Schmidt fractions in canonical state basis",
+    "exact_future_stage3": {
+      "diagonal_fraction": 0.47528379145166055,
+      "same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "nontrivial_same_geometry_offdiagonal_fraction": 0.5220521182427798,
+      "cross_geometry_fraction": 0.002664090305559887
+    },
+    "candidate_stage3": {
+      "diagonal_fraction": 0.8223431834653588,
+      "same_geometry_offdiagonal_fraction": 1.3274789423044635e-11,
+      "nontrivial_same_geometry_offdiagonal_fraction": 1.3274789423044635e-11,
+      "cross_geometry_fraction": 0.17765681652136642
+    },
+    "same_geometry_retention_ratio": 2.5428092252029153e-11,
+    "nontrivial_same_geometry_retention_ratio": 2.5428092252029153e-11
+  },
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "min_metric_gap": 0.001,
+    "max_m2_residual": 1e-10,
+    "require_d4_fixed_dimension": 4,
+    "require_metric_fixed_dimension": 1,
+    "min_same_geometry_coherence_ratio": 0.1,
+    "min_nontrivial_same_geometry_coherence_ratio": 0.1,
+    "max_condition": 100000000.0,
+    "max_j_residual": 1e-10
+  },
+  "d4_pass": false,
+  "bateman_turok_test_ready": false
+}

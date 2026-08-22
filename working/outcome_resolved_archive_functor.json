@@ -1,0 +1,75 @@
+{
+  "experiment": "outcome-resolved public-record x M9 archive functor",
+  "archive_basis": "fixed qutrit Weyl coefficient basis",
+  "canonical_factorization": "positive square root of each outcome Choi matrix",
+  "binary": {
+    "maximum_outcome_Choi_rank": 7,
+    "Choi_factor_residual": 1.1102230246251565e-16,
+    "raw_to_M9_archive_residual": 2.2205539931736646e-16,
+    "archive_isometry_residual": 1.3322719242330137e-15,
+    "entangled_spectator_CP_residual": 4.163347738468021e-17
+  },
+  "four_leaf_all_bracketings": {
+    "CP_instrument_pentagon_residual": 1.6653346150381736e-16,
+    "canonical_Kraus_pentagon_residual": 3.385867391668643e-16,
+    "maximum_intermediate_Choi_factor_residual": 2.220446050637004e-16,
+    "maximum_intermediate_outcome_Choi_rank": 9,
+    "maximum_entangled_spectator_CP_residual": 7.285846046260492e-17
+  },
+  "canonical_label_ledger": {
+    "unrescaled_public_law": "(H,n)+(K,m)=(H+K,n+m mod 3)",
+    "canonical_average_when_defined": "h=n^{-1}H for n mod 3 nonzero",
+    "three_leaf_obstruction": "n=0 mod 3 has no inverse; retain unscaled H",
+    "equal_binary_vs_global_four_leaf_residual": 0.0,
+    "two_leaf_effect_RG_residual": 4.718447854656915e-16
+  },
+  "S3_covariance": {
+    "per_symmetry": [
+      {
+        "CP_instrument_residual": 0.0,
+        "canonical_archive_residual": 7.757919228897728e-18,
+        "Weyl_action_residual": 2.482534153247273e-16,
+        "archive_action_unitarity_residual": 4.440892098500626e-16
+      },
+      {
+        "CP_instrument_residual": 1.9428902930940387e-16,
+        "canonical_archive_residual": 2.551853831300515e-16,
+        "Weyl_action_residual": 4.335559509131367e-16,
+        "archive_action_unitarity_residual": 4.440892098500626e-16
+      },
+      {
+        "CP_instrument_residual": 3.608224830981537e-16,
+        "canonical_archive_residual": 3.508801250190397e-16,
+        "Weyl_action_residual": 4.0029660424867215e-16,
+        "archive_action_unitarity_residual": 3.3306690738754696e-16
+      },
+      {
+        "CP_instrument_residual": 1.8083088150246814e-16,
+        "canonical_archive_residual": 3.411311842147207e-16,
+        "Weyl_action_residual": 8.005932084973443e-16,
+        "archive_action_unitarity_residual": 4.443382351128577e-16
+      },
+      {
+        "CP_instrument_residual": 2.1537796922795094e-16,
+        "canonical_archive_residual": 3.701387918411418e-16,
+        "Weyl_action_residual": 8.151100658358536e-16,
+        "archive_action_unitarity_residual": 4.446493205669549e-16
+      },
+      {
+        "CP_instrument_residual": 2.145578120194175e-16,
+        "canonical_archive_residual": 4.1727981727673612e-16,
+        "Weyl_action_residual": 7.545150616625163e-16,
+        "archive_action_unitarity_residual": 4.442226794462606e-16
+      }
+    ],
+    "maximum_CP_instrument_residual": 3.608224830981537e-16,
+    "maximum_canonical_archive_residual": 4.1727981727673612e-16,
+    "maximum_Weyl_action_residual": 8.151100658358536e-16,
+    "maximum_archive_action_unitarity_residual": 4.446493205669549e-16
+  },
+  "worst_completeness_residual": 2.7755575615628914e-15,
+  "Bell_spectator_intertwiner_residual": 7.285846046260492e-17,
+  "maximum_gate_residual": 2.7755575615628914e-15,
+  "pass": true,
+  "verdict": "A public Z3^2 growth record and a hidden fixed M9 quantum archive form a local associative instrument functor. Strict associativity requires carrying the unrescaled outcome sum and block grade; canonical averaging is a derived read available only when the block size is invertible modulo three."
+}

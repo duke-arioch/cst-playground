@@ -1,0 +1,1856 @@
+{
+  "experiment": "Birkhoff projective contraction of future completion",
+  "group": "Z3xZ3",
+  "reachable_state_counts": {
+    "1": 1,
+    "2": 10,
+    "3": 181,
+    "4": 4912
+  },
+  "stage2_geometry_blocks": {
+    "0": 1,
+    "2": 9
+  },
+  "conditioned_chain_mask": 2,
+  "horizon5_direct_local_signature_accumulation": {
+    "raw_stage4_events": 1206475,
+    "distinct_raw_child_geometry_masks": 135,
+    "stage5_canonical_state_space_enumerated": false
+  },
+  "read_classes": {
+    "full_state": "all canonical decorated terminal states",
+    "exact_geometry": "public unlabeled causet geometry",
+    "h_sigma_geometry": "multiset of established radius-two h_sigma reads",
+    "bell_geometry": "multiset of exact Bell-local (varpi,m) reads",
+    "charge_orbit_multiset": "multiset of exact stabilizer charge orbits",
+    "h_sigma_charge_orbit": "joint local h_sigma/charge-orbit multiset",
+    "bell_charge_orbit": "joint Bell-local/charge-orbit multiset"
+  },
+  "analytic_all_stage_obstruction": {
+    "statement": "existing relations and incomparabilities between old events are permanent under sequential growth",
+    "chain_excludes_future_antichain": true,
+    "antichain_excludes_future_total_chain": true,
+    "consequence": "the all-geometry future-support matrix has permanent exclusive columns, infinite projective diameter, and coefficient one"
+  },
+  "birkhoff_results": {
+    "3": {
+      "full_state": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 181,
+          "active_terminal_class_count": 181,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 45,
+          "common_support_count": 0,
+          "minimum_row_support": 19,
+          "maximum_row_support": 55,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0, (0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": null
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 181,
+          "active_terminal_class_count": 135,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 36,
+          "common_support_count": 0,
+          "minimum_row_support": 19,
+          "maximum_row_support": 19,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "(32, (0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": null
+        }
+      },
+      "exact_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 5,
+          "active_terminal_class_count": 5,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 1,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0,)",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "log_ratio_range": 0.49568872871033004
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 5,
+          "active_terminal_class_count": 3,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 3,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": 0.49568872871033004,
+          "birkhoff_contraction_coefficient": 0.12329170913331848,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "log_ratio_range": 0.49568872871033004
+          }
+        }
+      },
+      "h_sigma_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 5,
+          "active_terminal_class_count": 5,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 1,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0, 0, 0)",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "log_ratio_range": 0.49568872871033004
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 5,
+          "active_terminal_class_count": 3,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 3,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": 0.49568872871033004,
+          "birkhoff_contraction_coefficient": 0.12329170913331848,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "log_ratio_range": 0.49568872871033004
+          }
+        }
+      },
+      "bell_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 5,
+          "active_terminal_class_count": 5,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 1,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "log_ratio_range": 0.49568872871033004
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 5,
+          "active_terminal_class_count": 3,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 3,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": 0.49568872871033004,
+          "birkhoff_contraction_coefficient": 0.12329170913331848,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "log_ratio_range": 0.49568872871033004
+          }
+        }
+      },
+      "charge_orbit_multiset": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 6,
+          "active_terminal_class_count": 6,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 0,
+          "minimum_row_support": 3,
+          "maximum_row_support": 6,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(1, 1, 1)",
+            "left_weight": 0.0033231145463478665,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                2,
+                2
+              ]
+            ],
+            "log_ratio_range": 4.440892098500625e-16
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 6,
+          "active_terminal_class_count": 6,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 0,
+          "minimum_row_support": 3,
+          "maximum_row_support": 3,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "(0, 0, 0)",
+            "left_weight": 3.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                2,
+                2
+              ]
+            ],
+            "log_ratio_range": 4.440892098500625e-16
+          }
+        }
+      },
+      "h_sigma_charge_orbit": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 34,
+          "active_terminal_class_count": 34,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 0,
+          "minimum_row_support": 7,
+          "maximum_row_support": 13,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 5.551115123125785e-16
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 34,
+          "active_terminal_class_count": 24,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 0,
+          "minimum_row_support": 7,
+          "maximum_row_support": 11,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (1, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 5.551115123125785e-16
+          }
+        }
+      },
+      "bell_charge_orbit": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 34,
+          "active_terminal_class_count": 34,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 0,
+          "minimum_row_support": 7,
+          "maximum_row_support": 13,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0, 0), (0, 0, 0), (0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 5.551115123125785e-16
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 34,
+          "active_terminal_class_count": 24,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 0,
+          "minimum_row_support": 7,
+          "maximum_row_support": 11,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "((0, 0, 0), (0, 0, 0), (1, 1, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 5.551115123125785e-16
+          }
+        }
+      }
+    },
+    "4": {
+      "full_state": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 4912,
+          "active_terminal_class_count": 4912,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 45,
+          "common_support_count": 0,
+          "minimum_row_support": 919,
+          "maximum_row_support": 2479,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0, (0, 0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": null
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 4912,
+          "active_terminal_class_count": 4071,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 36,
+          "common_support_count": 405,
+          "minimum_row_support": 919,
+          "maximum_row_support": 919,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "(14, (0, 0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": null
+        }
+      },
+      "exact_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 16,
+          "active_terminal_class_count": 16,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 6,
+          "minimum_row_support": 11,
+          "maximum_row_support": 11,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0,)",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.6206846130413322
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 16,
+          "active_terminal_class_count": 11,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 11,
+          "minimum_row_support": 11,
+          "maximum_row_support": 11,
+          "projective_diameter": 1.6206846130413322,
+          "birkhoff_contraction_coefficient": 0.38436488589844,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.6206846130413322
+          }
+        }
+      },
+      "h_sigma_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 13,
+          "active_terminal_class_count": 13,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 5,
+          "minimum_row_support": 9,
+          "maximum_row_support": 9,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0, 0, 0, 0)",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.6206846130413322
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 13,
+          "active_terminal_class_count": 9,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 9,
+          "minimum_row_support": 9,
+          "maximum_row_support": 9,
+          "projective_diameter": 1.6206846130413322,
+          "birkhoff_contraction_coefficient": 0.38436488589844,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.6206846130413322
+          }
+        }
+      },
+      "bell_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 15,
+          "active_terminal_class_count": 15,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 5,
+          "minimum_row_support": 10,
+          "maximum_row_support": 10,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0), (0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.6206846130413322
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 15,
+          "active_terminal_class_count": 10,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 10,
+          "minimum_row_support": 10,
+          "maximum_row_support": 10,
+          "projective_diameter": 1.6206846130413322,
+          "birkhoff_contraction_coefficient": 0.38436488589844,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.6206846130413322
+          }
+        }
+      },
+      "charge_orbit_multiset": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 10,
+          "active_terminal_class_count": 10,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 10,
+          "minimum_row_support": 10,
+          "maximum_row_support": 10,
+          "projective_diameter": 7.635245979035741,
+          "birkhoff_contraction_coefficient": 0.9569854873564674,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 7.635245979035741
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 10,
+          "active_terminal_class_count": 10,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 10,
+          "minimum_row_support": 10,
+          "maximum_row_support": 10,
+          "projective_diameter": 7.635245979035741,
+          "birkhoff_contraction_coefficient": 0.9569854873564674,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 7.635245979035741
+          }
+        }
+      },
+      "h_sigma_charge_orbit": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 272,
+          "active_terminal_class_count": 272,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 0,
+          "minimum_row_support": 93,
+          "maximum_row_support": 161,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0), (0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.2212453270876724e-15
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 272,
+          "active_terminal_class_count": 200,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 38,
+          "minimum_row_support": 93,
+          "maximum_row_support": 121,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0), (1, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.2212453270876724e-15
+          }
+        }
+      },
+      "bell_charge_orbit": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 326,
+          "active_terminal_class_count": 326,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 0,
+          "minimum_row_support": 105,
+          "maximum_row_support": 170,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.2212453270876724e-15
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 326,
+          "active_terminal_class_count": 245,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 38,
+          "minimum_row_support": 105,
+          "maximum_row_support": 140,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "((0, 0, 0), (0, 0, 0), (0, 0, 0), (1, 1, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                4,
+                4
+              ]
+            ],
+            "log_ratio_range": 1.2212453270876724e-15
+          }
+        }
+      }
+    },
+    "5": {
+      "exact_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 63,
+          "active_terminal_class_count": 63,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 31,
+          "minimum_row_support": 47,
+          "maximum_row_support": 47,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0,)",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "log_ratio_range": 2.1718102506883827
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 63,
+          "active_terminal_class_count": 47,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 47,
+          "minimum_row_support": 47,
+          "maximum_row_support": 47,
+          "projective_diameter": 2.1718102506883827,
+          "birkhoff_contraction_coefficient": 0.49521969203868055,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "log_ratio_range": 2.1718102506883827
+          }
+        }
+      },
+      "h_sigma_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 32,
+          "active_terminal_class_count": 32,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 15,
+          "minimum_row_support": 23,
+          "maximum_row_support": 24,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0, 0, 0, 0, 0)",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "log_ratio_range": 2.1718102506883827
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 32,
+          "active_terminal_class_count": 23,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 23,
+          "minimum_row_support": 23,
+          "maximum_row_support": 23,
+          "projective_diameter": 2.1718102506883827,
+          "birkhoff_contraction_coefficient": 0.49521969203868055,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "log_ratio_range": 2.1718102506883827
+          }
+        }
+      },
+      "bell_geometry": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 54,
+          "active_terminal_class_count": 54,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 9,
+          "common_support_count": 24,
+          "minimum_row_support": 39,
+          "maximum_row_support": 39,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0), (0, 0), (0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "log_ratio_range": 2.1718102506883827
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 54,
+          "active_terminal_class_count": 39,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 0,
+          "common_support_count": 39,
+          "minimum_row_support": 39,
+          "maximum_row_support": 39,
+          "projective_diameter": 2.1718102506883827,
+          "birkhoff_contraction_coefficient": 0.49521969203868055,
+          "strict_contraction": true,
+          "exclusive_support_witness": null,
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "log_ratio_range": 2.1718102506883827
+          }
+        }
+      },
+      "charge_orbit_multiset": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 21,
+          "active_terminal_class_count": 21,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 15,
+          "minimum_row_support": 15,
+          "maximum_row_support": 21,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "(0, 0, 0, 0, 1)",
+            "left_weight": 0.06046712574291056,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                5,
+                5
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                6,
+                6
+              ]
+            ],
+            "log_ratio_range": 2.8643754035329133e-14
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 21,
+          "active_terminal_class_count": 21,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 15,
+          "minimum_row_support": 15,
+          "maximum_row_support": 20,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "(0, 0, 0, 0, 1)",
+            "left_weight": 0.0,
+            "right_weight": 1.2446767091965971
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                5,
+                5
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                6,
+                6
+              ]
+            ],
+            "log_ratio_range": 2.8643754035329133e-14
+          }
+        }
+      },
+      "h_sigma_charge_orbit": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 1979,
+          "active_terminal_class_count": 1979,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 199,
+          "minimum_row_support": 845,
+          "maximum_row_support": 1360,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0), (0, 0), (0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                5,
+                5
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                6,
+                6
+              ]
+            ],
+            "log_ratio_range": 2.3647750424515784e-14
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 1979,
+          "active_terminal_class_count": 1532,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 494,
+          "minimum_row_support": 845,
+          "maximum_row_support": 1093,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "((0, 0), (0, 0), (0, 0), (0, 0), (1, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                5,
+                5
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                6,
+                6
+              ]
+            ],
+            "log_ratio_range": 2.3647750424515784e-14
+          }
+        }
+      },
+      "bell_charge_orbit": {
+        "unconditioned_all_public_geometries": {
+          "row_count": 10,
+          "terminal_class_count": 3677,
+          "active_terminal_class_count": 3677,
+          "row_pair_count": 45,
+          "support_mismatch_pair_count": 29,
+          "common_support_count": 333,
+          "minimum_row_support": 1617,
+          "maximum_row_support": 2311,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "terminal_signature": "((0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                8,
+                8
+              ]
+            ],
+            "log_ratio_range": 3.530509218307981e-14
+          }
+        },
+        "conditioned_two_event_chain_fibre": {
+          "row_count": 9,
+          "terminal_class_count": 3677,
+          "active_terminal_class_count": 2966,
+          "row_pair_count": 36,
+          "support_mismatch_pair_count": 20,
+          "common_support_count": 907,
+          "minimum_row_support": 1617,
+          "maximum_row_support": 1989,
+          "projective_diameter": "infinity",
+          "birkhoff_contraction_coefficient": 1.0,
+          "strict_contraction": false,
+          "exclusive_support_witness": {
+            "left_state": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "terminal_signature": "((0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (1, 1, 0))",
+            "left_weight": 1.0,
+            "right_weight": 0.0
+          },
+          "worst_finite_pair": {
+            "left_state": [
+              2,
+              [
+                3,
+                3
+              ]
+            ],
+            "right_state": [
+              2,
+              [
+                8,
+                8
+              ]
+            ],
+            "log_ratio_range": 3.530509218307981e-14
+          }
+        }
+      }
+    }
+  },
+  "chain_coefficient_by_horizon": {
+    "full_state": [
+      1.0,
+      1.0
+    ],
+    "exact_geometry": [
+      0.12329170913331848,
+      0.38436488589844,
+      0.49521969203868055
+    ],
+    "h_sigma_geometry": [
+      0.12329170913331848,
+      0.38436488589844,
+      0.49521969203868055
+    ],
+    "bell_geometry": [
+      0.12329170913331848,
+      0.38436488589844,
+      0.49521969203868055
+    ],
+    "charge_orbit_multiset": [
+      1.0,
+      0.9569854873564674,
+      1.0
+    ],
+    "h_sigma_charge_orbit": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bell_charge_orbit": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "decision": {
+    "unconditioned_all_geometry_uniform_contraction": false,
+    "analytic_public_stem_obstruction_verified": true,
+    "some_chain_conditioned_read_strictly_contracts": true,
+    "all_established_local_chain_reads_strictly_contract": false,
+    "chain_contraction_strengthens_with_horizon": false,
+    "unique_global_harmonic_ray_selected": false,
+    "public_stem_conditioned_harmonic_bundle_supported": false
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "persistent public order relations analytically force coefficient one before the finite census"
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "Birkhoff diameter is projectively invariant and the conditioning key is public causet geometry"
+    },
+    "3_smuggled_assumptions": {
+      "status": "CLEAN",
+      "note": "the tested read classes are the existing h_sigma, Bell-local and exact stabilizer-orbit ledgers"
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "all signatures are intrinsic and invariant under canonical relabeling"
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "exact coefficients and support mismatches are reported, not fitted slopes"
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "public-stem persistence is separated from hidden-fibre memory"
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "coefficient one inside the fixed chain fibre rejects uniform hidden-state forgetting"
+    }
+  }
+}

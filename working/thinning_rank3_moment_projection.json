@@ -1,0 +1,445 @@
+{
+  "experiment": "direct finite-rank moment-cone projection of thinned TP",
+  "family": "t_k=sum_a w_a s_a^k with positive weights and rates",
+  "scope": "one 7->6 step; rank-3 continuation predicted through t8",
+  "configuration": {
+    "s_values": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "seed": 20260823,
+    "moment_continuation_order": 8
+  },
+  "cells": [
+    {
+      "s": 0.02,
+      "unrestricted_Hellinger_projection_TV": 6.050841828947122e-05,
+      "fits": [
+        {
+          "rank": 2,
+          "scheme": "hellinger",
+          "objective": 5.746282682153486e-08,
+          "TV": 6.049407459282219e-05,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "weights": [
+            0.9825038439379891,
+            0.017496156062011006
+          ],
+          "nodes": [
+            0.019915970154873185,
+            0.031817498280035876
+          ],
+          "normalized_nodes": [
+            0.9896527076071506,
+            1.5810564625905799
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.005994358992892579,
+            0.021241193013681325,
+            0.05049711938425894,
+            0.10035897495617618,
+            0.17927911302066946,
+            0.2968411256546375,
+            0.46198271508502486
+          ],
+          "effective_rank_weights_above_1e-4": 2,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 0.32052987629035457,
+          "all_start_objectives": [
+            5.746282682153486e-08,
+            5.74793398769241e-08,
+            5.74837968684466e-08,
+            5.760722018590883e-08,
+            5.7629622160858564e-08
+          ],
+          "successful_starts": 5
+        },
+        {
+          "rank": 3,
+          "scheme": "hellinger",
+          "objective": 5.753428030066431e-08,
+          "TV": 6.0446686333230066e-05,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "weights": [
+            0.09421186434003836,
+            0.794803602598087,
+            0.11098453306187465
+          ],
+          "nodes": [
+            0.019509149799170917,
+            0.01957512884357106,
+            0.02457791152708776
+          ],
+          "normalized_nodes": [
+            0.9694399659670262,
+            0.9727185671985638,
+            1.2213146118429574
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.006096955278050764,
+            0.01934270429075724,
+            0.0408513530196668,
+            0.07175407146514345,
+            0.1131383745116743,
+            0.1659757709988341,
+            0.23104562860766364
+          ],
+          "effective_rank_weights_above_1e-4": 3,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 0.07378055049868948,
+          "all_start_objectives": [
+            5.753428030066431e-08,
+            5.756746251336716e-08,
+            5.775833409887714e-08,
+            5.81573840698577e-08
+          ],
+          "successful_starts": 4
+        },
+        {
+          "rank": 3,
+          "scheme": "euclidean",
+          "objective": 1.7792144163092526e-09,
+          "TV": 4.430684894404285e-05,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "weights": [
+            0.47431626198303073,
+            0.3427131659059974,
+            0.18297057211097184
+          ],
+          "nodes": [
+            0.018608909323900226,
+            0.02057138122219875,
+            0.023200198454202844
+          ],
+          "normalized_nodes": [
+            0.9248250693400115,
+            1.0223559443543115,
+            1.1530028316357663
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.007109755715942079,
+            0.021627386208718846,
+            0.043784110595277426,
+            0.07373311989783105,
+            0.11154160930416879,
+            0.15718679997575435,
+            0.21055639069720655
+          ],
+          "effective_rank_weights_above_1e-4": 3,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 0.07486705714427089,
+          "all_start_objectives": [
+            1.7792144163092526e-09,
+            1.7809329218597445e-09,
+            1.781366390846551e-09,
+            2.8599278130295e-09
+          ],
+          "successful_starts": 4
+        }
+      ]
+    },
+    {
+      "s": 0.05,
+      "unrestricted_Hellinger_projection_TV": 0.0006392047255050018,
+      "fits": [
+        {
+          "rank": 2,
+          "scheme": "hellinger",
+          "objective": 1.7641647524608194e-06,
+          "TV": 0.0006393348717639677,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "weights": [
+            0.9628290389950792,
+            0.03717096100492091
+          ],
+          "nodes": [
+            0.04957025446242147,
+            0.08007088879362155
+          ],
+          "normalized_nodes": [
+            0.9776400666542232,
+            1.5791831191143562
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.012867355304804207,
+            0.045033234042637815,
+            0.10501796508427397,
+            0.20290340915960314,
+            0.3486580940023174,
+            0.5494303686606301,
+            0.8070007967975208
+          ],
+          "effective_rank_weights_above_1e-4": 2,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 0.024445578625854836,
+          "all_start_objectives": [
+            1.7641647524608194e-06,
+            1.7641647528071475e-06,
+            1.7641772692052848e-06,
+            1.7641773467005028e-06,
+            1.7732404649467946e-06
+          ],
+          "successful_starts": 5
+        },
+        {
+          "rank": 3,
+          "scheme": "hellinger",
+          "objective": 1.7641420180914835e-06,
+          "TV": 0.000639226042909955,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "weights": [
+            0.016209331357588962,
+            0.9660851348837707,
+            0.01770553375864038
+          ],
+          "nodes": [
+            0.030809266253480017,
+            0.05032509164895022,
+            0.08958986724771226
+          ],
+          "normalized_nodes": [
+            0.6076304116988972,
+            0.9925278942331949,
+            1.766920622902794
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.012879939763482007,
+            0.04487464424529897,
+            0.10644501815075458,
+            0.2125237935095985,
+            0.3806050696287855,
+            0.6254836689610599,
+            0.9525068202563247
+          ],
+          "effective_rank_weights_above_1e-4": 3,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 0.17463595545678956,
+          "all_start_objectives": [
+            1.7641420180914835e-06,
+            1.7641451381209123e-06,
+            1.7641645656122334e-06,
+            1.7643153703085235e-06,
+            1.7658990013731385e-06
+          ],
+          "successful_starts": 5
+        },
+        {
+          "rank": 3,
+          "scheme": "euclidean",
+          "objective": 1.463970127323567e-07,
+          "TV": 0.0005297427628739504,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "weights": [
+            0.9990975043905043,
+            0.0007621709072202886,
+            0.00014032470227532884
+          ],
+          "nodes": [
+            0.050482450245411536,
+            0.2546357172472703,
+            0.2592545268125515
+          ],
+          "normalized_nodes": [
+            0.9963507944363261,
+            5.025637581730523,
+            5.116797074927593
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.014635464706566736,
+            0.09870693083439441,
+            0.4491534860717117,
+            1.3652388634936337,
+            2.7584797006843456,
+            4.325124551171882,
+            5.932412118831866
+          ],
+          "effective_rank_weights_above_1e-4": 3,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 4.652739037320167,
+          "all_start_objectives": [
+            1.463970127323567e-07,
+            1.4654652269727774e-07,
+            1.4939295247856316e-07,
+            1.5056026348510775e-07,
+            1.5077477194962377e-07
+          ],
+          "successful_starts": 5
+        }
+      ]
+    },
+    {
+      "s": 0.1,
+      "unrestricted_Hellinger_projection_TV": 0.002853164384810058,
+      "fits": [
+        {
+          "rank": 2,
+          "scheme": "hellinger",
+          "objective": 1.8694893666382524e-05,
+          "TV": 0.0028539262870155425,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "weights": [
+            0.9362470336545957,
+            0.06375296634540438
+          ],
+          "nodes": [
+            0.09860438776342437,
+            0.15881121298061446
+          ],
+          "normalized_nodes": [
+            0.962531622326282,
+            1.5502435331841964
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.020407084294711275,
+            0.06991959132778991,
+            0.15856950311518858,
+            0.2958959952246918,
+            0.48823568033700937,
+            0.7364267529108659,
+            1.0354766862760734
+          ],
+          "effective_rank_weights_above_1e-4": 2,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 6.066822598782551e-05,
+          "all_start_objectives": [
+            1.8694893666382524e-05,
+            1.8694893668360136e-05,
+            1.8694893671664297e-05,
+            1.869489367332525e-05,
+            1.8694893676841555e-05
+          ],
+          "successful_starts": 5
+        },
+        {
+          "rank": 3,
+          "scheme": "hellinger",
+          "objective": 1.8694384607256383e-05,
+          "TV": 0.002853150864918354,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "weights": [
+            0.018260817536298945,
+            0.9549221909031819,
+            0.026816991560519057
+          ],
+          "nodes": [
+            0.05064597254443211,
+            0.10121840836585713,
+            0.18128790006468917
+          ],
+          "normalized_nodes": [
+            0.49438613753881505,
+            0.988054438404184,
+            1.7696614398484418
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.020479234674535718,
+            0.0694662073639627,
+            0.16059130261472632,
+            0.3113080169513527,
+            0.5379099767011315,
+            0.8482772918861734,
+            1.2374847605642891
+          ],
+          "effective_rank_weights_above_1e-4": 3,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 0.0802700750804668,
+          "all_start_objectives": [
+            1.8694384607256383e-05,
+            1.8694386720387478e-05,
+            1.8694461966341992e-05,
+            1.8694717326056428e-05,
+            1.8694893466562397e-05
+          ],
+          "successful_starts": 5
+        },
+        {
+          "rank": 3,
+          "scheme": "euclidean",
+          "objective": 1.8992491867801087e-06,
+          "TV": 0.0027357487891949126,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "weights": [
+            0.9854365117099146,
+            0.013926559658815495,
+            0.0006369286312697392
+          ],
+          "nodes": [
+            0.10050677548023192,
+            0.20785239424759466,
+            0.48218105234157954
+          ],
+          "normalized_nodes": [
+            0.983001053060506,
+            2.0328890410648914,
+            4.715945566384436
+          ],
+          "normalized_log_moments_delta2_to_delta8": [
+            0.023655306792885078,
+            0.11318108511647029,
+            0.3873064729415656,
+            1.0556034893642572,
+            2.1836415561928355,
+            3.5811451271377024,
+            5.079835800176337
+          ],
+          "effective_rank_weights_above_1e-4": 3,
+          "at_node_bound": false,
+          "top_three_log_moment_spread": 1.307557525437364,
+          "all_start_objectives": [
+            1.8992491867801087e-06,
+            1.8999778922644624e-06,
+            1.9009110354188305e-06,
+            1.901027597893433e-06,
+            1.901101998673162e-06
+          ],
+          "successful_starts": 5
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "s": 0.02,
+      "rank3_excess_TV_over_unrestricted": -6.173195624115373e-08,
+      "rank2_minus_rank3_TV": 4.7388259592121386e-08,
+      "rank3_metric_max_log_moment_separation_through_delta8": 0.020489237910457092,
+      "rank3_metric_delta6_separation": 0.0015967652075055128
+    },
+    {
+      "s": 0.05,
+      "rank3_excess_TV_over_unrestricted": 2.1317404953237473e-08,
+      "rank2_minus_rank3_TV": 1.0882885401273384e-07,
+      "rank3_metric_max_log_moment_separation_through_delta8": 4.979905298575542,
+      "rank3_metric_delta6_separation": 2.37787463105556
+    },
+    {
+      "s": 0.1,
+      "rank3_excess_TV_over_unrestricted": -1.3519891704002335e-08,
+      "rank2_minus_rank3_TV": 7.754220971885328e-07,
+      "rank3_metric_max_log_moment_separation_through_delta8": 3.8423510396120477,
+      "rank3_metric_delta6_separation": 1.645731579491704
+    }
+  ],
+  "controls": {
+    "normalization_residual": 1.2212453270876722e-15
+  },
+  "decision": {
+    "all_primary_fits_succeeded": true,
+    "no_primary_node_at_bound": true,
+    "maximum_primary_multistart_log_moment_spread": 0.17463595545678956,
+    "maximum_rank3_excess_TV_over_unrestricted": 2.1317404953237473e-08,
+    "minimum_rank2_minus_rank3_TV": 4.7388259592121386e-08,
+    "maximum_metric_delta6_separation": 2.37787463105556,
+    "rank3_one_step_lift_robust": false
+  }
+}

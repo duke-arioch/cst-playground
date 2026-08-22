@@ -1,0 +1,2832 @@
+{
+  "experiment": "birth-induced causal-fiber maps",
+  "question": "Do add-A/add-D birth maps commute on the supported decorated four-birth diamond?",
+  "comparison_rule": "Compare supported Gram-space embeddings and projectors, not raw eigenvector or SVD bases.",
+  "tolerance": 2e-08,
+  "sector_representatives": {
+    "positive_physical": {
+      "name": "positive_physical",
+      "rank_profile": [
+        1,
+        4,
+        21
+      ],
+      "left_chart_rank": 4,
+      "right_chart_rank": 4,
+      "nested_restriction_residual": 0.0,
+      "path_map_residual": 3.885780586188048e-16,
+      "path_projector_residual": 4.440892098500626e-16,
+      "left_direct_embedding_residual": 5.273559366969494e-16,
+      "right_direct_embedding_residual": 7.494005416219807e-16,
+      "direct_path_residual": 0.0,
+      "birth_steps": {
+        "add_A_to_BC": {
+          "coarse_rank": 1,
+          "fine_rank": 4,
+          "coarse_factorization_residual": 0.0,
+          "fine_factorization_residual": 1.1102230246251565e-15,
+          "coarse_minimum_eigenvalue": 0.0,
+          "fine_minimum_eigenvalue": -5.721447125794682e-16,
+          "marginal_gram_residual": 4.440892098500626e-16,
+          "intertwining_residual": 3.885780586188048e-16,
+          "isometry_residual": 4.440892098500626e-16
+        },
+        "add_D_to_ABC": {
+          "coarse_rank": 4,
+          "fine_rank": 21,
+          "coarse_factorization_residual": 1.1102230246251565e-15,
+          "fine_factorization_residual": 1.5543122344752192e-15,
+          "coarse_minimum_eigenvalue": -5.721447125794682e-16,
+          "fine_minimum_eigenvalue": -6.980942921677897e-16,
+          "marginal_gram_residual": 7.993605777301127e-15,
+          "intertwining_residual": 5.551115123125783e-16,
+          "isometry_residual": 2.7755575615628914e-15
+        },
+        "add_D_to_BC": {
+          "coarse_rank": 1,
+          "fine_rank": 4,
+          "coarse_factorization_residual": 0.0,
+          "fine_factorization_residual": 1.1102230246251565e-15,
+          "coarse_minimum_eigenvalue": 0.0,
+          "fine_minimum_eigenvalue": -5.721447125794682e-16,
+          "marginal_gram_residual": 4.440892098500626e-16,
+          "intertwining_residual": 3.3306690738754696e-16,
+          "isometry_residual": 6.661338147750939e-16
+        },
+        "add_A_to_BCD": {
+          "coarse_rank": 4,
+          "fine_rank": 21,
+          "coarse_factorization_residual": 1.1102230246251565e-15,
+          "fine_factorization_residual": 1.5543122344752192e-15,
+          "coarse_minimum_eigenvalue": -5.721447125794682e-16,
+          "fine_minimum_eigenvalue": -6.980942921677897e-16,
+          "marginal_gram_residual": 4.440892098500626e-15,
+          "intertwining_residual": 6.661338147750939e-16,
+          "isometry_residual": 2.4424906541753444e-15
+        }
+      },
+      "maximum_gate_residual": 7.993605777301127e-15,
+      "passes": true,
+      "natural_label_audit": {
+        "count": 24,
+        "maximum_gate_residual": 8.43769498715119e-15,
+        "maximum_path_map_residual": 5.551115123125783e-16,
+        "all_pass": true
+      }
+    },
+    "negative_physical": {
+      "name": "negative_physical",
+      "rank_profile": [
+        2,
+        6,
+        24
+      ],
+      "left_chart_rank": 6,
+      "right_chart_rank": 6,
+      "nested_restriction_residual": 0.0,
+      "path_map_residual": 5.337127370905631e-16,
+      "path_projector_residual": 6.661338147750939e-16,
+      "left_direct_embedding_residual": 7.771561172376096e-16,
+      "right_direct_embedding_residual": 7.216449660063518e-16,
+      "direct_path_residual": 0.0,
+      "birth_steps": {
+        "add_A_to_BC": {
+          "coarse_rank": 2,
+          "fine_rank": 6,
+          "coarse_factorization_residual": 3.3306690738754696e-16,
+          "fine_factorization_residual": 7.771561172376096e-16,
+          "coarse_minimum_eigenvalue": 0.5,
+          "fine_minimum_eigenvalue": 0.4999999999999997,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 6.106226635438361e-16,
+          "isometry_residual": 1.7763568394002505e-15
+        },
+        "add_D_to_ABC": {
+          "coarse_rank": 6,
+          "fine_rank": 24,
+          "coarse_factorization_residual": 7.771561172376096e-16,
+          "fine_factorization_residual": 1.1102230246251565e-15,
+          "coarse_minimum_eigenvalue": 0.4999999999999997,
+          "fine_minimum_eigenvalue": 0.4999999999999996,
+          "marginal_gram_residual": 1.4654943925052066e-14,
+          "intertwining_residual": 4.440892098500626e-16,
+          "isometry_residual": 5.10702591327572e-15
+        },
+        "add_D_to_BC": {
+          "coarse_rank": 2,
+          "fine_rank": 6,
+          "coarse_factorization_residual": 3.3306690738754696e-16,
+          "fine_factorization_residual": 7.771561172376096e-16,
+          "coarse_minimum_eigenvalue": 0.5,
+          "fine_minimum_eigenvalue": 0.4999999999999997,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 6.106226635438361e-16,
+          "isometry_residual": 1.9984014443252818e-15
+        },
+        "add_A_to_BCD": {
+          "coarse_rank": 6,
+          "fine_rank": 24,
+          "coarse_factorization_residual": 7.771561172376096e-16,
+          "fine_factorization_residual": 1.1102230246251565e-15,
+          "coarse_minimum_eigenvalue": 0.4999999999999997,
+          "fine_minimum_eigenvalue": 0.4999999999999996,
+          "marginal_gram_residual": 8.43769498715119e-15,
+          "intertwining_residual": 3.885780586188048e-16,
+          "isometry_residual": 3.4416913763379853e-15
+        }
+      },
+      "maximum_gate_residual": 1.4654943925052066e-14,
+      "passes": true,
+      "natural_label_audit": {
+        "count": 24,
+        "maximum_gate_residual": 1.4654943925052066e-14,
+        "maximum_path_map_residual": 5.42300342072092e-16,
+        "all_pass": true
+      }
+    },
+    "zero_physical": {
+      "name": "zero_physical",
+      "rank_profile": [
+        2,
+        6,
+        24
+      ],
+      "left_chart_rank": 6,
+      "right_chart_rank": 6,
+      "nested_restriction_residual": 0.0,
+      "path_map_residual": 0.0,
+      "path_projector_residual": 0.0,
+      "left_direct_embedding_residual": 0.0,
+      "right_direct_embedding_residual": 0.0,
+      "direct_path_residual": 0.0,
+      "birth_steps": {
+        "add_A_to_BC": {
+          "coarse_rank": 2,
+          "fine_rank": 6,
+          "coarse_factorization_residual": 0.0,
+          "fine_factorization_residual": 0.0,
+          "coarse_minimum_eigenvalue": 1.0,
+          "fine_minimum_eigenvalue": 1.0,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 0.0,
+          "isometry_residual": 2.220446049250313e-16
+        },
+        "add_D_to_ABC": {
+          "coarse_rank": 6,
+          "fine_rank": 24,
+          "coarse_factorization_residual": 0.0,
+          "fine_factorization_residual": 0.0,
+          "coarse_minimum_eigenvalue": 1.0,
+          "fine_minimum_eigenvalue": 1.0,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 0.0,
+          "isometry_residual": 0.0
+        },
+        "add_D_to_BC": {
+          "coarse_rank": 2,
+          "fine_rank": 6,
+          "coarse_factorization_residual": 0.0,
+          "fine_factorization_residual": 0.0,
+          "coarse_minimum_eigenvalue": 1.0,
+          "fine_minimum_eigenvalue": 1.0,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 0.0,
+          "isometry_residual": 2.220446049250313e-16
+        },
+        "add_A_to_BCD": {
+          "coarse_rank": 6,
+          "fine_rank": 24,
+          "coarse_factorization_residual": 0.0,
+          "fine_factorization_residual": 0.0,
+          "coarse_minimum_eigenvalue": 1.0,
+          "fine_minimum_eigenvalue": 1.0,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 0.0,
+          "isometry_residual": 0.0
+        }
+      },
+      "maximum_gate_residual": 2.220446049250313e-16,
+      "passes": true,
+      "natural_label_audit": {
+        "count": 24,
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "maximum_path_map_residual": 0.0,
+        "all_pass": true
+      }
+    },
+    "negative_alternative": {
+      "name": "negative_alternative",
+      "rank_profile": [
+        2,
+        6,
+        24
+      ],
+      "left_chart_rank": 6,
+      "right_chart_rank": 6,
+      "nested_restriction_residual": 0.0,
+      "path_map_residual": 7.273295076645786e-16,
+      "path_projector_residual": 1.1102230246251565e-15,
+      "left_direct_embedding_residual": 7.771561172376096e-16,
+      "right_direct_embedding_residual": 6.661338147750939e-16,
+      "direct_path_residual": 0.0,
+      "birth_steps": {
+        "add_A_to_BC": {
+          "coarse_rank": 2,
+          "fine_rank": 6,
+          "coarse_factorization_residual": 3.3306690738754696e-16,
+          "fine_factorization_residual": 1.1102230246251565e-15,
+          "coarse_minimum_eigenvalue": 0.5,
+          "fine_minimum_eigenvalue": 0.4866797456427091,
+          "marginal_gram_residual": 2.220446049250313e-16,
+          "intertwining_residual": 5.551115123125783e-16,
+          "isometry_residual": 8.550708470280992e-16
+        },
+        "add_D_to_ABC": {
+          "coarse_rank": 6,
+          "fine_rank": 24,
+          "coarse_factorization_residual": 1.1102230246251565e-15,
+          "fine_factorization_residual": 1.5543122344752192e-15,
+          "coarse_minimum_eigenvalue": 0.4866797456427091,
+          "fine_minimum_eigenvalue": 0.46738219125770325,
+          "marginal_gram_residual": 0.0,
+          "intertwining_residual": 8.881784197001252e-16,
+          "isometry_residual": 2.55351295663786e-15
+        },
+        "add_D_to_BC": {
+          "coarse_rank": 2,
+          "fine_rank": 6,
+          "coarse_factorization_residual": 3.3306690738754696e-16,
+          "fine_factorization_residual": 1.1102230246251565e-15,
+          "coarse_minimum_eigenvalue": 0.5,
+          "fine_minimum_eigenvalue": 0.4866797456427091,
+          "marginal_gram_residual": 8.881784197001252e-16,
+          "intertwining_residual": 6.106226635438361e-16,
+          "isometry_residual": 5.041184764777521e-16
+        },
+        "add_A_to_BCD": {
+          "coarse_rank": 6,
+          "fine_rank": 24,
+          "coarse_factorization_residual": 1.1102230246251565e-15,
+          "fine_factorization_residual": 1.5543122344752192e-15,
+          "coarse_minimum_eigenvalue": 0.4866797456427091,
+          "fine_minimum_eigenvalue": 0.46738219125770325,
+          "marginal_gram_residual": 1.3322676295501878e-15,
+          "intertwining_residual": 8.881784197001252e-16,
+          "isometry_residual": 2.55351295663786e-15
+        }
+      },
+      "maximum_gate_residual": 2.55351295663786e-15,
+      "passes": true,
+      "natural_label_audit": {
+        "count": 24,
+        "maximum_gate_residual": 3.4416913763379853e-15,
+        "maximum_path_map_residual": 9.520609832838526e-16,
+        "all_pass": true
+      }
+    }
+  },
+  "decorated_support": {
+    "count": 27,
+    "scale_invariant": true,
+    "support_by_scale": {
+      "0.1": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "0.57": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "2.0": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "sector_counts": {
+      "positive": 1,
+      "negative": 2,
+      "zero": 24
+    },
+    "chart_fiber_rank_counts": {
+      "4": 1,
+      "6": 26
+    },
+    "rows": [
+      {
+        "name": "(0, 0, 0, 0)",
+        "rank_profile": [
+          1,
+          4,
+          21
+        ],
+        "left_chart_rank": 4,
+        "right_chart_rank": 4,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 3.885780586188048e-16,
+        "path_projector_residual": 4.440892098500626e-16,
+        "left_direct_embedding_residual": 5.273559366969494e-16,
+        "right_direct_embedding_residual": 7.494005416219807e-16,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 1,
+            "fine_rank": 4,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 1.1102230246251565e-15,
+            "coarse_minimum_eigenvalue": 0.0,
+            "fine_minimum_eigenvalue": -5.721447125794682e-16,
+            "marginal_gram_residual": 4.440892098500626e-16,
+            "intertwining_residual": 3.885780586188048e-16,
+            "isometry_residual": 4.440892098500626e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 4,
+            "fine_rank": 21,
+            "coarse_factorization_residual": 1.1102230246251565e-15,
+            "fine_factorization_residual": 1.5543122344752192e-15,
+            "coarse_minimum_eigenvalue": -5.721447125794682e-16,
+            "fine_minimum_eigenvalue": -6.980942921677897e-16,
+            "marginal_gram_residual": 7.993605777301127e-15,
+            "intertwining_residual": 5.551115123125783e-16,
+            "isometry_residual": 2.7755575615628914e-15
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 1,
+            "fine_rank": 4,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 1.1102230246251565e-15,
+            "coarse_minimum_eigenvalue": 0.0,
+            "fine_minimum_eigenvalue": -5.721447125794682e-16,
+            "marginal_gram_residual": 4.440892098500626e-16,
+            "intertwining_residual": 3.3306690738754696e-16,
+            "isometry_residual": 6.661338147750939e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 4,
+            "fine_rank": 21,
+            "coarse_factorization_residual": 1.1102230246251565e-15,
+            "fine_factorization_residual": 1.5543122344752192e-15,
+            "coarse_minimum_eigenvalue": -5.721447125794682e-16,
+            "fine_minimum_eigenvalue": -6.980942921677897e-16,
+            "marginal_gram_residual": 4.440892098500626e-15,
+            "intertwining_residual": 6.661338147750939e-16,
+            "isometry_residual": 2.4424906541753444e-15
+          }
+        },
+        "maximum_gate_residual": 7.993605777301127e-15,
+        "passes": true,
+        "decoration": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "public_boundary_key": [
+          0,
+          0
+        ],
+        "sector": "positive"
+      },
+      {
+        "name": "(0, 1, 0, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "public_boundary_key": [
+          1,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 1, 0, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "public_boundary_key": [
+          1,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 1, 2, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "public_boundary_key": [
+          1,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 1, 2, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "public_boundary_key": [
+          1,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 2, 0, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "public_boundary_key": [
+          2,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 2, 0, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "public_boundary_key": [
+          2,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 2, 1, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "public_boundary_key": [
+          2,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(0, 2, 1, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          0,
+          2,
+          1,
+          2
+        ],
+        "public_boundary_key": [
+          2,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 0, 1, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "public_boundary_key": [
+          0,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 0, 1, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "public_boundary_key": [
+          0,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 0, 2, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "public_boundary_key": [
+          0,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 0, 2, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          0,
+          2,
+          1
+        ],
+        "public_boundary_key": [
+          0,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 1, 1, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 5.337127370905631e-16,
+        "path_projector_residual": 6.661338147750939e-16,
+        "left_direct_embedding_residual": 7.771561172376096e-16,
+        "right_direct_embedding_residual": 7.216449660063518e-16,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 3.3306690738754696e-16,
+            "fine_factorization_residual": 7.771561172376096e-16,
+            "coarse_minimum_eigenvalue": 0.5,
+            "fine_minimum_eigenvalue": 0.4999999999999997,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 6.106226635438361e-16,
+            "isometry_residual": 1.7763568394002505e-15
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 7.771561172376096e-16,
+            "fine_factorization_residual": 1.1102230246251565e-15,
+            "coarse_minimum_eigenvalue": 0.4999999999999997,
+            "fine_minimum_eigenvalue": 0.4999999999999996,
+            "marginal_gram_residual": 1.4654943925052066e-14,
+            "intertwining_residual": 4.440892098500626e-16,
+            "isometry_residual": 5.10702591327572e-15
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 3.3306690738754696e-16,
+            "fine_factorization_residual": 7.771561172376096e-16,
+            "coarse_minimum_eigenvalue": 0.5,
+            "fine_minimum_eigenvalue": 0.4999999999999997,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 6.106226635438361e-16,
+            "isometry_residual": 1.9984014443252818e-15
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 7.771561172376096e-16,
+            "fine_factorization_residual": 1.1102230246251565e-15,
+            "coarse_minimum_eigenvalue": 0.4999999999999997,
+            "fine_minimum_eigenvalue": 0.4999999999999996,
+            "marginal_gram_residual": 8.43769498715119e-15,
+            "intertwining_residual": 3.885780586188048e-16,
+            "isometry_residual": 3.4416913763379853e-15
+          }
+        },
+        "maximum_gate_residual": 1.4654943925052066e-14,
+        "passes": true,
+        "decoration": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "public_boundary_key": [
+          1,
+          1
+        ],
+        "sector": "negative"
+      },
+      {
+        "name": "(1, 2, 0, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "public_boundary_key": [
+          2,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 2, 0, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          2,
+          0,
+          2
+        ],
+        "public_boundary_key": [
+          2,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 2, 1, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "public_boundary_key": [
+          2,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(1, 2, 1, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "public_boundary_key": [
+          2,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 0, 1, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          0,
+          1,
+          0
+        ],
+        "public_boundary_key": [
+          0,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 0, 1, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          0,
+          1,
+          2
+        ],
+        "public_boundary_key": [
+          0,
+          1
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 0, 2, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "public_boundary_key": [
+          0,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 0, 2, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "public_boundary_key": [
+          0,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 1, 0, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          1,
+          0,
+          1
+        ],
+        "public_boundary_key": [
+          1,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 1, 0, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          1,
+          0,
+          2
+        ],
+        "public_boundary_key": [
+          1,
+          0
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 1, 2, 0)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          1,
+          2,
+          0
+        ],
+        "public_boundary_key": [
+          1,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 1, 2, 1)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 0.0,
+        "path_projector_residual": 0.0,
+        "left_direct_embedding_residual": 0.0,
+        "right_direct_embedding_residual": 0.0,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 2.220446049250313e-16
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 0.0,
+            "fine_factorization_residual": 0.0,
+            "coarse_minimum_eigenvalue": 1.0,
+            "fine_minimum_eigenvalue": 1.0,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 0.0,
+            "isometry_residual": 0.0
+          }
+        },
+        "maximum_gate_residual": 2.220446049250313e-16,
+        "passes": true,
+        "decoration": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "public_boundary_key": [
+          1,
+          2
+        ],
+        "sector": "zero"
+      },
+      {
+        "name": "(2, 2, 2, 2)",
+        "rank_profile": [
+          2,
+          6,
+          24
+        ],
+        "left_chart_rank": 6,
+        "right_chart_rank": 6,
+        "nested_restriction_residual": 0.0,
+        "path_map_residual": 5.337127370905631e-16,
+        "path_projector_residual": 6.661338147750939e-16,
+        "left_direct_embedding_residual": 7.771561172376096e-16,
+        "right_direct_embedding_residual": 7.216449660063518e-16,
+        "direct_path_residual": 0.0,
+        "birth_steps": {
+          "add_A_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 3.3306690738754696e-16,
+            "fine_factorization_residual": 7.771561172376096e-16,
+            "coarse_minimum_eigenvalue": 0.5,
+            "fine_minimum_eigenvalue": 0.4999999999999997,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 6.106226635438361e-16,
+            "isometry_residual": 1.7763568394002505e-15
+          },
+          "add_D_to_ABC": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 7.771561172376096e-16,
+            "fine_factorization_residual": 1.1102230246251565e-15,
+            "coarse_minimum_eigenvalue": 0.4999999999999997,
+            "fine_minimum_eigenvalue": 0.4999999999999996,
+            "marginal_gram_residual": 1.4654943925052066e-14,
+            "intertwining_residual": 4.440892098500626e-16,
+            "isometry_residual": 5.10702591327572e-15
+          },
+          "add_D_to_BC": {
+            "coarse_rank": 2,
+            "fine_rank": 6,
+            "coarse_factorization_residual": 3.3306690738754696e-16,
+            "fine_factorization_residual": 7.771561172376096e-16,
+            "coarse_minimum_eigenvalue": 0.5,
+            "fine_minimum_eigenvalue": 0.4999999999999997,
+            "marginal_gram_residual": 0.0,
+            "intertwining_residual": 6.106226635438361e-16,
+            "isometry_residual": 1.9984014443252818e-15
+          },
+          "add_A_to_BCD": {
+            "coarse_rank": 6,
+            "fine_rank": 24,
+            "coarse_factorization_residual": 7.771561172376096e-16,
+            "fine_factorization_residual": 1.1102230246251565e-15,
+            "coarse_minimum_eigenvalue": 0.4999999999999997,
+            "fine_minimum_eigenvalue": 0.4999999999999996,
+            "marginal_gram_residual": 8.43769498715119e-15,
+            "intertwining_residual": 3.885780586188048e-16,
+            "isometry_residual": 3.4416913763379853e-15
+          }
+        },
+        "maximum_gate_residual": 1.4654943925052066e-14,
+        "passes": true,
+        "decoration": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "public_boundary_key": [
+          2,
+          2
+        ],
+        "sector": "negative"
+      }
+    ]
+  },
+  "decision": {
+    "nested_causal_restrictions_commute": true,
+    "all_representative_birth_maps_are_isometries_and_commute": true,
+    "all_24_natural_labels_pass": true,
+    "all_supported_decorated_histories_pass": true,
+    "supported_decoration_count": 27,
+    "rank4_rank6_chart_fibers_recovered": true,
+    "selects_unique_global_extension": false
+  },
+  "interpretation": "The causal restriction maps induce a path-independent family of isometric embeddings on every supported decorated history.  The rank-4 positive chart and rank-6 negative/zero charts therefore fit together as a dimension-changing fiber system over the public Z3^2 boundary keys.  This is a coherence result, not a uniqueness result: the second negative extension also passes."
+}

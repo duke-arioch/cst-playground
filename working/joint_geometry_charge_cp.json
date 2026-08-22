@@ -1,0 +1,407 @@
+{
+  "experiment": "joint geometry-charge CP boundary channel",
+  "group": "Z3 x Z3",
+  "dimensions": [
+    1,
+    10,
+    181,
+    4912
+  ],
+  "event_counts": [
+    10,
+    271,
+    14788
+  ],
+  "h_sigma": {
+    "definition": "(Hasse-parent count capped at 2, grandparent flag)",
+    "radius": 2,
+    "past_only": true,
+    "stage_independent": true,
+    "registered_shapes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "observed_shapes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "covariance_exact": true
+  },
+  "fit_stages": [
+    1,
+    2,
+    3
+  ],
+  "held_out_stage": 4,
+  "fixed_local_gram_source": "common_cp_ledger D1 optimum",
+  "variants": {
+    "shape": {
+      "model": "shape_auxiliary",
+      "parameter_count": 3,
+      "parameters": [
+        6.0,
+        -5.0,
+        0.5002059983588442
+      ],
+      "feature_mix": 0.977576829306498,
+      "extra_parameters": [
+        -5.0,
+        0.5002059983588442
+      ],
+      "train_residuals": [
+        1.2338904868442515e-21,
+        0.0026183835158897486
+      ],
+      "train_lambdas": [
+        6.067429032492295,
+        10.078948051604243
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 3.62050340816034,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.02242317069349805,
+          "rank": 10,
+          "condition": 640.0798754351955
+        },
+        {
+          "min_eigenvalue": 0.02242317069349298,
+          "rank": 181,
+          "condition": 2406.6514414316352
+        }
+      ],
+      "stage4_residual": 0.02550203366209798,
+      "stage4_lambda": 17.505094264950184,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.02242317069350197,
+        "max_eigenvalue": 202.23137821898297,
+        "condition_bound": 9018.857367820323,
+        "joint_multiset_count": 4129
+      },
+      "full_rank": true,
+      "j_residual_stage3": 3.469446951953614e-18,
+      "local_symmetry_residual": 9.020562075079397e-17,
+      "auxiliary_channel": {
+        "metric": [
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "fixed_residual": 2.220446049250313e-16,
+        "unital_scalar_residual": 0.0,
+        "perron_eigenvalue": 1.0000000000000004,
+        "fixed_multiplicity": 4,
+        "spectral_gap": 0.0,
+        "spectrum": [
+          [
+            1.0000000000000004,
+            0.0
+          ],
+          [
+            1.0000000000000004,
+            0.0
+          ],
+          [
+            1.0000000000000004,
+            0.0
+          ],
+          [
+            1.0000000000000004,
+            0.0
+          ]
+        ],
+        "shape_scales": [
+          1.0,
+          0.2865047968601901,
+          0.0820849986238988,
+          0.36791733440346164,
+          0.10541008115460639
+        ],
+        "shape_strengths": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "optimizer_success": true,
+      "restart_losses": [
+        9.380952840362579e-06,
+        9.380952840403723e-06
+      ]
+    },
+    "charge": {
+      "model": "charge_auxiliary",
+      "parameter_count": 2,
+      "parameters": [
+        6.0,
+        0.1282380574926095
+      ],
+      "feature_mix": 0.977576829306498,
+      "extra_parameters": [
+        0.1282380574926095
+      ],
+      "train_residuals": [
+        1.3553799856526078e-16,
+        0.20115041255481428
+      ],
+      "train_lambdas": [
+        3.598070073788643,
+        11.071795687202275
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 0.910624972328492,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.02242317069350199,
+          "rank": 10,
+          "condition": 72.97892777412002
+        },
+        {
+          "min_eigenvalue": 0.022423170693501204,
+          "rank": 181,
+          "condition": 164.4956235973913
+        }
+      ],
+      "stage4_residual": 0.49952168951065745,
+      "stage4_lambda": 28.349394692985065,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.02242317069350197,
+        "max_eigenvalue": 10.681359888817173,
+        "condition_bound": 476.35368052175306,
+        "joint_multiset_count": 4129
+      },
+      "full_rank": true,
+      "j_residual_stage3": 1.8295911660692887e-19,
+      "local_symmetry_residual": 9.020562075079397e-17,
+      "auxiliary_channel": {
+        "metric": [
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "fixed_residual": 5.551115123125783e-16,
+        "unital_scalar_residual": 2.7755575615628914e-17,
+        "perron_eigenvalue": 1.000000000000001,
+        "fixed_multiplicity": 1,
+        "spectral_gap": 0.0008302337610986976,
+        "spectrum": [
+          [
+            0.9991697662389013,
+            0.0
+          ],
+          [
+            1.000000000000001,
+            0.0
+          ],
+          [
+            0.9983395324778019,
+            0.0
+          ],
+          [
+            0.9991697662389012,
+            0.0
+          ]
+        ],
+        "shape_scales": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "shape_strengths": [
+          0.10203175417391477,
+          0.10203175417391477,
+          0.10203175417391477,
+          0.10203175417391477,
+          0.10203175417391477
+        ]
+      },
+      "optimizer_success": true,
+      "restart_losses": [
+        0.040461778321230636
+      ]
+    },
+    "joint": {
+      "model": "joint_auxiliary",
+      "parameter_count": 6,
+      "parameters": [
+        6.0,
+        -5.0,
+        0.5001929220116292,
+        -0.1324641534385538,
+        0.06290568668666416,
+        -0.10589510133931439
+      ],
+      "feature_mix": 0.977576829306498,
+      "extra_parameters": [
+        -5.0,
+        0.5001929220116292,
+        -0.1324641534385538,
+        0.06290568668666416,
+        -0.10589510133931439
+      ],
+      "train_residuals": [
+        0.0,
+        0.0026225844551721698
+      ],
+      "train_lambdas": [
+        6.061368222089868,
+        10.068902917654764
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 3.61691539219308,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.022423170695443643,
+          "rank": 10,
+          "condition": 638.8059263060682
+        },
+        {
+          "min_eigenvalue": 0.022423170693498005,
+          "rank": 181,
+          "condition": 2399.461533163242
+        }
+      ],
+      "stage4_residual": 0.025507274446251386,
+      "stage4_lambda": 17.487669086907818,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.02242317069350197,
+        "max_eigenvalue": 201.4259638968127,
+        "condition_bound": 8982.938525958958,
+        "joint_multiset_count": 4129
+      },
+      "full_rank": true,
+      "j_residual_stage3": 3.469446951953614e-18,
+      "local_symmetry_residual": 9.020562075079397e-17,
+      "auxiliary_channel": {
+        "metric": [
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "fixed_residual": 2.7755575615628914e-16,
+        "unital_scalar_residual": 7.846913223363838e-18,
+        "perron_eigenvalue": 1.0000000000000002,
+        "fixed_multiplicity": 1,
+        "spectral_gap": 0.000998751909197737,
+        "spectrum": [
+          [
+            0.9990012480908023,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            0.9980024961816044,
+            0.0
+          ],
+          [
+            0.9990012480908019,
+            0.0
+          ]
+        ],
+        "shape_scales": [
+          1.0,
+          0.2865047968601901,
+          0.0820849986238988,
+          0.3679149289039199,
+          0.10540939196744885
+        ],
+        "shape_strengths": [
+          -0.1053558248809684,
+          -0.08053532592485135,
+          -0.055557200002915065,
+          -0.16320283023795842,
+          -0.13894006364835093
+        ]
+      },
+      "optimizer_success": true,
+      "restart_losses": [
+        9.406255862725405e-06,
+        9.409357568560048e-06,
+        9.768239462598764e-06
+      ]
+    }
+  },
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "max_condition": 100000000.0,
+    "min_cp_gap": 0.001,
+    "require_unique_auxiliary_fixed_point": true,
+    "require_full_rank": true,
+    "require_j_residual_below": 1e-10,
+    "require_local_symmetry_residual_below": 1e-10,
+    "min_improvement_over_each_ablation": 0.01
+  },
+  "joint_pass": false,
+  "physical_m2_test_run": false,
+  "physical_m2_reason": "run only after joint recursive metric survives"
+}

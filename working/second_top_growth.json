@@ -1,0 +1,102 @@
+{
+  "experiment": "legal second-top growth to K3,3",
+  "geometry": {
+    "legal_maximal_event": true,
+    "h1_before": 2,
+    "h1_after": 4,
+    "automorphism_group": "S3 x S2",
+    "automorphism_matrices": 12
+  },
+  "static_memory": {
+    "minimal_character_dimension": 6,
+    "offdiagonal_character_set": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "affine_rank": 4,
+    "commutant_dimension": 1,
+    "valid_affine_lifts_checked": 81,
+    "distinct_orbit_partitions_checked": 81,
+    "five_state_solution_exists": false
+  },
+  "inheritance": {
+    "m6_equivariant_family_real_parameters": 3,
+    "m6_global_max_marginal_residual": 0.0555555555680072,
+    "m6_global_parameters": [
+      1.0471975513658265,
+      3.1416087312799266,
+      3.141598012596934
+    ],
+    "m6_least_squares_residual_norm": 0.40824829046386285,
+    "m6_least_squares_parameters": [
+      1.0471975604361807,
+      3.1415926360359236,
+      3.1415926357311523
+    ],
+    "m6_embedding_isometry_residual": 1.1102230246251565e-15,
+    "m9_rows": [
+      {
+        "lambda": 0.0,
+        "isometry_residual": 2.220446049250313e-15,
+        "old_theta_marginal_residual": 1.3877787807814457e-17
+      },
+      {
+        "lambda": 0.25,
+        "isometry_residual": 1.5543122344752192e-15,
+        "old_theta_marginal_residual": 8.32674956553248e-17
+      },
+      {
+        "lambda": 0.5,
+        "isometry_residual": 1.5543122344752192e-15,
+        "old_theta_marginal_residual": 9.714715054575399e-17
+      },
+      {
+        "lambda": 0.75,
+        "isometry_residual": 6.661338147750939e-16,
+        "old_theta_marginal_residual": 5.928593550334434e-17
+      },
+      {
+        "lambda": 1.0,
+        "isometry_residual": 1.7763568394002505e-15,
+        "old_theta_marginal_residual": 1.2490829066232695e-16
+      }
+    ],
+    "top_swap_residual": 0.0,
+    "smallest_passing_candidate_dimension": 9
+  },
+  "verdict": "Adding the second top is a legal maximal event and raises H1 from Z3^2 to Z3^4.  Static covariance alone permits a minimal full M6 off-diagonal sector and excludes M5 within the character-permutation class.  A global numerical search over the full three-parameter S3-equivariant M3-to-M6 isometry family fails to recover the old theta POVM.  The full two-qutrit M9 carrier admits a rectangular isometry whose marginals reproduce the old M3 family for every lambda, with the two top labelings related by swap.  Thus growth inheritance rejects M6 and accepts M9 among the tested carriers; M7/M8 and non-character carriers remain open, and lambda remains unfixed."
+}

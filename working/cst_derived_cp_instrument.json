@@ -1,0 +1,92 @@
+{
+  "experiment": "CST-derived one-link CP instrument and sewing gate",
+  "definition": "K_phi|q>=sqrt(P_CST(phi|q))|q+phi> on C^9",
+  "one_edge": {
+    "normalization_constants": [
+      1.161935291566435,
+      1.9074660740653708,
+      1.907466074065371,
+      1.907466074065371,
+      1.907466074065371,
+      1.907466074065371,
+      1.9074660740653708,
+      1.907466074065371,
+      1.907466074065371
+    ],
+    "normalization_range": 0.7455307824989361,
+    "completeness_residual": 2.220446049250313e-16,
+    "Born_probability_residual": 1.1102230246251565e-16,
+    "conditional_update_residual": 1.1102230246251565e-16,
+    "unital_residual": 1.2567096812768184
+  },
+  "locality": {
+    "spectator_marginal_residual": 1.1102230246251565e-16,
+    "spectator_operation_commutator": 5.556455995648035e-17,
+    "disjoint_edge_commutator": 0.0
+  },
+  "shared_parent_covariance_square": {
+    "raw_unnormalized_amplitude_residual": 5.551115123125783e-17,
+    "normalized_path_amplitude_residual": 0.08507265125850433,
+    "normalized_path_probability_residual": 0.058701076033629784,
+    "operator_square_residual": 0.08507265125850427,
+    "public_total_Choi_residual": 5.551115123125783e-17,
+    "worst_witness": {
+      "initial_charge": [
+        0,
+        2
+      ],
+      "first_mark": [
+        0,
+        0
+      ],
+      "second_mark": [
+        0,
+        1
+      ],
+      "left_amplitude": 0.30246923823438543,
+      "right_amplitude": 0.38754188949288976,
+      "left_probability": 0.0914876400780894,
+      "right_probability": 0.1501887161117192
+    }
+  },
+  "capacity": {
+    "system_dimension": 9,
+    "nonselective_channel_Choi_rank": 9,
+    "Kraus_span_rank": 9,
+    "mark_probability_matrix_rank": 9,
+    "mark_probability_singular_values": [
+      1.7697672858023956,
+      0.19006872080384035,
+      0.13147603959198176,
+      0.13147603959198176,
+      0.13147603959198176,
+      0.13147603959198176,
+      0.13147603959198176,
+      0.13147603959198173,
+      0.1314760395919817
+    ],
+    "smaller_system_dimension_ruled_out": false
+  },
+  "decision": {
+    "one_edge_CPTP": true,
+    "exact_CST_Born_probabilities": true,
+    "exact_incidence_addition_update": true,
+    "spectator_Bell_locality": true,
+    "disjoint_edge_commutation": true,
+    "raw_CST_amplitude_square": true,
+    "normalized_CP_instrument_square": false,
+    "public_total_CP_square": true,
+    "phase_extension_gate_reached": false,
+    "construction_accepted_for_growth_sewing": false
+  },
+  "premortem": {
+    "analytical_test_first": "the shared-parent two-birth square directly compares raw telescoping weights with locally normalized Kraus amplitudes",
+    "observable": "fine labeled marks and public-total CP maps are both checked",
+    "new_assumption": "per-support conditional normalization is the tested modeling choice; it is not attributed to the original CST law",
+    "algorithm": "exact finite enumeration, no sampling",
+    "effect_size": "absolute path and Choi defects reported",
+    "alternative_explanation": "the raw-amplitude control isolates normalization as the cause",
+    "falsifier": "any nonzero shared-parent path defect rejects growth sewing"
+  },
+  "interpretation": "The one-link instrument is automatically CPTP and local.  Its growth viability is decided by the shared-parent square.  Raw CST weights obey the square by telescoping; state-dependent local normalization can destroy it.  Coherent phases are not explored unless the normalized square passes."
+}

@@ -1,0 +1,81 @@
+{
+  "experiment": "two-overlapping-diamond decoherence-functional sewing",
+  "history_space": "six orders of A,B,C x global Z3^3 interface",
+  "local_charts": [
+    "(h0,h1) with relative order AB",
+    "(h1,h2) with relative order BC"
+  ],
+  "fiber_product_joint": "p(aaa)=p_high; p(h0,h1,h2)=p_low/2 when h0!=h1 and h2!=h1; zero otherwise",
+  "order_block_residual": 4.440892098500626e-16,
+  "order_block_minimum_eigenvalue": -2.0642521235753422e-16,
+  "naive_pointwise_lift_obstruction": {
+    "identity": "sum(M_L C M_L^T)=sum(C)=sum(M_R C M_R^T), hence a pointwise local lift requires z_L=z_R",
+    "global_labels_with_zL_not_equal_zR": 12,
+    "total_global_labels": 27
+  },
+  "nonuniqueness_certificate": {
+    "homogeneous_order_lift_null_dimension": 10,
+    "reflection_invariant_perturbation_size": 0.1,
+    "alternative_constraint_residual": 1.7763568394002505e-15,
+    "alternative_minimum_eigenvalue": 0.499671597823088,
+    "classical_joint_transportation_dimension_before_symmetry": 12
+  },
+  "rows": [
+    {
+      "scale": 0.1,
+      "joint_normalization_residual": 0.0,
+      "joint_pair_marginal_residual": 0.0,
+      "joint_support_size": 15,
+      "kernel_normalization_residual": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -1.3967035448530502e-17,
+      "diagonal_residual": 0.0,
+      "left_pullback_residual": 2.7755575615628914e-17,
+      "right_pullback_residual": 2.7755575615628914e-17,
+      "reflection_residual": 0.0,
+      "conjugation_residual": 0.0,
+      "spectator_marginal_residual": 0.0,
+      "maximum_offdiagonal": 0.05203101548281331
+    },
+    {
+      "scale": 0.57,
+      "joint_normalization_residual": 0.0,
+      "joint_pair_marginal_residual": 2.7755575615628914e-17,
+      "joint_support_size": 15,
+      "kernel_normalization_residual": 2.220446049250313e-16,
+      "minimum_eigenvalue": -2.6637786252577837e-18,
+      "diagonal_residual": 0.0,
+      "left_pullback_residual": 2.7755575615628914e-17,
+      "right_pullback_residual": 2.7755575615628914e-17,
+      "reflection_residual": 0.0,
+      "conjugation_residual": 0.0,
+      "spectator_marginal_residual": 0.0,
+      "maximum_offdiagonal": 0.039463905137019896
+    },
+    {
+      "scale": 2.0,
+      "joint_normalization_residual": 0.0,
+      "joint_pair_marginal_residual": 0.0,
+      "joint_support_size": 15,
+      "kernel_normalization_residual": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -1.1548516271754305e-17,
+      "diagonal_residual": 0.0,
+      "left_pullback_residual": 6.938893903907228e-18,
+      "right_pullback_residual": 6.938893903907228e-18,
+      "reflection_residual": 0.0,
+      "conjugation_residual": 0.0,
+      "spectator_marginal_residual": 0.0,
+      "maximum_offdiagonal": 0.02353093641617084
+    }
+  ],
+  "decision": {
+    "explicit_global_extension_exists": true,
+    "maximum_gate_residual": 1.7763568394002505e-15,
+    "local_kernels_reproduced_exactly": true,
+    "strongly_positive": true,
+    "reflection_and_conjugation_covariant": true,
+    "spectator_independent": true,
+    "global_extension_unique": false,
+    "geometric_backreaction_established": false
+  },
+  "scope": "existence and local cylinder consistency on two overlapping diamonds; the fiber-product joint and global Gram representative are not uniquely selected, and no alternative-geometry growth weights are modified"
+}

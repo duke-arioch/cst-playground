@@ -1,0 +1,74 @@
+{
+  "experiment": "shared-edge two-diamond homology premortem",
+  "incidence": {
+    "vertices": 6,
+    "edges": 7,
+    "rank_z3": 5,
+    "h1_dimension_z3": 2,
+    "cycle_basis_rank": 2
+  },
+  "naive_local_reads": {
+    "integer_gram": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "z3_gram": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "z3_gram_rank": 1,
+    "augmented_rank": 6,
+    "hidden_cycle": [
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "fibres": {
+    "edge_configurations": 2187,
+    "charge_fibres": 243,
+    "fibre_size": 9,
+    "distinct_naive_flux_pairs_per_fibre": 3,
+    "configurations_per_naive_flux_pair": 3,
+    "joint_read_count": 729
+  },
+  "characteristic_scan": [
+    {
+      "prime": 2,
+      "gram_rank": 2
+    },
+    {
+      "prime": 3,
+      "gram_rank": 1
+    },
+    {
+      "prime": 5,
+      "gram_rank": 1
+    },
+    {
+      "prime": 7,
+      "gram_rank": 2
+    },
+    {
+      "prime": 11,
+      "gram_rank": 2
+    }
+  ],
+  "verdict": "Two shared-edge diamonds have H1 dimension two, but their two obvious alternating self-pairing reads have rank one over Z3. They cannot label two independent trine instruments. A dual cohomology basis or a larger joint tube memory must be supplied before outcome-resolved sewing is a well-defined test."
+}

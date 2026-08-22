@@ -1,0 +1,132 @@
+{
+  "experiment": "h_sigma erasure audit",
+  "fitted_past_coefficient": -5.0,
+  "fixed_grandparent_coefficient": 0.5002059983588442,
+  "past_coefficient_grid": [
+    -2.5,
+    -5.0,
+    -7.5,
+    -10.0
+  ],
+  "rows": [
+    {
+      "past_coefficient": -2.5,
+      "grandparent_coefficient": 0.5002059983588442,
+      "is_fitted_boundary": false,
+      "local_shape_scales": [
+        1.0,
+        0.5352614285189903,
+        0.2865047968601901,
+        0.6873600726685063,
+        0.36791733440346164
+      ],
+      "local_min_to_max_ratio": 0.2865047968601901,
+      "stage4_state_weight_quantiles": [
+        0.08208499862389879,
+        0.10541008115460643,
+        0.19693195798969593,
+        0.2528916857115665,
+        1.0
+      ],
+      "fraction_stage4_weight_below_1e3": 0.0,
+      "fraction_stage4_weight_below_1e6": 0.0,
+      "train_residuals": [
+        4.428067812433601e-21,
+        0.03470994338807925
+      ],
+      "stage4_residual": 0.1598546950514552,
+      "condition_bound": 2515.4051582447164
+    },
+    {
+      "past_coefficient": -5.0,
+      "grandparent_coefficient": 0.5002059983588442,
+      "is_fitted_boundary": true,
+      "local_shape_scales": [
+        1.0,
+        0.2865047968601901,
+        0.0820849986238988,
+        0.36791733440346164,
+        0.10541008115460639
+      ],
+      "local_min_to_max_ratio": 0.0820849986238988,
+      "stage4_state_weight_quantiles": [
+        0.006737946999085468,
+        0.008652586366520925,
+        0.03020049388821666,
+        0.03878219607765535,
+        1.0
+      ],
+      "fraction_stage4_weight_below_1e3": 0.0,
+      "fraction_stage4_weight_below_1e6": 0.0,
+      "train_residuals": [
+        1.2338904868442515e-21,
+        0.0026183835158897486
+      ],
+      "stage4_residual": 0.02550203366209798,
+      "condition_bound": 9018.857367820323
+    },
+    {
+      "past_coefficient": -7.5,
+      "grandparent_coefficient": 0.5002059983588442,
+      "is_fitted_boundary": false,
+      "local_shape_scales": [
+        1.0,
+        0.15335496684492847,
+        0.023517745856009107,
+        0.19693195798969593,
+        0.030200493888216655
+      ],
+      "local_min_to_max_ratio": 0.023517745856009107,
+      "stage4_state_weight_quantiles": [
+        0.0005530843701478335,
+        0.0007102475399890357,
+        0.004631395738927931,
+        0.0059474423936623525,
+        1.0
+      ],
+      "fraction_stage4_weight_below_1e3": 0.12825732899022801,
+      "fraction_stage4_weight_below_1e6": 0.0,
+      "train_residuals": [
+        1.4924723847353427e-16,
+        0.0037923791043224593
+      ],
+      "stage4_residual": 0.006709919545318789,
+      "condition_bound": 14940.09865210817
+    },
+    {
+      "past_coefficient": -10.0,
+      "grandparent_coefficient": 0.5002059983588442,
+      "is_fitted_boundary": false,
+      "local_shape_scales": [
+        1.0,
+        0.0820849986238988,
+        0.006737946999085467,
+        0.10541008115460639,
+        0.008652586366520925
+      ],
+      "local_min_to_max_ratio": 0.006737946999085467,
+      "stage4_state_weight_quantiles": [
+        4.539992976248485e-05,
+        5.83006683426275e-05,
+        0.0007102475399890357,
+        0.0009120698310922117,
+        1.0
+      ],
+      "fraction_stage4_weight_below_1e3": 0.9203990228013029,
+      "fraction_stage4_weight_below_1e6": 0.0,
+      "train_residuals": [
+        0.0,
+        0.002269508636514436
+      ],
+      "stage4_residual": 0.008409675096453127,
+      "condition_bound": 17471.663262203623
+    }
+  ],
+  "heldout_improves_monotonically_toward_erasure": false,
+  "finite_grid_minimum_observed": true,
+  "best_grid_past_coefficient": -7.5,
+  "best_grid_stage4_residual": 0.006709919545318789,
+  "best_grid_median_state_weight": 0.004631395738927931,
+  "erasure_dominated_at_one_percent_median_threshold": true,
+  "nonerasing_bridge_claim_pass": false
+}

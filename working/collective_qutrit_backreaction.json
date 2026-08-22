@@ -1,0 +1,131 @@
+{
+  "experiment": "collective theta-qutrit backreaction family",
+  "endpoint": {
+    "trace_residual": 1.1102230246251565e-16,
+    "ranks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "span_rank": 7,
+    "sic_overlap_residual": 0.25000000000000006,
+    "min_overlap": -7.394070738993901e-17,
+    "max_overlap": 0.3333333333333337,
+    "overlap_counts": {
+      "0.333333333333": 27,
+      "0.000000000000": 3,
+      "-0.000000000000": 6
+    }
+  },
+  "sample_rows": [
+    {
+      "lambda": 0.0,
+      "completeness_residual": 2.220446049250313e-16,
+      "minimum_effect_eigenvalue": 0.1111111111111111,
+      "tp_residual": 2.220446049250313e-16,
+      "unital_residual": 2.220446049250313e-16,
+      "path_covariance_residual": 0.0,
+      "outcome_bijection": true,
+      "total_variation": 1.8735013540549517e-16,
+      "mutual_information_bits": 3.203426503814919e-16,
+      "bell_negativity": 1.0
+    },
+    {
+      "lambda": 0.25,
+      "completeness_residual": 2.2247786310271853e-16,
+      "minimum_effect_eigenvalue": 0.08333333333333327,
+      "tp_residual": 3.3306690738754696e-16,
+      "unital_residual": 3.3306690738754696e-16,
+      "path_covariance_residual": 8.241305915632007e-17,
+      "outcome_bijection": true,
+      "total_variation": 0.05555555555555572,
+      "mutual_information_bits": 0.028320833573719232,
+      "bell_negativity": 0.9571067811865482
+    },
+    {
+      "lambda": 0.5,
+      "completeness_residual": 3.342213888644167e-16,
+      "minimum_effect_eigenvalue": 0.05555555555555547,
+      "tp_residual": 9.992007221626409e-16,
+      "unital_residual": 9.992007221626409e-16,
+      "path_covariance_residual": 1.6482611831264015e-16,
+      "outcome_bijection": true,
+      "total_variation": 0.11111111111111133,
+      "mutual_information_bits": 0.1111111111111118,
+      "bell_negativity": 0.8333333333333329
+    },
+    {
+      "lambda": 0.75,
+      "completeness_residual": 3.356589068483857e-16,
+      "minimum_effect_eigenvalue": 0.027777777777777735,
+      "tp_residual": 7.771561172376096e-16,
+      "unital_residual": 7.771561172376096e-16,
+      "path_covariance_residual": 2.4276213934271013e-16,
+      "outcome_bijection": true,
+      "total_variation": 0.16666666666666685,
+      "mutual_information_bits": 0.25609113746871215,
+      "bell_negativity": 0.6103796100280631
+    },
+    {
+      "lambda": 1.0,
+      "completeness_residual": 4.47545209131181e-16,
+      "minimum_effect_eigenvalue": -1.0424382507034543e-16,
+      "tp_residual": 4.440892098500626e-16,
+      "unital_residual": 4.440892098500626e-16,
+      "path_covariance_residual": 3.296522366252803e-16,
+      "outcome_bijection": true,
+      "total_variation": 0.22222222222222246,
+      "mutual_information_bits": 0.5283208335737184,
+      "bell_negativity": 8.446645335795222e-09
+    }
+  ],
+  "scan": {
+    "points": 101,
+    "viable_response_and_entanglement_count": 99,
+    "first_zero_negativity_lambda": 1.0
+  },
+  "product_eta_affine_fits": [
+    {
+      "eta": 0.0,
+      "best_lambda": 4.763466729117767e-32,
+      "predicted_lambda": 0.0,
+      "relative_residual": 2.1825367646657794e-16,
+      "predicted_relative_residual": 0.0
+    },
+    {
+      "eta": 0.25,
+      "best_lambda": 0.1875,
+      "predicted_lambda": 0.1875,
+      "relative_residual": 0.08838834764831846,
+      "predicted_relative_residual": 0.08838834764831845
+    },
+    {
+      "eta": 0.5,
+      "best_lambda": 0.41666666666666663,
+      "predicted_lambda": 0.4166666666666667,
+      "relative_residual": 0.11785113019775793,
+      "predicted_relative_residual": 0.11785113019775793
+    },
+    {
+      "eta": 0.75,
+      "best_lambda": 0.6875,
+      "predicted_lambda": 0.6875,
+      "relative_residual": 0.08838834764831843,
+      "predicted_relative_residual": 0.08838834764831845
+    },
+    {
+      "eta": 1.0,
+      "best_lambda": 1.0,
+      "predicted_lambda": 1.0,
+      "relative_residual": 0.0,
+      "predicted_relative_residual": 0.0
+    }
+  ],
+  "verdict": "The affine collective unsharp deformation of the derived three-MUB qutrit POVM is positive, CPTP and theta covariant for every lambda. It has a broad window with both growth response and retained qutrit entanglement, while lambda=0 is trivial and lambda=1 is entanglement-breaking.  The old product-eta weights meet this family only at the endpoints; their intermediate shear defect is structural. Lambda remains a modelling parameter because the natural invariant metric-adjoint identity has no selecting power."
+}

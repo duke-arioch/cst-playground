@@ -17,10 +17,11 @@ RESULT (Fibonacci): rank 3 -> 4 = |Z(Fib)| after a SINGLE layering.  The
 chiral sector is realized by append-only growth; T4 is complete at a
 non-pointed category.  Every kept filling carries the solid-torus
 certificate: metric Gram diagonal = TV(S^2 x S^1) = 1 exactly; TV(S^3)
-= 1/D^2 entries certify complementary-slope pairs.
+= 1/D^2 entries match the expected complementary-slope gluing amplitude.
 
-MECHANISM (pinned in-script by the doubled S,T matrices): twisting reaches
-the full center iff the double has complex topological spin.  Fibonacci:
+MECHANISM (pinned in-script by the doubled S,T matrices): the exact criterion
+for twist-only reachability is whether the vacuum vector is cyclic for the
+available SL(2,Z) representation.  Fibonacci:
 T_double = diag(1, e^{-4pi i/5}, e^{4pi i/5}, 1) is complex, and the SL(2,Z)
 vacuum-orbit span is 4.  Pointed doubles (Vec_Z2, Vec_Klein) have REAL spins
 (+-1), the vacuum orbit is conjugation-symmetric, and its span is only 3 --
@@ -406,9 +407,13 @@ def one_vertex_torus_ok(cx):
 
 
 def base_candidates():
-    """Search all self-gluings of one tet (and two-tet fallbacks) whose
-    boundary is a one-vertex torus.  Solid-torus certification happens
-    later via the TV double (Gram diagonal = 1)."""
+    """Search the standard rotation self-gluings of a one-tet solid torus.
+
+    Of the three orientation-reversing identifications of any selected face
+    pair, the fold gives a ball and the two rotations give a solid torus.
+    The rotation cases are exactly those retained by the connected
+    one-vertex/two-face/three-edge torus-boundary test: 6 face pairs x 2.
+    """
     out = []
     faces = [frozenset(c) for c in itertools.combinations((0, 1, 2, 3), 3)]
     for fa, fb in itertools.combinations(faces, 2):
@@ -569,7 +574,7 @@ def check(tag, ok, detail=""):
 MAX_DEPTH = 4
 family = build_family(MAX_DEPTH)
 bases = [f for f in family if f[2] == 0]
-check("1a one-tet solid-torus base candidates found", len(bases) >= 1,
+check("1a all 6x2 rotation solid-torus bases found", len(bases) == 12,
       "n=%d of family %d" % (len(bases), len(family)))
 check("1b every family member keeps the one-vertex torus boundary",
       all(boundary_shape(cx) == (2, 3, 1) for _, cx, _ in family))
@@ -605,14 +610,15 @@ for cat in (FIB, Z2, KLEIN):
             if key in seen_states:
                 continue
             seen_states.add(key)
-            # solid-torus certificate: double = S^2 x S^1 -> diagonal 1
+            # TV normalization certificate for the already-recognized
+            # layered solid torus: double = S^2 x S^1 -> diagonal 1.
             g = metric_gram(cat, base_S, [v], 1)[0, 0]
             if abs(g - 1.0) < 1e-9:
                 vecs.append(v)
                 depths.append(d)
                 tags_kept.add(tag)
     kept_expect = 4 if cat is FIB else 1
-    check("3  solid-torus certificate kept members    [%s]" % cat.name,
+    check("3  TV solid-torus normalization on kept members [%s]" % cat.name,
           len(tags_kept) >= kept_expect,
           "kept %d complexes (%d distinct states), dropped %d"
           % (len(tags_kept), len(vecs), drops))
@@ -666,9 +672,9 @@ print("single layering.  T4 is now complete at all three categories, by")
 print("two complementary, category-dependent mechanisms:")
 print("  pointed centers  = dyonic charge x flux insertions (E3b);")
 print("  Fibonacci center = Dehn-twisted attachings (here), possible")
-print("  precisely because the doubled theory has complex topological spin")
+print("  because complex doubled spin makes the vacuum cyclic in this case")
 print("  (SL(2,Z) vacuum-orbit span 4 vs 3 for the real-spin pointed")
 print("  doubles -- twists provably cannot complete those).")
-print("Every kept filling carries the solid-torus certificate")
-print("TV(S^2 x S^1) = 1 exactly; TV(S^3) = 1/D^2 entries certify")
-print("complementary-slope pairs.")
+print("Every kept layered solid torus passes the TV normalization check")
+print("TV(S^2 x S^1) = 1 exactly; entries TV(S^3) = 1/D^2 match")
+print("the expected complementary-slope gluing amplitude.")

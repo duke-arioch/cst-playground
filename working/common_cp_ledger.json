@@ -1,0 +1,273 @@
+{
+  "experiment": "common CP ledger",
+  "controls": {
+    "fibonacci": {
+      "model": "Fibonacci pair-creation",
+      "metric": "identity",
+      "isometry_residual": 0.0,
+      "ranks": [
+        2,
+        5,
+        13,
+        34,
+        89,
+        233
+      ],
+      "rank_growth": true,
+      "entropy_rate": 0.48121182505960347,
+      "clock_phase": [
+        0.30901699437494745,
+        0.9510565162951535
+      ]
+    },
+    "clocked_pointed_z4": {
+      "model": "clocked pointed Z4",
+      "metric": "identity",
+      "consistency_residual": 0.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rank_growth": false,
+      "clock_phase": [
+        0.0,
+        1.0
+      ],
+      "clock_period": 4
+    }
+  },
+  "cst": {
+    "group": "Z3 x Z3",
+    "dimensions": [
+      1,
+      10,
+      181,
+      4912
+    ],
+    "event_counts": [
+      10,
+      271,
+      14788
+    ],
+    "fit_stages": [
+      1,
+      2,
+      3
+    ],
+    "held_out_stage": 4,
+    "product_ablation": {
+      "model": "common_CP_D1",
+      "parameter_count": 11,
+      "parameters": [
+        -1.3429419427260021e-05,
+        -0.0053649140317484955,
+        -0.0005394366431444877,
+        -3.0,
+        3.507700449497668e-05,
+        -2.230634945955801e-05,
+        3.0,
+        8.323472904997658e-07,
+        -3.0,
+        0.002628725137549011,
+        6.0
+      ],
+      "charge_mix": 0.977576829306498,
+      "bond_strength": 0.0,
+      "train_residuals": [
+        8.259058012109715e-21,
+        0.20114342325893003
+      ],
+      "train_lambdas": [
+        3.601043538583133,
+        11.081021010890922
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 0.9113630001282714,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.022423170693502033,
+          "rank": 10,
+          "condition": 73.09859544411384
+        },
+        {
+          "min_eigenvalue": 0.022423170693501485,
+          "rank": 181,
+          "condition": 164.9035194350035
+        }
+      ],
+      "stage4_residual": 0.49950467650564156,
+      "stage4_lambda": 28.37339384171194,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.02242317069350197,
+        "max_eigenvalue": 10.71683111545272,
+        "condition_bound": 477.9355810977419,
+        "charge_multiset_count": 255
+      },
+      "full_rank": true,
+      "j_residual_stage3": 1.2197274440461925e-19,
+      "auxiliary_channel": {
+        "perron_eigenvalue": 1.0,
+        "fixed_multiplicity": 4,
+        "spectral_gap": 0.0,
+        "metric": [
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "fixed_residual": 0.0,
+        "spectrum": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "optimizer_success": true,
+      "restart_losses": [
+        0.04045894672068093,
+        0.04045894672090267,
+        0.04045894672187231,
+        0.040458946722531565,
+        0.040458946725832994
+      ]
+    },
+    "cp_bond2": {
+      "model": "common_CP_D2",
+      "parameter_count": 12,
+      "parameters": [
+        -1.5504596912463277e-05,
+        -0.005194891394431374,
+        -0.0005064410553344291,
+        -3.0,
+        6.779082210406874e-05,
+        2.8444655662091583e-05,
+        3.0,
+        2.9805645361848607e-06,
+        -3.0,
+        0.0029447996495917243,
+        6.0,
+        9.433412987680884e-06
+      ],
+      "charge_mix": 0.977576829306498,
+      "bond_strength": 1.4150119481101589e-05,
+      "train_residuals": [
+        1.3531640845509116e-16,
+        0.20114342326177329
+      ],
+      "train_lambdas": [
+        3.601043566223009,
+        11.081021095851446
+      ],
+      "train_diagnostics": [
+        {
+          "min_eigenvalue": 0.9113630069268611,
+          "rank": 1,
+          "condition": 1.0
+        },
+        {
+          "min_eigenvalue": 0.022423170693501925,
+          "rank": 10,
+          "condition": 73.09859654693076
+        },
+        {
+          "min_eigenvalue": 0.022423170693500454,
+          "rank": 181,
+          "condition": 164.9035231956009
+        }
+      ],
+      "stage4_residual": 0.49950467601744586,
+      "stage4_lambda": 28.37339405946953,
+      "stage4_diagnostics": {
+        "rank": 4912,
+        "min_eigenvalue_lower_bound": 0.02242317069350197,
+        "max_eigenvalue": 10.716831442614982,
+        "condition_bound": 477.93559568810764,
+        "charge_multiset_count": 255
+      },
+      "full_rank": true,
+      "j_residual_stage3": 1.5585406229479126e-19,
+      "auxiliary_channel": {
+        "perron_eigenvalue": 1.0000000000000002,
+        "fixed_multiplicity": 4,
+        "spectral_gap": 0.0,
+        "metric": [
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "fixed_residual": 1.1102230246251565e-16,
+        "spectrum": [
+          [
+            0.9999999999840189,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            0.9999999999840189,
+            0.0
+          ],
+          [
+            0.9999999999680379,
+            0.0
+          ]
+        ]
+      },
+      "optimizer_success": true,
+      "restart_losses": [
+        0.04045894672182409,
+        0.040458946722459865,
+        0.040458946724977844,
+        0.040458946725169774,
+        0.04045894673047858,
+        0.04045894673169159
+      ]
+    }
+  },
+  "acceptance": {
+    "max_stage4_residual": 0.05,
+    "max_condition": 100000000.0,
+    "min_cp_gap": 0.001,
+    "require_unique_auxiliary_fixed_point": true,
+    "require_full_rank": true,
+    "require_j_residual_below": 1e-10,
+    "require_improvement_over_D1": true
+  },
+  "common_cp_pass": false,
+  "bateman_turok_test_run": false,
+  "bateman_turok_reason": "run only after recursive CST metric survives"
+}

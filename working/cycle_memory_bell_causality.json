@@ -1,0 +1,161 @@
+{
+  "experiment": "register-aware Bell causality of cycle-memory backreaction",
+  "strict_disjoint_spectator_control": {
+    "spectator": "disjoint amplitude-damping qubit",
+    "worst_kraus_commutator": 0.0,
+    "worst_channel_order_residual": 0.0,
+    "pass": true
+  },
+  "legal_shared_boundary_gate": {
+    "geometry": "legal second incomparable top, K2,3 -> K3,3",
+    "effect_affine_coefficient_residual": 1.9091418018976075e-16,
+    "effect_level_bell_pass_all_lambda": true,
+    "worst_old_lueders_instrument_residual": 0.040502093275463,
+    "worst_new_top_spectator_disturbance": 0.7200822935860268,
+    "lueders_instrument_transparency_pass": false,
+    "refined_transparency_obstructed_for_all_positive_lambda": true,
+    "obstruction": "A transparent coarse newborn operation p_v*Id has rank-one Choi matrix. Every CP refinement must therefore be proportional to Id and have scalar effect, but the retained joint old/new effects are non-scalar for every positive lambda. Transparency is recovered by coarse-graining away the spectator label before choosing the event instrument.",
+    "rows": [
+      {
+        "lambda": 0.0,
+        "old_effect_ancestry_residual": 1.3877787807814457e-17,
+        "new_effect_bell_residual": 2.7755575615628914e-17,
+        "old_lueders_instrument_residual": 1.249000902703301e-16,
+        "new_top_spectator_disturbance": 0.0,
+        "joint_refinement_nonscalarity": 3.0046291974743185e-18
+      },
+      {
+        "lambda": 0.1,
+        "old_effect_ancestry_residual": 8.326684985671384e-17,
+        "new_effect_bell_residual": 6.938893903907228e-17,
+        "old_lueders_instrument_residual": 0.0033258701843105346,
+        "new_top_spectator_disturbance": 0.012354659060002576,
+        "joint_refinement_nonscalarity": 0.009072184232530289
+      },
+      {
+        "lambda": 0.2,
+        "old_effect_ancestry_residual": 6.938893903907228e-17,
+        "new_effect_bell_residual": 6.938893903907228e-17,
+        "old_lueders_instrument_residual": 0.00982822689569734,
+        "new_top_spectator_disturbance": 0.04124943286061792,
+        "joint_refinement_nonscalarity": 0.01814436846506059
+      },
+      {
+        "lambda": 0.30000000000000004,
+        "old_effect_ancestry_residual": 9.71445146547012e-17,
+        "new_effect_bell_residual": 1.942890293094024e-16,
+        "old_lueders_instrument_residual": 0.017198274905433995,
+        "new_top_spectator_disturbance": 0.08117329955002812,
+        "joint_refinement_nonscalarity": 0.027216552697590882
+      },
+      {
+        "lambda": 0.4,
+        "old_effect_ancestry_residual": 8.326869498231425e-17,
+        "new_effect_bell_residual": 1.942890293094024e-16,
+        "old_lueders_instrument_residual": 0.024462271628535297,
+        "new_top_spectator_disturbance": 0.13002273472813636,
+        "joint_refinement_nonscalarity": 0.036288736930121156
+      },
+      {
+        "lambda": 0.5,
+        "old_effect_ancestry_residual": 9.714715054575399e-17,
+        "new_effect_bell_residual": 1.249000902703301e-16,
+        "old_lueders_instrument_residual": 0.031026753327097166,
+        "new_top_spectator_disturbance": 0.18703916431264242,
+        "joint_refinement_nonscalarity": 0.04536092116265152
+      },
+      {
+        "lambda": 0.6000000000000001,
+        "old_effect_ancestry_residual": 8.694409141350492e-17,
+        "new_effect_bell_residual": 1.3877787807814457e-16,
+        "old_lueders_instrument_residual": 0.036377395164539104,
+        "new_top_spectator_disturbance": 0.2523240993002945,
+        "joint_refinement_nonscalarity": 0.05443310539518177
+      },
+      {
+        "lambda": 0.7000000000000001,
+        "old_effect_ancestry_residual": 9.742958244090605e-17,
+        "new_effect_bell_residual": 2.7755575615628914e-16,
+        "old_lueders_instrument_residual": 0.039885902542558735,
+        "new_top_spectator_disturbance": 0.3268974053670306,
+        "joint_refinement_nonscalarity": 0.06350528962771208
+      },
+      {
+        "lambda": 0.8,
+        "old_effect_ancestry_residual": 1.0103182026100664e-16,
+        "new_effect_bell_residual": 1.6653345369377348e-16,
+        "old_lueders_instrument_residual": 0.040502093275463,
+        "new_top_spectator_disturbance": 0.4133988473130633,
+        "joint_refinement_nonscalarity": 0.07257747386024235
+      },
+      {
+        "lambda": 0.9,
+        "old_effect_ancestry_residual": 9.716529318760473e-17,
+        "new_effect_bell_residual": 1.1102230246251565e-16,
+        "old_lueders_instrument_residual": 0.03569720539444554,
+        "new_top_spectator_disturbance": 0.5191731752578801,
+        "joint_refinement_nonscalarity": 0.08164965809277272
+      },
+      {
+        "lambda": 1.0,
+        "old_effect_ancestry_residual": 1.2490829066232695e-16,
+        "new_effect_bell_residual": 1.9091418018976075e-16,
+        "old_lueders_instrument_residual": 5.2028064065779965e-09,
+        "new_top_spectator_disturbance": 0.7200822935860268,
+        "joint_refinement_nonscalarity": 0.09072184232530303
+      }
+    ]
+  },
+  "read_changing_negative_control": {
+    "shift": "cycle read (0,0) -> (1,0)",
+    "zero_at_lambda_zero": true,
+    "detected_for_every_positive_lambda": true,
+    "rows": [
+      {
+        "lambda": 0.0,
+        "effect_change": 0.0
+      },
+      {
+        "lambda": 0.1,
+        "effect_change": 0.03849001794597506
+      },
+      {
+        "lambda": 0.2,
+        "effect_change": 0.07698003589195011
+      },
+      {
+        "lambda": 0.30000000000000004,
+        "effect_change": 0.11547005383792519
+      },
+      {
+        "lambda": 0.4,
+        "effect_change": 0.15396007178390023
+      },
+      {
+        "lambda": 0.5,
+        "effect_change": 0.1924500897298753
+      },
+      {
+        "lambda": 0.6000000000000001,
+        "effect_change": 0.23094010767585038
+      },
+      {
+        "lambda": 0.7000000000000001,
+        "effect_change": 0.26943012562182544
+      },
+      {
+        "lambda": 0.8,
+        "effect_change": 0.30792014356780045
+      },
+      {
+        "lambda": 0.9,
+        "effect_change": 0.3464101615137755
+      },
+      {
+        "lambda": 1.0,
+        "effect_change": 0.3849001794597506
+      }
+    ]
+  },
+  "verdict": "The collective backreaction effects satisfy strict spectator locality and the legal second-top register-aware Bell/ancestry identities for the full affine lambda interval.  Thus cycle memory may feed growth weights without violating the tested Bell-causality gate.  The canonical square-root realization is a separate matter: its coarse-grained post-state maps are not spectator-transparent at generic lambda, so Bell causality preserves the effects but does not select or certify the Lueders update."
+}
