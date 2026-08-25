@@ -1,0 +1,1922 @@
+{
+  "experiment": "bounded CRDT-like dependency frontier for f",
+  "deduplicated_edge_record_count": 65461,
+  "intrinsic_read_class_count": 15934,
+  "determinism_audits": [
+    {
+      "input_kind": "formula_local_types",
+      "output_kind": "parity",
+      "input_alphabet_size": 237,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_local_types",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 237,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_local_types",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 237,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_local_types",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 237,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 34843,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), ())",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0, 0, 0, 0), 1),))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((1, 0, 0, 0, 0), 1),))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0, 0, 1, 1), 1),))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (((1, 0, 0, 1, 1), 1),))",
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 0, 0, 1, 1), 1), ((1, 0, 0, 1, 1), 1)))",
+          "outputs": [
+            "((1, 1), (-1, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0, 0, 1, 2), 1),))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (((0, 0, 0, 0, 0), 1), ((1, 0, 0, 1, 1), 1)))",
+          "outputs": [
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_old_access",
+      "output_kind": "parity",
+      "input_alphabet_size": 333,
+      "conflicting_key_count": 49,
+      "conflicting_edge_count": 633,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_old_access",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 333,
+      "conflicting_key_count": 67,
+      "conflicting_edge_count": 739,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((1, 15), 3),))",
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_old_access",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 333,
+      "conflicting_key_count": 67,
+      "conflicting_edge_count": 739,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((1, 15), 3),))",
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_old_access",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 333,
+      "conflicting_key_count": 101,
+      "conflicting_edge_count": 36070,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), ())",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 3), 1),))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((1, 15), 1),))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 11), 1),))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 2), 1),))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (((0, 0), 1),))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (((1, 15), 1),))",
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 1), (((1, 15), 2),))",
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((-1, 1), (0, 1))",
+            "((-1, 1), (-2, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_local_types",
+      "output_kind": "parity",
+      "input_alphabet_size": 268,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_local_types",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 268,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_local_types",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 268,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_local_types",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 268,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "l1_local_types",
+      "output_kind": "parity",
+      "input_alphabet_size": 266,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "l1_local_types",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 266,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "l1_local_types",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 266,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "l1_local_types",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 266,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "logpair_local_types",
+      "output_kind": "parity",
+      "input_alphabet_size": 269,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "logpair_local_types",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 269,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "logpair_local_types",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 269,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "logpair_local_types",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 269,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_old_access",
+      "output_kind": "parity",
+      "input_alphabet_size": 443,
+      "conflicting_key_count": 53,
+      "conflicting_edge_count": 610,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_old_access",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 443,
+      "conflicting_key_count": 61,
+      "conflicting_edge_count": 651,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((1, 15), 3),))",
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_old_access",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 443,
+      "conflicting_key_count": 61,
+      "conflicting_edge_count": 651,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((1, 15), 3),))",
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_old_access",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 443,
+      "conflicting_key_count": 61,
+      "conflicting_edge_count": 651,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 3), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 0), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((1, 15), 3),))",
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (((0, 11), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (((0, 2), 1), ((1, 15), 2)))",
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "local_types_only",
+      "output_kind": "parity",
+      "input_alphabet_size": 229,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "local_types_only",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 229,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "local_types_only",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 229,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "local_types_only",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 229,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 34873,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((),)",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 0, 0, 0, 0), 1),),)",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((1, 0, 0, 0, 0), 1),),)",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 0, 0, 1, 1), 1),),)",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((1, 0, 0, 1, 1), 1),),)",
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 0, 0, 1, 1), 1), ((1, 0, 0, 1, 1), 1)),)",
+          "outputs": [
+            "((1, 1), (-1, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 0, 0, 1, 2), 1),),)",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 0, 0, 0, 0), 1), ((1, 0, 0, 1, 1), 1)),)",
+          "outputs": [
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "old_access_only",
+      "output_kind": "parity",
+      "input_alphabet_size": 171,
+      "conflicting_key_count": 40,
+      "conflicting_edge_count": 3623,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((((1, 15), 1),),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((1, 15), 2),),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((0, 0), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((0, 3), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((((0, 11), 2), ((1, 15), 1)),)",
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "old_access_only",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 171,
+      "conflicting_key_count": 40,
+      "conflicting_edge_count": 3623,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((((1, 15), 1),),)",
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(1, 3)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((((1, 15), 2),),)",
+          "outputs": [
+            "(1, 2)",
+            "(0, 0)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(1, 4)",
+            "(1, 3)"
+          ]
+        },
+        {
+          "input": "((((0, 0), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((((0, 3), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(-1, 3)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((((0, 11), 2), ((1, 15), 1)),)",
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)",
+            "(-1, 3)",
+            "(0, 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "old_access_only",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 171,
+      "conflicting_key_count": 40,
+      "conflicting_edge_count": 3623,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((((1, 15), 1),),)",
+          "outputs": [
+            "(0, 1)",
+            "(3, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((((1, 15), 2),),)",
+          "outputs": [
+            "(0, 1)",
+            "(2, 1)",
+            "(3, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(4, 1)"
+          ]
+        },
+        {
+          "input": "((((0, 0), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((((0, 3), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "((((0, 11), 2), ((1, 15), 1)),)",
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "old_access_only",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 171,
+      "conflicting_key_count": 45,
+      "conflicting_edge_count": 38258,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((),)",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 3), 1),),)",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((1, 15), 1),),)",
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((3, 1), (6, 1))",
+            "((2, 1), (3, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))",
+            "((2, 1), (2, 1))",
+            "((2, 1), (4, 1))",
+            "((1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 11), 1),),)",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1),),)",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 0), 1),),)",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 2), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((2, 1), (3, 1))",
+            "((1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((((0, 11), 1), ((1, 15), 1)),)",
+          "outputs": [
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((2, 1), (3, 1))",
+            "((1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_frontier",
+      "output_kind": "parity",
+      "input_alphabet_size": 2561,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 2561,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 2561,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 2561,
+      "conflicting_key_count": 37,
+      "conflicting_edge_count": 34843,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), ((), ()))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 3), 1),)))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((1, 0, 0, 0, 0), 1),), (((1, 15), 1),)))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 11), 1),)))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 2), 1),)))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 0), 1),)))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 1, 1), 1),), (((0, 0), 1),)))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 1, 1), 1),), (((0, 11), 1),)))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_frontier",
+      "output_kind": "parity",
+      "input_alphabet_size": 2625,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 2625,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 2625,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 2625,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier",
+      "output_kind": "parity",
+      "input_alphabet_size": 2628,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 2628,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 2628,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 2628,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_dependencies",
+      "output_kind": "parity",
+      "input_alphabet_size": 2952,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_dependencies",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 2952,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_dependencies",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 2952,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_dependencies",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 2952,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 34825,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), ((), ()), ((), (), ((1, 0), (1, 0))))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 3), 1),)), ((), (), ((1, 0), (1, 0))))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((1, 0, 0, 0, 0), 1),), (((1, 15), 1),)), ((), (), ((1, 0), (1, 0))))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 11), 1),)), ((), (), ((1, 0), (1, 0))))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 2), 1),)), ((), (), ((1, 0), (1, 0))))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 0), 1),)), ((), (), ((1, 0), (1, 0))))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 1, 1), 1),), (((0, 0), 1),)), ((), (), ((0, 1), (1, 0))))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 1, 1), 1),), (((0, 11), 1),)), ((), (), ((0, 1), (1, 0))))",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_frontier_dependencies",
+      "output_kind": "parity",
+      "input_alphabet_size": 3007,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier_dependencies",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 3007,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier_dependencies",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 3007,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier_dependencies",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 3007,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_dependencies",
+      "output_kind": "parity",
+      "input_alphabet_size": 3010,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_dependencies",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 3010,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_dependencies",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 3010,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_dependencies",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 3010,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_full",
+      "output_kind": "parity",
+      "input_alphabet_size": 5167,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_full",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 5167,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_full",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 5167,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_frontier_full",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 5167,
+      "conflicting_key_count": 62,
+      "conflicting_edge_count": 34825,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), ((), ()), ((), (), ((1, 0), (1, 0))), ((1, 0), 0, False))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((), ()), ((), (), ((1, 0), (1, 0))), ((1, 0), 1, False))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((), ()), ((), (), ((1, 0), (1, 0))), ((1, 0), 3, False))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((), ()), ((), (), ((1, 0), (1, 0))), ((1, 0), 7, False))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((), ()), ((), (), ((1, 0), (1, 0))), ((1, 0), 15, True))",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 3), 1),)), ((), (), ((1, 0), (1, 0))), ((0, 1), 3, False))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 3), 1),)), ((), (), ((1, 0), (1, 0))), ((0, 1), 7, False))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), ((((0, 0, 0, 0, 0), 1),), (((0, 3), 1),)), ((), (), ((1, 0), (1, 0))), ((0, 1), 15, True))",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_l1_frontier_full",
+      "output_kind": "parity",
+      "input_alphabet_size": 5306,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier_full",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 5306,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier_full",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 5306,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_l1_frontier_full",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 5306,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_full",
+      "output_kind": "parity",
+      "input_alphabet_size": 5317,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_full",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 5317,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_full",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 5317,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "formula_logpair_frontier_full",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 5317,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "parity",
+      "input_alphabet_size": 15934,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 15934,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 15934,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 15934,
+      "conflicting_key_count": 77,
+      "conflicting_edge_count": 15629,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 0, (0, 0, 0, 0))'",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 1, (2, 0, 0, 0))'",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 3, (2, 2, 0, 0))'",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 1, (3, 0, 0, 0))'",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 3, (3, 3, 0, 0))'",
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 19, (2, 2, 0, 0, 0))'",
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 7, (1, 1, 1, 0))'",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 15, (0, 0, 1, 1))'",
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "frontier_predicts_parity": true,
+    "frontier_predicts_signed_z6": true,
+    "frontier_predicts_exact_f": true,
+    "frontier_closes_exact_l1_update": true
+  },
+  "interpretive_status": "Post-hoc dependency-frontier hypothesis motivated by the eight aggregate-incidence conflicts.",
+  "scope_note": "Every histogram category and multiplicity residue has a fixed finite codomain. A pass is finite-horizon evidence only.",
+  "premortem": {
+    "analytical_test_first": "exact collision census",
+    "observable_well_defined": "canonical colored read-core motifs",
+    "smuggled_assumption": "post-hoc frontier explicitly labeled",
+    "algorithm_artifact": "no birth index or global stage",
+    "effect_size": "exact conflict counts",
+    "simplest_alternative": "exact read-class control",
+    "falsifier": "one repeated frontier key with different f"
+  }
+}

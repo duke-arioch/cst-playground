@@ -1,0 +1,204 @@
+{
+  "experiment": "append-only geometry multiplicity and boundary interference",
+  "geometry": {
+    "chain": {
+      "relations": 3,
+      "rank_profile": [
+        0,
+        1,
+        2
+      ]
+    },
+    "vee": {
+      "relations": 2,
+      "rank_profile": [
+        0,
+        0,
+        1
+      ]
+    },
+    "isomorphic": false,
+    "one_append_isomorphic": false
+  },
+  "common_future_census": {
+    "rows": [
+      {
+        "size": 4,
+        "append_depth": 1,
+        "naturally_labelled_posets": 40,
+        "unlabelled_common_futures": 0
+      },
+      {
+        "size": 5,
+        "append_depth": 2,
+        "naturally_labelled_posets": 357,
+        "unlabelled_common_futures": 1
+      }
+    ],
+    "first_five_event_witness": {
+      "relations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "chain_deletion_path": [
+        3,
+        2
+      ],
+      "vee_deletion_path": [
+        4,
+        1
+      ]
+    }
+  },
+  "boundary": {
+    "closed_history_dimension": 81,
+    "quotient_dimension": 3,
+    "fold_coisometry_residual": 3.3306690738754696e-16,
+    "terminal_coisometry_residual": 4.440892098500626e-16,
+    "top_covariance_residual": 2.478893377259149e-17
+  },
+  "retained_geometry_process": {
+    "outcomes": {
+      "Hesse": {
+        "probability": -7.8198081690517e-18,
+        "minimum_eigenvalue": -4.326959720183136e-18,
+        "geometry_coarse_matrix_real": [
+          [
+            -1.043544591017298e-18,
+            0.0
+          ],
+          [
+            0.0,
+            -1.043544591017298e-18
+          ]
+        ],
+        "geometry_coarse_matrix_imag": [
+          [
+            2.976175053597471e-19,
+            0.0
+          ],
+          [
+            0.0,
+            2.976175053597471e-19
+          ]
+        ],
+        "maximum_geometry_off_diagonal": 0.0,
+        "boundary_diagonal_baseline": 0.037037037037037035,
+        "within_geometry_boundary_interference": -0.03703703703703704
+      },
+      "complement": {
+        "probability": 0.9999999999999998,
+        "minimum_eigenvalue": -8.69725324716244e-18,
+        "geometry_coarse_matrix_real": [
+          [
+            0.4999999999999999,
+            0.0
+          ],
+          [
+            0.0,
+            0.4999999999999999
+          ]
+        ],
+        "geometry_coarse_matrix_imag": [
+          [
+            -2.976175053597471e-19,
+            0.0
+          ],
+          [
+            0.0,
+            -2.976175053597471e-19
+          ]
+        ],
+        "maximum_geometry_off_diagonal": 0.0,
+        "boundary_diagonal_baseline": 0.962962962962963,
+        "within_geometry_boundary_interference": 0.03703703703703676
+      }
+    },
+    "total_probability": 0.9999999999999998,
+    "minimum_eigenvalue": -8.69725324716244e-18,
+    "geometry_multiplicity_commutator": 0.0
+  },
+  "one_append_cylinder": {
+    "pullback_residual": 6.018531076210112e-36,
+    "probability_residual": 2.220446049250313e-16,
+    "minimum_eigenvalue": -1.7088630273257028e-18
+  },
+  "coherent_geometry_eraser_control": {
+    "phase_rows": [
+      {
+        "phase_index": 0,
+        "phase_radians": 0.0,
+        "selected_probability": 1.0,
+        "geometry_off_diagonal_real": 0.24999999999999983,
+        "geometry_off_diagonal_imag": -4.605168772694561e-19,
+        "minimum_history_kernel_eigenvalue": -1.1275702593849246e-17
+      },
+      {
+        "phase_index": 1,
+        "phase_radians": 2.0943951023931953,
+        "selected_probability": 0.25000000000000006,
+        "geometry_off_diagonal_real": -0.12499999999999989,
+        "geometry_off_diagonal_imag": -0.21650635094610962,
+        "minimum_history_kernel_eigenvalue": -1.5862361447752888e-17
+      },
+      {
+        "phase_index": 2,
+        "phase_radians": 4.1887902047863905,
+        "selected_probability": 0.2499999999999999,
+        "geometry_off_diagonal_real": -0.12500000000000006,
+        "geometry_off_diagonal_imag": 0.2165063509461096,
+        "minimum_history_kernel_eigenvalue": -1.9081958235744878e-17
+      }
+    ],
+    "probability_range": 0.7500000000000001,
+    "minimum_eigenvalue": -5.551115123125783e-17,
+    "completeness_residual": 0.0
+  },
+  "checks": {
+    "fillings_are_nonisomorphic": true,
+    "one_common_append_does_not_identify_fillings": true,
+    "no_one_append_common_child_exists": true,
+    "two_append_common_future_exists": true,
+    "terminal_effects_form_complete_binary_instrument": true,
+    "retained_history_kernels_are_strongly_positive": true,
+    "retained_process_is_normalized": true,
+    "derived_boundary_read_has_zero_geometry_off_diagonal": true,
+    "quantum_boundary_interference_remains_nonzero": true,
+    "full_geometry_multiplicity_algebra_commutes_with_boundary_reads": true,
+    "top_covariance_does_not_break_multiplicity": true,
+    "one_append_cylinder_pullback_is_exact": true,
+    "one_append_preserves_strong_positivity": true,
+    "one_append_preserves_probabilities": true,
+    "coherent_geometry_comparisons_are_positive_and_complete": true,
+    "coherent_geometry_comparison_phase_is_unselected": true
+  },
+  "pass": true,
+  "verdict": "The append/Hesse architecture supplies strong positivity, exact cylinder consistency, and nonclassical boundary interference, but its derived operators act identically on the multiplicity of nonisomorphic fillings and therefore generate no physical geometry off-diagonal. Coherent filling comparisons exist but carry an unselected U(2) phase and are additional dynamics.",
+  "premortem": {
+    "analytical_test_first": "clean: multiplicity commutant decides the gate",
+    "observable": "clean: coarse geometry Gram entry after a fixed physical boundary instrument",
+    "smuggled_assumption": "flagged and isolated: coherent geometry erasure is only a control",
+    "algorithm_artifact": "clean: exact finite matrices and exhaustive permutations",
+    "effect_size": "clean: retained cross term zero; eraser probability range 3/4",
+    "simplest_alternative": "the coherent eraser fully explains any apparent geometry interference",
+    "falsifiability": "a derived boundary operator with a nonidentity geometry block would reverse the verdict"
+  }
+}

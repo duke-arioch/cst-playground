@@ -1,0 +1,75 @@
+{
+  "experiment": "qualitative-support typed-base precheck on marked archive growth",
+  "whole_causet_type_counts": {
+    "4": {
+      "T4": 1
+    },
+    "5": {
+      "T4": 5
+    },
+    "6": {
+      "T4": 32
+    },
+    "7": {
+      "T4": 243
+    },
+    "8": {
+      "T4": 2315
+    },
+    "9": {
+      "T4": 27862
+    }
+  },
+  "post_archive_induced_region_type_counts": {
+    "4": {
+      "T0": 1
+    },
+    "5": {
+      "T1": 5
+    },
+    "6": {
+      "T1": 17,
+      "T5": 15
+    },
+    "7": {
+      "T1": 45,
+      "T2": 39,
+      "T4": 85,
+      "T5": 35,
+      "T6": 39
+    },
+    "8": {
+      "T1": 103,
+      "T2": 87,
+      "T3": 77,
+      "T4": 1581,
+      "T5": 70,
+      "T6": 397
+    },
+    "9": {
+      "T1": 211,
+      "T2": 177,
+      "T3": 290,
+      "T4": 23309,
+      "T5": 126,
+      "T6": 3749
+    }
+  },
+  "decision": {
+    "whole_causet_six_type_base_is_nontrivial": false,
+    "whole_causet_base_collapses_to_T4": true,
+    "proposed_whole_causet_typed_fiber_gate_rejected": true,
+    "post_archive_region_has_all_six_types_by_stage8": true,
+    "archive_relative_base_requires_new_lumpability_proof": true
+  },
+  "scope_note": "The six structural types were proved for unmarked whole causets. The fixed K2,2 archive forces every marked whole causet into T4. Deleting the archive exposes a nontrivial diagnostic type, but that induced-region type discards old-to-new boundary attachment and has not yet been proved to form a quotient of marked growth.",
+  "premortem": {
+    "analytical_test_first": "direct type census before fiber construction",
+    "observable_well_defined": "whole-causet control; relative type labelled diagnostic",
+    "smuggled_assumption": "caught: unmarked theorem cannot be imported unchanged",
+    "algorithm_artifact": "canonical marked representatives",
+    "effect_size": "exact type populations",
+    "simplest_alternative": "fixed archive itself explains T4 collapse",
+    "falsifier": "more than one whole-causet type occurs"
+  }
+}

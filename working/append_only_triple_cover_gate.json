@@ -1,0 +1,988 @@
+{
+  "experiment": "triple-cover associativity and Cech-coherence gate for append-only relative causal memory",
+  "cases": [
+    {
+      "name": "two-component common cut",
+      "minimum_count": 2,
+      "top_supports": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "edges_by_top": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "ranks": {
+        "local_reduced_H0": [
+          1,
+          1,
+          1
+        ],
+        "direct_open_ledger": 3,
+        "global_boundary_map": 1,
+        "closed_ledger": 2,
+        "final_H1": 2
+      },
+      "closed_ledger_basis_in_local_cut_coordinates": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "ledger_to_final_edge_cycles": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "census": {
+        "closed_records": 9,
+        "merge_paths": 108,
+        "causal_automorphisms": 12
+      },
+      "residuals": {
+        "order_and_parenthesization": 0,
+        "boundary_tracking": 0,
+        "final_boundary": 0,
+        "causal_automorphism": 0
+      },
+      "cech_audit": {
+        "oriented_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "pairwise_intersections": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "pairwise_reduced_H0_ranks": [
+          1,
+          1,
+          1
+        ],
+        "triple_intersection": [
+          0,
+          1
+        ],
+        "triple_reduced_H0_rank": 1,
+        "raw_pairwise_register_rank": 3,
+        "pairwise_cycle_map_rank": 2,
+        "pairwise_kernel_rank": 1,
+        "final_H1_rank": 2,
+        "relation_map": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "checks": {
+          "pairwise_cut_cycles_span_final_H1": true,
+          "triple_overlap_relations_are_in_pairwise_kernel": true,
+          "triple_overlap_relations_are_complete": true
+        }
+      },
+      "checks": {
+        "all_one_birth_supports_are_trees": true,
+        "final_cycle_rank_matches_connected_graph_count": true,
+        "closed_relative_boundary_ledger_has_correct_rank": true,
+        "closed_ledger_is_isomorphic_to_final_H1": true,
+        "all_closed_records_are_enumerated_once": true,
+        "all_six_orders_and_two_parenthesizations_agree": true,
+        "public_boundary_is_tracked_and_closes": true,
+        "all_causal_automorphisms_preserve_cycle_ledger": true,
+        "cech_pair_and_triple_relations_are_exact": true
+      }
+    },
+    {
+      "name": "three-component common cut / rank-two decoration",
+      "minimum_count": 3,
+      "top_supports": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "edges_by_top": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "ranks": {
+        "local_reduced_H0": [
+          2,
+          2,
+          2
+        ],
+        "direct_open_ledger": 6,
+        "global_boundary_map": 2,
+        "closed_ledger": 4,
+        "final_H1": 4
+      },
+      "closed_ledger_basis_in_local_cut_coordinates": [
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "ledger_to_final_edge_cycles": [
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "census": {
+        "closed_records": 81,
+        "merge_paths": 972,
+        "causal_automorphisms": 36
+      },
+      "residuals": {
+        "order_and_parenthesization": 0,
+        "boundary_tracking": 0,
+        "final_boundary": 0,
+        "causal_automorphism": 0
+      },
+      "cech_audit": {
+        "oriented_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "pairwise_intersections": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "pairwise_reduced_H0_ranks": [
+          2,
+          2,
+          2
+        ],
+        "triple_intersection": [
+          0,
+          1,
+          2
+        ],
+        "triple_reduced_H0_rank": 2,
+        "raw_pairwise_register_rank": 6,
+        "pairwise_cycle_map_rank": 4,
+        "pairwise_kernel_rank": 2,
+        "final_H1_rank": 4,
+        "relation_map": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "checks": {
+          "pairwise_cut_cycles_span_final_H1": true,
+          "triple_overlap_relations_are_in_pairwise_kernel": true,
+          "triple_overlap_relations_are_complete": true
+        }
+      },
+      "checks": {
+        "all_one_birth_supports_are_trees": true,
+        "final_cycle_rank_matches_connected_graph_count": true,
+        "closed_relative_boundary_ledger_has_correct_rank": true,
+        "closed_ledger_is_isomorphic_to_final_H1": true,
+        "all_closed_records_are_enumerated_once": true,
+        "all_six_orders_and_two_parenthesizations_agree": true,
+        "public_boundary_is_tracked_and_closes": true,
+        "all_causal_automorphisms_preserve_cycle_ledger": true,
+        "cech_pair_and_triple_relations_are_exact": true
+      }
+    },
+    {
+      "name": "heterogeneous nested pair intersections",
+      "minimum_count": 4,
+      "top_supports": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "edges_by_top": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "ranks": {
+        "local_reduced_H0": [
+          2,
+          3,
+          2
+        ],
+        "direct_open_ledger": 7,
+        "global_boundary_map": 3,
+        "closed_ledger": 4,
+        "final_H1": 4
+      },
+      "closed_ledger_basis_in_local_cut_coordinates": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "ledger_to_final_edge_cycles": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "census": {
+        "closed_records": 81,
+        "merge_paths": 972,
+        "causal_automorphisms": 4
+      },
+      "residuals": {
+        "order_and_parenthesization": 0,
+        "boundary_tracking": 0,
+        "final_boundary": 0,
+        "causal_automorphism": 0
+      },
+      "cech_audit": {
+        "oriented_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "pairwise_intersections": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "pairwise_reduced_H0_ranks": [
+          2,
+          2,
+          1
+        ],
+        "triple_intersection": [
+          0,
+          1
+        ],
+        "triple_reduced_H0_rank": 1,
+        "raw_pairwise_register_rank": 5,
+        "pairwise_cycle_map_rank": 4,
+        "pairwise_kernel_rank": 1,
+        "final_H1_rank": 4,
+        "relation_map": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "checks": {
+          "pairwise_cut_cycles_span_final_H1": true,
+          "triple_overlap_relations_are_in_pairwise_kernel": true,
+          "triple_overlap_relations_are_complete": true
+        }
+      },
+      "checks": {
+        "all_one_birth_supports_are_trees": true,
+        "final_cycle_rank_matches_connected_graph_count": true,
+        "closed_relative_boundary_ledger_has_correct_rank": true,
+        "closed_ledger_is_isomorphic_to_final_H1": true,
+        "all_closed_records_are_enumerated_once": true,
+        "all_six_orders_and_two_parenthesizations_agree": true,
+        "public_boundary_is_tracked_and_closes": true,
+        "all_causal_automorphisms_preserve_cycle_ledger": true,
+        "cech_pair_and_triple_relations_are_exact": true
+      }
+    },
+    {
+      "name": "heterogeneous cyclic pair intersections",
+      "minimum_count": 4,
+      "top_supports": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "edges_by_top": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "ranks": {
+        "local_reduced_H0": [
+          2,
+          2,
+          2
+        ],
+        "direct_open_ledger": 6,
+        "global_boundary_map": 3,
+        "closed_ledger": 3,
+        "final_H1": 3
+      },
+      "closed_ledger_basis_in_local_cut_coordinates": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "ledger_to_final_edge_cycles": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "census": {
+        "closed_records": 27,
+        "merge_paths": 324,
+        "causal_automorphisms": 6
+      },
+      "residuals": {
+        "order_and_parenthesization": 0,
+        "boundary_tracking": 0,
+        "final_boundary": 0,
+        "causal_automorphism": 0
+      },
+      "cech_audit": {
+        "oriented_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "pairwise_intersections": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "pairwise_reduced_H0_ranks": [
+          1,
+          1,
+          1
+        ],
+        "triple_intersection": [
+          2
+        ],
+        "triple_reduced_H0_rank": 0,
+        "raw_pairwise_register_rank": 3,
+        "pairwise_cycle_map_rank": 3,
+        "pairwise_kernel_rank": 0,
+        "final_H1_rank": 3,
+        "relation_map": [
+          [],
+          [],
+          []
+        ],
+        "checks": {
+          "pairwise_cut_cycles_span_final_H1": true,
+          "triple_overlap_relations_are_in_pairwise_kernel": true,
+          "triple_overlap_relations_are_complete": true
+        }
+      },
+      "checks": {
+        "all_one_birth_supports_are_trees": true,
+        "final_cycle_rank_matches_connected_graph_count": true,
+        "closed_relative_boundary_ledger_has_correct_rank": true,
+        "closed_ledger_is_isomorphic_to_final_H1": true,
+        "all_closed_records_are_enumerated_once": true,
+        "all_six_orders_and_two_parenthesizations_agree": true,
+        "public_boundary_is_tracked_and_closes": true,
+        "all_causal_automorphisms_preserve_cycle_ledger": true,
+        "cech_pair_and_triple_relations_are_exact": true
+      }
+    }
+  ],
+  "checks": {
+    "all_four_triple_covers_pass": true,
+    "at_least_one_nontrivial_triple_relation_tested": true,
+    "heterogeneous_pairwise_overlap_patterns_tested": true
+  },
+  "premortem": {
+    "analytical_test_first": "finite-field kernels of public boundary and Cech maps",
+    "observable": "event-indexed edge chains and their public incidence; H1 is read only after total incidence closes",
+    "smuggled_assumption": "no top or pairwise overlap is selected as a reference; support marking comes from causal attachment",
+    "algorithm_artifact": "all six orders, both parenthesizations, all closed records, and all causal automorphisms are exhausted",
+    "effect_size": "exact equality of the closed-ledger and final-H1 spaces",
+    "simplest_alternative": "strict chain addition and the Cech boundary identity explain the result",
+    "falsifier": "a heterogeneous cover for which the closed boundary ledger fails to equal final H1 or the triple relations fail to remove pair overcounting"
+  },
+  "decision": {
+    "triple_cover_associativity_passes": true,
+    "chain_complex_not_H1_alone_is_the_cosheaf_like_memory": true,
+    "independent_pairwise_cut_registers_are_valid": false,
+    "general_arbitrary_causet_cover_theorem_proved": false,
+    "Hesse_read_is_coherent_under_triple_cover": "not tested",
+    "next_gate": "test whether a terminal Hesse comparison descends through the triple-cover Cech quotient without choosing a top or spanning tree"
+  }
+}

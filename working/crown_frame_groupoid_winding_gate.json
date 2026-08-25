@@ -1,0 +1,3551 @@
+{
+  "experiment": "crown frame-groupoid averaged winding",
+  "frame_groupoid": {
+    "six_frames": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "positive_orientation_C3_orbit": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "negative_orientation_C3_orbit": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "positive_incidence": [
+      1,
+      1,
+      1
+    ],
+    "negative_incidence": [
+      2,
+      2,
+      2
+    ],
+    "reflection_location_map": {
+      "0": 0,
+      "1": 2,
+      "2": 1
+    },
+    "chart_transport_composition_residual": 0.0,
+    "interpretation": "C3 changes the cyclic origin within an orientation. Reflection is not in that gauge subgroup; it exchanges the two orientation components."
+  },
+  "cyclic_descent": {
+    "maximum_chart_covariance_residual": 0.0,
+    "maximum_transported_open_operator_residual": 0.0,
+    "maximum_closed_frame_dependence_residual": 6.473657049138937e-16,
+    "maximum_counter_return_residual": 6.473657049138937e-16,
+    "maximum_C3_closed_average_residual": 5.978733960281817e-16,
+    "maximum_auxiliary_partial_trace_residual": 5.978733960281817e-16,
+    "pass": true,
+    "result": "Three advances return every counter state and leave chi (or chi-bar) independently of cyclic frame origin. The auxiliary qutrit can therefore be traced out after a closed winding."
+  },
+  "orientation_doublet": {
+    "descended_operator": "T(c,h)=diag(chi_c(h), conjugate(chi_c(h)))",
+    "maximum_unitarity_residual": 1.1102230246251565e-16,
+    "maximum_T_cubed_residual": 1.2412670766236366e-15,
+    "maximum_reflection_T_reflection_equals_Tdagger_residual": 0.0,
+    "maximum_open_reflection_gauge_residual": 6.632363072827397e-16,
+    "pass": true
+  },
+  "gluing": {
+    "maximum_holonomy_addition_residual": 6.497413668604471e-16,
+    "maximum_charge_addition_residual": 6.497413668604471e-16,
+    "pass": true
+  },
+  "incorrect_full_S3_gauge_control": {
+    "definition": "erase orientation and replace the six frame amplitudes by their scalar average",
+    "nonunitary_sector_count": 48,
+    "maximum_unitarity_defect": 0.7500000000000002,
+    "passes": false,
+    "conclusion": "Reflection cannot be quotiented as ordinary gauge without destroying the nontrivial unitary winding. It must be retained as conjugate orientation covariance (or an orientation must be physically selected)."
+  },
+  "locality": {
+    "maximum_spectator_commutator_residual": 0.0,
+    "maximum_spectator_factorization_residual": 0.0,
+    "inherited_disjoint_support_residual": 0.0,
+    "pass": true
+  },
+  "sectors": [
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        0
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        0,
+        1
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        0,
+        2
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        0
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        1
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        1,
+        2
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        0
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        1
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        0,
+        0
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        0,
+        1
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        0,
+        2
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        1,
+        0
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        1,
+        1
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        1,
+        2
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        2,
+        0
+      ],
+      "residue": 1,
+      "chi": [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            -0.8660254037844387
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.4999999999999998,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7500000000000002
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        2,
+        1
+      ],
+      "residue": 0,
+      "chi": [
+        1.0,
+        0.0
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -0.0
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        1.0,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.0
+    },
+    {
+      "charge": [
+        2,
+        2
+      ],
+      "holonomy": [
+        2,
+        2
+      ],
+      "residue": 2,
+      "chi": [
+        -0.5000000000000003,
+        -0.8660254037844384
+      ],
+      "descended_orientation_twist": [
+        [
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            0.8660254037844384
+          ]
+        ]
+      ],
+      "incorrect_full_S3_scalar_average": [
+        -0.5000000000000002,
+        0.0
+      ],
+      "incorrect_average_unitarity_defect": 0.7499999999999998
+    }
+  ],
+  "decision": {
+    "cyclic_basepoint_is_auxiliary_gauge": true,
+    "physical_closed_operator_depends_on_cyclic_frame": false,
+    "auxiliary_counter_can_be_eliminated_after_closure": true,
+    "reflection_is_auxiliary_scalar_gauge": false,
+    "orientation_doublet_must_be_retained": true,
+    "durable_point_labels_needed_for_this_closed_operator": false,
+    "dynamical_rank6_frame_projector_needed_for_this_closed_operator": false,
+    "Wilson_wrap_cocycle_derived_from_CST_growth": false,
+    "physical_Dehn_twist_fully_derived": false,
+    "what_is_closed": "The frame-selection obstruction is removed for the closed winding: the three cyclic origins are gauge and disappear exactly.",
+    "remaining_crux": "The character-valued wrap cocycle was consistently descended but is still an installed sewing rule. It must be derived from the existing incidence, bicharacter, or associator data before the twist is fundamental.",
+    "next_gate": "Classify local C3-equivariant unitary qutrit seam transports compatible with character gluing and reflection. Determine whether those axioms force W_m^3=chi I or leave an independent cocycle choice."
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: six frames and all 81 sectors are exhausted exactly.",
+    "observable_well_defined": "CLEAN: the observable is the closed three-advance endomorphism after C3 chart transport and auxiliary trace.",
+    "smuggled_assumption": "CLEAN for descent, NOT DERIVED for dynamics: the Wilson wrap cocycle is explicitly retained as an input.",
+    "algorithm_artifact": "CLEAN: the answer is invariant under all three chart origins and counter preparations.",
+    "effect_size": "CLEAN: all pass statements are operator identities; the wrong full-S3 quotient has defect 3/4.",
+    "simplest_alternative": "CLEAN: treating reflection as gauge is tested directly and fails in all 48 nontrivial sectors.",
+    "falsifiability": "CLEAN: chart dependence, failed counter return, nonconjugate reflection, gluing failure, or spectator leakage would reject descent."
+  }
+}

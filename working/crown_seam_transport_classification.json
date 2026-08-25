@@ -1,0 +1,1159 @@
+{
+  "experiment": "classification of local C3-equivariant qutrit seam transports",
+  "scope": {
+    "sharp_seam_support": "|q> maps to a phase times |q+1>",
+    "reason": "The causal seam advances a sharp boundary cell to its next cell. Allowing an arbitrary circulant unitary would add quantum mixing not present in the seam geometry.",
+    "local_character_coupling": "link q has phase omega^(m r_q), r_q in Z3",
+    "allowed_gauge": "sector-compatible diagonal chart changes; gluing-compatible overall rephasings are also audited"
+  },
+  "analytic_classification": {
+    "gauge_invariant": "k = r0+r1+r2 mod 3",
+    "closed_transport": "W_m(r)^3 = omega^(k m) I",
+    "raw_link_character_assignments": 27,
+    "gauge_orbit_count": 3,
+    "gauge_orbits": [
+      {
+        "seed": [
+          0,
+          0,
+          0
+        ],
+        "members": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "size": 9,
+        "closed_character_indices": [
+          0
+        ],
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": [
+          0,
+          0,
+          1
+        ],
+        "members": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "size": 9,
+        "closed_character_indices": [
+          1
+        ],
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "seed": [
+          0,
+          0,
+          2
+        ],
+        "members": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "size": 9,
+        "closed_character_indices": [
+          2
+        ],
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "maximum_unitarity_residual": 3.3306690738754696e-16,
+    "maximum_closed_scalar_residual": 2.4279387088187486e-15,
+    "maximum_link_character_gluing_residual": 1.2412670766236366e-15,
+    "maximum_reflection_doublet_residual": 2.7755575615628914e-16,
+    "maximum_gluing_compatible_rephasing_change": 2.445012586343469e-15,
+    "rows": [
+      {
+        "link_exponents": [
+          0,
+          0,
+          0
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          0,
+          0,
+          1
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          0,
+          0,
+          2
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          0,
+          1,
+          0
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          0,
+          1,
+          1
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          0,
+          1,
+          2
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          0,
+          2,
+          0
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          0,
+          2,
+          1
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          0,
+          2,
+          2
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          1,
+          0,
+          0
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          1,
+          0,
+          1
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          1,
+          0,
+          2
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          1,
+          1,
+          0
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          1,
+          1,
+          1
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          1,
+          1,
+          2
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          1,
+          2,
+          0
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          1,
+          2,
+          1
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          1,
+          2,
+          2
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          0,
+          0
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          0,
+          1
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          2,
+          0,
+          2
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          1,
+          0
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      },
+      {
+        "link_exponents": [
+          2,
+          1,
+          1
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          1,
+          2
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          2,
+          0
+        ],
+        "closed_character_index_k": 1,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.4999999999999998,
+            0.8660254037844387
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          1
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          2,
+          1
+        ],
+        "closed_character_index_k": 2,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            -0.5000000000000003,
+            -0.8660254037844384
+          ],
+          [
+            -0.4999999999999992,
+            0.8660254037844389
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          2
+        ],
+        "is_trivial_closed_response": false,
+        "is_faithful_residue_response": true
+      },
+      {
+        "link_exponents": [
+          2,
+          2,
+          2
+        ],
+        "closed_character_index_k": 0,
+        "closed_phases_m012": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "gauge_orbit_size": 9,
+        "canonical_wrap_representative": [
+          0,
+          0,
+          0
+        ],
+        "is_trivial_closed_response": true,
+        "is_faithful_residue_response": false
+      }
+    ]
+  },
+  "broader_discrete_control": {
+    "all_cube_root_link_tables": 19683,
+    "closed_normalization_and_gluing_survivors": 2187,
+    "survivors_by_k": {
+      "0": 729,
+      "1": 729,
+      "2": 729
+    },
+    "linkwise_character_gluing_survivors": 27,
+    "conclusion": "Weak closed gluing leaves 2187 representatives, but they collapse to the same three invariant products. Requiring each local link to couple as a character gives 27 representatives and still exactly three gauge classes."
+  },
+  "selectors": {
+    "base_axioms": {
+      "conditions": [
+        "sharp local advance",
+        "unitarity",
+        "C3 chart covariance",
+        "character gluing",
+        "reflection conjugation",
+        "spectator locality"
+      ],
+      "surviving_k": [
+        0,
+        1,
+        2
+      ],
+      "forces_desired_k1": false
+    },
+    "faithful_Wilson_response": {
+      "condition": "m -> k m is injective, equivalently a nonzero Wilson residue is detected",
+      "surviving_k": [
+        1,
+        2
+      ],
+      "unoriented_equivalence_classes": 1,
+      "status": "new bridge principle; not implied by locality or sewing"
+    },
+    "candidate_ribbon_balancing": {
+      "candidate_monodromy": "B((c,h),(c',h'))=omega^(c.h'+c'.h)",
+      "rows": [
+        {
+          "k": 0,
+          "equations": 6561,
+          "violations": 4320,
+          "maximum_residual": 1.7320508075688776,
+          "passes_candidate_ribbon_balancing": false
+        },
+        {
+          "k": 1,
+          "equations": 6561,
+          "violations": 0,
+          "maximum_residual": 1.2412670766236366e-15,
+          "passes_candidate_ribbon_balancing": true
+        },
+        {
+          "k": 2,
+          "equations": 6561,
+          "violations": 4320,
+          "maximum_residual": 1.7320508075688776,
+          "passes_candidate_ribbon_balancing": false
+        }
+      ],
+      "surviving_k": [
+        1
+      ],
+      "status": "selects k=1 exactly, but the full mutual braiding and the ribbon identification have not been derived as CST cylinder observables"
+    }
+  },
+  "cross_checks": {
+    "previous_groupoid_descent_pass": true,
+    "previous_Wilson_read_detects_nontrivial_phases": true,
+    "previous_Wilson_read_scope": {
+      "same_conserved_vertex_interface": true,
+      "hidden_cycle_decoration_distinct": true,
+      "some_characters_detect_cycle_holonomy": true,
+      "every_nontrivial_character_detects_every_flow": false,
+      "connection_gauge_tests_pass": true,
+      "antiunitary_conjugation_passes": true,
+      "maxima_exchange_conjugates_phase": true,
+      "spacelike_weyl_sewing_passes": true,
+      "O6_average_exactly_recovers_previous_kernel": true,
+      "previous_interface_label_equals_wilson_exponent_derived": false,
+      "interface_kernel_is_strongly_positive": true,
+      "decoration_sensitive_interface_phase_found": true,
+      "unique_matter_character_derived_from_causal_order": false,
+      "geometry_backreaction_found": false,
+      "full_cylinder_consistency_proved": false
+    },
+    "existing_CST_selects_full_top_center_label": false,
+    "center_label_control": {},
+    "quantum_double_dictionary_physical_T_derived": false,
+    "dictionary_control": {
+      "public_Weyl_algebra_has_exact_D_Z3_R_ratio_skeleton": true,
+      "full_public_Wilson_ledgers_have_exact_D_Z3_squared_label_and_evaluation_skeleton": true,
+      "compensator_is_a_D_Z3_sized_character_quotient": true,
+      "one_unique_quantum_double_identification_is_selected": false,
+      "physical_modular_S_is_derived_from_CST_cylinders": false,
+      "physical_ribbon_T_is_derived_from_causal_exchange": false,
+      "full_Drinfeld_center_equivalence_is_proved": false,
+      "quantum_double_shaped_kinematic_skeleton_is_certified": true,
+      "claim_upgrade_to_full_quantum_double_is_licensed": false,
+      "proceed_to_twisted_propagator_cylinder_as_independent_gate": true
+    },
+    "interpretation": "The three seam classes are a parallel Z3 extension ambiguity, not proven to be identical to the full-top central label. Existing CST support data likewise fail to select the latter."
+  },
+  "locality": {
+    "maximum_spectator_commutator_residual": 0.0,
+    "all_three_classes_local": true
+  },
+  "decision": {
+    "base_seam_axioms_force_wrap_cocycle": false,
+    "number_of_oriented_gauge_classes": 3,
+    "number_of_unoriented_classes": 2,
+    "unoriented_classes": [
+      "trivial k=0",
+      "nontrivial conjugate pair k=+/-1"
+    ],
+    "continuous_freedom_remains": false,
+    "desired_nontrivial_class_is_unique_up_to_orientation": true,
+    "faithful_response_would_select_nontrivial_class": true,
+    "faithful_response_is_current_CST_theorem": false,
+    "candidate_ribbon_balancing_would_select_k1": true,
+    "candidate_ribbon_balancing_is_current_CST_theorem": false,
+    "physical_Dehn_twist_fully_derived": false,
+    "verdict": "Locality, unitarity, C3 descent, gluing and reflection quantize the seam extension to three classes but do not exclude the trivial one. Up to orientation only one binary bridge choice remains: does the closed causal winding faithfully read Wilson holonomy or ignore it?",
+    "recommended_next_test": "Attempt to derive the candidate mutual monodromy from a linked pair of CST cylinders. If that succeeds, ribbon balancing fixes k=1. If it cannot be derived independently, stop and report faithful Wilson winding as the one explicit bridge postulate of the toy model."
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: the invariant product and three classes follow analytically and are exhaustively enumerated.",
+    "observable_well_defined": "CLEAN: k is the chart-gauge-invariant relative phase of the closed winding.",
+    "smuggled_assumption": "CLEAN: faithful response and ribbon balancing are tested as optional selectors and not treated as inherited laws.",
+    "algorithm_artifact": "CLEAN: no fitting, sampling, or birth ordering enters.",
+    "effect_size": "CLEAN: this is an exact discrete classification, not a numerical trend.",
+    "simplest_alternative": "CLEAN: the trivial seam k=0 is retained and is the decisive control.",
+    "falsifiability": "CLEAN: a fourth gauge class, failure of reflection/gluing, or a base axiom excluding k=0 would overturn the result."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "experiment": "exact rational lift of stage-8 surviving affine line",
+  "target_line": "f_compact + 2 d2 - 2 d3 + a d1",
+  "solve": {
+    "consistent": true,
+    "unknown_count": 14312,
+    "pivot_count": 14031,
+    "free_dimension": 281,
+    "maximum_pivot_row_width": 74
+  },
+  "linear_audit": {
+    "base_residual_count": 0,
+    "direction_residual_count": 0
+  },
+  "base_solution_summary": {
+    "nonzero_class_count": 425,
+    "nonzero_new_stage8_class_count": 392,
+    "maximum_absolute_value": "9",
+    "maximum_numerator_bits": 4,
+    "maximum_denominator_bits": 1,
+    "new_minimum_stage_histogram": {
+      "8": 392
+    }
+  },
+  "direction_solution_summary": {
+    "nonzero_class_count": 39,
+    "nonzero_new_stage8_class_count": 37,
+    "maximum_absolute_value": "3",
+    "maximum_numerator_bits": 2,
+    "maximum_denominator_bits": 1,
+    "new_minimum_stage_histogram": {
+      "8": 37
+    }
+  },
+  "nonlinear_degree_three_interpolation": {
+    "points": [
+      {
+        "a": -1,
+        "comparison_count": 68417,
+        "violation_count": 3,
+        "maximum_residual_numerator": 2,
+        "first_witness": {
+          "parent_mask": 8826666620,
+          "support_A": 79,
+          "support_B": 95,
+          "residual": [
+            "0",
+            "-1",
+            "0"
+          ]
+        }
+      },
+      {
+        "a": 0,
+        "comparison_count": 68417,
+        "violation_count": 5,
+        "maximum_residual_numerator": 2,
+        "first_witness": {
+          "parent_mask": 2216439856764,
+          "support_A": 31,
+          "support_B": 63,
+          "residual": [
+            "0",
+            "-1",
+            "0"
+          ]
+        }
+      },
+      {
+        "a": 1,
+        "comparison_count": 68417,
+        "violation_count": 5,
+        "maximum_residual_numerator": 2,
+        "first_witness": {
+          "parent_mask": 2216439856764,
+          "support_A": 31,
+          "support_B": 63,
+          "residual": [
+            "0",
+            "-2",
+            "0"
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "comparison_count": 68417,
+        "violation_count": 5,
+        "maximum_residual_numerator": 3,
+        "first_witness": {
+          "parent_mask": 2216439856764,
+          "support_A": 31,
+          "support_B": 63,
+          "residual": [
+            "0",
+            "-3",
+            "0"
+          ]
+        }
+      },
+      {
+        "a": 3,
+        "comparison_count": 68417,
+        "violation_count": 5,
+        "maximum_residual_numerator": 4,
+        "first_witness": {
+          "parent_mask": 2216439856764,
+          "support_A": 31,
+          "support_B": 63,
+          "residual": [
+            "0",
+            "-4",
+            "0"
+          ]
+        }
+      }
+    ],
+    "passing_parameter_values": [],
+    "all_points_pass": false
+  },
+  "symbolic_nonlinear_line_audit": {
+    "comparison_count": 68417,
+    "nonzero_polynomial_comparison_count": 5,
+    "nonzero_residual_polynomial_count": 5,
+    "residual_degree_histogram": {
+      "0": 3,
+      "1": 2
+    },
+    "common_polynomial_gcd": "1",
+    "common_root_exists": false,
+    "first_witness": {
+      "parent_mask": 2216439856764,
+      "support_A": 31,
+      "support_B": 63,
+      "residual_coefficient_rows": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  },
+  "decision": {
+    "exact_rational_affine_line_lift_exists": true,
+    "all_linear_rows_pass": true,
+    "entire_line_passes_nonlinear_sewing": false,
+    "free_zero_lift_has_selected_nonlinear_point": false,
+    "all_depth_law_proved": false
+  }
+}

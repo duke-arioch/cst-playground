@@ -1,0 +1,59 @@
+{
+  "model": {
+    "field": "F3",
+    "presentation_dimension": 3,
+    "physical_dimension": 2,
+    "presentation_states": 27,
+    "physical_states": 9
+  },
+  "chain_addition": {
+    "rank_two_boundary_maps_exhausted": 624,
+    "closed_kernel_sizes_seen": [
+      3
+    ],
+    "boundary_additivity_residual": 0,
+    "append_order_residual": 0,
+    "parenthesization_residual": 0,
+    "nonassociative_counterexample": {
+      "records": [
+        0,
+        0,
+        1
+      ],
+      "left_parenthesization": 2,
+      "right_parenthesization": 1
+    }
+  },
+  "cech_descent": {
+    "surjective_presentations_exhausted": 624,
+    "descending_linear_read_histogram": {
+      "9": 624
+    },
+    "expected_descending_reads_per_presentation": 9,
+    "factorization_equivalence_failures": 0,
+    "fold_coisometry_residual": 2.220446049250313e-16,
+    "physical_effect_pullback_residual": 2.220446049250313e-16,
+    "lifted_instrument_completeness_residual": 1.33226763044632e-15,
+    "gauge_effect_residual": 0.0,
+    "descended_publication_survival": 1.0,
+    "representative_publication_survival": 0.3333333333333333,
+    "representative_publication_leakage": 0.6666666666666667
+  },
+  "bell_locality": {
+    "random_entangled_states_checked": 40,
+    "reduced_state_probability_residual": 1.1102230246251565e-16,
+    "spectator_unitary_residual": 5.551115123125783e-17,
+    "nonfactor_effect_validity_margin": 0.14999999999999974,
+    "same_core_probability_minus": 0.31666666666666665,
+    "same_core_probability_plus": 0.5166666666666666,
+    "same_core_probability_difference": 0.19999999999999996,
+    "bell_ratio_shift": 0.6055508830950376,
+    "factorization_defect_frobenius": 0.4242640687119285
+  },
+  "gates": {
+    "chain_addition": true,
+    "cech_descent": true,
+    "bell_locality": true
+  },
+  "all_gates_pass": true
+}

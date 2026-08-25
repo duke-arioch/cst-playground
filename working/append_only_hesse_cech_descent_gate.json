@@ -1,0 +1,219 @@
+{
+  "experiment": "S3-natural descent of a terminal Hesse comparison through the triple-cover Cech quotient",
+  "closed_ledger": {
+    "definition": "(k0,k1,k2) in (F3^2)^3 with k0+k1+k2=0",
+    "history_count": 81,
+    "edge_cycle_count": 81,
+    "edge_boundary_residual": 0
+  },
+  "rejected_marked_product_read": {
+    "definition": "Q_Hesse(k0) tensor Q_Hesse(k1), selecting top 2 as dependent",
+    "coisometry_residual": 2.2204706289701803e-16,
+    "maximum_S3_covariance_defect": 0.1909406539564934,
+    "symmetry_rows": [
+      {
+        "permutation": [
+          0,
+          1,
+          2
+        ],
+        "intertwining_residual": 6.938893903907228e-17,
+        "effect_invariance_residual": 0.0,
+        "best_output_unitarity_defect": 4.440892098500626e-16
+      },
+      {
+        "permutation": [
+          0,
+          2,
+          1
+        ],
+        "intertwining_residual": 0.1909406539564934,
+        "effect_invariance_residual": 0.09622504486493766,
+        "best_output_unitarity_defect": 0.8750000000000001
+      },
+      {
+        "permutation": [
+          1,
+          0,
+          2
+        ],
+        "intertwining_residual": 6.938893903907228e-17,
+        "effect_invariance_residual": 2.7755575615628914e-17,
+        "best_output_unitarity_defect": 4.440892098500626e-16
+      },
+      {
+        "permutation": [
+          1,
+          2,
+          0
+        ],
+        "intertwining_residual": 0.1909406539564934,
+        "effect_invariance_residual": 0.09622504486493766,
+        "best_output_unitarity_defect": 0.8750000000000001
+      },
+      {
+        "permutation": [
+          2,
+          0,
+          1
+        ],
+        "intertwining_residual": 0.1909406539564934,
+        "effect_invariance_residual": 0.09622504486493766,
+        "best_output_unitarity_defect": 0.8750000000000001
+      },
+      {
+        "permutation": [
+          2,
+          1,
+          0
+        ],
+        "intertwining_residual": 0.1909406539564934,
+        "effect_invariance_residual": 0.09622504486493766,
+        "best_output_unitarity_defect": 0.8750000000000001
+      }
+    ]
+  },
+  "alternating_quotient": {
+    "definition": "d(k0,k1,k2)=k0-k1; cyclic differences coincide in F3",
+    "kernel": "diagonal common mode {(t,t,t): t in F3^2}",
+    "kernel_size": 9,
+    "fiber_sizes": {
+      "0,0": 9,
+      "0,1": 9,
+      "0,2": 9,
+      "1,0": 9,
+      "1,1": 9,
+      "1,2": 9,
+      "2,0": 9,
+      "2,1": 9,
+      "2,2": 9
+    },
+    "fold_coisometry_residual": 3.3306690738754696e-16,
+    "diagonal_translation_residual": 0.0,
+    "decoration_chart_count": 48,
+    "maximum_chart_transport_residual": 0.0
+  },
+  "Hesse_descent": {
+    "quotient_coisometry_residual": 4.440892098500626e-16,
+    "maximum_effect_invariance_residual": 2.478893377259149e-17,
+    "symmetry_rows": [
+      {
+        "permutation": [
+          0,
+          1,
+          2
+        ],
+        "parity": "even",
+        "output": "identity",
+        "intertwining_residual": 0.0,
+        "effect_invariance_residual": 0.0
+      },
+      {
+        "permutation": [
+          0,
+          2,
+          1
+        ],
+        "parity": "odd",
+        "output": "minus qutrit parity",
+        "intertwining_residual": 9.309503074677274e-17,
+        "effect_invariance_residual": 2.478893377259149e-17
+      },
+      {
+        "permutation": [
+          1,
+          0,
+          2
+        ],
+        "parity": "odd",
+        "output": "minus qutrit parity",
+        "intertwining_residual": 9.309503074677274e-17,
+        "effect_invariance_residual": 2.478893377259149e-17
+      },
+      {
+        "permutation": [
+          1,
+          2,
+          0
+        ],
+        "parity": "even",
+        "output": "identity",
+        "intertwining_residual": 0.0,
+        "effect_invariance_residual": 6.946939742154926e-18
+      },
+      {
+        "permutation": [
+          2,
+          0,
+          1
+        ],
+        "parity": "even",
+        "output": "identity",
+        "intertwining_residual": 0.0,
+        "effect_invariance_residual": 6.946939742154926e-18
+      },
+      {
+        "permutation": [
+          2,
+          1,
+          0
+        ],
+        "parity": "odd",
+        "output": "minus qutrit parity",
+        "intertwining_residual": 9.309503074677274e-17,
+        "effect_invariance_residual": 2.478893377259149e-17
+      }
+    ],
+    "fiber_pulled_effect_residual": 8.777083671441753e-17,
+    "Bargmann_phase": 1.0471975511965972,
+    "Bargmann_magnitude": 0.004629629629629628
+  },
+  "coefficient_field_audit": [
+    {
+      "prime": 2,
+      "dimension_Hom(top_zero_sum, sign)": 0
+    },
+    {
+      "prime": 3,
+      "dimension_Hom(top_zero_sum, sign)": 1
+    },
+    {
+      "prime": 5,
+      "dimension_Hom(top_zero_sum, sign)": 0
+    },
+    {
+      "prime": 7,
+      "dimension_Hom(top_zero_sum, sign)": 0
+    }
+  ],
+  "checks": {
+    "all_81_closed_histories_are_distinct_edge_cycles": true,
+    "marked_product_Hesse_is_coisometry_but_not_S3_covariant": true,
+    "alternating_fold_is_coisometry": true,
+    "alternating_Hesse_quotient_is_coisometry": true,
+    "quotient_label_transforms_only_by_top_parity": true,
+    "all_S3_top_actions_have_exact_boundary_intertwiners": true,
+    "unlabeled_Hesse_effect_is_S3_invariant": true,
+    "kernel_is_exactly_diagonal_common_mode": true,
+    "diagonal_common_mode_is_coherently_quotiented": true,
+    "all_48_decoration_charts_give_same_physical_read": true,
+    "Hesse_effect_and_pi_over_3_phase_survive_on_fibers": true,
+    "sign_quotient_is_characteristic_three_specific_in_prime_scan": true
+  },
+  "premortem": {
+    "analytical_test_first": "exact S3 module map plus finite coisometry/intertwiner identities",
+    "observable": "S3 invariance of the pulled-back effect and exact output covariance",
+    "smuggled_assumption": "the Hesse fiducial remains additional boundary structure; only its domain and symmetry transport are derived",
+    "algorithm_artifact": "all 81 histories, six top permutations, 48 decoration charts, and four prime fields are exhausted",
+    "effect_size": "exact coisometry and full pi/3 aggregate-fiber phase",
+    "simplest_alternative": "modular S3 representation theory explains the descent",
+    "falsifier": "a nonzero S3 intertwining residual or failure of the diagonal-kernel fold"
+  },
+  "decision": {
+    "terminal_Hesse_read_descends_without_preferred_top_pair_or_tree": true,
+    "descent_uses_characteristic_three_alternating_quotient": true,
+    "Hesse_fiducial_derived_from_CST": false,
+    "contradicts_prior_sharp_parent_pullback_obstruction": false,
+    "next_gate": "test the alternating quotient on four or more automorphic tops; determine whether characteristic/top-count matching generalizes or whether the S3 success is exceptional"
+  }
+}

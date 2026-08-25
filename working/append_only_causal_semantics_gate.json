@@ -1,0 +1,174 @@
+{
+  "experiment": "causal semantics of peer and nested register assignments for the triple-top decorated growth kernel",
+  "event_order": [
+    "a0",
+    "a1",
+    "a2",
+    "x",
+    "y",
+    "z"
+  ],
+  "peer_K33_causet": {
+    "generating_relations": [
+      [
+        "a0",
+        "x"
+      ],
+      [
+        "a0",
+        "y"
+      ],
+      [
+        "a0",
+        "z"
+      ],
+      [
+        "a1",
+        "x"
+      ],
+      [
+        "a1",
+        "y"
+      ],
+      [
+        "a1",
+        "z"
+      ],
+      [
+        "a2",
+        "x"
+      ],
+      [
+        "a2",
+        "y"
+      ],
+      [
+        "a2",
+        "z"
+      ]
+    ],
+    "invariants": {
+      "events": 6,
+      "comparable_pairs": 9,
+      "Hasse_edges": 9,
+      "height": 2,
+      "minimal_events": 3,
+      "maximal_events": 3,
+      "automorphisms": 36,
+      "linear_extensions": 36
+    },
+    "top_growth_orders": 6,
+    "top_swap_x_y_is_automorphism": true
+  },
+  "causally_nested_causet": {
+    "extra_relation": [
+      "y",
+      "z"
+    ],
+    "invariants": {
+      "events": 6,
+      "comparable_pairs": 10,
+      "Hasse_edges": 7,
+      "height": 3,
+      "minimal_events": 3,
+      "maximal_events": 2,
+      "automorphisms": 6,
+      "linear_extensions": 18
+    },
+    "top_growth_orders": 3,
+    "top_swap_x_y_is_automorphism": false
+  },
+  "isomorphism_audit": {
+    "all_6_factorial_bijections_checked": 720,
+    "peer_to_nested_isomorphism_count": 0,
+    "isomorphic": false,
+    "distinguishing_invariants": {
+      "comparable_pairs": [
+        9,
+        10
+      ],
+      "height": [
+        2,
+        3
+      ],
+      "maximal_events": [
+        3,
+        2
+      ]
+    }
+  },
+  "decoration_transport": {
+    "correct_covariance_equation": "L(x,y,z)=R(y,x,z)",
+    "incorrect_extra_equation": "L(x,y,z)=R(x,y,z)",
+    "open_decoration_triples_exhausted": 729,
+    "closed_decorated_histories_exhausted": 81,
+    "sample_results": [
+      {
+        "kernel": "all_equal",
+        "proper_top_swap_transport_residual": 0.0,
+        "wrong_fixed_decoration_Frobenius_defect": 0.0,
+        "six_peer_growth_path_residual": 0.0,
+        "decorated_S3_orbit_amplitude_residual": 0.0
+      },
+      {
+        "kernel": "all_distinct",
+        "proper_top_swap_transport_residual": 0.0,
+        "wrong_fixed_decoration_Frobenius_defect": 1.4999999999999998,
+        "six_peer_growth_path_residual": 0.0,
+        "decorated_S3_orbit_amplitude_residual": 0.0
+      },
+      {
+        "kernel": "independent_Haar",
+        "proper_top_swap_transport_residual": 0.0,
+        "wrong_fixed_decoration_Frobenius_defect": 1.6653345369377348e-16,
+        "six_peer_growth_path_residual": 0.0,
+        "decorated_S3_orbit_amplitude_residual": 0.0
+      },
+      {
+        "kernel": "generic_real",
+        "proper_top_swap_transport_residual": 0.0,
+        "wrong_fixed_decoration_Frobenius_defect": 1.178460969082651,
+        "six_peer_growth_path_residual": 0.0,
+        "decorated_S3_orbit_amplitude_residual": 0.0
+      },
+      {
+        "kernel": "phase_twisted",
+        "proper_top_swap_transport_residual": 0.0,
+        "wrong_fixed_decoration_Frobenius_defect": 2.25,
+        "six_peer_growth_path_residual": 0.0,
+        "decorated_S3_orbit_amplitude_residual": 0.0
+      }
+    ],
+    "maximum_proper_transport_residual": 0.0,
+    "maximum_wrong_fixed_decoration_defect": 2.25
+  },
+  "discrete_general_covariance": {
+    "peer_top_orders_per_history": 6,
+    "history_order_comparisons": 2430,
+    "maximum_growth_path_residual": 0.0,
+    "maximum_decorated_orbit_residual": 0.0,
+    "interpretation": "all CP1 kernels assign the same amplitude to every natural growth path of a fixed decorated K3,3 causet"
+  },
+  "semantic_fork": {
+    "causal_reanchoring": "if y must be in z's precursor, adding y<z changes the poset; peer and nested diagrams are not alternative labelings",
+    "register_reanchoring_only": "if both reads live on the peer K3,3 interface, x<->y is an automorphism and decorations must be transported; proper covariance holds for every kernel"
+  },
+  "premortem": {
+    "analytical_test_first": "height and comparable-pair counts already distinguish the causally nested poset before exhaustive isomorphism",
+    "observable": "unlabeled decorated causets are compared with event-attached decorations transported",
+    "smuggled_assumption": "holding decorations fixed while swapping their event anchors is identified as the source of the false Haar selection",
+    "algorithm_artifact": "all bijections, linear extensions, top orders, and finite decorations are exhausted",
+    "effect_size": "all valid covariance residuals vanish exactly",
+    "simplest_alternative": "the peer and nested formulas encode different causal/read markings rather than a missed dynamical identity",
+    "falsifier": "a peer-nested poset isomorphism or nonzero properly transported path residual would restore a selection constraint"
+  },
+  "gates": {
+    "causal_peer_and_nested_diagrams_are_not_isomorphic": true,
+    "register_anchor_swap_is_peer_but_not_nested_automorphism": true,
+    "proper_decoration_transport_covariance_holds_for_all_kernels": true,
+    "fixed_decoration_raw_coassociativity_is_strictly_stronger": true,
+    "all_CP1_kernels_satisfy_peer_discrete_general_covariance": true
+  },
+  "all_gates_pass": true,
+  "decision": "raw peer-to-nested coassociativity is not derived by causal-set general covariance: causal reanchoring changes the poset, while pure register reanchoring requires decoration transport and then every CP1 kernel is covariant; the surviving parameters are genuine local couplings unless a new context-free append axiom is adopted"
+}

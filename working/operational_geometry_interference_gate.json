@@ -1,0 +1,271 @@
+{
+  "experiment": "calibrated operational geometry-interference gate",
+  "preregistered_rule": {
+    "one_way_theorem": "a difference written into an orthogonal retained record has zero history interference",
+    "corrected_converse": "an unread difference is eligible for interference but need not interfere unless a physical comparison map gives nonzero overlap",
+    "falsifier_read_side": "nonzero offdiagonal between branches carrying orthogonal certified records",
+    "falsifier_unread_side": "zero or gauge-dependent overlap after a certified filling/comparison map predicts one fixed nonzero value"
+  },
+  "calibrations": {
+    "retained_record_CST": {
+      "history_count": 81,
+      "total_measure": 0.9999999999999987,
+      "maximum_offdiagonal": 0.0,
+      "coherent_eraser_maximum_offdiagonal": 0.05090929941789751,
+      "coherent_eraser_phase_gauge_range": 3.258754359857346,
+      "interpretation": "orthogonal public record forces exact fine-history decoherence; coherent erasure is gauge dependent"
+    },
+    "decorated_diamond_CST": {
+      "same_final_geometry": true,
+      "same_interface_order_pairs": 9,
+      "nonzero_interference_sectors": 3,
+      "zero_interference_sectors": 6,
+      "overlap_values": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          -1.850371707708594e-17,
+          1.1102230246251565e-16
+        ],
+        [
+          -1.850371707708594e-17,
+          1.1102230246251565e-16
+        ],
+        [
+          -3.700743415417188e-17,
+          1.1102230246251565e-16
+        ],
+        [
+          -0.5,
+          1.6653345369377348e-16
+        ],
+        [
+          0.0,
+          1.1102230246251565e-16
+        ],
+        [
+          -5.551115123125783e-17,
+          1.1102230246251565e-16
+        ],
+        [
+          -3.700743415417188e-17,
+          1.1102230246251565e-16
+        ],
+        [
+          -0.5,
+          1.6653345369377348e-16
+        ]
+      ],
+      "maximum_parent_pullback_residual": 5.721958498152797e-17,
+      "interpretation": "the birth-order difference is unrecorded, yet six of nine interface sectors are dynamically orthogonal"
+    },
+    "cross_arm": {
+      "E1_sphere": {
+        "all_checks_passed": true,
+        "nonzero_cross_term": 47.36068,
+        "filling_span_rank": 1,
+        "metric_adjoint_consistency": true,
+        "interpretation": "same-boundary fillings are coherently identified in the sphere sector"
+      },
+      "E2_torus": {
+        "all_checks_passed": true,
+        "categories_with_rank_two_filling_span": 3,
+        "categories_with_exact_metric_consistency": 3,
+        "filling_span_rank": 2,
+        "interpretation": "the torus retains a conserved filling/charge distinction rather than rank-one filling independence"
+      }
+    }
+  },
+  "minimal_distinct_geometry_target": {
+    "causets": [
+      {
+        "name": "three_chain",
+        "vertices": [
+          0,
+          1,
+          2
+        ],
+        "covers": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "transitive_relation": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "relation_count": 3,
+        "minimal_elements": [
+          0
+        ],
+        "maximal_elements": [
+          2
+        ],
+        "rank_profile": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "two_parent_V",
+        "vertices": [
+          0,
+          1,
+          2
+        ],
+        "covers": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "transitive_relation": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "relation_count": 2,
+        "minimal_elements": [
+          0,
+          1
+        ],
+        "maximal_elements": [
+          2
+        ],
+        "rank_profile": [
+          2,
+          1
+        ]
+      }
+    ],
+    "same_one_point_future_boundary": true,
+    "same_trivial_boundary_decoration": true,
+    "nonisomorphic_witness": {
+      "different_relation_counts": true,
+      "different_rank_profiles": true
+    },
+    "full_append_only_stem_is_orthogonal_record": true,
+    "full_record_gram": [
+      [
+        0.4999999999999999,
+        0.0
+      ],
+      [
+        0.0,
+        0.4999999999999999
+      ]
+    ],
+    "full_record_gram_rank": 2,
+    "full_record_maximum_offdiagonal": 0.0,
+    "growth_metric_pullback_residual": 2.220446049250313e-16,
+    "boundary_eraser_rows": [
+      {
+        "phase_index": 0,
+        "phase": [
+          1.0,
+          0.0
+        ],
+        "selected_probability": 0.9999999999999996,
+        "complement_probability": 0.0,
+        "completed_total_probability": 0.9999999999999996,
+        "coisometry_residual": 2.220446049250313e-16,
+        "completed_unitarity_residual": 2.220446049250313e-16,
+        "selected_history_offdiagonal": [
+          0.24999999999999992,
+          0.0
+        ]
+      },
+      {
+        "phase_index": 1,
+        "phase": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "selected_probability": 0.24999999999999994,
+        "complement_probability": 0.7499999999999997,
+        "completed_total_probability": 0.9999999999999997,
+        "coisometry_residual": 2.220446049250313e-16,
+        "completed_unitarity_residual": 2.220446049250313e-16,
+        "selected_history_offdiagonal": [
+          -0.1249999999999999,
+          -0.2165063509461096
+        ]
+      },
+      {
+        "phase_index": 2,
+        "phase": [
+          -0.5000000000000004,
+          -0.8660254037844385
+        ],
+        "selected_probability": 0.24999999999999972,
+        "complement_probability": 0.7499999999999999,
+        "completed_total_probability": 0.9999999999999996,
+        "coisometry_residual": 1.1102230246251565e-16,
+        "completed_unitarity_residual": 1.1102230246251565e-16,
+        "selected_history_offdiagonal": [
+          -0.12500000000000006,
+          0.21650635094610954
+        ]
+      }
+    ],
+    "all_boundary_erasers_metric_compatible": true,
+    "selected_probability_range_over_F3_phases": 0.7499999999999998,
+    "canonical_eraser_selected_by_metric_adjoint_consistency": false,
+    "comparison_2_morphism_between_distinct_final_causets_present": false
+  },
+  "operational_classification": {
+    "recorded_difference": "exactly decoherent on the physical history algebra",
+    "unread_without_comparison": "no selected cross term; a coherent eraser is additional boundary data",
+    "unread_with_rank_one_comparison": "interferes, as in E1 sphere filling independence",
+    "unread_with_conserved_sector": "partially separates into a higher-rank Gram space, as in E2 torus",
+    "unread_and_dynamically_orthogonal": "zero overlap remains possible, as six decorated-diamond sectors demonstrate"
+  },
+  "decision": {
+    "interference_implies_unread": true,
+    "unread_implies_interference": false,
+    "full_append_only_cst_stems_of_different_geometry_interfere": false,
+    "uniform_metric_adjoint_selects_boundary_eraser": false,
+    "existing_growth_2_functor_compares_distinct_final_objects": false,
+    "current_architecture_is_finite_quantum_geometry": false,
+    "current_architecture_is_quantum_process_on_fixed_or_same_interface_geometry": true,
+    "missing_structure": "a canonical boundary/coarse-graining functor that identifies buried geometry, carries a uniform metric, and fixes relative filling phases",
+    "verdict": "The calibrated gate resolves the proposed biconditional asymmetrically. Certified records force decoherence, but unreadness alone does not create interference. Distinct append-only causets remain orthogonal full-stem records. Coherently identifying their common future boundary is possible through a family of equally metric-compatible erasers, so it is new boundary dynamics rather than a consequence of projective consistency.",
+    "declared_next_target": "dynamics selection: derive the physical read/coarse-graining functor and its metric before applying consistency-pinning or an entropic action"
+  },
+  "premortem": {
+    "analytical_test_first": "FLAG RESOLVED: a pair of three-event causets decides the record/coarse-graining issue.",
+    "observable_well_defined": "CLEAN: branch Gram overlap is separated from postselected eraser probability.",
+    "smuggled_assumption": "CLEAN: no boundary eraser or filling identification is declared physical without selection.",
+    "algorithm_artifact": "CLEAN: exact two-dimensional linear algebra plus rerun known-answer engines.",
+    "effect_size": "CLEAN: zero record overlap and the 3/4 eraser probability range are exact.",
+    "simplest_alternative": "SURVIVES: apparent cross-geometry interference is explained by a chosen coherent eraser.",
+    "falsifiability": "CLEAN: a canonical CST comparison map with gauge-invariant nonzero overlap would reverse the target verdict."
+  }
+}

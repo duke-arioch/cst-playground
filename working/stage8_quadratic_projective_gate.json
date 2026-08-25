@@ -1,0 +1,130 @@
+{
+  "experiment": "stage-8 projective extension of quadratic reader-current family",
+  "parent_counts": {
+    "4": 1,
+    "5": 5,
+    "6": 32,
+    "7": 243,
+    "8": 2315
+  },
+  "source_class_count": 15934,
+  "target_stage7_class_count": 1622,
+  "new_stage8_class_count": 14312,
+  "active_new_stage8_class_count": 14312,
+  "stage8_locality_row_count": 54264,
+  "stage8_linear_sewing_row_count": 67000,
+  "natural_formula_continuation": {
+    "compact": {
+      "violation_count": 4411,
+      "maximum_absolute_residual": "439/91"
+    },
+    "direction_1": {
+      "violation_count": 347,
+      "maximum_absolute_residual": "167/195"
+    },
+    "direction_2": {
+      "violation_count": 4134,
+      "maximum_absolute_residual": "629/342"
+    },
+    "direction_3": {
+      "violation_count": 16958,
+      "maximum_absolute_residual": "212/91"
+    }
+  },
+  "natural_surviving_line_continuation": {
+    "candidate_a_value_count": 86,
+    "candidate_a_values_sample": [
+      "-142",
+      "-181/9",
+      "-145/8",
+      "-325/18",
+      "-257/15",
+      "-257/16",
+      "-197/13",
+      "-226/15",
+      "-43/3",
+      "-170/13",
+      "-145/12",
+      "-142/13"
+    ],
+    "zero_slope_inconsistent_row_count": 17647,
+    "unchanged_quadratic_formula_extension_exists": false,
+    "selected_a": null
+  },
+  "modular_projective_rank_audit": [
+    {
+      "prime": 1000000007,
+      "new_class_rank": 14031,
+      "new_plus_compact_rank": 14032,
+      "new_plus_direction_rank": 14033,
+      "fully_augmented_rank": 14033,
+      "compact_formula_extends": false,
+      "some_quadratic_family_point_extends": true,
+      "projective_direction_dimension": 1
+    },
+    {
+      "prime": 1000000009,
+      "new_class_rank": 14031,
+      "new_plus_compact_rank": 14032,
+      "new_plus_direction_rank": 14033,
+      "fully_augmented_rank": 14033,
+      "compact_formula_extends": false,
+      "some_quadratic_family_point_extends": true,
+      "projective_direction_dimension": 1
+    }
+  ],
+  "modular_tail_constraints": [
+    {
+      "prime": 1000000007,
+      "new_pivot_count": 14031,
+      "tail_constraint_rank": 2,
+      "rationally_reconstructed_constraints": [
+        {
+          "__direction_2": "1",
+          "__compact_constant": "-2"
+        },
+        {
+          "__direction_3": "1",
+          "__compact_constant": "2"
+        }
+      ]
+    },
+    {
+      "prime": 1000000009,
+      "new_pivot_count": 14031,
+      "tail_constraint_rank": 2,
+      "rationally_reconstructed_constraints": [
+        {
+          "__direction_2": "1",
+          "__compact_constant": "-2"
+        },
+        {
+          "__direction_3": "1",
+          "__compact_constant": "2"
+        }
+      ]
+    }
+  ],
+  "reconstructed_constraints_agree": true,
+  "stage8_surviving_affine_line": {
+    "solve": {
+      "parameter_count": 3,
+      "pivot_count": 2,
+      "parameter_nullity": 1
+    },
+    "particular": {
+      "__direction_3": "-2",
+      "__direction_2": "2"
+    },
+    "direction": {
+      "__direction_1": "1"
+    }
+  },
+  "decision": {
+    "prime_results_agree": true,
+    "compact_formula_extends": false,
+    "some_quadratic_family_point_extends": true,
+    "projective_direction_dimension": 1,
+    "all_depth_law_proved": false
+  }
+}

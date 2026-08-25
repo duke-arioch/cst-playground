@@ -1,0 +1,220 @@
+{
+  "experiment": "Z3xZ3 character-twisted K2,2 interface gate",
+  "causet": {
+    "vertices": 4,
+    "minima": [
+      0,
+      1
+    ],
+    "maxima": [
+      2,
+      3
+    ],
+    "hasse_edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "cycle_orientation": "0->2<-1->3<-0"
+  },
+  "histories": {
+    "A": {
+      "edge_values": {
+        "(0, 2)": [
+          0,
+          0
+        ],
+        "(0, 3)": [
+          0,
+          0
+        ],
+        "(1, 2)": [
+          0,
+          0
+        ],
+        "(1, 3)": [
+          0,
+          0
+        ]
+      }
+    },
+    "B_flow_formula": {
+      "(0,2)": "t",
+      "(0,3)": "-t",
+      "(1,2)": "-t",
+      "(1,3)": "t"
+    },
+    "common_unsigned_vertex_charges": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "wilson_exponent_B_minus_A": "4t=t mod 3"
+  },
+  "complete_scan": {
+    "nonzero_flows": 8,
+    "nontrivial_characters": 8,
+    "flow_character_pairs": 64,
+    "dot_product_counts": {
+      "0": 16,
+      "1": 24,
+      "2": 24
+    },
+    "detected_nontrivial_phase_pairs": 48,
+    "blind_orthogonal_pairs": 16,
+    "detection_fraction": 0.75,
+    "maximum_wilson_identity_residual": 7.108895957933346e-16,
+    "maximum_character_conjugation_residual": 6.473657049138938e-16,
+    "maximum_maxima_exchange_residual": 6.473657049138938e-16,
+    "maximum_gauge_holonomy_residual": 0.0,
+    "maximum_gauge_operator_covariance_residual": 6.955527313080394e-16,
+    "minimum_detected_twisted_operator_distance": 3.4641016151377544,
+    "maximum_sibling_weyl_pairing": 0.0,
+    "minimum_two_history_gram_eigenvalue": 0.0
+  },
+  "O6_bridge": {
+    "status": "exact algebraic intertwiner candidate; the map from the previous public interface label to this hidden Wilson exponent is not yet derived",
+    "character_orbit": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "kernel": {
+      "0,0": [
+        1.0,
+        0.0
+      ],
+      "0,1": [
+        -1.850371707708594e-17,
+        1.1102230246251565e-16
+      ],
+      "0,2": [
+        -1.850371707708594e-17,
+        1.1102230246251565e-16
+      ],
+      "1,0": [
+        -3.700743415417188e-17,
+        1.1102230246251565e-16
+      ],
+      "1,1": [
+        -0.5,
+        1.6653345369377348e-16
+      ],
+      "1,2": [
+        0.0,
+        1.1102230246251565e-16
+      ],
+      "2,0": [
+        -5.551115123125783e-17,
+        1.1102230246251565e-16
+      ],
+      "2,1": [
+        -3.700743415417188e-17,
+        1.1102230246251565e-16
+      ],
+      "2,2": [
+        -0.5,
+        1.6653345369377348e-16
+      ]
+    },
+    "expected_previous_kernel": {
+      "0,0": 1.0,
+      "0,1": 0.0,
+      "0,2": 0.0,
+      "1,0": 0.0,
+      "1,1": -0.5,
+      "1,2": 0.0,
+      "2,0": 0.0,
+      "2,1": 0.0,
+      "2,2": -0.5
+    },
+    "maximum_recovery_residual": 1.6653345369377348e-16,
+    "maximum_imaginary_part": 1.6653345369377348e-16,
+    "translation_gram_eigenvalues": [
+      -5.554997533076375e-16,
+      -2.822502216542413e-16,
+      -5.0428444738246525e-17,
+      1.4999999999999978,
+      1.499999999999999,
+      1.4999999999999993,
+      1.5,
+      1.5,
+      1.5000000000000002
+    ],
+    "translation_gram_hermiticity_residual": 3.3306690738754696e-16,
+    "strongly_positive": true
+  },
+  "decision": {
+    "same_conserved_vertex_interface": true,
+    "hidden_cycle_decoration_distinct": true,
+    "some_characters_detect_cycle_holonomy": true,
+    "every_nontrivial_character_detects_every_flow": false,
+    "connection_gauge_tests_pass": true,
+    "antiunitary_conjugation_passes": true,
+    "maxima_exchange_conjugates_phase": true,
+    "spacelike_weyl_sewing_passes": true,
+    "O6_average_exactly_recovers_previous_kernel": true,
+    "previous_interface_label_equals_wilson_exponent_derived": false,
+    "interface_kernel_is_strongly_positive": true,
+    "decoration_sensitive_interface_phase_found": true,
+    "unique_matter_character_derived_from_causal_order": false,
+    "geometry_backreaction_found": false,
+    "full_cylinder_consistency_proved": false
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: the K2,2 holonomy is exactly 4t=t",
+    "observable_well_defined": "CLEAN: the Wilson character is loop- and orientation-specified",
+    "smuggled_assumption": "FLAG: interpreting edge decorations as a finite connection is a new declared modeling choice",
+    "algorithm_artifact": "CLEAN: all 64 nonzero flow-character pairs and all vertex-potential shifts were exhausted",
+    "effect_size": "CLEAN: detected phases are exact cube roots of unity, not a small numerical effect",
+    "simplest_alternative": "FLAG: this is presently an algebraic reinterpretation of the existing O6 Fourier kernel, because the old public label and new Wilson exponent have not yet been physically identified",
+    "falsifiability": "CLEAN: failure of holonomy, covariance, O6 recovery, Weyl sewing, or positivity would reject the construction"
+  }
+}

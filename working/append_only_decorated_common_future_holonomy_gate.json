@@ -1,0 +1,184 @@
+{
+  "experiment": "decorated holonomy on first chain/V common future",
+  "five_event_common_future": {
+    "relations": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "hasse_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "vertices": 5,
+    "edges": 4,
+    "components": 1,
+    "cycle_rank": 0,
+    "unsigned_incidence_rank": 4,
+    "unsigned_incidence_kernel_dimension": 0,
+    "edge_assignments": 6561,
+    "public_charge_sectors": 6561,
+    "charge_fibre_sizes": [
+      1
+    ],
+    "maximum_charge_fibre": 1
+  },
+  "holonomy_audit": {
+    "nontrivial_character_assignment_pairs": 52488,
+    "Wilson_order_violations": 0,
+    "naive_ordered_Weyl_relative_exponent_counts": {
+      "0": 2673,
+      "1": 1944,
+      "2": 1944
+    },
+    "compensated_Weyl_violations": 0,
+    "common_leaf_spectator_phase_violations": 0,
+    "Wilson_gram_eigenvalues": [
+      0.0,
+      2.0
+    ],
+    "O6_zero_holonomy_response_real": 1.0,
+    "O6_zero_holonomy_response_imag": 0.0
+  },
+  "common_future_cycle_census": [
+    {
+      "size": 5,
+      "append_depth": 2,
+      "naturally_labelled_posets": 357,
+      "unlabelled_common_futures": 1,
+      "cycle_supporting_common_futures": 0
+    },
+    {
+      "size": 6,
+      "append_depth": 3,
+      "naturally_labelled_posets": 4824,
+      "unlabelled_common_futures": 12,
+      "cycle_supporting_common_futures": 5
+    }
+  ],
+  "first_cycle_supporting_witness": {
+    "size": 6,
+    "relations": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "hasse_edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "cycle_rank": 1,
+    "chain_deletion_path": [
+      4,
+      5,
+      1
+    ],
+    "vee_deletion_path": [
+      3,
+      2,
+      4
+    ]
+  },
+  "checks": {
+    "minimal_common_future_Hasse_graph_is_tree": true,
+    "unsigned_incidence_has_zero_kernel": true,
+    "every_public_charge_sector_has_unique_edge_lift": true,
+    "all_character_products_are_growth_order_independent": true,
+    "physical_zero_holonomy_gram_is_strongly_positive": true,
+    "O6_Hesse_Wilson_response_is_trivial": true,
+    "naive_ordered_Weyl_control_detects_algorithmic_phases": true,
+    "certified_spacelike_interchanger_flattens_Weyl_loop": true,
+    "common_leaf_spectator_preserves_relative_phase": true,
+    "no_cycle_supporting_common_future_at_five_events": true,
+    "cycle_supporting_common_future_exists_at_six_events": true
+  },
+  "pass": true,
+  "verdict": "The first chain/V common future has a tree Hasse graph and zero incidence kernel, so it cannot carry Wilson/Hesse cycle holonomy. Naive ordered Weyl phases occur but are natural-label artifacts removed by the spacelike interchanger. The first genuine test moves to a six-event common future with nonzero Hasse-cycle rank.",
+  "premortem": {
+    "analytical_test_first": "clean: E-V+components and incidence rank decide Wilson support",
+    "observable": "clean: kernel of the final unsigned incidence map and character holonomy",
+    "smuggled_assumption": "flag avoided: ordered Weyl phase is retained only as an artifact control",
+    "algorithm_artifact": "clean: all edge assignments show the uncompensated phase depends on natural order",
+    "effect_size": "clean: Wilson sector is exactly absent, not numerically small",
+    "simplest_alternative": "decisive: the minimal common future is a tree",
+    "falsifiability": "a nonzero incidence kernel or compensated loop phase would reverse the verdict"
+  }
+}

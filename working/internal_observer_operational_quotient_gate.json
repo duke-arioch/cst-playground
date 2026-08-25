@@ -1,0 +1,188 @@
+{
+  "experiment": "one-genuine-layer internal-observer operational quotient",
+  "original_horizon": {
+    "states_through_stage7": 396,
+    "access_components": 117,
+    "source_aware_history_alphabet": 141
+  },
+  "extended_horizon": {
+    "states_through_stage8": 3929,
+    "stage8_states": 3533,
+    "readable_transition_occurrences": 3635
+  },
+  "residual_pair_future_audits": {
+    "logical_access_port": {
+      "historically_ambiguous_code_count": 2,
+      "codes_resolved_by_one_genuine_future_layer": 0,
+      "codes_still_ambiguous": 2,
+      "unresolved_future_menu_classes": 2,
+      "rows": [
+        {
+          "history_code": "(0, (137,))",
+          "component_count_before_probe": 2,
+          "distinct_future_menu_count": 1,
+          "resolved_by_one_future_menu": false,
+          "unresolved_menu_classes": 1,
+          "future_menu_sizes": [
+            8,
+            8
+          ],
+          "pairwise_exclusive_action_counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "history_code": "(0, (52,))",
+          "component_count_before_probe": 2,
+          "distinct_future_menu_count": 1,
+          "resolved_by_one_future_menu": false,
+          "unresolved_menu_classes": 1,
+          "future_menu_sizes": [
+            9,
+            9
+          ],
+          "pairwise_exclusive_action_counts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "causal_dependency_morphism": {
+      "historically_ambiguous_code_count": 2,
+      "codes_resolved_by_one_genuine_future_layer": 2,
+      "codes_still_ambiguous": 0,
+      "unresolved_future_menu_classes": 0,
+      "rows": [
+        {
+          "history_code": "(0, (137,))",
+          "component_count_before_probe": 2,
+          "distinct_future_menu_count": 2,
+          "resolved_by_one_future_menu": true,
+          "unresolved_menu_classes": 0,
+          "future_menu_sizes": [
+            8,
+            10
+          ],
+          "pairwise_exclusive_action_counts": [
+            2,
+            4
+          ]
+        },
+        {
+          "history_code": "(0, (52,))",
+          "component_count_before_probe": 2,
+          "distinct_future_menu_count": 2,
+          "resolved_by_one_future_menu": true,
+          "unresolved_menu_classes": 0,
+          "future_menu_sizes": [
+            9,
+            11
+          ],
+          "pairwise_exclusive_action_counts": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    "source_aware_morphism": {
+      "historically_ambiguous_code_count": 2,
+      "codes_resolved_by_one_genuine_future_layer": 2,
+      "codes_still_ambiguous": 0,
+      "unresolved_future_menu_classes": 0,
+      "rows": [
+        {
+          "history_code": "(0, (137,))",
+          "component_count_before_probe": 2,
+          "distinct_future_menu_count": 2,
+          "resolved_by_one_future_menu": true,
+          "unresolved_menu_classes": 0,
+          "future_menu_sizes": [
+            8,
+            10
+          ],
+          "pairwise_exclusive_action_counts": [
+            2,
+            4
+          ]
+        },
+        {
+          "history_code": "(0, (52,))",
+          "component_count_before_probe": 2,
+          "distinct_future_menu_count": 2,
+          "resolved_by_one_future_menu": true,
+          "unresolved_menu_classes": 0,
+          "future_menu_sizes": [
+            9,
+            11
+          ],
+          "pairwise_exclusive_action_counts": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "stage7_one_probe_partitions": {
+    "logical_access_port": {
+      "stage7_access_components": 117,
+      "one_probe_operational_classes": 36,
+      "maximum_components_per_operational_class": 13,
+      "singleton_operational_classes": 8,
+      "class_size_histogram": {
+        "1": 8,
+        "2": 11,
+        "3": 9,
+        "5": 2,
+        "6": 4,
+        "13": 2
+      }
+    },
+    "causal_dependency_morphism": {
+      "stage7_access_components": 117,
+      "one_probe_operational_classes": 117,
+      "maximum_components_per_operational_class": 1,
+      "singleton_operational_classes": 117,
+      "class_size_histogram": {
+        "1": 117
+      }
+    },
+    "source_aware_morphism": {
+      "stage7_access_components": 117,
+      "one_probe_operational_classes": 117,
+      "maximum_components_per_operational_class": 1,
+      "singleton_operational_classes": 117,
+      "class_size_histogram": {
+        "1": 117
+      }
+    }
+  },
+  "decision": {
+    "historical_ambiguities_tested": 2,
+    "logical_public_port_resolves_all_residual_pairs": false,
+    "causal_dependency_read_resolves_all_residual_pairs": true,
+    "source_aware_read_resolves_all_residual_pairs": true,
+    "terminal_padding_used": false,
+    "exact_component_identity_used": false,
+    "finite_horizon_operational_quotient_constructed": true,
+    "all_depth_observer_quotient_established": false
+  },
+  "interpretation": {
+    "minimal_public_read": "The two past-log aliases remain equivalent for one genuine future layer when outputs expose only the logical access port.",
+    "causal_dependency_read": "Both aliases separate when outputs expose the causal-dependency morphism; every one of the 117 stage-7 access cores then has a distinct next-action support menu.",
+    "conditionality": "Operational equivalence is therefore relative to the chosen read algebra; the richer morphism read is not inferred merely from the existence of its mathematical descriptor."
+  },
+  "scope_note": "Only one genuine future layer is claimed. Stage-8 targets receive no artificial terminal class, no key contains exact source/target component identities, and no all-depth bisimulation claim is made. The no-archive-read symbol uses the already-public block grade change, not an ambient causet read.",
+  "premortem": {
+    "analytical_test_first": "targeted one-layer support comparison",
+    "observable_well_defined": "legal public access-morphism menus",
+    "smuggled_assumption": "no-read visible only through public grade change",
+    "algorithm_artifact": "canonical marked states and unordered action support",
+    "effect_size": "two predeclared residual aliases",
+    "simplest_alternative": "terminal padding explicitly absent",
+    "falsifier": "identical next-action menus for either residual pair"
+  }
+}

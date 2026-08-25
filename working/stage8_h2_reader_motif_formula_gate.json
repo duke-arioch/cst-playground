@@ -1,0 +1,91 @@
+{
+  "experiment": "small relational reader-motif formula gate",
+  "base_parameter_count": 230,
+  "predeclared_motif_count": 18,
+  "total_parameter_count": 248,
+  "motif_names": [
+    "reader_boundary_times_in",
+    "reader_boundary_times_out",
+    "reader_boundary_times_in_out",
+    "reader_boundary_times_in_square",
+    "reader_boundary_times_out_square",
+    "reader_source_boundary",
+    "reader_sink_boundary",
+    "reader_in_square",
+    "reader_out_square",
+    "reader_in_out",
+    "rr_edge_source_boundary",
+    "rr_edge_target_boundary",
+    "rr_edge_boundary_product",
+    "rr_edge_boundary_difference_square",
+    "reader_in_wedge",
+    "reader_out_wedge",
+    "reader_path2_count",
+    "reader_path2_middle_boundary"
+  ],
+  "source_cluster_coupling_audit": [
+    {
+      "label": "first_source_cluster",
+      "right_hand_side": "1",
+      "nonzero_motif_column_count": 10,
+      "motif_row": {
+        "motif:reader_source_boundary": "19/91",
+        "motif:reader_sink_boundary": "3/26",
+        "motif:reader_boundary_times_out": "17/182",
+        "motif:reader_boundary_times_out_square": "17/182",
+        "motif:reader_in_square": "81/182",
+        "motif:reader_out_square": "51/182",
+        "motif:reader_in_wedge": "15/91",
+        "motif:rr_edge_source_boundary": "17/182",
+        "motif:rr_edge_boundary_difference_square": "17/182",
+        "motif:reader_out_wedge": "15/182"
+      }
+    },
+    {
+      "label": "aggregate_feature_obstruction",
+      "right_hand_side": "1",
+      "nonzero_motif_column_count": 10,
+      "motif_row": {
+        "motif:reader_source_boundary": "11/35",
+        "motif:reader_sink_boundary": "1/10",
+        "motif:reader_boundary_times_out": "3/14",
+        "motif:reader_boundary_times_out_square": "3/14",
+        "motif:reader_in_square": "27/70",
+        "motif:reader_out_square": "17/70",
+        "motif:rr_edge_source_boundary": "3/14",
+        "motif:rr_edge_boundary_difference_square": "3/14",
+        "motif:reader_in_wedge": "1/7",
+        "motif:reader_out_wedge": "1/14"
+      }
+    }
+  ],
+  "solve_audit": {
+    "consistent": false,
+    "parameter_count": 248,
+    "pivot_count_at_failure": 152,
+    "first_inconsistent_equation": 130998,
+    "residual": "1",
+    "processed_equation_count": 130999,
+    "maximum_pivot_row_width": 204
+  },
+  "exact_equation_audit": null,
+  "full_order_one_through_six_audit": null,
+  "nonzero_parameters": null,
+  "value_census": null,
+  "decision": {
+    "both_source_clusters_visible": true,
+    "motif_formula_exactly_consistent": false,
+    "full_sewing_verified": false,
+    "compact_motif_law_established": false
+  },
+  "scope_note": "Failure rejects this predeclared 18-motif vocabulary only. A pass would still require stage-9 persistence before an all-depth claim.",
+  "premortem": {
+    "analytical_test_first": "exact source coupling then image membership",
+    "observable_well_defined": "isomorphism-invariant local reader motifs",
+    "smuggled_assumption": "the 18-motif vocabulary is a declared model choice",
+    "algorithm_artifact": "substitution into original exact equations",
+    "effect_size": "exact rational residual",
+    "simplest_alternative": "aggregate powers were already excluded",
+    "falsifier": "augmented feature inconsistency"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "experiment": "full Z3^2 Wilson-memory orientation compensator",
+  "causal_symmetry": {
+    "action_order": 12,
+    "primal_orbits": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "dual_character_orbits": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "invariant_additive_conjugation_closed_size3_carriers": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "selected_carrier": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "selected_nonzero_character_pair": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "action_types_on_carrier": {
+      "fixed": 6,
+      "conjugating": 6
+    },
+    "maximum_phase_frame_covariance_residual": 0.0
+  },
+  "full_holonomy_quotient": {
+    "full_holonomy_count": 9,
+    "qutrit_residue_multiplicities": {
+      "0": 3,
+      "1": 3,
+      "2": 3
+    },
+    "unread_kernel": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "distinct_phase_frame_columns": 3,
+    "phase_frame_rank": 3,
+    "normalized_frame_operator_residual": 2.9605947323337506e-16,
+    "K2,2_full_charge_sectors": 729,
+    "qutrit_residue_profile_in_every_charge_fibre": [
+      [
+        3,
+        3,
+        3
+      ]
+    ],
+    "orthogonal_holonomy_spectator_residual": 0.0,
+    "interpretation": "all nine hidden lifts remain in support; the compensator reads the unique minimal causal-invariant character quotient and is blind to the three-element kernel"
+  },
+  "compensator_revalidation": {
+    "bare_orientation_residual": 1.7320508075688774,
+    "compensated_exchange_residual": 1.286871710911443e-15,
+    "hexagon_residual": 1.9205676687421755e-15,
+    "braid_residual": 1.5700924586837752e-16,
+    "J_residual": 0.0,
+    "disjoint_support_residual": 0.0,
+    "positive_eta_interval": [
+      -1.0,
+      1.0
+    ],
+    "affine_Bell_gate_passes": true,
+    "cycle_creating_births_audited": 7290
+  },
+  "orbit_distinction": {
+    "compensator_uses_unique_minimal_causal_character_line": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "previous_decoherence_O6": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "same_character_set": false,
+    "interpretation": "the natural compensator is the small causal character orbit, not the six-character O6 decoherence mixture"
+  },
+  "decision": {
+    "character_quotient_was_arbitrarily_chosen": false,
+    "minimal_causal_covariant_qutrit_character_carrier_is_unique": true,
+    "all_nine_K2,2_holonomy_lifts_remain_supported": true,
+    "orthogonal_holonomy_component_is_unread_spectator": true,
+    "public_charge_is_identified_with_holonomy": false,
+    "orientation_compensator_survives_full_Z3xZ3_audit": true,
+    "compensator_strength_eta_is_selected": false,
+    "geometry_backreaction_is_selected": false
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: the 12 causal actions, character subsets and all 6561 K2,2 lifts are finite exact tests",
+    "observable_well_defined": "CLEAN: the read is the Wilson character selected by the invariant dual line, not raw holonomy grouped by hand",
+    "smuggled_assumption": "CLEAN for minimal existence: the size-three carrier is uniquely selected; eta and preference over larger carriers remain explicitly unselected",
+    "algorithm_artifact": "CLEAN: all symmetry actions, edge lifts and birth events are exhausted",
+    "effect_size": "CLEAN: bare failure is sqrt(3) and compensated residual is roundoff zero",
+    "simplest_alternative": "CLEAN: an arbitrary character choice is excluded by the unique invariant size-three carrier; O6 is explicitly distinguished",
+    "falsifiability": "CLEAN: nonuniqueness, lost lift support, covariance failure, spectator leakage or Bell failure would reject the reconciliation"
+  }
+}

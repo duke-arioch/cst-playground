@@ -1,0 +1,268 @@
+{
+  "experiment": "support-indexed local Hesse comparison instruments",
+  "local_read_rule": {
+    "definition": "m_local is the number of identical theta-top branches contained in the marked transition precursor/read core; ambient branches outside the precursor are not counted",
+    "precursors": {
+      "empty_top_core": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "single_4": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "single_5": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "single_6": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "pair_45": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pair_46": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "pair_56": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "triple": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "local_counts": {
+      "empty_top_core": 0,
+      "single_4": 1,
+      "single_5": 1,
+      "single_6": 1,
+      "pair_45": 2,
+      "pair_46": 2,
+      "pair_56": 2,
+      "triple": 3
+    },
+    "visibility": "eta=1/sqrt(m_local) for m_local>=1",
+    "zero_count": "no Hesse comparison sector"
+  },
+  "singleton_core_orbit": {
+    "history_dimension": 729,
+    "rank_each": 243,
+    "covariance_residual": 0.0,
+    "external_tensor_residual": 0.0,
+    "orbit_sum_maximum_eigenvalue": 3.0,
+    "POVM_scale": 0.3333333333333333,
+    "complement_minimum_eigenvalue": -4.581856797081788e-16,
+    "POVM_residual": 0.0
+  },
+  "pair_core_orbit": {
+    "local_history_dimension": 81,
+    "ambient_history_dimension": 729,
+    "eta": 0.7071067811865475,
+    "internal_swap_residual": 0.0,
+    "covariance_residual": 0.0,
+    "naive_tensor_internal_swap_residual": 0.1178511301977579,
+    "chart_transport_residual": 0.0,
+    "chart_block_spectrum_residual": 4.440892098500626e-16,
+    "neutral_external_spectator_residual": 0.0,
+    "parent_pullback_residual": 5.551263345774087e-17,
+    "orbit_sum_maximum_eigenvalue": 2.5351837584879995,
+    "POVM_scale": 0.3944487245360102,
+    "complement_minimum_eigenvalue": 9.436872110941772e-16,
+    "POVM_residual": 0.0,
+    "Bargmann_phase": 1.0471975511965976
+  },
+  "bell_and_incidence": {
+    "external_spectator_ratio_residual": 1.6653345369377348e-16,
+    "spectator_trials": [
+      {
+        "numerator": 0.3303496584224056,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.4933166428977727
+      },
+      {
+        "numerator": 0.3303496584224055,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.49331664289777255
+      },
+      {
+        "numerator": 0.3303496584224055,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.49331664289777255
+      },
+      {
+        "numerator": 0.33034965842240555,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.4933166428977726
+      },
+      {
+        "numerator": 0.33034965842240555,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.4933166428977726
+      },
+      {
+        "numerator": 0.33034965842240555,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.4933166428977726
+      },
+      {
+        "numerator": 0.33034965842240543,
+        "denominator": 0.6696503415775941,
+        "ratio": 0.4933166428977726
+      },
+      {
+        "numerator": 0.3303496584224056,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.4933166428977727
+      },
+      {
+        "numerator": 0.3303496584224055,
+        "denominator": 0.6696503415775943,
+        "ratio": 0.49331664289777255
+      },
+      {
+        "numerator": 0.33034965842240555,
+        "denominator": 0.6696503415775942,
+        "ratio": 0.4933166428977727
+      },
+      {
+        "numerator": 0.3303496584224056,
+        "denominator": 0.6696503415775944,
+        "ratio": 0.4933166428977726
+      },
+      {
+        "numerator": 0.3303496584224055,
+        "denominator": 0.6696503415775942,
+        "ratio": 0.4933166428977726
+      }
+    ],
+    "incidence_sector_commutator": 0.0
+  },
+  "remaining_dynamics_freedom": {
+    "mixture_rows": [
+      {
+        "singleton_instrument_weight": 0.0,
+        "pair_instrument_weight": 1.0,
+        "complement_minimum_eigenvalue": 9.436872110941772e-16
+      },
+      {
+        "singleton_instrument_weight": 0.1,
+        "pair_instrument_weight": 0.9,
+        "complement_minimum_eigenvalue": 0.03210930933704909
+      },
+      {
+        "singleton_instrument_weight": 0.2,
+        "pair_instrument_weight": 0.8,
+        "complement_minimum_eigenvalue": 0.06330509722862712
+      },
+      {
+        "singleton_instrument_weight": 0.30000000000000004,
+        "pair_instrument_weight": 0.7,
+        "complement_minimum_eigenvalue": 0.09346207509950027
+      },
+      {
+        "singleton_instrument_weight": 0.4,
+        "pair_instrument_weight": 0.6,
+        "complement_minimum_eigenvalue": 0.12238790210207183
+      },
+      {
+        "singleton_instrument_weight": 0.5,
+        "pair_instrument_weight": 0.5,
+        "complement_minimum_eigenvalue": 0.14195643462834628
+      },
+      {
+        "singleton_instrument_weight": 0.6000000000000001,
+        "pair_instrument_weight": 0.3999999999999999,
+        "complement_minimum_eigenvalue": 0.13759725572038364
+      },
+      {
+        "singleton_instrument_weight": 0.7000000000000001,
+        "pair_instrument_weight": 0.29999999999999993,
+        "complement_minimum_eigenvalue": 0.11728828668992868
+      },
+      {
+        "singleton_instrument_weight": 0.8,
+        "pair_instrument_weight": 0.19999999999999996,
+        "complement_minimum_eigenvalue": 0.0848915527630193
+      },
+      {
+        "singleton_instrument_weight": 0.9,
+        "pair_instrument_weight": 0.09999999999999998,
+        "complement_minimum_eigenvalue": 0.04478380587600933
+      },
+      {
+        "singleton_instrument_weight": 1.0,
+        "pair_instrument_weight": 0.0,
+        "complement_minimum_eigenvalue": -4.581856797081788e-16
+      }
+    ],
+    "minimum_complement_eigenvalue": -4.581856797081788e-16,
+    "conclusion": "Every convex relative weighting of the singleton-core and pair-core instruments is CP and covariant. Locality and positivity therefore do not select their relative birth rate."
+  },
+  "checks": {
+    "local_count_is_single_precursor_function": true,
+    "singleton_marked_effects_are_S3_covariant": true,
+    "singleton_external_spectator_tensors_out": true,
+    "singleton_orbit_has_CP_completion": true,
+    "pair_local_effect_is_internal_swap_invariant": true,
+    "pair_marked_effects_are_S3_covariant": true,
+    "naive_pair_tensor_extension_is_rejected": true,
+    "pair_effect_is_chart_transported_over_cut_flux": true,
+    "neutral_external_spectator_tensors_out": true,
+    "pair_local_pullback_is_certified_Hesse_effect": true,
+    "pair_orbit_has_CP_completion": true,
+    "all_relative_core_shape_mixtures_remain_CP": true,
+    "external_spectator_leaves_local_ratio_exact": true,
+    "local_Bargmann_phase_survives": true,
+    "incidence_sectors_do_not_mix": true
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: marked singleton and pair core orbits on the three-top causet decide the gate.",
+    "observable_well_defined": "CLEAN: each effect is indexed by one precursor/read core, not by a comparison partner or ambient stage.",
+    "smuggled_assumption": "FLAG CAUGHT: an arbitrary decorated external top is not a tensor spectator after restriction; its cut flux is a boundary read. The corrected effect is chart transported over that register.",
+    "algorithm_artifact": "CLEAN: S3 permutes marked effects; natural birth order never enters.",
+    "effect_size": "CLEAN: the local pair core retains eta=1/sqrt(2) and phase pi/3 exactly.",
+    "simplest_alternative": "CLEAN: neutral external spectators tensor out; nonneutral external cycles are explicitly classified as cut-boundary reads rather than silently called spectators.",
+    "falsifiability": "CLEAN: overlap sewing between different core shapes or a connected spectator ratio defect would reject the architecture."
+  },
+  "decision": {
+    "register_aware_local_support_repairs_external_spectator_violation": true,
+    "marked_effects_are_covariant_not_individually_invariant": true,
+    "local_quantum_phase_can_backreact_without_global_m_dependence": true,
+    "full_growth_dynamics_selected": false,
+    "remaining_obstruction": "relative normalization/rates between different precursor/read-core shapes remain a continuous covariant CP freedom",
+    "scope": "certified on singleton and two-top theta cores inside the exact three-top spectator census; not yet an arbitrary-causet theorem"
+  }
+}

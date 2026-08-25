@@ -1,0 +1,140 @@
+{
+  "experiment": "unsharp Hesse extension across symmetric topology change",
+  "parent_family": {
+    "formula": "A_eta=(1-eta)I9/3+eta E_Hesse",
+    "trace": 3.0,
+    "sharp_limit": 1.0,
+    "scalar_limit": 0.0
+  },
+  "minimal_orbit_certificate": {
+    "eta": 0.6403882032022076,
+    "exact_form": "(1+sqrt(17))/8",
+    "polynomial": "4 eta^2-eta-1=0",
+    "polynomial_residual": 0.0,
+    "seed_minimum_eigenvalue": 2.7755575615628914e-17,
+    "child_minimum_eigenvalue": -2.670562520618725e-16,
+    "child_maximum_eigenvalue": 0.8801294010674023,
+    "complement_minimum_eigenvalue": 0.11987059893259772,
+    "parent_pullback_residual": 0.0,
+    "top_swap_residual": 0.0,
+    "above_certificate_test_eta": 0.6404882032022076,
+    "above_certificate_seed_minimum": -3.2105760413791984e-05,
+    "above_certificate_child_minimum": -5.2051760426955115e-05,
+    "scope": "rigorous feasible lower bound; maximal within the displayed minimal orbit-supported lift"
+  },
+  "analytic_universal_optimum_for_this_cylinder": {
+    "eta": 0.7071067811865475,
+    "exact_form": "1/sqrt(2)",
+    "upper_bound": "6 eta^2 <= 3",
+    "upper_bound_residual": 8.881784197001252e-16,
+    "generic_d_lower_bound": 0.4714045207910316,
+    "generic_d_upper_bound": 0.4714045207910318,
+    "halmos_data": {
+      "overlap": 0.3333333333333333,
+      "generic_d": 0.47140452079103173,
+      "range_eigenvalue": 0.8047378541243649,
+      "kernel_eigenvalue": 0.09763107293781752,
+      "projector_resolution_residual": 1.1102230246251565e-16
+    },
+    "minimum_reduced_lmi_eigenvalue": -6.719064639673977e-34,
+    "child_minimum_eigenvalue": 0.0,
+    "child_maximum_eigenvalue": 0.9999999999999996,
+    "complement_minimum_eigenvalue": 4.4408920985002766e-16,
+    "parent_pullback_residual": 5.551263345774087e-17,
+    "top_swap_residual": 0.0,
+    "scope": "certified maximum under positivity, exact parent compression, and duplicate-top invariance for this cylinder"
+  },
+  "full_reduced_search": {
+    "exact_reduction_dimension": "one 8x8-supported Hermitian D inside four 9x9 LMIs",
+    "best_eta": 0.7071067811870544,
+    "minimum_interval_eigenvalue": -6.428423231262827e-13,
+    "solver_success": true,
+    "solver_message": "Optimization terminated successfully",
+    "iterations": 459,
+    "reduced_block_minima": {
+      "F_plus": -6.427635440329299e-13,
+      "F_minus": 0.0,
+      "I_minus_F_plus": -1.288205653260377e-13,
+      "I_minus_F_minus": 5.551115123125783e-17
+    },
+    "all_starts": [
+      {
+        "success": true,
+        "message": "Optimization terminated successfully",
+        "eta": 0.7071067811870544,
+        "minimum_interval_eigenvalue": -6.428423231262827e-13,
+        "iterations": 459
+      },
+      {
+        "success": false,
+        "message": "Positive directional derivative for linesearch",
+        "eta": 0.7071067812603365,
+        "minimum_interval_eigenvalue": -7.815848693610869e-11,
+        "iterations": 416
+      },
+      {
+        "success": false,
+        "message": "Positive directional derivative for linesearch",
+        "eta": 0.7071067811992251,
+        "minimum_interval_eigenvalue": -1.6862199573485576e-11,
+        "iterations": 321
+      }
+    ],
+    "status": "numerical confirmation; the preceding analytic section certifies the cylinder optimum"
+  },
+  "quantum_visibility": {
+    "sharp_bargmann": [
+      0.002314814814814815,
+      0.004009376869372402
+    ],
+    "certified_bargmann": [
+      0.0008184106263733188,
+      0.001417528786332857
+    ],
+    "certified_magnitude_ratio": 0.3535533905932736,
+    "certified_expected_eta_cubed": 0.3535533905932737,
+    "numerical_bargmann": [
+      0.000818410626375079,
+      0.0014175287863359058
+    ],
+    "numerical_magnitude_ratio": 0.35355339059403407,
+    "numerical_expected_eta_cubed": 0.35355339059403407,
+    "phase_radians": 1.0471975511965976,
+    "phase_units_of_pi": 0.3333333333333333
+  },
+  "incidence_and_locality": {
+    "public_sector_commutator": 0.0,
+    "connected_spectator_condition": "exact compression V^* F V=A_eta and top-swap invariance",
+    "disjoint_spectator_extension": "F tensor I"
+  },
+  "checks": {
+    "slice_intersection_is_one_history": true,
+    "explicit_orbit_visibility_certificate": true,
+    "orbit_certificate_has_exact_pullback_and_top_swap": true,
+    "orbit_certificate_is_exact_algebraic_number": true,
+    "explicit_orbit_family_fails_above_certificate": true,
+    "universal_reduced_optimum_has_analytic_upper_bound": true,
+    "universal_optimal_child_is_positive_complete_and_covariant": true,
+    "reduced_search_found_nonzero_feasible_visibility": true,
+    "bargmann_phase_survives": true,
+    "incidence_sectors_do_not_mix": true
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: symmetry reduces the 81-dimensional problem to four 9x9 LMIs.",
+    "observable_well_defined": "CLEAN: eta scales off-diagonal Hesse coherence at fixed trace; the Bargmann phase is gauge invariant.",
+    "smuggled_assumption": "FLAG DECLARED: I/3 is the trace-preserving white-noise baseline, not derived from CST.",
+    "algorithm_artifact": "CLEAN for the analytic certificate; the larger eta is explicitly labelled numerical.",
+    "effect_size": "CLEAN: eta=1/sqrt(2) retains 1/(2sqrt(2)) of the sharp Bargmann magnitude.",
+    "simplest_alternative": "CLEAN: eta=0 is feasible but is not forced by the duplicate-top cylinder.",
+    "falsifiability": "CLEAN: a later cylinder forcing eta below every positive bound would classicalize the universal quotient."
+  },
+  "decision": {
+    "topology_change_forces_eta_zero_at_this_gate": false,
+    "certified_positive_eta": 0.7071067811865475,
+    "unsharp_quantum_geometry_survives": true,
+    "universal_maximum_for_duplicate_top_cylinder_certified": true,
+    "universal_across_all_cylinders": false,
+    "interpretation": "Relaxing sharpness resolves the duplicate-top obstruction without relaxing incidence conservation or unlabeled top-swap covariance. The sharp quotient fails, but a substantial gauge-invariant cross-geometry phase survives.",
+    "next_gate": "Apply the same reduced-extension test to a second, nonisomorphic topology-changing cylinder. Intersect the allowed eta intervals; do not optimize dynamics until multi-cylinder persistence is known."
+  }
+}

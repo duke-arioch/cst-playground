@@ -1,0 +1,110 @@
+{
+  "experiment": "normalized H^2 response state-potential reconstruction",
+  "transition_definition": "r_e(t)=q_e(t)/Z_parent(t), q_e=1+f_e t+g_e t^2",
+  "joint_state_counts_by_stage": {
+    "4": 1,
+    "5": 5,
+    "6": 32,
+    "7": 243,
+    "8": 2315,
+    "9": 27862
+  },
+  "joint_state_count": 30458,
+  "edge_count_before_deduplication": 118927,
+  "normalization_conflicts_under_joint_quotient": [],
+  "integration_audit": {
+    "root_count": 1,
+    "assigned_state_count": 30458,
+    "incoming_path_collision_count": 88470,
+    "conflict_counts": {},
+    "sample_conflicts": [],
+    "exact_coboundary_exists": true
+  },
+  "potential_value_audit": {
+    "distinct_log1_values": 13,
+    "distinct_log2_values": 17,
+    "nonzero_log1_state_count": 561,
+    "nonzero_log2_state_count": 586,
+    "maximum_numerator_degree": 4,
+    "maximum_denominator_degree": 0
+  },
+  "compact_state_feature_fits": [
+    {
+      "model": "archive_linear",
+      "parameter_count": 6,
+      "log1": {
+        "audit": {
+          "consistent": false,
+          "equation_number": 156,
+          "residual": "1"
+        },
+        "nonzero_parameters": null
+      },
+      "log2": {
+        "audit": {
+          "consistent": false,
+          "equation_number": 156,
+          "residual": "-1/2"
+        },
+        "nonzero_parameters": null
+      }
+    },
+    {
+      "model": "causal_linear",
+      "parameter_count": 16,
+      "log1": {
+        "audit": {
+          "consistent": false,
+          "equation_number": 156,
+          "residual": "1"
+        },
+        "nonzero_parameters": null
+      },
+      "log2": {
+        "audit": {
+          "consistent": false,
+          "equation_number": 156,
+          "residual": "-1/2"
+        },
+        "nonzero_parameters": null
+      }
+    },
+    {
+      "model": "causal_plus_population_quadratic",
+      "parameter_count": 26,
+      "log1": {
+        "audit": {
+          "consistent": false,
+          "equation_number": 156,
+          "residual": "1"
+        },
+        "nonzero_parameters": null
+      },
+      "log2": {
+        "audit": {
+          "consistent": false,
+          "equation_number": 156,
+          "residual": "-1/2"
+        },
+        "nonzero_parameters": null
+      }
+    }
+  ],
+  "decision": {
+    "joint_quotient_normalization_well_defined": true,
+    "normalized_transition_is_exact_coboundary": true,
+    "full_rational_path_independence_verified": true,
+    "compact_log2_state_potential_found": false,
+    "compact_log2_model": null,
+    "recursive_representation_is_compressive": false
+  },
+  "premortem": {
+    "analytical_test_first": "exact graph integration",
+    "observable_well_defined": "normalized physical transition ratio",
+    "smuggled_assumption": "state-feature families are declared and nested",
+    "algorithm_artifact": "all incoming paths are compared exactly",
+    "effect_size": "exact rational identities",
+    "simplest_alternative": "integrability without compression is reported separately",
+    "falsifier": "any quotient normalization or path conflict"
+  }
+}

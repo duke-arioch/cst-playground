@@ -1,0 +1,150 @@
+{
+  "experiment": "complementary quantum-memory and adjacent-sewing audit for the append-only causal diamond",
+  "coordinate_change": {
+    "relative_branches": "a=g-B, b=h-B",
+    "visible_sum": "s=a+b=k-B",
+    "diamond_fiber": "d=a-b=g-h",
+    "inverse": "a=2(s+d), b=2(s-d) over F3",
+    "unitarity_residual": 0.0,
+    "maximum_GL_covariance_residual": 0.0,
+    "branch_swap_rule": "s fixed, d -> -d",
+    "branch_swap_residual": 0.0
+  },
+  "joint_information_recovery": {
+    "samples": [
+      {
+        "kernel": "copy",
+        "original_one_append_Hesse_probability": 0.3333333333333333,
+        "joint_sum_difference_Hesse_probability": 0.3333333333333333,
+        "difference_only_same_effect_probability": 0.3333333333333333,
+        "sum_difference_entanglement_bits": -0.0,
+        "difference_state_purity": 1.0,
+        "difference_GL_covariance_residual": 0.0,
+        "joint_recovery_residual": 0.0
+      },
+      {
+        "kernel": "all_distinct",
+        "original_one_append_Hesse_probability": 0.04166666666666673,
+        "joint_sum_difference_Hesse_probability": 0.04166666666666671,
+        "difference_only_same_effect_probability": 0.04687500000000007,
+        "sum_difference_entanglement_bits": 1.127225787632999,
+        "difference_state_purity": 0.6406249999999997,
+        "difference_GL_covariance_residual": 0.0,
+        "joint_recovery_residual": 0.0
+      },
+      {
+        "kernel": "Haar",
+        "original_one_append_Hesse_probability": 9.36750677027476e-17,
+        "joint_sum_difference_Hesse_probability": 6.851443852134735e-17,
+        "difference_only_same_effect_probability": 9.444605591429282e-17,
+        "sum_difference_entanglement_bits": -0.0,
+        "difference_state_purity": 1.0000000000000002,
+        "difference_GL_covariance_residual": 0.0,
+        "joint_recovery_residual": 1.3877787807814457e-17
+      },
+      {
+        "kernel": "generic_real",
+        "original_one_append_Hesse_probability": 0.04286327949540826,
+        "joint_sum_difference_Hesse_probability": 0.04286327949540826,
+        "difference_only_same_effect_probability": 0.06092630103057832,
+        "sum_difference_entanglement_bits": 1.1349333151677332,
+        "difference_state_purity": 0.6367218701246864,
+        "difference_GL_covariance_residual": 2.7755575615628914e-17,
+        "joint_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "kernel": "phase_twisted",
+        "original_one_append_Hesse_probability": 0.1875000000000001,
+        "joint_sum_difference_Hesse_probability": 0.1875000000000001,
+        "difference_only_same_effect_probability": 0.19921875,
+        "sum_difference_entanglement_bits": 2.206658205743995,
+        "difference_state_purity": 0.23535156250000014,
+        "difference_GL_covariance_residual": 0.0,
+        "joint_recovery_residual": 5.551115123125783e-17
+      },
+      {
+        "kernel": "contrast_complement",
+        "original_one_append_Hesse_probability": 0.375,
+        "joint_sum_difference_Hesse_probability": 0.37499999999999983,
+        "difference_only_same_effect_probability": 0.29687500000000033,
+        "sum_difference_entanglement_bits": 1.127225787632998,
+        "difference_state_purity": 0.6406250000000008,
+        "difference_GL_covariance_residual": 6.938893903907228e-18,
+        "joint_recovery_residual": 5.551115123125783e-16
+      }
+    ],
+    "relative_append_embedding_residual": 3.3306690738754696e-16,
+    "maximum_full_state_recovery_residual": 5.551115123125783e-16,
+    "maximum_joint_Hesse_recovery_residual": 1.6653345369377348e-16,
+    "joint_Hesse_effect_minimum_eigenvalue": -4.303752858206356e-16,
+    "joint_Hesse_effect_maximum_eigenvalue": 1.0000000000000004,
+    "joint_Hesse_effect_positivity_violation": 4.440892098500626e-16,
+    "joint_Hesse_effect_branch_swap_residual": 0.0,
+    "joint_Hesse_effect_operator_Schmidt_rank": 5,
+    "interpretation": "the complete (visible sum, diamond fiber) ledger retains the original CP1 state and Hesse response exactly through a positive branch-symmetric joint effect"
+  },
+  "difference_fiber_only": {
+    "maximum_GL_invariance_residual": 2.7755575615628914e-17,
+    "maximum_gap_using_the_same_Hesse_effect": 0.07812499999999967,
+    "CP1_grid_size": 266,
+    "nontrivial_rounded_state_collisions": [],
+    "minimum_trace_distance_for_grid_pairs_separated_by_at_least_0_2": 0.0011023806378150963,
+    "closest_separated_pair": {
+      "first": [
+        0.2617993877991494,
+        1.5707963267948966
+      ],
+      "second": [
+        0.2617993877991494,
+        4.71238898038469
+      ],
+      "CP1_projective_separation": 0.258819045102521,
+      "difference_trace_distance": 0.0011023806378150963,
+      "Hesse_probability_difference": 0.0
+    },
+    "fitted_Hermitian_read": {
+      "training_max_residual": 0.06191700512132833,
+      "held_out_max_residual": 0.06412052668365856,
+      "design_rank": 5,
+      "smallest_retained_singular_value": 0.970029692425628,
+      "effect_minimum_eigenvalue": -0.07821235823550383,
+      "effect_maximum_eigenvalue": 0.33306631004488896,
+      "effect_positivity_violation": 0.07821235823550383,
+      "GL_twirled_held_out_residual": 0.06412052668365872,
+      "GL_twirled_minimum_eigenvalue": -0.07821235823550367,
+      "GL_twirled_maximum_eigenvalue": 0.33306631004488907,
+      "GL_twirled_effect_positivity_violation": 0.07821235823550367,
+      "full_grid_density_span_rank": 5,
+      "density_plus_target_augmented_rank": 6,
+      "no_observable_witness_density_residual": 2.7503329855619646e-13,
+      "no_observable_witness_probability_mismatch": 3.119729839687466
+    }
+  },
+  "adjacent_diamond_sewing": {
+    "microscopic_two_diamond_ledgers": 59049,
+    "distinct_coordinates_without_bridge_sum": 6561,
+    "minimum_missing_bridge_multiplicity": 9,
+    "maximum_missing_bridge_multiplicity": 9,
+    "complete_coordinates": "(B, final, d1, d2, s1)",
+    "bridge_coordinate": "s1=k-B",
+    "full_reconstruction_residual": 0
+  },
+  "premortem": {
+    "analytical_test_first": "the sum/difference bijection and missing bridge-coordinate count are exact finite-field identities",
+    "observable": "state recovery, effect probabilities, trace distance, covariance, and exact ledger reconstruction",
+    "smuggled_assumption": "the d register is tested both alone and jointly with visible s; no subsystem factorization is silently identified with the other",
+    "algorithm_artifact": "all adjacent ledgers are exhausted; the CP1 grid only probes global injectivity and held-out readout",
+    "effect_size": "exact recovery is distinguished from approximate or merely nonzero fiber distinguishability",
+    "simplest_alternative": "the dilation conserves information by unitarity; the nontrivial question is its localization and composability",
+    "falsifier": "failure of joint recovery, a fiber-only collision with different Hesse response, or nonuniform sewing multiplicity changes the claim"
+  },
+  "gates": {
+    "sum_difference_is_a_canonical_covariant_ledger_bijection": true,
+    "joint_visible_plus_fiber_ledger_recovers_CP1_and_Hesse_exactly": true,
+    "difference_fiber_is_GL_invariant_for_covariant_CP1_inputs": true,
+    "difference_fiber_alone_has_a_physical_Hesse_read": false,
+    "two_diamond_fibers_require_an_additional_bridge_coordinate": true
+  },
+  "all_gates_pass": false,
+  "decision": "the complete (visible sum, difference fiber) diamond ledger retains the CP1 state and Hesse response exactly, but d alone and the pair (d1,d2) across adjacent diamonds must be judged by the physical-effect and bridge tests rather than assumed to be self-sufficient"
+}

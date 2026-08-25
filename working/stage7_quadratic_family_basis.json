@@ -1,0 +1,288 @@
+{
+  "experiment": "exact quotient basis of quadratic stage-seven family",
+  "source_class_count": 1622,
+  "target_class_count": 203,
+  "parameter_space": {
+    "parameter_count": 202,
+    "pivot_count": 83,
+    "parameter_nullity": 119
+  },
+  "induced_function_dimension": 3,
+  "directions": [
+    {
+      "direction": 1,
+      "nonzero_class_count": 2,
+      "maximum_absolute_value": "1",
+      "value_histogram": {
+        "-1": 1,
+        "1": 1
+      },
+      "minimum_stage_histogram": {
+        "7": 2
+      },
+      "feature_expression": {
+        "reader_boundary_square": "1/2",
+        "reader_sink_count": "-1",
+        "reader_hasse_out": "-1",
+        "reader_boundary": "-1/2",
+        "nonreader_count": "-1",
+        "new_count": "1"
+      }
+    },
+    {
+      "direction": 2,
+      "nonzero_class_count": 16,
+      "maximum_absolute_value": "1",
+      "value_histogram": {
+        "-1": 8,
+        "1": 8
+      },
+      "minimum_stage_histogram": {
+        "7": 16
+      },
+      "feature_expression": {
+        "reader_hasse_out*reader_hasse_out": "1",
+        "reader_hasse_in*reader_hasse_out": "-1",
+        "reader_boundary*reader_hasse_out": "-1",
+        "boundary_old_top*reader_boundary": "-1",
+        "boundary_old_min*reader_boundary": "-1",
+        "reader_boundary*reader_hasse_in": "1",
+        "reader_boundary*reader_boundary": "-1",
+        "boundary_total*reader_boundary": "1"
+      }
+    },
+    {
+      "direction": 3,
+      "nonzero_class_count": 12,
+      "maximum_absolute_value": "2",
+      "value_histogram": {
+        "-2": 2,
+        "-1": 4,
+        "1": 4,
+        "2": 2
+      },
+      "minimum_stage_histogram": {
+        "7": 12
+      },
+      "feature_expression": {
+        "nonreader_count*reader_source_count": "-1",
+        "nonreader_count*reader_hasse_in": "-1",
+        "nonreader_count*nonreader_count": "-1",
+        "new_count*nonreader_count": "1",
+        "reader_source_count": "2",
+        "reader_sink_count": "2",
+        "reader_hasse_out": "2",
+        "reader_hasse_in": "2",
+        "reader_boundary": "1",
+        "nonreader_count": "4",
+        "new_count": "-4",
+        "reader_hasse_out*reader_hasse_out": "1",
+        "reader_hasse_in*reader_hasse_out": "-1",
+        "reader_boundary*reader_hasse_out": "-1",
+        "reader_boundary*reader_hasse_in": "1",
+        "reader_boundary*reader_boundary": "-1"
+      }
+    }
+  ],
+  "direction_linear_audits": [
+    {
+      "linear_residual_count": 0,
+      "target_residual_count": 0
+    },
+    {
+      "linear_residual_count": 0,
+      "target_residual_count": 0
+    },
+    {
+      "linear_residual_count": 0,
+      "target_residual_count": 0
+    }
+  ],
+  "nonlinear_interpolation": {
+    "maximum_total_parameter_degree": 3,
+    "simplex_point_count": 20,
+    "all_points_pass": true,
+    "audits": [
+      {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          0,
+          1
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          0,
+          2
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          0,
+          3
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          1,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          1,
+          1
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          1,
+          2
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          2,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          2,
+          1
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          0,
+          3,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          1,
+          0,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          1,
+          0,
+          1
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          1,
+          0,
+          2
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          1,
+          1,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          1,
+          1,
+          1
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          1,
+          2,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          2,
+          0,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          2,
+          0,
+          1
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          2,
+          1,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      },
+      {
+        "point": [
+          3,
+          0,
+          0
+        ],
+        "violation_count": 0,
+        "maximum_residual_numerator": 0
+      }
+    ]
+  }
+}

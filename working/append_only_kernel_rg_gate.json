@@ -1,0 +1,1979 @@
+{
+  "experiment": "minimal real-space RG for two conserved decorated blocks sharing an internal boundary",
+  "block_geometry": {
+    "first_block": "(x,y,-x-y)",
+    "second_block": "(y,z,-y-z)",
+    "microscopic_paths_exhausted": 729,
+    "maximum_incidence_residual": 0,
+    "effective_outer_kernel": "x -> z"
+  },
+  "coherent_unpublished_flow": {
+    "coarse_graining": "normalized coherent fold of the internal y register; a conditional CP branch unless success=1",
+    "amplitude_matrix": "A=(u-w)I+wJ, w=v/sqrt(8)",
+    "raw_map": {
+      "u_raw": "u^2+8w^2",
+      "w_raw": "2uw+7w^2"
+    },
+    "spectral_coordinates": {
+      "lambda_uniform": "u+8w",
+      "lambda_contrast": "u-w",
+      "r": "lambda_contrast/lambda_uniform",
+      "RG": "r -> r^2"
+    },
+    "fixed_points": {
+      "Haar": {
+        "projective_residual": 0.0,
+        "coherent_fold_success": 1.0000000000000004,
+        "spectral_ratio": [
+          -1.8503717077085938e-17,
+          0.0
+        ],
+        "stability": "superattracting"
+      },
+      "copy": {
+        "projective_residual": 0.0,
+        "coherent_fold_success": 0.1111111111111111,
+        "spectral_ratio": [
+          1.0,
+          0.0
+        ],
+        "stability": "repelling separatrix"
+      },
+      "contrast_complement": {
+        "projective_residual": 0.0,
+        "coherent_fold_success": 0.12500000000000003,
+        "spectral_ratio": [
+          "infinity",
+          "infinity"
+        ],
+        "stability": "superattracting"
+      }
+    },
+    "basins": {
+      "abs(r)<1": "Haar",
+      "abs(r)>1": "contrast complement",
+      "abs(r)=1": "phase-doubling separatrix; copy is r=1"
+    },
+    "maximum_direct_matrix_squaring_residual": 8.688869536365456e-16,
+    "maximum_ratio_squaring_residual": 4.475452091311807e-16,
+    "maximum_affine_covariance_residual": 0.0,
+    "sample_flows": [
+      {
+        "kernel": "all_equal",
+        "predicted_basin": "unit_circle_separatrix",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 1,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 2,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 3,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 4,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 5,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 6,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 7,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 8,
+            "u": [
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.0,
+              0.0
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.0,
+              "contrast_complement": 0.3333333333333331
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "all_distinct",
+        "predicted_basin": "Haar",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              0.0,
+              0.0
+            ],
+            "v": [
+              1.0,
+              0.0
+            ],
+            "spectral_ratio": [
+              -0.125,
+              0.0
+            ],
+            "ratio_magnitude": 0.125,
+            "Hesse_probability": 0.041666666666666664,
+            "projective_distances": {
+              "Haar": 0.3333333333333331,
+              "copy": 1.0,
+              "contrast_complement": 0.9428090415820634
+            },
+            "coherent_fold_success_to_next_step": 0.7916666666666662
+          },
+          {
+            "step": 1,
+            "u": [
+              0.37463432463267765,
+              0.0
+            ],
+            "v": [
+              0.9271726499455308,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.015625000000000017,
+              0.0
+            ],
+            "ratio_magnitude": 0.015625000000000017,
+            "Hesse_probability": 0.0007309941520467135,
+            "projective_distances": {
+              "Haar": 0.04415107856883542,
+              "copy": 0.9271726499455306,
+              "contrast_complement": 0.9990248656871402
+            },
+            "coherent_fold_success_to_next_step": 0.9961056393420201
+          },
+          {
+            "step": 2,
+            "u": [
+              0.33398429537194835,
+              0.0
+            ],
+            "v": [
+              0.942578638865163,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0002441406249999977,
+              0.0
+            ],
+            "ratio_magnitude": 0.0002441406249999977,
+            "Hesse_probability": 1.7881384905634255e-07,
+            "projective_distances": {
+              "Haar": 0.0006905338010447862,
+              "copy": 0.9425786388651629,
+              "contrast_complement": 0.9999997615815062
+            },
+            "coherent_fold_success_to_next_step": 0.9999990463263941
+          },
+          {
+            "step": 3,
+            "u": [
+              0.333333492279048,
+              0.0
+            ],
+            "v": [
+              0.9428089853862521,
+              0.0
+            ],
+            "spectral_ratio": [
+              5.960464477539147e-08,
+              0.0
+            ],
+            "ratio_magnitude": 5.960464477539147e-08,
+            "Hesse_probability": 1.0692931889006014e-14,
+            "projective_distances": {
+              "Haar": 1.666000468656264e-07,
+              "copy": 0.9428089853862519,
+              "contrast_complement": 0.9999999999999858
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999436
+          },
+          {
+            "step": 4,
+            "u": [
+              0.33333333333334275,
+              0.0
+            ],
+            "v": [
+              0.94280904158206,
+              0.0
+            ],
+            "spectral_ratio": [
+              3.534209961723415e-15,
+              0.0
+            ],
+            "ratio_magnitude": 3.534209961723415e-15,
+            "Hesse_probability": 3.3272960004536794e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.94280904158206,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0
+          },
+          {
+            "step": 5,
+            "u": [
+              0.3333333333333333,
+              0.0
+            ],
+            "v": [
+              0.9428090415820634,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": 1.2070784187005282e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999998
+          },
+          {
+            "step": 6,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820634,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.850371707708594e-17,
+              0.0
+            ],
+            "ratio_magnitude": 1.850371707708594e-17,
+            "Hesse_probability": 1.4913803217078385e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999998
+          },
+          {
+            "step": 7,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820634,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.850371707708594e-17,
+              0.0
+            ],
+            "ratio_magnitude": 1.850371707708594e-17,
+            "Hesse_probability": 1.4913803217078385e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999998
+          },
+          {
+            "step": 8,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820634,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.850371707708594e-17,
+              0.0
+            ],
+            "ratio_magnitude": 1.850371707708594e-17,
+            "Hesse_probability": 1.4913803217078385e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "independent_Haar",
+        "predicted_basin": "Haar",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              0.3333333333333333,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              -1.8503717077085938e-17,
+              0.0
+            ],
+            "ratio_magnitude": 1.8503717077085938e-17,
+            "Hesse_probability": -2.050346775078143e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 1,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 2,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 3,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 4,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 5,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 6,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 7,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 8,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "generic_real",
+        "predicted_basin": "Haar",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              0.6324555320336759,
+              0.0
+            ],
+            "v": [
+              0.7745966692414834,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.12701039245727036,
+              0.0
+            ],
+            "ratio_magnitude": 0.12701039245727036,
+            "Hesse_probability": 0.04286327949540824,
+            "projective_distances": {
+              "Haar": 0.33808590425278273,
+              "copy": 0.7745966692414834,
+              "contrast_complement": 0.9411152540181134
+            },
+            "coherent_fold_success_to_next_step": 0.7860939285239682
+          },
+          {
+            "step": 1,
+            "u": [
+              0.37595989903175997,
+              0.0
+            ],
+            "v": [
+              0.9266359340755294,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.01613163979214984,
+              0.0
+            ],
+            "ratio_magnitude": 0.01613163979214984,
+            "Hesse_probability": 0.0007790675144683486,
+            "projective_distances": {
+              "Haar": 0.04557974738757916,
+              "copy": 0.9266359340755294,
+              "contrast_complement": 0.9989607032451698
+            },
+            "coherent_fold_success_to_next_step": 0.9958498288257052
+          },
+          {
+            "step": 2,
+            "u": [
+              0.3340271889923516,
+              0.0
+            ],
+            "v": [
+              0.9425634392516336,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.00026022980238367275,
+              0.0
+            ],
+            "ratio_magnitude": 0.00026022980238367275,
+            "Hesse_probability": 2.0315854013925812e-07,
+            "projective_distances": {
+              "Haar": 0.000736040832108714,
+              "copy": 0.9425634392516336,
+              "contrast_complement": 0.9999997291219099
+            },
+            "coherent_fold_success_to_next_step": 0.9999989164881167
+          },
+          {
+            "step": 3,
+            "u": [
+              0.33333351391879396,
+              0.0
+            ],
+            "v": [
+              0.942808977735442,
+              0.0
+            ],
+            "spectral_ratio": [
+              6.771955002316101e-08,
+              0.0
+            ],
+            "ratio_magnitude": 6.771955002316101e-08,
+            "Hesse_probability": 1.3783760947641816e-14,
+            "projective_distances": {
+              "Haar": 1.9082797281243946e-07,
+              "copy": 0.942808977735442,
+              "contrast_complement": 0.9999999999999817
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999266
+          },
+          {
+            "step": 4,
+            "u": [
+              0.3333333333333456,
+              0.0
+            ],
+            "v": [
+              0.9428090415820591,
+              0.0
+            ],
+            "spectral_ratio": [
+              4.588921835117314e-15,
+              0.0
+            ],
+            "ratio_magnitude": 4.588921835117314e-15,
+            "Hesse_probability": 1.614256567985678e-18,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.942809041582059,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0
+          },
+          {
+            "step": 5,
+            "u": [
+              0.3333333333333334,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.8503717077085938e-17,
+              0.0
+            ],
+            "ratio_magnitude": 1.8503717077085938e-17,
+            "Hesse_probability": -1.2070784187005278e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 6,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 7,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 8,
+            "u": [
+              0.33333333333333337,
+              0.0
+            ],
+            "v": [
+              0.9428090415820635,
+              0.0
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": -2.941801894677335e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "phase_twisted",
+        "predicted_basin": "Haar",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              0.7071067811865476,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.7071067811865476
+            ],
+            "spectral_ratio": [
+              2.4671622769447922e-17,
+              -0.3535533905932738
+            ],
+            "ratio_magnitude": 0.3535533905932738,
+            "Hesse_probability": 0.18750000000000003,
+            "projective_distances": {
+              "Haar": 0.7071067811865475,
+              "copy": 0.7071067811865475,
+              "contrast_complement": 0.7071067811865475
+            },
+            "coherent_fold_success_to_next_step": 0.28125
+          },
+          {
+            "step": 1,
+            "u": [
+              6.978188705261222e-17,
+              0.0
+            ],
+            "v": [
+              -0.7777777777777777,
+              0.628539361054709
+            ],
+            "spectral_ratio": [
+              -0.12500000000000003,
+              -1.5264787792758924e-17
+            ],
+            "ratio_magnitude": 0.12500000000000003,
+            "Hesse_probability": 0.041666666666666685,
+            "projective_distances": {
+              "Haar": 0.3333333333333324,
+              "copy": 1.0,
+              "contrast_complement": 0.9428090415820634
+            },
+            "coherent_fold_success_to_next_step": 0.7916666666666662
+          },
+          {
+            "step": 2,
+            "u": [
+              0.07862695702167297,
+              -0.3662904296081109
+            ],
+            "v": [
+              0.1945917907293087,
+              -0.9065225633087015
+            ],
+            "spectral_ratio": [
+              0.015625000000000003,
+              -1.018645836024621e-17
+            ],
+            "ratio_magnitude": 0.015625000000000003,
+            "Hesse_probability": 0.0007309941520467636,
+            "projective_distances": {
+              "Haar": 0.04415107856883542,
+              "copy": 0.9271726499455306,
+              "contrast_complement": 0.9990248656871402
+            },
+            "coherent_fold_success_to_next_step": 0.9961056393420201
+          },
+          {
+            "step": 3,
+            "u": [
+              -0.3045615057476554,
+              -0.1370685914854956
+            ],
+            "v": [
+              -0.8595409230803643,
+              -0.3868383279808999
+            ],
+            "spectral_ratio": [
+              0.00024414062500000726,
+              4.251359171096528e-18
+            ],
+            "ratio_magnitude": 0.00024414062500000726,
+            "Hesse_probability": 1.788138490625547e-07,
+            "projective_distances": {
+              "Haar": 0.0006905338008840086,
+              "copy": 0.9425786388651629,
+              "contrast_complement": 0.9999997615815062
+            },
+            "coherent_fold_success_to_next_step": 0.9999990463263931
+          },
+          {
+            "step": 4,
+            "u": [
+              0.22104564489147308,
+              0.2494995790566768
+            ],
+            "v": [
+              0.6252111624286334,
+              0.705690998454487
+            ],
+            "spectral_ratio": [
+              5.960464478122961e-08,
+              7.082735741035382e-19
+            ],
+            "ratio_magnitude": 5.960464478122961e-08,
+            "Hesse_probability": 1.0613033966252746e-14,
+            "projective_distances": {
+              "Haar": 1.6726511955740786e-07,
+              "copy": 0.9428089853862519,
+              "contrast_complement": 0.9999999999999858
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999427
+          },
+          {
+            "step": 5,
+            "u": [
+              -0.04016655016610098,
+              0.3309044565412674
+            ],
+            "v": [
+              -0.11360815999727494,
+              0.9359391405806876
+            ],
+            "spectral_ratio": [
+              3.560576517486916e-15,
+              3.501676167185651e-18
+            ],
+            "ratio_magnitude": 3.560578239361584e-15,
+            "Hesse_probability": 1.4712268496999853e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.94280904158206,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999998
+          },
+          {
+            "step": 6,
+            "u": [
+              -0.3236532228198584,
+              -0.07974774272310264
+            ],
+            "v": [
+              -0.9154295544352103,
+              -0.2255606786553041
+            ],
+            "spectral_ratio": [
+              -1.685964074677375e-17,
+              8.918479756262877e-18
+            ],
+            "ratio_magnitude": 1.9073194993842656e-17,
+            "Hesse_probability": 3.0987787978597434e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 1.0000000000000004
+          },
+          {
+            "step": 7,
+            "u": [
+              0.2951751185167523,
+              0.15486368366964645
+            ],
+            "v": [
+              0.8348813117629537,
+              0.4380206435293417
+            ],
+            "spectral_ratio": [
+              1.2087179961480183e-17,
+              -1.678941668625937e-17
+            ],
+            "ratio_magnitude": 2.0687784610393945e-17,
+            "Hesse_probability": -3.13585307500726e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            },
+            "coherent_fold_success_to_next_step": 0.9999999999999998
+          },
+          {
+            "step": 8,
+            "u": [
+              0.18943677021493927,
+              0.27427143708677243
+            ],
+            "v": [
+              0.5358080993002454,
+              0.7757567721993454
+            ],
+            "spectral_ratio": [
+              0.0,
+              0.0
+            ],
+            "ratio_magnitude": 0.0,
+            "Hesse_probability": 7.234136564442137e-17,
+            "projective_distances": {
+              "Haar": 0.0,
+              "copy": 0.9428090415820634,
+              "contrast_complement": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "complement_fixed",
+        "predicted_basin": "contrast_complement_fixed",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              -0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              0.33333333333333337,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 1,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 2,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 3,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 4,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 5,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 6,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 7,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            },
+            "coherent_fold_success_to_next_step": 0.12500000000000003
+          },
+          {
+            "step": 8,
+            "u": [
+              0.9428090415820635,
+              0.0
+            ],
+            "v": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.3750000000000001,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.3333333333333331,
+              "contrast_complement": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "complement_basin",
+        "predicted_basin": "contrast_complement",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              -0.8,
+              0.0
+            ],
+            "v": [
+              0.6,
+              0.0
+            ],
+            "spectral_ratio": [
+              -1.1282815390013141,
+              0.0
+            ],
+            "ratio_magnitude": 1.1282815390013141,
+            "Hesse_probability": 0.3414704183231809,
+            "projective_distances": {
+              "Haar": 0.9542472332656506,
+              "copy": 0.5999999999999999,
+              "contrast_complement": 0.29901875828257085
+            },
+            "coherent_fold_success_to_next_step": 0.11164080832816715
+          },
+          {
+            "step": 1,
+            "u": [
+              0.997624851397362,
+              0.0
+            ],
+            "v": [
+              -0.06888146248731421,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.2730192312511737,
+              0.0
+            ],
+            "ratio_magnitude": 1.2730192312511737,
+            "Hesse_probability": 0.34814643001346923,
+            "projective_distances": {
+              "Haar": 0.9635302175001668,
+              "copy": 0.06888146248731457,
+              "contrast_complement": 0.26759955150201836
+            },
+            "coherent_fold_success_to_next_step": 0.1128665337771516
+          },
+          {
+            "step": 2,
+            "u": [
+              0.9921929833098085,
+              0.0
+            ],
+            "v": [
+              -0.1247120037156886,
+              0.0
+            ],
+            "spectral_ratio": [
+              1.6205779631353296,
+              0.0
+            ],
+            "ratio_magnitude": 1.6205779631353296,
+            "Hesse_probability": 0.35796243189452326,
+            "projective_distances": {
+              "Haar": 0.9770191835639983,
+              "copy": 0.1247120037156872,
+              "contrast_complement": 0.21315138973963452
+            },
+            "coherent_fold_success_to_next_step": 0.1159638510786055
+          },
+          {
+            "step": 3,
+            "u": [
+              0.9788528970370002,
+              0.0
+            ],
+            "v": [
+              -0.20456540754064978,
+              0.0
+            ],
+            "spectral_ratio": [
+              2.626272934599854,
+              0.0
+            ],
+            "ratio_magnitude": 2.626272934599854,
+            "Hesse_probability": 0.36832484564804613,
+            "projective_distances": {
+              "Haar": 0.9910598308854968,
+              "copy": 0.2045654075406494,
+              "contrast_complement": 0.13341818318808746
+            },
+            "coherent_fold_success_to_next_step": 0.12090635858367668
+          },
+          {
+            "step": 4,
+            "u": [
+              0.9586369720826803,
+              0.0
+            ],
+            "v": [
+              -0.2846316141192865,
+              0.0
+            ],
+            "spectral_ratio": [
+              6.897309527011734,
+              0.0
+            ],
+            "ratio_magnitude": 6.897309527011734,
+            "Hesse_probability": 0.3740172518932423,
+            "projective_distances": {
+              "Haar": 0.998688809580832,
+              "copy": 0.28463161411928584,
+              "contrast_complement": 0.051192398049125454
+            },
+            "coherent_fold_success_to_next_step": 0.12435256094622542
+          },
+          {
+            "step": 5,
+            "u": [
+              0.9452602131830637,
+              0.0
+            ],
+            "v": [
+              -0.3263175284490692,
+              0.0
+            ],
+            "spectral_ratio": [
+              47.57287871140701,
+              0.0
+            ],
+            "ratio_magnitude": 47.57287871140701,
+            "Hesse_probability": 0.37497928912582124,
+            "projective_distances": {
+              "Haar": 0.9999723851198042,
+              "copy": 0.3263175284490689,
+              "contrast_complement": 0.007431621479160517
+            },
+            "coherent_fold_success_to_next_step": 0.12498619618207006
+          },
+          {
+            "step": 6,
+            "u": [
+              0.9428611033514211,
+              0.0
+            ],
+            "v": [
+              -0.33318604380576994,
+              0.0
+            ],
+            "spectral_ratio": [
+              2263.1787888904555,
+              0.0
+            ],
+            "ratio_magnitude": 2263.1787888904555,
+            "Hesse_probability": 0.37499999084826274,
+            "projective_distances": {
+              "Haar": 0.9999999877976836,
+              "copy": 0.33318604380576966,
+              "contrast_complement": 0.0001562198201381286
+            },
+            "coherent_fold_success_to_next_step": 0.12499999389884245
+          },
+          {
+            "step": 7,
+            "u": [
+              0.94280906459097,
+              0.0
+            ],
+            "v": [
+              -0.33333326825431064,
+              0.0
+            ],
+            "spectral_ratio": [
+              5121978.225529451,
+              0.0
+            ],
+            "ratio_magnitude": 5121978.225529451,
+            "Hesse_probability": 0.3749999999999981,
+            "projective_distances": {
+              "Haar": 0.9999999999999976,
+              "copy": 0.33333326825431053,
+              "contrast_complement": 6.664001874625056e-08
+            },
+            "coherent_fold_success_to_next_step": 0.12499999999999882
+          },
+          {
+            "step": 8,
+            "u": [
+              0.9428090415820678,
+              0.0
+            ],
+            "v": [
+              -0.33333333333332066,
+              0.0
+            ],
+            "spectral_ratio": [
+              "infinity",
+              "infinity"
+            ],
+            "ratio_magnitude": "infinity",
+            "Hesse_probability": 0.37500000000000006,
+            "projective_distances": {
+              "Haar": 1.0,
+              "copy": 0.33333333333332077,
+              "contrast_complement": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "kernel": "unit_circle_period_two",
+        "predicted_basin": "unit_circle_separatrix",
+        "iterations": [
+          {
+            "step": 0,
+            "u": [
+              -0.33333333333333315,
+              0.7698003589195013
+            ],
+            "v": [
+              0.47140452079103173,
+              -0.2721655269759088
+            ],
+            "spectral_ratio": [
+              -0.4999999999999998,
+              0.8660254037844389
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.33333333333333326,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.5443310539518176,
+              "contrast_complement": 0.3333333333333334
+            },
+            "coherent_fold_success_to_next_step": 0.11111111111111116
+          },
+          {
+            "step": 1,
+            "u": [
+              -0.33333333333333387,
+              -0.7698003589195007
+            ],
+            "v": [
+              0.4714045207910319,
+              0.27216552697590857
+            ],
+            "spectral_ratio": [
+              -0.5000000000000006,
+              -0.8660254037844384
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.33333333333333337,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.5443310539518176,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 2,
+            "u": [
+              -0.3333333333333322,
+              0.7698003589195016
+            ],
+            "v": [
+              0.4714045207910313,
+              -0.272165526975909
+            ],
+            "spectral_ratio": [
+              -0.499999999999999,
+              0.8660254037844393
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.33333333333333337,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.5443310539518171,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.11111111111111106
+          },
+          {
+            "step": 3,
+            "u": [
+              -0.33333333333333554,
+              -0.7698003589194999
+            ],
+            "v": [
+              0.47140452079103257,
+              0.27216552697590807
+            ],
+            "spectral_ratio": [
+              -0.5000000000000018,
+              -0.8660254037844375
+            ],
+            "ratio_magnitude": 0.9999999999999999,
+            "Hesse_probability": 0.3333333333333332,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.5443310539518176,
+              "contrast_complement": 0.3333333333333324
+            },
+            "coherent_fold_success_to_next_step": 0.11111111111111116
+          },
+          {
+            "step": 4,
+            "u": [
+              -0.333333333333329,
+              0.7698003589195034
+            ],
+            "v": [
+              0.47140452079103023,
+              -0.27216552697591007
+            ],
+            "spectral_ratio": [
+              -0.4999999999999964,
+              0.8660254037844408
+            ],
+            "ratio_magnitude": 1.0,
+            "Hesse_probability": 0.33333333333333326,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.5443310539518166,
+              "contrast_complement": 0.3333333333333331
+            },
+            "coherent_fold_success_to_next_step": 0.1111111111111111
+          },
+          {
+            "step": 5,
+            "u": [
+              -0.33333333333334203,
+              -0.7698003589194963
+            ],
+            "v": [
+              0.4714045207910349,
+              0.27216552697590596
+            ],
+            "spectral_ratio": [
+              -0.500000000000007,
+              -0.8660254037844342
+            ],
+            "ratio_magnitude": 0.9999999999999996,
+            "Hesse_probability": 0.3333333333333334,
+            "projective_distances": {
+              "Haar": 0.9428090415820632,
+              "copy": 0.5443310539518188,
+              "contrast_complement": 0.3333333333333334
+            },
+            "coherent_fold_success_to_next_step": 0.11111111111111109
+          },
+          {
+            "step": 6,
+            "u": [
+              -0.33333333333331583,
+              0.7698003589195106
+            ],
+            "v": [
+              0.47140452079102574,
+              -0.2721655269759142
+            ],
+            "spectral_ratio": [
+              -0.49999999999998523,
+              0.8660254037844469
+            ],
+            "ratio_magnitude": 0.9999999999999998,
+            "Hesse_probability": 0.33333333333333337,
+            "projective_distances": {
+              "Haar": 0.9428090415820634,
+              "copy": 0.544331053951815,
+              "contrast_complement": 0.3333333333333334
+            },
+            "coherent_fold_success_to_next_step": 0.11111111111111122
+          },
+          {
+            "step": 7,
+            "u": [
+              -0.3333333333333682,
+              -0.7698003589194821
+            ],
+            "v": [
+              0.47140452079104433,
+              0.27216552697589774
+            ],
+            "spectral_ratio": [
+              -0.5000000000000284,
+              -0.866025403784421
+            ],
+            "ratio_magnitude": 0.999999999999999,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820632,
+              "copy": 0.5443310539518225,
+              "contrast_complement": 0.33333333333333276
+            },
+            "coherent_fold_success_to_next_step": 0.11111111111111109
+          },
+          {
+            "step": 8,
+            "u": [
+              -0.33333333333326304,
+              0.7698003589195388
+            ],
+            "v": [
+              0.4714045207910075,
+              -0.2721655269759305
+            ],
+            "spectral_ratio": [
+              -0.499999999999941,
+              0.8660254037844709
+            ],
+            "ratio_magnitude": 0.9999999999999984,
+            "Hesse_probability": 0.3333333333333333,
+            "projective_distances": {
+              "Haar": 0.9428090415820631,
+              "copy": 0.5443310539518075,
+              "contrast_complement": 0.33333333333333376
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "durable_record_classical_flow": {
+    "coarse_graining": "trace the orthogonal internal record; deterministic stochastic composition P -> P^2",
+    "parameter": "alpha=p(z=x|x)",
+    "contrast": "s=(9alpha-1)/8",
+    "RG": "s -> s^2; alpha'=(1+8s^2)/9",
+    "fixed_points": {
+      "uniform_alpha_1_over_9": "superattracting",
+      "copy_alpha_1": "repelling endpoint"
+    },
+    "global_basin": "every 0<=alpha<1 flows to uniform; exact copying remains fixed",
+    "maximum_formula_residual": 1.1102230246251565e-16,
+    "sample_flows": [
+      {
+        "kernel": "always_equal",
+        "iterations": [
+          {
+            "step": 0,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          },
+          {
+            "step": 1,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          },
+          {
+            "step": 2,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          },
+          {
+            "step": 3,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          },
+          {
+            "step": 4,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          },
+          {
+            "step": 5,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          },
+          {
+            "step": 6,
+            "alpha": 1.0,
+            "contrast": 1.0,
+            "distance_from_uniform_alpha": 0.8888888888888888
+          }
+        ]
+      },
+      {
+        "kernel": "always_distinct",
+        "iterations": [
+          {
+            "step": 0,
+            "alpha": 0.0,
+            "contrast": -0.125,
+            "distance_from_uniform_alpha": 0.1111111111111111
+          },
+          {
+            "step": 1,
+            "alpha": 0.125,
+            "contrast": 0.015625,
+            "distance_from_uniform_alpha": 0.013888888888888895
+          },
+          {
+            "step": 2,
+            "alpha": 0.111328125,
+            "contrast": 0.000244140625,
+            "distance_from_uniform_alpha": 0.00021701388888889506
+          },
+          {
+            "step": 3,
+            "alpha": 0.11111116409301758,
+            "contrast": 5.960464477539063e-08,
+            "distance_from_uniform_alpha": 5.2981906473181795e-08
+          },
+          {
+            "step": 4,
+            "alpha": 0.11111111111111427,
+            "contrast": 3.552713678800501e-15,
+            "distance_from_uniform_alpha": 3.164135620181696e-15
+          },
+          {
+            "step": 5,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 6,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          }
+        ]
+      },
+      {
+        "kernel": "generic_correlated",
+        "iterations": [
+          {
+            "step": 0,
+            "alpha": 0.7,
+            "contrast": 0.6625,
+            "distance_from_uniform_alpha": 0.5888888888888888
+          },
+          {
+            "step": 1,
+            "alpha": 0.5012500000000001,
+            "contrast": 0.43890625000000005,
+            "distance_from_uniform_alpha": 0.390138888888889
+          },
+          {
+            "step": 2,
+            "alpha": 0.28234550781250006,
+            "contrast": 0.19263869628906255,
+            "distance_from_uniform_alpha": 0.17123439670138896
+          },
+          {
+            "step": 3,
+            "alpha": 0.14409748205151082,
+            "contrast": 0.03710966730794968,
+            "distance_from_uniform_alpha": 0.03298637094039972
+          },
+          {
+            "step": 4,
+            "alpha": 0.11233522436240596,
+            "contrast": 0.0013771274077067075,
+            "distance_from_uniform_alpha": 0.0012241132512948588
+          },
+          {
+            "step": 5,
+            "alpha": 0.11111279687101962,
+            "contrast": 1.8964798970677599e-06,
+            "distance_from_uniform_alpha": 1.6857599085123853e-06
+          },
+          {
+            "step": 6,
+            "alpha": 0.1111111111143081,
+            "contrast": 3.596622999424426e-12,
+            "distance_from_uniform_alpha": 3.1969982217106008e-12
+          }
+        ]
+      },
+      {
+        "kernel": "uniform",
+        "iterations": [
+          {
+            "step": 0,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 1,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 2,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 3,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 4,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 5,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          },
+          {
+            "step": 6,
+            "alpha": 0.1111111111111111,
+            "contrast": 0.0,
+            "distance_from_uniform_alpha": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "premortem": {
+    "analytical_test_first": "the RG maps are exact matrix-squaring identities",
+    "observable": "effective outer kernel, fold success, spectral contrast, and terminal Hesse response are reported",
+    "smuggled_assumption": "coherent erasure and durable trace are explicit alternative coarse-graining channels, not consequences of CST",
+    "algorithm_artifact": "iteration only illustrates the exact maps r->r^2 and s->s^2",
+    "effect_size": "fixed points and convergence exponents are exact; fold success prevents postselection from being hidden",
+    "simplest_alternative": "universality is ordinary spectral dominance under matrix powers",
+    "falsifier": "generation of a third orbit amplitude, nonscalar fold success, or failure of spectral squaring would invalidate closure"
+  },
+  "gates": {
+    "two_block_composition_preserves_incidence": true,
+    "coherent_CP1_family_is_closed_under_conditional_RG": true,
+    "coherent_flow_has_two_attractive_phases": true,
+    "durable_classical_flow_is_generically_uniform": true,
+    "coarse_graining_regime_changes_the_phase_structure": true
+  },
+  "all_gates_pass": true,
+  "decision": "universality is possible but coarse-graining dependent: deterministic durable-record composition drives every non-copying classical kernel to uniform, while conditional coherent folding has a Haar basin, a distinct contrast-complement basin, and a unit-circle separatrix"
+}

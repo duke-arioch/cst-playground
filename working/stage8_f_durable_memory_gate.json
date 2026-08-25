@@ -1,0 +1,4644 @@
+{
+  "experiment": "durable-memory correction of reader-current f",
+  "deduplicated_edge_record_count": 65461,
+  "intrinsic_read_class_count": 15934,
+  "determinism_audits": [
+    {
+      "input_kind": "formula_sector",
+      "output_kind": "parity",
+      "input_alphabet_size": 13,
+      "observed_table_entry_count": 13,
+      "conflicting_key_count": 6,
+      "conflicting_edge_count": 65380,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0),)",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1),)",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1),)",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 2),)",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 3),)",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 5),)",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 13,
+      "observed_table_entry_count": 13,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 65405,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0),)",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "((1, 1),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1),)",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "((-1, 2),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 3),)",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 3)",
+            "(-1, 2)",
+            "(1, 3)"
+          ]
+        },
+        {
+          "input": "((-1, 0),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 0)",
+            "(1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 4),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 2)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 5),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 3)",
+            "(0, 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 13,
+      "observed_table_entry_count": 13,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 65405,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0),)",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)",
+            "(-2, 1)",
+            "(1, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((1, 1),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1),)",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 2),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(4, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 3),)",
+          "distinct_output_count": 6,
+          "outputs": [
+            "(-9, 1)",
+            "(-3, 1)",
+            "(3, 1)",
+            "(-2, 1)",
+            "(1, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 0),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-6, 1)",
+            "(-4, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 4),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 5),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-3, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 13,
+      "observed_table_entry_count": 13,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 65460,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0),)",
+          "distinct_output_count": 11,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((1, 1), (1, 1))",
+            "((0, 1), (3, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((-1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1),)",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((-1, 1), (0, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((0, 1), (-2, 1))",
+            "((-1, 1), (-1, 1))",
+            "((1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 1),)",
+          "distinct_output_count": 14,
+          "outputs": [
+            "((-1, 1), (0, 1))",
+            "((-2, 1), (-1, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((-4, 1), (-8, 1))",
+            "((-2, 1), (-4, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 2),)",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((4, 1), (6, 1))",
+            "((1, 1), (1, 1))",
+            "((2, 1), (3, 1))",
+            "((2, 1), (-2, 1))",
+            "((0, 1), (1, 1))",
+            "((2, 1), (2, 1))",
+            "((2, 1), (4, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((1, 4),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), (2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 3),)",
+          "distinct_output_count": 8,
+          "outputs": [
+            "((-1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((3, 1), (6, 1))",
+            "((3, 1), (4, 1))",
+            "((-3, 1), (-3, 1))",
+            "((-1, 1), (-2, 1))",
+            "((-2, 1), (-1, 1))",
+            "((-9, 1), (-9, 1))"
+          ]
+        },
+        {
+          "input": "((1, 3),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 0),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-4, 1), (-2, 1))",
+            "((-6, 1), (-6, 1))",
+            "((0, 1), (0, 1))",
+            "((2, 1), (3, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 13,
+      "observed_table_entry_count": 13,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 65460,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0),)",
+          "distinct_output_count": 14,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((1, 1),)",
+          "distinct_output_count": 11,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((1, 1), ((-1, 1), (-3, 2)))",
+            "((1, 1), ((-1, 1), (-5, 2)))",
+            "((-1, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((1, 1), ((2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "((-1, 1),)",
+          "distinct_output_count": 16,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((-2, 1), ((-4, 1), (-4, 1)))",
+            "((-1, 1), ((-1, 1), (-3, 2)))",
+            "((-2, 1), ((-1, 1), (-5, 2)))",
+            "((1, 1), ((-1, 1), (-5, 2)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((-1, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((-1, 2),)",
+          "distinct_output_count": 10,
+          "outputs": [
+            "((2, 1), ((3, 1), (-5, 2)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((2, 1), ((-2, 1), (-10, 1)))",
+            "((2, 1), ((2, 1), (-3, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((2, 1), ((2, 1), (-1, 1)))",
+            "((2, 1), ((1, 1), (-3, 2)))",
+            "((2, 1), ((4, 1), (-3, 1)))"
+          ]
+        },
+        {
+          "input": "((1, 4),)",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "((-1, 3),)",
+          "distinct_output_count": 8,
+          "outputs": [
+            "((3, 1), ((6, 1), (-7, 1)))",
+            "((-2, 1), ((-1, 1), (-5, 2)))",
+            "((-9, 1), ((-9, 1), (-87, 2)))",
+            "((3, 1), ((4, 1), (-3, 1)))",
+            "((-1, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((-1, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "((1, 3),)",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((3, 1), (-5, 2)))"
+          ]
+        },
+        {
+          "input": "((-1, 0),)",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((2, 1), ((3, 1), (-5, 2)))",
+            "((-6, 1), ((-6, 1), (-19, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-4, 1), ((-2, 1), (-10, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1",
+      "output_kind": "parity",
+      "input_alphabet_size": 50,
+      "observed_table_entry_count": 50,
+      "conflicting_key_count": 10,
+      "conflicting_edge_count": 65007,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (-1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 3))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-2, 1), (1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 50,
+      "observed_table_entry_count": 50,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 65076,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(-1, 4)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 50,
+      "observed_table_entry_count": 50,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 65076,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)",
+            "(-2, 1)",
+            "(1, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(1, 1)",
+            "(-9, 1)",
+            "(-3, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 50,
+      "observed_table_entry_count": 50,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 65076,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((1, 1), (1, 1))",
+            "((-1, 1), (-1, 1))",
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-2, 1))",
+            "((1, 1), (0, 1))",
+            "((0, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((2, 1), (3, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (0, 1))",
+            "((-4, 1), (-3, 1))",
+            "((-2, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((2, 1), (2, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((-9, 1), (-9, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 50,
+      "observed_table_entry_count": 50,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 65119,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0))",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1))",
+          "distinct_output_count": 6,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((-1, 1), ((-1, 1), (-3, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((-1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((1, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((-1, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((2, 1), ((3, 1), (-5, 2)))",
+            "((0, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-4, 1), ((-3, 1), (-19, 2)))",
+            "((-1, 1), ((0, 1), (-1, 1)))",
+            "((-2, 1), ((-1, 1), (-5, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 2))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((2, 1), ((2, 1), (-1, 1)))",
+            "((2, 1), ((2, 1), (-3, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-9, 1), ((-9, 1), (-87, 2)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair",
+      "output_kind": "parity",
+      "input_alphabet_size": 58,
+      "observed_table_entry_count": 58,
+      "conflicting_key_count": 11,
+      "conflicting_edge_count": 64995,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((-1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 3))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((-2, 1), (-1, 1)), (1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 58,
+      "observed_table_entry_count": 58,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 65064,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((-1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(-1, 4)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(1, 1)",
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 58,
+      "observed_table_entry_count": 58,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 65064,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)",
+            "(-2, 1)",
+            "(1, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((-1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(1, 1)",
+            "(-9, 1)",
+            "(-3, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 58,
+      "observed_table_entry_count": 58,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 65064,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((1, 1), (1, 1))",
+            "((-1, 1), (-1, 1))",
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "(((-1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-2, 1))",
+            "((1, 1), (0, 1))",
+            "((0, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((2, 1), (3, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (0, 1))",
+            "((-4, 1), (-3, 1))",
+            "((-2, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((2, 1), (2, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((-9, 1), (-9, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 58,
+      "observed_table_entry_count": 58,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 65064,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0))",
+          "distinct_output_count": 6,
+          "outputs": [
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((-1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((1, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((-1, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((2, 1), ((3, 1), (-5, 2)))",
+            "((0, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-4, 1), ((-3, 1), (-19, 2)))",
+            "((-1, 1), ((0, 1), (-1, 1)))",
+            "((-2, 1), ((-1, 1), (-5, 2)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 2))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((2, 1), ((2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-9, 1), ((-9, 1), (-87, 2)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_incidence",
+      "output_kind": "parity",
+      "input_alphabet_size": 64,
+      "observed_table_entry_count": 64,
+      "conflicting_key_count": 11,
+      "conflicting_edge_count": 381,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 3), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), (0, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), (1, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_incidence",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 64,
+      "observed_table_entry_count": 64,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 1264,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 2), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 2), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 2)",
+            "(1, 4)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_incidence",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 64,
+      "observed_table_entry_count": 64,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 1264,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 2), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 2), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(4, 1)",
+            "(2, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_incidence",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 64,
+      "observed_table_entry_count": 64,
+      "conflicting_key_count": 36,
+      "conflicting_edge_count": 51977,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (False, False), (0, 0, 1, 0))",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (False, False), (1, 0, 1, 0))",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 0, 1, 0))",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((1, 1), (-1, 1))",
+            "((1, 1), (0, 1))",
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_incidence",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 64,
+      "observed_table_entry_count": 64,
+      "conflicting_key_count": 36,
+      "conflicting_edge_count": 51977,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (False, False), (0, 0, 1, 0))",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (False, False), (1, 0, 1, 0))",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 0, 1, 0))",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 6,
+          "outputs": [
+            "((1, 1), ((-1, 1), (-3, 2)))",
+            "((1, 1), ((-1, 1), (-5, 2)))",
+            "((1, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((1, 1), ((2, 1), (-1, 1)))",
+            "((1, 1), ((-3, 1), (-19, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((1, 1), ((-1, 1), (-5, 2)))",
+            "((1, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_incidence",
+      "output_kind": "parity",
+      "input_alphabet_size": 127,
+      "observed_table_entry_count": 127,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 352,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (1, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1), (-1, 3), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1), (True, True), (0, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_incidence",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 127,
+      "observed_table_entry_count": 127,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 1181,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_incidence",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 127,
+      "observed_table_entry_count": 127,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 1181,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_incidence",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 127,
+      "observed_table_entry_count": 127,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 1181,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_incidence",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 127,
+      "observed_table_entry_count": 127,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 50134,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (False, False), (0, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (False, False), (1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), (1, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((-1, 1), ((-1, 1), (-3, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_incidence",
+      "output_kind": "parity",
+      "input_alphabet_size": 136,
+      "observed_table_entry_count": 136,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 352,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (1, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((1, 1), (-1, 2)), (-1, 3), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (0, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_incidence",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 136,
+      "observed_table_entry_count": 136,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 1170,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_incidence",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 136,
+      "observed_table_entry_count": 136,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 1170,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_incidence",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 136,
+      "observed_table_entry_count": 136,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 1170,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_incidence",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 136,
+      "observed_table_entry_count": 136,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 1170,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_reader_residues",
+      "output_kind": "parity",
+      "input_alphabet_size": 91,
+      "observed_table_entry_count": 91,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 286,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), ((0, 4), (0, 2), (0, 3), (0, 3), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), ((0, 3), (0, 2), (0, 1), (0, 1), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((-1, 5), (True, True), ((0, 3), (0, 2), (0, 1), (0, 1), (0, 2), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_reader_residues",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 91,
+      "observed_table_entry_count": 91,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 384,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 3), (0, 1), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), ((0, 3), (0, 1), (0, 2), (0, 2), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), ((0, 4), (0, 2), (0, 3), (0, 3), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), ((0, 3), (0, 2), (0, 1), (0, 1), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_reader_residues",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 91,
+      "observed_table_entry_count": 91,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 384,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 3), (0, 1), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), ((0, 3), (0, 1), (0, 2), (0, 2), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), ((0, 4), (0, 2), (0, 3), (0, 3), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((-1, 1), (True, True), ((0, 3), (0, 2), (0, 1), (0, 1), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_reader_residues",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 91,
+      "observed_table_entry_count": 91,
+      "conflicting_key_count": 32,
+      "conflicting_edge_count": 60856,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 1)))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 1)))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((1, 1), (2, 1))",
+            "((1, 1), (0, 1))",
+            "((1, 1), (1, 1))",
+            "((1, 1), (-3, 1))",
+            "((1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_reader_residues",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 91,
+      "observed_table_entry_count": 91,
+      "conflicting_key_count": 32,
+      "conflicting_edge_count": 60856,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 1)))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 1)))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 6,
+          "outputs": [
+            "((1, 1), ((-1, 1), (-3, 2)))",
+            "((1, 1), ((-1, 1), (-5, 2)))",
+            "((1, 1), ((0, 1), (-1, 1)))",
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((1, 1), ((2, 1), (-1, 1)))",
+            "((1, 1), ((-3, 1), (-19, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_reader_residues",
+      "output_kind": "parity",
+      "input_alphabet_size": 150,
+      "observed_table_entry_count": 150,
+      "conflicting_key_count": 5,
+      "conflicting_edge_count": 270,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_reader_residues",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 150,
+      "observed_table_entry_count": 150,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_reader_residues",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 150,
+      "observed_table_entry_count": 150,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_reader_residues",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 150,
+      "observed_table_entry_count": 150,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((-1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_l1_reader_residues",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 150,
+      "observed_table_entry_count": 150,
+      "conflicting_key_count": 13,
+      "conflicting_edge_count": 29299,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "((0, 1), (0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "((0, 1), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((-2, 1), (0, 0), (False, False), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "((-2, 1), (0, 0), (True, True), ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((-2, 1), (-2, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_reader_residues",
+      "output_kind": "parity",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 5,
+      "conflicting_edge_count": 270,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_reader_residues",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_reader_residues",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_reader_residues",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((-1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_sector_logpair_reader_residues",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 3), (True, True), ((0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 2)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 1), (0, 2), (0, 1), (1, 0), (0, 1)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 2), (0, 2), (0, 1), (1, 0), (0, 1), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 3), (0, 2), (0, 2), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), ((0, 3), (0, 2), (0, 3), (0, 1), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 0), (True, True), ((0, 4), (0, 2), (0, 2), (0, 2), (1, 0), (1, 0)))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_incidence_control",
+      "output_kind": "parity",
+      "input_alphabet_size": 137,
+      "observed_table_entry_count": 137,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 347,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (1, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (0, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_incidence_control",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 137,
+      "observed_table_entry_count": 137,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 1165,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(-1, 4)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_incidence_control",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 137,
+      "observed_table_entry_count": 137,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 1165,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_incidence_control",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 137,
+      "observed_table_entry_count": 137,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 1165,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_incidence_control",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 137,
+      "observed_table_entry_count": 137,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 1165,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 1))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (1, 0, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 0, 0, 0))",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))",
+            "((-4, 1), ((-4, 1), (-9, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (0, 1, 0, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 0, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_reader_counts_control",
+      "output_kind": "parity",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 5,
+      "conflicting_edge_count": 270,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 0, 1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 2, 1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (3, 2, 2, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (3, 2, 3, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_reader_counts_control",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 0, 1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 2)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 1, 0, 0, 1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-1, 3)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 2, 1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (3, 2, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(-1, 1)",
+            "(-1, 2)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (3, 2, 3, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 1)",
+            "(0, 0)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (4, 2, 2, 2, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-1, 2)",
+            "(-1, 4)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_reader_counts_control",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 0, 1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 1, 0, 0, 1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(1, 1)",
+            "(-3, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 2, 1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (3, 2, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)",
+            "(-2, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (3, 2, 3, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(0, 1)",
+            "(-1, 1)"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (4, 2, 2, 2, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "(-2, 1)",
+            "(-4, 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_reader_counts_control",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 0, 1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((-1, 1), (-1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 1, 0, 0, 1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), (-3, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-2, 1), (-2, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 2, 1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((1, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (3, 2, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (3, 2, 3, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (4, 2, 2, 2, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-4, 1), (-4, 1))",
+            "((-2, 1), (-2, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "formula_exact_logpair_reader_counts_control",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 155,
+      "observed_table_entry_count": 155,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 326,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "(((0, 1), (0, 1)), (-1, 1), (True, True), (1, 1, 0, 0, 1, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (-3, 1), (True, True), (1, 1, 0, 0, 1, 2))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-3, 1), ((-3, 1), (-9, 2)))",
+            "((1, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 1, 2, 1, 0, 1))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (2, 2, 1, 0, 1, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((1, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (3, 2, 2, 1, 0, 0))",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-2, 1), ((-2, 1), (-2, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (1, 1), (True, True), (3, 2, 3, 1, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-1, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "(((0, 1), (0, 1)), (0, 1), (True, True), (4, 2, 2, 2, 0, 0))",
+          "distinct_output_count": 2,
+          "outputs": [
+            "((-4, 1), ((-4, 1), (-9, 1)))",
+            "((-2, 1), ((-2, 1), (-1, 1)))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "parity",
+      "input_alphabet_size": 15934,
+      "observed_table_entry_count": 15934,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "signed_z6",
+      "input_alphabet_size": 15934,
+      "observed_table_entry_count": 15934,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "exact_f",
+      "input_alphabet_size": 15934,
+      "observed_table_entry_count": 15934,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": []
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "exact_f_and_child_l1",
+      "input_alphabet_size": 15934,
+      "observed_table_entry_count": 15934,
+      "conflicting_key_count": 77,
+      "conflicting_edge_count": 15629,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 0, (0, 0, 0, 0))'",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 1, (2, 0, 0, 0))'",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 3, (2, 2, 0, 0))'",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (2, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-4, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 1, (3, 0, 0, 0))'",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 3, (3, 3, 0, 0))'",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), (-2, 1))",
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 19, (2, 2, 0, 0, 0))'",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), (0, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 7, (1, 1, 1, 0))'",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 15, (0, 0, 1, 1))'",
+          "distinct_output_count": 5,
+          "outputs": [
+            "((0, 1), (3, 1))",
+            "((0, 1), (-2, 1))",
+            "((0, 1), (-1, 1))",
+            "((0, 1), (1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        }
+      ]
+    },
+    {
+      "input_kind": "exact_read_class_control",
+      "output_kind": "exact_f_and_child_logpair",
+      "input_alphabet_size": 15934,
+      "observed_table_entry_count": 15934,
+      "conflicting_key_count": 77,
+      "conflicting_edge_count": 15629,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 0, (0, 0, 0, 0))'",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 1, (2, 0, 0, 0))'",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 3, (2, 2, 0, 0))'",
+          "distinct_output_count": 9,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((2, 1), (-1, 1)))",
+            "((0, 1), ((-4, 1), (-9, 1)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 1, (3, 0, 0, 0))'",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 3, (3, 3, 0, 0))'",
+          "distinct_output_count": 4,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 19, (2, 2, 0, 0, 0))'",
+          "distinct_output_count": 3,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 7, (1, 1, 1, 0))'",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((3, 1), (-5, 2)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        },
+        {
+          "input": "'((0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 2, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0), 15, (0, 0, 1, 1))'",
+          "distinct_output_count": 7,
+          "outputs": [
+            "((0, 1), ((0, 1), (-1, 1)))",
+            "((0, 1), ((1, 1), (-1, 2)))",
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((0, 1), ((-1, 1), (-1, 2)))",
+            "((0, 1), ((3, 1), (-5, 2)))",
+            "((0, 1), ((-2, 1), (-1, 1)))",
+            "((0, 1), ((0, 1), (0, 1)))"
+          ]
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "bounded_memory_incidence_predicts_f_parity": false,
+    "bounded_memory_incidence_predicts_signed_z6_f": false,
+    "bounded_memory_incidence_predicts_exact_f": false,
+    "bounded_memory_incidence_closes_exact_l1_update": false,
+    "exact_read_class_control_passes": true
+  },
+  "scope_note": "The bounded models are nested, preregistered summaries of the old reader-current formula, canonical potential memory, and finite incidence residues. Failure does not exclude another durable register or another bounded local observable.",
+  "premortem": {
+    "analytical_test_first": "exact determinism census",
+    "observable_well_defined": "canonical potential and read classes",
+    "smuggled_assumption": "nested inputs declared before results",
+    "algorithm_artifact": "no global stage or birth index input",
+    "effect_size": "exact conflicting keys and edges",
+    "simplest_alternative": "exact formula/count and read-class controls",
+    "falsifier": "same bounded memory/input with different f sector"
+  }
+}

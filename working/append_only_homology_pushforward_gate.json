@@ -1,0 +1,203 @@
+{
+  "experiment": "incidence-derived homology pushforward on mixed-top growth diamond",
+  "geometry": {
+    "full_edge_set": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "partial_edge_set": [
+      0,
+      1,
+      2,
+      6,
+      7
+    ],
+    "intersection_edge_set": [
+      0,
+      1,
+      2
+    ],
+    "cycle_ranks": {
+      "full": 2,
+      "partial": 1,
+      "final": 3
+    },
+    "intersection_cycle_rank": 0,
+    "intersection_connected": true
+  },
+  "pushforward": {
+    "full_local_basis": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "partial_local_basis": [
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "full_edge_embedding": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "partial_edge_embedding": [
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "combined_rank": 3,
+    "intersection_dimension": 0,
+    "final_cycle_count": 27,
+    "path_edge_map_residual": 0,
+    "enumerated_record_residual": 0
+  },
+  "basis_and_covariance": {
+    "local_basis_change_count": 96,
+    "all_basis_changes_preserve_final_span": true,
+    "causal_cycle_action": [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "summand_mixing_residual": 0,
+    "edge_action_residual": 0
+  },
+  "boundary_read": {
+    "record_factorization": "l2(F3^2 full cycles) tensor l2(F3 partial cycle)",
+    "quotient": "R_Hesse tensor I3",
+    "coisometry_residual": 1.1121980903260537e-16,
+    "record_swap_unitarity_residual": 0.0,
+    "growth_order_residual": 0.0,
+    "Bargmann_phase": 1.0471975511965976,
+    "Bargmann_magnitude": 0.00462962962962963
+  },
+  "checks": {
+    "cycle_ranks_are_2_1_3": true,
+    "base_overlap_is_connected_and_acyclic": true,
+    "intermediate_homologies_embed_as_direct_sum": true,
+    "direct_sum_equals_final_homology": true,
+    "all_27_final_cycles_have_unique_local_decomposition": true,
+    "two_growth_orders_have_same_edge_chain_map": true,
+    "all_96_local_basis_changes_preserve_pushout": true,
+    "causal_automorphism_preserves_summands": true,
+    "boundary_Hesse_times_spectator_is_coisometry": true,
+    "record_factor_swap_is_unitary": true,
+    "boundary_read_is_order_independent": true,
+    "Hesse_phase_survives_intrinsic_full_top_summand": true
+  },
+  "premortem": {
+    "analytical_test_first": "exact F3 incidence and nullspace calculation",
+    "observable": "cycle differences in a fixed public-incidence sector, represented as final edge chains before any coordinates are chosen",
+    "smuggled_assumption": "the full and partial supports are marked by their causal attachment; no arbitrary complement is chosen",
+    "algorithm_artifact": "all 27 cycles and all 96 local basis changes are exhausted",
+    "effect_size": "exact direct sum and exact pi/3 boundary phase",
+    "simplest_alternative": "the success follows from a connected acyclic overlap via the graph Mayer--Vietoris sequence",
+    "falsifier": "a disconnected support overlap creates an H0 connecting term not stored by the two local H1 records"
+  },
+  "decision": {
+    "common_chart_assumption_removed_on_this_diamond": true,
+    "append_only_homology_is_functorial_on_tested_overlap": true,
+    "general_arbitrary_causet_functor_proved": false,
+    "next_gate": "repeat on the smallest disconnected-overlap diamond and test whether a relative H0/cut-flux record supplies the missing Mayer--Vietoris cycle"
+  }
+}

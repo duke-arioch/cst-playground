@@ -1,0 +1,569 @@
+{
+  "experiment": "strictly certified internal-observer quotient",
+  "certified_output_algebra": "block grade; read/no-read; orthogonal H in Z3 x Z3 on reads",
+  "one_step_support_audit": {
+    "stage7_marked_states": 347,
+    "stage7_access_components": 117,
+    "state_support_menu_count": 1,
+    "component_support_menu_count": 1,
+    "states_with_both_read_and_no_read": 347,
+    "components_with_both_read_and_no_read": 117,
+    "nine_H_outcomes_expand_read_symbol_but_not_menu_classes": true,
+    "one_step_certified_support_quotient_is_trivial": true
+  },
+  "scalar_baseline_predictive_controls": [
+    {
+      "baseline": "uniform",
+      "normalization_by_stage": [
+        {
+          "target_stage": 5,
+          "total_mass": "1",
+          "public_trace_count": 2
+        },
+        {
+          "target_stage": 6,
+          "total_mass": "1",
+          "public_trace_count": 4
+        },
+        {
+          "target_stage": 7,
+          "total_mass": "1",
+          "public_trace_count": 8
+        }
+      ],
+      "stage7_public_trace_count": 8,
+      "stage7_next_probability_defined": true,
+      "missing_coupling_if_undefined": null,
+      "stage7_predictive_probability_class_count": 8,
+      "maximum_traces_per_predictive_class": 1,
+      "predictive_partition": [
+        [
+          "NNN"
+        ],
+        [
+          "NNR"
+        ],
+        [
+          "NRN"
+        ],
+        [
+          "NRR"
+        ],
+        [
+          "RNN"
+        ],
+        [
+          "RNR"
+        ],
+        [
+          "RRN"
+        ],
+        [
+          "RRR"
+        ]
+      ],
+      "trace_rows": [
+        {
+          "trace": "NNN",
+          "trace_probability": "229276530193/752851139040",
+          "hidden_marked_state_support": 131,
+          "predicted_next_read_probability": "86014225282828277601781/220722303699906352776432"
+        },
+        {
+          "trace": "NNR",
+          "trace_probability": "131086352687/752851139040",
+          "hidden_marked_state_support": 125,
+          "predicted_next_read_probability": "399838395174899/874345972422290"
+        },
+        {
+          "trace": "NRN",
+          "trace_probability": "37203/280280",
+          "hidden_marked_state_support": 91,
+          "predicted_next_read_probability": "21189080175232111/44562404059636320"
+        },
+        {
+          "trace": "NRR",
+          "trace_probability": "28837/280280",
+          "hidden_marked_state_support": 69,
+          "predicted_next_read_probability": "37405673167/69410543652"
+        },
+        {
+          "trace": "RNN",
+          "trace_probability": "16520249/181621440",
+          "hidden_marked_state_support": 42,
+          "predicted_next_read_probability": "212887543034915317/427523772452857080"
+        },
+        {
+          "trace": "RNR",
+          "trace_probability": "14110351/181621440",
+          "hidden_marked_state_support": 49,
+          "predicted_next_read_probability": "233387243031/419303190316"
+        },
+        {
+          "trace": "RRN",
+          "trace_probability": "7991/144144",
+          "hidden_marked_state_support": 24,
+          "predicted_next_read_probability": "604058560229/1048667720100"
+        },
+        {
+          "trace": "RRR",
+          "trace_probability": "141/2288",
+          "hidden_marked_state_support": 22,
+          "predicted_next_read_probability": "473716/755055"
+        }
+      ]
+    },
+    {
+      "baseline": "csg:1,1/2,1/4,1/8,1/16,1/32,1/64",
+      "normalization_by_stage": [
+        {
+          "target_stage": 5,
+          "total_mass": "1",
+          "public_trace_count": 2
+        },
+        {
+          "target_stage": 6,
+          "total_mass": "1",
+          "public_trace_count": 4
+        },
+        {
+          "target_stage": 7,
+          "total_mass": "1",
+          "public_trace_count": 8
+        }
+      ],
+      "stage7_public_trace_count": 8,
+      "stage7_next_probability_defined": false,
+      "missing_coupling_if_undefined": "t7",
+      "stage7_predictive_probability_class_count": null,
+      "maximum_traces_per_predictive_class": null,
+      "predictive_partition": null,
+      "trace_rows": [
+        {
+          "trace": "NNN",
+          "trace_probability": "8/27",
+          "hidden_marked_state_support": 131,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NNR",
+          "trace_probability": "4/27",
+          "hidden_marked_state_support": 125,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRN",
+          "trace_probability": "8/81",
+          "hidden_marked_state_support": 91,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRR",
+          "trace_probability": "10/81",
+          "hidden_marked_state_support": 69,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNN",
+          "trace_probability": "16/243",
+          "hidden_marked_state_support": 42,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNR",
+          "trace_probability": "20/243",
+          "hidden_marked_state_support": 49,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRN",
+          "trace_probability": "40/729",
+          "hidden_marked_state_support": 24,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRR",
+          "trace_probability": "95/729",
+          "hidden_marked_state_support": 22,
+          "predicted_next_read_probability": null
+        }
+      ]
+    },
+    {
+      "baseline": "csg:1,1,1,1,1,1,1",
+      "normalization_by_stage": [
+        {
+          "target_stage": 5,
+          "total_mass": "1",
+          "public_trace_count": 2
+        },
+        {
+          "target_stage": 6,
+          "total_mass": "1",
+          "public_trace_count": 4
+        },
+        {
+          "target_stage": 7,
+          "total_mass": "1",
+          "public_trace_count": 8
+        }
+      ],
+      "stage7_public_trace_count": 8,
+      "stage7_next_probability_defined": false,
+      "missing_coupling_if_undefined": "t7",
+      "stage7_predictive_probability_class_count": null,
+      "maximum_traces_per_predictive_class": null,
+      "predictive_partition": null,
+      "trace_rows": [
+        {
+          "trace": "NNN",
+          "trace_probability": "1/8",
+          "hidden_marked_state_support": 131,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NNR",
+          "trace_probability": "1/8",
+          "hidden_marked_state_support": 125,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRN",
+          "trace_probability": "1/16",
+          "hidden_marked_state_support": 91,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRR",
+          "trace_probability": "3/16",
+          "hidden_marked_state_support": 69,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNN",
+          "trace_probability": "1/32",
+          "hidden_marked_state_support": 42,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNR",
+          "trace_probability": "3/32",
+          "hidden_marked_state_support": 49,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRN",
+          "trace_probability": "3/64",
+          "hidden_marked_state_support": 24,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRR",
+          "trace_probability": "21/64",
+          "hidden_marked_state_support": 22,
+          "predicted_next_read_probability": null
+        }
+      ]
+    },
+    {
+      "baseline": "csg:1,2,4,8,16,32,64",
+      "normalization_by_stage": [
+        {
+          "target_stage": 5,
+          "total_mass": "1",
+          "public_trace_count": 2
+        },
+        {
+          "target_stage": 6,
+          "total_mass": "1",
+          "public_trace_count": 4
+        },
+        {
+          "target_stage": 7,
+          "total_mass": "1",
+          "public_trace_count": 8
+        }
+      ],
+      "stage7_public_trace_count": 8,
+      "stage7_next_probability_defined": false,
+      "missing_coupling_if_undefined": "t7",
+      "stage7_predictive_probability_class_count": null,
+      "maximum_traces_per_predictive_class": null,
+      "predictive_partition": null,
+      "trace_rows": [
+        {
+          "trace": "NNN",
+          "trace_probability": "1/27",
+          "hidden_marked_state_support": 131,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NNR",
+          "trace_probability": "2/27",
+          "hidden_marked_state_support": 125,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRN",
+          "trace_probability": "2/81",
+          "hidden_marked_state_support": 91,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRR",
+          "trace_probability": "16/81",
+          "hidden_marked_state_support": 69,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNN",
+          "trace_probability": "2/243",
+          "hidden_marked_state_support": 42,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNR",
+          "trace_probability": "16/243",
+          "hidden_marked_state_support": 49,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRN",
+          "trace_probability": "16/729",
+          "hidden_marked_state_support": 24,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRR",
+          "trace_probability": "416/729",
+          "hidden_marked_state_support": 22,
+          "predicted_next_read_probability": null
+        }
+      ]
+    },
+    {
+      "baseline": "csg:1,2,3,5,7,11,13",
+      "normalization_by_stage": [
+        {
+          "target_stage": 5,
+          "total_mass": "1",
+          "public_trace_count": 2
+        },
+        {
+          "target_stage": 6,
+          "total_mass": "1",
+          "public_trace_count": 4
+        },
+        {
+          "target_stage": 7,
+          "total_mass": "1",
+          "public_trace_count": 8
+        }
+      ],
+      "stage7_public_trace_count": 8,
+      "stage7_next_probability_defined": false,
+      "missing_coupling_if_undefined": "t7",
+      "stage7_predictive_probability_class_count": null,
+      "maximum_traces_per_predictive_class": null,
+      "predictive_partition": null,
+      "trace_rows": [
+        {
+          "trace": "NNN",
+          "trace_probability": "7/114",
+          "hidden_marked_state_support": 131,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NNR",
+          "trace_probability": "1435/15618",
+          "hidden_marked_state_support": 125,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRN",
+          "trace_probability": "581/15618",
+          "hidden_marked_state_support": 91,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRR",
+          "trace_probability": "4648/23427",
+          "hidden_marked_state_support": 69,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNN",
+          "trace_probability": "77/5206",
+          "hidden_marked_state_support": 42,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNR",
+          "trace_probability": "616/7809",
+          "hidden_marked_state_support": 49,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRN",
+          "trace_probability": "2233/70281",
+          "hidden_marked_state_support": 24,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRR",
+          "trace_probability": "34133/70281",
+          "hidden_marked_state_support": 22,
+          "predicted_next_read_probability": null
+        }
+      ]
+    },
+    {
+      "baseline": "csg:3,1,4,1,5,9,2",
+      "normalization_by_stage": [
+        {
+          "target_stage": 5,
+          "total_mass": "1",
+          "public_trace_count": 2
+        },
+        {
+          "target_stage": 6,
+          "total_mass": "1",
+          "public_trace_count": 4
+        },
+        {
+          "target_stage": 7,
+          "total_mass": "1",
+          "public_trace_count": 8
+        }
+      ],
+      "stage7_public_trace_count": 8,
+      "stage7_next_probability_defined": false,
+      "missing_coupling_if_undefined": "t7",
+      "stage7_predictive_probability_class_count": null,
+      "maximum_traces_per_predictive_class": null,
+      "predictive_partition": null,
+      "trace_rows": [
+        {
+          "trace": "NNN",
+          "trace_probability": "19/220",
+          "hidden_marked_state_support": 131,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NNR",
+          "trace_probability": "152/1265",
+          "hidden_marked_state_support": 125,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRN",
+          "trace_probability": "247/5060",
+          "hidden_marked_state_support": 91,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "NRR",
+          "trace_probability": "2223/10120",
+          "hidden_marked_state_support": 69,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNN",
+          "trace_probability": "399/20240",
+          "hidden_marked_state_support": 42,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RNR",
+          "trace_probability": "3591/40480",
+          "hidden_marked_state_support": 49,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRN",
+          "trace_probability": "29127/809600",
+          "hidden_marked_state_support": 24,
+          "predicted_next_read_probability": null
+        },
+        {
+          "trace": "RRR",
+          "trace_probability": "308133/809600",
+          "hidden_marked_state_support": 22,
+          "predicted_next_read_probability": null
+        }
+      ]
+    }
+  ],
+  "access_core_scalar_probability_audits": [
+    {
+      "baseline": "uniform",
+      "stage7_next_probability_defined": true,
+      "components_with_multiple_next_read_probabilities": 16,
+      "maximum_probabilities_within_one_component": 38,
+      "probability_count_per_component_histogram": {
+        "1": 101,
+        "3": 2,
+        "4": 5,
+        "5": 2,
+        "7": 4,
+        "12": 1,
+        "14": 1,
+        "38": 1
+      },
+      "access_core_is_scalar_probability_lump": false
+    },
+    {
+      "baseline": "csg:1,1/2,1/4,1/8,1/16,1/32,1/64",
+      "stage7_next_probability_defined": false,
+      "missing_coupling": "t7",
+      "access_core_is_scalar_probability_lump": null
+    },
+    {
+      "baseline": "csg:1,1,1,1,1,1,1",
+      "stage7_next_probability_defined": false,
+      "missing_coupling": "t7",
+      "access_core_is_scalar_probability_lump": null
+    },
+    {
+      "baseline": "csg:1,2,4,8,16,32,64",
+      "stage7_next_probability_defined": false,
+      "missing_coupling": "t7",
+      "access_core_is_scalar_probability_lump": null
+    },
+    {
+      "baseline": "csg:1,2,3,5,7,11,13",
+      "stage7_next_probability_defined": false,
+      "missing_coupling": "t7",
+      "access_core_is_scalar_probability_lump": null
+    },
+    {
+      "baseline": "csg:3,1,4,1,5,9,2",
+      "stage7_next_probability_defined": false,
+      "missing_coupling": "t7",
+      "access_core_is_scalar_probability_lump": null
+    }
+  ],
+  "decision": {
+    "strictly_certified_one_step_support_quotient_is_one_class": true,
+    "all_six_scalar_history_controls_normalize_through_stage7": true,
+    "all_six_scalar_controls_define_stage7_next_probabilities": false,
+    "defined_stage7_next_probability_controls": 1,
+    "baseline_independent_predictive_partition_established": false,
+    "baseline_independent_probability_values_established": false,
+    "exact_access_core_is_scalar_probability_state_for_defined_controls": false,
+    "decorated_probability_quotient_determined": false,
+    "reason_decorated_probability_quotient_not_determined": "nonuniform baselines lack t7, and the live qutrit state, local sharpness and remaining relative-response coefficients are not jointly selected",
+    "all_depth_certified_observer_quotient_established": false
+  },
+  "interpretation": "Support alone contains no stage-7 access information: every state offers both output kinds and all nine read flags. Exact scalar controls can define finite-horizon predictive beliefs over hidden marked states, but they do not determine the decorated observer process because the baseline and quantum response data remain physical choices.",
+  "scope_note": "The predictive controls use only epsilon=0 scalar weights. The five nonuniform controls specify t0 through t6 but not the t7 needed at the stage-7 cut, so no extrapolation is inserted. The uniform row is a control, not a substitution for the unfixed operator-valued decorated dynamics.",
+  "premortem": {
+    "analytical_test_first": "exact certified-output support menu",
+    "observable_well_defined": "grade, read presence and H only",
+    "smuggled_assumption": "scalar baselines isolated as controls",
+    "algorithm_artifact": "exact rational canonical-graph propagation",
+    "effect_size": "exact support and predictive-class counts",
+    "simplest_alternative": "six pre-existing baseline controls",
+    "falsifier": "nonuniversal menu or robust stochastic lump"
+  }
+}

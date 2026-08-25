@@ -1,0 +1,110 @@
+{
+  "experiment": "quantum-double dictionary gate",
+  "analytic_TV_Drinfeld_center_data": {
+    "D_Z3": {
+      "rank": 1,
+      "base_group_order": 3,
+      "simple_sector_count": 9,
+      "expected_TV_torus_dimension": 9,
+      "S_symmetry_residual": 0.0,
+      "S_unitarity_residual": 4.440919007016492e-16,
+      "S_squared_charge_conjugation_residual": 9.155241143259174e-16,
+      "ST_cubed_charge_conjugation_residual": 9.193289895037405e-16,
+      "T_order_three_residual": 1.2519816037736372e-15,
+      "pointed_fusion_character_residual": 1.4311807864355606e-16,
+      "twist_exponent_counts": {
+        "0": 5,
+        "1": 2,
+        "2": 2
+      },
+      "all_quantum_dimensions": 1,
+      "total_quantum_dimension": 3,
+      "modular_identities_pass": true
+    },
+    "D_Z3_squared": {
+      "rank": 2,
+      "base_group_order": 9,
+      "simple_sector_count": 81,
+      "expected_TV_torus_dimension": 81,
+      "S_symmetry_residual": 0.0,
+      "S_unitarity_residual": 2.3314683517128287e-15,
+      "S_squared_charge_conjugation_residual": 2.3314683517128287e-15,
+      "ST_cubed_charge_conjugation_residual": 1.360780780281073e-15,
+      "T_order_three_residual": 1.2519816037736372e-15,
+      "pointed_fusion_character_residual": 1.659720692039903e-17,
+      "twist_exponent_counts": {
+        "0": 33,
+        "1": 24,
+        "2": 24
+      },
+      "all_quantum_dimensions": 1,
+      "total_quantum_dimension": 9,
+      "modular_identities_pass": true
+    },
+    "note": "these are the exact untwisted pointed-center modular data; the existing triangulation scripts are XOR/exponent-two engines and were not misapplied to oriented Z3 labels"
+  },
+  "public_Weyl_label_candidate_D_Z3": {
+    "public_label_count": 9,
+    "D_Z3_sector_count": 9,
+    "sector_count_matches": true,
+    "fusion_addition_closes": true,
+    "nontrivial_exchange_pair_count": 48,
+    "maximum_Weyl_commutator_to_R_ratio_residual": 6.004449063730082e-16,
+    "matched_structure": "the public Weyl commutator is exactly the ratio of the two canonical D(Z3) charge-flux R phases",
+    "missing_structure": "a ribbon twist/topological spin and physical modular S action have not been derived from this commutator"
+  },
+  "independent_ledgers_candidate_D_Z3_squared": {
+    "independent_public_Wilson_pair_count": 81,
+    "D_Z3_squared_sector_count": 81,
+    "sector_count_matches": true,
+    "separate_addition_fusion_closure_failures": 0,
+    "maximum_Wilson_evaluation_to_candidate_twist_formula_residual": 0.0,
+    "matched_structure": "under the existing character-table identification of public labels with dual charges, chi_g(h) has the D(Z3^2) twist formula",
+    "missing_structure": "the Wilson transport phase has not been identified with a Dehn twist by a ribbon/cylinder theorem, and full mutual braiding has not been measured"
+  },
+  "compensator_qutrit_quotient": {
+    "selected_character_carrier": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "carrier_dimension": 3,
+    "full_holonomies_per_qutrit_value": 3,
+    "effective_flux_charge_pair_count_if_both_are_quotiented": 9,
+    "D_Z3_sector_count": 9,
+    "interpretation": "the compensator sees a causal-symmetry-selected D(Z3)-sized quotient of the full holonomy data, not the full 81-sector ledger",
+    "categorical_caveat": "an unread quotient is not automatically a braided subcategory or anyon condensation; that requires an explicit functor"
+  },
+  "existing_ribbon_warning": "Existing legal CST growth does not select m.  Every flat scalar birth connection is vertex-gauge exact, scalar embedding phases cancel from inherited observables, and all three center labels obey the full-flux Z3 relation.  Identifying a strict top-swap phase with topological spin would be a new ribbon axiom.",
+  "decision": {
+    "public_Weyl_algebra_has_exact_D_Z3_R_ratio_skeleton": true,
+    "full_public_Wilson_ledgers_have_exact_D_Z3_squared_label_and_evaluation_skeleton": true,
+    "compensator_is_a_D_Z3_sized_character_quotient": true,
+    "one_unique_quantum_double_identification_is_selected": false,
+    "physical_modular_S_is_derived_from_CST_cylinders": false,
+    "physical_ribbon_T_is_derived_from_causal_exchange": false,
+    "full_Drinfeld_center_equivalence_is_proved": false,
+    "quantum_double_shaped_kinematic_skeleton_is_certified": true,
+    "claim_upgrade_to_full_quantum_double_is_licensed": false,
+    "proceed_to_twisted_propagator_cylinder_as_independent_gate": true
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: both candidate modular data sets and every available phase identity are exact finite calculations",
+    "observable_well_defined": "FLAG: candidate S and T are mathematically defined but have not both been realized as CST cylinder/Dehn-twist observables",
+    "smuggled_assumption": "FLAG: calling chi_g(h) topological spin requires a ribbon identification not supplied by character transport alone",
+    "algorithm_artifact": "CLEAN: no sampling or triangulation convention enters the algebraic comparison",
+    "effect_size": "CLEAN: all matches and failures are exact structural statements",
+    "simplest_alternative": "FLAG: a finite Heisenberg/Wilson algebra explains the same formulas without selecting a full Drinfeld center",
+    "falsifiability": "CLEAN: a CST-derived S/T action disagreeing with the candidate modular data would reject the identification",
+    "action": "retain 'quantum-double-shaped kinematic skeleton'; stop the claim upgrade and test the twisted propagator cylinder next"
+  }
+}

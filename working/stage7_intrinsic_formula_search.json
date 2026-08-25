@@ -1,0 +1,2001 @@
+{
+  "experiment": "intrinsic formula search for stage-seven persistent mode",
+  "premortem_control": "fit the full affine constraint system, not the coordinate-dependent 28-class representative",
+  "affine_family": {
+    "consistent": true,
+    "unknown_variable_count": 1419,
+    "pivot_count": 1381,
+    "free_dimension": 38,
+    "maximum_pivot_row_width": 23
+  },
+  "coordinate_independent_support_gate": {
+    "rule": "f(class)=0 unless the class is jointly readable and its intrinsic core support is full",
+    "forced_zero_class_count": 653,
+    "solve": {
+      "consistent": true,
+      "unknown_variable_count": 766,
+      "pivot_count": 728,
+      "free_dimension": 38,
+      "maximum_pivot_row_width": 13
+    },
+    "consistent": true,
+    "linear_residual_count": 0,
+    "matches_free_zero_sparse_representative": true
+  },
+  "intrinsic_feature_models": {
+    "degree_1_local_incidence": {
+      "consistent": false,
+      "equation_number": 9144,
+      "residual": "1"
+    },
+    "degree_2_local_incidence": {
+      "consistent": true,
+      "parameter_count": 202,
+      "pivot_count": 83,
+      "free_dimension": 119,
+      "maximum_pivot_row_width": 126,
+      "feature_evaluation_modular_ranks": [
+        86,
+        86
+      ],
+      "induced_affine_function_dimensions": [
+        3,
+        3
+      ],
+      "nonzero_parameter_count": 10,
+      "nonzero_parameters": {
+        "new_count": "-4",
+        "nonreader_count": "4",
+        "reader_boundary": "3",
+        "reader_hasse_out": "2",
+        "reader_sink_count": "4",
+        "boundary_total*reader_boundary": "-2",
+        "reader_boundary*reader_hasse_in": "-1",
+        "boundary_old_min*reader_boundary": "2",
+        "boundary_old_top*reader_boundary": "2",
+        "reader_hasse_in*reader_hasse_out": "1"
+      },
+      "linear_residual_count": 0,
+      "fixed_residual_count": 0,
+      "matches_sparse_representative": false,
+      "solution_summary": {
+        "nonzero_class_count": 29,
+        "distinct_value_count": 4,
+        "maximum_absolute_numerator": 4,
+        "maximum_denominator": 1,
+        "value_histogram": {
+          "-2": 2,
+          "-1": 16,
+          "1": 10,
+          "4": 1
+        }
+      }
+    }
+  },
+  "intrinsic_feature_polynomial_audits": {
+    "degree_2_local_incidence": {
+      "spacelike_two_birth_comparison_count": 4464,
+      "exact_polynomial_violation_count": 0,
+      "maximum_residual_numerator": 0,
+      "first_witness": null,
+      "unique_stage_six_direction_passes_sequential_sewing": true
+    }
+  },
+  "compact_intrinsic_incidence_law": {
+    "formula": "G[4(S-R)+O(I+2)+B(3-I-2B-2N)], where G is the joint-read/full-core gate, R is reader count, S reader-sink count, I/O reader Hasse in/out incidence, B reader-boundary incidence, and N nonreader-boundary incidence",
+    "linear_residual_count": 0,
+    "fixed_residual_count": 0,
+    "matches_degree_two_feature_solution": true,
+    "solution_summary": {
+      "nonzero_class_count": 29,
+      "distinct_value_count": 4,
+      "maximum_absolute_numerator": 4,
+      "maximum_denominator": 1,
+      "value_histogram": {
+        "-2": 2,
+        "-1": 16,
+        "1": 10,
+        "4": 1
+      }
+    },
+    "maximum_absolute_potential": "4",
+    "strict_positivity_radius": "1/4",
+    "geometry_response_audit": {
+      "epsilon": "1/8",
+      "selected_qutrit_mode_expectation": "-1/2",
+      "responding_parent_count": 13,
+      "responding_outcome_count": 39,
+      "maximum_absolute_geometry_probability_shift": "1/44",
+      "maximum_relative_geometry_probability_shift": "1/4",
+      "maximum_unread_outcome_leakage": "0",
+      "maximum_probability_normalization_residual": "0"
+    },
+    "polynomial_sewing_audit": {
+      "spacelike_two_birth_comparison_count": 4464,
+      "exact_polynomial_violation_count": 0,
+      "maximum_residual_numerator": 0,
+      "first_witness": null,
+      "unique_stage_six_direction_passes_sequential_sewing": true
+    }
+  },
+  "active_sparse_descriptor_signatures": [
+    {
+      "signature": [
+        "-1",
+        6,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 1
+    },
+    {
+      "signature": [
+        "-1",
+        6,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "multiplicity": 2
+    },
+    {
+      "signature": [
+        "-1",
+        6,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 4
+    },
+    {
+      "signature": [
+        "-1",
+        6,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 2
+    },
+    {
+      "signature": [
+        "-1",
+        6,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 2
+    },
+    {
+      "signature": [
+        "-1",
+        7,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 4
+    },
+    {
+      "signature": [
+        "-1",
+        7,
+        0,
+        0,
+        1,
+        3,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 1
+    },
+    {
+      "signature": [
+        "-2",
+        6,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "multiplicity": 1
+    },
+    {
+      "signature": [
+        "1",
+        5,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 1
+    },
+    {
+      "signature": [
+        "1",
+        5,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 2
+    },
+    {
+      "signature": [
+        "1",
+        5,
+        2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 2
+    },
+    {
+      "signature": [
+        "1",
+        6,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 4
+    },
+    {
+      "signature": [
+        "1",
+        6,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 1
+    },
+    {
+      "signature": [
+        "2",
+        5,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "active_sparse_classes": [
+    {
+      "count": 5,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 6
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 0,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 6
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 2,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 1,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 1,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 1,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            1
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 2,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 1,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 1,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 1,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            1
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 7,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 0,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            6
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 6,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            5
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 7,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 0,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 1,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            1
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            6
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 6,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            5
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 5,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 2,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 2,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 4,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 2
+        }
+      ],
+      "coefficient": "2",
+      "minimum_stage": 7
+    },
+    {
+      "count": 5,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 1,
+      "boundary_old_min": 0,
+      "boundary_old_top": 1,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 5,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 3,
+      "boundary_old": 2,
+      "boundary_old_min": 0,
+      "boundary_old_top": 2,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 5,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 1,
+      "boundary_old_min": 1,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 5,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 3,
+      "boundary_old": 2,
+      "boundary_old_min": 2,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 2,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 2,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 1,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 1,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 2,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 3,
+      "nonreader_old_top_total": 1,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            3
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 2,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 1,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 1,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 1,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 3,
+      "nonreader_old_top_total": 1,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            3
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 2,
+      "reader_boundary": 1,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 2,
+      "reader_sink_count": 2,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 2,
+      "new_relation_count": 0,
+      "new_hasse_count": 0,
+      "joint_reader_count": 2,
+      "reader_boundary": 2,
+      "reader_hasse_out": 0,
+      "reader_hasse_in": 0,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 2,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 2,
+      "reader_sink_count": 2,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 0,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "-2",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 1,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 1
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 1,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 1,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 1,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 1
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 1,
+      "boundary_old_min": 0,
+      "boundary_old_top": 1,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 2,
+      "boundary_old_min": 0,
+      "boundary_old_top": 2,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 1,
+      "boundary_old": 1,
+      "boundary_old_min": 1,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 6,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 2,
+      "boundary_old": 2,
+      "boundary_old_min": 2,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            5
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            4
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 7,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 0,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 2,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            6
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 6,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            5
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 7,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 0,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 2,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 1,
+      "reader_sink_count": 1,
+      "nonreader_old_past_total": 3,
+      "nonreader_old_top_total": 1,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            3
+          ],
+          "joint_reader": false,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            6
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 6,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            5
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    },
+    {
+      "count": 7,
+      "full_support": true,
+      "both_readable": true,
+      "boundary_total": 0,
+      "boundary_old": 0,
+      "boundary_old_min": 0,
+      "boundary_old_top": 0,
+      "boundary_new": 0,
+      "new_relation_count": 1,
+      "new_hasse_count": 1,
+      "joint_reader_count": 3,
+      "reader_boundary": 0,
+      "reader_hasse_out": 1,
+      "reader_hasse_in": 1,
+      "nonreader_boundary": 0,
+      "reader_boundary_square": 0,
+      "nonreader_boundary_square": 0,
+      "reader_source_count": 2,
+      "reader_sink_count": 2,
+      "nonreader_old_past_total": 0,
+      "nonreader_old_top_total": 0,
+      "edge_nonreader_reader": 0,
+      "edge_reader_reader": 1,
+      "edge_nonreader_nonreader": 0,
+      "new_records": [
+        {
+          "vertex": 4,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [],
+          "hasse_new_in": 0,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 5,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [
+            6
+          ],
+          "new_future": [],
+          "hasse_new_in": 1,
+          "hasse_new_out": 0,
+          "boundary": 0
+        },
+        {
+          "vertex": 6,
+          "old_past": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "joint_reader": true,
+          "new_past": [],
+          "new_future": [
+            5
+          ],
+          "hasse_new_in": 0,
+          "hasse_new_out": 1,
+          "boundary": 0
+        }
+      ],
+      "coefficient": "-1",
+      "minimum_stage": 7
+    }
+  ]
+}

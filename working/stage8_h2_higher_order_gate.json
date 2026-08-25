@@ -1,0 +1,138 @@
+{
+  "experiment": "stage-8 H^2 sewing through polynomial order six",
+  "ansatz": "q_s(t)=1+f_s t+g_s t^2, t=epsilon H",
+  "variable_count": 15934,
+  "locality_equation_count": 58911,
+  "order_two_equation_count": 72881,
+  "order_three_equation_count": 72881,
+  "source_audit": {
+    "2": {
+      "source_residual_histogram": {
+        "0": 72876,
+        "-1": 3,
+        "1": 1,
+        "2": 1
+      },
+      "nonzero_source_count": 5,
+      "nonzero_sources": [
+        {
+          "comparison_number": 63803,
+          "target_stage": 8,
+          "parent_mask": 2216439856764,
+          "support_A": 31,
+          "support_B": 63,
+          "source_residual": "-1"
+        },
+        {
+          "comparison_number": 63805,
+          "target_stage": 8,
+          "parent_mask": 2216439856764,
+          "support_A": 47,
+          "support_B": 63,
+          "source_residual": "-1"
+        },
+        {
+          "comparison_number": 72087,
+          "target_stage": 8,
+          "parent_mask": 8826666620,
+          "support_A": 79,
+          "support_B": 95,
+          "source_residual": "-1"
+        },
+        {
+          "comparison_number": 72088,
+          "target_stage": 8,
+          "parent_mask": 8826666620,
+          "support_A": 79,
+          "support_B": 127,
+          "source_residual": "1"
+        },
+        {
+          "comparison_number": 72089,
+          "target_stage": 8,
+          "parent_mask": 8826666620,
+          "support_A": 95,
+          "support_B": 127,
+          "source_residual": "2"
+        }
+      ]
+    },
+    "3": {
+      "source_residual_histogram": {
+        "0": 72881
+      },
+      "nonzero_source_count": 0,
+      "nonzero_sources": []
+    }
+  },
+  "modular_rank_audit": [
+    {
+      "prime": 1000000007,
+      "rank_through_order_two": 15645,
+      "rank_through_order_three": 15648,
+      "augmented_rank_through_order_three": 15648,
+      "order_three_consistent": true,
+      "affine_dimension_through_order_three": 286,
+      "new_order_three_rank": 3
+    },
+    {
+      "prime": 1000000009,
+      "rank_through_order_two": 15645,
+      "rank_through_order_three": 15648,
+      "augmented_rank_through_order_three": 15648,
+      "order_three_consistent": true,
+      "affine_dimension_through_order_three": 286,
+      "new_order_three_rank": 3
+    }
+  ],
+  "exact_order_three_solve": {
+    "consistent": true,
+    "variable_count": 15934,
+    "pivot_count": 15648,
+    "free_dimension": 286,
+    "maximum_pivot_row_width": 137
+  },
+  "free_zero_full_sewing_audit": {
+    "comparison_count": 72881,
+    "per_order": {
+      "1": {
+        "violation_count": 0,
+        "maximum_absolute_residual": "0",
+        "sample_violations": []
+      },
+      "2": {
+        "violation_count": 0,
+        "maximum_absolute_residual": "0",
+        "sample_violations": []
+      },
+      "3": {
+        "violation_count": 0,
+        "maximum_absolute_residual": "0",
+        "sample_violations": []
+      },
+      "4": {
+        "violation_count": 0,
+        "maximum_absolute_residual": "0",
+        "sample_violations": []
+      },
+      "5": {
+        "violation_count": 0,
+        "maximum_absolute_residual": "0",
+        "sample_violations": []
+      },
+      "6": {
+        "violation_count": 0,
+        "maximum_absolute_residual": "0",
+        "sample_violations": []
+      }
+    },
+    "all_orders_pass": true
+  },
+  "decision": {
+    "prime_results_agree": true,
+    "order_three_exactly_consistent": true,
+    "free_zero_representative_passes_orders_four_to_six": true,
+    "global_higher_order_no_go_proved": false
+  },
+  "scope_note": "If affine freedom remains after order three, failure of the free-zero representative at orders four to six is diagnostic only and must be followed by a kernel-response gate."
+}

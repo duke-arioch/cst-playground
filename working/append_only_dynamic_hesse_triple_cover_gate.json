@@ -1,0 +1,189 @@
+{
+  "experiment": "dynamic regional Hesse effects versus closed triple-cover associativity and terminal Hesse descent",
+  "scope": {
+    "public_records": "(s0,s1,s2) in K^3 with s0+s1+s2=0",
+    "local_fibers": "one diamond difference d_i in K per region",
+    "closed_Hilbert_dimension": 59049,
+    "excluded": "arbitrary overlapping covers and a classification of every possible nonlocal closure-preserving effect"
+  },
+  "regional_effect_before_closure": {
+    "minimum_eigenvalue": -4.303752858206356e-16,
+    "maximum_eigenvalue": 1.0000000000000004,
+    "closure_preserving_part": "block diagonal in the public sum s_i",
+    "maximum_closure_leaking_matrix_entry": 0.08333333333333334,
+    "closure_leakage_Frobenius_fraction": 0.7071067811865496,
+    "operator_norm_gap_from_closure_compression": 0.6666666666666667
+  },
+  "compensator_lifts": {
+    "definition": "D_[i|j] changes (s_i,d_i) by the regional effect and shifts s_j oppositely so total public boundary remains zero",
+    "partner_choice_rows": [
+      {
+        "active_region": 0,
+        "compensators": [
+          1,
+          2
+        ],
+        "probe_L2_difference": 0.473435234768636,
+        "probe_max_entry_difference": 0.0077036532780058505
+      },
+      {
+        "active_region": 1,
+        "compensators": [
+          0,
+          2
+        ],
+        "probe_L2_difference": 0.4739450894832871,
+        "probe_max_entry_difference": 0.007465695258258716
+      },
+      {
+        "active_region": 2,
+        "compensators": [
+          0,
+          1
+        ],
+        "probe_L2_difference": 0.4722953445895984,
+        "probe_max_entry_difference": 0.007889586850944047
+      }
+    ],
+    "maximum_partner_L2_defect_on_probes": 0.4739450894832871,
+    "maximum_partner_entry_defect_on_probes": 0.007889586850944047,
+    "marked_effect_spectrum_inherited_from_regional": [
+      -4.303752858206356e-16,
+      1.0000000000000004
+    ],
+    "probe_marked_expectation_range": [
+      0.32981351544737847,
+      0.33598293722486383
+    ]
+  },
+  "unmarked_averaged_regional_family": {
+    "definition": "A_i=(D_[i|j]+D_[i|k])/2",
+    "positivity_reason": "convex average of two positive effects",
+    "probe_expectation_range": [
+      0.33116335216168175,
+      0.3352027259606126
+    ],
+    "commutator_rows": [
+      {
+        "regions": [
+          0,
+          1
+        ],
+        "probe_commutator_L2_norm": 0.06639601607206848,
+        "probe_commutator_max_entry": 0.0009834575094733661
+      },
+      {
+        "regions": [
+          0,
+          2
+        ],
+        "probe_commutator_L2_norm": 0.06610934917510783,
+        "probe_commutator_max_entry": 0.0010453981082917977
+      },
+      {
+        "regions": [
+          1,
+          2
+        ],
+        "probe_commutator_L2_norm": 0.06609286237815477,
+        "probe_commutator_max_entry": 0.0010301162033052905
+      }
+    ],
+    "maximum_commutator_L2_norm_on_probes": 0.06639601607206848,
+    "maximum_commutator_entry_on_probes": 0.0010453981082917977,
+    "maximum_S3_covariance_residual": 0.0
+  },
+  "symmetry": {
+    "maximum_marked_lift_S3_covariance_residual": 0.0,
+    "covariance_rows": [
+      {
+        "destination_of_old_regions": [
+          0,
+          1,
+          2
+        ],
+        "marked_lift_covariance_residual": 0.0,
+        "averaged_family_covariance_residual": 0.0
+      },
+      {
+        "destination_of_old_regions": [
+          0,
+          2,
+          1
+        ],
+        "marked_lift_covariance_residual": 0.0,
+        "averaged_family_covariance_residual": 0.0
+      },
+      {
+        "destination_of_old_regions": [
+          1,
+          0,
+          2
+        ],
+        "marked_lift_covariance_residual": 0.0,
+        "averaged_family_covariance_residual": 0.0
+      },
+      {
+        "destination_of_old_regions": [
+          1,
+          2,
+          0
+        ],
+        "marked_lift_covariance_residual": 0.0,
+        "averaged_family_covariance_residual": 0.0
+      },
+      {
+        "destination_of_old_regions": [
+          2,
+          0,
+          1
+        ],
+        "marked_lift_covariance_residual": 0.0,
+        "averaged_family_covariance_residual": 0.0
+      },
+      {
+        "destination_of_old_regions": [
+          2,
+          1,
+          0
+        ],
+        "marked_lift_covariance_residual": 0.0,
+        "averaged_family_covariance_residual": 0.0
+      }
+    ]
+  },
+  "chain_ledger_associativity": {
+    "closed_history_count": 81,
+    "birth_order_count": 6,
+    "parenthesization_residual": 0,
+    "order_and_final_closure_residual": 0
+  },
+  "terminal_alternating_Hesse": {
+    "effect_minimum_eigenvalue": -5.174443460385132e-16,
+    "effect_maximum_eigenvalue": 1.0000000000000002,
+    "S3_effect_invariance_residual": 2.478893377259149e-17,
+    "quotient_parity_law_residual": 0,
+    "maximum_chart_transport_residual": 0.0,
+    "local_diamond_fibers": "three spectator d_i registers"
+  },
+  "premortem": {
+    "analytical_test_first": "closure preservation reduces to whether the regional effect changes one public s_i without compensating another",
+    "observable": "positive effects, closed-sector preservation, partner dependence, commutators, and S3/chart covariance",
+    "smuggled_assumption": "the tested canonical lifts compensate one named region or average the two choices; no universal no-go over arbitrary global effects is claimed",
+    "algorithm_artifact": "all six top orders and covariance actions are exhausted; random probes measure order-one operator defects without constructing 59049 squared dense matrices",
+    "effect_size": "closure leakage and noncommutation are reported relative to exact machine-scale symmetry controls",
+    "simplest_alternative": "a constrained Hilbert space requires gauge-invariant/dressed operators; the terminal quotient is the canonical such read",
+    "falsifier": "zero partner defect and commuting unmarked lifts would permit regional reads; terminal S3 or associativity failure would damage the append-only alternative"
+  },
+  "gates": {
+    "closed_chain_ledger_is_order_and_parenthesization_independent": true,
+    "undressed_regional_Hesse_effect_preserves_closure": false,
+    "canonical_compensator_lift_is_partner_independent": false,
+    "S3_averaged_regional_effects_are_positive_and_covariant": true,
+    "S3_averaged_regional_effects_remain_mutually_compatible": false,
+    "terminal_alternating_Hesse_read_remains_natural_with_fiber_spectators": true,
+    "regional_repeated_Hesse_architecture_survives_closed_triple_cover": false
+  },
+  "all_gates_pass": false,
+  "decision": "the append-only chain ledger remains exactly associative and the terminal alternating Hesse quotient remains S3/chart natural with diamond fibers, but the regional dynamic Hesse effect leaks out of the closed sector; canonical compensator lifts are partner-dependent, and their positive S3-averaged versions fail the commutator gate, rejecting the repeated regional-read architecture in favor of a terminal collective read"
+}

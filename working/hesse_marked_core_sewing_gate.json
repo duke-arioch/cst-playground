@@ -1,0 +1,91 @@
+{
+  "experiment": "smallest marked Hesse singleton/pair operator sewing square",
+  "geometry": {
+    "ambient_history_dimension": 81,
+    "cycle_coordinates": "two-top theta core (g,h) in Z3^2 x Z3^2",
+    "incomparable_reads": [
+      "marked singleton top",
+      "marked pair of tops"
+    ],
+    "boundary_register_sector": "neutral allowed sector, so neither birth shifts the other birth's read class; failure here cannot be excused by chart transport",
+    "visibility": 0.7071067811865475
+  },
+  "positivity_and_parent_controls": {
+    "singleton_minimum": -6.323331815054628e-16,
+    "singleton_complement_minimum": -8.703274820503782e-16,
+    "pair_minimum": 0.0,
+    "pair_complement_minimum": 4.4408920985002766e-16,
+    "pair_swap_residual": 0.0,
+    "pair_parent_pullback_residual": 5.551263345774087e-17
+  },
+  "path_comparisons": [
+    {
+      "marked_path": "singleton_4_then_pair_45",
+      "effect_commutator_maximum": 0.023709816405368723,
+      "effect_commutator_relative_Frobenius": 0.308904613086031,
+      "Kraus_order_maximum": 0.019641855197116528,
+      "Kraus_order_relative_Frobenius": 0.18413590057600607,
+      "maximum_path_probability_difference": 0.14613000165869414,
+      "relative_path_probability_difference": 0.16994671105200962,
+      "kraus_ray_overlap": 0.9663813748346349,
+      "best_amplitude_scale": [
+        0.9830469850595315,
+        3.6988643525525784e-18
+      ],
+      "best_amplitude_relative_residual": 0.18335382506335943,
+      "best_positive_Choi_scale": 0.9663813748346348,
+      "best_scaled_Choi_relative_residual": 0.2571128903278107,
+      "normalized_Choi_ray_distance": 0.25930146611758703,
+      "CP_maps_are_proportional": false
+    },
+    {
+      "marked_path": "singleton_5_then_pair_45",
+      "effect_commutator_maximum": 0.023709816405368723,
+      "effect_commutator_relative_Frobenius": 0.308904613086031,
+      "Kraus_order_maximum": 0.019641855594566167,
+      "Kraus_order_relative_Frobenius": 0.18413590057452162,
+      "maximum_path_probability_difference": 0.14613000132855375,
+      "relative_path_probability_difference": 0.16994671066806163,
+      "kraus_ray_overlap": 0.9663813748351724,
+      "best_amplitude_scale": [
+        0.9830469850598051,
+        -4.407686325909775e-21
+      ],
+      "best_amplitude_relative_residual": 0.18335382506189396,
+      "best_positive_Choi_scale": 0.9663813748351726,
+      "best_scaled_Choi_relative_residual": 0.2571128903257907,
+      "normalized_Choi_ray_distance": 0.2593014661155143,
+      "CP_maps_are_proportional": false
+    }
+  ],
+  "symmetry_and_spectator_controls": {
+    "top_exchange_diagnostic_residual": 2.019995282154241e-12,
+    "two_dimensional_identity_spectator_overlap_residual": 7.771561172376096e-16
+  },
+  "checks": {
+    "source_effects_are_positive": true,
+    "pair_effect_has_required_swap_and_pullback": true,
+    "top_exchange_gives_same_sewing_diagnostic": true,
+    "neutral_spectator_preserves_sewing_diagnostic": true,
+    "canonical_Luders_paths_are_proportional": false
+  },
+  "premortem": {
+    "analytical_test_first": "rank-one Choi proportionality is decided by one Hilbert--Schmidt overlap",
+    "observable": "equality up to positive scale of complete selective CP maps on the full 81-dimensional ancestral core",
+    "smuggled_assumption": "Luders square roots are explicitly a tested completion, not claimed to follow from CST",
+    "algorithm_artifact": "both top-related marked occurrences and an identity spectator are controlled",
+    "effect_size": "reported as normalized Choi-ray and worst-case probability defects",
+    "simplest_alternative": "noncommuting square-root instruments, not a failure of the endpoint POVMs",
+    "falsifier": "Choi-ray residual below tolerance would permit a scalar sewing equation"
+  },
+  "decision": {
+    "canonical_Luders_marked_core_sewing_passes": false,
+    "scalar_rate_equation_exists_for_this_square": false,
+    "scalar_rates_can_repair_failure": false,
+    "reason": "both orders contain the same singleton and pair scalar factors, so their product cancels before the operator comparison",
+    "architecture_rejected": false,
+    "scope": "rejects only the canonical selective Luders completion of the certified endpoint effects; a covariant retained-record Stinespring instrument with an interchanger remains open",
+    "Perron_conversion_operator_licensed": false,
+    "next_gate": "construct the minimal covariant pure/Stinespring instruments for the singleton and pair Hesse effects and solve their retained-record interchanger square"
+  }
+}

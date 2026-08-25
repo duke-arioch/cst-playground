@@ -1,0 +1,5113 @@
+{
+  "experiment": "operator-first causal response in the finite CCR algebra",
+  "definition": {
+    "birth_response": "r_e = Delta_child[parent,newborn]",
+    "field_commutator": "[Phi(r_e),Phi(r_f)] = i r_e^T Delta_parent r_f I",
+    "state_used": false,
+    "growth_coefficient_fitted": false
+  },
+  "exact_symbolic": {
+    "interval": {
+      "parameter": "k",
+      "left_response": [
+        "-k",
+        "-k",
+        "-1",
+        "0"
+      ],
+      "right_response": [
+        "-k",
+        "-k",
+        "0",
+        "-1"
+      ],
+      "sibling_pairing": "0",
+      "timelike_pairing": "-4*k**2 + 2*k - 1",
+      "reflected_timelike_pairing": "-4*k**2 + 2*k - 1",
+      "timelike_polynomial_discriminant": "-12",
+      "critical_points": [
+        "1/4"
+      ],
+      "critical_values": [
+        "-3/4"
+      ],
+      "sibling_pairing_exactly_zero": true,
+      "reflection_covariant": true,
+      "timelike_pairing_has_no_real_zero": true
+    },
+    "path": {
+      "parameter": "mu",
+      "left_response": [
+        "-mu - 1",
+        "-mu - 1",
+        "-1",
+        "0"
+      ],
+      "right_response": [
+        "-mu - 1",
+        "-mu - 1",
+        "0",
+        "-1"
+      ],
+      "sibling_pairing": "0",
+      "timelike_pairing": "-4*mu**2 - 4*mu - 3",
+      "reflected_timelike_pairing": "-4*mu**2 - 4*mu - 3",
+      "timelike_polynomial_discriminant": "-32",
+      "critical_points": [
+        "-1/2"
+      ],
+      "critical_values": [
+        "-2"
+      ],
+      "sibling_pairing_exactly_zero": true,
+      "reflection_covariant": true,
+      "timelike_pairing_has_no_real_zero": true
+    }
+  },
+  "numeric_grid_point_count": 162,
+  "common_spectators_per_point": 7,
+  "summary": {
+    "maximum_absolute_sibling_pairing": 0.0,
+    "minimum_absolute_timelike_pairing": 0.75,
+    "maximum_reflection_residual": 0.0,
+    "maximum_exchange_covariance_residual": 0.0,
+    "maximum_read_locality_residual": 0.0,
+    "maximum_common_spectator_response_residual": 0.0,
+    "maximum_common_spectator_timelike_pairing_residual": 0.0
+  },
+  "decision": {
+    "canonical_birth_response_is_read_local": true,
+    "completion_exchange_covariant": true,
+    "common_spectator_invariant": true,
+    "sibling_completion_writes_commute": true,
+    "spacelike_growth_diamond_weyl_sewing_passes": true,
+    "timelike_descendant_writes_noncommute": true,
+    "timelike_noncommutativity_is_kernel_robust": true,
+    "causal_location_of_quantum_noncommutativity_identified": true,
+    "growth_probability_or_backreaction_law_found": false
+  },
+  "rows": [
+    {
+      "family": "interval",
+      "parameter": 0.0,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.0,
+      "reflected_timelike_pairing": -1.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.025,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.9525,
+      "reflected_timelike_pairing": -0.9525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.025,
+          -0.025,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.025,
+          -0.025,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.025,
+          -0.025,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.05,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.9099999999999999,
+      "reflected_timelike_pairing": -0.9099999999999999,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.05,
+          -0.05,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.05,
+          -0.05,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.05,
+          -0.05,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.07500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.8724999999999999,
+      "reflected_timelike_pairing": -0.8724999999999999,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.07500000000000001,
+          -0.07500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.07500000000000001,
+          -0.07500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.07500000000000001,
+          -0.07500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.1,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.8400000000000001,
+      "reflected_timelike_pairing": -0.8400000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.1,
+          -0.1,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.1,
+          -0.1,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.1,
+          -0.1,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.125,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.8125,
+      "reflected_timelike_pairing": -0.8125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.125,
+          -0.125,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.125,
+          -0.125,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.125,
+          -0.125,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.15000000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.7899999999999999,
+      "reflected_timelike_pairing": -0.7899999999999999,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.15000000000000002,
+          -0.15000000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.15000000000000002,
+          -0.15000000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.15000000000000002,
+          -0.15000000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.17500000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.7725,
+      "reflected_timelike_pairing": -0.7725,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.17500000000000002,
+          -0.17500000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.17500000000000002,
+          -0.17500000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.17500000000000002,
+          -0.17500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.2,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.76,
+      "reflected_timelike_pairing": -0.76,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.2,
+          -0.2,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.2,
+          -0.2,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.2,
+          -0.2,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.225,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.7525000000000001,
+      "reflected_timelike_pairing": -0.7525000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.225,
+          -0.225,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.225,
+          -0.225,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.225,
+          -0.225,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.25,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.75,
+      "reflected_timelike_pairing": -0.75,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.25,
+          -0.25,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.25,
+          -0.25,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.25,
+          -0.25,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.275,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.7525000000000001,
+      "reflected_timelike_pairing": -0.7525000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.275,
+          -0.275,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.275,
+          -0.275,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.275,
+          -0.275,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.30000000000000004,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.7600000000000001,
+      "reflected_timelike_pairing": -0.7600000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.30000000000000004,
+          -0.30000000000000004,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.30000000000000004,
+          -0.30000000000000004,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.30000000000000004,
+          -0.30000000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.325,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.7725,
+      "reflected_timelike_pairing": -0.7725,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.325,
+          -0.325,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.325,
+          -0.325,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.325,
+          -0.325,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.35000000000000003,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.79,
+      "reflected_timelike_pairing": -0.79,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.35000000000000003,
+          -0.35000000000000003,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.35000000000000003,
+          -0.35000000000000003,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.35000000000000003,
+          -0.35000000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.375,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.8125,
+      "reflected_timelike_pairing": -0.8125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.375,
+          -0.375,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.375,
+          -0.375,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.375,
+          -0.375,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.4,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.8400000000000001,
+      "reflected_timelike_pairing": -0.8400000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.4,
+          -0.4,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.4,
+          -0.4,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.4,
+          -0.4,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.42500000000000004,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.8725,
+      "reflected_timelike_pairing": -0.8725,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.42500000000000004,
+          -0.42500000000000004,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.42500000000000004,
+          -0.42500000000000004,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.42500000000000004,
+          -0.42500000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.45,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.91,
+      "reflected_timelike_pairing": -0.91,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.45,
+          -0.45,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.45,
+          -0.45,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.45,
+          -0.45,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.47500000000000003,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -0.9524999999999999,
+      "reflected_timelike_pairing": -0.9524999999999999,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.47500000000000003,
+          -0.47500000000000003,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.47500000000000003,
+          -0.47500000000000003,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.47500000000000003,
+          -0.47500000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.5,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.0,
+      "reflected_timelike_pairing": -1.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.5,
+          -0.5,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.5,
+          -0.5,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.5,
+          -0.5,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.525,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.0525,
+      "reflected_timelike_pairing": -1.0525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.525,
+          -0.525,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.525,
+          -0.525,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.525,
+          -0.525,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.55,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.1099999999999999,
+      "reflected_timelike_pairing": -1.1099999999999999,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.55,
+          -0.55,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.55,
+          -0.55,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.55,
+          -0.55,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.5750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.1725,
+      "reflected_timelike_pairing": -1.1725,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.5750000000000001,
+          -0.5750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.5750000000000001,
+          -0.5750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.5750000000000001,
+          -0.5750000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.6000000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.2400000000000002,
+      "reflected_timelike_pairing": -1.2400000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.6000000000000001,
+          -0.6000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.6000000000000001,
+          -0.6000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.6000000000000001,
+          -0.6000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.625,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.3125,
+      "reflected_timelike_pairing": -1.3125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.625,
+          -0.625,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.625,
+          -0.625,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.625,
+          -0.625,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.65,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.3900000000000001,
+      "reflected_timelike_pairing": -1.3900000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.65,
+          -0.65,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.65,
+          -0.65,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.65,
+          -0.65,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.675,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.4725000000000001,
+      "reflected_timelike_pairing": -1.4725000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.675,
+          -0.675,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.675,
+          -0.675,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.675,
+          -0.675,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.7000000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.5600000000000003,
+      "reflected_timelike_pairing": -1.5600000000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.7000000000000001,
+          -0.7000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.7000000000000001,
+          -0.7000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.7000000000000001,
+          -0.7000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.7250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.6525000000000005,
+      "reflected_timelike_pairing": -1.6525000000000005,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.7250000000000001,
+          -0.7250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.7250000000000001,
+          -0.7250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.7250000000000001,
+          -0.7250000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.75,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.75,
+      "reflected_timelike_pairing": -1.75,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.75,
+          -0.75,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.75,
+          -0.75,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.75,
+          -0.75,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.775,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.8525,
+      "reflected_timelike_pairing": -1.8525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.775,
+          -0.775,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.775,
+          -0.775,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.775,
+          -0.775,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.8,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -1.9600000000000004,
+      "reflected_timelike_pairing": -1.9600000000000004,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.8,
+          -0.8,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.8,
+          -0.8,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.8,
+          -0.8,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.8250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0725000000000002,
+      "reflected_timelike_pairing": -2.0725000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.8250000000000001,
+          -0.8250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.8250000000000001,
+          -0.8250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.8250000000000001,
+          -0.8250000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.8500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.1900000000000004,
+      "reflected_timelike_pairing": -2.1900000000000004,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.8500000000000001,
+          -0.8500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.8500000000000001,
+          -0.8500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.8500000000000001,
+          -0.8500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.875,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.3125,
+      "reflected_timelike_pairing": -2.3125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.875,
+          -0.875,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.875,
+          -0.875,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.875,
+          -0.875,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.9,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.4400000000000004,
+      "reflected_timelike_pairing": -2.4400000000000004,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.9,
+          -0.9,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.9,
+          -0.9,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.9,
+          -0.9,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.925,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.5725000000000002,
+      "reflected_timelike_pairing": -2.5725000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.925,
+          -0.925,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.925,
+          -0.925,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.925,
+          -0.925,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.9500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.71,
+      "reflected_timelike_pairing": -2.71,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.9500000000000001,
+          -0.9500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.9500000000000001,
+          -0.9500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.9500000000000001,
+          -0.9500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 0.9750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.8525,
+      "reflected_timelike_pairing": -2.8525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.9750000000000001,
+          -0.9750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.9750000000000001,
+          -0.9750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.9750000000000001,
+          -0.9750000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.0,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.0,
+      "reflected_timelike_pairing": -3.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.0250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.152500000000001,
+      "reflected_timelike_pairing": -3.152500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.0250000000000001,
+          -1.0250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.0250000000000001,
+          -1.0250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.0250000000000001,
+          -1.0250000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.05,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.31,
+      "reflected_timelike_pairing": -3.31,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.05,
+          -1.05,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.05,
+          -1.05,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.05,
+          -1.05,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.075,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.4724999999999997,
+      "reflected_timelike_pairing": -3.4724999999999997,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.075,
+          -1.075,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.075,
+          -1.075,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.075,
+          -1.075,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.1,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.6400000000000006,
+      "reflected_timelike_pairing": -3.6400000000000006,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.1,
+          -1.1,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.1,
+          -1.1,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.1,
+          -1.1,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.125,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.8125,
+      "reflected_timelike_pairing": -3.8125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.125,
+          -1.125,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.125,
+          -1.125,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.125,
+          -1.125,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.1500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.9900000000000007,
+      "reflected_timelike_pairing": -3.9900000000000007,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.1500000000000001,
+          -1.1500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.1500000000000001,
+          -1.1500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.1500000000000001,
+          -1.1500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.175,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.172500000000001,
+      "reflected_timelike_pairing": -4.172500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.175,
+          -1.175,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.175,
+          -1.175,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.175,
+          -1.175,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.2000000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.360000000000001,
+      "reflected_timelike_pairing": -4.360000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.2000000000000002,
+          -1.2000000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.2000000000000002,
+          -1.2000000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.2000000000000002,
+          -1.2000000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.225,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.552500000000001,
+      "reflected_timelike_pairing": -4.552500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.225,
+          -1.225,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.225,
+          -1.225,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.225,
+          -1.225,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.25,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.75,
+      "reflected_timelike_pairing": -4.75,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.25,
+          -1.25,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.25,
+          -1.25,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.25,
+          -1.25,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.2750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.952500000000001,
+      "reflected_timelike_pairing": -4.952500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.2750000000000001,
+          -1.2750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.2750000000000001,
+          -1.2750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.2750000000000001,
+          -1.2750000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.3,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.160000000000001,
+      "reflected_timelike_pairing": -5.160000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.3,
+          -1.3,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.3,
+          -1.3,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.3,
+          -1.3,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.3250000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.3725000000000005,
+      "reflected_timelike_pairing": -5.3725000000000005,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.3250000000000002,
+          -1.3250000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.3250000000000002,
+          -1.3250000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.3250000000000002,
+          -1.3250000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.35,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.590000000000001,
+      "reflected_timelike_pairing": -5.590000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.35,
+          -1.35,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.35,
+          -1.35,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.35,
+          -1.35,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.375,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.8125,
+      "reflected_timelike_pairing": -5.8125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.375,
+          -1.375,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.375,
+          -1.375,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.375,
+          -1.375,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.4000000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.040000000000001,
+      "reflected_timelike_pairing": -6.040000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.4000000000000001,
+          -1.4000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.4000000000000001,
+          -1.4000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.4000000000000001,
+          -1.4000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.425,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.272500000000001,
+      "reflected_timelike_pairing": -6.272500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.425,
+          -1.425,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.425,
+          -1.425,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.425,
+          -1.425,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.4500000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.510000000000002,
+      "reflected_timelike_pairing": -6.510000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.4500000000000002,
+          -1.4500000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.4500000000000002,
+          -1.4500000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.4500000000000002,
+          -1.4500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.475,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.7525,
+      "reflected_timelike_pairing": -6.7525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.475,
+          -1.475,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.475,
+          -1.475,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.475,
+          -1.475,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.5,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.0,
+      "reflected_timelike_pairing": -7.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.5,
+          -1.5,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.5,
+          -1.5,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.5,
+          -1.5,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.5250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.252500000000001,
+      "reflected_timelike_pairing": -7.252500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.5250000000000001,
+          -1.5250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.5250000000000001,
+          -1.5250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.5250000000000001,
+          -1.5250000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.55,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.510000000000002,
+      "reflected_timelike_pairing": -7.510000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.55,
+          -1.55,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.55,
+          -1.55,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.55,
+          -1.55,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.5750000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.772500000000003,
+      "reflected_timelike_pairing": -7.772500000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.5750000000000002,
+          -1.5750000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.5750000000000002,
+          -1.5750000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.5750000000000002,
+          -1.5750000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.6,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.040000000000003,
+      "reflected_timelike_pairing": -8.040000000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.6,
+          -1.6,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.6,
+          -1.6,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.6,
+          -1.6,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.625,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.3125,
+      "reflected_timelike_pairing": -8.3125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.625,
+          -1.625,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.625,
+          -1.625,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.625,
+          -1.625,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.6500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.590000000000002,
+      "reflected_timelike_pairing": -8.590000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.6500000000000001,
+          -1.6500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.6500000000000001,
+          -1.6500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.6500000000000001,
+          -1.6500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.675,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.8725,
+      "reflected_timelike_pairing": -8.8725,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.675,
+          -1.675,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.675,
+          -1.675,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.675,
+          -1.675,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.7000000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.160000000000002,
+      "reflected_timelike_pairing": -9.160000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.7000000000000002,
+          -1.7000000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.7000000000000002,
+          -1.7000000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.7000000000000002,
+          -1.7000000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.725,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.4525,
+      "reflected_timelike_pairing": -9.4525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.725,
+          -1.725,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.725,
+          -1.725,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.725,
+          -1.725,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.75,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.75,
+      "reflected_timelike_pairing": -9.75,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.75,
+          -1.75,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.75,
+          -1.75,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.75,
+          -1.75,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.7750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.052500000000002,
+      "reflected_timelike_pairing": -10.052500000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.7750000000000001,
+          -1.7750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.7750000000000001,
+          -1.7750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.7750000000000001,
+          -1.7750000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.8,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.360000000000001,
+      "reflected_timelike_pairing": -10.360000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.8,
+          -1.8,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.8,
+          -1.8,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.8,
+          -1.8,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.8250000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.672500000000003,
+      "reflected_timelike_pairing": -10.672500000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.8250000000000002,
+          -1.8250000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.8250000000000002,
+          -1.8250000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.8250000000000002,
+          -1.8250000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.85,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.990000000000002,
+      "reflected_timelike_pairing": -10.990000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.85,
+          -1.85,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.85,
+          -1.85,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.85,
+          -1.85,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.875,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -11.3125,
+      "reflected_timelike_pairing": -11.3125,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.875,
+          -1.875,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.875,
+          -1.875,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.875,
+          -1.875,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.9000000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -11.64,
+      "reflected_timelike_pairing": -11.64,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.9000000000000001,
+          -1.9000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.9000000000000001,
+          -1.9000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.9000000000000001,
+          -1.9000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.925,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -11.972500000000002,
+      "reflected_timelike_pairing": -11.972500000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.925,
+          -1.925,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.925,
+          -1.925,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.925,
+          -1.925,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.9500000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -12.310000000000002,
+      "reflected_timelike_pairing": -12.310000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.9500000000000002,
+          -1.9500000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.9500000000000002,
+          -1.9500000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.9500000000000002,
+          -1.9500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 1.975,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -12.6525,
+      "reflected_timelike_pairing": -12.6525,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.975,
+          -1.975,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.975,
+          -1.975,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.975,
+          -1.975,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "interval",
+      "parameter": 2.0,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -13.0,
+      "reflected_timelike_pairing": -13.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -2.0,
+          -2.0,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -2.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.0,
+          -2.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -1.0,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.0,
+      "reflected_timelike_pairing": -3.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          1.0,
+          1.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.975,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.9025,
+      "reflected_timelike_pairing": -2.9025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.025000000000000022,
+          -0.025000000000000022,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.025000000000000022,
+          -0.025000000000000022,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.95,
+          0.95,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.95,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.81,
+      "reflected_timelike_pairing": -2.81,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.050000000000000044,
+          -0.050000000000000044,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.050000000000000044,
+          -0.050000000000000044,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.8999999999999999,
+          0.8999999999999999,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.925,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.7225,
+      "reflected_timelike_pairing": -2.7225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.07499999999999996,
+          -0.07499999999999996,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.07499999999999996,
+          -0.07499999999999996,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.8500000000000001,
+          0.8500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.9,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.64,
+      "reflected_timelike_pairing": -2.64,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.09999999999999998,
+          -0.09999999999999998,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.09999999999999998,
+          -0.09999999999999998,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.8,
+          0.8,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.875,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.5625,
+      "reflected_timelike_pairing": -2.5625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.125,
+          -0.125,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.125,
+          -0.125,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.75,
+          0.75,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.85,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.4899999999999998,
+      "reflected_timelike_pairing": -2.4899999999999998,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.15000000000000002,
+          -0.15000000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.15000000000000002,
+          -0.15000000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.7,
+          0.7,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.825,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.4225,
+      "reflected_timelike_pairing": -2.4225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.17500000000000004,
+          -0.17500000000000004,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.17500000000000004,
+          -0.17500000000000004,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.6499999999999999,
+          0.6499999999999999,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.8,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.3600000000000003,
+      "reflected_timelike_pairing": -2.3600000000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.19999999999999996,
+          -0.19999999999999996,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.19999999999999996,
+          -0.19999999999999996,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.6000000000000001,
+          0.6000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.775,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.3025,
+      "reflected_timelike_pairing": -2.3025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.22499999999999998,
+          -0.22499999999999998,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.22499999999999998,
+          -0.22499999999999998,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.55,
+          0.55,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.75,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.25,
+      "reflected_timelike_pairing": -2.25,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.25,
+          -0.25,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.25,
+          -0.25,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.5,
+          0.5,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.725,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.2025,
+      "reflected_timelike_pairing": -2.2025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.275,
+          -0.275,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.275,
+          -0.275,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.44999999999999996,
+          0.44999999999999996,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.7,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.16,
+      "reflected_timelike_pairing": -2.16,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.30000000000000004,
+          -0.30000000000000004,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.30000000000000004,
+          -0.30000000000000004,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.3999999999999999,
+          0.3999999999999999,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.675,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.1225,
+      "reflected_timelike_pairing": -2.1225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.32499999999999996,
+          -0.32499999999999996,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.32499999999999996,
+          -0.32499999999999996,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.3500000000000001,
+          0.3500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.6499999999999999,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.09,
+      "reflected_timelike_pairing": -2.09,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.3500000000000001,
+          -0.3500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.3500000000000001,
+          -0.3500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.2999999999999998,
+          0.2999999999999998,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.625,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0625,
+      "reflected_timelike_pairing": -2.0625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.375,
+          -0.375,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.375,
+          -0.375,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.25,
+          0.25,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.6,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.04,
+      "reflected_timelike_pairing": -2.04,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.4,
+          -0.4,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.4,
+          -0.4,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.19999999999999996,
+          0.19999999999999996,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.575,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0225,
+      "reflected_timelike_pairing": -2.0225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.42500000000000004,
+          -0.42500000000000004,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.42500000000000004,
+          -0.42500000000000004,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.1499999999999999,
+          0.1499999999999999,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.55,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.01,
+      "reflected_timelike_pairing": -2.01,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.44999999999999996,
+          -0.44999999999999996,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.44999999999999996,
+          -0.44999999999999996,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.10000000000000009,
+          0.10000000000000009,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.5249999999999999,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0025,
+      "reflected_timelike_pairing": -2.0025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.4750000000000001,
+          -0.4750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.4750000000000001,
+          -0.4750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.04999999999999982,
+          0.04999999999999982,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.5,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0,
+      "reflected_timelike_pairing": -2.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.5,
+          -0.5,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.5,
+          -0.5,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.475,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0025,
+      "reflected_timelike_pairing": -2.0025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.525,
+          -0.525,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.525,
+          -0.525,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.050000000000000044,
+          -0.050000000000000044,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.44999999999999996,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.01,
+      "reflected_timelike_pairing": -2.01,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.55,
+          -0.55,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.55,
+          -0.55,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.10000000000000009,
+          -0.10000000000000009,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.42499999999999993,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0225,
+      "reflected_timelike_pairing": -2.0225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.5750000000000001,
+          -0.5750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.5750000000000001,
+          -0.5750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.15000000000000013,
+          -0.15000000000000013,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.3999999999999999,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.04,
+      "reflected_timelike_pairing": -2.04,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.6000000000000001,
+          -0.6000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.6000000000000001,
+          -0.6000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.20000000000000018,
+          -0.20000000000000018,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.375,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0625,
+      "reflected_timelike_pairing": -2.0625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.625,
+          -0.625,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.625,
+          -0.625,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.25,
+          -0.25,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.35,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.0900000000000003,
+      "reflected_timelike_pairing": -2.0900000000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.65,
+          -0.65,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.65,
+          -0.65,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.30000000000000004,
+          -0.30000000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.32499999999999996,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.1225,
+      "reflected_timelike_pairing": -2.1225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.675,
+          -0.675,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.675,
+          -0.675,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.3500000000000001,
+          -0.3500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.29999999999999993,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.16,
+      "reflected_timelike_pairing": -2.16,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.7000000000000001,
+          -0.7000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.7000000000000001,
+          -0.7000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.40000000000000013,
+          -0.40000000000000013,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.2749999999999999,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.2025000000000006,
+      "reflected_timelike_pairing": -2.2025000000000006,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.7250000000000001,
+          -0.7250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.7250000000000001,
+          -0.7250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.4500000000000002,
+          -0.4500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.25,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.25,
+      "reflected_timelike_pairing": -2.25,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.75,
+          -0.75,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.75,
+          -0.75,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.5,
+          -0.5,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.22499999999999998,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.3025,
+      "reflected_timelike_pairing": -2.3025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.775,
+          -0.775,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.775,
+          -0.775,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.55,
+          -0.55,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.19999999999999996,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.3600000000000003,
+      "reflected_timelike_pairing": -2.3600000000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.8,
+          -0.8,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.8,
+          -0.8,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.6000000000000001,
+          -0.6000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.17499999999999993,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.4225000000000003,
+      "reflected_timelike_pairing": -2.4225000000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.8250000000000001,
+          -0.8250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.8250000000000001,
+          -0.8250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.6500000000000001,
+          -0.6500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.1499999999999999,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.49,
+      "reflected_timelike_pairing": -2.49,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.8500000000000001,
+          -0.8500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.8500000000000001,
+          -0.8500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.7000000000000002,
+          -0.7000000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.125,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.5625,
+      "reflected_timelike_pairing": -2.5625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.875,
+          -0.875,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.875,
+          -0.875,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.75,
+          -0.75,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.09999999999999998,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.64,
+      "reflected_timelike_pairing": -2.64,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.9,
+          -0.9,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.9,
+          -0.9,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.8,
+          -0.8,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.07499999999999996,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.7225,
+      "reflected_timelike_pairing": -2.7225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.925,
+          -0.925,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.925,
+          -0.925,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.8500000000000001,
+          -0.8500000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.04999999999999993,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.81,
+      "reflected_timelike_pairing": -2.81,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.9500000000000001,
+          -0.9500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.9500000000000001,
+          -0.9500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.9000000000000001,
+          -0.9000000000000001,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": -0.02499999999999991,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -2.9025,
+      "reflected_timelike_pairing": -2.9025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -0.9750000000000001,
+          -0.9750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -0.9750000000000001,
+          -0.9750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -0.9500000000000002,
+          -0.9500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.0,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.0,
+      "reflected_timelike_pairing": -3.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.025000000000000133,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.102500000000001,
+      "reflected_timelike_pairing": -3.102500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.0250000000000001,
+          -1.0250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.0250000000000001,
+          -1.0250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.0500000000000003,
+          -1.0500000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.050000000000000044,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.21,
+      "reflected_timelike_pairing": -3.21,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.05,
+          -1.05,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.05,
+          -1.05,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.1,
+          -1.1,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.07499999999999996,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.3225,
+      "reflected_timelike_pairing": -3.3225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.075,
+          -1.075,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.075,
+          -1.075,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.15,
+          -1.15,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.10000000000000009,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.4400000000000004,
+      "reflected_timelike_pairing": -3.4400000000000004,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.1,
+          -1.1,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.1,
+          -1.1,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.2000000000000002,
+          -1.2000000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.125,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.5625,
+      "reflected_timelike_pairing": -3.5625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.125,
+          -1.125,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.125,
+          -1.125,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.25,
+          -1.25,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.15000000000000013,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.6900000000000004,
+      "reflected_timelike_pairing": -3.6900000000000004,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.1500000000000001,
+          -1.1500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.1500000000000001,
+          -1.1500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.3000000000000003,
+          -1.3000000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.17500000000000004,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.8225000000000007,
+      "reflected_timelike_pairing": -3.8225000000000007,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.175,
+          -1.175,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.175,
+          -1.175,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.35,
+          -1.35,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.20000000000000018,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -3.960000000000001,
+      "reflected_timelike_pairing": -3.960000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.2000000000000002,
+          -1.2000000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.2000000000000002,
+          -1.2000000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.4000000000000004,
+          -1.4000000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.2250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.102500000000001,
+      "reflected_timelike_pairing": -4.102500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.225,
+          -1.225,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.225,
+          -1.225,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.4500000000000002,
+          -1.4500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.25,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.25,
+      "reflected_timelike_pairing": -4.25,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.25,
+          -1.25,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.25,
+          -1.25,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.5,
+          -1.5,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.27500000000000013,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.402500000000001,
+      "reflected_timelike_pairing": -4.402500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.2750000000000001,
+          -1.2750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.2750000000000001,
+          -1.2750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.5500000000000003,
+          -1.5500000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.30000000000000004,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.5600000000000005,
+      "reflected_timelike_pairing": -4.5600000000000005,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.3,
+          -1.3,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.3,
+          -1.3,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.6,
+          -1.6,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.3250000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.7225,
+      "reflected_timelike_pairing": -4.7225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.3250000000000002,
+          -1.3250000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.3250000000000002,
+          -1.3250000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.6500000000000004,
+          -1.6500000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.3500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -4.890000000000001,
+      "reflected_timelike_pairing": -4.890000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.35,
+          -1.35,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.35,
+          -1.35,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.7000000000000002,
+          -1.7000000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.375,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.0625,
+      "reflected_timelike_pairing": -5.0625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.375,
+          -1.375,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.375,
+          -1.375,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.75,
+          -1.75,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.40000000000000013,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.240000000000001,
+      "reflected_timelike_pairing": -5.240000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.4000000000000001,
+          -1.4000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.4000000000000001,
+          -1.4000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.8000000000000003,
+          -1.8000000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.42500000000000004,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.4225,
+      "reflected_timelike_pairing": -5.4225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.425,
+          -1.425,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.425,
+          -1.425,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.85,
+          -1.85,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.4500000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.610000000000001,
+      "reflected_timelike_pairing": -5.610000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.4500000000000002,
+          -1.4500000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.4500000000000002,
+          -1.4500000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.9000000000000004,
+          -1.9000000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.4750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -5.8025,
+      "reflected_timelike_pairing": -5.8025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.475,
+          -1.475,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.475,
+          -1.475,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -1.9500000000000002,
+          -1.9500000000000002,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.5,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.0,
+      "reflected_timelike_pairing": -6.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.5,
+          -1.5,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.5,
+          -1.5,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.0,
+          -2.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.5250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.2025000000000015,
+      "reflected_timelike_pairing": -6.2025000000000015,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.5250000000000001,
+          -1.5250000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.5250000000000001,
+          -1.5250000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.0500000000000003,
+          -2.0500000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.55,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.410000000000001,
+      "reflected_timelike_pairing": -6.410000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.55,
+          -1.55,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.55,
+          -1.55,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.1,
+          -2.1,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.5750000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.622500000000002,
+      "reflected_timelike_pairing": -6.622500000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.5750000000000002,
+          -1.5750000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.5750000000000002,
+          -1.5750000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.1500000000000004,
+          -2.1500000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.6000000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -6.840000000000002,
+      "reflected_timelike_pairing": -6.840000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.6,
+          -1.6,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.6,
+          -1.6,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.2,
+          -2.2,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.625,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.0625,
+      "reflected_timelike_pairing": -7.0625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.625,
+          -1.625,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.625,
+          -1.625,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.25,
+          -2.25,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.6500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.290000000000002,
+      "reflected_timelike_pairing": -7.290000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.6500000000000001,
+          -1.6500000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.6500000000000001,
+          -1.6500000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.3000000000000003,
+          -2.3000000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.675,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.5225,
+      "reflected_timelike_pairing": -7.5225,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.675,
+          -1.675,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.675,
+          -1.675,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.35,
+          -2.35,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.7000000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -7.760000000000002,
+      "reflected_timelike_pairing": -7.760000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.7000000000000002,
+          -1.7000000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.7000000000000002,
+          -1.7000000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.4000000000000004,
+          -2.4000000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.7250000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.002500000000001,
+      "reflected_timelike_pairing": -8.002500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.725,
+          -1.725,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.725,
+          -1.725,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.45,
+          -2.45,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.75,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.25,
+      "reflected_timelike_pairing": -8.25,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.75,
+          -1.75,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.75,
+          -1.75,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.5,
+          -2.5,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.7750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.502500000000001,
+      "reflected_timelike_pairing": -8.502500000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.7750000000000001,
+          -1.7750000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.7750000000000001,
+          -1.7750000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.5500000000000003,
+          -2.5500000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.8,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -8.760000000000002,
+      "reflected_timelike_pairing": -8.760000000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.8,
+          -1.8,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.8,
+          -1.8,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.6,
+          -2.6,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.8250000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.022500000000003,
+      "reflected_timelike_pairing": -9.022500000000003,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.8250000000000002,
+          -1.8250000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.8250000000000002,
+          -1.8250000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.6500000000000004,
+          -2.6500000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.8500000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.290000000000001,
+      "reflected_timelike_pairing": -9.290000000000001,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.85,
+          -1.85,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.85,
+          -1.85,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.7,
+          -2.7,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.875,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.5625,
+      "reflected_timelike_pairing": -9.5625,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.875,
+          -1.875,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.875,
+          -1.875,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.75,
+          -2.75,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.9000000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -9.84,
+      "reflected_timelike_pairing": -9.84,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.9000000000000001,
+          -1.9000000000000001,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.9000000000000001,
+          -1.9000000000000001,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.8000000000000003,
+          -2.8000000000000003,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.925,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.122500000000002,
+      "reflected_timelike_pairing": -10.122500000000002,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.925,
+          -1.925,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.925,
+          -1.925,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.85,
+          -2.85,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.9500000000000002,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.41,
+      "reflected_timelike_pairing": -10.41,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.9500000000000002,
+          -1.9500000000000002,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.9500000000000002,
+          -1.9500000000000002,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.9000000000000004,
+          -2.9000000000000004,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 0.9750000000000001,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -10.7025,
+      "reflected_timelike_pairing": -10.7025,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -1.975,
+          -1.975,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -1.975,
+          -1.975,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -2.95,
+          -2.95,
+          -1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "family": "path",
+      "parameter": 1.0,
+      "sibling_pairing": 0.0,
+      "timelike_pairing": -11.0,
+      "reflected_timelike_pairing": -11.0,
+      "exchange_covariance_residual": 0.0,
+      "read_locality_residual": 0.0,
+      "common_spectator_response_residual": 0.0,
+      "common_spectator_timelike_pairing_residual": 0.0,
+      "response_vectors": {
+        "7": [
+          -2.0,
+          -2.0,
+          -1.0,
+          0.0
+        ],
+        "11": [
+          -2.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        "15": [
+          -3.0,
+          -3.0,
+          -1.0,
+          -1.0
+        ]
+      }
+    }
+  ]
+}

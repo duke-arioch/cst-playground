@@ -1,0 +1,56 @@
+{
+  "experiment": "stage-9 frozen-interface first-order extension",
+  "new_interface_key_count": 1249,
+  "variable_count": 2498,
+  "raw_equation_counts": {
+    "unread_locality": 215580,
+    "l1_update": 299961
+  },
+  "deduplicated_equation_count": 124698,
+  "immediate_fixed_row_conflict_count": 0,
+  "sample_immediate_conflicts": [],
+  "modular_rank_audit": [
+    {
+      "prime": 1000000007,
+      "coefficient_rank": 1863,
+      "augmented_rank": 1863,
+      "consistent": true,
+      "free_dimension": 635
+    },
+    {
+      "prime": 1000000009,
+      "coefficient_rank": 1863,
+      "augmented_rank": 1863,
+      "consistent": true,
+      "free_dimension": 635
+    }
+  ],
+  "exact_solve": {
+    "consistent": true,
+    "variable_count": 2498,
+    "pivot_count": 1863,
+    "free_dimension": 635,
+    "maximum_pivot_row_width": 12
+  },
+  "exact_residual_audit": {
+    "violation_count": 0,
+    "sample_violations": []
+  },
+  "decision": {
+    "old_rows_pass_stage9_locality_and_l1_updates": true,
+    "first_order_extension_exists": true,
+    "first_order_extension_unique": false,
+    "diamond_sewing_still_required": true,
+    "second_order_extension_still_required": true
+  },
+  "scope_note": "This is a necessary exact gate. It imposes every stage-9 unread locality and normalized L1 update equation, with all stage-8 rows fixed, but does not yet impose final-state equality around stage-8-rooted diamonds or solve g/L2.",
+  "premortem": {
+    "analytical_test_first": "sparse exact linear image membership",
+    "observable_well_defined": "normalized log-potential increment",
+    "smuggled_assumption": "new rows may be added but old rows are frozen",
+    "algorithm_artifact": "duplicate equations removed exactly",
+    "effect_size": "exact rank and rational residual",
+    "simplest_alternative": "fixed-row contradiction checked first",
+    "falsifier": "augmented rank increase or exact residual"
+  }
+}

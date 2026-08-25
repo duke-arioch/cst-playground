@@ -1,0 +1,37 @@
+{
+  "experiment": "stage-9 frozen-interface boundary census",
+  "parent_stage": 9,
+  "stage9_parent_state_count": 27862,
+  "stage9_outcome_occurrence_count": 1249904,
+  "stage8_deduplicated_edge_count": 65461,
+  "frozen_stage8_table_row_count": 268,
+  "reused_fixed_key_count": 268,
+  "new_key_count": 1249,
+  "fixed_occurrence_count": 1005742,
+  "new_occurrence_count": 244162,
+  "keys_seen_in_multiple_parents": 1266,
+  "maximum_parent_multiplicity_of_one_key": 27313,
+  "readability_occurrence_counts": {
+    "fixed_unread": 741189,
+    "fixed_readable": 264553,
+    "new_unread": 133947,
+    "new_readable": 110215
+  },
+  "decision": {
+    "raw_histogram_matches_canonical_stage8_register": true,
+    "stage8_table_remains_frozen": true,
+    "stage9_contains_reused_rows": true,
+    "stage9_requires_new_rows": true,
+    "full_extension_solve_required": true
+  },
+  "scope_note": "This census covers every canonical joint stage-9 parent but does not construct stage-10 state classes. It is preflight for the exact locality, memory-update and two-birth sewing solve.",
+  "premortem": {
+    "analytical_test_first": "direct invariant histogram construction",
+    "observable_well_defined": "canonical joint parent and intrinsic incidence",
+    "smuggled_assumption": "the selected stage-8 table is explicitly frozen",
+    "algorithm_artifact": "no stage label enters the interface key",
+    "effect_size": "exact occurrence and collision counts",
+    "simplest_alternative": "finite-horizon key novelty is reported",
+    "falsifier": "one stage-8 raw/canonical histogram disagreement"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "experiment": "minimal height-three growth-cobordism twist census",
+  "question": "Does the unique two-birth K2,2-to-K2,2 extension supply an intrinsic cylinder and an order-three holonomy twist?",
+  "premortem": {
+    "analytical_test_first": "CLEAN: finite exact chain-complex calculation",
+    "observable_well_defined": "CLEAN: gauge-invariant cycle holonomies and their restriction relation",
+    "smuggled_assumption": "CONTROLLED: the two marked cycle interfaces are modelling inputs; no boundary identification is assumed",
+    "algorithm_artifact": "CLEAN: the unique unlabelled history and both newborn linear extensions are quotiented",
+    "effect_size": "CLEAN: topology and ranks are exact over F3",
+    "simplest_alternative": "CLEAN: a supplied Wilson phase is not counted as a causal twist",
+    "falsifier": "PASS only if the order complex is a cylinder and the allowed holonomy pairs form the graph of an invertible map"
+  },
+  "growth_census": {
+    "initial_parent": "K2,2 on ranks {0,1}<{2,3}",
+    "initial_downsets": 7,
+    "ordered_precursor_witnesses": 1,
+    "first_precursor": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "second_precursor": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "natural_linear_extensions_of_newborn_pair": 2,
+    "unlabelled_final_causets": 1,
+    "interface_cycle_graphs_isomorphic": true,
+    "interface_vertex_sets_disjoint": false
+  },
+  "order_complex": {
+    "simplices_C0_C1_C2": [
+      6,
+      12,
+      8
+    ],
+    "boundary_ranks_d1_d2": [
+      5,
+      7
+    ],
+    "boundary_squared_residual": 0,
+    "betti_numbers_b0_b1_b2": [
+      1,
+      0,
+      1
+    ],
+    "euler_characteristic": 2,
+    "edge_face_incidence_counts": [
+      2
+    ],
+    "boundary_edge_count": 0,
+    "vertex_links": [
+      {
+        "vertex": 0,
+        "link_vertices": 4,
+        "link_edges": 4,
+        "degrees": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "is_cycle": true
+      },
+      {
+        "vertex": 1,
+        "link_vertices": 4,
+        "link_edges": 4,
+        "degrees": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "is_cycle": true
+      },
+      {
+        "vertex": 2,
+        "link_vertices": 4,
+        "link_edges": 4,
+        "degrees": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "is_cycle": true
+      },
+      {
+        "vertex": 3,
+        "link_vertices": 4,
+        "link_edges": 4,
+        "degrees": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "is_cycle": true
+      },
+      {
+        "vertex": 4,
+        "link_vertices": 4,
+        "link_edges": 4,
+        "degrees": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "is_cycle": true
+      },
+      {
+        "vertex": 5,
+        "link_vertices": 4,
+        "link_edges": 4,
+        "degrees": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "is_cycle": true
+      }
+    ],
+    "closed_2_manifold": true,
+    "sphere_certificate": true,
+    "cylinder_certificate": false
+  },
+  "holonomy_transfer": {
+    "input_output_cycle_boundary_residuals": [
+      0,
+      0
+    ],
+    "both_cycles_are_2_boundaries": true,
+    "connection_restriction_rank_to_two_holonomies": 2,
+    "allowed_holonomy_pairs": 9,
+    "relation_is_graph_of_invertible_map": false,
+    "gauge_rank": 5,
+    "curvature_rank": 7,
+    "all_connection_gauge_classes": 2187,
+    "gauge_classes_per_holonomy_pair": 243,
+    "flat_connection_dimension": 5,
+    "flat_gauge_classes": 1,
+    "flat_sector_relation": "only (0,0)",
+    "flat_relation_is_graph_of_invertible_map": false,
+    "interpretation": "with curvature the two holonomies are independent; without curvature both vanish. Neither case transports one trit"
+  },
+  "covariance_controls": {
+    "newborn_swap_fixes_old_cycle_residual": 0,
+    "newborn_swap_reverses_output_cycle_residual": 0,
+    "oriented_output_marking_is_intrinsic": false,
+    "isolated_spectator_betti_numbers": [
+      2,
+      0,
+      1
+    ],
+    "isolated_spectator_restriction_rank": 2,
+    "spectator_changes_interface_test": false,
+    "inverse_history_exists_as_append_only_growth": false
+  },
+  "rank_target": {
+    "vacuum_orbit_rank_histories": {
+      "D_Z3": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "D_Z3_squared": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "rank_four_ceiling_verified": true,
+    "causal_twist_operator_available_for_comparison": false
+  },
+  "decision": {
+    "minimal_height_three_candidate_is_a_cylinder": false,
+    "minimal_candidate_transports_nontrivial_holonomy": false,
+    "intrinsic_order_three_twist_realized": false,
+    "verdict": "FAIL: the unique minimal extension is the octahedral S2 order complex, not a cylinder. Curved sectors allow all nine input/output holonomy pairs; the flat sector allows only (0,0). The newborn swap also reverses the output marking while fixing the old causet. No causal transfer operator, hence no Dehn twist, is induced.",
+    "next": "Move to a genuinely annular face-poset causet with two disjoint boundary components; then quotient all boundary markings before testing any twist phase."
+  }
+}

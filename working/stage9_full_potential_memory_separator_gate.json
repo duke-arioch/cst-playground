@@ -1,0 +1,60 @@
+{
+  "experiment": "higher coherent potential memory separator",
+  "fixed_conflict_occurrence_count": 233,
+  "unique_stage9_intermediate_state_count": 405,
+  "memory_refinement_audits": [
+    {
+      "memory_refinement": "degree_control",
+      "unresolved_fixed_conflict_count": 60,
+      "arm_occurrences_still_fixed_count": 224,
+      "separates_all_immutable_conflicts": false
+    },
+    {
+      "memory_refinement": "log3",
+      "unresolved_fixed_conflict_count": 60,
+      "arm_occurrences_still_fixed_count": 224,
+      "separates_all_immutable_conflicts": false
+    },
+    {
+      "memory_refinement": "log4",
+      "unresolved_fixed_conflict_count": 60,
+      "arm_occurrences_still_fixed_count": 224,
+      "separates_all_immutable_conflicts": false
+    },
+    {
+      "memory_refinement": "log3_log4",
+      "unresolved_fixed_conflict_count": 60,
+      "arm_occurrences_still_fixed_count": 224,
+      "separates_all_immutable_conflicts": false
+    },
+    {
+      "memory_refinement": "higher_polynomial_coefficients",
+      "unresolved_fixed_conflict_count": 60,
+      "arm_occurrences_still_fixed_count": 224,
+      "separates_all_immutable_conflicts": false
+    },
+    {
+      "memory_refinement": "full_polynomial",
+      "unresolved_fixed_conflict_count": 60,
+      "arm_occurrences_still_fixed_count": 224,
+      "separates_all_immutable_conflicts": false
+    }
+  ],
+  "decision": {
+    "higher_coherent_memory_separates_conflicts": false,
+    "log3_alone_suffices": false,
+    "log3_log4_suffices": false,
+    "full_polynomial_suffices": false,
+    "full_frozen_sewing_retest_required": false
+  },
+  "scope_note": "The exact read class is included as a diagnostic control. A pass shows that truncating durable algebraic memory caused the fixed alias, but does not prove a bounded all-depth memory alphabet.",
+  "premortem": {
+    "analytical_test_first": "exact separator membership",
+    "observable_well_defined": "root-normalized coboundary polynomial",
+    "smuggled_assumption": "no new causal field; existing potential only",
+    "algorithm_artifact": "joint state canonicalization is reused",
+    "effect_size": "exact unresolved-conflict counts",
+    "simplest_alternative": "L1/L2 truncation",
+    "falsifier": "one conflict remains fixed with full potential memory"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "experiment": "stage-8 algebra-closed H^2 response image gate",
+  "ansatz": "W_s=w_s[I+epsilon f_s H+epsilon^2 g_s H^2]",
+  "operator_algebra_note": "The traceless part of H^2 alone cannot cancel Delta e2(f), because its identity component separately forces Delta e1(g)=0. H^2, or equivalently tied scalar and traceless channels, is minimal.",
+  "scope": "necessary order-epsilon^2 gate only; passing does not establish the order-three-through-six sewing equations or positivity",
+  "variable_count": 15934,
+  "locality_variable_count": 15934,
+  "locality_equation_count": 58911,
+  "locality_counts_by_stage": {
+    "4": 6,
+    "5": 44,
+    "6": 400,
+    "7": 4197,
+    "8": 54264
+  },
+  "second_order_sewing_equation_count": 72881,
+  "source_audit": {
+    "comparison_count": 72881,
+    "source_residual_histogram": {
+      "0": 72876,
+      "-1": 3,
+      "1": 1,
+      "2": 1
+    },
+    "nonzero_source_count": 5,
+    "nonzero_sources": [
+      {
+        "target_stage": 8,
+        "parent_mask": 2216439856764,
+        "support_A": 31,
+        "support_B": 63,
+        "source_residual": "-1"
+      },
+      {
+        "target_stage": 8,
+        "parent_mask": 2216439856764,
+        "support_A": 47,
+        "support_B": 63,
+        "source_residual": "-1"
+      },
+      {
+        "target_stage": 8,
+        "parent_mask": 8826666620,
+        "support_A": 79,
+        "support_B": 95,
+        "source_residual": "-1"
+      },
+      {
+        "target_stage": 8,
+        "parent_mask": 8826666620,
+        "support_A": 79,
+        "support_B": 127,
+        "source_residual": "1"
+      },
+      {
+        "target_stage": 8,
+        "parent_mask": 8826666620,
+        "support_A": 95,
+        "support_B": 127,
+        "source_residual": "2"
+      }
+    ]
+  },
+  "modular_rank_audit": [
+    {
+      "prime": 1000000007,
+      "coefficient_rank": 15645,
+      "augmented_rank": 15645,
+      "source_in_image": true,
+      "solution_dimension_if_consistent": 289
+    },
+    {
+      "prime": 1000000009,
+      "coefficient_rank": 15645,
+      "augmented_rank": 15645,
+      "source_in_image": true,
+      "solution_dimension_if_consistent": 289
+    }
+  ],
+  "exact_solve": {
+    "consistent": true,
+    "variable_count": 15934,
+    "pivot_count": 15645,
+    "free_dimension": 289,
+    "maximum_pivot_row_width": 137
+  },
+  "exact_solution_audit": {
+    "equation_count": 131792,
+    "violation_count": 0,
+    "maximum_absolute_residual": "0",
+    "sample_violations": [],
+    "nonzero_g_class_count": 15545,
+    "maximum_absolute_g": "12",
+    "active_stage_histogram": {
+      "8": 13929,
+      "7": 1413,
+      "6": 173,
+      "5": 25,
+      "4": 5
+    }
+  },
+  "decision": {
+    "prime_results_agree": true,
+    "second_order_source_in_intrinsic_response_image": true,
+    "exact_second_order_solution_constructed": true,
+    "full_second_order_model_established": false
+  },
+  "premortem": {
+    "analytical_test_first": "clean: exact finite image membership",
+    "observable_well_defined": "clean: operator sewing coefficient",
+    "smuggled_assumption": "flagged and isolated: algebra closure selects H^2, but CST does not yet uniquely derive the coefficient function g",
+    "algorithm_artifact": "clean: exact rational equations",
+    "effect_size": "clean: the source obstruction is exactly nonzero",
+    "simplest_alternative": "tested: traceless H^2 alone is analytically insufficient",
+    "falsifier": "source absent from the locality/sewing image"
+  }
+}

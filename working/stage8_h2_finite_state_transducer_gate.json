@@ -1,0 +1,496 @@
+{
+  "experiment": "finite-state transducer compression of exact H^2 potential",
+  "deduplicated_edge_record_count": 65461,
+  "exact_read_class_count": 15934,
+  "combined_potential_level_count": 24,
+  "nested_determinism_audits": [
+    {
+      "state_kind": "log2_only",
+      "input_kind": "f_only",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 11,
+      "observed_table_entry_count": 33,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 64780,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "state": "(0, 1)",
+          "symbol": "((0, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "state": "(0, 1)",
+          "symbol": "((-2, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((1, 1), (-1, 1))",
+            "((0, 1), (-2, 1))"
+          ]
+        },
+        {
+          "state": "(-1, 2)",
+          "symbol": "((0, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), (-1, 2))",
+            "((-1, 1), (-3, 2))"
+          ]
+        },
+        {
+          "state": "(-1, 2)",
+          "symbol": "((2, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), (-5, 2))",
+            "((1, 1), (-3, 2))"
+          ]
+        }
+      ],
+      "observed_action_equivalence_class_count": 11
+    },
+    {
+      "state_kind": "log2_only",
+      "input_kind": "f_core",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 44,
+      "observed_table_entry_count": 107,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 4473,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "state": "(0, 1)",
+          "symbol": "((0, 1), 7, 7, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((-1, 1), (-1, 1))",
+            "((0, 1), (0, 1))"
+          ]
+        },
+        {
+          "state": "(-1, 2)",
+          "symbol": "((0, 1), 7, 7, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), (-1, 2))",
+            "((-1, 1), (-3, 2))"
+          ]
+        },
+        {
+          "state": "(0, 1)",
+          "symbol": "((-2, 1), 8, 8, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((1, 1), (-1, 1))",
+            "((0, 1), (-2, 1))"
+          ]
+        },
+        {
+          "state": "(-1, 2)",
+          "symbol": "((2, 1), 6, 6, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), (-5, 2))",
+            "((1, 1), (-3, 2))"
+          ]
+        }
+      ],
+      "observed_action_equivalence_class_count": 21
+    },
+    {
+      "state_kind": "log2_only",
+      "input_kind": "f_minimal_counts",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 84,
+      "observed_table_entry_count": 124,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 2,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "state": "(-1, 2)",
+          "symbol": "((2, 1), 6, 0, 2)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), (-5, 2))",
+            "((1, 1), (-3, 2))"
+          ]
+        }
+      ],
+      "observed_action_equivalence_class_count": 30
+    },
+    {
+      "state_kind": "log2_only",
+      "input_kind": "f_incidence_counts",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 3359,
+      "observed_table_entry_count": 3519,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 2,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "state": "(-1, 2)",
+          "symbol": "((2, 1), 6, 6, True, 2, 12, 8, 0, 0, 2)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), (-5, 2))",
+            "((1, 1), (-3, 2))"
+          ]
+        }
+      ],
+      "observed_action_equivalence_class_count": 41
+    },
+    {
+      "state_kind": "log2_only",
+      "input_kind": "f_local_multisets",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 8183,
+      "observed_table_entry_count": 8344,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 39,
+      "state_minimization": {
+        "original_state_count": 17,
+        "minimized_state_count": 7,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "1": 6,
+          "11": 1
+        }
+      }
+    },
+    {
+      "state_kind": "log2_only",
+      "input_kind": "exact_read_class",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 15934,
+      "observed_table_entry_count": 16067,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 40,
+      "state_minimization": {
+        "original_state_count": 17,
+        "minimized_state_count": 7,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "1": 6,
+          "11": 1
+        }
+      }
+    },
+    {
+      "state_kind": "log2_only",
+      "input_kind": "response_pair_control",
+      "state_count": 17,
+      "observed_parent_state_count": 6,
+      "observed_child_state_count": 17,
+      "terminal_child_only_state_count": 11,
+      "raw_input_alphabet_size": 16,
+      "observed_table_entry_count": 37,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 16,
+      "state_minimization": {
+        "original_state_count": 17,
+        "minimized_state_count": 7,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "1": 6,
+          "11": 1
+        }
+      }
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "f_only",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 11,
+      "observed_table_entry_count": 41,
+      "conflicting_key_count": 3,
+      "conflicting_edge_count": 64639,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "state": "((0, 1), (0, 1))",
+          "symbol": "((0, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-1, 1), ((0, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "state": "((0, 1), (0, 1))",
+          "symbol": "((-2, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((1, 1), ((-2, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "state": "((1, 1), (-1, 2))",
+          "symbol": "((0, 1),)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((-1, 1), ((1, 1), (-3, 2)))",
+            "((0, 1), ((1, 1), (-1, 2)))"
+          ]
+        }
+      ],
+      "observed_action_equivalence_class_count": 11
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "f_core",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 44,
+      "observed_table_entry_count": 138,
+      "conflicting_key_count": 3,
+      "conflicting_edge_count": 4452,
+      "deterministic": false,
+      "sample_conflicts": [
+        {
+          "state": "((0, 1), (0, 1))",
+          "symbol": "((0, 1), 7, 7, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), ((0, 1), (0, 1)))",
+            "((-1, 1), ((0, 1), (-1, 1)))"
+          ]
+        },
+        {
+          "state": "((1, 1), (-1, 2))",
+          "symbol": "((0, 1), 7, 7, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((-1, 1), ((1, 1), (-3, 2)))",
+            "((0, 1), ((1, 1), (-1, 2)))"
+          ]
+        },
+        {
+          "state": "((0, 1), (0, 1))",
+          "symbol": "((-2, 1), 8, 8, True)",
+          "distinct_outputs": 2,
+          "outputs": [
+            "((0, 1), ((-2, 1), (-2, 1)))",
+            "((1, 1), ((-2, 1), (-1, 1)))"
+          ]
+        }
+      ],
+      "observed_action_equivalence_class_count": 22
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "f_minimal_counts",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 84,
+      "observed_table_entry_count": 142,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 34,
+      "state_minimization": {
+        "original_state_count": 24,
+        "minimized_state_count": 10,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "15": 1,
+          "1": 9
+        }
+      }
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "f_incidence_counts",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 3359,
+      "observed_table_entry_count": 3584,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 50,
+      "state_minimization": {
+        "original_state_count": 24,
+        "minimized_state_count": 10,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "15": 1,
+          "1": 9
+        }
+      }
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "f_local_multisets",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 8183,
+      "observed_table_entry_count": 8410,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 51,
+      "state_minimization": {
+        "original_state_count": 24,
+        "minimized_state_count": 10,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "15": 1,
+          "1": 9
+        }
+      }
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "exact_read_class",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 15934,
+      "observed_table_entry_count": 16120,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 49,
+      "state_minimization": {
+        "original_state_count": 24,
+        "minimized_state_count": 10,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "15": 1,
+          "1": 9
+        }
+      }
+    },
+    {
+      "state_kind": "log_pair",
+      "input_kind": "response_pair_control",
+      "state_count": 24,
+      "observed_parent_state_count": 9,
+      "observed_child_state_count": 24,
+      "terminal_child_only_state_count": 15,
+      "raw_input_alphabet_size": 16,
+      "observed_table_entry_count": 44,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true,
+      "sample_conflicts": [],
+      "observed_action_equivalence_class_count": 16,
+      "state_minimization": {
+        "original_state_count": 24,
+        "minimized_state_count": 10,
+        "partition_refinement_iterations": 2,
+        "block_size_histogram": {
+          "15": 1,
+          "1": 9
+        }
+      }
+    }
+  ],
+  "successful_state_input_pairs": [
+    [
+      "log2_only",
+      "f_local_multisets"
+    ],
+    [
+      "log2_only",
+      "exact_read_class"
+    ],
+    [
+      "log2_only",
+      "response_pair_control"
+    ],
+    [
+      "log_pair",
+      "f_minimal_counts"
+    ],
+    [
+      "log_pair",
+      "f_incidence_counts"
+    ],
+    [
+      "log_pair",
+      "f_local_multisets"
+    ],
+    [
+      "log_pair",
+      "exact_read_class"
+    ],
+    [
+      "log_pair",
+      "response_pair_control"
+    ]
+  ],
+  "selected_smallest_noncontrol_or_control": [
+    "log_pair",
+    "f_minimal_counts"
+  ],
+  "decision": {
+    "some_noncontrol_compact_input_is_deterministic": true,
+    "four_scalar_input_is_deterministic": true,
+    "exact_read_class_control_is_deterministic": true,
+    "response_pair_control_is_deterministic": true,
+    "finite_state_compression_route_passes": true
+  },
+  "minimal_count_input_definition": "(f, stage size, new-new Hasse-edge count, joint-reader count)",
+  "scope_note": "The automata are minimized on the observed finite-horizon partial transition table. Missing transitions are not extrapolated; in particular, child-only stage-9 levels merge behaviorally because their outgoing transitions have not yet been constructed.",
+  "premortem": {
+    "analytical_test_first": "exact determinism and partition refinement",
+    "observable_well_defined": "canonical potential levels and intrinsic reads",
+    "smuggled_assumption": "nested input alphabets are declared model choices",
+    "algorithm_artifact": "duplicate marked edges are removed before testing",
+    "effect_size": "exact conflict counts",
+    "simplest_alternative": "g-containing input is control only",
+    "falsifier": "same state and compact input producing different g/next state"
+  }
+}

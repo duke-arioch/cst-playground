@@ -1,0 +1,193 @@
+{
+  "experiment": "cross-core peer and nested projective consistency for the CP1 append-kernel family",
+  "diagrams": {
+    "genuine_peer_closures": "two triple closures controlled by the same shared boundary x; each appends a disjoint pair and their causal order differs only by canonical pair interchange",
+    "candidate_nested_refinement": "second append controlled by B in one chart and by the newly appended g in the other",
+    "closed_refinement_comparison": "project both candidate nested routes to x+y+z=0, then compare on the common completed ledger"
+  },
+  "characteristic_three_identity": {
+    "closed_history_count": 81,
+    "closed_equality_pattern_failures": 0,
+    "statement": "every closed triple is either all equal or all distinct, so A_xy A_xz = A_xy A_yz for every CP1 kernel"
+  },
+  "raw_open_register_classification": {
+    "defect_formula": "||L-R||_F=12 |w(u-w)|",
+    "solution_classes": {
+      "degenerate_copy": {
+        "condition": "w=0",
+        "normalized_kernel": "|B> -> |B,B>",
+        "full_support": false
+      },
+      "independent_Haar": {
+        "condition": "u=w",
+        "normalized_kernel": "|B> -> |B> tensor (1/3) sum_g |g>",
+        "full_support": true
+      }
+    },
+    "full_support_raw_solution_is_unique_Haar": true,
+    "minimum_sample_nonzero_raw_defect": 1.178460969082653
+  },
+  "sample_results": [
+    {
+      "kernel": "all_equal",
+      "same_amplitude": [
+        1.0,
+        0.0
+      ],
+      "uniform_distinct_total_amplitude": [
+        0.0,
+        0.0
+      ],
+      "full_support": false,
+      "peer_append_order_residual": 0.0,
+      "genuine_two_core_peer_residual": 0.0,
+      "genuine_two_core_incidence_residual": 0,
+      "raw_nested_Frobenius_defect": 0.0,
+      "raw_defect_formula_residual": 0.0,
+      "raw_coassociative": true,
+      "open_register_trace_distance_witness": 0.0,
+      "closure_success_probability": 1.0,
+      "closure_success_formula_residual": 0.0,
+      "closure_success_scalar_residual": 0.0,
+      "closed_route_residual": 0.0,
+      "conditional_closed_isometry_residual": 0.0,
+      "conditional_closed_channel_residual": 0.0,
+      "terminal_quotient_route_residual": 0.0,
+      "closed_neutral_spectator_Bell_residual": 2.7755575615628914e-17
+    },
+    {
+      "kernel": "all_distinct",
+      "same_amplitude": [
+        0.0,
+        0.0
+      ],
+      "uniform_distinct_total_amplitude": [
+        1.0,
+        0.0
+      ],
+      "full_support": false,
+      "peer_append_order_residual": 0.0,
+      "genuine_two_core_peer_residual": 0.0,
+      "genuine_two_core_incidence_residual": 0,
+      "raw_nested_Frobenius_defect": 1.4999999999999998,
+      "raw_defect_formula_residual": 2.220446049250313e-16,
+      "raw_coassociative": false,
+      "open_register_trace_distance_witness": 0.48412291827592735,
+      "closure_success_probability": 0.12499999999999997,
+      "closure_success_formula_residual": 2.7755575615628914e-17,
+      "closure_success_scalar_residual": 0.0,
+      "closed_route_residual": 0.0,
+      "conditional_closed_isometry_residual": 1.1102230246251565e-16,
+      "conditional_closed_channel_residual": 0.0,
+      "terminal_quotient_route_residual": 0.0,
+      "closed_neutral_spectator_Bell_residual": 5.204170427930421e-18
+    },
+    {
+      "kernel": "independent_Haar",
+      "same_amplitude": [
+        0.3333333333333333,
+        0.0
+      ],
+      "uniform_distinct_total_amplitude": [
+        0.9428090415820635,
+        0.0
+      ],
+      "full_support": true,
+      "peer_append_order_residual": 0.0,
+      "genuine_two_core_peer_residual": 0.0,
+      "genuine_two_core_incidence_residual": 0,
+      "raw_nested_Frobenius_defect": 1.6653345369377348e-16,
+      "raw_defect_formula_residual": 5.551115123125783e-17,
+      "raw_coassociative": true,
+      "open_register_trace_distance_witness": 0.0,
+      "closure_success_probability": 0.11111111111111113,
+      "closure_success_formula_residual": 1.3877787807814457e-17,
+      "closure_success_scalar_residual": 0.0,
+      "closed_route_residual": 0.0,
+      "conditional_closed_isometry_residual": 2.220446049250313e-16,
+      "conditional_closed_channel_residual": 0.0,
+      "terminal_quotient_route_residual": 0.0,
+      "closed_neutral_spectator_Bell_residual": 3.687014273317933e-18
+    },
+    {
+      "kernel": "generic_real",
+      "same_amplitude": [
+        0.6324555320336759,
+        0.0
+      ],
+      "uniform_distinct_total_amplitude": [
+        0.7745966692414834,
+        0.0
+      ],
+      "full_support": true,
+      "peer_append_order_residual": 0.0,
+      "genuine_two_core_peer_residual": 0.0,
+      "genuine_two_core_incidence_residual": 0,
+      "raw_nested_Frobenius_defect": 1.178460969082653,
+      "raw_defect_formula_residual": 2.220446049250313e-16,
+      "raw_coassociative": false,
+      "open_register_trace_distance_witness": 0.38516889986236214,
+      "closure_success_probability": 0.20499999999999996,
+      "closure_success_formula_residual": 5.551115123125783e-17,
+      "closure_success_scalar_residual": 2.7755575615628914e-17,
+      "closed_route_residual": 0.0,
+      "conditional_closed_isometry_residual": 2.220446049250313e-16,
+      "conditional_closed_channel_residual": 0.0,
+      "terminal_quotient_route_residual": 0.0,
+      "closed_neutral_spectator_Bell_residual": 1.3877787807814457e-17
+    },
+    {
+      "kernel": "phase_twisted",
+      "same_amplitude": [
+        0.7071067811865475,
+        0.0
+      ],
+      "uniform_distinct_total_amplitude": [
+        0.0,
+        0.7071067811865475
+      ],
+      "full_support": true,
+      "peer_append_order_residual": 0.0,
+      "genuine_two_core_peer_residual": 0.0,
+      "genuine_two_core_incidence_residual": 0,
+      "raw_nested_Frobenius_defect": 2.25,
+      "raw_defect_formula_residual": 4.440892098500626e-16,
+      "raw_coassociative": false,
+      "open_register_trace_distance_witness": 0.6952686081652186,
+      "closure_success_probability": 0.2812499999999999,
+      "closure_success_formula_residual": 0.0,
+      "closure_success_scalar_residual": 0.0,
+      "closed_route_residual": 0.0,
+      "conditional_closed_isometry_residual": 2.220446049250313e-16,
+      "conditional_closed_channel_residual": 0.0,
+      "terminal_quotient_route_residual": 0.0,
+      "closed_neutral_spectator_Bell_residual": 1.3877787807814457e-17
+    }
+  ],
+  "summary_residuals": {
+    "maximum_peer_order_residual": 0.0,
+    "maximum_genuine_two_core_peer_residual": 0.0,
+    "maximum_genuine_two_core_incidence_residual": 0,
+    "maximum_closed_route_residual": 0.0,
+    "maximum_terminal_quotient_route_residual": 0.0,
+    "maximum_closed_neutral_spectator_Bell_residual": 2.7755575615628914e-17
+  },
+  "premortem": {
+    "analytical_test_first": "the raw defect polynomial and closed equality-pattern identity are derived before numerical witnesses",
+    "observable": "raw open registers and the conserved completed ledger are reported separately",
+    "smuggled_assumption": "the genuine peer causal square is separated from raw nested refinement coassociativity, which remains an optional axiom",
+    "algorithm_artifact": "all 729 open triples and all 81 closed triples are exhausted",
+    "effect_size": "generic raw defects have explicit trace-distance witnesses; closed defects vanish exactly",
+    "simplest_alternative": "characteristic-three closure itself erases the apparent parenthesization defect",
+    "falsifier": "a closed triple with exactly two equal entries or a nonzero closed route residual would reduce the surviving family"
+  },
+  "gates": {
+    "genuine_peer_closures_commute_for_every_kernel": true,
+    "raw_nested_coassociativity_conditionally_selects_copy_or_Haar": true,
+    "full_support_plus_raw_coassociativity_selects_Haar": true,
+    "closed_nested_projection_leaves_CP1_family": true,
+    "closed_cross_core_channels_remain_Bell_local": true
+  },
+  "all_gates_pass": true,
+  "decision": "genuine causally exchangeable peer closures do not reduce the CP1 growth family; Haar is selected only by the stronger extra axioms that peer and nested register assignments are identified on raw open channels and every locally allowed decoration has nonzero amplitude"
+}

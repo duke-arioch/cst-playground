@@ -1,0 +1,843 @@
+{
+  "experiment": "two-diamond cylindrical consistency and observable-support audit",
+  "completed_ledger": {
+    "fine_coordinates": "(s1,d1,s2,d2)",
+    "minimal_completed_coordinates": "(S=s1+s2,d1,d2,s1)",
+    "reconstruction": "s2=S-s1",
+    "dimension": 6561,
+    "mapping_is_bijection": true
+  },
+  "one_diamond_effect": {
+    "construction": "U [(E tensor I + I tensor E)/2] U^dagger on (s,d)",
+    "minimum_eigenvalue": -4.303752858206356e-16,
+    "maximum_eigenvalue": 1.0000000000000004
+  },
+  "cylindrical_consistency": {
+    "samples": [
+      {
+        "extension_kernel": "copy",
+        "embedding_isometry_residual": 0.0,
+        "first_region_Heisenberg_pullback_residual": 0.0,
+        "second_region_scalar_pullback_residual": 0.0,
+        "extension_Hesse_probability": 0.3333333333333333
+      },
+      {
+        "extension_kernel": "all_distinct",
+        "embedding_isometry_residual": 1.1102230246251565e-16,
+        "first_region_Heisenberg_pullback_residual": 1.6653345369377348e-16,
+        "second_region_scalar_pullback_residual": 1.3989988170682728e-17,
+        "extension_Hesse_probability": 0.04166666666666671
+      },
+      {
+        "extension_kernel": "Haar",
+        "embedding_isometry_residual": 4.440892098500626e-16,
+        "first_region_Heisenberg_pullback_residual": 1.6653345369377348e-16,
+        "second_region_scalar_pullback_residual": 1.4768995554163594e-17,
+        "extension_Hesse_probability": 6.851443852134735e-17
+      },
+      {
+        "extension_kernel": "generic_real",
+        "embedding_isometry_residual": 3.3306690738754696e-16,
+        "first_region_Heisenberg_pullback_residual": 1.6653345369377348e-16,
+        "second_region_scalar_pullback_residual": 2.0978681678024108e-17,
+        "extension_Hesse_probability": 0.04286327949540826
+      },
+      {
+        "extension_kernel": "phase_twisted",
+        "embedding_isometry_residual": 2.220446049250313e-16,
+        "first_region_Heisenberg_pullback_residual": 1.1102230246251565e-16,
+        "second_region_scalar_pullback_residual": 8.505453752507596e-17,
+        "extension_Hesse_probability": 0.1875000000000001
+      },
+      {
+        "extension_kernel": "contrast_complement",
+        "embedding_isometry_residual": 6.661338147750939e-16,
+        "first_region_Heisenberg_pullback_residual": 1.6653345369377348e-16,
+        "second_region_scalar_pullback_residual": 5.66525713426285e-17,
+        "extension_Hesse_probability": 0.37499999999999983
+      }
+    ],
+    "maximum_embedding_isometry_residual": 6.661338147750939e-16,
+    "maximum_first_region_pullback_residual": 1.6653345369377348e-16,
+    "maximum_second_region_scalar_pullback_residual": 8.505453752507596e-17,
+    "maximum_state_probability_residual": 3.3306690738754696e-15,
+    "maximum_regional_effect_commutator_residual": 4.4226944273466224e-18
+  },
+  "naturality": {
+    "maximum_internal_branch_swap_effect_residual": 5.551115123125783e-16,
+    "maximum_coordinate_GL_covariance_residual": 0,
+    "maximum_transported_Hesse_effect_residual": 9.305364597889227e-16,
+    "affine_translation_note": "all displayed coordinates are relative, so common translations act trivially; the 48 linear charts exhaust the nontrivial action",
+    "charts": [
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.866350197783356e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.816041058999314e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.881784197001252e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.021666937153402e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.021666937153402e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.899114524108741e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.882868333007365e-16
+      },
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 9.155133597044475e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 0.0
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.697380712247044e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.667118051786499e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 9.305364597889227e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.674335893081556e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.899114524108741e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.021666937153402e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.881784197001252e-16
+      },
+      {
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.021666937153402e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.866350197783356e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.005932084973443e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.777420539824541e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.021666937153402e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.881784197001252e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.021666937153402e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.881784197001252e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.881784197001252e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.661338147750939e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.684427777288334e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 8.881784197001252e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 9.155133597044475e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 6.753223014464258e-16
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "coordinate_residual": 0,
+        "transported_effect_residual": 7.447602459741819e-16
+      }
+    ]
+  },
+  "operator_support": {
+    "first_region_nontrivial_factor": "(S,d1,s1); identity on d2",
+    "second_region_nontrivial_factor": "(S,d2,s1); identity on d1",
+    "first_region_single_register_Schmidt_ranks_S_d1_s1": [
+      9,
+      5,
+      9
+    ],
+    "second_region_single_register_Schmidt_ranks_S_d2_s1": [
+      8,
+      5,
+      3
+    ],
+    "first_reduced_effect_minimum_eigenvalue": -2.1405780394906484e-15,
+    "first_reduced_effect_maximum_eigenvalue": 1.000000000000003,
+    "second_reduced_effect_minimum_eigenvalue": -1.5363010261689084e-15,
+    "second_reduced_effect_maximum_eigenvalue": 1.0000000000000027,
+    "minimal_ledger_scaling": [
+      {
+        "diamond_count": 1,
+        "first_region_support_registers": 2,
+        "generic_retained_region_support_registers": 2,
+        "omitted_last_region_support_registers": 2,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 2,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 3,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 3,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 4,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 4,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 5,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 5,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 6,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 6,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 7,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 7,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 8,
+        "redundant_append_ledger_support_registers_per_region": 2
+      },
+      {
+        "diamond_count": 8,
+        "first_region_support_registers": 3,
+        "generic_retained_region_support_registers": 3,
+        "omitted_last_region_support_registers": 9,
+        "redundant_append_ledger_support_registers_per_region": 2
+      }
+    ],
+    "conclusion": "a fixed early observable has bounded three-register support, but the region whose local sum is omitted has support growing linearly with the number of diamonds; retaining every local sum as a redundant append record keeps every regional effect two-local"
+  },
+  "premortem": {
+    "analytical_test_first": "the ledger bijection and Heisenberg pullback are exact permutation and tensor identities",
+    "observable": "positive branch-symmetric effects and their operator support, not state-dependent estimators",
+    "smuggled_assumption": "the extension state is explicit, while first-region consistency is shown independent of which normalized CP1 extension is used",
+    "algorithm_artifact": "all branch swaps and 48 nontrivial affine charts are exhausted",
+    "effect_size": "consistency residuals are exact-scale; support growth is an integer",
+    "simplest_alternative": "consistency follows from retaining the bridge; support locality, not equality alone, is the substantive discriminator",
+    "falsifier": "a failed pullback, noncommuting regional effects, chart dependence, or unbounded support for a fixed early effect would reject the claim"
+  },
+  "gates": {
+    "completed_two_diamond_ledger_is_exact": true,
+    "first_region_Hesse_effect_is_cylindrically_consistent": true,
+    "regional_Hesse_effects_commute": true,
+    "branch_and_affine_naturality_hold": true,
+    "each_two_diamond_regional_effect_has_bounded_three_register_support": true,
+    "minimal_nonredundant_ledger_keeps_all_regional_effects_uniformly_bounded": false,
+    "redundant_append_ledger_keeps_each_regional_effect_two_local": true
+  },
+  "all_gates_pass": false,
+  "decision": "the joint Hesse observable is exactly cylindrically consistent, commuting, and natural across two diamonds; a fixed early read has bounded support, but uniform locality for every region fails on the minimal compressed ledger and is restored only by retaining all local sum records in the redundant append-only ledger"
+}

@@ -1,0 +1,106 @@
+{
+  "experiment": "closest stationary-alphabet collision autopsy",
+  "features": [
+    "f",
+    "count",
+    "relation_count",
+    "joint_reader_count"
+  ],
+  "reducers": [
+    "signed_mod3",
+    "mod2",
+    "mod2",
+    "zero_mod3"
+  ],
+  "conflicting_key_count": 2,
+  "conflicts": [
+    {
+      "state": "((0, 1), (0, 1))",
+      "bounded_symbol": "((-1, 1), 0, 0, (0, 0))",
+      "distinct_output_count": 2,
+      "exact_rows": [
+        {
+          "exact_f": -1,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 14,
+          "exact_joint_reader_count": 3,
+          "output": "((0, 1), ((-1, 1), (-1, 2)))"
+        },
+        {
+          "exact_f": -1,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 16,
+          "exact_joint_reader_count": 3,
+          "output": "((0, 1), ((-1, 1), (-1, 2)))"
+        },
+        {
+          "exact_f": -1,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 18,
+          "exact_joint_reader_count": 3,
+          "output": "((0, 1), ((-1, 1), (-1, 2)))"
+        },
+        {
+          "exact_f": -4,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 14,
+          "exact_joint_reader_count": 3,
+          "output": "((-1, 1), ((-4, 1), (-9, 1)))"
+        },
+        {
+          "exact_f": -4,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 16,
+          "exact_joint_reader_count": 3,
+          "output": "((-1, 1), ((-4, 1), (-9, 1)))"
+        }
+      ]
+    },
+    {
+      "state": "((0, 1), (0, 1))",
+      "bounded_symbol": "((-1, 1), 0, 1, (0, 0))",
+      "distinct_output_count": 2,
+      "exact_rows": [
+        {
+          "exact_f": -1,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 13,
+          "exact_joint_reader_count": 3,
+          "output": "((0, 1), ((-1, 1), (-1, 2)))"
+        },
+        {
+          "exact_f": -1,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 15,
+          "exact_joint_reader_count": 3,
+          "output": "((0, 1), ((-1, 1), (-1, 2)))"
+        },
+        {
+          "exact_f": -1,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 17,
+          "exact_joint_reader_count": 3,
+          "output": "((0, 1), ((-1, 1), (-1, 2)))"
+        },
+        {
+          "exact_f": -4,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 15,
+          "exact_joint_reader_count": 3,
+          "output": "((-1, 1), ((-4, 1), (-9, 1)))"
+        },
+        {
+          "exact_f": -4,
+          "exact_core_new_count": 4,
+          "exact_relation_excess": 17,
+          "exact_joint_reader_count": 3,
+          "output": "((-1, 1), ((-4, 1), (-9, 1)))"
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "all_conflicts_involve_multiple_exact_f_values": true,
+    "geometry_alone_differs_within_conflicts": true
+  }
+}

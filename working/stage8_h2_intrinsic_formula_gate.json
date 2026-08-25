@@ -1,0 +1,93 @@
+{
+  "experiment": "compact intrinsic formula search inside exact H^2 family",
+  "affine_class_dimension": 286,
+  "class_variable_count": 15934,
+  "exact_affine_equation_count": 204673,
+  "nested_feature_models": [
+    {
+      "model": "gate_only",
+      "parameter_count": 1,
+      "solve_audit": {
+        "consistent": false,
+        "parameter_count": 1,
+        "pivot_count_at_failure": 1,
+        "first_inconsistent_equation": 122714,
+        "residual": "1",
+        "processed_equation_count": 122715,
+        "maximum_pivot_row_width": 1
+      },
+      "exact_equation_audit": null,
+      "full_order_one_through_six_audit": null,
+      "nonzero_parameters": null,
+      "value_census": null
+    },
+    {
+      "model": "linear_incidence",
+      "parameter_count": 20,
+      "solve_audit": {
+        "consistent": false,
+        "parameter_count": 20,
+        "pivot_count_at_failure": 16,
+        "first_inconsistent_equation": 122714,
+        "residual": "1",
+        "processed_equation_count": 122715,
+        "maximum_pivot_row_width": 11
+      },
+      "exact_equation_audit": null,
+      "full_order_one_through_six_audit": null,
+      "nonzero_parameters": null,
+      "value_census": null
+    },
+    {
+      "model": "quadratic_incidence",
+      "parameter_count": 210,
+      "solve_audit": {
+        "consistent": false,
+        "parameter_count": 210,
+        "pivot_count_at_failure": 128,
+        "first_inconsistent_equation": 130998,
+        "residual": "1",
+        "processed_equation_count": 130999,
+        "maximum_pivot_row_width": 137
+      },
+      "exact_equation_audit": null,
+      "full_order_one_through_six_audit": null,
+      "nonzero_parameters": null,
+      "value_census": null
+    },
+    {
+      "model": "quadratic_plus_generated",
+      "parameter_count": 230,
+      "solve_audit": {
+        "consistent": false,
+        "parameter_count": 230,
+        "pivot_count_at_failure": 141,
+        "first_inconsistent_equation": 130998,
+        "residual": "1",
+        "processed_equation_count": 130999,
+        "maximum_pivot_row_width": 156
+      },
+      "exact_equation_audit": null,
+      "full_order_one_through_six_audit": null,
+      "nonzero_parameters": null,
+      "value_census": null
+    }
+  ],
+  "first_exact_feature_model": null,
+  "decision": {
+    "compact_formula_found": false,
+    "quadratic_or_simpler_formula_found": false,
+    "algebra_augmented_formula_found": false,
+    "feature_vocabulary_exhaustive": false
+  },
+  "scope_note": "Failure rejects only these invariant feature vocabularies; it does not reject the exact 286-dimensional stage-8 family.",
+  "premortem": {
+    "analytical_test_first": "exact feature-space image membership",
+    "observable_well_defined": "intrinsic read/incidence descriptors",
+    "smuggled_assumption": "feature vocabulary is explicit and tested in nested families",
+    "algorithm_artifact": "formula is substituted into original exact equations",
+    "effect_size": "exact rational residuals",
+    "simplest_alternative": "coordinate sparsity is not used as evidence of compactness",
+    "falsifier": "no intersection with each declared feature family"
+  }
+}

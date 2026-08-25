@@ -1,0 +1,174 @@
+{
+  "experiment": "stage-9 frozen-interface L1 diamond extension",
+  "stage8_parent_count": 2315,
+  "diamond_arm_count": 74992,
+  "diamond_comparison_count": 1331117,
+  "unique_diamond_equation_count": 887,
+  "free_zero_first_solution_violation_count": 4303,
+  "sample_free_zero_violations": [
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 3), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "-1"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 2), ((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "-2"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 2), ((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "-2"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 2), ((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "-2"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "1"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "-3"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "-4"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "-1"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "residual": "3"
+    },
+    {
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 0), 1), ((0, 1, 0, 0), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "-4"
+    }
+  ],
+  "immediate_fixed_row_diamond_conflict_count": 233,
+  "distinct_fixed_row_conflict_equation_count": 4,
+  "sample_fixed_row_conflicts": [
+    {
+      "parent_number": 147,
+      "support_A": 95,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 156,
+      "support_A": 31,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 158,
+      "support_A": 143,
+      "support_B": 191,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 1, 0), 1), ((0, 1, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "3",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 246,
+      "support_A": 207,
+      "support_B": 223,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 249,
+      "support_A": 63,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 265,
+      "support_A": 31,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 267,
+      "support_A": 31,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 1, 0), 1), ((0, 1, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "3",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 349,
+      "support_A": 159,
+      "support_B": 191,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 359,
+      "support_A": 63,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 1), ((1, 0, 0, 1), 1)))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    },
+    {
+      "parent_number": 361,
+      "support_A": 31,
+      "support_B": 127,
+      "left_key": "(((0, 1), (0, 1)), (((0, 0, 0, 1), 2), ((1, 0, 0, 1), 1)))",
+      "right_key": "(((0, 1), (0, 1)), (((1, 0, 0, 1), 1),))",
+      "residual": "4",
+      "same_final_causet_under_newborn_swap": true
+    }
+  ],
+  "combined_equation_count": 125585,
+  "exact_solve": null,
+  "exact_residual_audit": null,
+  "decision": {
+    "frozen_old_rows_have_no_direct_diamond_conflict": false,
+    "locality_l1_and_diamond_extension_exists": false,
+    "extension_unique": false,
+    "second_order_extension_still_required": false,
+    "second_order_not_attempted_because_first_order_failed": true
+  },
+  "scope_note": "Every two-birth diamond rooted at a canonical stage-8 parent is included. Equality is imposed on the absolute next-L1 output of the frozen interface, which is equivalent to first-log sewing once the stage-9 normalized update equations hold.",
+  "premortem": {
+    "analytical_test_first": "exact final-memory equality",
+    "observable_well_defined": "same raw final causet in both orders",
+    "smuggled_assumption": "selected stage-8 table remains fixed",
+    "algorithm_artifact": "both birth orders use raw invariant histograms",
+    "effect_size": "exact violation and rank counts",
+    "simplest_alternative": "free-zero failure is separated from existence",
+    "falsifier": "fixed-row conflict or inconsistent rational system"
+  }
+}

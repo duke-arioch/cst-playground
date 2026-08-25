@@ -1,0 +1,340 @@
+{
+  "experiment": "crown-frame twisted crossing-cocycle classification",
+  "input_structure": {
+    "frame_group": "S3 = C3 semidirect C2",
+    "cyclic_C3_role": "auxiliary frame-origin gauge",
+    "reflection_role": "physical orientation reversal",
+    "coefficient_module": "F3 with reflections acting by negation",
+    "twisted_cocycle_law": "z(gh)=z(g)+sign(g)z(h)",
+    "inherited_frame_gate_pass": true
+  },
+  "exact_classification": {
+    "all_functions_S3_to_F3": 729,
+    "twisted_cocycles": 9,
+    "open_gauge_orbits": 3,
+    "orbit_rows": [
+      {
+        "k": 0,
+        "size": 3,
+        "canonical_table": {
+          "e": 0,
+          "s": 0,
+          "r^1s": 0,
+          "r": 0,
+          "r^2": 0,
+          "r^2s": 0
+        },
+        "all_tables": [
+          {
+            "e": 0,
+            "s": 0,
+            "r^1s": 0,
+            "r": 0,
+            "r^2": 0,
+            "r^2s": 0
+          },
+          {
+            "e": 0,
+            "s": 1,
+            "r^1s": 1,
+            "r": 0,
+            "r^2": 0,
+            "r^2s": 1
+          },
+          {
+            "e": 0,
+            "s": 2,
+            "r^1s": 2,
+            "r": 0,
+            "r^2": 0,
+            "r^2s": 2
+          }
+        ],
+        "reflection_partner_k": 0
+      },
+      {
+        "k": 1,
+        "size": 3,
+        "canonical_table": {
+          "e": 0,
+          "s": 0,
+          "r^1s": 1,
+          "r": 1,
+          "r^2": 2,
+          "r^2s": 2
+        },
+        "all_tables": [
+          {
+            "e": 0,
+            "s": 0,
+            "r^1s": 1,
+            "r": 1,
+            "r^2": 2,
+            "r^2s": 2
+          },
+          {
+            "e": 0,
+            "s": 1,
+            "r^1s": 2,
+            "r": 1,
+            "r^2": 2,
+            "r^2s": 0
+          },
+          {
+            "e": 0,
+            "s": 2,
+            "r^1s": 0,
+            "r": 1,
+            "r^2": 2,
+            "r^2s": 1
+          }
+        ],
+        "reflection_partner_k": 2
+      },
+      {
+        "k": 2,
+        "size": 3,
+        "canonical_table": {
+          "e": 0,
+          "s": 0,
+          "r^1s": 2,
+          "r": 2,
+          "r^2": 1,
+          "r^2s": 1
+        },
+        "all_tables": [
+          {
+            "e": 0,
+            "s": 0,
+            "r^1s": 2,
+            "r": 2,
+            "r^2": 1,
+            "r^2s": 1
+          },
+          {
+            "e": 0,
+            "s": 1,
+            "r^1s": 0,
+            "r": 2,
+            "r^2": 1,
+            "r^2s": 2
+          },
+          {
+            "e": 0,
+            "s": 2,
+            "r^1s": 1,
+            "r": 2,
+            "r^2": 1,
+            "r^2s": 0
+          }
+        ],
+        "reflection_partner_k": 1
+      }
+    ],
+    "cohomology": "H1(S3; F3_sign) = F3",
+    "gauge_invariant": "k=z(r)",
+    "orientation_only_cocycle_count": 3,
+    "orientation_only_classes": [
+      0
+    ]
+  },
+  "closed_braid_histories": {
+    "rows": [
+      {
+        "class_k": 0,
+        "history": "unlinked_canceling",
+        "step_names": [
+          "s",
+          "s"
+        ],
+        "total_morphism": "e",
+        "path_values_over_all_open_gauges": [
+          0
+        ],
+        "direct_cocycle_values": [
+          0
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 0,
+        "history": "positive_full_twist",
+        "step_names": [
+          "s",
+          "r^1s"
+        ],
+        "total_morphism": "r",
+        "path_values_over_all_open_gauges": [
+          0
+        ],
+        "direct_cocycle_values": [
+          0
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 0,
+        "history": "negative_full_twist",
+        "step_names": [
+          "r^1s",
+          "s"
+        ],
+        "total_morphism": "r^2",
+        "path_values_over_all_open_gauges": [
+          0
+        ],
+        "direct_cocycle_values": [
+          0
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 1,
+        "history": "unlinked_canceling",
+        "step_names": [
+          "s",
+          "s"
+        ],
+        "total_morphism": "e",
+        "path_values_over_all_open_gauges": [
+          0
+        ],
+        "direct_cocycle_values": [
+          0
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 1,
+        "history": "positive_full_twist",
+        "step_names": [
+          "s",
+          "r^1s"
+        ],
+        "total_morphism": "r",
+        "path_values_over_all_open_gauges": [
+          1
+        ],
+        "direct_cocycle_values": [
+          1
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 1,
+        "history": "negative_full_twist",
+        "step_names": [
+          "r^1s",
+          "s"
+        ],
+        "total_morphism": "r^2",
+        "path_values_over_all_open_gauges": [
+          2
+        ],
+        "direct_cocycle_values": [
+          2
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 2,
+        "history": "unlinked_canceling",
+        "step_names": [
+          "s",
+          "s"
+        ],
+        "total_morphism": "e",
+        "path_values_over_all_open_gauges": [
+          0
+        ],
+        "direct_cocycle_values": [
+          0
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 2,
+        "history": "positive_full_twist",
+        "step_names": [
+          "s",
+          "r^1s"
+        ],
+        "total_morphism": "r",
+        "path_values_over_all_open_gauges": [
+          2
+        ],
+        "direct_cocycle_values": [
+          2
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      },
+      {
+        "class_k": 2,
+        "history": "negative_full_twist",
+        "step_names": [
+          "r^1s",
+          "s"
+        ],
+        "total_morphism": "r^2",
+        "path_values_over_all_open_gauges": [
+          1
+        ],
+        "direct_cocycle_values": [
+          1
+        ],
+        "open_gauge_independent": true,
+        "cocycle_composition_exact": true
+      }
+    ],
+    "cyclic_basepoint_violations": 0,
+    "unlinked_value": "0 in every class",
+    "positive_value": "k",
+    "negative_value": "-k"
+  },
+  "seam_cross_check": {
+    "existing_seam_classes": [
+      0,
+      1,
+      2
+    ],
+    "crossing_cocycle_classes": [
+      0,
+      1,
+      2
+    ],
+    "class_sets_identical": true,
+    "identification": "The seam invariant W^3=omega^(k m) and the closed two-crossing holonomy z(r)=k are the same Z3 groupoid-cohomology choice."
+  },
+  "decision": {
+    "existing_frame_data_supports_signed_crossing_cocycle": true,
+    "open_crossing_sign_is_gauge_invariant": false,
+    "closed_pure_braid_value_is_gauge_invariant": true,
+    "orientation_doublet_alone_detects_braid": false,
+    "full_frame_groupoid_quantizes_crossing_memory": true,
+    "faithful_crossing_class_unique_up_to_orientation": true,
+    "trivial_crossing_class_survives": true,
+    "current_cst_axioms_select_faithful_class": false,
+    "new_continuous_parameter_required": false,
+    "new_discrete_bridge_choice_required": true,
+    "verdict": "The crown frame does not canonically manufacture faithful braid memory. It supplies the exact twisted cohomology slot in which such memory lives and quantizes it to k=0,+1,-1.  The nontrivial pair is one unoriented faithful theory, but the trivial class remains fully coherent.",
+    "conceptual_gain": "The seam twist class and the two-core crossing ledger are not separate postulates: they are two readings of the same S3 twisted-cocycle class.",
+    "recommended_stopping_point": "Adopt one explicit discrete principle\u2014closed oriented causal windings faithfully read conserved Wilson holonomy\u2014or retain k=0 and k=+/-1 as distinct superselection theories. Further frame-only searches cannot select k."
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: all 729 functions on S3 are exhausted exactly.",
+    "observable_well_defined": "CLEAN: only closed two-exchange holonomy is interpreted physically; open values are gauge dependent.",
+    "smuggled_assumption": "CLEAN: all cocycles are classified and k=1 is never assumed.",
+    "algorithm_artifact": "CLEAN: finite group identities, not simulation or move ordering.",
+    "effect_size": "CLEAN: residues 0,+1,-1 are exact.",
+    "simplest_alternative": "SURVIVES: the k=0 cocycle passes every frame, gluing, reflection, and history condition.",
+    "falsifiability": "CLEAN: an inherited axiom eliminating the k=0 orbit would reverse the verdict."
+  }
+}

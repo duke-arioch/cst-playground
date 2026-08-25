@@ -1,0 +1,175 @@
+{
+  "experiment": "archive-supported incidence state separator census",
+  "input_fixed_conflict_count": 233,
+  "exact_read_full_potential_residual_conflict_count": 60,
+  "supported_candidate_field_count": 7,
+  "tested_supported_subset_count": 127,
+  "singleton_supported_audits": [
+    {
+      "fields": [
+        "old_hasse_degree_multiset_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 53,
+      "arm_occurrences_still_fixed_count": 113,
+      "separates_all_residual_conflicts": false
+    },
+    {
+      "fields": [
+        "completion_hasse_degree_pair_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 56,
+      "arm_occurrences_still_fixed_count": 116,
+      "separates_all_residual_conflicts": false
+    },
+    {
+      "fields": [
+        "archive_future_profile_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 0,
+      "arm_occurrences_still_fixed_count": 0,
+      "separates_all_residual_conflicts": true
+    },
+    {
+      "fields": [
+        "old_ancestry_histogram_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 0,
+      "arm_occurrences_still_fixed_count": 0,
+      "separates_all_residual_conflicts": true
+    },
+    {
+      "fields": [
+        "archive_incident_edge_histogram_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 53,
+      "arm_occurrences_still_fixed_count": 113,
+      "separates_all_residual_conflicts": false
+    },
+    {
+      "fields": [
+        "archive_component_incidence_dimensions_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 0,
+      "arm_occurrences_still_fixed_count": 0,
+      "separates_all_residual_conflicts": true
+    },
+    {
+      "fields": [
+        "archive_cycle_excess_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 18,
+      "arm_occurrences_still_fixed_count": 71,
+      "separates_all_residual_conflicts": false
+    }
+  ],
+  "minimum_supported_separator_field_count": 1,
+  "minimal_supported_separators": [
+    {
+      "fields": [
+        "archive_component_incidence_dimensions_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 0,
+      "arm_occurrences_still_fixed_count": 0,
+      "separates_all_residual_conflicts": true
+    },
+    {
+      "fields": [
+        "archive_future_profile_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 0,
+      "arm_occurrences_still_fixed_count": 0,
+      "separates_all_residual_conflicts": true
+    },
+    {
+      "fields": [
+        "old_ancestry_histogram_z6"
+      ],
+      "field_count": 1,
+      "unresolved_conflict_count": 0,
+      "arm_occurrences_still_fixed_count": 0,
+      "separates_all_residual_conflicts": true
+    }
+  ],
+  "spectator_clock_audit": [
+    {
+      "field": "archive_component_incidence_dimensions_z6",
+      "residual_arm_occurrence_count": 120,
+      "unread_intermediate_occurrence_count": 120,
+      "descriptor_reads_unread_intermediate_count": 116,
+      "descriptor_reads_outside_support_count": 120,
+      "rejected_by_register_aware_bell_causality": true,
+      "reason": "archive-connected component extends outside the transition precursor support"
+    },
+    {
+      "field": "archive_future_profile_z6",
+      "residual_arm_occurrence_count": 120,
+      "unread_intermediate_occurrence_count": 120,
+      "descriptor_reads_unread_intermediate_count": 120,
+      "descriptor_reads_outside_support_count": 120,
+      "rejected_by_register_aware_bell_causality": true,
+      "reason": "descriptor enumerates every post-archive vertex"
+    },
+    {
+      "field": "old_ancestry_histogram_z6",
+      "residual_arm_occurrence_count": 120,
+      "unread_intermediate_occurrence_count": 120,
+      "descriptor_reads_unread_intermediate_count": 120,
+      "descriptor_reads_outside_support_count": 120,
+      "rejected_by_register_aware_bell_causality": true,
+      "reason": "descriptor enumerates every post-archive vertex"
+    }
+  ],
+  "prohibited_global_controls": [
+    {
+      "field": "vertex_count_z6",
+      "unresolved_conflict_count": 0,
+      "separates_all_residual_conflicts": true,
+      "admissible_as_physical_register": false
+    },
+    {
+      "field": "full_hasse_count_z6",
+      "unresolved_conflict_count": 0,
+      "separates_all_residual_conflicts": true,
+      "admissible_as_physical_register": false
+    },
+    {
+      "field": "full_relation_count_z6",
+      "unresolved_conflict_count": 2,
+      "separates_all_residual_conflicts": false,
+      "admissible_as_physical_register": false
+    },
+    {
+      "field": "full_incidence_dimensions_exact",
+      "unresolved_conflict_count": 0,
+      "separates_all_residual_conflicts": true,
+      "admissible_as_physical_register": false
+    }
+  ],
+  "decision": {
+    "structural_supported_separator_exists": true,
+    "single_supported_field_suffices": true,
+    "apparent_structural_pass_rejected_as_spectator_clock": true,
+    "admissible_supported_separator_exists": false,
+    "decorated_value_test_still_required": true,
+    "actual_incidence_character_value_tested": false
+  },
+  "scope_note": "The witnesses are undecorated. These fields test whether a bounded archive-supported incidence carrier is structurally available; they do not assign or transport an actual Z3xZ3 incidence character. The successful structural descriptors are inadmissible because they read the first newborn even though it is absent from the second transition's support. Global count controls are diagnostic only.",
+  "premortem": {
+    "analytical_test_first": "exact separator membership",
+    "observable_well_defined": "canonical archive-relative incidence",
+    "smuggled_assumption": "structural carrier is not called a register value",
+    "algorithm_artifact": "stage/vertex count excluded from primary family",
+    "effect_size": "exact unresolved-conflict counts",
+    "simplest_alternative": "global size controls reported separately",
+    "falsifier": "one residual conflict remains fixed on both arms"
+  }
+}

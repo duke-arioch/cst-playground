@@ -1,0 +1,2262 @@
+{
+  "experiment": "symbolic f payload over bounded geometric control",
+  "deduplicated_edge_record_count": 65461,
+  "control_definition": [
+    [
+      "boundary_total",
+      "presence"
+    ],
+    [
+      "new_hasse_count",
+      "mod2"
+    ],
+    [
+      "joint_reader_count",
+      "zero_mod3"
+    ]
+  ],
+  "finite_control_symbol_count": 16,
+  "observed_exact_f_control_symbol_count": 47,
+  "polynomial_audits": [
+    {
+      "grouping": "control_only",
+      "target": "g",
+      "degree": 0,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "identified_pass": 11,
+        "identified_fail": 4,
+        "same_x_conflict": 1
+      },
+      "identified_group_count": 15,
+      "identified_pass_fraction": 0.7333333333333333,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-2",
+            "1",
+            "-1"
+          ]
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "-2",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-3"
+          ],
+          "failed_point_count": 4,
+          "sample_failure": [
+            "-4",
+            "-1",
+            "-3"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "-1",
+            "0",
+            "-1"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "g",
+      "degree": 1,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "underdetermined": 4,
+        "identified_fail": 4,
+        "identified_pass": 7,
+        "same_x_conflict": 1
+      },
+      "identified_group_count": 11,
+      "identified_pass_fraction": 0.6363636363636364,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "3",
+            "1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1",
+            "1/2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "0",
+            "1/2"
+          ]
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 2,
+          "coefficients": [
+            "3/5",
+            "2/5"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "0",
+            "0",
+            "3/5"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1/2",
+            "1/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "-1",
+            "1/2"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "g",
+      "degree": 2,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "underdetermined": 7,
+        "identified_pass": 6,
+        "identified_fail": 2,
+        "same_x_conflict": 1
+      },
+      "identified_group_count": 8,
+      "identified_pass_fraction": 0.75,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 3,
+          "coefficients": [
+            "-1/3",
+            "-1/2",
+            "-1/6"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1/3"
+          ]
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 3,
+          "coefficients": [
+            "0",
+            "11/60",
+            "-1/60"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "1",
+            "0",
+            "1/6"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "g",
+      "degree": 3,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "underdetermined": 11,
+        "identified_pass": 3,
+        "same_x_conflict": 1,
+        "identified_fail": 1
+      },
+      "identified_group_count": 4,
+      "identified_pass_fraction": 0.75,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 4,
+          "coefficients": [
+            "0",
+            "19/300",
+            "-3/50",
+            "-1/300"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "1",
+            "-7/50"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log1",
+      "degree": 0,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "identified_pass": 2,
+        "identified_fail": 3
+      },
+      "identified_group_count": 5,
+      "identified_pass_fraction": 0.4,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(0, 1, (0, 2))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(0, 0, (0, 2))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "-1",
+            "-2"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 1))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "-2"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log1",
+      "degree": 1,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "underdetermined": 2,
+        "identified_pass": 3
+      },
+      "identified_group_count": 3,
+      "identified_pass_fraction": 1.0,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 2
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log1",
+      "degree": 2,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "underdetermined": 3,
+        "identified_pass": 2
+      },
+      "identified_group_count": 2,
+      "identified_pass_fraction": 1.0,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 2
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log1",
+      "degree": 3,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "underdetermined": 5
+      },
+      "identified_group_count": 0,
+      "identified_pass_fraction": null,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 2
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log2",
+      "degree": 0,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "identified_pass": 2,
+        "identified_fail": 3
+      },
+      "identified_group_count": 5,
+      "identified_pass_fraction": 0.4,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(0, 1, (0, 2))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1/2"
+          ]
+        },
+        {
+          "group": "(0, 0, (0, 2))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "-1/2",
+            "-2"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 1))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "-2"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log2",
+      "degree": 1,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "underdetermined": 2,
+        "identified_pass": 1,
+        "identified_fail": 2
+      },
+      "identified_group_count": 3,
+      "identified_pass_fraction": 0.3333333333333333,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(0, 0, (0, 2))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1",
+            "3/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 1))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "0",
+            "1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "1",
+            "-1/2",
+            "1"
+          ]
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 3
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log2",
+      "degree": 2,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "underdetermined": 3,
+        "identified_pass": 2
+      },
+      "identified_group_count": 2,
+      "identified_pass_fraction": 1.0,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 2
+        }
+      ]
+    },
+    {
+      "grouping": "control_only",
+      "target": "child_log2",
+      "degree": 3,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 16,
+      "status_counts": {
+        "same_x_conflict": 11,
+        "underdetermined": 5
+      },
+      "identified_group_count": 0,
+      "identified_pass_fraction": null,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 4,
+        "3": 4,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      },
+      "sample_failures": [
+        {
+          "group": "(0, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (1, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 1,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 3,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 1))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 2
+        },
+        {
+          "group": "(1, 1, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(0, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 4,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 2))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 7,
+          "same_x_conflict_count": 3
+        },
+        {
+          "group": "(0, 1, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 2,
+          "same_x_conflict_count": 1
+        },
+        {
+          "group": "(1, 0, (0, 0))",
+          "status": "same_x_conflict",
+          "distinct_x_count": 5,
+          "same_x_conflict_count": 2
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "g",
+      "degree": 0,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "identified_pass": 63,
+        "identified_fail": 10
+      },
+      "identified_group_count": 73,
+      "identified_pass_fraction": 0.863013698630137,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-2",
+            "1",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 4,
+          "sample_failure": [
+            "-2",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "-2",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-3"
+          ],
+          "failed_point_count": 4,
+          "sample_failure": [
+            "-4",
+            "-1",
+            "-3"
+          ]
+        },
+        {
+          "group": "(((1, 1), (-1, 2)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "0"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "3",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "group": "(((1, 1), (-1, 2)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((1, 1), (-1, 2)), (1, 1, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "0"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "group": "(((-1, 1), (-1, 2)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "0"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "group": "(((-1, 1), (-1, 2)), (1, 1, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "-1",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "0"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "-1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "g",
+      "degree": 1,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 54,
+        "identified_fail": 5,
+        "identified_pass": 14
+      },
+      "identified_group_count": 19,
+      "identified_pass_fraction": 0.7368421052631579,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "3",
+            "1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1/2",
+            "1/4"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "1/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1",
+            "1/2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "0",
+            "1/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 2,
+          "coefficients": [
+            "3/5",
+            "2/5"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "0",
+            "0",
+            "3/5"
+          ]
+        },
+        {
+          "group": "(((1, 1), (-1, 2)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "0",
+            "0"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "3",
+            "2",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "g",
+      "degree": 2,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 63,
+        "identified_pass": 7,
+        "identified_fail": 3
+      },
+      "identified_group_count": 10,
+      "identified_pass_fraction": 0.7,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 3,
+          "coefficients": [
+            "0",
+            "-1/12",
+            "-1/24"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "1",
+            "0",
+            "-1/8"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 3,
+          "coefficients": [
+            "-1/3",
+            "-1/2",
+            "-1/6"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1/3"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 3,
+          "coefficients": [
+            "0",
+            "11/60",
+            "-1/60"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "1",
+            "0",
+            "1/6"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "g",
+      "degree": 3,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 69,
+        "identified_pass": 2,
+        "identified_fail": 2
+      },
+      "identified_group_count": 4,
+      "identified_pass_fraction": 0.5,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 4,
+          "coefficients": [
+            "0",
+            "-1/84",
+            "1/168",
+            "1/168"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "1",
+            "1/21"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 4,
+          "coefficients": [
+            "0",
+            "19/300",
+            "-3/50",
+            "-1/300"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "1",
+            "-7/50"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log1",
+      "degree": 0,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "identified_pass": 54,
+        "identified_fail": 19
+      },
+      "identified_group_count": 73,
+      "identified_pass_fraction": 0.7397260273972602,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-4"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-2",
+            "-2",
+            "-4"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-3"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "-3"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 1, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 1, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "-1",
+            "-2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "-2"
+          ]
+        },
+        {
+          "group": "(((-1, 1), (-1, 2)), (1, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "1",
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "-1",
+            "-1",
+            "-2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-6"
+          ],
+          "failed_point_count": 4,
+          "sample_failure": [
+            "-2",
+            "-2",
+            "-6"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-4"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "-2",
+            "-2",
+            "-4"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log1",
+      "degree": 1,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 54,
+        "identified_pass": 19
+      },
+      "identified_group_count": 19,
+      "identified_pass_fraction": 1.0,
+      "all_identified_groups_pass": true,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": []
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log1",
+      "degree": 2,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 63,
+        "identified_pass": 10
+      },
+      "identified_group_count": 10,
+      "identified_pass_fraction": 1.0,
+      "all_identified_groups_pass": true,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": []
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log1",
+      "degree": 3,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 69,
+        "identified_pass": 4
+      },
+      "identified_group_count": 4,
+      "identified_pass_fraction": 1.0,
+      "all_identified_groups_pass": true,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": []
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log2",
+      "degree": 0,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "identified_pass": 54,
+        "identified_fail": 19
+      },
+      "identified_group_count": 73,
+      "identified_pass_fraction": 0.7397260273972602,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-9"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-2",
+            "-1",
+            "-9"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-9/2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "-9/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 1, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 1, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "-1/2",
+            "-2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "-2"
+          ]
+        },
+        {
+          "group": "(((-1, 1), (-1, 2)), (1, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 2,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-1/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "1",
+            "-1",
+            "-1/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-2"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "-1",
+            "-1/2",
+            "-2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-19"
+          ],
+          "failed_point_count": 4,
+          "sample_failure": [
+            "-2",
+            "-2",
+            "-19"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 1,
+          "coefficients": [
+            "-9"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "-2",
+            "-2",
+            "-9"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log2",
+      "degree": 1,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 54,
+        "identified_fail": 10,
+        "identified_pass": 9
+      },
+      "identified_group_count": 19,
+      "identified_pass_fraction": 0.47368421052631576,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "7",
+            "4"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "7"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "0",
+            "3/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "1",
+            "-1/2",
+            "3/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1",
+            "3/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "0",
+            "1"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "1",
+            "-1/2",
+            "1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 1, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 2,
+          "coefficients": [
+            "1",
+            "3/2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 2,
+          "coefficients": [
+            "13/2",
+            "17/4"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "0",
+            "0",
+            "13/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 2,
+          "coefficients": [
+            "5",
+            "7/2"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "-1",
+            "-1/2",
+            "3/2"
+          ]
+        },
+        {
+          "group": "(((1, 1), (-1, 2)), (1, 0, (0, 1)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "-1/2",
+            "-1/2"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "-5/2",
+            "-3/2"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 2,
+          "coefficients": [
+            "93/5",
+            "69/10"
+          ],
+          "failed_point_count": 3,
+          "sample_failure": [
+            "0",
+            "0",
+            "93/5"
+          ]
+        },
+        {
+          "group": "(((1, 1), (-1, 2)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 3,
+          "coefficient_count": 2,
+          "coefficients": [
+            "-5/2",
+            "0"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "3",
+            "-3",
+            "-5/2"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log2",
+      "degree": 2,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 63,
+        "identified_pass": 7,
+        "identified_fail": 3
+      },
+      "identified_group_count": 10,
+      "identified_pass_fraction": 0.7,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 3,
+          "coefficients": [
+            "0",
+            "-1/12",
+            "-13/24"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "1",
+            "-1/2",
+            "-5/8"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (0, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 4,
+          "coefficient_count": 3,
+          "coefficients": [
+            "-1/3",
+            "-1/2",
+            "-2/3"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "0",
+            "0",
+            "-1/3"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 3,
+          "coefficients": [
+            "0",
+            "11/60",
+            "-31/60"
+          ],
+          "failed_point_count": 2,
+          "sample_failure": [
+            "1",
+            "-1/2",
+            "-1/3"
+          ]
+        }
+      ]
+    },
+    {
+      "grouping": "state_control",
+      "target": "child_log2",
+      "degree": 3,
+      "finite_control_symbol_count": 16,
+      "observed_memory_state_count": 9,
+      "group_count": 73,
+      "status_counts": {
+        "underdetermined": 69,
+        "identified_pass": 2,
+        "identified_fail": 2
+      },
+      "identified_group_count": 4,
+      "identified_pass_fraction": 0.5,
+      "all_identified_groups_pass": false,
+      "distinct_f_count_histogram": {
+        "1": 54,
+        "3": 6,
+        "2": 9,
+        "4": 2,
+        "5": 2
+      },
+      "sample_failures": [
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 2)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 4,
+          "coefficients": [
+            "0",
+            "-1/84",
+            "-83/168",
+            "1/168"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "-1",
+            "-41/21"
+          ]
+        },
+        {
+          "group": "(((0, 1), (0, 1)), (1, 0, (0, 0)))",
+          "status": "identified_fail",
+          "distinct_x_count": 5,
+          "coefficient_count": 4,
+          "coefficients": [
+            "0",
+            "19/300",
+            "-14/25",
+            "-1/300"
+          ],
+          "failed_point_count": 1,
+          "sample_failure": [
+            "2",
+            "-1",
+            "-107/50"
+          ]
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "finite_geometric_control_found": true,
+    "exact_f_eliminated_from_discrete_alphabet": true,
+    "affine_child_log1_rule_passes_all_identified_groups": true,
+    "one_degree_fits_all_outputs_on_identified_groups": false,
+    "fully_identified_symbolic_transducer_found": false
+  },
+  "scope_note": "A polynomial family is evidence only on groups with at least degree+1 distinct f values. Underdetermined groups are not passes.",
+  "premortem": {
+    "analytical_test_first": "exact interpolation",
+    "observable_well_defined": "exact g and child potential components",
+    "smuggled_assumption": "degrees zero through three declared",
+    "algorithm_artifact": "f treated as data, not a birth-step clock",
+    "effect_size": "identified and underdetermined groups separated",
+    "simplest_alternative": "single-f groups explicitly non-evidential",
+    "falsifier": "any overdetermined group off its polynomial"
+  }
+}

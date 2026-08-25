@@ -1,0 +1,1941 @@
+{
+  "experiment": "durable crown-frame and holonomy-twisted winding gate",
+  "inherited_certificates": {
+    "three_top_carrier_dimension": 27,
+    "three_top_inductive_lower_bound": 27,
+    "product_control_dimension": 27,
+    "product_control_embedding_residual": 2.220446049250313e-16,
+    "compensator_selected_carrier": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "compensator_disjoint_support_residual": 0.0,
+    "compensator_survives": true
+  },
+  "archive_frame_census": {
+    "archive_basis_size": 27,
+    "proper_bijective_frame_rank": 6,
+    "zero_sum_rank": 9,
+    "diagonal_zero_sum_rank": 3,
+    "two_equal_rank": 18,
+    "proper_frames": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "zero_sum_states": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "zero_sum_equals_frame_union_diagonal": true,
+    "frame_projector_symmetry_residuals": {
+      "factor_rotation": 0.0,
+      "factor_reflection": 0.0,
+      "global_colour_translation": 0.0,
+      "global_colour_inversion": 0.0
+    },
+    "zero_sum_projector_symmetry_residuals": {
+      "factor_rotation": 0.0,
+      "factor_reflection": 0.0,
+      "global_colour_translation": 0.0,
+      "global_colour_inversion": 0.0
+    },
+    "uniform_product_frame_probability": 0.22222222222222227,
+    "uniform_product_zero_sum_probability": 0.33333333333333337,
+    "frame_probability_conditioned_on_zero_sum": 0.6666666666666667,
+    "archive_capacity_pass": true,
+    "existing_postulates_select_frame_projector": false,
+    "reason": "The certified product representative of M27 supplies three simultaneous qutrit factors, but its support contains all 27 assignments and the factor presentation is not itself a selected physical frame. Even an added total-zero conservation law leaves the six frames plus three diagonal assignments."
+  },
+  "orientation_doublet_inside_frame": {
+    "even_orbit": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "odd_orbit": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "orthonormality_residual": 2.220446049250313e-16,
+    "subspace_leakage_residual": 3.376611507232129e-16,
+    "R_residual_from_diag_omega_omegabar": 4.965068306494546e-16,
+    "S_residual_from_swap": 2.220446049250313e-16,
+    "R_cubed_residual": 9.036560719766055e-16,
+    "S_squared_residual": 4.440892098500626e-16,
+    "SRS_equals_Rinverse_residual": 1.3414875847488983e-15
+  },
+  "three_advance_geometry": {
+    "forward_paths": {
+      "0": {
+        "reduced": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "lifted_positions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "endpoint_closes": true,
+        "winding": 1
+      },
+      "1": {
+        "reduced": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "lifted_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "endpoint_closes": true,
+        "winding": 1
+      },
+      "2": {
+        "reduced": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "lifted_positions": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "endpoint_closes": true,
+        "winding": 1
+      }
+    },
+    "reverse_paths": {
+      "0": {
+        "reduced": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "lifted_positions": [
+          0,
+          -1,
+          -2,
+          -3
+        ],
+        "endpoint_closes": true,
+        "winding": -1
+      },
+      "1": {
+        "reduced": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "lifted_positions": [
+          1,
+          0,
+          -1,
+          -2
+        ],
+        "endpoint_closes": true,
+        "winding": -1
+      },
+      "2": {
+        "reduced": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "lifted_positions": [
+          2,
+          1,
+          0,
+          -1
+        ],
+        "endpoint_closes": true,
+        "winding": -1
+      }
+    },
+    "conditional_closed_winding_pass": true,
+    "scope": "This is a mapping-cylinder/ribbon closure in the integer lift; no initial and final causet events are identified, so no causal cycle is made."
+  },
+  "phase_gate": {
+    "sector_count_Z3_squared_charge_times_holonomy": 81,
+    "nontrivial_character_sectors": 48,
+    "naive_linear_C3_mismatch_count": 48,
+    "naive_linear_C3_max_closed_residual": 1.7320508075688772,
+    "naive_linear_C3_pass": false,
+    "naive_failure": "Assigning chi to each of three advances yields chi^3=1, whereas the once-wound closed ribbon must yield chi.",
+    "twisted_qutrit_carry": {
+      "definition": "W_m|0>=|1>, W_m|1>=|2>, W_m|2>=omega^m|0>",
+      "maximum_W_cubed_equals_character_I_residual": 0.0,
+      "maximum_unitarity_residual": 1.1102230246251565e-16,
+      "maximum_reverse_cube_residual": 0.0,
+      "maximum_wrap_location_cube_residual": 0.0,
+      "maximum_wrap_location_diagonal_gauge_residual": 1.1102230246251565e-16,
+      "maximum_reflection_to_reverse_conjugate_gauge_residual": 6.473657049138937e-16,
+      "pass": true,
+      "interpretation": "The archive qutrit is a carry register. Three local advances return it to its initial value and deposit exactly the Wilson character on the charge-holonomy sector. Moving the wrap link is diagonal gauge."
+    },
+    "sectors": [
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          0
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          0,
+          1
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          0,
+          2
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          0
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          1
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          1,
+          2
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          0
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          1
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          0,
+          0
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          0,
+          1
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          0,
+          2
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          1,
+          0
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          1,
+          1
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          1,
+          2
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          2,
+          0
+        ],
+        "character_residue": 1,
+        "character": [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -6.106226635438361e-16
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          2,
+          1
+        ],
+        "character_residue": 0,
+        "character": [
+          1.0,
+          0.0
+        ],
+        "naive_closed_phase": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "charge": [
+          2,
+          2
+        ],
+        "holonomy": [
+          2,
+          2
+        ],
+        "character_residue": 2,
+        "character": [
+          -0.5000000000000003,
+          -0.8660254037844384
+        ],
+        "naive_closed_phase": [
+          0.9999999999999998,
+          -1.2212453270876722e-15
+        ]
+      }
+    ]
+  },
+  "locality_and_covariance": {
+    "inherited_disjoint_support_residual": 0.0,
+    "twisted_operator_support": "charge-holonomy character sector x one qutrit counter",
+    "spectator_action": "identity",
+    "spectator_factorization_residual": 0.0,
+    "orientation_reversal_is_character_conjugation": true,
+    "frame_projector_is_covariant": true,
+    "caveat": "Locality of the inherited character read is certified. No existing certificate makes the new six-dimensional frame projection dynamical."
+  },
+  "decision": {
+    "existing_archive_has_capacity_for_three_cell_frame": true,
+    "product_factorization_is_uniquely_physically_selected": false,
+    "existing_archive_selects_three_cell_frame": false,
+    "conservation_plus_covariance_selects_frame": false,
+    "conditional_three_advance_winding_exists": true,
+    "linear_C3_character_is_correct_winding_lift": false,
+    "twisted_qutrit_carry_is_exact_winding_lift": true,
+    "physical_Dehn_twist_derived": false,
+    "minimal_missing_inputs": [
+      "a covariant local nondegeneracy/proper-colouring rule selecting rank 6 from M27",
+      "a CST sewing rule that installs the Wilson character as the qutrit wrap cocycle"
+    ],
+    "verdict": "A minimal exact conditional construction now exists: a proper crown frame plus a holonomy-twisted qutrit carry realizes one closed winding with phase chi and its reversed winding with phase chi-bar. The former C3 character alone was not enough. What remains unproved is selection, not algebraic possibility: the current archive neither chooses the six proper frames nor forces the wrap cocycle."
+  },
+  "premortem": {
+    "analytical_test_first": "PASS: ranks, group actions, paths, and all 81 charge-holonomy sectors are exhaustive.",
+    "observable_well_defined": "CONDITIONAL: winding is an integer lift of the seam path; it requires a cyclic frame.",
+    "smuggled_assumption": "FOUND: M27 capacity had been conflated with selection of six simultaneous records.",
+    "simplest_alternative": "REJECTED: the linear C3 clock misses all 48 nontrivial closed-winding sectors.",
+    "gauge_artifact": "PASS for the phase: all three wrap placements are diagonally gauge equivalent; their product chi is invariant.",
+    "falsifiability": "The construction fails as fundamental unless growth or sewing derives both the frame projector and wrap cocycle without hand selection."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "experiment": "Weyl recombination on existing certified interfaces",
+  "decorated_diamond": {
+    "interface_sigma_equal": true,
+    "interface_sigma": [
+      2190,
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "charges_equal": true,
+    "charges": [
+      1,
+      3,
+      3,
+      1
+    ],
+    "hidden_links_distinct": true,
+    "causal_matrices_equal": true,
+    "closed_weights_equal": true,
+    "closed_weight": [
+      -0.006737946999085467,
+      2.475481567576359e-18
+    ],
+    "continuation_count": 33,
+    "maximum_continuation_weight_residual": 0.0,
+    "history_descriptors": {
+      "interval": {
+        "parameter": "k",
+        "step_response_vectors": [
+          [
+            "-1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-k",
+            "-1",
+            "-1",
+            "0"
+          ]
+        ],
+        "total_displacement": [
+          "-k - 2",
+          "-1",
+          "-1",
+          "0"
+        ],
+        "central_phase_coefficient": "-2"
+      },
+      "path": {
+        "parameter": "mu",
+        "step_response_vectors": [
+          [
+            "-1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-2*mu - 1",
+            "-1",
+            "-1",
+            "0"
+          ]
+        ],
+        "total_displacement": [
+          "-2*mu - 3",
+          "-1",
+          "-1",
+          "0"
+        ],
+        "central_phase_coefficient": "-2"
+      }
+    },
+    "relative_displacement": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "relative_central_phase": "0",
+    "normalized_state_independent_overlap": 1.0,
+    "overlap_gram": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "overlap_gram_eigenvalues": [
+      0.0,
+      2.0
+    ],
+    "overlap_gram_rank": 1,
+    "strongly_positive_overlap": true,
+    "off_diagonal_is_nonzero": true,
+    "off_diagonal_is_a_nontrivial_relative_phase": false,
+    "reason": "the causal-response functor ignores hidden edge decorations, so the two operator histories are identical rather than phase-distinct"
+  },
+  "candidate_ledger": {
+    "decorated_causet_diamond": {
+      "source": "decorated_causets.py self-check",
+      "same_certified_interface": true,
+      "different_hidden_bulk_data": true,
+      "different_causal_order_bulk": false,
+      "future_continuation_equivalent": true,
+      "causet_CCR_response_defined": true,
+      "relative_weyl_descriptor_nonzero": false
+    },
+    "causal_predictive_fibers": {
+      "source": "causal_fiber_birth_maps_result.md",
+      "same_certified_interface": true,
+      "different_hidden_bulk_data": true,
+      "different_causal_order_bulk": true,
+      "path_independent_interface_maps": true,
+      "causet_CCR_response_defined": true,
+      "CCR_response_to_predictive_fiber_intertwiner_defined": false
+    },
+    "fibonacci_TV_same_boundary_logs": {
+      "source": "fusion_e1_fib_tv.py check 6 and check 9",
+      "same_certified_interface": true,
+      "different_hidden_bulk_data": true,
+      "different_causal_order_bulk": true,
+      "nonzero_boundary_cross_term": true,
+      "causet_CCR_response_defined": false,
+      "CCR_response_to_TV_boundary_intertwiner_defined": false
+    }
+  },
+  "suitable_existing_candidate_names": [],
+  "decision": {
+    "decorated_pair_is_a_valid_shared_interface": true,
+    "decorated_pair_has_nontrivial_Weyl_recombination": false,
+    "rank_one_overlap_is_quantum_geometry_evidence": false,
+    "existing_candidate_supplies_both_causet_CCR_and_bulk_boundary_intertwiner": false,
+    "requested_nontrivial_interface_phase_found": false,
+    "new_interface_intertwiner_required": true
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN",
+    "observable_well_defined": "CLEAN for the decorated pair; missing for the other bridges",
+    "smuggled_assumption": "FLAG avoided: no new interface quotient or CCR-fiber map was invented",
+    "algorithm_artifact": "CLEAN",
+    "effect_size": "CLEAN: relative displacement and phase vanish exactly",
+    "simplest_alternative": "DECISIVE: the rank-one Gram comes from identical operator histories",
+    "falsifiability": "CLEAN: a nonzero relative descriptor would have passed the gate"
+  }
+}

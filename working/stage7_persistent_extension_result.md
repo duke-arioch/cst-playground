@@ -101,16 +101,17 @@ the uniform scalar baseline, the coupling magnitude/sign, or a unique point in
 the 38-dimensional extension family.  Those remain physical-selection
 problems, not consistency failures.
 
-## Next gate
+## Formula-search follow-up
 
-There are two justified directions:
+The formula gate now passes. A coordinate-independent quadratic
+reader-incidence ansatz reduces the 38-dimensional family to three physical
+directions and contains the explicit law
 
-1. derive a compact intrinsic formula reproducing the 28-class representative
-   (or a more symmetric point in the 38-dimensional family); and
-2. test projective extension to stage 8 before calling the construction an
-   all-depth dynamics.
+```text
+f = G [4(S-R) + O(I+2) + B(3-I-2B-2N)].
+```
 
-The formula search should come first.  A structural rule in terms of core size,
-boundary-incidence transport, and retained dependency profiles could make the
-stage-8 test analytic or sparse.  Extending 38 arbitrary lookup parameters
-would provide much weaker evidence.
+That law passes all 4,464 exact polynomial comparisons and has a strict
+positivity interval `|epsilon|<1/4`. See
+`stage7_intrinsic_formula_result.md`. The next gate is to construct the exact
+three-direction basis and test its projective extension to stage 8.

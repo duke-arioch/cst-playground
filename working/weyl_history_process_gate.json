@@ -1,0 +1,241 @@
+{
+  "experiment": "minimal history-level Weyl process",
+  "write_rule": "U_e = W(alpha r_e)",
+  "response_statistics": {
+    "interval": {
+      "parameter": "k",
+      "supports": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        11,
+        15
+      ],
+      "response_vectors": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-k",
+          "-k",
+          "-1",
+          "0"
+        ],
+        [
+          "-k",
+          "-k",
+          "0",
+          "-1"
+        ],
+        [
+          "-k",
+          "-k",
+          "-1",
+          "-1"
+        ]
+      ],
+      "uniform_mean_response": [
+        "-(3*k + 2)/7",
+        "-(3*k + 2)/7",
+        "-2/7",
+        "-2/7"
+      ],
+      "uniform_centered_variance": "8*(3*k**2 - 3*k + 5)/49",
+      "response_span_rank": 4,
+      "variance_discriminant": "-3264/2401",
+      "mean_is_nonzero_for_every_real_parameter": true,
+      "centered_variance_positive_for_every_real_parameter": true
+    },
+    "path": {
+      "parameter": "mu",
+      "supports": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        11,
+        15
+      ],
+      "response_vectors": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-mu - 1",
+          "-mu - 1",
+          "-1",
+          "0"
+        ],
+        [
+          "-mu - 1",
+          "-mu - 1",
+          "0",
+          "-1"
+        ],
+        [
+          "-2*mu - 1",
+          "-2*mu - 1",
+          "-1",
+          "-1"
+        ]
+      ],
+      "uniform_mean_response": [
+        "-(4*mu + 5)/7",
+        "-(4*mu + 5)/7",
+        "-2/7",
+        "-2/7"
+      ],
+      "uniform_centered_variance": "4*(13*mu**2 + 8*mu + 10)/49",
+      "response_span_rank": 4,
+      "variance_discriminant": "-7296/2401",
+      "mean_is_nonzero_for_every_real_parameter": true,
+      "centered_variance_positive_for_every_real_parameter": true
+    }
+  },
+  "causal_pairings": {
+    "interval": {
+      "parameter": "k",
+      "left_response": [
+        "-k",
+        "-k",
+        "-1",
+        "0"
+      ],
+      "right_response": [
+        "-k",
+        "-k",
+        "0",
+        "-1"
+      ],
+      "sibling_pairing": "0",
+      "timelike_pairing": "-4*k**2 + 2*k - 1",
+      "reflected_timelike_pairing": "-4*k**2 + 2*k - 1",
+      "timelike_polynomial_discriminant": "-12",
+      "critical_points": [
+        "1/4"
+      ],
+      "critical_values": [
+        "-3/4"
+      ],
+      "sibling_pairing_exactly_zero": true,
+      "reflection_covariant": true,
+      "timelike_pairing_has_no_real_zero": true
+    },
+    "path": {
+      "parameter": "mu",
+      "left_response": [
+        "-mu - 1",
+        "-mu - 1",
+        "-1",
+        "0"
+      ],
+      "right_response": [
+        "-mu - 1",
+        "-mu - 1",
+        "0",
+        "-1"
+      ],
+      "sibling_pairing": "0",
+      "timelike_pairing": "-4*mu**2 - 4*mu - 3",
+      "reflected_timelike_pairing": "-4*mu**2 - 4*mu - 3",
+      "timelike_polynomial_discriminant": "-32",
+      "critical_points": [
+        "-1/2"
+      ],
+      "critical_values": [
+        "-2"
+      ],
+      "sibling_pairing_exactly_zero": true,
+      "reflection_covariant": true,
+      "timelike_pairing_has_no_real_zero": true
+    }
+  },
+  "coherent_branch_realization": {
+    "branch_amplitude": "A_e = p_e U_e with p_e>0 and sum p_e=1",
+    "cylinder_identity": "sum_e A_e = I",
+    "convex_unitary_extreme_point_theorem": "a positive convex combination of unitaries equals I only when every contributing unitary equals I",
+    "actual_writes_nontrivial": true,
+    "cylinder_identity_possible_for_nonzero_alpha": false,
+    "uncentered_first_order_obstruction": true,
+    "centering_repairs_full_identity": false,
+    "centering_failure_reason": "centering removes the first derivative only; strictly positive response variance and the extreme-point theorem obstruct the full unitary identity"
+  },
+  "orthogonal_instrument_realization": {
+    "kraus_rule": "K_e = sqrt(p_e) |e> U_e",
+    "completeness": true,
+    "strong_positivity": true,
+    "off_diagonal_geometry_decoherence": 0,
+    "geometry_interference_survives": false,
+    "timelike_phase_changes_baseline_geometry_probabilities": false
+  },
+  "full_geometry_history_comparison": {
+    "same_causet_linear_extensions_related_by_incomparable_swaps": true,
+    "incomparable_write_pairing": "0 exactly",
+    "sibling_swap_has_relative_phase": false,
+    "timelike_order_is_fixed_by_the_partial_order": true,
+    "timelike_reverse_history_is_legal": false,
+    "timelike_phase_compares_alternative_same_endpoint_histories": false
+  },
+  "decision": {
+    "coherent_positive_weight_weyl_history_process_passes": false,
+    "orthogonal_weyl_instrument_passes": true,
+    "orthogonal_instrument_is_quantum_geometry": false,
+    "timelike_noncommutativity_alone_changes_geometry_measure": false,
+    "minimal_history_level_quantum_growth_found": false,
+    "physical_interface_for_bulk_history_recombination_required": true
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN",
+    "observable_well_defined": "FLAG: cross-geometry interference needs a shared physical interface",
+    "smuggled_assumption": "FLAG: identifying branch Hilbert spaces is extra structure",
+    "algorithm_artifact": "CLEAN",
+    "effect_size": "CLEAN: the obstruction is exact",
+    "simplest_alternative": "DECISIVE: orthogonal records give a classical geometry process",
+    "falsifiability": "CLEAN: a nontrivial positive-weight unitary partition of identity would reverse the result"
+  }
+}

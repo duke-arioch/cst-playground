@@ -1,0 +1,173 @@
+{
+  "experiment": "persistence, orthogonality and broadcast gate for the causal-dependency read algebra",
+  "horizon": {
+    "readable_transition_occurrences": 3635,
+    "parent_stages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stage8_target_states": 3533
+  },
+  "outcome_effect_support": {
+    "lambda": 0.52,
+    "public_outcomes": 9,
+    "minimum_effect_eigenvalue": 0.053333333333333274,
+    "maximum_effect_eigenvalue": 0.22666666666666668,
+    "full_rank_effect_count": 9,
+    "every_outcome_has_positive_support_for_every_nonzero_input": true
+  },
+  "current_certified_record": {
+    "certified_flag_alphabet": "H in Z3 x Z3",
+    "certified_flag_count": 9,
+    "causal_dependency_symbol_count": 619,
+    "fine_joint_symbol_count_if_recorded": 5571,
+    "distinct_causal_symbol_pairs_sharing_each_H_flag": 191271,
+    "distinct_causal_symbol_pairs_sharing_H_flags_all_outcomes": 1721439,
+    "same_H_cross_morphism_flag_overlap": 1.0,
+    "same_H_cross_morphism_trace_distance": 0.0,
+    "distinct_causal_symbols_are_orthogonal_in_current_record": false,
+    "public_H_copy_order_residual": 0,
+    "causal_symbol_information_copied_by_public_H_copier": false
+  },
+  "granted_logical_port_record_control": {
+    "coarse_class_count": 80,
+    "fine_symbol_count": 619,
+    "singleton_coarse_classes": 0,
+    "ambiguous_coarse_classes": 80,
+    "maximum_fine_symbols_per_coarse_class": 53,
+    "fibre_size_histogram": {
+      "2": 16,
+      "3": 5,
+      "4": 11,
+      "5": 12,
+      "6": 10,
+      "7": 4,
+      "9": 7,
+      "11": 2,
+      "12": 5,
+      "13": 1,
+      "15": 1,
+      "18": 1,
+      "24": 2,
+      "35": 1,
+      "53": 2
+    },
+    "fine_symbol_pair_collisions_per_public_outcome": 5382,
+    "logical_symbol_count": 80,
+    "all_logical_classes_alias_causal_symbols": true,
+    "causal_pair_collisions_across_nine_H_outcomes": 48438,
+    "note": "Even granting an orthogonal logical-port operation log, the causal-dependency refinement is not a function of that log."
+  },
+  "post_transition_persistence": {
+    "target_access_components": 1096,
+    "targets_with_multiple_preceding_causal_symbols": 442,
+    "maximum_symbols_per_target": 3,
+    "transition_occurrences_entering_ambiguous_targets": 1361,
+    "target_plus_logical_groups": 1550,
+    "target_plus_logical_groups_still_ambiguous": 6
+  },
+  "symbol_alphabet_growth": {
+    "logical_access_port": [
+      {
+        "parent_stage": 4,
+        "symbols_at_stage": 2,
+        "cumulative_symbols": 2
+      },
+      {
+        "parent_stage": 5,
+        "symbols_at_stage": 8,
+        "cumulative_symbols": 8
+      },
+      {
+        "parent_stage": 6,
+        "symbols_at_stage": 28,
+        "cumulative_symbols": 28
+      },
+      {
+        "parent_stage": 7,
+        "symbols_at_stage": 80,
+        "cumulative_symbols": 80
+      }
+    ],
+    "causal_dependency_morphism": [
+      {
+        "parent_stage": 4,
+        "symbols_at_stage": 2,
+        "cumulative_symbols": 2
+      },
+      {
+        "parent_stage": 5,
+        "symbols_at_stage": 14,
+        "cumulative_symbols": 14
+      },
+      {
+        "parent_stage": 6,
+        "symbols_at_stage": 93,
+        "cumulative_symbols": 93
+      },
+      {
+        "parent_stage": 7,
+        "symbols_at_stage": 619,
+        "cumulative_symbols": 619
+      }
+    ],
+    "source_aware_morphism": [
+      {
+        "parent_stage": 4,
+        "symbols_at_stage": 2,
+        "cumulative_symbols": 2
+      },
+      {
+        "parent_stage": 5,
+        "symbols_at_stage": 16,
+        "cumulative_symbols": 16
+      },
+      {
+        "parent_stage": 6,
+        "symbols_at_stage": 141,
+        "cumulative_symbols": 141
+      },
+      {
+        "parent_stage": 7,
+        "symbols_at_stage": 1429,
+        "cumulative_symbols": 1429
+      }
+    ]
+  },
+  "counterfactual_new_decoration": {
+    "orthogonal_causal_register_dimension_at_tested_horizon": 619,
+    "minimum_qutrits_for_that_register": 6,
+    "orthogonal_flag_Gram_residual": 0.0,
+    "two_disjoint_target_copy_order_residual": 0,
+    "broadcastable_if_added_as_new_register": true,
+    "selected_by_current_growth_instrument": false,
+    "bounded_stationary_register_dimension_demonstrated": false,
+    "why_counterfactual": "The map |mu>|0>|0> -> |mu>|mu>|mu> is a valid copier for orthogonal flags, but the current birth isometry never writes |mu>; it writes only |H>."
+  },
+  "decision": {
+    "causal_symbol_is_function_of_certified_public_H": false,
+    "causal_symbol_is_function_of_granted_logical_port": false,
+    "causal_symbol_persists_as_function_of_target_access_core": false,
+    "current_record_flags_make_causal_symbols_orthogonal": false,
+    "current_disjoint_reader_copy_broadcasts_causal_symbols": false,
+    "counterfactual_orthogonal_causal_register_would_broadcast": true,
+    "counterfactual_register_is_selected_by_existing_dynamics": false,
+    "finite_stationary_causal_record_alphabet_established": false,
+    "causal_dependency_read_is_physically_licensed": false,
+    "minimal_logical_operational_quotient_remains_admissible": true,
+    "all_depth_minimal_quotient_established": false
+  },
+  "interpretation": "The causal-dependency tuple is a useful external classifier but is not an internal public fact of the certified retained-record instrument. Distinct tuples share identical H flags, are not recoverable from the granted logical port, and are not generally retained by the target access core. Making them classical is possible only by adding a new orthogonal register whose required alphabet has not stabilized with growth.",
+  "scope_note": "This rejects the richer read for the existing instrument; it is not an all-depth proof that no alternative local dynamics can record a compressed causal statistic. The test is exact at the enumerated horizon and uses one genuine stage-8 layer.",
+  "premortem": {
+    "analytical_test_first": "exact factorization through certified public flags",
+    "observable_well_defined": "only orthogonal retained flags count as public records",
+    "smuggled_assumption": "new causal register isolated as a counterfactual decoration",
+    "algorithm_artifact": "collision, overlap and copy tests are label invariant",
+    "effect_size": "exact collision and alphabet counts",
+    "simplest_alternative": "the causal tuple is hidden geometry metadata",
+    "falsifier": "deterministic public encoding with consistent disjoint copies"
+  }
+}

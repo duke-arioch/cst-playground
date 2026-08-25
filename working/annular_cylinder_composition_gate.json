@@ -1,0 +1,546 @@
+{
+  "experiment": "composition of intrinsic annular causal cylinders",
+  "premortem": {
+    "analytical_test_first": "CLEAN: four exact K2,2 boundary gluings",
+    "observable_well_defined": "CLEAN: Poset pushout, complete order complex and relative Hasse isomorphism classes",
+    "smuggled_assumption": "CONTROLLED: composition is the categorical poset pushout; no coarse-graining is inserted",
+    "algorithm_artifact": "CLEAN: all interface maps and exact directed-graph isomorphisms",
+    "effect_size": "CLEAN: chain ranks are exact over F3",
+    "simplest_alternative": "CLEAN: dimension growth from transitive chains is reported, not misidentified as a twist",
+    "falsifier": "annular functoriality fails if the Poset pushout leaves the two-dimensional annular class"
+  },
+  "interface_gluings": 4,
+  "composites": [
+    {
+      "gluing": {
+        "2": 0,
+        "3": 1,
+        "6": 4,
+        "7": 5
+      },
+      "causal_height": 4,
+      "height_multiplicities": {
+        "0": 2,
+        "1": 4,
+        "2": 4,
+        "3": 2
+      },
+      "hasse_cover_count": 20,
+      "order_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          36,
+          12
+        ],
+        "boundary_ranks": [
+          11,
+          24,
+          12
+        ],
+        "betti_numbers": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "boundary_squared_residuals": [
+          0,
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 3
+      },
+      "maximal_simplex_dimensions": [
+        [
+          3,
+          12
+        ]
+      ],
+      "codimension_one_incidence_counts": [
+        1,
+        2
+      ],
+      "boundary_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          24
+        ],
+        "boundary_ranks": [
+          11,
+          23
+        ],
+        "betti_numbers": [
+          1,
+          2,
+          1
+        ],
+        "boundary_squared_residuals": [
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 2
+      },
+      "seam_action": {
+        "orientation": 1,
+        "shift": 0,
+        "image": [
+          8,
+          10,
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "gluing": {
+        "2": 0,
+        "3": 1,
+        "6": 5,
+        "7": 4
+      },
+      "causal_height": 4,
+      "height_multiplicities": {
+        "0": 2,
+        "1": 4,
+        "2": 4,
+        "3": 2
+      },
+      "hasse_cover_count": 20,
+      "order_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          36,
+          12
+        ],
+        "boundary_ranks": [
+          11,
+          24,
+          12
+        ],
+        "betti_numbers": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "boundary_squared_residuals": [
+          0,
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 3
+      },
+      "maximal_simplex_dimensions": [
+        [
+          3,
+          12
+        ]
+      ],
+      "codimension_one_incidence_counts": [
+        1,
+        2
+      ],
+      "boundary_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          24
+        ],
+        "boundary_ranks": [
+          11,
+          23
+        ],
+        "betti_numbers": [
+          1,
+          2,
+          1
+        ],
+        "boundary_squared_residuals": [
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 2
+      },
+      "seam_action": {
+        "orientation": -1,
+        "shift": 0,
+        "image": [
+          8,
+          11,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "gluing": {
+        "2": 1,
+        "3": 0,
+        "6": 4,
+        "7": 5
+      },
+      "causal_height": 4,
+      "height_multiplicities": {
+        "0": 2,
+        "1": 4,
+        "2": 4,
+        "3": 2
+      },
+      "hasse_cover_count": 20,
+      "order_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          36,
+          12
+        ],
+        "boundary_ranks": [
+          11,
+          24,
+          12
+        ],
+        "betti_numbers": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "boundary_squared_residuals": [
+          0,
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 3
+      },
+      "maximal_simplex_dimensions": [
+        [
+          3,
+          12
+        ]
+      ],
+      "codimension_one_incidence_counts": [
+        1,
+        2
+      ],
+      "boundary_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          24
+        ],
+        "boundary_ranks": [
+          11,
+          23
+        ],
+        "betti_numbers": [
+          1,
+          2,
+          1
+        ],
+        "boundary_squared_residuals": [
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 2
+      },
+      "seam_action": {
+        "orientation": -1,
+        "shift": 2,
+        "image": [
+          9,
+          10,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "gluing": {
+        "2": 1,
+        "3": 0,
+        "6": 5,
+        "7": 4
+      },
+      "causal_height": 4,
+      "height_multiplicities": {
+        "0": 2,
+        "1": 4,
+        "2": 4,
+        "3": 2
+      },
+      "hasse_cover_count": 20,
+      "order_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          36,
+          12
+        ],
+        "boundary_ranks": [
+          11,
+          24,
+          12
+        ],
+        "betti_numbers": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "boundary_squared_residuals": [
+          0,
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 3
+      },
+      "maximal_simplex_dimensions": [
+        [
+          3,
+          12
+        ]
+      ],
+      "codimension_one_incidence_counts": [
+        1,
+        2
+      ],
+      "boundary_complex": {
+        "simplex_counts": [
+          12,
+          36,
+          24
+        ],
+        "boundary_ranks": [
+          11,
+          23
+        ],
+        "betti_numbers": [
+          1,
+          2,
+          1
+        ],
+        "boundary_squared_residuals": [
+          0
+        ],
+        "euler_characteristic": 0,
+        "dimension": 2
+      },
+      "seam_action": {
+        "orientation": 1,
+        "shift": 2,
+        "image": [
+          9,
+          11,
+          8,
+          10
+        ]
+      }
+    }
+  ],
+  "relative_isomorphism_counts_future_setwise": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "relative_isomorphism_counts_both_boundaries_pointwise": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "summary": {
+    "order_complex_dimensions": [
+      3
+    ],
+    "bulk_betti_profiles": [
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "boundary_betti_profiles": [
+      [
+        1,
+        2,
+        1
+      ]
+    ],
+    "maximal_simplex_profiles": [
+      [
+        [
+          3,
+          12
+        ]
+      ]
+    ],
+    "seam_action_signatures": [
+      {
+        "orientation": 1,
+        "shift": 0,
+        "image": [
+          8,
+          10,
+          9,
+          11
+        ]
+      },
+      {
+        "orientation": -1,
+        "shift": 0,
+        "image": [
+          8,
+          11,
+          9,
+          10
+        ]
+      },
+      {
+        "orientation": -1,
+        "shift": 2,
+        "image": [
+          9,
+          10,
+          8,
+          11
+        ]
+      },
+      {
+        "orientation": 1,
+        "shift": 2,
+        "image": [
+          9,
+          11,
+          8,
+          10
+        ]
+      }
+    ],
+    "marked_seam_composition_group": {
+      "permutations_on_four_boundary_positions": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "multiplication_table": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "element_orders": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "is_Klein_four": true,
+      "cube_root_characters": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "nontrivial_cube_root_characters": 0
+    },
+    "all_gluings_isomorphic_with_past_fixed_future_setwise": true,
+    "all_gluings_isomorphic_with_both_boundaries_pointwise": false
+  },
+  "decision": {
+    "two_dimensional_annulus_closed_under_poset_composition": false,
+    "pure_3_complex_has_solid_torus_homology_and_torus_boundary": true,
+    "interface_gluing_choice_survives_as_unlabelled_relative_causet": false,
+    "nonzero_additive_hasse_winding_derived": false,
+    "nontrivial_functorial_cube_root_phase_on_marked_seams": false,
+    "order_three_twist_derived": false,
+    "verdict": "Direct causal composition is not composition in the category of two-dimensional annular order complexes: transitive chains raise the dimension to a pure 3-complex with solid-torus homology and torus boundary homology. Unmarked output makes all four interface gluings isomorphic. Pointwise marking retains a Klein-four seam group, whose only cube-root character is trivial; it cannot generate the Z3 topological-spin phase."
+  }
+}

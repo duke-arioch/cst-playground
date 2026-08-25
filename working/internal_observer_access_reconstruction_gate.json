@@ -1,0 +1,972 @@
+{
+  "experiment": "internal-observer reconstruction from public access-operation logs",
+  "marked_state_count": 396,
+  "unread_quotient_component_count": 117,
+  "readable_transition_occurrence_count": 282,
+  "public_log": "block grade n mod 3 plus unordered histogram of retained readable-operation symbols; unread births emit nothing",
+  "scheme_rows": [
+    {
+      "scheme": "read_count_only",
+      "base_scheme": "read_count_only",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 1,
+      "propagated_path_occurrences": 720,
+      "public_code_count_all_grades": 9,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 6,
+      "maximum_cores_per_code": 51,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 3,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 396
+      },
+      "states_with_multiple_public_codes": 0,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 2,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 1,
+          "maximum_cores_per_code": 2,
+          "ambient_alias_code_count": 2,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 3,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 9,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 4,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 3,
+          "maximum_cores_per_code": 51,
+          "ambient_alias_code_count": 4,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(1, (('read', 1),))",
+          "components": [
+            1,
+            2
+          ]
+        },
+        {
+          "code": "(2, (('read', 1),))",
+          "components": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            12
+          ]
+        },
+        {
+          "code": "(2, (('read', 2),))",
+          "components": [
+            8,
+            9,
+            11,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "code": "(0, (('read', 2),))",
+          "components": [
+            8,
+            9,
+            11,
+            13,
+            14,
+            15,
+            30,
+            31,
+            32,
+            33,
+            36,
+            38,
+            39,
+            40,
+            42,
+            43,
+            44,
+            45,
+            46,
+            51,
+            52,
+            53,
+            54,
+            57,
+            59,
+            60,
+            61,
+            63,
+            64,
+            65,
+            66,
+            67,
+            70,
+            71,
+            72,
+            73,
+            81,
+            83,
+            84,
+            85,
+            87,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            104,
+            106,
+            108,
+            110
+          ]
+        },
+        {
+          "code": "(0, (('read', 1),))",
+          "components": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            37,
+            41,
+            47,
+            48,
+            49,
+            50,
+            55,
+            56,
+            58,
+            62,
+            68,
+            69,
+            79,
+            80,
+            82,
+            86,
+            92,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "logical_access_port",
+      "base_scheme": "logical_access_port",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 28,
+      "propagated_path_occurrences": 720,
+      "public_code_count_all_grades": 73,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 22,
+      "maximum_cores_per_code": 13,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 14,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 393,
+        "2": 3
+      },
+      "states_with_multiple_public_codes": 3,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 12,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 3,
+          "ambient_alias_code_count": 5,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 58,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 20,
+          "maximum_cores_per_code": 13,
+          "ambient_alias_code_count": 30,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(2, ((5, 1),))",
+          "components": [
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "code": "(2, ((19, 1),))",
+          "components": [
+            4,
+            6,
+            10
+          ]
+        },
+        {
+          "code": "(0, ((0, 1), (23, 1)))",
+          "components": [
+            38,
+            59,
+            83
+          ]
+        },
+        {
+          "code": "(0, ((8, 1), (21, 1)))",
+          "components": [
+            44,
+            65,
+            97
+          ]
+        },
+        {
+          "code": "(0, ((25, 1),))",
+          "components": [
+            18,
+            19,
+            22,
+            23,
+            26,
+            27,
+            34,
+            35,
+            48,
+            55,
+            56,
+            79,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "logical_access_port_ordered_control",
+      "base_scheme": "logical_access_port",
+      "trace_mode": "ordered_sequence",
+      "public_symbol_alphabet_size": 28,
+      "propagated_path_occurrences": 731,
+      "public_code_count_all_grades": 96,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 26,
+      "maximum_cores_per_code": 13,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 15,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 364,
+        "2": 27,
+        "3": 5
+      },
+      "states_with_multiple_public_codes": 32,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 13,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 3,
+          "ambient_alias_code_count": 5,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 80,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 24,
+          "maximum_cores_per_code": 13,
+          "ambient_alias_code_count": 35,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(2, (5,))",
+          "components": [
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "code": "(2, (19,))",
+          "components": [
+            4,
+            6,
+            10
+          ]
+        },
+        {
+          "code": "(0, (0, 23))",
+          "components": [
+            38,
+            59,
+            83
+          ]
+        },
+        {
+          "code": "(0, (8, 21))",
+          "components": [
+            44,
+            65,
+            97
+          ]
+        },
+        {
+          "code": "(0, (25,))",
+          "components": [
+            18,
+            19,
+            22,
+            23,
+            26,
+            27,
+            34,
+            35,
+            48,
+            55,
+            56,
+            79,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "csg_precursor_port",
+      "base_scheme": "csg_precursor_port",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 36,
+      "propagated_path_occurrences": 720,
+      "public_code_count_all_grades": 77,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 24,
+      "maximum_cores_per_code": 7,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 14,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 393,
+        "2": 3
+      },
+      "states_with_multiple_public_codes": 3,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 12,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 3,
+          "ambient_alias_code_count": 5,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 62,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 22,
+          "maximum_cores_per_code": 7,
+          "ambient_alias_code_count": 32,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(2, ((3, 1),))",
+          "components": [
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "code": "(2, ((16, 1),))",
+          "components": [
+            4,
+            6,
+            10
+          ]
+        },
+        {
+          "code": "(0, ((0, 1), (31, 1)))",
+          "components": [
+            38,
+            59,
+            83
+          ]
+        },
+        {
+          "code": "(0, ((10, 1), (25, 1)))",
+          "components": [
+            44,
+            65,
+            97
+          ]
+        },
+        {
+          "code": "(0, ((32, 1),))",
+          "components": [
+            19,
+            23,
+            27,
+            35,
+            56,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "causal_dependency_morphism",
+      "base_scheme": "causal_dependency_morphism",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 93,
+      "propagated_path_occurrences": 731,
+      "public_code_count_all_grades": 168,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 2,
+      "maximum_cores_per_code": 2,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 21,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 364,
+        "2": 27,
+        "3": 5
+      },
+      "states_with_multiple_public_codes": 32,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 17,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 148,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 2,
+          "ambient_alias_code_count": 19,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(0, ((89, 1),))",
+          "components": [
+            34,
+            48
+          ]
+        },
+        {
+          "code": "(0, ((31, 1),))",
+          "components": [
+            28,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "causal_dependency_morphism_ordered_control",
+      "base_scheme": "causal_dependency_morphism",
+      "trace_mode": "ordered_sequence",
+      "public_symbol_alphabet_size": 93,
+      "propagated_path_occurrences": 731,
+      "public_code_count_all_grades": 168,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 2,
+      "maximum_cores_per_code": 2,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 21,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 364,
+        "2": 27,
+        "3": 5
+      },
+      "states_with_multiple_public_codes": 32,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 17,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 148,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 2,
+          "ambient_alias_code_count": 19,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(0, (89,))",
+          "components": [
+            34,
+            48
+          ]
+        },
+        {
+          "code": "(0, (31,))",
+          "components": [
+            28,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "source_aware_morphism",
+      "base_scheme": "source_aware_morphism",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 141,
+      "propagated_path_occurrences": 731,
+      "public_code_count_all_grades": 168,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 2,
+      "maximum_cores_per_code": 2,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 21,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 364,
+        "2": 27,
+        "3": 5
+      },
+      "states_with_multiple_public_codes": 32,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 17,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 148,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 2,
+          "ambient_alias_code_count": 19,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(0, ((137, 1),))",
+          "components": [
+            34,
+            48
+          ]
+        },
+        {
+          "code": "(0, ((52, 1),))",
+          "components": [
+            28,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "source_aware_morphism_ordered_control",
+      "base_scheme": "source_aware_morphism",
+      "trace_mode": "ordered_sequence",
+      "public_symbol_alphabet_size": 141,
+      "propagated_path_occurrences": 731,
+      "public_code_count_all_grades": 168,
+      "access_component_count": 117,
+      "component_reconstruction_exact": false,
+      "ambiguous_core_code_count": 2,
+      "maximum_cores_per_code": 2,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 21,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 364,
+        "2": 27,
+        "3": 5
+      },
+      "states_with_multiple_public_codes": 32,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 17,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 148,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 2,
+          "maximum_cores_per_code": 2,
+          "ambient_alias_code_count": 19,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": [
+        {
+          "code": "(0, (137,))",
+          "components": [
+            34,
+            48
+          ]
+        },
+        {
+          "code": "(0, (52,))",
+          "components": [
+            28,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "scheme": "absolute_component_edge_control",
+      "base_scheme": "absolute_component_edge_control",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 143,
+      "propagated_path_occurrences": 731,
+      "public_code_count_all_grades": 170,
+      "access_component_count": 117,
+      "component_reconstruction_exact": true,
+      "ambiguous_core_code_count": 0,
+      "maximum_cores_per_code": 1,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 21,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 364,
+        "2": 27,
+        "3": 5
+      },
+      "states_with_multiple_public_codes": 32,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 17,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 150,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 17,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": []
+    },
+    {
+      "scheme": "transition_identity_control",
+      "base_scheme": "transition_identity_control",
+      "trace_mode": "unordered_histogram",
+      "public_symbol_alphabet_size": 282,
+      "propagated_path_occurrences": 846,
+      "public_code_count_all_grades": 370,
+      "access_component_count": 117,
+      "component_reconstruction_exact": true,
+      "ambiguous_core_code_count": 0,
+      "maximum_cores_per_code": 1,
+      "ambient_geometry_not_reconstructed": true,
+      "codes_aliasing_ambient_states_with_one_core": 29,
+      "maximum_ambient_states_in_one_unique_core_code": 132,
+      "state_public_history_count_histogram": {
+        "1": 234,
+        "2": 65,
+        "3": 81,
+        "4": 12,
+        "6": 4
+      },
+      "states_with_multiple_public_codes": 162,
+      "per_stage": {
+        "4": {
+          "state_count": 1,
+          "public_code_count": 1,
+          "access_component_count": 1,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 0,
+          "maximum_ambient_states_per_code": 1
+        },
+        "5": {
+          "state_count": 6,
+          "public_code_count": 3,
+          "access_component_count": 3,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 1,
+          "maximum_ambient_states_per_code": 4
+        },
+        "6": {
+          "state_count": 42,
+          "public_code_count": 25,
+          "access_component_count": 16,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 3,
+          "maximum_ambient_states_per_code": 21
+        },
+        "7": {
+          "state_count": 347,
+          "public_code_count": 342,
+          "access_component_count": 117,
+          "ambiguous_core_code_count": 0,
+          "maximum_cores_per_code": 1,
+          "ambient_alias_code_count": 25,
+          "maximum_ambient_states_per_code": 131
+        }
+      },
+      "ambiguity_examples": []
+    }
+  ],
+  "decision": {
+    "logical_port_log_reconstructs_access_core": false,
+    "logical_port_log_reconstructs_ambient_causet": false,
+    "preferred_log_is_covariant_unordered_histogram": true,
+    "smallest_tested_exact_reconstruction_scheme": "absolute_component_edge_control",
+    "internal_observer_reconstructs_exactly_its_access_core": false,
+    "ordered_source_aware_log_reconstructs_access_core": false,
+    "strongest_nonidentity_residual_ambiguous_codes": 2,
+    "exact_reconstruction_requires_absolute_component_identity": true,
+    "observer_relative_operational_quotient_required": true
+  },
+  "interpretation": "Exact reconstruction means that operationally identical public logs never point to two dependency-closed access cores. Failure to reconstruct the ambient marked causet is desired: unread geometry is outside the observer's algebra rather than hidden inside an exact-state label.",
+  "scope_note": "Finite marked K2,2 archive graph through stage seven. Public retention of the performed logical port is an explicit observer hypothesis. No exact read identity enters the preferred scheme.",
+  "premortem": {
+    "analytical_test_first": "exact path propagation on the marked DAG",
+    "observable_well_defined": "only readable logical access ports are logged",
+    "smuggled_assumption": "public operation retention stated explicitly",
+    "algorithm_artifact": "unordered symbol histogram plus block grade",
+    "effect_size": "exact code/core ambiguity counts",
+    "simplest_alternative": "read-count-only and exact identity controls",
+    "falsifier": "one preferred public code reaches multiple access cores"
+  }
+}

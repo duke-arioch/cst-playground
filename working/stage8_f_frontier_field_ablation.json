@@ -1,0 +1,4134 @@
+{
+  "experiment": "bounded operation-histogram field ablation",
+  "deduplicated_edge_record_count": 65461,
+  "declared_fields": [
+    "joint_reader",
+    "new_hasse_in_parity",
+    "new_hasse_out_parity",
+    "boundary_present",
+    "boundary_mod3"
+  ],
+  "tested_histogram_multiplicity_moduli": [
+    2,
+    3,
+    6
+  ],
+  "tested_model_count": 279,
+  "minimum_fields_for_exact_f": 5,
+  "minimum_fields_for_exact_f_and_l1_update": 4,
+  "minimal_exact_f_models": [
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 229,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    }
+  ],
+  "minimal_update_models": [
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 265,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    }
+  ],
+  "all_audits": [
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 4,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 22,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 22,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 9,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 50178,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 36,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 49996,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 36,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 49996,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 15,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 3623,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 57,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 3540,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 57,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 3540,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 4,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 65455,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 65455,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 8,
+      "conflicting_key_count": 7,
+      "conflicting_edge_count": 62706,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 41,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 62583,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 41,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 62583,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 11,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 46387,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 53,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 46320,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 53,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 46320,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 4,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 65455,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 65455,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 8,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 41,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 65211,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 41,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 65211,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 11,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 48442,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 51,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 48382,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 51,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 48382,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 4,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 65451,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 65451,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 8,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 43,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 65209,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 43,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 65209,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 11,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 44413,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 50,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 44368,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 50,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 44368,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 7,
+      "conflicting_key_count": 7,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 30,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 64004,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 30,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 64004,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 12,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 50,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 63449,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 50,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 63449,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 15,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 49815,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 58,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 42186,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_mod3"
+      ],
+      "field_count": 1,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 58,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 42186,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 15,
+      "conflicting_key_count": 11,
+      "conflicting_edge_count": 61702,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 45,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 61596,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 45,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 61596,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 36,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 41069,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 40803,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 40803,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 2191,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 100,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 2094,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 100,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 2094,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 15,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 56430,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 47,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 56284,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 47,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 56284,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 36,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 21259,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 20995,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 20995,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 2396,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 99,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 2322,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 99,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 2322,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 15,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 56889,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 52,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 56690,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 52,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 56690,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 32,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 28765,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 28423,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 28423,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 40,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 1445,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 96,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 1324,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 96,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 1324,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 26,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 52142,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 65,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 51948,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 65,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 51948,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 45,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 29008,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 94,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 28680,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 94,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 28680,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 53,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 1549,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 109,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 1159,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 109,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 1159,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 7,
+      "conflicting_key_count": 4,
+      "conflicting_edge_count": 63306,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 30,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 63300,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 30,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 63300,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 19,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 60635,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 60,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 60403,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 60,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 60403,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 21,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 44665,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 64,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 44624,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 64,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 44624,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 13,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 64638,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 62266,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 62266,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 60873,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 73,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 58272,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 73,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 58272,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 27,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 39152,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 79,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 36776,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 79,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 36776,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 18,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 64638,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 54,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 61126,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 54,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 61126,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 29,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 60873,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 80,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 56820,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 80,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 56820,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 33,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 44554,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 87,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34902,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 87,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34902,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 13,
+      "conflicting_key_count": 13,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 62856,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 62856,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 23,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 56853,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 71,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 53377,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 71,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 53377,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 27,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 40077,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 78,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 36799,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 78,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 36799,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 18,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 54,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 61716,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 54,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 61716,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 29,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 63628,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 79,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 51503,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 79,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 51503,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 33,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 45479,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 86,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34925,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 86,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34925,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 8,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 31,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 63584,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 31,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 63584,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 13,
+      "conflicting_key_count": 13,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 52,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 63027,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 52,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 63027,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 16,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 44413,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 59,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 42186,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 2,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 59,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 42186,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 46,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 50873,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 81,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 50726,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 81,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 50726,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 98,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 19004,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 144,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 18779,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 144,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 18779,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 106,
+      "conflicting_key_count": 9,
+      "conflicting_edge_count": 1584,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 154,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 1550,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 154,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 1550,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 61,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 51383,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 113,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 50961,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 113,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 50961,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 104,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 24334,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 165,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 23814,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 165,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 23814,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 116,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 890,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 179,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 595,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 179,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 595,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 78,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 46483,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 128,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 46161,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 128,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 46161,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 123,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 24410,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 178,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 24103,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 178,
+      "conflicting_key_count": 16,
+      "conflicting_edge_count": 24103,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 135,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 827,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 193,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 462,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 193,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 462,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 61,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 49104,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 108,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 48745,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 108,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 48745,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 104,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 17521,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 158,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 17064,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 158,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 17064,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 116,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 728,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 174,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 469,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 174,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 469,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 78,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 44204,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 123,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 43944,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 123,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 43944,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 123,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 17705,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 172,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 16931,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 172,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 16931,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 135,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 665,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 188,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 336,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 188,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 336,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 28,
+      "conflicting_key_count": 14,
+      "conflicting_edge_count": 51721,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 66,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 51528,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 66,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 51528,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 47,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 28587,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 96,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 28258,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 96,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 28258,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 55,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 1267,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 110,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 1159,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 110,
+      "conflicting_key_count": 22,
+      "conflicting_edge_count": 1159,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 22,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 62941,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 59,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 59876,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 59,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 59876,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 41,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 53076,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 93,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 49344,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 93,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 49344,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 44,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 36828,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 97,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 33288,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 97,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 33288,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 27,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 62941,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 67,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 58736,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 67,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 58736,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 47,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 58802,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 101,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 47470,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 101,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 47470,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 50,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 42230,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 105,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 31414,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 105,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 31414,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 19,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 64638,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 55,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 60706,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 55,
+      "conflicting_key_count": 27,
+      "conflicting_edge_count": 60706,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 30,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 60873,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 56398,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 82,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 56398,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 34,
+      "conflicting_key_count": 26,
+      "conflicting_edge_count": 39152,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 88,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34902,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 88,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34902,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 19,
+      "conflicting_key_count": 19,
+      "conflicting_edge_count": 65461,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 55,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 61296,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 55,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 61296,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 30,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 56853,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 80,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 51503,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 80,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 51503,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 34,
+      "conflicting_key_count": 28,
+      "conflicting_edge_count": 40077,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 87,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34925,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 3,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 87,
+      "conflicting_key_count": 29,
+      "conflicting_edge_count": 34925,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 122,
+      "conflicting_key_count": 11,
+      "conflicting_edge_count": 46035,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 163,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 45702,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 163,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 45702,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 198,
+      "conflicting_key_count": 6,
+      "conflicting_edge_count": 16704,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 240,
+      "conflicting_key_count": 3,
+      "conflicting_edge_count": 16300,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 240,
+      "conflicting_key_count": 3,
+      "conflicting_edge_count": 16300,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 208,
+      "conflicting_key_count": 5,
+      "conflicting_edge_count": 345,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 251,
+      "conflicting_key_count": 2,
+      "conflicting_edge_count": 133,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 251,
+      "conflicting_key_count": 2,
+      "conflicting_edge_count": 133,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 139,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 41135,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 178,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 40901,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 178,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 40901,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 217,
+      "conflicting_key_count": 2,
+      "conflicting_edge_count": 16693,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 254,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 16167,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 254,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 16167,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 227,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 282,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 265,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 265,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 80,
+      "conflicting_key_count": 20,
+      "conflicting_edge_count": 46062,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 129,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 45741,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 129,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 45741,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 125,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 23989,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 180,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 23681,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 180,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 23681,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 137,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 545,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 194,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 462,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 194,
+      "conflicting_key_count": 15,
+      "conflicting_edge_count": 462,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 80,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 43783,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 124,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 43524,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 124,
+      "conflicting_key_count": 23,
+      "conflicting_edge_count": 43524,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 125,
+      "conflicting_key_count": 25,
+      "conflicting_edge_count": 17176,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 173,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 16931,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 173,
+      "conflicting_key_count": 18,
+      "conflicting_edge_count": 16931,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 137,
+      "conflicting_key_count": 24,
+      "conflicting_edge_count": 383,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 189,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 336,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 189,
+      "conflicting_key_count": 17,
+      "conflicting_edge_count": 336,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 28,
+      "conflicting_key_count": 21,
+      "conflicting_edge_count": 62941,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 68,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 58316,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 68,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 58316,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 48,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 53076,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 102,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 47470,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 102,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 47470,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 51,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 36828,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 106,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 31414,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 4,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 106,
+      "conflicting_key_count": 30,
+      "conflicting_edge_count": 31414,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 141,
+      "conflicting_key_count": 8,
+      "conflicting_edge_count": 40714,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 179,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 40481,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 2,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 179,
+      "conflicting_key_count": 12,
+      "conflicting_edge_count": 40481,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 219,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 16359,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 255,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 16167,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 3,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 255,
+      "conflicting_key_count": 1,
+      "conflicting_edge_count": 16167,
+      "deterministic": false
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": false,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 229,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": false,
+      "input_alphabet_size": 266,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    },
+    {
+      "fields": [
+        "joint_reader",
+        "new_hasse_in_parity",
+        "new_hasse_out_parity",
+        "boundary_present",
+        "boundary_mod3"
+      ],
+      "field_count": 5,
+      "histogram_multiplicity_modulus": 6,
+      "include_l1_memory": true,
+      "include_child_l1_output": true,
+      "input_alphabet_size": 266,
+      "conflicting_key_count": 0,
+      "conflicting_edge_count": 0,
+      "deterministic": true
+    }
+  ],
+  "decision": {
+    "proper_field_subset_predicts_exact_f": false,
+    "proper_field_subset_closes_l1_update": true,
+    "modulus_2_alone_closes_l1_update": false,
+    "modulus_3_alone_closes_l1_update": false,
+    "modulus_6_closes_l1_update": true
+  },
+  "scope_note": "The category-field subset search is exhaustive. Histogram multiplicities use the predeclared divisors 2, 3, and 6."
+}

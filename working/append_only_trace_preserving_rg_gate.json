@@ -1,0 +1,1172 @@
+{
+  "experiment": "complete syndrome and trace-preserving RG on the 26-dimensional affine-covariant append CP cone",
+  "exact_RG": {
+    "formula": "R(X)_[B,B'](h,h') = sum_g X_[B,B'](g,g) X_[g,g](h,h')",
+    "physical_operation": "compose two append channels while retaining old B, then trace only the shared internal ledger g",
+    "uniform_syndrome_branch": "B_0=A^2/3",
+    "full_instrument": "nine Fourier syndromes s in F3^2"
+  },
+  "complete_syndrome_audit": {
+    "samples": [
+      {
+        "kernel": "copy",
+        "uniform_fold_probability": 0.1111111111111111,
+        "each_nonzero_syndrome_probability": 0.1111111111111111,
+        "total_probability": 1.0
+      },
+      {
+        "kernel": "all_distinct",
+        "uniform_fold_probability": 0.7916666666666664,
+        "each_nonzero_syndrome_probability": 0.02604166666666665,
+        "total_probability": 0.9999999999999996
+      },
+      {
+        "kernel": "Haar",
+        "uniform_fold_probability": 1.0000000000000002,
+        "each_nonzero_syndrome_probability": 2.0253025797122163e-32,
+        "total_probability": 1.0000000000000002
+      },
+      {
+        "kernel": "generic_real",
+        "uniform_fold_probability": 0.7860939285239683,
+        "each_nonzero_syndrome_probability": 0.026738258934503968,
+        "total_probability": 1.0
+      },
+      {
+        "kernel": "phase_twisted",
+        "uniform_fold_probability": 0.28125,
+        "each_nonzero_syndrome_probability": 0.08984375,
+        "total_probability": 1.0
+      },
+      {
+        "kernel": "contrast_complement",
+        "uniform_fold_probability": 0.1250000000000001,
+        "each_nonzero_syndrome_probability": 0.109375,
+        "total_probability": 1.0
+      }
+    ],
+    "maximum_isometry_TP_residual": 8.881784197001252e-16,
+    "maximum_branch_reconstruction_residual": 5.551115123125783e-16,
+    "maximum_uniform_A2_over_3_residual": 2.7755575615628914e-16,
+    "maximum_nonzero_syndrome_orbit_spread": 2.220446049250313e-16
+  },
+  "conserved_marginals": {
+    "boundary_correlation": "T_[B,B']=Tr X_[B,B']",
+    "mean_output": "sigma_bar=(1/9) sum_B X_[B,B]",
+    "covariant_scalar_coordinates": {
+      "t": "common off-diagonal entry of T, -1/8 <= t <= 1",
+      "q": "<+|sigma_bar|+>, 0 <= q <= 1"
+    },
+    "reason": "trace preservation conserves T; affine covariance makes the classical diagonal kernel doubly stochastic and conserves sigma_bar",
+    "maximum_boundary_conservation_residual": 6.150635556423367e-14,
+    "maximum_mean_output_conservation_residual": 6.841749389252527e-15
+  },
+  "fixed_manifold": {
+    "family": "X_[B,B'] = T(t)_[B,B'] sigma(q)",
+    "dimension_exhibited": 2,
+    "parameter_rectangle": "-1/8 <= t <= 1 and 0 <= q <= 1",
+    "maximum_symbolic_family_numeric_residual": 2.220446049250334e-16,
+    "minimum_grid_eigenvalue": -5.2379579516676575e-15,
+    "grid": [
+      {
+        "t": -0.125,
+        "q": 0.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -9.354270593433052e-17
+      },
+      {
+        "t": -0.125,
+        "q": 0.1111111111111111,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -4.140436657419146e-17
+      },
+      {
+        "t": -0.125,
+        "q": 0.5,
+        "RG_residual": 2.220446049250334e-16,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -1.223880231979955e-16
+      },
+      {
+        "t": -0.125,
+        "q": 1.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -2.728168794889347e-15
+      },
+      {
+        "t": 0.0,
+        "q": 0.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -1.734723475976807e-17
+      },
+      {
+        "t": 0.0,
+        "q": 0.1111111111111111,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": 0.1111111111111111
+      },
+      {
+        "t": 0.0,
+        "q": 0.5,
+        "RG_residual": 2.2204460492503136e-16,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": 0.06249999999999989
+      },
+      {
+        "t": 0.0,
+        "q": 1.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -1.3260189582377414e-16
+      },
+      {
+        "t": 0.4,
+        "q": 0.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -1.2015671868085796e-16
+      },
+      {
+        "t": 0.4,
+        "q": 0.1111111111111111,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": 0.06666666666666647
+      },
+      {
+        "t": 0.4,
+        "q": 0.5,
+        "RG_residual": 1.801019568267843e-16,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": 0.03749999999999873
+      },
+      {
+        "t": 0.4,
+        "q": 1.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -4.158239868529034e-15
+      },
+      {
+        "t": 1.0,
+        "q": 0.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -1.035810777381215e-15
+      },
+      {
+        "t": 1.0,
+        "q": 0.1111111111111111,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -3.462340747019507e-16
+      },
+      {
+        "t": 1.0,
+        "q": 0.5,
+        "RG_residual": 2.220446049250331e-16,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -3.6729236437515786e-15
+      },
+      {
+        "t": 1.0,
+        "q": 1.0,
+        "RG_residual": 0.0,
+        "TP_residual": 0.0,
+        "minimum_eigenvalue": -5.2379579516676575e-15
+      }
+    ]
+  },
+  "full_cone_flows": {
+    "samples": [
+      {
+        "kernel": "CP1_copy",
+        "copy_nonmixing_exception": true,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9938079899999068,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.3333333333333333,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -6.959710021205882e-16
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": 0.0,
+            "mean_output_uniform_weight_q": 0.1111111111111111,
+            "distance_to_marginal_product_fixed_point": 0.9428090415820636,
+            "conditional_output_block_spread": 0.9428090415820636,
+            "terminal_Hesse_probability": 0.037037037037037035,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": 0.0
+          }
+        ]
+      },
+      {
+        "kernel": "CP1_all_distinct",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": 0.8749999999999999,
+            "mean_output_uniform_weight_q": 0.8888888888888886,
+            "distance_to_marginal_product_fixed_point": 0.4711998737135408,
+            "conditional_output_block_spread": 0.4564354645876384,
+            "terminal_Hesse_probability": 0.041666666666666664,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -3.3343067596800902e-15
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": 0.8749999999999999,
+            "mean_output_uniform_weight_q": 0.8888888888888886,
+            "distance_to_marginal_product_fixed_point": 0.09264025931008256,
+            "conditional_output_block_spread": 0.06399221901922214,
+            "terminal_Hesse_probability": 0.000578703703703717,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": -2.6999212390858065e-15
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": 0.8749999999999999,
+            "mean_output_uniform_weight_q": 0.8888888888888886,
+            "distance_to_marginal_product_fixed_point": 0.001453754181714599,
+            "conditional_output_block_spread": 0.001001931481554959,
+            "terminal_Hesse_probability": 0.0005787037037037019,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0017089843749988987
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": 0.8749999999999998,
+            "mean_output_uniform_weight_q": 0.8888888888888884,
+            "distance_to_marginal_product_fixed_point": 3.549208295685003e-07,
+            "conditional_output_block_spread": 2.446123009044885e-07,
+            "terminal_Hesse_probability": 0.0005787037037037002,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0017361044883713902
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": 0.874999999999999,
+            "mean_output_uniform_weight_q": 0.8888888888888876,
+            "distance_to_marginal_product_fixed_point": 2.1176457216100066e-14,
+            "conditional_output_block_spread": 1.4604816818178952e-14,
+            "terminal_Hesse_probability": 0.0005787037037037086,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.001736111111108857
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": 0.874999999999998,
+            "mean_output_uniform_weight_q": 0.8888888888888866,
+            "distance_to_marginal_product_fixed_point": 2.271405167019116e-15,
+            "conditional_output_block_spread": 2.1157189439270084e-16,
+            "terminal_Hesse_probability": 0.0005787037037036998,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0017361111111092746
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": 0.8749999999999957,
+            "mean_output_uniform_weight_q": 0.8888888888888846,
+            "distance_to_marginal_product_fixed_point": 4.307373566833354e-15,
+            "conditional_output_block_spread": 1.3507646762009048e-16,
+            "terminal_Hesse_probability": 0.0005787037037037095,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0017361111111090207
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": 0.8749999999999919,
+            "mean_output_uniform_weight_q": 0.8888888888888805,
+            "distance_to_marginal_product_fixed_point": 9.057060787885495e-15,
+            "conditional_output_block_spread": 2.401171810823207e-16,
+            "terminal_Hesse_probability": 0.0005787037037037243,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0017361111111092436
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": 0.8749999999999839,
+            "mean_output_uniform_weight_q": 0.8888888888888722,
+            "distance_to_marginal_product_fixed_point": 1.875215352212233e-14,
+            "conditional_output_block_spread": 2.406232241748858e-16,
+            "terminal_Hesse_probability": 0.0005787037037036999,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0017361111111079915
+          }
+        ]
+      },
+      {
+        "kernel": "CP1_Haar",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.830524433501894e-16,
+            "conditional_output_block_spread": 6.206335383118183e-17,
+            "terminal_Hesse_probability": 1.1221492485224971e-17,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -4.8689077053256505e-15
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.6802903689140867e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.1443476239928515e-15
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": 1.0000000000000002,
+            "mean_output_uniform_weight_q": 1.0,
+            "distance_to_marginal_product_fixed_point": 2.674962460712525e-16,
+            "conditional_output_block_spread": 5.721958498152797e-17,
+            "terminal_Hesse_probability": 7.030247975848138e-18,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -5.17507729114112e-15
+          }
+        ]
+      },
+      {
+        "kernel": "CP1_generic_real",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": 0.8714101615137755,
+            "mean_output_uniform_weight_q": 0.885697921345578,
+            "distance_to_marginal_product_fixed_point": 0.47781417242017676,
+            "conditional_output_block_spread": 0.46249980700107535,
+            "terminal_Hesse_probability": 0.042863279495408246,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -4.15196654278106e-15
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": 0.871410161513775,
+            "mean_output_uniform_weight_q": 0.8856979213455778,
+            "distance_to_marginal_product_fixed_point": 0.09576417675850743,
+            "conditional_output_block_spread": 0.16714926938767283,
+            "terminal_Hesse_probability": 0.0006124202430338328,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": -4.4943297993366814e-15
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": 0.8714101615137748,
+            "mean_output_uniform_weight_q": 0.8856979213455775,
+            "distance_to_marginal_product_fixed_point": 0.010161269646769054,
+            "conditional_output_block_spread": 0.017904194943646146,
+            "terminal_Hesse_probability": 0.0006124202430338307,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.001643200064587207
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": 0.871410161513774,
+            "mean_output_uniform_weight_q": 0.8856979213455767,
+            "distance_to_marginal_product_fixed_point": 0.00011337148604762815,
+            "conditional_output_block_spread": 0.00019978268843543116,
+            "terminal_Hesse_probability": 0.0006124202430338255,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.001835095664005267
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": 0.8714101615137729,
+            "mean_output_uniform_weight_q": 0.8856979213455755,
+            "distance_to_marginal_product_fixed_point": 1.4111420391745275e-08,
+            "conditional_output_block_spread": 2.486707761469601e-08,
+            "terminal_Hesse_probability": 0.0006124202430338327,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0018372604596120859
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": 0.8714101615137704,
+            "mean_output_uniform_weight_q": 0.8856979213455729,
+            "distance_to_marginal_product_fixed_point": 5.406249846566634e-15,
+            "conditional_output_block_spread": 4.877447874705494e-16,
+            "terminal_Hesse_probability": 0.0006124202430338233,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0018372607290998494
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": 0.8714101615137652,
+            "mean_output_uniform_weight_q": 0.8856979213455677,
+            "distance_to_marginal_product_fixed_point": 1.1074535510911008e-14,
+            "conditional_output_block_spread": 3.1069275973748575e-16,
+            "terminal_Hesse_probability": 0.0006124202430338262,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0018372607290979
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": 0.8714101615137552,
+            "mean_output_uniform_weight_q": 0.8856979213455575,
+            "distance_to_marginal_product_fixed_point": 2.2833143607150902e-14,
+            "conditional_output_block_spread": 2.6563131100678205e-16,
+            "terminal_Hesse_probability": 0.0006124202430338199,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0018372607290999855
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": 0.871410161513735,
+            "mean_output_uniform_weight_q": 0.8856979213455369,
+            "distance_to_marginal_product_fixed_point": 4.5996496213995585e-14,
+            "conditional_output_block_spread": 2.5956693488516636e-16,
+            "terminal_Hesse_probability": 0.0006124202430338088,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0018372607290999675
+          }
+        ]
+      },
+      {
+        "kernel": "CP1_phase_twisted",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": 0.4375,
+            "mean_output_uniform_weight_q": 0.49999999999999983,
+            "distance_to_marginal_product_fixed_point": 0.9084026158592885,
+            "conditional_output_block_spread": 0.8477912478906586,
+            "terminal_Hesse_probability": 0.18750000000000008,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -3.0247277317796483e-15
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": 0.4375,
+            "mean_output_uniform_weight_q": 0.5,
+            "distance_to_marginal_product_fixed_point": 0.6704086429284523,
+            "conditional_output_block_spread": 0.5731279639591762,
+            "terminal_Hesse_probability": 0.011718750000000007,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": -1.1805475433198413e-15
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": 0.4375,
+            "mean_output_uniform_weight_q": 0.5,
+            "distance_to_marginal_product_fixed_point": 0.17041081433047112,
+            "conditional_output_block_spread": 0.13268440270666618,
+            "terminal_Hesse_probability": 0.011718750000000002,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.02842712402343687
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": 0.43750000000000006,
+            "mean_output_uniform_weight_q": 0.5000000000000001,
+            "distance_to_marginal_product_fixed_point": 0.006335778127753028,
+            "conditional_output_block_spread": 0.004904376939614553,
+            "terminal_Hesse_probability": 0.01171875000000001,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.034909719368441984
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": 0.43750000000000044,
+            "mean_output_uniform_weight_q": 0.5000000000000006,
+            "distance_to_marginal_product_fixed_point": 8.504193553747196e-06,
+            "conditional_output_block_spread": 6.582843398799018e-06,
+            "terminal_Hesse_probability": 0.011718750000000017,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.035155919101081165
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": 0.43750000000000094,
+            "mean_output_uniform_weight_q": 0.5000000000000011,
+            "distance_to_marginal_product_fixed_point": 1.5320822807343986e-11,
+            "conditional_output_block_spread": 1.1859408904915945e-11,
+            "terminal_Hesse_probability": 0.011718750000000031,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.03515624999940291
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": 0.43750000000000216,
+            "mean_output_uniform_weight_q": 0.5000000000000023,
+            "distance_to_marginal_product_fixed_point": 5.035641568986597e-15,
+            "conditional_output_block_spread": 2.281291453139307e-16,
+            "terminal_Hesse_probability": 0.011718750000000062,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.03515624999999946
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": 0.4375000000000044,
+            "mean_output_uniform_weight_q": 0.500000000000005,
+            "distance_to_marginal_product_fixed_point": 1.0042161127137152e-14,
+            "conditional_output_block_spread": 2.3983558466658836e-16,
+            "terminal_Hesse_probability": 0.011718750000000128,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.035156249999999584
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": 0.4375000000000085,
+            "mean_output_uniform_weight_q": 0.5000000000000099,
+            "distance_to_marginal_product_fixed_point": 1.9931475509962754e-14,
+            "conditional_output_block_spread": 2.7940000073817616e-16,
+            "terminal_Hesse_probability": 0.01171875000000024,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.035156249999999986
+          }
+        ]
+      },
+      {
+        "kernel": "CP1_contrast_complement",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": -0.125,
+            "mean_output_uniform_weight_q": -7.228014483236697e-18,
+            "distance_to_marginal_product_fixed_point": 0.9921567416492296,
+            "conditional_output_block_spread": 0.9354143466934858,
+            "terminal_Hesse_probability": 0.3750000000000002,
+            "Choi_rank": 1,
+            "minimum_eigenvalue": -4.9247014103547345e-15
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": -0.125,
+            "mean_output_uniform_weight_q": 2.659909329831104e-17,
+            "distance_to_marginal_product_fixed_point": 0.9271726499455293,
+            "conditional_output_block_spread": 0.9180151647722623,
+            "terminal_Hesse_probability": 0.04687499999999993,
+            "Choi_rank": 9,
+            "minimum_eigenvalue": -8.472456027319185e-16
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": -0.1250000000000001,
+            "mean_output_uniform_weight_q": 1.2721305490496585e-17,
+            "distance_to_marginal_product_fixed_point": 0.8843937377203872,
+            "conditional_output_block_spread": 0.8709451824396365,
+            "terminal_Hesse_probability": 0.04687500000000004,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -3.2042707566705733e-16
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": -0.12500000000000025,
+            "mean_output_uniform_weight_q": -4.4235448637408575e-17,
+            "distance_to_marginal_product_fixed_point": 0.7431745523181049,
+            "conditional_output_block_spread": 0.720491743345851,
+            "terminal_Hesse_probability": 0.04687500000000009,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -3.0930833600643643e-16
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": -0.1250000000000005,
+            "mean_output_uniform_weight_q": -1.5323390704461794e-17,
+            "distance_to_marginal_product_fixed_point": 0.356564800860279,
+            "conditional_output_block_spread": 0.33621817130322595,
+            "terminal_Hesse_probability": 0.04687500000000016,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -3.608886141139595e-16
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": -0.12500000000000094,
+            "mean_output_uniform_weight_q": -1.301042606982605e-17,
+            "distance_to_marginal_product_fixed_point": 0.045014681396088836,
+            "conditional_output_block_spread": 0.04211271249603412,
+            "terminal_Hesse_probability": 0.04687500000000029,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -1.2824552127529648e-16
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": -0.1250000000000019,
+            "mean_output_uniform_weight_q": -1.4166908387143924e-17,
+            "distance_to_marginal_product_fixed_point": 0.0006281339225386012,
+            "conditional_output_block_spread": 0.0005875654972765897,
+            "terminal_Hesse_probability": 0.046875000000000694,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -1.2305136500482908e-16
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": -0.1250000000000038,
+            "mean_output_uniform_weight_q": -2.284052576702796e-17,
+            "distance_to_marginal_product_fixed_point": 1.2205841535647365e-07,
+            "conditional_output_block_spread": 1.1417519289484442e-07,
+            "terminal_Hesse_probability": 0.0468750000000014,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -1.767953078831477e-16
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": -0.12500000000000758,
+            "mean_output_uniform_weight_q": -9.830099697201907e-18,
+            "distance_to_marginal_product_fixed_point": 6.073226712429431e-14,
+            "conditional_output_block_spread": 4.39521831206103e-15,
+            "terminal_Hesse_probability": 0.04687500000000279,
+            "Choi_rank": 64,
+            "minimum_eigenvalue": -9.556892158247406e-17
+          }
+        ]
+      },
+      {
+        "kernel": "twirled_random_rank_1",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": -0.042703160691551716,
+            "mean_output_uniform_weight_q": 0.06858361887037555,
+            "distance_to_marginal_product_fixed_point": 0.423804261268624,
+            "conditional_output_block_spread": 0.13601375412560587,
+            "terminal_Hesse_probability": 0.03146720052457219,
+            "Choi_rank": 80,
+            "minimum_eigenvalue": -1.7740680127812707e-16
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": -0.042703160691551716,
+            "mean_output_uniform_weight_q": 0.06858361887037555,
+            "distance_to_marginal_product_fixed_point": 0.009199147481074112,
+            "conditional_output_block_spread": 0.00044658052617814367,
+            "terminal_Hesse_probability": 0.04040588671221558,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.04507810100335946
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": -0.04270316069155173,
+            "mean_output_uniform_weight_q": 0.06858361887037556,
+            "distance_to_marginal_product_fixed_point": 9.733978213526613e-08,
+            "conditional_output_block_spread": 4.7252439692463704e-09,
+            "terminal_Hesse_probability": 0.04046628288276751,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.045153720490928605
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": -0.042703160691551764,
+            "mean_output_uniform_weight_q": 0.06858361887037563,
+            "distance_to_marginal_product_fixed_point": 1.0170123734595995e-15,
+            "conditional_output_block_spread": 1.768546401847105e-16,
+            "terminal_Hesse_probability": 0.040466283521822896,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.04515372049093735
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": -0.04270316069155183,
+            "mean_output_uniform_weight_q": 0.06858361887037574,
+            "distance_to_marginal_product_fixed_point": 2.5307932779555913e-15,
+            "conditional_output_block_spread": 1.6148600457754794e-16,
+            "terminal_Hesse_probability": 0.040466283521822966,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.04515372049093736
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": -0.042703160691551945,
+            "mean_output_uniform_weight_q": 0.06858361887037594,
+            "distance_to_marginal_product_fixed_point": 5.441566599967358e-15,
+            "conditional_output_block_spread": 3.369962188427356e-16,
+            "terminal_Hesse_probability": 0.04046628352182309,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.04515372049093739
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": -0.042703160691552194,
+            "mean_output_uniform_weight_q": 0.06858361887037633,
+            "distance_to_marginal_product_fixed_point": 1.1268012822764144e-14,
+            "conditional_output_block_spread": 3.0560286887442186e-16,
+            "terminal_Hesse_probability": 0.04046628352182332,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.045153720490937625
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": -0.04270316069155269,
+            "mean_output_uniform_weight_q": 0.06858361887037712,
+            "distance_to_marginal_product_fixed_point": 2.2941602739138482e-14,
+            "conditional_output_block_spread": 3.1163536974781667e-16,
+            "terminal_Hesse_probability": 0.040466283521823784,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.04515372049093814
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": -0.042703160691553686,
+            "mean_output_uniform_weight_q": 0.06858361887037871,
+            "distance_to_marginal_product_fixed_point": 4.630890590482767e-14,
+            "conditional_output_block_spread": 3.227866711679127e-16,
+            "terminal_Hesse_probability": 0.04046628352182462,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0451537204909391
+          }
+        ]
+      },
+      {
+        "kernel": "twirled_random_rank_3",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": -0.027648061114159583,
+            "mean_output_uniform_weight_q": 0.12326042596130357,
+            "distance_to_marginal_product_fixed_point": 0.3346046007569687,
+            "conditional_output_block_spread": 0.21875573591850475,
+            "terminal_Hesse_probability": 0.02655733964639853,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0022654789400298266
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": -0.027648061114159583,
+            "mean_output_uniform_weight_q": 0.12326042596130359,
+            "distance_to_marginal_product_fixed_point": 0.010903272576663492,
+            "conditional_output_block_spread": 0.0028542136636767954,
+            "terminal_Hesse_probability": 0.03748986760950202,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08530258488759251
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": -0.027648061114159597,
+            "mean_output_uniform_weight_q": 0.12326042596130363,
+            "distance_to_marginal_product_fixed_point": 1.7674364252711464e-06,
+            "conditional_output_block_spread": 4.6264658987184486e-07,
+            "terminal_Hesse_probability": 0.03754081354752946,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08535229742930357
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": -0.027648061114159607,
+            "mean_output_uniform_weight_q": 0.1232604259613037,
+            "distance_to_marginal_product_fixed_point": 4.64498429584922e-14,
+            "conditional_output_block_spread": 1.2161093000014563e-14,
+            "terminal_Hesse_probability": 0.03754082180678819,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08535229743061284
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": -0.027648061114159645,
+            "mean_output_uniform_weight_q": 0.12326042596130385,
+            "distance_to_marginal_product_fixed_point": 2.2736203847070955e-15,
+            "conditional_output_block_spread": 1.5008648220117146e-16,
+            "terminal_Hesse_probability": 0.037540821806788444,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08535229743061301
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": -0.027648061114159708,
+            "mean_output_uniform_weight_q": 0.12326042596130413,
+            "distance_to_marginal_product_fixed_point": 4.575097375541814e-15,
+            "conditional_output_block_spread": 3.1689359126030583e-16,
+            "terminal_Hesse_probability": 0.03754082180678853,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08535229743061322
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": -0.027648061114159843,
+            "mean_output_uniform_weight_q": 0.12326042596130472,
+            "distance_to_marginal_product_fixed_point": 9.19175213289957e-15,
+            "conditional_output_block_spread": 2.203419819809219e-16,
+            "terminal_Hesse_probability": 0.03754082180678869,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08535229743061355
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": -0.0276480611141601,
+            "mean_output_uniform_weight_q": 0.12326042596130588,
+            "distance_to_marginal_product_fixed_point": 1.858583937436907e-14,
+            "conditional_output_block_spread": 3.580605517769233e-16,
+            "terminal_Hesse_probability": 0.037540821806789054,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.0853522974306144
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": -0.027648061114160617,
+            "mean_output_uniform_weight_q": 0.12326042596130818,
+            "distance_to_marginal_product_fixed_point": 3.7328270336901496e-14,
+            "conditional_output_block_spread": 2.8232362670981293e-16,
+            "terminal_Hesse_probability": 0.03754082180678976,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.08535229743061602
+          }
+        ]
+      },
+      {
+        "kernel": "twirled_random_rank_12",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": 0.004947315439892055,
+            "mean_output_uniform_weight_q": 0.11515218974866807,
+            "distance_to_marginal_product_fixed_point": 0.12630319143233093,
+            "conditional_output_block_spread": 0.03639485675813312,
+            "terminal_Hesse_probability": 0.04047792592717898,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.06769034644497424
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": 0.004947315439892055,
+            "mean_output_uniform_weight_q": 0.11515218974866806,
+            "distance_to_marginal_product_fixed_point": 0.000725076915596539,
+            "conditional_output_block_spread": 0.0002383351118954104,
+            "terminal_Hesse_probability": 0.03669803193542032,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10994420770221726
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": 0.004947315439892054,
+            "mean_output_uniform_weight_q": 0.11515218974866806,
+            "distance_to_marginal_product_fixed_point": 3.105307434595613e-08,
+            "conditional_output_block_spread": 1.020724294703002e-08,
+            "terminal_Hesse_probability": 0.03668625837998922,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005876872066904
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": 0.004947315439892053,
+            "mean_output_uniform_weight_q": 0.11515218974866806,
+            "distance_to_marginal_product_fixed_point": 1.7959835009306005e-16,
+            "conditional_output_block_spread": 3.2288176729430478e-16,
+            "terminal_Hesse_probability": 0.03668625787573833,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005877362721483
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": 0.004947315439892053,
+            "mean_output_uniform_weight_q": 0.11515218974866805,
+            "distance_to_marginal_product_fixed_point": 1.5711961795843014e-16,
+            "conditional_output_block_spread": 3.4330453664066e-16,
+            "terminal_Hesse_probability": 0.03668625787573833,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005877362721479
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": 0.0049473154398920515,
+            "mean_output_uniform_weight_q": 0.11515218974866802,
+            "distance_to_marginal_product_fixed_point": 1.451461849784688e-16,
+            "conditional_output_block_spread": 4.3860591940600577e-16,
+            "terminal_Hesse_probability": 0.03668625787573833,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005877362721478
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": 0.0049473154398920515,
+            "mean_output_uniform_weight_q": 0.11515218974866802,
+            "distance_to_marginal_product_fixed_point": 1.5310531472806985e-16,
+            "conditional_output_block_spread": 3.6292998910998915e-16,
+            "terminal_Hesse_probability": 0.03668625787573833,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005877362721474
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": 0.004947315439892051,
+            "mean_output_uniform_weight_q": 0.11515218974866802,
+            "distance_to_marginal_product_fixed_point": 1.6366044592959865e-16,
+            "conditional_output_block_spread": 3.746743790889669e-16,
+            "terminal_Hesse_probability": 0.03668625787573832,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005877362721472
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": 0.00494731543989205,
+            "mean_output_uniform_weight_q": 0.11515218974866802,
+            "distance_to_marginal_product_fixed_point": 3.299716556064771e-16,
+            "conditional_output_block_spread": 2.4978673064505887e-16,
+            "terminal_Hesse_probability": 0.03668625787573832,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.11005877362721475
+          }
+        ]
+      },
+      {
+        "kernel": "twirled_random_rank_81",
+        "copy_nonmixing_exception": false,
+        "iterations": [
+          {
+            "step": 0,
+            "boundary_coherence_t": -0.003881039148146217,
+            "mean_output_uniform_weight_q": 0.11491736777312066,
+            "distance_to_marginal_product_fixed_point": 0.05373373250888302,
+            "conditional_output_block_spread": 0.01930131286152646,
+            "terminal_Hesse_probability": 0.0374460078611441,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10069258059917954
+          },
+          {
+            "step": 1,
+            "boundary_coherence_t": -0.003881039148146217,
+            "mean_output_uniform_weight_q": 0.11491736777312068,
+            "distance_to_marginal_product_fixed_point": 0.00024358522316680689,
+            "conditional_output_block_spread": 1.4542549354829714e-05,
+            "terminal_Hesse_probability": 0.037016105160288776,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.1071997957728853
+          },
+          {
+            "step": 2,
+            "boundary_coherence_t": -0.0038810391481462186,
+            "mean_output_uniform_weight_q": 0.1149173677731207,
+            "distance_to_marginal_product_fixed_point": 1.382281580755769e-10,
+            "conditional_output_block_spread": 8.252516302084519e-12,
+            "terminal_Hesse_probability": 0.03702156968739471,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10720028868334308
+          },
+          {
+            "step": 3,
+            "boundary_coherence_t": -0.0038810391481462203,
+            "mean_output_uniform_weight_q": 0.11491736777312073,
+            "distance_to_marginal_product_fixed_point": 6.570987958600554e-16,
+            "conditional_output_block_spread": 1.4422831101233077e-16,
+            "terminal_Hesse_probability": 0.037021569690495734,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.107200288683343
+          },
+          {
+            "step": 4,
+            "boundary_coherence_t": -0.0038810391481462216,
+            "mean_output_uniform_weight_q": 0.11491736777312078,
+            "distance_to_marginal_product_fixed_point": 1.1691425444066307e-15,
+            "conditional_output_block_spread": 1.249010939142584e-16,
+            "terminal_Hesse_probability": 0.03702156969049575,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.107200288683343
+          },
+          {
+            "step": 5,
+            "boundary_coherence_t": -0.0038810391481462264,
+            "mean_output_uniform_weight_q": 0.11491736777312091,
+            "distance_to_marginal_product_fixed_point": 2.2814033970528438e-15,
+            "conditional_output_block_spread": 1.2489728279751185e-16,
+            "terminal_Hesse_probability": 0.03702156969049579,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10720028868334322
+          },
+          {
+            "step": 6,
+            "boundary_coherence_t": -0.0038810391481462355,
+            "mean_output_uniform_weight_q": 0.11491736777312116,
+            "distance_to_marginal_product_fixed_point": 4.526907819211455e-15,
+            "conditional_output_block_spread": 1.2494935799815026e-16,
+            "terminal_Hesse_probability": 0.03702156969049586,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10720028868334334
+          },
+          {
+            "step": 7,
+            "boundary_coherence_t": -0.0038810391481462533,
+            "mean_output_uniform_weight_q": 0.11491736777312167,
+            "distance_to_marginal_product_fixed_point": 9.02198648483063e-15,
+            "conditional_output_block_spread": 1.2495993973481869e-16,
+            "terminal_Hesse_probability": 0.03702156969049604,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10720028868334383
+          },
+          {
+            "step": 8,
+            "boundary_coherence_t": -0.003881039148146289,
+            "mean_output_uniform_weight_q": 0.11491736777312272,
+            "distance_to_marginal_product_fixed_point": 1.80141465111823e-14,
+            "conditional_output_block_spread": 2.498172198851591e-16,
+            "terminal_Hesse_probability": 0.03702156969049636,
+            "Choi_rank": 81,
+            "minimum_eigenvalue": 0.10720028868334498
+          }
+        ]
+      }
+    ],
+    "maximum_TP_residual": 6.128431095930864e-14,
+    "maximum_PSD_violation": 5.17507729114112e-15,
+    "maximum_affine_covariance_residual": 7.216449660063518e-16,
+    "maximum_target_fixed_residual": 5.625049629832146e-16,
+    "maximum_noncopy_final_product_distance": 6.073226712429431e-14
+  },
+  "premortem": {
+    "analytical_test_first": "the exact Choi composition law and two invariants are derived before iteration",
+    "observable": "TP/PSD/covariance, conserved channel marginals, distance to a fixed channel, and the terminal Hesse response",
+    "smuggled_assumption": "homogeneous binary blocking and tracing the shared append ledger are the declared coarse-graining choice",
+    "algorithm_artifact": "random cone points only test the exact identities and convergence; the fixed manifold is analytic",
+    "effect_size": "the surviving invariants span their full order-one positivity ranges",
+    "simplest_alternative": "the flow is channel mixing with conserved marginals, not evidence for emergent gravity",
+    "falsifier": "drift of T or sigma_bar, CP/TP failure, or failure of mixing noncopying samples toward their marginal product"
+  },
+  "gates": {
+    "all_nine_syndromes_form_a_complete_instrument": true,
+    "RG_preserves_the_full_covariant_CP_cone": true,
+    "two_channel_marginals_are_exactly_conserved": true,
+    "at_least_a_two_parameter_fixed_manifold_exists": true,
+    "generic_tested_noncopying_channels_mix_to_their_marginal_product": true
+  },
+  "all_gates_pass": true,
+  "decision": "the conditional r->r^2 phase selection is postselection: the complete trace-preserving RG conserves two order-one channel marginals and has at least a two-parameter fixed manifold; generic mixing channels erase correlations but cannot flow to a unique Haar kernel"
+}

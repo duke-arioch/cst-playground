@@ -1,0 +1,142 @@
+{
+  "experiment": "stage-9 decorated all-zero-sector obstruction",
+  "group": "Z3 x Z3",
+  "residual_conflict_count": 60,
+  "two_birth_path_count": 120,
+  "birth_event_count": 240,
+  "unread_second_birth_count": 120,
+  "unit_zero_decoration_weight_count": 240,
+  "neutral_cokernel_syndrome_count": 240,
+  "neutral_cycle_character_count": 240,
+  "same_final_causet_count": 60,
+  "sample_paths": [
+    {
+      "parent_number": 147,
+      "zero_weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "same_final_under_newborn_swap": true
+    },
+    {
+      "parent_number": 156,
+      "zero_weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "same_final_under_newborn_swap": true
+    },
+    {
+      "parent_number": 158,
+      "zero_weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "same_final_under_newborn_swap": true
+    },
+    {
+      "parent_number": 249,
+      "zero_weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "same_final_under_newborn_swap": true
+    },
+    {
+      "parent_number": 349,
+      "zero_weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "same_final_under_newborn_swap": true
+    }
+  ],
+  "decision": {
+    "identity_decoration_is_legal_and_nonzero_weight": true,
+    "zero_sector_is_incidence_and_homology_trivial": true,
+    "zero_sector_preserves_every_residual_conflict": true,
+    "present_decoration_value_can_separate_full_reachable_theory": false,
+    "finite_register_stationary_escape_via_present_incidence_values": false,
+    "evading_obstruction_requires_changed_growth_rule": true
+  },
+  "scope_note": "This is an exact counterexample sector, not a census of every nonzero decoration. A separator for the full theory must work in the legal neutral sector too. Excluding identity edge labels or adding an affine background would modify the growth postulates.",
+  "premortem": {
+    "analytical_test_first": "all-zero invariant sector",
+    "observable_well_defined": "cokernel syndrome and cycle character",
+    "smuggled_assumption": "none; identity label is in the existing group sum",
+    "algorithm_artifact": "both birth orders and raw final exchange checked",
+    "effect_size": "exact counterexample on every residual conflict",
+    "simplest_alternative": "trivial decoration sector",
+    "falsifier": "one conflict path lacks a legal nonzero-weight zero lift"
+  }
+}

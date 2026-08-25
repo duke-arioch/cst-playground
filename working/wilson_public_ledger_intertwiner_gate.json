@@ -1,0 +1,377 @@
+{
+  "experiment": "public-interface / Wilson-ledger intertwiner gate",
+  "old_two_order_kernel": {
+    "edge_lift_or_wilson_loop_defined_in_kernel": false,
+    "explicit_minimal_CST_realization": "V: one parent and two incomparable children",
+    "vertices": 3,
+    "hasse_edges": 2,
+    "cycle_rank": 0,
+    "supports_nontrivial_wilson_loop": false,
+    "AB_BA_change_event_order_not_edge_assignment": true
+  },
+  "K2,2_enlargement": {
+    "vertices": 4,
+    "hasse_edges": 4,
+    "cycle_rank": 1,
+    "edge_assignments": 6561,
+    "reachable_full_charge_sectors": 729,
+    "charge_fibre_sizes": [
+      9
+    ],
+    "distinct_holonomies_per_full_charge_sector": [
+      9
+    ],
+    "public_label_sectors": 9,
+    "public_fibre_sizes": [
+      729
+    ],
+    "distinct_holonomies_per_public_label": [
+      9
+    ],
+    "multiplicity_of_each_public_holonomy_pair": [
+      81
+    ],
+    "certified_identity": "public g=-sum(vertex charges)=sum(edge decorations)",
+    "maximum_certified_ledger_mismatch": 0
+  },
+  "same_interface_counterexample": {
+    "description": "all nine cycle shifts of the zero lift have the same full vertex charges and public label g=0, while h runs over Z3^2",
+    "rows": [
+      {
+        "flow": [
+          0,
+          0
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          0,
+          0
+        ]
+      },
+      {
+        "flow": [
+          0,
+          1
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          0,
+          1
+        ]
+      },
+      {
+        "flow": [
+          0,
+          2
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          0,
+          2
+        ]
+      },
+      {
+        "flow": [
+          1,
+          0
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          1,
+          0
+        ]
+      },
+      {
+        "flow": [
+          1,
+          1
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          1,
+          1
+        ]
+      },
+      {
+        "flow": [
+          1,
+          2
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          1,
+          2
+        ]
+      },
+      {
+        "flow": [
+          2,
+          0
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          2,
+          0
+        ]
+      },
+      {
+        "flow": [
+          2,
+          1
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          2,
+          1
+        ]
+      },
+      {
+        "flow": [
+          2,
+          2
+        ],
+        "charges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "public_label": [
+          0,
+          0
+        ],
+        "wilson_exponent": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "covariant_map_classification": {
+    "GL_2_3_automorphisms_tested": 48,
+    "selected_assignments_if_public_equals_A_holonomy": [
+      729
+    ],
+    "selected_fraction": 0.1111111111111111,
+    "interpretation": "every automorphism condition chooses exactly one of nine hidden lifts in each conserved charge sector"
+  },
+  "O6_comparison": {
+    "direct_matching_assignments": 3321,
+    "direct_mismatching_assignments": 3240,
+    "direct_match_fraction": 0.5061728395061729,
+    "maximum_kernel_value_difference": 1.5,
+    "mismatches_after_any_GL_2_3_automorphism": [
+      3240
+    ],
+    "interpretation": "the equal Fourier formula does not identify its arguments; public g and Wilson h are statistically independent ledgers"
+  },
+  "incidence_lift_closure": {
+    "selected_identity_lifts": 729,
+    "nonzero_cycle_shifts_per_selected_lift": 8,
+    "closed_nonzero_shifts_per_lift": [
+      0
+    ],
+    "interpretation": "h=g is not selected by incidence conservation or the present positive-support growth law; it removes eight of nine reachable hidden lifts per public state"
+  },
+  "decision": {
+    "old_two_order_kernel_supplies_cycle_holonomy": false,
+    "wilson_exponent_is_function_of_full_vertex_charges": false,
+    "wilson_exponent_is_function_of_public_archive_label": false,
+    "any_covariant_automorphism_repairs_identification": false,
+    "O6_functional_match_is_a_derived_physical_intertwiner": false,
+    "imposing_h_equals_Ag_requires_new_dynamics_or_postselection": true,
+    "downstream_sewing_gate_authorized_by_premortem": false,
+    "character_twisted_propagator_itself_invalidated": false,
+    "old_O6_decoherence_kernel_itself_invalidated": false
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: graph homology and all 3^8 K2,2 edge assignments decide the premise",
+    "observable_well_defined": "FLAG: public g is a retained physical mark, while Wilson h is a cycle observable with different transformation and support properties",
+    "smuggled_assumption": "FLAG: identifying g with h selects one of nine hidden lifts and is not implied by conservation",
+    "algorithm_artifact": "CLEAN: exact finite enumeration; no optimization, sampling, or birth-order convention",
+    "effect_size": "CLEAN: the obstruction is exact and eight of nine lifts are excluded by the proposed equality",
+    "simplest_alternative": "FLAG: the O6 match follows from evaluating the same character mixture on two independent copies of Z3^2",
+    "falsifiability": "CLEAN: a unique h in every charge/public fibre would have passed the gate",
+    "action": "STOP before future-extension sewing; the proposed ledger identification failed analytically"
+  }
+}

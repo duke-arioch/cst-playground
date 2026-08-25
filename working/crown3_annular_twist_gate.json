@@ -1,0 +1,482 @@
+{
+  "experiment": "six-cycle crown annulus and oriented C3 seam gate",
+  "premortem": {
+    "analytical_test_first": "CLEAN: explicit n=3 causal family and all six interface maps",
+    "observable_well_defined": "CLEAN: exact boundary crown, Hasse seam permutation and composition table",
+    "smuggled_assumption": "CONTROLLED: pointwise boundary records and orientation must be retained for the C3 class to be physical",
+    "algorithm_artifact": "CLEAN: unmarked and pointwise-marked isomorphisms separated",
+    "effect_size": "CLEAN: finite exact group and chain calculations",
+    "simplest_alternative": "CLEAN: a boundary rotation is not called a Dehn twist",
+    "falsifier": "the mechanism fails unless C3 composition, conjugate reflection covariance and durable boundary marking all survive"
+  },
+  "base_causal_annulus": {
+    "rank_sizes": [
+      3,
+      6,
+      3
+    ],
+    "vertices_edges_triangles": [
+      12,
+      24,
+      12
+    ],
+    "betti_numbers": [
+      1,
+      1,
+      0
+    ],
+    "boundary_lengths": [
+      6,
+      6
+    ],
+    "flat_holonomy_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "product_seam_certificate": true,
+    "certified": true
+  },
+  "composition": {
+    "interface_isomorphisms": 6,
+    "orientation_shift_signatures": [
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        -1,
+        4
+      ]
+    ],
+    "seam_permutations": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        5,
+        4,
+        3
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        0,
+        1
+      ],
+      [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        0,
+        5
+      ]
+    ],
+    "full_marked_group": {
+      "permutations": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          5,
+          4,
+          3
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          2,
+          1,
+          0,
+          5
+        ]
+      ],
+      "multiplication_table": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          0,
+          4,
+          5,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          2,
+          5,
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "element_orders": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "cube_root_characters": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "nontrivial_cube_root_characters": 0
+    },
+    "orientation_preserving_group": {
+      "permutations": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "multiplication_table": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "element_orders": [
+        1,
+        3,
+        3
+      ],
+      "cube_root_characters": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "nontrivial_cube_root_characters": 2
+    },
+    "unmarked_future_relative_isomorphism_counts": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "pointwise_boundaries_relative_isomorphism_counts": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "all_unmarked_gluings_isomorphic": true,
+    "all_pointwise_marked_gluings_distinct": true,
+    "topology_profiles": [
+      {
+        "bulk_betti": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "boundary_betti": [
+          1,
+          2,
+          1
+        ],
+        "dimension": 3
+      }
+    ],
+    "pure_3_complex_solid_torus_homology_passes": true
+  },
+  "orientation_doublet": {
+    "rotation_eigenvalues": [
+      "omega",
+      "omega^2"
+    ],
+    "reflection_swaps_orientation_sectors": true,
+    "dihedral_relation_residuals": {
+      "R_cubed": 6.497413668604471e-16,
+      "S_squared": 0.0,
+      "SRS_equals_R_inverse": 0.0
+    },
+    "passes": true,
+    "interpretation": "retaining orientation promotes the two conjugate nontrivial C3 characters to the exact two-dimensional reflection-covariant representation of D3"
+  },
+  "existing_compensator_cross_check": {
+    "selected_character_line": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "orientation_compensator_survives": true,
+    "disjoint_support_residual": 0.0,
+    "matches_crown_C3_conjugate_pair": true
+  },
+  "decision": {
+    "six_cycle_causal_annulus_exists": true,
+    "full_marked_seam_group_is_D3": true,
+    "full_D3_has_nontrivial_scalar_cube_root_character": false,
+    "oriented_seam_group_is_C3": true,
+    "oriented_C3_nontrivial_cube_root_characters": 2,
+    "reflection_covariant_conjugate_doublet_exists": true,
+    "existing_incidence_compensator_matches_C3_doublet": true,
+    "physical_Dehn_twist_certified": false,
+    "candidate_causal_mod3_seam_counter_found": true,
+    "verdict": "The six-cycle causal crown is the first annular model whose oriented marked seam composition has the required C3 clock. Reflections forbid a nontrivial scalar phase, but the existing conjugate orientation doublet realizes the full D3 covariance exactly. This supplies a candidate causal mod-3 seam counter; it is not yet a Dehn twist because pointwise boundary records and the identification of one seam advance with ribbon winding remain to be derived.",
+    "next": "Map the crown boundary points to the already-derived durable incidence/compensator records, then test gluing covariance and whether three seam advances form one closed framed winding."
+  }
+}

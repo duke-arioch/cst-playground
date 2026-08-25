@@ -1,0 +1,59 @@
+{
+  "experiment": "marked-core scalar rate normal form",
+  "scope": "scalar raw occurrence weights after each read-core CP instrument is fixed, on a complete parent-by-read comparison web; internal operator classification and arbitrary-causet overlap sewing are excluded",
+  "finite_event_web": {
+    "parent_count": 5,
+    "read_classes": [
+      "gregarious",
+      "singleton",
+      "pair",
+      "triple"
+    ],
+    "variable_count": 20,
+    "Bell_constraint_count": 12,
+    "Bell_constraint_rank": 12,
+    "Bell_nullity": 8,
+    "parent_plus_read_design_rank": 8,
+    "expected_normal_form_dimension": 8,
+    "read_rate_ratios_after_parent_gauge": 3,
+    "exact_example_Bell_residual": 0,
+    "exact_reconstruction_residual": 0
+  },
+  "Hesse_singleton_pair_modulus": {
+    "sample_count": 11,
+    "lambda_minimum": 0.0,
+    "lambda_maximum": 1.0,
+    "all_sampled_complements_positive_semidefinite": true,
+    "minimum_complement_eigenvalue": -4.581856797081788e-16,
+    "singleton_endpoint_CP": true,
+    "pair_endpoint_CP": true,
+    "convexity_certifies_full_interval": true,
+    "spectator_ratio_residual": 1.6653345369377348e-16,
+    "local_bargmann_phase": 1.0471975511965976
+  },
+  "checks": {
+    "exact_Bell_rank": true,
+    "normal_form_dimension": true,
+    "parent_plus_read_design_has_same_dimension": true,
+    "factorized_example_satisfies_Bell": true,
+    "gauge_fixed_reconstruction_is_exact": true,
+    "Hesse_full_convex_interval_is_CP": true,
+    "Hesse_neutral_spectator_ratio_passes": true
+  },
+  "premortem": {
+    "observable": "log of the unnormalized scalar occurrence intensity, not a normalized conditional probability",
+    "declared_assumption": "normalized core CP instruments have already been fixed and Bell rectangles generate the comparison-web cycle space",
+    "analytic_test": "Bell cross differences have nullspace x[p,r]=u[p]+v[r]",
+    "algorithm_control": "all ranks and residuals for the normal form are exact over Q",
+    "effect_size": "the Hesse singleton/pair family retains the entire lambda interval [0,1]",
+    "simplest_alternative": "ordinary sequential-growth coupling freedom",
+    "falsifier": "overlap-sewing equations on an arbitrary-causet core census collapse the positive read-rate cone to a single ray"
+  },
+  "decision": {
+    "scalar_Bell_normal_form_verified": true,
+    "normal_form": "a_e(X)=g(X) f([R_X(e)])",
+    "unique_relative_core_rates_selected": false,
+    "remaining_Hesse_rate_modulus": "lambda in [0,1] (one singleton/pair relative rate)",
+    "next_nonredundant_gate": "arbitrary-causet overlap sewing of marked read cores"
+  }
+}

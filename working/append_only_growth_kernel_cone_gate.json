@@ -1,0 +1,151 @@
+{
+  "experiment": "complete AGL-covariant basis-preserving CP append-kernel cone on the minimal triple-top core",
+  "scope": {
+    "input": "current local aggregate boundary B in F3^2",
+    "output": "unchanged old append-basis label B plus new g in F3^2",
+    "excluded": "channels that overwrite old records, arbitrary precursor types, and arbitrary larger causets"
+  },
+  "complete_local_CP_cone": {
+    "affine_group_size": 432,
+    "pair_space_size": 81,
+    "pair_point_orbit_sizes": [
+      72,
+      9
+    ],
+    "operator_orbital_count": 27,
+    "operator_orbital_size_histogram": {
+      "9": 1,
+      "72": 13,
+      "432": 13
+    },
+    "normalized_affine_dimension": 26,
+    "interior_TP_residual": 0.0,
+    "cone_description": "X positive semidefinite in the 27-dimensional diagonal-AGL commutant, with one independent trace-preserving equation"
+  },
+  "classical_diagonal_subcone": {
+    "dimension": 1,
+    "parameterization": "p(g=B|B)=alpha; p(g!=B|B)=(1-alpha)/8, 0<=alpha<=1",
+    "extreme_points": [
+      "always_equal",
+      "uniformly_distinct"
+    ]
+  },
+  "pure_coherent_extremal_family": {
+    "invariant_vector_dimension": 2,
+    "normalized_rays": "CP^1",
+    "parameterization": "u|g=B> + v/sqrt(8) sum_{g!=B}|g>, |u|^2+|v|^2=1",
+    "samples": [
+      {
+        "kernel": "all_equal",
+        "same_amplitude": [
+          1.0,
+          0.0
+        ],
+        "uniform_distinct_total_amplitude": [
+          0.0,
+          0.0
+        ],
+        "isometry_residual": 0.0,
+        "affine_covariance_residual": 0.0,
+        "rank_one_Choi_invariance_residual": 0.0,
+        "Choi_rank": 1,
+        "top_birth_order_sewing_residual": 0.0,
+        "neutral_spectator_Bell_residual": 1.3877787807814457e-17,
+        "terminal_Hesse_probability": 0.3333333333333333
+      },
+      {
+        "kernel": "all_distinct",
+        "same_amplitude": [
+          0.0,
+          0.0
+        ],
+        "uniform_distinct_total_amplitude": [
+          1.0,
+          0.0
+        ],
+        "isometry_residual": 1.1102230246251565e-16,
+        "affine_covariance_residual": 0.0,
+        "rank_one_Choi_invariance_residual": 0.0,
+        "Choi_rank": 1,
+        "top_birth_order_sewing_residual": 0.0,
+        "neutral_spectator_Bell_residual": 2.6020852139652106e-18,
+        "terminal_Hesse_probability": 0.041666666666666664
+      },
+      {
+        "kernel": "independent_Haar",
+        "same_amplitude": [
+          0.3333333333333333,
+          0.0
+        ],
+        "uniform_distinct_total_amplitude": [
+          0.9428090415820635,
+          0.0
+        ],
+        "isometry_residual": 2.220446049250313e-16,
+        "affine_covariance_residual": 0.0,
+        "rank_one_Choi_invariance_residual": 0.0,
+        "Choi_rank": 1,
+        "top_birth_order_sewing_residual": 0.0,
+        "neutral_spectator_Bell_residual": 2.551256812578484e-18,
+        "terminal_Hesse_probability": -2.050346775078143e-17
+      },
+      {
+        "kernel": "phase_twisted",
+        "same_amplitude": [
+          0.7071067811865475,
+          0.0
+        ],
+        "uniform_distinct_total_amplitude": [
+          0.0,
+          0.7071067811865475
+        ],
+        "isometry_residual": 2.220446049250313e-16,
+        "affine_covariance_residual": 0.0,
+        "rank_one_Choi_invariance_residual": 0.0,
+        "Choi_rank": 1,
+        "top_birth_order_sewing_residual": 0.0,
+        "neutral_spectator_Bell_residual": 1.0408340855860843e-17,
+        "terminal_Hesse_probability": 0.18749999999999992
+      }
+    ],
+    "pairwise_output_state_distances": {
+      "all_equal__all_distinct": 1.414213562373095,
+      "all_equal__independent_Haar": 1.1547005383792515,
+      "all_equal__phase_twisted": 0.7653668647301796,
+      "all_distinct__independent_Haar": 0.3382039574515255,
+      "all_distinct__phase_twisted": 1.4142135623730951,
+      "independent_Haar__phase_twisted": 1.2363638134501382
+    },
+    "minimum_pairwise_output_state_distance": 0.3382039574515255,
+    "terminal_Hesse_probability_range": 0.3333333333333333
+  },
+  "conservation_and_locality": {
+    "closer": "k2=-(B+g)",
+    "maximum_final_incidence_residual": 0,
+    "closer_isometry_residual": 0.0,
+    "closer_affine_naturality_residual": 0.0,
+    "maximum_kernel_isometry_residual": 2.220446049250313e-16,
+    "maximum_kernel_affine_covariance_residual": 0.0,
+    "maximum_top_sewing_residual": 0.0,
+    "maximum_neutral_spectator_Bell_residual": 1.3877787807814457e-17
+  },
+  "premortem": {
+    "analytical_test_first": "Choi positivity plus group orbitals gives the cone before testing sample kernels",
+    "observable": "invariant Choi dimension and physically distinct final-state and terminal-effect responses",
+    "smuggled_assumption": "basis-preserving append channels and pure affine decoration naturality are the declared finite scope",
+    "algorithm_artifact": "all 432 affine maps and all 6561 operator entries are exhausted",
+    "effect_size": "cone dimensions are exact; Hesse probability range measures physical inequivalence",
+    "simplest_alternative": "locality constrains spectator dependence but not internal boundary-conditioned dynamics",
+    "falsifier": "a zero-dimensional normalized cone or a single CP^1 sewing solution would establish unique dynamics"
+  },
+  "gates": {
+    "complete_local_CP_cone_has_positive_dimension": true,
+    "classical_covariant_growth_retains_one_parameter": true,
+    "pure_extremal_sewing_family_is_CP1_not_unique": true,
+    "all_sample_kernels_conserve_and_sew": true,
+    "all_sample_kernels_are_register_aware_Bell_local": true,
+    "remaining_kernel_parameter_is_physically_visible": true
+  },
+  "all_gates_pass": true,
+  "decision": "the stated structural principles do not select a unique growth kernel: the complete local CP body has affine dimension 26, its classical subcone is an interval, and even pure coherent order-independent kernels form a CP1 family"
+}

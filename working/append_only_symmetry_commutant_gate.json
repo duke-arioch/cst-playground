@@ -1,0 +1,145 @@
+{
+  "experiment": "automorphism/naturality commutant selection on the finite append-only quotient ledger",
+  "ledger": {
+    "field": "F3",
+    "physical_labels": 9,
+    "Hilbert_dimension": 9,
+    "Hesse_effect_rank": 3,
+    "Hesse_projector_residual": 8.473532980270747e-17
+  },
+  "candidate_symmetry_actions": {
+    "causal_top_image": {
+      "operator_count": 2,
+      "point_orbit_sizes": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "diagonal_weight_dimension": 5,
+      "operator_commutant_dimension": 41,
+      "minimum_excluded_commutant_gram_eigenvalue": 4.0,
+      "Hesse_effect_invariance_residual": 1.9872724782972081e-16,
+      "Hesse_effect_commutant_span_residual": 5.379952051461688e-16
+    },
+    "additive_ledger_GL": {
+      "operator_count": 48,
+      "point_orbit_sizes": [
+        8,
+        1
+      ],
+      "diagonal_weight_dimension": 2,
+      "operator_commutant_dimension": 6,
+      "minimum_excluded_commutant_gram_eigenvalue": 95.9999999999998,
+      "Hesse_effect_invariance_residual": 0.288675134594813,
+      "Hesse_effect_commutant_span_residual": 1.3149778198382915
+    },
+    "affine_classical_AGL": {
+      "operator_count": 432,
+      "point_orbit_sizes": [
+        9
+      ],
+      "diagonal_weight_dimension": 1,
+      "operator_commutant_dimension": 2,
+      "minimum_excluded_commutant_gram_eigenvalue": 863.9999999999976,
+      "Hesse_effect_invariance_residual": 0.288675134594813,
+      "Hesse_effect_commutant_span_residual": 1.369306393762915
+    },
+    "canonical_magnetic_translations": {
+      "operator_count": 9,
+      "point_orbit_sizes": [
+        9
+      ],
+      "diagonal_weight_dimension": 1,
+      "operator_commutant_dimension": 9,
+      "minimum_excluded_commutant_gram_eigenvalue": 17.999999999999964,
+      "Hesse_effect_invariance_residual": 3.0562657329293367e-16,
+      "Hesse_effect_commutant_span_residual": 1.737676234035262e-15
+    },
+    "magnetic_plus_top_parity": {
+      "operator_count": 18,
+      "point_orbit_sizes": [
+        9
+      ],
+      "diagonal_weight_dimension": 1,
+      "operator_commutant_dimension": 5,
+      "minimum_excluded_commutant_gram_eigenvalue": 35.9999999999999,
+      "Hesse_effect_invariance_residual": 3.11864493316497e-16,
+      "Hesse_effect_commutant_span_residual": 1.7956332170509087e-15
+    },
+    "Hesse_monomial_affine_stabilizer": {
+      "operator_count": 216,
+      "point_orbit_sizes": [
+        9
+      ],
+      "diagonal_weight_dimension": 1,
+      "operator_commutant_dimension": 2,
+      "minimum_excluded_commutant_gram_eigenvalue": 431.99999999999864,
+      "Hesse_effect_invariance_residual": 3.734130795427979e-16,
+      "Hesse_effect_commutant_span_residual": 1.388575372596011e-15
+    }
+  },
+  "Hesse_affine_lift": {
+    "all_affine_maps": 432,
+    "symplectic_affine_maps": 216,
+    "monomial_stabilizers_found": 216,
+    "failed_lift_determinant_histogram": {
+      "2": 216
+    },
+    "projective_closure_residual": 1.894711961311747e-15,
+    "commutant_equals_span_E_and_complement_residual": 1.0787543873134246e-15
+  },
+  "classical_affine_action": {
+    "commutant_equals_span_identity_and_all_ones_residual": 7.407757771479838e-16,
+    "Hesse_Reynolds_washout_relative_Frobenius": 0.7905694150420949
+  },
+  "combined_classical_and_Hesse_requirements": {
+    "intersection_commutant_dimension": 1,
+    "interpretation": "requiring both representations as fixed symmetries leaves only scalar effects"
+  },
+  "Hesse_invariant_effect_family": {
+    "general_form": "a E_H + b (I-E_H), with 0<=a,b<=1",
+    "fixed_trace_leaves_one_parameter": true,
+    "fixed_trace_pair_Frobenius_distance": 0.4242640687119284,
+    "sharp_rank_three_selects_E_H_conditionally": true,
+    "examples": {
+      "sharp_Hesse": {
+        "trace": 2.9999999999999996,
+        "minimum_eigenvalue": -8.93570310705331e-17,
+        "maximum_eigenvalue": 1.0000000000000004,
+        "Hesse_group_invariance_residual": 3.734130795427979e-16
+      },
+      "unsharp_example": {
+        "trace": 3.3000000000000003,
+        "minimum_eigenvalue": 0.1999999999999998,
+        "maximum_eigenvalue": 0.7,
+        "Hesse_group_invariance_residual": 2.775562458464983e-16
+      },
+      "same_trace_partner": {
+        "trace": 3.3000000000000003,
+        "minimum_eigenvalue": 0.2999999999999996,
+        "maximum_eigenvalue": 0.5,
+        "Hesse_group_invariance_residual": 2.220634871153359e-16
+      }
+    }
+  },
+  "premortem": {
+    "analytical_test_first": "commutants are kernels of exact finite linear systems",
+    "observable": "operator-commutant dimension and invariant-effect cone",
+    "smuggled_assumption": "no automorphism group is declared fundamental; nested classical, magnetic, and Hesse lifts are compared",
+    "algorithm_artifact": "all finite group elements are exhausted; no sampling",
+    "effect_size": "dimensions and residuals are algebraic, not statistical",
+    "simplest_alternative": "lambda freedom is simply the two-block commutant",
+    "falsifier": "a one-dimensional Hesse commutant or a unique positive normalized effect would establish symmetry selection"
+  },
+  "gates": {
+    "causal_top_symmetry_does_not_select_dynamics": true,
+    "canonical_magnetic_symmetry_does_not_select_Hesse_projector": true,
+    "full_Hesse_lift_has_exactly_two_effect_blocks": true,
+    "Hesse_symmetry_leaves_visibility_freedom": true,
+    "classical_affine_and_Hesse_symmetry_are_incompatible_nontrivially": true
+  },
+  "all_gates_pass": true,
+  "decision": "symmetry narrows but does not uniquely select the dynamics; the canonical chain/Weyl symmetries leave a larger commutant, while the extra Hesse lift reduces it to a two-block visibility family"
+}

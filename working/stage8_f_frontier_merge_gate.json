@@ -1,0 +1,811 @@
+{
+  "experiment": "bounded operation-frontier merge homomorphism",
+  "register_audits": [
+    {
+      "register": "minimal_four_field_mod6",
+      "field_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "multiplicity_modulus": 6,
+      "comparison_count": 72881,
+      "merge_violation_count": 8674,
+      "asymmetric_correction_count": 8674,
+      "nonzero_symmetric_correction_count": 21432,
+      "distinct_correction_count": 30,
+      "most_common_corrections": [
+        {
+          "correction": "()",
+          "count": 43247
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 5), ((0, 0, 0, 1), 1))",
+          "count": 10848
+        },
+        {
+          "correction": "(((0, 0, 0, 1), 5), ((0, 0, 0, 2), 1))",
+          "count": 5191
+        },
+        {
+          "correction": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "count": 4868
+        },
+        {
+          "correction": "(((0, 1, 0, 0), 5), ((0, 1, 0, 1), 1))",
+          "count": 2172
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 4), ((0, 0, 0, 1), 2))",
+          "count": 1674
+        },
+        {
+          "correction": "(((0, 0, 1, 1), 5), ((0, 0, 1, 2), 1))",
+          "count": 1362
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 5), ((0, 0, 0, 1), 1), ((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "count": 664
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 2), 5))",
+          "count": 512
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 5), ((0, 0, 0, 2), 1))",
+          "count": 400
+        },
+        {
+          "correction": "(((0, 0, 1, 0), 4), ((0, 0, 1, 1), 2))",
+          "count": 390
+        },
+        {
+          "correction": "(((0, 1, 1, 0), 5), ((0, 1, 1, 1), 1))",
+          "count": 361
+        }
+      ],
+      "operation_pair_count": 178,
+      "operation_pair_conflict_count": 13,
+      "l1_operation_pair_count": 181,
+      "l1_operation_pair_conflict_count": 13,
+      "comparison_counts_by_base_stage": {
+        "4": 21,
+        "5": 276,
+        "6": 4167,
+        "7": 68417
+      },
+      "violation_counts_by_base_stage": {
+        "6": 228,
+        "7": 8446
+      },
+      "sample_violations": [
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 59,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 63,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 5), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        }
+      ],
+      "merge_is_path_independent": false,
+      "reclassification_correction_is_symmetric": false,
+      "correction_is_function_of_operation_pair": false,
+      "correction_is_function_of_l1_and_operation_pair": false
+    },
+    {
+      "register": "full_five_field_mod6",
+      "field_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "multiplicity_modulus": 6,
+      "comparison_count": 72881,
+      "merge_violation_count": 8674,
+      "asymmetric_correction_count": 8674,
+      "nonzero_symmetric_correction_count": 21432,
+      "distinct_correction_count": 30,
+      "most_common_corrections": [
+        {
+          "correction": "()",
+          "count": 43247
+        },
+        {
+          "correction": "(((0, 0, 0, 0, 0), 5), ((0, 0, 0, 1, 1), 1))",
+          "count": 10848
+        },
+        {
+          "correction": "(((0, 0, 0, 1, 1), 5), ((0, 0, 0, 1, 2), 1))",
+          "count": 5191
+        },
+        {
+          "correction": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "count": 4868
+        },
+        {
+          "correction": "(((0, 1, 0, 0, 0), 5), ((0, 1, 0, 1, 1), 1))",
+          "count": 2172
+        },
+        {
+          "correction": "(((0, 0, 0, 0, 0), 4), ((0, 0, 0, 1, 1), 2))",
+          "count": 1674
+        },
+        {
+          "correction": "(((0, 0, 1, 1, 1), 5), ((0, 0, 1, 1, 2), 1))",
+          "count": 1362
+        },
+        {
+          "correction": "(((0, 0, 0, 0, 0), 5), ((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "count": 664
+        },
+        {
+          "correction": "(((0, 0, 0, 1, 0), 1), ((0, 0, 0, 1, 2), 5))",
+          "count": 512
+        },
+        {
+          "correction": "(((0, 0, 0, 0, 0), 5), ((0, 0, 0, 1, 2), 1))",
+          "count": 400
+        },
+        {
+          "correction": "(((0, 0, 1, 0, 0), 4), ((0, 0, 1, 1, 1), 2))",
+          "count": 390
+        },
+        {
+          "correction": "(((0, 1, 1, 0, 0), 5), ((0, 1, 1, 1, 1), 1))",
+          "count": 361
+        }
+      ],
+      "operation_pair_count": 178,
+      "operation_pair_conflict_count": 13,
+      "l1_operation_pair_count": 181,
+      "l1_operation_pair_conflict_count": 13,
+      "comparison_counts_by_base_stage": {
+        "4": 21,
+        "5": 276,
+        "6": 4167,
+        "7": 68417
+      },
+      "violation_counts_by_base_stage": {
+        "6": 228,
+        "7": 8446
+      },
+      "sample_violations": [
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 59,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 63,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 1, 1), 1), ((0, 1, 0, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1, 1), 1), ((0, 0, 1, 0, 0), 1), ((0, 1, 0, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0, 0), 5), ((0, 0, 1, 1, 1), 1))",
+          "correction_right": "()"
+        }
+      ],
+      "merge_is_path_independent": false,
+      "reclassification_correction_is_symmetric": false,
+      "correction_is_function_of_operation_pair": false,
+      "correction_is_function_of_l1_and_operation_pair": false
+    },
+    {
+      "register": "minimal_four_field_mod2",
+      "field_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "multiplicity_modulus": 2,
+      "comparison_count": 72881,
+      "merge_violation_count": 8283,
+      "asymmetric_correction_count": 8283,
+      "nonzero_symmetric_correction_count": 19383,
+      "distinct_correction_count": 22,
+      "most_common_corrections": [
+        {
+          "correction": "()",
+          "count": 45687
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 1), 1))",
+          "count": 10964
+        },
+        {
+          "correction": "(((0, 0, 0, 1), 1), ((0, 0, 0, 2), 1))",
+          "count": 5191
+        },
+        {
+          "correction": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "count": 4868
+        },
+        {
+          "correction": "(((0, 1, 0, 0), 1), ((0, 1, 0, 1), 1))",
+          "count": 2172
+        },
+        {
+          "correction": "(((0, 0, 1, 1), 1), ((0, 0, 1, 2), 1))",
+          "count": 1362
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 2), 1))",
+          "count": 912
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "count": 664
+        },
+        {
+          "correction": "(((0, 1, 1, 0), 1), ((0, 1, 1, 1), 1))",
+          "count": 361
+        },
+        {
+          "correction": "(((0, 1, 0, 1), 1), ((0, 1, 0, 2), 1))",
+          "count": 247
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 1), 1), ((0, 1, 0, 0), 1), ((0, 1, 0, 1), 1))",
+          "count": 184
+        },
+        {
+          "correction": "(((1, 0, 0, 0), 1), ((1, 0, 0, 1), 1))",
+          "count": 129
+        }
+      ],
+      "operation_pair_count": 131,
+      "operation_pair_conflict_count": 21,
+      "l1_operation_pair_count": 135,
+      "l1_operation_pair_conflict_count": 21,
+      "comparison_counts_by_base_stage": {
+        "4": 21,
+        "5": 276,
+        "6": 4167,
+        "7": 68417
+      },
+      "violation_counts_by_base_stage": {
+        "6": 228,
+        "7": 8055
+      },
+      "sample_violations": [
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 59,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 63,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        }
+      ],
+      "merge_is_path_independent": false,
+      "reclassification_correction_is_symmetric": false,
+      "correction_is_function_of_operation_pair": false,
+      "correction_is_function_of_l1_and_operation_pair": false
+    },
+    {
+      "register": "minimal_four_field_mod3",
+      "field_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "multiplicity_modulus": 3,
+      "comparison_count": 72881,
+      "merge_violation_count": 8674,
+      "asymmetric_correction_count": 8674,
+      "nonzero_symmetric_correction_count": 21316,
+      "distinct_correction_count": 29,
+      "most_common_corrections": [
+        {
+          "correction": "()",
+          "count": 43363
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 2), ((0, 0, 0, 1), 1))",
+          "count": 10848
+        },
+        {
+          "correction": "(((0, 0, 0, 1), 2), ((0, 0, 0, 2), 1))",
+          "count": 5191
+        },
+        {
+          "correction": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "count": 4868
+        },
+        {
+          "correction": "(((0, 1, 0, 0), 2), ((0, 1, 0, 1), 1))",
+          "count": 2172
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 1), 2))",
+          "count": 1674
+        },
+        {
+          "correction": "(((0, 0, 1, 1), 2), ((0, 0, 1, 2), 1))",
+          "count": 1362
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 2), ((0, 0, 0, 1), 1), ((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "count": 664
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 1), ((0, 0, 0, 2), 2))",
+          "count": 512
+        },
+        {
+          "correction": "(((0, 0, 0, 0), 2), ((0, 0, 0, 2), 1))",
+          "count": 400
+        },
+        {
+          "correction": "(((0, 0, 1, 0), 1), ((0, 0, 1, 1), 2))",
+          "count": 390
+        },
+        {
+          "correction": "(((0, 1, 1, 0), 2), ((0, 1, 1, 1), 1))",
+          "count": 361
+        }
+      ],
+      "operation_pair_count": 171,
+      "operation_pair_conflict_count": 17,
+      "l1_operation_pair_count": 174,
+      "l1_operation_pair_conflict_count": 17,
+      "comparison_counts_by_base_stage": {
+        "4": 21,
+        "5": 276,
+        "6": 4167,
+        "7": 68417
+      },
+      "violation_counts_by_base_stage": {
+        "6": 228,
+        "7": 8446
+      },
+      "sample_violations": [
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 59,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 16,
+          "support_b": 63,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 49,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 51,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        },
+        {
+          "base_stage": 6,
+          "parent_number": 0,
+          "support_a": 17,
+          "support_b": 55,
+          "h_a": "(((0, 0, 0, 1), 1),)",
+          "h_b": "(((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "h_b_after_a": "(((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "h_a_after_b": "(((0, 0, 0, 1), 1),)",
+          "left_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 1), 1), ((0, 1, 0, 0), 1))",
+          "right_sum": "(((0, 0, 0, 1), 1), ((0, 0, 1, 0), 1), ((0, 1, 0, 0), 1))",
+          "correction_left": "(((0, 0, 1, 0), 2), ((0, 0, 1, 1), 1))",
+          "correction_right": "()"
+        }
+      ],
+      "merge_is_path_independent": false,
+      "reclassification_correction_is_symmetric": false,
+      "correction_is_function_of_operation_pair": false,
+      "correction_is_function_of_l1_and_operation_pair": false
+    }
+  ],
+  "decision": {
+    "minimal_mod6_histogram_merges_path_independently": false,
+    "minimal_mod6_reclassification_is_symmetric": false,
+    "minimal_mod6_correction_is_pair_local": false,
+    "minimal_mod6_correction_is_pair_local_with_l1": false,
+    "incremental_frontier_model_passes": false
+  },
+  "scope_note": "The gate tests additive histogram payloads on every two-birth diamond through base stage 7. It does not yet prove an all-depth merge law or stage-9 persistence.",
+  "premortem": {
+    "analytical_test_first": "exact finite-group diamond identities",
+    "observable_well_defined": "canonical read-class histograms",
+    "smuggled_assumption": "additive merge declared as tested ansatz",
+    "algorithm_artifact": "both growth orders compared",
+    "effect_size": "exact violation and correction counts",
+    "simplest_alternative": "context-dependent correction audited",
+    "falsifier": "one unequal diamond sum or ambiguous correction"
+  }
+}

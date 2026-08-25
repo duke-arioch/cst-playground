@@ -5760,3 +5760,778 @@ are not derived.  Before attempting the much larger stage-eight census, search
 for a compact intrinsic formula for the 28-class representative (or a more
 symmetric extension) in terms of core size, boundary incidence and retained
 dependency morphology.
+
+## A quadratic reader-current law replaces the stage-7 lookup table
+
+The premortem showed that directly fitting the 28 active coefficients would be
+unsafe: that representative depended on which affine coordinates were set to
+zero. We therefore fitted intrinsic functions to all 1,622 read classes while
+retaining the original exact constraints. Merely requiring joint readability
+and a full intrinsic precursor core leaves all 38 directions. A linear local
+incidence law is exactly inconsistent. Quadratic incidence succeeds and
+reduces the induced physical family to three dimensions (feature evaluation
+rank 86 versus constraint rank 83 over both large primes).
+
+One particularly compact point is
+
+```text
+f = G [4(S-R) + O(I+2) + B(3-I-2B-2N)],
+```
+
+where `G` is the joint-read/full-core gate, `R` and `S` count archive readers
+and reader sinks, `I/O` are reader Hasse incidences, and `B/N` are boundary
+incidences leaving readers/nonreaders. It uses no stage, birth-order, parent,
+or canonical-label data. It passes all 4,464 exact polynomial sewing
+comparisons, has strict positivity for `|epsilon|<1/4`, and at `epsilon=1/8`
+retains the 25% maximum relative geometry response with zero unread leakage.
+
+This is a real structural upgrade: the response can be read as a local causal
+current/divergence law on durable archive-reading activities. It is not yet a
+unique dynamics. The next gate is an exact basis for the remaining three
+quadratic directions followed by stage-8 projective extension; persistence may
+then select among them.
+
+## Stage-8 persistence selects a line, then exposes five nonlinear obstructions
+
+The quadratic feature coefficients contain many finite-ledger identities, so
+we quotiented them by their actual values on all intrinsic classes. The result
+is exactly three physical stage-7 directions. A 20-point interpolation simplex
+certifies zero nonlinear residual for the entire three-parameter family, not
+just the compact representative.
+
+The stage-8 census grows to 2,315 parent classes, 15,934 intrinsic read
+classes, 54,264 new locality rows and 67,000 new linear sewing rows. Both large
+primes agree that projective persistence reduces the stage-7 three-space to a
+one-dimensional affine line. In coordinates
+
+```text
+f = f_compact + a d1 + b d2 + c d3,
+```
+
+the two reconstructed tail equations are simply `b=2` and `c=-2`; `a` remains
+free. The compact point itself does not extend. The selected line does have an
+explicit exact rational lift: 14,031 pivots among 14,312 new variables, leaving
+281 new-stage linear directions and zero base/tangent residuals.
+
+The unchanged quadratic formula is not an all-stage recurrence. It fails
+thousands of stage-8 rows, so new higher-stage terms are necessary. The exact
+free-zero lift is far closer but still not covariant nonlinearly: only 5 of
+68,417 comparisons fail. Their symbolic residuals are three constants and two
+linears in `a`, with gcd one, so no inherited-line coordinate can remove them.
+
+The next decisive gate is the response of the 281-dimensional new-stage kernel
+on the full nonlinear comparison space. If its clean-support subspace contains
+the five-obstruction vector, solve the resulting small exact polynomial system;
+otherwise decorated backreaction in this form fails at stage 8.
+
+## The five stage-8 failures are not perturbatively repairable
+
+The full nonlinear-response Jacobian was constructed on every one of the
+68,417 new comparisons, not only the five failures. It contains 67,686
+nontrivial derivative equations. Combined with the 121,264 linear-extension
+rows, both large primes give the rank sequence
+
+```text
+linear extension                  14031
++ nonlinear derivatives          14032
++ five-obstruction vector        14033.
+```
+
+Thus the obstruction is outside the Jacobian response image. Exact rational
+elimination confirms this at equation 188,161 with residual `1`, i.e. `0=1`.
+There remain 281 homogeneous tangent directions after the derivative
+constraints, but none repairs the sparse lift to first order while preserving
+all clean comparisons.
+
+This blocks smooth nonlinear continuation around the free-zero stage-8 lift;
+it is not yet a global no-go because the cubic equations could possess a
+disconnected finite solution. The next gate is the exact left-cokernel scalar
+responsible for `0=1`. Its restriction to the full affine kernel will either
+be a nonzero constant (global no-go) or expose the few higher-order kernel
+combinations capable of supporting a disconnected solution.
+
+## The left-cokernel scalar is the constant minus one
+
+The global restriction is decisive. Nonlinear equation 66,897 is the second
+elementary-symmetric sewing coefficient for parent mask `8826666620` and
+supports `79,95`. Modulo all linear-extension equations its derivative is zero,
+while its residual is `-1`. Restricting the full residual—not just its
+Jacobian—to all 282 affine directions gives exactly
+
+```text
+O = -1,
+```
+
+with no linear, quadratic or cubic term and no active free variable. Therefore
+the uniform-baseline, one-commuting-mode, first-order factor ansatz has a global
+stage-8 no-go. The stage-6/7 reader-current construction is a genuine positive
+finite-horizon model but cannot define the all-depth dynamics in this form.
+
+This does not restore the original Sorkin--Surya obstruction or invalidate
+decorated conservation. It isolates the missing structure: the failure lies in
+the second elementary-symmetric channel. The minimal successor is a genuinely
+second-order local factor
+
+```text
+W_s = w_s [I + epsilon f_s H + epsilon^2 g_s K],
+```
+
+At this point the candidate was provisionally the traceless part of `H^2`.
+The operator-algebra check below corrects that choice before it is used.
+
+## Multiplicative closure supplies the missing second-order image
+
+The traceless-only proposal fails analytically: if `K=H^2-cI`, the identity
+component separately forces `Delta e1(g)=0` and leaves `Delta e2(f)`
+uncancelled. The minimal generated channel is the full `H^2`, equivalently tied
+scalar and traceless-quadratic responses.
+
+For
+
+```text
+W_s = w_s [I + epsilon f_s H + epsilon^2 g_s H^2],
+```
+
+the five nonzero stage-8 sources obey the exact inhomogeneous equation
+`Delta e1(g)=-Delta e2(f)`. Across 15,934 intrinsic classes, 58,911 locality
+rows and 72,881 sewing rows, both modular controls give equal coefficient and
+augmented rank `15645`. Exact rational elimination constructs a zero-residual
+solution and leaves 289 free directions.
+
+Thus the constant `-1` obstruction is genuinely absorbed by operator-algebra
+closure, not by changing the successful first-order law. The constructed
+order-two representative was dense, so no compact dynamical law for `g` was
+yet selected. The next gate was orders three through six of the quadratic
+factor; the result follows below.
+
+## The quadratic factor closes exactly through stage 8
+
+Order three supplies only three new independent linear constraints, reducing
+the order-two affine dimension from 289 to 286. Both prime controls and exact
+rational elimination agree. The resulting free-zero representative was then
+audited, without further fitting, at product orders four, five and six. Every
+one of the 72,881 diamonds has zero residual at every order one through six.
+
+The representative selected by exact elimination is in fact sparse rather
+than dense: only 34 of 15,934 `g` classes are nonzero, all full-support joint
+readers. The earlier dense representative was a different free-zero choice
+before the three order-three constraints were included. Neither sparsity is a
+gauge-invariant selection principle, because 286 affine directions remain.
+
+The branch has therefore advanced from a perturbative repair to an exact
+finite-horizon operator polynomial:
+
+```text
+q_s(epsilon H) = I + epsilon f_s H + epsilon^2 g_s H^2.
+```
+
+Its core interpretation is compositional closure. Local births act as
+operator-valued transactions in the commutative algebra generated by the
+durable archive read, and spacelike births must give the same product in either
+order. What remains is not another sewing coefficient at stage 8, but model
+selection: find a compact intrinsic law for `g`, then test that law
+projectively at stage 9. A stage-8 lookup with 286 free directions is a valid
+toy model but not yet an explanation.
+
+## Aggregate formula extraction fails cleanly
+
+The exact 286-dimensional `g` family has no intersection with the gate-only,
+linear, full quadratic, quadratic-plus-generated, or pure-cubic aggregate
+feature models. The first source cluster rejects linear models at equation
+122714. Quadratic structure absorbs that cluster but fails at the second,
+equation 130998, with exact residual one. Adding `f^2`, all `f`-times-feature
+columns and all 19 pure cubes leaves the second contradiction intact.
+
+An exact cokernel screen shows that 1160 of 1330 cubic monomials can see the
+second obstruction, so it is not invisible to intrinsic data. But single
+aggregate powers are insufficient. This changes the modelling diagnosis:
+`g` is likely a mixed relational or motif response, consistent with its role
+as the compatibility term generated when local archive reads compose.
+
+Stage 9 is therefore deferred. The next predeclared vocabulary should count
+small invariant reader motifs—boundary-weighted reader-reader Hasse edges,
+wedges and short paths—and test a small feature family against the existing
+exact stage-8 equations. A pass would provide a meaningful persistence target;
+a brute-force class lookup would not.
+
+## The small reader-motif basis also fails
+
+Eighteen relational features were fixed before testing: boundary-weighted
+reader degrees, source/sink boundary, reader wedges, reader-reader edge
+correlations and length-two paths. Ten of them see each source cluster, so the
+basis contains relevant information. Yet exact elimination of the full
+248-parameter formula reaches the same equation 130998 contradiction with
+residual one. Local motif visibility is not enough to satisfy the global
+locality/sewing ledger.
+
+This redirects compactness from a static transition formula toward a recursive
+state law. Because the exact class-level `g` solution has zero holonomy around
+every tested growth diamond, it may be an integrable connection generated by a
+state potential or durable archive update. That is also the sharper database
+analogy: an operation need not carry a closed formula for all consequences if
+a compact event-sourced state update makes transaction composition consistent.
+The next gate should test this coboundary representation before expanding the
+feature vocabulary or attempting stage 9.
+
+## The normalized response is a global coboundary
+
+The exact quotient graph through stage-9 children has 30,458 joint states and
+118,927 edges. Integrating the normalized response `r_e=q_e/Z_parent` encounters
+88,470 states with independent incoming paths. Every first-log, second-log and
+full rational comparison agrees exactly. There are also no normalization
+ambiguities under the joint archive quotient. The local sewing identities do
+therefore integrate to a genuine state potential.
+
+This does not yet solve compression. Linear archive populations, linear causal
+state features and population-quadratic state features all fail exact fits for
+the first two logarithmic potential coefficients. But the potential is sparse:
+only 561/586 states are active and the two value alphabets have sizes 13/17.
+
+The database analogy is now precise. Strong microscopic consistency was not
+the dispensable constraint; the unnecessary assumption was statelessness. A
+durable potential state makes all update orders consistent. The remaining
+question is whether that state is compact. The next test should minimize a
+finite-state transducer on the 17 second-log levels using intrinsic read/update
+types. Stage 9 remains a persistence target only after such a rule is found.
+
+## The exact potential has a four-scalar finite-state interface
+
+The finite-state gate passes non-tautologically.  On all 65,461 distinct marked
+transitions, the current `(L1,L2)` potential level and
+
+```text
+(f, intrinsic read-core size, new-region Hasse-edge count, joint-reader count)
+```
+
+determine both `g` and the next potential level with zero conflicts.  Exhaustive
+ablation of all 512 subsets of the predeclared ten scalar incidence reads finds
+no deterministic interface with fewer than four features.  Twenty-one
+four-feature subsets pass; the displayed one has the smallest raw alphabet,
+with 84 symbols, 34 observed action classes and 142 realized transition rows.
+
+This replaces the 15,934-class read lookup with a small recursive transaction
+interface.  Static formula extraction failed because the quadratic response is
+stateful: it depends on durable consistency metadata plus a coarse event type.
+The event-sourcing analogy has therefore become an exact construction rather
+than only an interpretation.
+
+The current Mealy minimization gives ten blocks from 24 observed potential-pair
+levels, but 15 of those levels are stage-9 children with no outgoing transitions
+in the present graph and hence merge into one terminal block.  The safe memory
+claim remains 24 levels through this horizon.  The next decisive gate is to
+The size coordinate here is the spectator-reduced read core, not global birth
+stage.  It is nevertheless potentially unbounded, so a stationary coding gate
+was required before stage-9 extrapolation.
+
+## A signed-Z6 stationary code survives the full ledger
+
+The preregistered stationary screen tests 15,750 fully bounded reductions of
+the 21 minimal raw interfaces and finds no exact pass.  Its closest candidate
+has only two conflicting keys: signed mod 3 aliases `f=-1` and `f=-4`, while
+geometric count variation at fixed `f` leaves the output unchanged.
+
+That collision motivates a separately labeled post-hoc Chinese-remainder
+code, combining parity and the native ternary sector.  The signed-Z6 follow-up
+passes exactly:
+
+```text
+memory:  (L1,L2)
+input:   sign(f), |f| mod 6,
+         boundary present?, new-Hasse parity,
+         joint-reader zero?, joint-reader count mod 3
+output:  g, next L1, next L2
+
+observed input symbols      47
+realized transition rows   108
+marked transitions      65,461
+conflicts                    0.
+```
+
+There are 142 passing signed-Z6 encodings and no passing signless-Z6 encoding.
+The direction of reader current is therefore essential; a cyclic residue alone
+does not suffice.  This is structurally consonant with the earlier exponent-2
+degeneracy: parity alone erases orientation, while the qutrit archive supplies
+the ternary character sector.  Their signed product retains the information
+needed by the quadratic compatibility response without retaining unbounded
+counts.
+
+This is a candidate, not yet a derivation.  Z6 was inferred from the stage-8
+failure and must be tested independently.  Moreover the compact stage-7 law
+for `f` does not extend unchanged through stage 8, so the signed-Z6 symbol is
+not yet generated by an all-depth first-order rule.  The next clean gate is to
+close that first-order channel: determine whether durable memory plus bounded
+local incidence predicts the signed-Z6 sector of `f`.  Only then should the
+much larger joint stage-9 `(f,g)` extension be attempted.
+
+## A bounded operation frontier closes exact first-order growth
+
+The direct modular-persistence hope fails: the old quadratic reader-current
+formula has 429 exact and 429 signed-Z6 mismatches against the selected stage-8
+`f`.  Durable potential memory plus aggregate incidence nearly succeeds but
+leaves eight exact-`f` keys ambiguous.  Those ambiguities are resolved by
+retaining the distribution of local causal operation types rather than further
+totals.
+
+For every post-archive event, record four bounded fields:
+
+```text
+joint-reader bit, new-Hasse-in parity,
+new-Hasse-out parity, boundary incidence mod 3.
+```
+
+Take the histogram of these operation types with multiplicities modulo 6.
+Then
+
+```text
+(L1, mod-6 operation histogram) -> (f, next L1)
+```
+
+is deterministic on all 65,461 distinct marked transitions.  It has 265
+observed input rows and zero conflicts.  Exhaustive field ablation shows that
+all four fields are required for the full update within this register family.
+Replacing histogram multiplicities by mod 2 or mod 3 fails; only mod 6 closes.
+
+This was the point at which the event-sourcing analogy became concrete enough
+to test the stronger CRDT claim.  The next gate compared histogram deltas
+around every two-birth diamond; its negative result is recorded below.
+
+## The CRDT merge fails; the complete bounded transducer passes
+
+The proposed additive histogram state is not path independent.  On 72,881
+two-birth diamonds, 8,674 have unequal accumulated histogram deltas.  The
+reclassification correction is not determined by the local operation pair,
+even when `L1` is supplied.  The literal CRDT reading is therefore rejected.
+
+That failure clarifies rather than weakens the CST construction.  The
+histogram belongs on the input side of the dynamics and the exact potential
+pair belongs on the state side.  With those roles separated, the full update
+closes:
+
+```text
+state:  (L1,L2)
+input:  mod-6 histogram of
+        (joint reader, Hasse-in parity, Hasse-out parity,
+         boundary incidence mod 3)
+output: (f,g,next L1,next L2).
+```
+
+There are 268 observed input symbols across 65,461 transitions and zero
+conflicts.  Exhaustive testing of 279 field/modulus/output variants finds a
+unique minimal four-field complete-update model; mod 2 and mod 3 separately
+fail.  Thus bounded local incidence plus durable memory closes the complete
+first/second-order operator dynamics through stage 8.
+
+The next gate is projective persistence.  At stage 9 the interface vocabulary
+and every old transducer row must be frozen while the new locality, sewing and
+coboundary equations are solved.  New rows may be added, but no new field,
+stage label or exact read-class key is allowed.  This cleanly distinguishes a
+stationary recursive law from a finite-horizon compression.
+
+## The minimal stationary interface fails at stage 9
+
+The frozen extension covers all 27,862 canonical joint stage-9 parents and
+1,249,904 outcome occurrences.  Every one of the 268 old rows recurs and old
+rows account for 1,005,742 occurrences; 1,249 new rows are allowed.  The full
+unread-locality and normalized first-order update system is exactly consistent,
+with 635 remaining affine directions.
+
+Sequential composition is the obstruction.  On 1,331,117 stage-8-rooted
+two-birth diamonds there are 233 conflicts involving fixed rows on both arms,
+representing four distinct impossible constant equations.  Direct raw-mask
+checks confirm that the two orders yield the same final causet after newborn
+exchange.  New-row freedom cannot repair a fixed-row contradiction, so the
+four-field stationary interface is rejected before the `g/L2` solve.
+
+This preserves the stage-8 coboundary and finite-horizon transducer but removes
+their all-depth interpretation.  The next funnel is diagnostic: identify the
+smallest bounded intrinsic datum that separates the four conflict types from
+their stage-8 aliases.  A failure to find such a separator ends the finite-
+alphabet route; a separator receives one final frozen-horizon test.
+
+## Local enrichment and higher potential memory do not repair the failure
+
+The diagnostic separator census tests all 1,023 combinations of ten bounded
+read-core refinements.  No combination succeeds; even the union leaves 232 of
+233 fixed conflicts.  Using the exact canonical read class reduces the count
+but still leaves 60 immutable diamonds.  Therefore no function of the current
+Bell-local read domain can be a separator for those cases.
+
+The strongest natural memory control also fails.  Refining `(L1,L2)` by `L3`,
+`L4`, every higher polynomial coefficient, or the complete root-normalized
+coboundary polynomial leaves the same 60 conflicts.  The missing datum is not
+truncated response memory.
+
+This is a substantive narrowing.  The pair
+
+```text
+(complete response potential, exact intrinsic read class)
+```
+
+is not a Markov state for stationary decorated growth.  The only admissible
+remaining repair is a durable register whose value is causally supported in
+the accessible region—such as incidence/homology provenance—not an arbitrary
+ambient geometry label.  If no bounded supported register separates the 60
+remaining aliases, the finite-register stationary escape route should be
+closed.
+
+## Archive-connected geometry fails the supported-state gate
+
+Seven bounded archive-relative structural descriptors were tested in all 127
+nonempty subsets on the 60 exact-read/full-potential conflicts. Three
+singletons superficially pass: the modulo-six archive future profile, old
+ancestry histogram and archive-component incidence dimensions.
+
+The register-aware Bell audit reverses that apparent result. There are 120
+residual arm occurrences, and in all 120 the first newborn is absent from the
+second transition's precursor support. Both histogram fields enumerate that
+unread spectator directly. The archive-component descriptor extends outside
+the precursor in all 120 cases (and contains the intermediate newborn in 116).
+Thus archive connectivity is not causal readability; all three passes are
+dressed-up ambient clocks.
+
+No tested bounded function of the present archive-connected geometry is an
+admissible separator. The witnesses are undecorated, however, so one sharply
+defined option remains: an actual conserved incidence/homology value carried
+by a persistent readable ideal, invariant under the unread birth. The final
+finite-register gate must lift the conflict histories into that decorated
+state space rather than append further causet statistics.
+
+## The neutral decoration sector closes the stationary finite-register route
+
+The final decorated lift has an exact counterexample before any large sector
+enumeration is needed. The `Z3 x Z3` growth rule permits the identity label on
+every newborn Hasse edge. Starting from neutral charges, an identity-decorated
+birth has weight exactly one and leaves all vertex charges neutral. Therefore
+every causal history has a legal all-zero decorated lift.
+
+The gate checks both orders of all 60 residual diamonds: 120 two-birth paths
+and 240 decorated births. All 240 identity events have unit weight, neutral
+cokernel syndrome and neutral cycle character; all 60 pairs reach the same raw
+final causet under newborn exchange. The original fixed-row contradictions
+therefore survive unchanged in a reachable sector of the decorated theory.
+
+Nonzero sectors cannot repair a universal rule when the neutral sector is
+already a counterexample. No function of the present incidence charge,
+cokernel class or homology character supplies the missing causal state. The
+frozen finite-register transducer is an exact stage-8 compression but not an
+all-depth stationary law under the existing decoration rules.
+
+This does not reinstate the Surya–Sorkin no-go for decorated CST generally.
+Growing supports and fibered quantum archives remain outside its hypotheses.
+It closes only the attempt to obtain stationarity by adjoining the current
+finite conserved group value. Continuing requires new physics—an affine
+background or identity-sensitive provenance—or acceptance of a growing,
+structured causal memory.
+
+## The obstruction defines a predictive cone, not yet a canonical archive
+
+The first growing-memory construction uses no guessed register. Sixty
+stage-eight parents are marked exactly when they root one of the residual
+stage-nine conflicts, and exact backward partition refinement asks which
+earlier histories have different Bell-local futures relative to that terminal
+predicate. All 60 roots lie in one complete-potential block.
+
+For the bounded four-field mod-six response alphabet, baseline/refined class
+counts at stages four through eight are
+
+```text
+baseline     1, 3, 7, 22, 9
+refined      1, 5, 16, 32, 10.
+```
+
+Hence the obstruction adds `0,2,9,10,1` predictive classes across the backward
+cone. Both partitions are exactly lumpable on 4,871 canonical support
+transitions. This is the first derived history refinement demanded by the
+failure rather than appended by hand.
+
+The exact-read control prevents overinterpretation. Its baseline partition
+already separates all 5, 32 and 243 joint states at stages five, six and seven;
+the obstruction adds nothing there. The menu of complete reads is effectively
+a causet identifier, while the bounded dynamical alphabet remains genuinely
+compressive. Predictive dimension is therefore relative to a physical
+observation algebra and cannot yet be compared to Fibonacci fusion rank.
+
+The next bridge should type the bounded predictive fibers by the independently
+derived six-state qualitative-support automaton. Closure of that typed quotient
+would select a finite control base without using the full exact-read menu;
+conditioned Hankel/CP rank can then test whether the quantum fibers themselves
+grow.
+
+## The whole-causet six-type base is trivial after marking the archive
+
+The proposed typed-fiber bridge fails its analytical precheck. Every marked
+joint state from stage four through nine is structural type `T4`: counts
+`1,5,32,243,2315,27862`. The fixed `K2,2` archive permanently makes the whole
+order multi-root and mixed, so importing the unmarked six-type automaton would
+produce a one-type base and a tautological closure test.
+
+The induced post-archive order gives the useful correction. It progresses from
+`T1` at stage five to all six types by stage eight; stage-eight populations are
+`103,87,77,1581,70,397`. But the induced order forgets old-to-new boundary
+attachments and hence archive readability. It is diagnostic, not yet a
+physical control base.
+
+The next object must be derived afresh as an archive-relative support type:
+post-archive qualitative order together with a canonical boundary-attachment
+class. Only an exact marked-growth lumpability proof can license predictive
+fibers over that base.
+
+## A minimal archive-relative quotient survives the first nontrivial gate
+
+The boundary vocabulary was frozen before testing and excluded response
+coefficients, potentials, exact read identities, stage labels and predictive
+class numbers. Five nested action alphabets were audited. Every one-step state
+type fails support lumpability. After two-step refinement, however, the
+minimal `shape_support` alphabet passes both support and canonical-transition
+multiplicity closure through parent stage seven.
+
+Its 25 birth colors are the product of the five qualitative newborn shapes
+with the five `K2,2` old-precursor orbits. The highest tested layer contains
+243 states but only 223 types: 203 singletons and 20 genuine doublets. Every
+doublet has the same colored child-type support and multiplicities. The
+shape-only control still passes support closure but fails eight multiplicity
+classes, identifying the archive-support orbit as dynamically necessary.
+Conversely, adding direct old parents, boundary exposure and explicit reader
+profiles only over-refines the quotient and is unnecessary at this horizon.
+
+The raw marked graph contains 118,927 completion-chart edge records; canonical
+deduplication gives exactly the certified transducer's 65,461 transitions.
+The result is unchanged, and direct reconstruction of every one-step signature
+through stage nine disagrees with the cached representation zero times.
+
+This licenses a provisional typed predictive-fiber cross, but it is not an
+all-stage theorem. At stage eight the candidate remains substantially
+compressed (662 types for 2,315 states). Computing one additional genuine
+future layer is the decisive persistence test for stage-eight closure.
+
+## The typed structural fiber exists, but the response cross saturates
+
+Crossing the 60-root obstruction with the 25-color archive-relative base gives
+a clean binary structural fiber. At stage seven the base/refined counts are
+`223/233`; ten base types split in two. At stage eight they are `662/707`;
+45 base types split in two. No obstruction fiber has dimension greater than
+two. The 60 marked roots occupy 55 base types, of which 45 also contain
+unmarked states and therefore genuinely split.
+
+That attractive result does not survive the response-conditioning gate as a
+compressed dynamical memory. Adding the bounded response action and exact
+`(f,g)` output to the structural transition labels already changes the stage
+seven baseline from 223 to all 243 states. The exact-read control gives the
+same saturation. Hence the bounded response alphabet, conditioned on this
+near-exact two-step base, is already a causet identifier at the highest
+nonterminal layer. There is no residual degeneracy there for the obstruction
+to refine.
+
+The structural quotient remains valid, and its obstruction fiber is an exact
+finite-horizon fact. But the proposed typed response-predictive bridge fails:
+it does not license a conditioned Hankel or CP-rank claim. This may be a
+small-stage effect—the stage-eight base still has 662 types for 2,315 states—
+but deciding that requires a genuine stage-ten future layer, not terminal
+padding. A cheaper alternative is to search for an analytically coarser,
+all-stage archive type before paying that computational cost.
+
+## Internal observers see a public center with quantum fibers
+
+The failed predictive-fiber route was replaced by an operator-algebraic
+question posed entirely on the already-certified retained-record instrument.
+At a fixed cut, the operational algebra is a direct sum over the nine public
+`Z3 x Z3` outcomes. The public projectors form its center, while the occupied
+archive and live-interface spaces form noncommutative matrix fibers.
+
+This split is stable under exact blocking. The center pullback
+
+```text
+Delta(P_H) = sum_(A+B=H) P_A tensor P_B
+```
+
+is a unital projector homomorphism and is coassociative with zero residual.
+Including block grade gives the associative 27-sector ledger `(H,n mod 3)`;
+a fixed-grade cut occupies nine of those sectors. The archive ranks are
+especially sharp:
+
+```text
+one event          nine rank-1 fibers,
+two-event block    nine rank-7 fibers,
+four-event block   nine rank-9 fibers.
+```
+
+Thus blocking leaves the classical center fixed while filling the coherent
+`M9` archive. The live qutrit is noncommutative (Weyl commutator norm `3`).
+The operational record pinching is an exact conditional expectation. A
+hypothetical superobserver allowed arbitrary off-diagonal record operations
+would instead have a full matrix algebra with scalar center, but the existing
+dynamics does not select such a read: coherent record erasure has normalized
+coarse gauge range `3.25875`.
+
+This is an architecture theorem for the retained-record model, not yet a
+claim that Bell causality alone forces a universal classical/quantum cut.
+It also corrects an important temptation: the hidden archive is not classical
+because it is old or buried. It remains quantum.
+
+## Repeatable causal facts force the classical branch
+
+The observer interpretation has a one-line analytical core. If a pure record
+flag can be copied isometrically to an additional future reader, preservation
+of the overlap `c` between two flags requires
+
+```text
+c = c^2.
+```
+
+Distinct repeatable facts therefore have `c=0` and are orthogonal. In the
+model, copying the nine public flags to two disjoint future readers has zero
+order defect, so the public algebra is exactly the broadcastable classical
+branch. The mixed-state no-broadcasting criterion supplies the complementary
+test: jointly broadcastable density operators must commute. For the two-event
+instrument, all `36/36` pairs of conditional `M9` archive states are
+noncommuting, with commutator norms from `0.0401983` to `0.119455`. They cannot
+form a shared classical record.
+
+The resulting cut is operational and causal:
+
+```text
+stable, redundantly readable public fact  -> commutative center,
+noncommuting retained/interface data      -> quantum fiber.
+```
+
+It is not an age, burial or collapse rule. The remaining foundational gap is
+now isolated: the present instrument realizes perfect public readability,
+but CST plus Bell causality has not yet been proved to require it for every
+admissible decorated dynamics.
+
+## Public operation logs do not reconstruct the exact access core
+
+The first internal reconstruction conjecture fails. An observer was given its
+block grade and the public log of every archive-reading operation; unread
+births emitted nothing. To remove natural birth-order information, the primary
+log retained only an unordered histogram of operation types.
+
+The 28-symbol logical-access-port log leaves 22 codes compatible with more
+than one dependency-closed access core. Adding precursor data does not help.
+The 93-symbol causal-dependency morphism and the 141-symbol source-aware
+morphism reduce the failure to two ambiguous codes, but do not remove it.
+Keeping the full sequential operation order leaves exactly the same two
+ambiguities. Both occur at stage seven after a single readable operation.
+
+Only the 143-symbol absolute source/target-component control reconstructs all
+117 cores. That is not an observer theorem: it inserts the hidden access state
+into the public operation label. The 282-symbol transition-identity control
+also passes, as it must.
+
+The desirable half of the conjecture does hold strongly. Public codes alias
+many ambient marked causets—up to 131 at stage seven—so unread environmental
+geometry is not accidentally encoded. But the public log also omits two real
+distinctions in the exact dependency core.
+
+Consequently an internal observer does not reconstruct its microscopic causal
+access core from classical records alone. The physically appropriate object
+is now an **observer-relative causal quotient**: two cores are equivalent when
+no allowed future public/interface experiment distinguishes them. That
+quotient should be derived from the legal process algebra rather than repaired
+with larger historical labels.
+
+## The operational quotient depends on the read algebra
+
+The two residual stage-seven aliases were frozen before adding any future
+data. The marked graph was then extended by one genuine growth layer to 3,533
+stage-eight states. No terminal class was padded onto those targets, and the
+future labels excluded exact source and target component identities.
+
+The result is a sharp fork. If the next output exposes only the 28-symbol
+logical access port, neither historical pair separates. At the same cut, the
+117 exact access cores collapse to 36 one-probe support classes. Thus the
+microscopic access core genuinely over-resolves a minimal public observer.
+
+If the output instead exposes the causal-dependency morphism, both pairs
+separate. Each pair has two outputs exclusive to one core and four exclusive
+to the other, and all 117 access cores have distinct next-output support.
+Adding source context changes nothing. This separation is not caused by
+inserting component numbers, but it is conditional on declaring the richer
+morphism descriptor readable.
+
+Therefore there is no observer quotient independent of the observer algebra:
+
+```text
+minimal logical read       -> 36 one-probe classes from 117 cores,
+causal-dependency read     -> 117 one-probe classes from 117 cores.
+```
+
+This is support-level, one-step distinguishability, not yet a probability-level
+or all-depth bisimulation theorem. More importantly, it relocates the crux.
+Further enlargement of the historical feature alphabet cannot decide which
+quotient is physical. The next gate must derive the admissible read algebra
+from the dynamics—most naturally by asking whether the distinguishing
+causal-dependency outputs become stable, orthogonal, repeatably broadcastable
+records under legal growth. If they do not, they are mathematical descriptors
+of the hidden fiber rather than observer facts.
+
+## The richer causal-dependency read is not a public fact
+
+The broadcast gate rejects the 117-class interpretation for the existing
+instrument. The certified birth isometry writes one of nine orthogonal public
+flags `H in Z3 x Z3`; it does not write the causal-dependency tuple. Through
+the genuine stage-eight extension there are 619 such tuples. For two different
+tuples with the same `H`, the actual record-state overlap is one and the trace
+distance is zero. The public copier therefore broadcasts `H` but carries no
+information about which causal tuple occurred.
+
+This is not repaired by granting the earlier logical-port log as an additional
+orthogonal record hypothesis. There are 80 logical-port classes at the tested
+horizon, every one aliases at least two causal-dependency tuples, and the
+largest aliases 53. Nor is the tuple generally recoverable from the resulting
+access state: 442 of 1,096 target access cores are compatible with multiple
+preceding causal tuples.
+
+The failure is also nonstationary. The causal-dependency alphabet grows by
+parent stage as
+
+```text
+2, 14, 93, 619.
+```
+
+A counterfactual register with 619 orthogonal basis flags—at least six
+qutrits—could of course be copied to disjoint readers. But the existing growth
+map never writes that register, and its required dimension has not stabilized.
+Adding it would be a new decoration, not a consequence of the retained-record
+dynamics or CST.
+
+Hence the causal-dependency tuple is external classification metadata, not an
+internal observer fact. The 36-class logical-port quotient remains admissible
+only conditional on the explicit logical-operation-log hypothesis; it is not
+yet derived from the nine certified `H` flags, and it is not an all-depth fixed
+point. The clean next object is therefore the operational quotient of the
+strictly certified record algebra itself: `H`, public grade, and the presence
+or absence of an actual read. Probability-level refinement should be added
+only after the support quotient is known.
+
+## Certified support collapses; probabilities require the missing law
+
+For the strictly certified algebra the one-step support calculation is
+immediate and exact. Every one of the 347 stage-seven marked states, and every
+one of the 117 access cores, admits both readable and unread births. At the
+interior retained-record point every readable birth has positive support for
+all nine orthogonal `H` outcomes. Consequently the certified one-step support
+quotient contains exactly one class.
+
+The first probability control shows why a structural core is nevertheless not
+the observer's state. Under the fully defined uniform scalar law, the eight
+length-three public `R/N` histories give eight distinct probabilities for the
+next read. Each history represents a posterior belief over 22 to 131 hidden
+marked states. Sixteen of the 117 exact access components contain states with
+different next-read probabilities; one component contains 38 such values.
+Thus even the dependency-closed access core is not a stochastic lump. The
+internal predictive state is a belief over hidden growth states conditioned on
+the public record, not a microscopic core label.
+
+The five nonuniform CSG controls cannot be evaluated at the genuine next cut
+without adding data. They specify `t0` through `t6`, while stage-seven growth
+requires `t7`. Extrapolating geometric, prime or digit patterns would be a new
+choice, not a result. The full decorated probability process is even less
+determined: it also requires the live qutrit state, local sharpness and the
+remaining relative-response coefficients.
+
+This prevents a false probabilistic quotient from being fitted. The remaining
+problem is now sharply dynamical rather than taxonomic: select an all-stage CSG
+coupling sequence and the compatible quantum response from composition,
+blocking, covariance and positivity. Only then should the certified public
+record be converted into observer-relative predictive states.

@@ -1,0 +1,256 @@
+{
+  "experiment": "character-twisted propagator cylinder gate",
+  "candidate": "T|h,c>=chi_c(h)|h,c> on h,c in Z3^2; fixed-c blocks are diagonal holonomy cylinders",
+  "cylinder_consistency": {
+    "maximum_unitarity_residual": 1.1397225222810654e-16,
+    "maximum_character_gluing_residual": 6.497413668604471e-16,
+    "maximum_orientation_reversal_residual": 6.473657049138937e-16,
+    "maximum_cycle_inversion_covariance_residual": 0.0,
+    "maximum_gauge_residual_inherited": 6.955527313080394e-16,
+    "maximum_tree_extension_phase_residual": 0.0,
+    "local_spectator_operator_Schmidt_ranks": [
+      1
+    ],
+    "entangling_spectator_negative_control_Schmidt_rank": 3,
+    "O6_original_minimum_eigenvalue": -5.554997533076375e-16,
+    "minimum_phase_dressed_O6_eigenvalue": -5.554997533076375e-16,
+    "maximum_O6_cylinder_pullback_residual": 3.3962110943735815e-16,
+    "passes": true
+  },
+  "phase_classification": {
+    "normalized_cube_root_functions_tested": 6561,
+    "multiplicative_solutions": 9,
+    "solutions": [
+      {
+        "exponents": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matching_characters": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "matching_characters": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "matching_characters": [
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "matching_characters": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1
+        ],
+        "matching_characters": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          1,
+          2,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "matching_characters": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        "matching_characters": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0
+        ],
+        "matching_characters": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2
+        ],
+        "matching_characters": [
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "every_solution_is_one_character": true,
+    "causal_dual_orbit_sizes": [
+      1,
+      2,
+      6
+    ],
+    "interpretation": "cylinder/fusion consistency classifies the allowed phases as the nine characters but does not select one character"
+  },
+  "full_81_sector_candidate_T": {
+    "dimension": 81,
+    "T_cubed_identity_residual": 1.2519816037736372e-15,
+    "twist_exponent_counts": {
+      "0": 33,
+      "1": 24,
+      "2": 24
+    },
+    "matches_D_Z3_squared_candidate_counts": true
+  },
+  "causal_origin_audit": {
+    "K2,2_order_preserving_vertex_automorphisms": 4,
+    "induced_H1_actions": [
+      "+1",
+      "-1",
+      "-1",
+      "+1"
+    ],
+    "nontrivial_character_cylinders_equal_to_an_actual_automorphism": 0,
+    "minimum_frobenius_distance_to_actual_automorphism": {
+      "(0, 0)": 0.0,
+      "(0, 1)": 3.9999999999999996,
+      "(0, 2)": 4.0,
+      "(1, 0)": 4.0,
+      "(1, 1)": 4.0,
+      "(1, 2)": 4.0,
+      "(2, 0)": 4.0,
+      "(2, 1)": 3.9999999999999996,
+      "(2, 2)": 3.9999999999999996
+    },
+    "interpretation": "actual causal relabellings preserve or reverse the cycle; none realizes the nontrivial diagonal phase cylinder"
+  },
+  "decision": {
+    "twisted_propagator_is_a_consistent_positive_local_cylinder": true,
+    "cylinder_consistency_selects_character_transport": true,
+    "cylinder_consistency_selects_a_unique_nontrivial_character": false,
+    "full_candidate_T_has_correct_D_Z3_squared_spectrum": true,
+    "candidate_T_is_realized_by_a_K2,2_causal_automorphism": false,
+    "character_transport_is_proved_to_be_topological_spin": false,
+    "physical_Dehn_twist_or_ribbon_framing_is_present": false,
+    "quantum_double_claim_upgraded": false
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: all 6561 normalized phase functions, all characters and all causal automorphisms are finite exact tests",
+    "observable_well_defined": "FLAG: the character cylinder is well-defined, but no causet operation currently supplies a framed Dehn twist",
+    "smuggled_assumption": "FLAG: identifying Aharonov-Bohm Wilson transport with dyon topological spin is precisely the missing ribbon axiom",
+    "algorithm_artifact": "CLEAN: all gluing, reversal, automorphism and spectator cases are exhausted",
+    "effect_size": "CLEAN: consistency is exact and the causal-origin obstruction is discrete",
+    "simplest_alternative": "FLAG: a lawful inserted Wilson phase explains every passing cylinder identity without emergent topological spin",
+    "falsifiability": "CLEAN: an actual causal cylinder whose induced operator equals the nontrivial T block would reverse the verdict",
+    "action": "STOP the ribbon claim; a framing/twist record or new causal cobordism is required"
+  }
+}
