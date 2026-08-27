@@ -1,0 +1,1888 @@
+{
+  "gate": "raw_Q_Kt_exact_face_durability",
+  "scope": "five-sector resolved-newborn support carrier and all normalized four-/three-sector face restrictions",
+  "carrier_guard": {
+    "correct_carrier": "support M72 with F/P/Q/R typed births",
+    "old_chain_V_D4_harness_reused": false,
+    "reason": "the earlier applicability gate proved the carriers nonisomorphic"
+  },
+  "uniform_weight_audits": [
+    {
+      "visibility": 0.0,
+      "parent_minimum_eigenvalue": 0.2,
+      "parent_maximum_eigenvalue": 0.2,
+      "parent_coisometry_residual": 0.0,
+      "spectrally_inferred_visibility": 0.0,
+      "spectral_low": 0.19999999999999998,
+      "spectral_high": 0.19999999999999998,
+      "maximum_one_step_cylinder_residual": 0.0,
+      "maximum_one_step_visibility_residual": 0.0,
+      "maximum_two_step_path_residual": 0.0,
+      "maximum_two_step_expected_residual": 5.551115123125783e-17,
+      "faces": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.0,
+          "inferred_visibility_max": 0.0,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.0,
+          "inferred_visibility_max": 0.0,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.0,
+          "inferred_visibility_max": 0.0,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.0,
+          "inferred_visibility_max": 0.0,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.0,
+          "inferred_visibility_max": 0.0,
+          "visibility_residual": 0.0
+        }
+      ],
+      "two_step_faces": [
+        {
+          "target_face": [
+            "A",
+            "F",
+            "P"
+          ],
+          "omitted_sectors": [
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "R"
+          ],
+          "omitted_sectors": [
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "A",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "F"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        }
+      ]
+    },
+    {
+      "visibility": 0.25,
+      "parent_minimum_eigenvalue": 0.14999999999999938,
+      "parent_maximum_eigenvalue": 0.4000000000000006,
+      "parent_coisometry_residual": 0.0,
+      "spectrally_inferred_visibility": 0.24999999999999997,
+      "spectral_low": 0.15,
+      "spectral_high": 0.39999999999999997,
+      "maximum_one_step_cylinder_residual": 6.938893903907228e-18,
+      "maximum_one_step_visibility_residual": 5.551115123125783e-17,
+      "maximum_two_step_path_residual": 0.0,
+      "maximum_two_step_expected_residual": 5.551115123125783e-17,
+      "faces": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 6.938893903907228e-18,
+          "inferred_visibility_min": 0.24999999999999994,
+          "inferred_visibility_max": 0.24999999999999994,
+          "visibility_residual": 5.551115123125783e-17
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 6.938893903907228e-18,
+          "inferred_visibility_min": 0.24999999999999994,
+          "inferred_visibility_max": 0.24999999999999994,
+          "visibility_residual": 5.551115123125783e-17
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 6.938893903907228e-18,
+          "inferred_visibility_min": 0.24999999999999994,
+          "inferred_visibility_max": 0.24999999999999994,
+          "visibility_residual": 5.551115123125783e-17
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "cylinder_residual": 6.938893903907228e-18,
+          "inferred_visibility_min": 0.24999999999999994,
+          "inferred_visibility_max": 0.24999999999999994,
+          "visibility_residual": 5.551115123125783e-17
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "cylinder_residual": 6.938893903907228e-18,
+          "inferred_visibility_min": 0.24999999999999994,
+          "inferred_visibility_max": 0.24999999999999994,
+          "visibility_residual": 5.551115123125783e-17
+        }
+      ],
+      "two_step_faces": [
+        {
+          "target_face": [
+            "A",
+            "F",
+            "P"
+          ],
+          "omitted_sectors": [
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "R"
+          ],
+          "omitted_sectors": [
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "A",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "F"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 1.3877787807814457e-17,
+          "route_two_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 0.0
+        }
+      ]
+    },
+    {
+      "visibility": 0.5,
+      "parent_minimum_eigenvalue": 0.09999999999999944,
+      "parent_maximum_eigenvalue": 0.600000000000001,
+      "parent_coisometry_residual": 0.0,
+      "spectrally_inferred_visibility": 0.5,
+      "spectral_low": 0.10000000000000003,
+      "spectral_high": 0.6000000000000001,
+      "maximum_one_step_cylinder_residual": 1.3877787807814457e-17,
+      "maximum_one_step_visibility_residual": 1.1102230246251565e-16,
+      "maximum_two_step_path_residual": 0.0,
+      "maximum_two_step_expected_residual": 5.551115123125783e-17,
+      "faces": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 1.3877787807814457e-17,
+          "inferred_visibility_min": 0.4999999999999999,
+          "inferred_visibility_max": 0.4999999999999999,
+          "visibility_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 1.3877787807814457e-17,
+          "inferred_visibility_min": 0.4999999999999999,
+          "inferred_visibility_max": 0.4999999999999999,
+          "visibility_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 1.3877787807814457e-17,
+          "inferred_visibility_min": 0.4999999999999999,
+          "inferred_visibility_max": 0.4999999999999999,
+          "visibility_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "cylinder_residual": 1.3877787807814457e-17,
+          "inferred_visibility_min": 0.4999999999999999,
+          "inferred_visibility_max": 0.4999999999999999,
+          "visibility_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "cylinder_residual": 1.3877787807814457e-17,
+          "inferred_visibility_min": 0.4999999999999999,
+          "inferred_visibility_max": 0.4999999999999999,
+          "visibility_residual": 1.1102230246251565e-16
+        }
+      ],
+      "two_step_faces": [
+        {
+          "target_face": [
+            "A",
+            "F",
+            "P"
+          ],
+          "omitted_sectors": [
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "R"
+          ],
+          "omitted_sectors": [
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "A",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "F"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 2.7755575615628914e-17,
+          "route_two_expected_residual": 2.7755575615628914e-17,
+          "two_route_residual": 0.0
+        }
+      ]
+    },
+    {
+      "visibility": 0.75,
+      "parent_minimum_eigenvalue": 0.049999999999999316,
+      "parent_maximum_eigenvalue": 0.8000000000000008,
+      "parent_coisometry_residual": 0.0,
+      "spectrally_inferred_visibility": 0.75,
+      "spectral_low": 0.05000000000000002,
+      "spectral_high": 0.8,
+      "maximum_one_step_cylinder_residual": 0.0,
+      "maximum_one_step_visibility_residual": 0.0,
+      "maximum_two_step_path_residual": 0.0,
+      "maximum_two_step_expected_residual": 5.551115123125783e-17,
+      "faces": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.75,
+          "inferred_visibility_max": 0.75,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.75,
+          "inferred_visibility_max": 0.75,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.75,
+          "inferred_visibility_max": 0.75,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.75,
+          "inferred_visibility_max": 0.75,
+          "visibility_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "cylinder_residual": 0.0,
+          "inferred_visibility_min": 0.75,
+          "inferred_visibility_max": 0.75,
+          "visibility_residual": 0.0
+        }
+      ],
+      "two_step_faces": [
+        {
+          "target_face": [
+            "A",
+            "F",
+            "P"
+          ],
+          "omitted_sectors": [
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "R"
+          ],
+          "omitted_sectors": [
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "A",
+            "R"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "Q"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "P"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "F"
+          ],
+          "direct_expected_residual": 5.551115123125783e-17,
+          "route_one_expected_residual": 0.0,
+          "route_two_expected_residual": 0.0,
+          "two_route_residual": 0.0
+        }
+      ]
+    },
+    {
+      "visibility": 1.0,
+      "parent_minimum_eigenvalue": -9.37312583102821e-16,
+      "parent_maximum_eigenvalue": 1.0000000000000013,
+      "parent_coisometry_residual": 0.0,
+      "spectrally_inferred_visibility": 1.0,
+      "spectral_low": 3.2572791044684323e-19,
+      "spectral_high": 1.0,
+      "maximum_one_step_cylinder_residual": 2.7755575615628914e-17,
+      "maximum_one_step_visibility_residual": 2.220446049250313e-16,
+      "maximum_two_step_path_residual": 0.0,
+      "maximum_two_step_expected_residual": 5.551115123125783e-17,
+      "faces": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 2.7755575615628914e-17,
+          "inferred_visibility_min": 0.9999999999999998,
+          "inferred_visibility_max": 0.9999999999999998,
+          "visibility_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 2.7755575615628914e-17,
+          "inferred_visibility_min": 0.9999999999999998,
+          "inferred_visibility_max": 0.9999999999999998,
+          "visibility_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "cylinder_residual": 2.7755575615628914e-17,
+          "inferred_visibility_min": 0.9999999999999998,
+          "inferred_visibility_max": 0.9999999999999998,
+          "visibility_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "cylinder_residual": 2.7755575615628914e-17,
+          "inferred_visibility_min": 0.9999999999999998,
+          "inferred_visibility_max": 0.9999999999999998,
+          "visibility_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "cylinder_residual": 2.7755575615628914e-17,
+          "inferred_visibility_min": 0.9999999999999998,
+          "inferred_visibility_max": 0.9999999999999998,
+          "visibility_residual": 2.220446049250313e-16
+        }
+      ],
+      "two_step_faces": [
+        {
+          "target_face": [
+            "A",
+            "F",
+            "P"
+          ],
+          "omitted_sectors": [
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "F",
+            "R"
+          ],
+          "omitted_sectors": [
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "omitted_sectors": [
+            "A",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "P",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "P"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        },
+        {
+          "target_face": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "omitted_sectors": [
+            "A",
+            "F"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_one_expected_residual": 5.551115123125783e-17,
+          "route_two_expected_residual": 5.551115123125783e-17,
+          "two_route_residual": 0.0
+        }
+      ]
+    }
+  ],
+  "unequal_weight_control": {
+    "weights": {
+      "A": 1.0,
+      "F": 2.0,
+      "P": 3.0,
+      "Q": 5.0,
+      "R": 7.0
+    },
+    "audits": [
+      {
+        "visibility": 0.0,
+        "parent_minimum_eigenvalue": 0.05555555555555555,
+        "maximum_one_step_cylinder_residual": 5.551115123125783e-17,
+        "maximum_one_step_visibility_residual": 0.0,
+        "maximum_two_step_path_residual": 1.1102230246251565e-16,
+        "maximum_two_step_expected_residual": 1.1102230246251565e-16
+      },
+      {
+        "visibility": 0.25,
+        "parent_minimum_eigenvalue": 0.046147563143248235,
+        "maximum_one_step_cylinder_residual": 5.551115123125783e-17,
+        "maximum_one_step_visibility_residual": 1.1102230246251565e-16,
+        "maximum_two_step_path_residual": 1.1102230246251565e-16,
+        "maximum_two_step_expected_residual": 1.1102230246251565e-16
+      },
+      {
+        "visibility": 0.5,
+        "parent_minimum_eigenvalue": 0.031527545762011555,
+        "maximum_one_step_cylinder_residual": 1.1102230246251565e-16,
+        "maximum_one_step_visibility_residual": 2.220446049250313e-16,
+        "maximum_two_step_path_residual": 1.1102230246251565e-16,
+        "maximum_two_step_expected_residual": 2.220446049250313e-16
+      },
+      {
+        "visibility": 0.75,
+        "parent_minimum_eigenvalue": 0.015933883309633863,
+        "maximum_one_step_cylinder_residual": 1.1102230246251565e-16,
+        "maximum_one_step_visibility_residual": 3.3306690738754696e-16,
+        "maximum_two_step_path_residual": 1.1102230246251565e-16,
+        "maximum_two_step_expected_residual": 2.220446049250313e-16
+      },
+      {
+        "visibility": 1.0,
+        "parent_minimum_eigenvalue": -7.000048928311694e-16,
+        "maximum_one_step_cylinder_residual": 1.1102230246251565e-16,
+        "maximum_one_step_visibility_residual": 4.440892098500626e-16,
+        "maximum_two_step_path_residual": 1.1102230246251565e-16,
+        "maximum_two_step_expected_residual": 3.3306690738754696e-16
+      }
+    ]
+  },
+  "analytical_theorem": {
+    "uniform_effect": "E_t^(n)=((1-t)/n) I_n tensor I72 + t |Omega_n><Omega_n| tensor I72",
+    "eigenvalues": {
+      "parallel_multiplicity_72": "(1+(n-1)t)/n",
+      "perpendicular_multiplicity_72_times_n_minus_1": "(1-t)/n"
+    },
+    "normalized_face_restriction": "E_t^(n) restricted to m sectors, divided by retained mass m/n, equals E_t^(m)",
+    "all_stage_positive_interval": "0 <= t <= 1",
+    "negative_control": "t=-0.1 first fails positivity at n=12",
+    "above_one_control": "t=1.1 fails positivity at n=2"
+  },
+  "all_stage_controls": [
+    {
+      "visibility": -0.1,
+      "stages_2_to_20_all_positive": false,
+      "first_failing_stage": 12,
+      "rows": [
+        {
+          "stage": 2,
+          "parallel_eigenvalue": 0.45,
+          "perpendicular_eigenvalue": 0.55,
+          "positive": true
+        },
+        {
+          "stage": 3,
+          "parallel_eigenvalue": 0.26666666666666666,
+          "perpendicular_eigenvalue": 0.3666666666666667,
+          "positive": true
+        },
+        {
+          "stage": 4,
+          "parallel_eigenvalue": 0.175,
+          "perpendicular_eigenvalue": 0.275,
+          "positive": true
+        },
+        {
+          "stage": 5,
+          "parallel_eigenvalue": 0.12,
+          "perpendicular_eigenvalue": 0.22000000000000003,
+          "positive": true
+        },
+        {
+          "stage": 6,
+          "parallel_eigenvalue": 0.08333333333333333,
+          "perpendicular_eigenvalue": 0.18333333333333335,
+          "positive": true
+        },
+        {
+          "stage": 7,
+          "parallel_eigenvalue": 0.05714285714285713,
+          "perpendicular_eigenvalue": 0.15714285714285717,
+          "positive": true
+        },
+        {
+          "stage": 8,
+          "parallel_eigenvalue": 0.03749999999999999,
+          "perpendicular_eigenvalue": 0.1375,
+          "positive": true
+        },
+        {
+          "stage": 9,
+          "parallel_eigenvalue": 0.022222222222222216,
+          "perpendicular_eigenvalue": 0.12222222222222223,
+          "positive": true
+        },
+        {
+          "stage": 10,
+          "parallel_eigenvalue": 0.009999999999999998,
+          "perpendicular_eigenvalue": 0.11000000000000001,
+          "positive": true
+        },
+        {
+          "stage": 11,
+          "parallel_eigenvalue": 0.0,
+          "perpendicular_eigenvalue": 0.1,
+          "positive": true
+        },
+        {
+          "stage": 12,
+          "parallel_eigenvalue": -0.00833333333333334,
+          "perpendicular_eigenvalue": 0.09166666666666667,
+          "positive": false
+        },
+        {
+          "stage": 13,
+          "parallel_eigenvalue": -0.015384615384615398,
+          "perpendicular_eigenvalue": 0.08461538461538462,
+          "positive": false
+        },
+        {
+          "stage": 14,
+          "parallel_eigenvalue": -0.021428571428571432,
+          "perpendicular_eigenvalue": 0.07857142857142858,
+          "positive": false
+        },
+        {
+          "stage": 15,
+          "parallel_eigenvalue": -0.026666666666666675,
+          "perpendicular_eigenvalue": 0.07333333333333333,
+          "positive": false
+        },
+        {
+          "stage": 16,
+          "parallel_eigenvalue": -0.03125,
+          "perpendicular_eigenvalue": 0.06875,
+          "positive": false
+        },
+        {
+          "stage": 17,
+          "parallel_eigenvalue": -0.03529411764705883,
+          "perpendicular_eigenvalue": 0.06470588235294118,
+          "positive": false
+        },
+        {
+          "stage": 18,
+          "parallel_eigenvalue": -0.038888888888888896,
+          "perpendicular_eigenvalue": 0.061111111111111116,
+          "positive": false
+        },
+        {
+          "stage": 19,
+          "parallel_eigenvalue": -0.042105263157894736,
+          "perpendicular_eigenvalue": 0.05789473684210527,
+          "positive": false
+        },
+        {
+          "stage": 20,
+          "parallel_eigenvalue": -0.045000000000000005,
+          "perpendicular_eigenvalue": 0.05500000000000001,
+          "positive": false
+        }
+      ]
+    },
+    {
+      "visibility": 0.0,
+      "stages_2_to_20_all_positive": true,
+      "first_failing_stage": null,
+      "rows": [
+        {
+          "stage": 2,
+          "parallel_eigenvalue": 0.5,
+          "perpendicular_eigenvalue": 0.5,
+          "positive": true
+        },
+        {
+          "stage": 3,
+          "parallel_eigenvalue": 0.3333333333333333,
+          "perpendicular_eigenvalue": 0.3333333333333333,
+          "positive": true
+        },
+        {
+          "stage": 4,
+          "parallel_eigenvalue": 0.25,
+          "perpendicular_eigenvalue": 0.25,
+          "positive": true
+        },
+        {
+          "stage": 5,
+          "parallel_eigenvalue": 0.2,
+          "perpendicular_eigenvalue": 0.2,
+          "positive": true
+        },
+        {
+          "stage": 6,
+          "parallel_eigenvalue": 0.16666666666666666,
+          "perpendicular_eigenvalue": 0.16666666666666666,
+          "positive": true
+        },
+        {
+          "stage": 7,
+          "parallel_eigenvalue": 0.14285714285714285,
+          "perpendicular_eigenvalue": 0.14285714285714285,
+          "positive": true
+        },
+        {
+          "stage": 8,
+          "parallel_eigenvalue": 0.125,
+          "perpendicular_eigenvalue": 0.125,
+          "positive": true
+        },
+        {
+          "stage": 9,
+          "parallel_eigenvalue": 0.1111111111111111,
+          "perpendicular_eigenvalue": 0.1111111111111111,
+          "positive": true
+        },
+        {
+          "stage": 10,
+          "parallel_eigenvalue": 0.1,
+          "perpendicular_eigenvalue": 0.1,
+          "positive": true
+        },
+        {
+          "stage": 11,
+          "parallel_eigenvalue": 0.09090909090909091,
+          "perpendicular_eigenvalue": 0.09090909090909091,
+          "positive": true
+        },
+        {
+          "stage": 12,
+          "parallel_eigenvalue": 0.08333333333333333,
+          "perpendicular_eigenvalue": 0.08333333333333333,
+          "positive": true
+        },
+        {
+          "stage": 13,
+          "parallel_eigenvalue": 0.07692307692307693,
+          "perpendicular_eigenvalue": 0.07692307692307693,
+          "positive": true
+        },
+        {
+          "stage": 14,
+          "parallel_eigenvalue": 0.07142857142857142,
+          "perpendicular_eigenvalue": 0.07142857142857142,
+          "positive": true
+        },
+        {
+          "stage": 15,
+          "parallel_eigenvalue": 0.06666666666666667,
+          "perpendicular_eigenvalue": 0.06666666666666667,
+          "positive": true
+        },
+        {
+          "stage": 16,
+          "parallel_eigenvalue": 0.0625,
+          "perpendicular_eigenvalue": 0.0625,
+          "positive": true
+        },
+        {
+          "stage": 17,
+          "parallel_eigenvalue": 0.058823529411764705,
+          "perpendicular_eigenvalue": 0.058823529411764705,
+          "positive": true
+        },
+        {
+          "stage": 18,
+          "parallel_eigenvalue": 0.05555555555555555,
+          "perpendicular_eigenvalue": 0.05555555555555555,
+          "positive": true
+        },
+        {
+          "stage": 19,
+          "parallel_eigenvalue": 0.05263157894736842,
+          "perpendicular_eigenvalue": 0.05263157894736842,
+          "positive": true
+        },
+        {
+          "stage": 20,
+          "parallel_eigenvalue": 0.05,
+          "perpendicular_eigenvalue": 0.05,
+          "positive": true
+        }
+      ]
+    },
+    {
+      "visibility": 0.5,
+      "stages_2_to_20_all_positive": true,
+      "first_failing_stage": null,
+      "rows": [
+        {
+          "stage": 2,
+          "parallel_eigenvalue": 0.75,
+          "perpendicular_eigenvalue": 0.25,
+          "positive": true
+        },
+        {
+          "stage": 3,
+          "parallel_eigenvalue": 0.6666666666666666,
+          "perpendicular_eigenvalue": 0.16666666666666666,
+          "positive": true
+        },
+        {
+          "stage": 4,
+          "parallel_eigenvalue": 0.625,
+          "perpendicular_eigenvalue": 0.125,
+          "positive": true
+        },
+        {
+          "stage": 5,
+          "parallel_eigenvalue": 0.6,
+          "perpendicular_eigenvalue": 0.1,
+          "positive": true
+        },
+        {
+          "stage": 6,
+          "parallel_eigenvalue": 0.5833333333333334,
+          "perpendicular_eigenvalue": 0.08333333333333333,
+          "positive": true
+        },
+        {
+          "stage": 7,
+          "parallel_eigenvalue": 0.5714285714285714,
+          "perpendicular_eigenvalue": 0.07142857142857142,
+          "positive": true
+        },
+        {
+          "stage": 8,
+          "parallel_eigenvalue": 0.5625,
+          "perpendicular_eigenvalue": 0.0625,
+          "positive": true
+        },
+        {
+          "stage": 9,
+          "parallel_eigenvalue": 0.5555555555555556,
+          "perpendicular_eigenvalue": 0.05555555555555555,
+          "positive": true
+        },
+        {
+          "stage": 10,
+          "parallel_eigenvalue": 0.55,
+          "perpendicular_eigenvalue": 0.05,
+          "positive": true
+        },
+        {
+          "stage": 11,
+          "parallel_eigenvalue": 0.5454545454545454,
+          "perpendicular_eigenvalue": 0.045454545454545456,
+          "positive": true
+        },
+        {
+          "stage": 12,
+          "parallel_eigenvalue": 0.5416666666666666,
+          "perpendicular_eigenvalue": 0.041666666666666664,
+          "positive": true
+        },
+        {
+          "stage": 13,
+          "parallel_eigenvalue": 0.5384615384615384,
+          "perpendicular_eigenvalue": 0.038461538461538464,
+          "positive": true
+        },
+        {
+          "stage": 14,
+          "parallel_eigenvalue": 0.5357142857142857,
+          "perpendicular_eigenvalue": 0.03571428571428571,
+          "positive": true
+        },
+        {
+          "stage": 15,
+          "parallel_eigenvalue": 0.5333333333333333,
+          "perpendicular_eigenvalue": 0.03333333333333333,
+          "positive": true
+        },
+        {
+          "stage": 16,
+          "parallel_eigenvalue": 0.53125,
+          "perpendicular_eigenvalue": 0.03125,
+          "positive": true
+        },
+        {
+          "stage": 17,
+          "parallel_eigenvalue": 0.5294117647058824,
+          "perpendicular_eigenvalue": 0.029411764705882353,
+          "positive": true
+        },
+        {
+          "stage": 18,
+          "parallel_eigenvalue": 0.5277777777777778,
+          "perpendicular_eigenvalue": 0.027777777777777776,
+          "positive": true
+        },
+        {
+          "stage": 19,
+          "parallel_eigenvalue": 0.5263157894736842,
+          "perpendicular_eigenvalue": 0.02631578947368421,
+          "positive": true
+        },
+        {
+          "stage": 20,
+          "parallel_eigenvalue": 0.525,
+          "perpendicular_eigenvalue": 0.025,
+          "positive": true
+        }
+      ]
+    },
+    {
+      "visibility": 1.0,
+      "stages_2_to_20_all_positive": true,
+      "first_failing_stage": null,
+      "rows": [
+        {
+          "stage": 2,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 3,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 4,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 5,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 6,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 7,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 8,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 9,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 10,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 11,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 12,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 13,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 14,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 15,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 16,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 17,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 18,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 19,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        },
+        {
+          "stage": 20,
+          "parallel_eigenvalue": 1.0,
+          "perpendicular_eigenvalue": 0.0,
+          "positive": true
+        }
+      ]
+    },
+    {
+      "visibility": 1.1,
+      "stages_2_to_20_all_positive": false,
+      "first_failing_stage": 2,
+      "rows": [
+        {
+          "stage": 2,
+          "parallel_eigenvalue": 1.05,
+          "perpendicular_eigenvalue": -0.050000000000000044,
+          "positive": false
+        },
+        {
+          "stage": 3,
+          "parallel_eigenvalue": 1.0666666666666667,
+          "perpendicular_eigenvalue": -0.03333333333333336,
+          "positive": false
+        },
+        {
+          "stage": 4,
+          "parallel_eigenvalue": 1.0750000000000002,
+          "perpendicular_eigenvalue": -0.025000000000000022,
+          "positive": false
+        },
+        {
+          "stage": 5,
+          "parallel_eigenvalue": 1.08,
+          "perpendicular_eigenvalue": -0.020000000000000018,
+          "positive": false
+        },
+        {
+          "stage": 6,
+          "parallel_eigenvalue": 1.0833333333333333,
+          "perpendicular_eigenvalue": -0.01666666666666668,
+          "positive": false
+        },
+        {
+          "stage": 7,
+          "parallel_eigenvalue": 1.0857142857142859,
+          "perpendicular_eigenvalue": -0.0142857142857143,
+          "positive": false
+        },
+        {
+          "stage": 8,
+          "parallel_eigenvalue": 1.0875000000000001,
+          "perpendicular_eigenvalue": -0.012500000000000011,
+          "positive": false
+        },
+        {
+          "stage": 9,
+          "parallel_eigenvalue": 1.088888888888889,
+          "perpendicular_eigenvalue": -0.01111111111111112,
+          "positive": false
+        },
+        {
+          "stage": 10,
+          "parallel_eigenvalue": 1.09,
+          "perpendicular_eigenvalue": -0.010000000000000009,
+          "positive": false
+        },
+        {
+          "stage": 11,
+          "parallel_eigenvalue": 1.0909090909090908,
+          "perpendicular_eigenvalue": -0.0090909090909091,
+          "positive": false
+        },
+        {
+          "stage": 12,
+          "parallel_eigenvalue": 1.0916666666666668,
+          "perpendicular_eigenvalue": -0.00833333333333334,
+          "positive": false
+        },
+        {
+          "stage": 13,
+          "parallel_eigenvalue": 1.0923076923076924,
+          "perpendicular_eigenvalue": -0.007692307692307699,
+          "positive": false
+        },
+        {
+          "stage": 14,
+          "parallel_eigenvalue": 1.092857142857143,
+          "perpendicular_eigenvalue": -0.00714285714285715,
+          "positive": false
+        },
+        {
+          "stage": 15,
+          "parallel_eigenvalue": 1.0933333333333335,
+          "perpendicular_eigenvalue": -0.006666666666666672,
+          "positive": false
+        },
+        {
+          "stage": 16,
+          "parallel_eigenvalue": 1.09375,
+          "perpendicular_eigenvalue": -0.0062500000000000056,
+          "positive": false
+        },
+        {
+          "stage": 17,
+          "parallel_eigenvalue": 1.0941176470588236,
+          "perpendicular_eigenvalue": -0.005882352941176476,
+          "positive": false
+        },
+        {
+          "stage": 18,
+          "parallel_eigenvalue": 1.0944444444444446,
+          "perpendicular_eigenvalue": -0.00555555555555556,
+          "positive": false
+        },
+        {
+          "stage": 19,
+          "parallel_eigenvalue": 1.0947368421052632,
+          "perpendicular_eigenvalue": -0.005263157894736847,
+          "positive": false
+        },
+        {
+          "stage": 20,
+          "parallel_eigenvalue": 1.0950000000000002,
+          "perpendicular_eigenvalue": -0.0050000000000000044,
+          "positive": false
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "Kt_segment_positive": true,
+    "all_five_one_step_faces_pass": true,
+    "all_ten_two_step_faces_are_path_independent": true,
+    "unequal_positive_weights_pass": true,
+    "visibility_is_spectrally_observable": true,
+    "visibility_preserved_exactly": true,
+    "dynamics_selects_endpoint": false,
+    "interpretation": "t is a durable global state coordinate (a discrete Hartle-Hawking datum), not a local growth coupling",
+    "next_question": "whether the decorated CST growth law fixes the positive history weights p_h; Q_raw and cylinder consistency do not"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The face-restriction identity and two eigenvalues decide durability before the matrix census."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "For uniform weights t is the gauge-invariant spectral gap; for unequal weights it is recovered from transported off-diagonal block singular values."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Only Q_raw, its existing K_t segment, and normalized support-face restriction are used; no decohering channel is added."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "Every face and both orders of every two-step restriction are exhausted, with unequal weights."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Visibility is preserved exactly, not statistically or approximately."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The result is identified as an exchangeable Gram identity, not claimed as emergent dynamics."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Any face changing t, any path defect, or loss of positivity on 0<=t<=1 would reject durability."
+    }
+  ]
+}

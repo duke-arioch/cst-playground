@@ -1,0 +1,316 @@
+{
+  "model_family": "M(s,mu,tau)",
+  "parameter_domain": {
+    "s": "positive transitive-percolation rate",
+    "mu": "normalized masses on eight causal payload orbits (seven-simplex)",
+    "tau": "[0,1] recorded/coherent global evaluation coordinate"
+  },
+  "support_CSG": {
+    "rows": [
+      {
+        "s": "1/10",
+        "full_to_partial_ratio": "1/10",
+        "next_birth_full_type_probability": "1/16",
+        "fixed_final_natural_order_weight": "1/120",
+        "path_numerator_spread": "0"
+      },
+      {
+        "s": "1/4",
+        "full_to_partial_ratio": "1/4",
+        "next_birth_full_type_probability": "1/7",
+        "fixed_final_natural_order_weight": "1/120",
+        "path_numerator_spread": "0"
+      },
+      {
+        "s": "1/2",
+        "full_to_partial_ratio": "1/2",
+        "next_birth_full_type_probability": "1/4",
+        "fixed_final_natural_order_weight": "1/120",
+        "path_numerator_spread": "0"
+      },
+      {
+        "s": "1",
+        "full_to_partial_ratio": "1",
+        "next_birth_full_type_probability": "2/5",
+        "fixed_final_natural_order_weight": "1/120",
+        "path_numerator_spread": "0"
+      },
+      {
+        "s": "2",
+        "full_to_partial_ratio": "2",
+        "next_birth_full_type_probability": "4/7",
+        "fixed_final_natural_order_weight": "1/120",
+        "path_numerator_spread": "0"
+      },
+      {
+        "s": "4",
+        "full_to_partial_ratio": "4",
+        "next_birth_full_type_probability": "8/11",
+        "fixed_final_natural_order_weight": "1/120",
+        "path_numerator_spread": "0"
+      }
+    ],
+    "DGC_path_independence_all_rates": true,
+    "conditional_order_weight_parameter_independent": true,
+    "geometry_type_probability_parameter_independent": false
+  },
+  "Qraw_and_evaluation_state": {
+    "maximum_Q_coisometry_residual": 1.1102230246251565e-16,
+    "minimum_K_tau_eigenvalue": -1.4150003977845598e-16,
+    "maximum_subset_cylinder_residual": 3.3306690738754696e-16,
+    "coherence_controls": [
+      {
+        "weights": "uniform_3",
+        "tau": 0.0,
+        "max_off_diagonal": 0.0
+      },
+      {
+        "weights": "uniform_3",
+        "tau": 0.25,
+        "max_off_diagonal": 0.08333333333333333
+      },
+      {
+        "weights": "uniform_3",
+        "tau": 0.5,
+        "max_off_diagonal": 0.16666666666666666
+      },
+      {
+        "weights": "uniform_3",
+        "tau": 0.75,
+        "max_off_diagonal": 0.25
+      },
+      {
+        "weights": "uniform_3",
+        "tau": 1.0,
+        "max_off_diagonal": 0.3333333333333333
+      },
+      {
+        "weights": "uniform_4",
+        "tau": 0.0,
+        "max_off_diagonal": 0.0
+      },
+      {
+        "weights": "uniform_4",
+        "tau": 0.25,
+        "max_off_diagonal": 0.0625
+      },
+      {
+        "weights": "uniform_4",
+        "tau": 0.5,
+        "max_off_diagonal": 0.125
+      },
+      {
+        "weights": "uniform_4",
+        "tau": 0.75,
+        "max_off_diagonal": 0.1875
+      },
+      {
+        "weights": "uniform_4",
+        "tau": 1.0,
+        "max_off_diagonal": 0.25
+      },
+      {
+        "weights": "uniform_5",
+        "tau": 0.0,
+        "max_off_diagonal": 0.0
+      },
+      {
+        "weights": "uniform_5",
+        "tau": 0.25,
+        "max_off_diagonal": 0.049999999999999996
+      },
+      {
+        "weights": "uniform_5",
+        "tau": 0.5,
+        "max_off_diagonal": 0.09999999999999999
+      },
+      {
+        "weights": "uniform_5",
+        "tau": 0.75,
+        "max_off_diagonal": 0.15
+      },
+      {
+        "weights": "uniform_5",
+        "tau": 1.0,
+        "max_off_diagonal": 0.19999999999999998
+      },
+      {
+        "weights": "unequal_5",
+        "tau": 0.0,
+        "max_off_diagonal": 0.0
+      },
+      {
+        "weights": "unequal_5",
+        "tau": 0.25,
+        "max_off_diagonal": 0.08216777476527244
+      },
+      {
+        "weights": "unequal_5",
+        "tau": 0.5,
+        "max_off_diagonal": 0.16433554953054488
+      },
+      {
+        "weights": "unequal_5",
+        "tau": 0.75,
+        "max_off_diagonal": 0.24650332429581734
+      },
+      {
+        "weights": "unequal_5",
+        "tau": 1.0,
+        "max_off_diagonal": 0.32867109906108977
+      }
+    ],
+    "Q_and_cylinder_identities_parameter_independent": true,
+    "branch_coherence_parameter_independent": false
+  },
+  "payload_decoupling": {
+    "tested_orbit_states": {
+      "uniform": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "ascending": [
+        0.027777777777777776,
+        0.05555555555555555,
+        0.08333333333333333,
+        0.1111111111111111,
+        0.1388888888888889,
+        0.16666666666666666,
+        0.19444444444444445,
+        0.2222222222222222
+      ],
+      "two_orbit": [
+        0.7,
+        0.3,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "geometry_probability_spread_across_payload_states": 0.0,
+    "payload_orbit_0_probability_range": [
+      0.027777777777777776,
+      0.7
+    ],
+    "no_backreaction_geometry_is_payload_independent": true,
+    "payload_observables_are_state_dependent": true
+  },
+  "continuum_control": {
+    "rows": [
+      {
+        "s": "1/10",
+        "p": "1/11",
+        "bounds": [
+          {
+            "N": 128,
+            "ordering_fraction_lower_bound": 0.0
+          },
+          {
+            "N": 1024,
+            "ordering_fraction_lower_bound": 0.7849462365591398
+          },
+          {
+            "N": 8192,
+            "ordering_fraction_lower_bound": 0.9731412525943108
+          }
+        ]
+      },
+      {
+        "s": "1/4",
+        "p": "1/5",
+        "bounds": [
+          {
+            "N": 128,
+            "ordering_fraction_lower_bound": 0.6850393700787402
+          },
+          {
+            "N": 1024,
+            "ordering_fraction_lower_bound": 0.9608993157380255
+          },
+          {
+            "N": 8192,
+            "ordering_fraction_lower_bound": 0.9951165913807838
+          }
+        ]
+      },
+      {
+        "s": "1/2",
+        "p": "1/3",
+        "bounds": [
+          {
+            "N": 128,
+            "ordering_fraction_lower_bound": 0.905511811023622
+          },
+          {
+            "N": 1024,
+            "ordering_fraction_lower_bound": 0.9882697947214076
+          },
+          {
+            "N": 8192,
+            "ordering_fraction_lower_bound": 0.9985349774142351
+          }
+        ]
+      },
+      {
+        "s": "1",
+        "p": "1/2",
+        "bounds": [
+          {
+            "N": 128,
+            "ordering_fraction_lower_bound": 0.968503937007874
+          },
+          {
+            "N": 1024,
+            "ordering_fraction_lower_bound": 0.9960899315738025
+          },
+          {
+            "N": 8192,
+            "ordering_fraction_lower_bound": 0.9995116591380784
+          }
+        ]
+      },
+      {
+        "s": "2",
+        "p": "2/3",
+        "bounds": [
+          {
+            "N": 128,
+            "ordering_fraction_lower_bound": 0.9881889763779528
+          },
+          {
+            "N": 1024,
+            "ordering_fraction_lower_bound": 0.998533724340176
+          },
+          {
+            "N": 8192,
+            "ordering_fraction_lower_bound": 0.9998168721767794
+          }
+        ]
+      }
+    ],
+    "analytic_statement": "for every fixed p>0, E[ordering fraction] >= 1-2(1-p)/(p^2(N-1)) -> 1",
+    "fixed_positive_rate_has_non_minkowski_dense_limit": true
+  },
+  "robust_predictions": [
+    "DGC gives uniform natural-order weights conditional on the fixed support causet",
+    "Q_raw is a coisometry for arbitrary positive branch weights",
+    "K_tau is positive and preserves tau under every tested cylinder restriction",
+    "payload preparation cannot affect geometry when backreaction is absent",
+    "every fixed positive transitive-percolation rate tends to a dense ordered limit"
+  ],
+  "parameter_sensitive_predictions": [
+    "relative probabilities of different support geometries depend on s",
+    "resolved payload-read probabilities depend on mu",
+    "off-diagonal history coherence depends on tau and vanishes at tau=0"
+  ],
+  "verdict": "The minimal family is internally closed on the certified support and its cylinders, but its robust continuum prediction is wrong for a manifoldlike universe and its quantum sector does not backreact on geometry."
+}

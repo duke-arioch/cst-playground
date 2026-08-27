@@ -1,0 +1,510 @@
+{
+  "experiment": "minimal seven-event timelike Wilson continuation",
+  "causet": {
+    "relation": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "hasse_edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "cap_event": 6,
+    "cap_strict_past": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "cap_precursor_edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "precursor_incidence_kernel_dimension": 1,
+    "spectator_tail_vertices": [
+      2,
+      3
+    ],
+    "linear_extension_count": 50,
+    "tail_before_cap_extensions": 32,
+    "tail_after_cap_extensions": 18,
+    "geometry_branches": {
+      "core_cap": {
+        "description": "event 6 above the Wilson square; tail remains incomparable",
+        "relation": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "hasse_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "maximal_events": [
+          3,
+          6
+        ],
+        "precursor": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "precursor_incidence_kernel_dimension": 1
+      },
+      "full_cap": {
+        "description": "event 6 above the entire six-event parent",
+        "relation": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "hasse_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "maximal_events": [
+          6
+        ],
+        "precursor": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "precursor_incidence_kernel_dimension": 1
+      },
+      "nonisomorphic_certificate": "The core cap has two maximal events; the full cap has one."
+    }
+  },
+  "wilson_read": {
+    "cycle_coefficients": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "wilson_values": 9,
+    "durable_ledger_records": 9,
+    "public_boundary_records": 1
+  },
+  "binary_geometry_instrument": {
+    "witness_choice": {
+      "p_zero": 0.75,
+      "p_nonzero": 0.25
+    },
+    "explicit_status": "model choice, not symmetry-derived",
+    "branch_identification": {
+      "selected": "core cap above Wilson square only",
+      "rejected": "full cap above Wilson square and external tail",
+      "scope": "This is a normalized two-move toy sector at the chosen six-event parent, not yet a normalization over every possible causal-set birth."
+    },
+    "minimum_effect_eigenvalue": 0.25,
+    "normalization_residual": 1.1102230246251565e-16,
+    "gl2_covariance_residual": 0.0,
+    "precursor_automorphism_count": 4,
+    "precursor_cycle_signs": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "precursor_automorphism_residual": 0.0,
+    "external_tail_bell_residual": 0.0,
+    "external_tail_scope": "A nonzero tail label is visible cut flux, not an unread spectator. The zero residual proves this chosen Wilson instrument is independent of that additional legal read.",
+    "branch_probability_response": 0.5,
+    "retained_record_schmidt_values": [
+      0.9872521839630758,
+      0.15916383150746646
+    ],
+    "retained_record_schmidt_rank": 2
+  },
+  "symmetry_classification": {
+    "gl2_matrix_count": 48,
+    "gl2_diagonal_effect_orbits": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "gl2_scalar_branch_parameter_count": 2,
+    "translation_diagonal_effect_orbits": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "translation_scalar_branch_parameter_count": 1,
+    "binary_translation_invariance_residual": 0.4999999999999999,
+    "nine_outcome_normalization_residual": 0.0,
+    "nine_outcome_translation_covariance_residual": 0.0,
+    "interpretation": "Linear covariance permits a zero/nonzero Wilson contrast but does not select its two probabilities. Full cycle-translation invariance scalarizes a binary geometry branch. A covariant nine-outcome read survives, but its outcomes are decoration tags unless a new equivariant geometry map is supplied."
+  },
+  "tests": {
+    "relation_is_transitively_closed": true,
+    "hasse_edges_match_minimal_cap": true,
+    "cap_strict_past_is_exact_wilson_square": true,
+    "precursor_has_one_incidence_cycle": true,
+    "both_geometry_branches_have_timelike_wilson_read": true,
+    "two_cap_branches_are_nonisomorphic": true,
+    "nine_hidden_ledgers_share_one_public_boundary": true,
+    "cycle_is_before_cap_in_every_linear_extension": true,
+    "tail_is_genuine_precursor_complement_order_variable": true,
+    "binary_instrument_is_positive_and_normalized": true,
+    "binary_response_is_gl2_covariant": true,
+    "binary_response_is_precursor_automorphism_invariant": true,
+    "external_tail_does_not_change_register_bell_ratio": true,
+    "nonconstant_binary_response_breaks_translation_invariance": true,
+    "translation_covariant_nine_outcome_instrument_is_normalized": true,
+    "retained_binary_record_entangles_with_wilson_memory": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "The strict-past incidence rank and finite symmetry orbits are exact."
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "The Wilson class is a durable precursor-ledger observable; public boundary remains blind."
+    },
+    "3_smuggled_assumption": {
+      "status": "FLAG_EXPOSED",
+      "note": "The witness probabilities 3/4 and 1/4 demonstrate existence but are not derived."
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "The cycle precedes the cap in every linear extension; the tail crosses it both ways without changing ratios."
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "The example response is exactly 1/2 and the retained branch has Schmidt rank two."
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "This is a legal Wilson-conditioned model, not a claim that symmetry selects the coupling."
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "Failure of positivity, Bell ratios, DGC order controls, or precursor containment would reject the construction."
+    }
+  },
+  "conclusion": {
+    "existence": "Seven events suffice for an intrinsically timelike, positive, normalized, Bell-local Wilson-conditioned continuation.",
+    "nonuniqueness": "The causal and symmetry axioms do not select its binary rate. Full translation invariance would remove the response.",
+    "recommended_interpretation": "Within the retained Wilson-ledger architecture, cycle shifts change a measurable Wilson coordinate and are physical state changes, not gauge identifications. Treating them as gauge would quotient away the quantum memory just established.",
+    "next_gate": "Adopt the physical-sector reading provisionally, embed the two explicit cap moves into a normalized census of every birth from the six-event parent, and then test repeated caps and cylinder consistency."
+  }
+}

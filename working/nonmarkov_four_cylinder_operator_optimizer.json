@@ -1,0 +1,72 @@
+{
+  "gate": "fail",
+  "scope": "ten-child public-null invariant-orbital sector",
+  "family": "percolation_0.7",
+  "D4_histories": 132283,
+  "D4_refoliation_generator_count": 3,
+  "D4_relative_endpoint_orbits": 21595,
+  "conditional_normalization_residual": 3.3306690738754696e-16,
+  "candidate_orbitals": 96234,
+  "sparse_operator_nonzeros": 1852620,
+  "CGLS_iterations": 6000,
+  "polish_CGLS_iterations": 4359,
+  "relative_solve_residual": 4.2161248215693886e-15,
+  "reference_orbital_objective": 137032.73878093064,
+  "projection_distance_squared": 576246271.3387384,
+  "maximum_D3_cylinder_recovery_residual": 3.182461177995543e-15,
+  "maximum_D4_public_endpoint_probability_residual": 0.0,
+  "D4_generator_invariance_residual": 0.0,
+  "exact_joint_lift_found": true,
+  "nonzero_D4_perturbation_entries": 1366365,
+  "D3_epsilon_NPT": 0.0018370642257318072,
+  "estimated_sign_specific_D4_epsilon_PSD": 0.000219406769093136,
+  "estimated_threshold_ratio": 8.372869412027992,
+  "strict_PSD_NPT_interval_found": false,
+  "spectral": {
+    "iterations": 240,
+    "estimated_minimum_eigenvalue": -4557.744522346573,
+    "estimated_maximum_eigenvalue": 7200.285054541314,
+    "minimum_Ritz_residual": 3.726581587117219e-25,
+    "maximum_Ritz_residual": 1.3525627453049984e-15
+  },
+  "diagnostic_caveat": "Lanczos is a converged primal diagnostic, not an interval-arithmetic PSD certificate.",
+  "global_optimality_caveat": "The weighted CGLS phase reached its iteration cap and the exactness polish changes its objective, so this is a feasible conditional-reference primal, not a certified Frobenius optimum and not an adverse-eigenvalue optimum.",
+  "sparse_lift_cache": "nonmarkov_four_cylinder_optimized_lift.npz",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The equality-constrained quadratic projection is derived analytically before the sparse solve."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The verdict uses the sign-specific CSG-whitened operator eigenvalue and exact public cylinder effects."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Frobenius proximity is labelled a search heuristic, not a dynamical postulate."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "Constraint residuals and the independent Lanczos spectrum test the constructed operator, not CGLS behavior."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The adverse eigenvalue is normalized to the inherited D3 NPT threshold."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "Closeness to the conditional lift is not itself interpreted as physics; only feasibility and positivity matter."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A threshold ratio at or above one falsifies this primal construction."
+    }
+  ]
+}

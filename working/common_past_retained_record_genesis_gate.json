@@ -1,0 +1,249 @@
+{
+  "experiment": "common-past retained-record genesis gate",
+  "premortem": {
+    "analytical_first": "rank/nullity and provenance identities are exact; the census only tests finite sewing and transfer",
+    "observable": "same final keyed decorated relation for DGC; retained-record and cylinder offdiagonals reported separately",
+    "no_new_assumption": "existing read-local instrument, existing Wilson fraction, existing CSG families, and existing classified cylinder only",
+    "artifact_control": "all peer orders and all compatible two-key joins",
+    "effect_size": "exact dimensions and algebraic residuals",
+    "alternative_explanation": "a diagonal retained record is treated as the classical control",
+    "falsifier": "write DGC failure rejects local record formation; zero scalar genesis nullity rejects the claim that the write alone solves activation"
+  },
+  "record_write": {
+    "cycle": {
+      "vertices": 4,
+      "Hasse_edges": 4,
+      "incidence_rank_mod_3": 3,
+      "incidence_kernel_dimension": 1
+    },
+    "instrument_lambdas": 11,
+    "probe_states": 9,
+    "outcomes": 9,
+    "peer_spectator_ideals": 7,
+    "DGC_instances": 24948,
+    "maximum_isometry_residual": 9.992007223045434e-16,
+    "maximum_pulled_effect_residual": 2.775557648159893e-16,
+    "maximum_probability_sum_residual": 8.881784197001252e-16,
+    "maximum_write_DGC_residual": 3.469446951953614e-18,
+    "final_decorated_mismatches": 0,
+    "worst_case": {
+      "lambda": 1.0,
+      "probe": 2,
+      "family": "percolation_1.4",
+      "spectator": [
+        0,
+        1,
+        2
+      ],
+      "outcome": [
+        0,
+        2
+      ],
+      "write_then_spectator": 0.011487000600137187,
+      "spectator_then_write": 0.011487000600137184
+    },
+    "pass": true,
+    "interpretation": "The orthogonal record write is a rectangular isometry and its outcome probabilities multiply the ordinary CSG diamond equally on both peer orders when the spectator acts identically on the read-local cycle register."
+  },
+  "keyed_provenance": {
+    "keys_exhausted": 2,
+    "outcomes_per_key": 9,
+    "states": 100,
+    "pair_instances": 10000,
+    "compatible_pairs": 784,
+    "conflict_pairs": 9216,
+    "associativity_instances": 4096,
+    "commutativity_failures": 0,
+    "associativity_failures": 0,
+    "idempotence_failures": 0,
+    "key_renaming_failures": 0,
+    "aggregate_histogram_collision_confirmed": true,
+    "bounded_payload_not_bounded_total_memory": true,
+    "pass": true,
+    "interpretation": "Compatible immutable event-keyed records form a join-semilattice; same-key/different-outcome writes are rejected as conflicts. The payload is bounded per event, while total provenance is not."
+  },
+  "mature_common_past_kernel": {
+    "root_events": 7,
+    "root_ideals": 10,
+    "record_event": 4,
+    "responsive_archives": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "all_responsive_archives_contain_record": true,
+    "record_reading_ideals_equal_responsive_family": true,
+    "responsive_diamonds_with_repetition": 27,
+    "DGC_instances": 972,
+    "DGC_failures": 0,
+    "maximum_probability_DGC_residual": 1.3877787807814457e-17,
+    "maximum_amplitude_DGC_residual": 2.7755575615628914e-17,
+    "final_relation_mismatches": 0,
+    "Bell_instances": 8640,
+    "Bell_failures": 0,
+    "maximum_Bell_residual": 0.0,
+    "maximum_normalization_residual": 2.220446049250313e-16,
+    "bare_automorphisms": 4,
+    "bare_automorphisms_moving_record_key": 0,
+    "decorated_automorphisms": 4,
+    "decorated_family_failures": 0,
+    "rank_rows": [
+      {
+        "family": "percolation_0.2",
+        "geometry_record_amplitude_rank": 2,
+        "singular_values": [
+          1.9223974355099709,
+          0.30992703433445973,
+          0.0
+        ]
+      },
+      {
+        "family": "percolation_0.7",
+        "geometry_record_amplitude_rank": 2,
+        "singular_values": [
+          2.6432053199604217,
+          0.4261349764727938,
+          0.0
+        ]
+      },
+      {
+        "family": "percolation_1.4",
+        "geometry_record_amplitude_rank": 2,
+        "singular_values": [
+          2.852622149195953,
+          0.4598969528600937,
+          1.1947610467290643e-16
+        ]
+      },
+      {
+        "family": "generic_positive",
+        "geometry_record_amplitude_rank": 2,
+        "singular_values": [
+          2.371649946152667,
+          0.38235508470473334,
+          9.542248619389613e-17
+        ]
+      }
+    ],
+    "pass": true,
+    "interpretation": "Once the complete three-archive family exists above the keyed write, the old constant-total Wilson kernel transfers exactly and retains geometry-record rank two."
+  },
+  "nullity_and_genesis": {
+    "strict_scalar_genesis_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "strict_scalar_genesis_rank": 3,
+    "strict_scalar_genesis_nullity": 0,
+    "mature_orbit_class_normalization_matrix": [
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "mature_normalized_tangent_dimension": 2,
+    "record_blind_tangent_dimension": 1,
+    "physical_record_geometry_contrast_dimension": 1,
+    "contrast_basis": [
+      1.0,
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "contrast_normalization_residual": 0.0,
+    "conditional_mature_direction_exists": true,
+    "scalar_genesis_direction_exists": false,
+    "verdict": "The mature parent has one genuine zero/nonzero-record geometry contrast after quotienting record-blind redistribution, but the successively appearing scalar archive family still has nullity zero.  A common-past outcome record does not by itself preallocate a geometry-choice carrier."
+  },
+  "interference": {
+    "read_local_labels_match_cylinder_labels": true,
+    "physical_retained_fine_history_maximum_offdiagonal": 0.0,
+    "canonical_write_outcome_probabilities": [
+      0.11111111111111112,
+      0.11111111111111112,
+      0.1111111111111111,
+      0.11111111111111112,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.11111111111111112,
+      0.1111111111111111
+    ],
+    "canonical_write_orbit_expectations": [
+      1.0,
+      1.3877787807814457e-17,
+      0.0
+    ],
+    "canonical_write_zero_expectation_orbits": [
+      1,
+      2
+    ],
+    "canonical_write_selects_unique_overlap_orbit": false,
+    "separate_finite_scale_kernel": {
+      "scale": 0.57,
+      "lambda": 0.2,
+      "selected_orbit": 2,
+      "normalization_residual": 0.0,
+      "minimum_eigenvalue": 0.0,
+      "cross_record_offdiagonal": 0.0,
+      "within_same_record_order_offdiagonal": 0.1183917154110597,
+      "covariance_residual": 1.3398990599157998e-18,
+      "geometry_marginal_residual_from_half_identity": 5.721958498152797e-17
+    },
+    "instrument_alone_selects_nonclassical_cylinder": false,
+    "compatibility_not_derivation": true,
+    "interpretation": "The common orthogonal record kills interference between different outcomes but not necessarily between later alternatives sharing the same outcome.  The existing finite-scale cylinder kernel is compatible with that block structure, yet the canonical write has a uniform outcome marginal and does not uniquely select its overlap orbit."
+  },
+  "gates": {
+    "retained_record_write_is_covariant": true,
+    "keyed_provenance_is_exact_join": true,
+    "fixed_postwrite_joint_kernel_passes": true,
+    "mature_physical_backreaction_dimension_is_one": true,
+    "strict_scalar_genesis_is_repaired": false,
+    "write_instrument_selects_coherent_cylinder": false,
+    "separate_cylinder_is_compatible_with_common_record": true
+  },
+  "decision": "partial pass: covariant keyed record formation and the mature rank-two Wilson kernel coexist above a common-past write, but the existing instrument alone neither opens a scalar genesis direction nor selects the nonclassical cylinder overlap"
+}

@@ -1,0 +1,124 @@
+{
+  "phase": "analytical_lift_precheck",
+  "D3_histories": 4018,
+  "D4_histories": 132283,
+  "D4_children_minimum": 14,
+  "D4_children_maximum": 88,
+  "D4_refoliation_generator_count": 3,
+  "D4_relative_endpoint_orbits": 21595,
+  "D4_relative_endpoint_orbit_size_minimum": 1,
+  "D4_relative_endpoint_orbit_size_maximum": 24,
+  "D3_nonzero_perturbation_entries": 4030,
+  "raw_lift_entries": 4030,
+  "averaged_lift_entries": 15113,
+  "invariant_pair_orbits_touched": 1478,
+  "maximum_touched_pair_orbit_size": 24,
+  "D4_generator_invariance_residual": 0.0,
+  "maximum_D3_cylinder_recovery_residual": 0.03954257811865355,
+  "automatic_group_average_is_exact_lift": false,
+  "targeted_invariant_lift": {
+    "candidate_orbitals": 4436,
+    "sparse_operator_nonzeros": 65737,
+    "CGLS_iterations": 821,
+    "relative_solve_residual": 0.7040953700388172,
+    "maximum_D3_cylinder_recovery_residual": 0.03864653837395177,
+    "D4_generator_invariance_residual": 0.0,
+    "nonzero_D4_perturbation_entries": 70036,
+    "exact_lift_found": false,
+    "maximum_D4_public_endpoint_probability_residual": 0.038646538371395846,
+    "public_endpoint_probability_invariant": false,
+    "PSD_NPT_row_bound_screen": [
+      {
+        "family": "percolation_0.2",
+        "D3_epsilon_NPT": 0.0025940434834628586,
+        "D4_certified_epsilon_PSD": 4.11789246312279e-06,
+        "threshold_ratio": 629.9444452941527,
+        "D4_whitened_row_bound": 242842.66987430098
+      },
+      {
+        "family": "percolation_0.7",
+        "D3_epsilon_NPT": 0.0018370642257318072,
+        "D4_certified_epsilon_PSD": 1.9468744997911107e-05,
+        "threshold_ratio": 94.35966344666359,
+        "D4_whitened_row_bound": 51364.379168112515
+      },
+      {
+        "family": "percolation_1.4",
+        "D3_epsilon_NPT": 8.33258057572135e-05,
+        "D4_certified_epsilon_PSD": 7.905662550070971e-07,
+        "threshold_ratio": 105.40015492625025,
+        "D4_whitened_row_bound": 1264916.1201435581
+      },
+      {
+        "family": "generic_positive",
+        "D3_epsilon_NPT": 0.007040355610167959,
+        "D4_certified_epsilon_PSD": 2.478108353451395e-05,
+        "threshold_ratio": 284.10200871009033,
+        "D4_whitened_row_bound": 40353.36060294725
+      }
+    ]
+  },
+  "induced_D3_orbital_lift": {
+    "basis_size": 3977,
+    "sparse_operator_nonzeros": 71367,
+    "CGLS_iterations": 308,
+    "relative_solve_residual": 0.9008695022605618,
+    "maximum_D3_cylinder_recovery_residual": 0.05166700953358165,
+    "maximum_D4_public_endpoint_probability_residual": 0.012677135495477006,
+    "D4_generator_invariance_residual": 0.0,
+    "nonzero_D4_perturbation_entries": 70601,
+    "exact_joint_lift_found": false
+  },
+  "public_null_lift": {
+    "candidate_orbitals": 96234,
+    "sparse_operator_nonzeros": 1852620,
+    "CGLS_iterations": 3761,
+    "weighted_minimum_norm_solve": false,
+    "optimization_family": null,
+    "relative_solve_residual": 9.980511990534799e-13,
+    "maximum_D3_cylinder_recovery_residual": 2.911701539025932e-13,
+    "maximum_D4_public_endpoint_probability_residual": 0.0,
+    "D4_generator_invariance_residual": 0.0,
+    "nonzero_D4_perturbation_entries": 1262166,
+    "exact_joint_lift_found": true,
+    "PSD_NPT_row_bound_screen": [
+      {
+        "family": "percolation_0.2",
+        "D3_epsilon_NPT": 0.0025940434834628586,
+        "D4_certified_epsilon_PSD": 8.70221028598281e-06,
+        "threshold_ratio": 298.090186080799,
+        "D4_whitened_row_bound": 114913.33432964291
+      },
+      {
+        "family": "percolation_0.7",
+        "D3_epsilon_NPT": 0.0018370642257318072,
+        "D4_certified_epsilon_PSD": 8.086606794413893e-05,
+        "threshold_ratio": 22.717368018942427,
+        "D4_whitened_row_bound": 12366.126181512684
+      },
+      {
+        "family": "percolation_1.4",
+        "D3_epsilon_NPT": 8.33258057572135e-05,
+        "D4_certified_epsilon_PSD": 4.3550943819716787e-07,
+        "threshold_ratio": 191.32950620346708,
+        "D4_whitened_row_bound": 2296161.48880629
+      },
+      {
+        "family": "generic_positive",
+        "D3_epsilon_NPT": 0.007040355610167959,
+        "D4_certified_epsilon_PSD": 8.341036274564144e-05,
+        "threshold_ratio": 84.40624615957384,
+        "D4_whitened_row_bound": 11988.918008299328
+      }
+    ],
+    "balanced_absolute_bound_certificate": {
+      "family": "percolation_0.7",
+      "D3_epsilon_NPT": 0.0018370642257318072,
+      "D4_certified_epsilon_PSD": 0.00013410104734296193,
+      "threshold_ratio": 13.699104236177485,
+      "balanced_absolute_spectral_bound": 7457.063310195566,
+      "iterations": 120
+    },
+    "sparse_lift_cache": "nonmarkov_four_cylinder_public_null_lift.npz"
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "experiment": "joint Wilson archive kernel and bounded summary",
+  "verdict": "MATURED_JOINT_PASS__STRICT_GENESIS_NO_GO",
+  "scope": {
+    "pass": [
+      "one joint three-archive constant-total kernel",
+      "complete local peer DGC and BC after durable family exists",
+      "nontrivial geometry-memory rank"
+    ],
+    "fail": [
+      "recompute joint family at each current parent",
+      "strict local pairwise genesis with unread moves fixed",
+      "two additive class totals as exact CRDT union state"
+    ],
+    "assumption_boundary": "strict genesis no-go applies only when archive-completing events are Bell spectators on a matched decorated interface"
+  },
+  "metrics": {
+    "root_archive_count": 3,
+    "responsive_diamonds_with_repetition": 48,
+    "responsive_distinct_comparisons": 45,
+    "fixed_dgc_instances": 1728,
+    "fixed_dgc_failures": 0,
+    "maximum_fixed_dgc_residual": 1.734723475976807e-18,
+    "maximum_fixed_amplitude_residual": 1.3877787807814457e-17,
+    "dynamic_dgc_failures": 1584,
+    "maximum_dynamic_dgc_residual": 0.0361840518904321,
+    "maximum_dynamic_amplitude_residual": 0.10680497578710063,
+    "bc_instances_per_policy": 27540,
+    "fixed_bc_failures": 0,
+    "maximum_fixed_bc_residual": 0.0,
+    "dynamic_bc_failures": 26928,
+    "maximum_dynamic_bc_residual": 71.09485714285714,
+    "maximum_fixed_normalization_residual": 6.661338147750939e-16,
+    "maximum_dynamic_normalization_residual": 6.661338147750939e-16,
+    "maximum_fixed_archive_total_drift": 0.0,
+    "dynamic_class_odds_drift_failures": 68,
+    "maximum_dynamic_class_log_odds_drift": 3.2012671527277283,
+    "parents_with_cycle_only_family_failures": 1,
+    "cycle_only_family_automorphism_failures": 2,
+    "retained_family_automorphism_failures": 0,
+    "genesis_constraint_rank": 3,
+    "genesis_constraint_nullity": 0,
+    "genesis_constraint_determinant": 1.0,
+    "additive_summary_collision": true,
+    "joint_geometry_memory_rank": 2
+  },
+  "tests": {
+    "matured_joint_kernel_is_positive_and_normalized": true,
+    "matured_joint_kernel_sews_all_local_diamonds": true,
+    "matured_joint_kernel_passes_all_local_bc_comparisons": true,
+    "matured_archive_total_is_peer_stable": true,
+    "matured_joint_kernel_has_nontrivial_geometry_memory_rank": true,
+    "dynamic_current_family_is_rejected_by_dgc": true,
+    "dynamic_current_family_is_rejected_by_bc": true,
+    "binary_class_odds_prove_p_independent_bc_obstruction": true,
+    "strict_local_genesis_constraints_force_trivial_deformation": true,
+    "two_class_additive_summary_is_not_exact_union_state": true,
+    "retained_family_restores_decorated_covariance": true
+  },
+  "root_archives": [
+    [
+      0,
+      1,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "families": [
+    {
+      "family": "percolation_0.2",
+      "maximum_fixed_dgc_residual": 1.734723475976807e-18,
+      "maximum_dynamic_dgc_residual": 0.002009387860082304,
+      "maximum_fixed_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 31.104000000000006
+    },
+    {
+      "family": "percolation_0.7",
+      "maximum_fixed_dgc_residual": 8.673617379884035e-19,
+      "maximum_dynamic_dgc_residual": 0.012682615221110296,
+      "maximum_fixed_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 35.79471428571429
+    },
+    {
+      "family": "percolation_1.4",
+      "maximum_fixed_dgc_residual": 1.734723475976807e-18,
+      "maximum_dynamic_dgc_residual": 0.0361840518904321,
+      "maximum_fixed_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 71.09485714285714
+    },
+    {
+      "family": "generic_positive",
+      "maximum_fixed_dgc_residual": 8.673617379884035e-19,
+      "maximum_dynamic_dgc_residual": 0.0063805213838821285,
+      "maximum_fixed_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 28.313793103448283
+    }
+  ],
+  "automorphisms": [
+    {
+      "spectator": [],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        1
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        2
+      ],
+      "cycle_preserving_automorphisms": 4,
+      "cycle_only_family_failures": 2,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        4
+      ],
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 1
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        5
+      ],
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 1
+    },
+    {
+      "spectator": [
+        0,
+        2,
+        3
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 1
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 1
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 1
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 1
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_family_failures": 0,
+      "retained_family_automorphisms": 2
+    }
+  ],
+  "genesis_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "summary_collision": {
+    "duplicate_merge_inputs": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "distinct_merge_inputs": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "duplicate_union_total": 1.0,
+    "distinct_union_total": 2.0
+  },
+  "worst_cases": {
+    "fixed_dgc": {
+      "residual": 1.734723475976807e-18,
+      "family": "percolation_0.2",
+      "h": [
+        0,
+        0
+      ],
+      "pair": "() | (0, 1, 4, 5)",
+      "path_first_second": 0.005814200984034445,
+      "path_second_first": 0.005814200984034444
+    },
+    "dynamic_dgc": {
+      "residual": 0.0361840518904321,
+      "family": "percolation_1.4",
+      "h": [
+        0,
+        0
+      ],
+      "pair": "(0, 1, 4, 5) | (0, 1, 2, 3, 4)",
+      "path_first_second": 0.015076688287680039,
+      "path_second_first": 0.051260740178112135
+    },
+    "fixed_bc": {
+      "residual": 0.0,
+      "family": "percolation_0.2",
+      "h": [
+        0,
+        0
+      ],
+      "spectator": [],
+      "comparison": "() | (0, 1, 4, 5)",
+      "root_ratio": 0.9259259259259258,
+      "spectator_ratio": 0.9259259259259258
+    },
+    "dynamic_bc": {
+      "residual": 71.09485714285714,
+      "family": "percolation_1.4",
+      "h": [
+        0,
+        0
+      ],
+      "spectator": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "comparison": "(0, 1, 4, 5) | (0, 1, 2, 4, 5)",
+      "root_ratio": 14.28,
+      "spectator_ratio": 85.37485714285714
+    }
+  }
+}

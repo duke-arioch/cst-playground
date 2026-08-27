@@ -1,0 +1,1799 @@
+{
+  "experiment": "categorical Morita groupoid-convolution gate",
+  "premortem": {
+    "analytical_first": "finite linear feasibility before fitting",
+    "observable": "direct versus staged unlabeled Morita kernels",
+    "smuggled_assumption": "universal, coupling-dependent, and source-dependent weights are classified separately",
+    "algorithm_artifact": "all naturally labelled representatives through five events",
+    "effect_size": "rank, nullity, signed lower-bound residual, positivity",
+    "simplest_alternative": "endpoint bookkeeping can mimic a categorical measure",
+    "falsifier": "one positive coupling-independent diagonal weight at every size"
+  },
+  "maximum_direct_kernel_audit_residual": 5.551115123125783e-17,
+  "minimal_analytic_obstruction": {
+    "intermediate_objects": [
+      "two-antichain A",
+      "two-chain C"
+    ],
+    "pure_endpoint_equations": "w_A=1 and w_C=1",
+    "mixed_endpoint_equation": "w_A+w_C=1",
+    "contradiction": "1+1=1",
+    "endpoint_dependent_control": "pure endpoints require weight 1; the mixed endpoint requires the two channel weights to sum to 1 (for example 1/2 each)",
+    "rows": [
+      {
+        "family": "percolation_0.2",
+        "forced_antichain_weight": 1.0,
+        "forced_chain_weight": 1.0,
+        "mixed_direct_amplitude": 0.34020690871988585,
+        "mixed_staged_amplitude": 0.6804138174397717,
+        "mixed_overcount_ratio": 2.0,
+        "contradiction_residual": 0.34020690871988585
+      },
+      {
+        "family": "percolation_0.7",
+        "forced_antichain_weight": 1.0,
+        "forced_chain_weight": 1.0,
+        "mixed_direct_amplitude": 0.3774640870116164,
+        "mixed_staged_amplitude": 0.7549281740232328,
+        "mixed_overcount_ratio": 2.0,
+        "contradiction_residual": 0.3774640870116164
+      },
+      {
+        "family": "percolation_1.4",
+        "forced_antichain_weight": 1.0,
+        "forced_chain_weight": 1.0,
+        "mixed_direct_amplitude": 0.31823442326082224,
+        "mixed_staged_amplitude": 0.6364688465216445,
+        "mixed_overcount_ratio": 2.0,
+        "contradiction_residual": 0.31823442326082224
+      },
+      {
+        "family": "generic_positive",
+        "forced_antichain_weight": 1.0,
+        "forced_chain_weight": 1.0,
+        "mixed_direct_amplitude": 0.3932501865420576,
+        "mixed_staged_amplitude": 0.7865003730841154,
+        "mixed_overcount_ratio": 2.0000000000000004,
+        "contradiction_residual": 0.39325018654205773
+      }
+    ],
+    "maximum_forced_weight_residual": 0.0,
+    "maximum_overcount_ratio_residual_from_two": 4.440892098500626e-16
+  },
+  "stage_solutions": {
+    "1": {
+      "intermediate_size": 1,
+      "intermediate_orbit_count": 1,
+      "universal_coupling_independent": {
+        "equation_count": 8,
+        "variable_count": 1,
+        "rank": 1,
+        "nullity": 0,
+        "maximum_absolute_residual": 4.440892098500626e-16,
+        "relative_maximum_residual": 4.864753555590494e-16,
+        "l2_residual": 9.104505742017336e-16,
+        "minimum_weight": 1.0000000000000004,
+        "maximum_weight": 1.0000000000000004,
+        "negative_weight_count": 0,
+        "solution": [
+          1.0000000000000004
+        ],
+        "singular_values": [
+          1.9999999999999998
+        ],
+        "exact_to_tolerance": true,
+        "positive_to_tolerance": true
+      },
+      "per_family": {
+        "percolation_0.2": {
+          "equation_count": 2,
+          "variable_count": 1,
+          "rank": 1,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.0,
+          "relative_maximum_residual": 0.0,
+          "l2_residual": 0.0,
+          "minimum_weight": 1.0,
+          "maximum_weight": 1.0,
+          "negative_weight_count": 0,
+          "solution": [
+            1.0
+          ],
+          "singular_values": [
+            1.0
+          ],
+          "exact_to_tolerance": true,
+          "positive_to_tolerance": true
+        },
+        "percolation_0.7": {
+          "equation_count": 2,
+          "variable_count": 1,
+          "rank": 1,
+          "nullity": 0,
+          "maximum_absolute_residual": 2.220446049250313e-16,
+          "relative_maximum_residual": 2.895107444979072e-16,
+          "l2_residual": 2.482534153247273e-16,
+          "minimum_weight": 0.9999999999999998,
+          "maximum_weight": 0.9999999999999998,
+          "negative_weight_count": 0,
+          "solution": [
+            0.9999999999999998
+          ],
+          "singular_values": [
+            1.0
+          ],
+          "exact_to_tolerance": true,
+          "positive_to_tolerance": true
+        },
+        "percolation_1.4": {
+          "equation_count": 2,
+          "variable_count": 1,
+          "rank": 1,
+          "nullity": 0,
+          "maximum_absolute_residual": 1.1102230246251565e-16,
+          "relative_maximum_residual": 1.4536231567507431e-16,
+          "l2_residual": 1.5700924586837752e-16,
+          "minimum_weight": 0.9999999999999999,
+          "maximum_weight": 0.9999999999999999,
+          "negative_weight_count": 0,
+          "solution": [
+            0.9999999999999999
+          ],
+          "singular_values": [
+            1.0
+          ],
+          "exact_to_tolerance": true,
+          "positive_to_tolerance": true
+        },
+        "generic_positive": {
+          "equation_count": 2,
+          "variable_count": 1,
+          "rank": 1,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.0,
+          "relative_maximum_residual": 0.0,
+          "l2_residual": 0.0,
+          "minimum_weight": 1.0,
+          "maximum_weight": 1.0,
+          "negative_weight_count": 0,
+          "solution": [
+            1.0
+          ],
+          "singular_values": [
+            1.0
+          ],
+          "exact_to_tolerance": true,
+          "positive_to_tolerance": true
+        }
+      },
+      "source_dependent_coupling_independent_control": {
+        "equation_count": 8,
+        "variable_count": 1,
+        "rank": 1,
+        "nullity": 0,
+        "maximum_absolute_residual": 4.440892098500626e-16,
+        "relative_maximum_residual": 4.864753555590494e-16,
+        "l2_residual": 9.104505742017336e-16,
+        "minimum_weight": 1.0000000000000004,
+        "maximum_weight": 1.0000000000000004,
+        "negative_weight_count": 0,
+        "solution": [
+          1.0000000000000004
+        ],
+        "singular_values": [
+          1.9999999999999998
+        ],
+        "exact_to_tolerance": true,
+        "positive_to_tolerance": true
+      },
+      "orbit_rows": [
+        {
+          "canonical_key": [],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 1
+        }
+      ],
+      "cardinality_candidates": {
+        "identity": {
+          "raw_maximum_residual": 0.0,
+          "best_scalar": 1.0,
+          "scaled_maximum_residual": 0.0
+        },
+        "inverse_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.0,
+          "best_scalar": 1.0,
+          "scaled_maximum_residual": 0.0
+        },
+        "natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.0,
+          "best_scalar": 1.0,
+          "scaled_maximum_residual": 0.0
+        },
+        "inverse_sqrt_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.0,
+          "best_scalar": 1.0,
+          "scaled_maximum_residual": 0.0
+        },
+        "inverse_automorphism_order": {
+          "raw_maximum_residual": 0.0,
+          "best_scalar": 1.0,
+          "scaled_maximum_residual": 0.0
+        },
+        "automorphism_order": {
+          "raw_maximum_residual": 0.0,
+          "best_scalar": 1.0,
+          "scaled_maximum_residual": 0.0
+        }
+      }
+    },
+    "2": {
+      "intermediate_size": 2,
+      "intermediate_orbit_count": 2,
+      "universal_coupling_independent": {
+        "equation_count": 20,
+        "variable_count": 2,
+        "rank": 2,
+        "nullity": 0,
+        "maximum_absolute_residual": 0.21141014679225473,
+        "relative_maximum_residual": 0.2779058550806312,
+        "l2_residual": 0.5257370786777934,
+        "minimum_weight": 0.7307381071502285,
+        "maximum_weight": 0.8068589596210154,
+        "negative_weight_count": 0,
+        "solution": [
+          0.8068589596210154,
+          0.7307381071502285
+        ],
+        "singular_values": [
+          1.5150682166611928,
+          1.0910680839321207
+        ],
+        "exact_to_tolerance": false,
+        "positive_to_tolerance": true
+      },
+      "per_family": {
+        "percolation_0.2": {
+          "equation_count": 5,
+          "variable_count": 2,
+          "rank": 2,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.10931718802556338,
+          "relative_maximum_residual": 0.14370117553112324,
+          "l2_residual": 0.18276343758783417,
+          "minimum_weight": 0.3440968718466197,
+          "maximum_weight": 0.944500504540868,
+          "negative_weight_count": 0,
+          "solution": [
+            0.944500504540868,
+            0.3440968718466197
+          ],
+          "singular_values": [
+            0.8607671751792602,
+            0.3786015443618478
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "percolation_0.7": {
+          "equation_count": 5,
+          "variable_count": 2,
+          "rank": 2,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.1888359800737972,
+          "relative_maximum_residual": 0.4185603916652054,
+          "l2_residual": 0.26698089971662714,
+          "minimum_weight": 0.7353040450516064,
+          "maximum_weight": 0.7649713098008561,
+          "negative_weight_count": 0,
+          "solution": [
+            0.7649713098008561,
+            0.7353040450516064
+          ],
+          "singular_values": [
+            0.7564718511911568,
+            0.5341078555609451
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "percolation_1.4": {
+          "equation_count": 5,
+          "variable_count": 2,
+          "rank": 2,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.1890811909611227,
+          "relative_maximum_residual": 0.32413918450478174,
+          "l2_residual": 0.24530010956985387,
+          "minimum_weight": 0.7189798259226772,
+          "maximum_weight": 0.8751771135550904,
+          "negative_weight_count": 0,
+          "solution": [
+            0.7189798259226772,
+            0.8751771135550904
+          ],
+          "singular_values": [
+            0.7856872451554889,
+            0.5304926056523603
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "generic_positive": {
+          "equation_count": 5,
+          "variable_count": 2,
+          "rank": 2,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.17992860638731628,
+          "relative_maximum_residual": 0.3573519829907516,
+          "l2_residual": 0.26600180079477787,
+          "minimum_weight": 0.6844535659312462,
+          "maximum_weight": 0.7730887634684452,
+          "negative_weight_count": 0,
+          "solution": [
+            0.7730887634684452,
+            0.6844535659312462
+          ],
+          "singular_values": [
+            0.7638092623849861,
+            0.511810220178867
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        }
+      },
+      "source_dependent_coupling_independent_control": {
+        "equation_count": 20,
+        "variable_count": 2,
+        "rank": 2,
+        "nullity": 0,
+        "maximum_absolute_residual": 0.21141014679225473,
+        "relative_maximum_residual": 0.2779058550806312,
+        "l2_residual": 0.5257370786777934,
+        "minimum_weight": 0.7307381071502285,
+        "maximum_weight": 0.8068589596210154,
+        "negative_weight_count": 0,
+        "solution": [
+          0.8068589596210154,
+          0.7307381071502285
+        ],
+        "singular_values": [
+          1.5150682166611928,
+          1.0910680839321207
+        ],
+        "exact_to_tolerance": false,
+        "positive_to_tolerance": true
+      },
+      "orbit_rows": [
+        {
+          "canonical_key": [],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 1
+        }
+      ],
+      "cardinality_candidates": {
+        "identity": {
+          "raw_maximum_residual": 0.39325018654205773,
+          "best_scalar": 0.7722095995448978,
+          "scaled_maximum_residual": 0.21409295159913982
+        },
+        "inverse_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.39325018654205773,
+          "best_scalar": 0.7722095995448978,
+          "scaled_maximum_residual": 0.21409295159913982
+        },
+        "natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.39325018654205773,
+          "best_scalar": 0.7722095995448978,
+          "scaled_maximum_residual": 0.21409295159913982
+        },
+        "inverse_sqrt_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.39325018654205773,
+          "best_scalar": 0.7722095995448978,
+          "scaled_maximum_residual": 0.21409295159913982
+        },
+        "inverse_automorphism_order": {
+          "raw_maximum_residual": 0.3803628871563654,
+          "best_scalar": 0.9890459990018177,
+          "scaled_maximum_residual": 0.38452938260194774
+        },
+        "automorphism_order": {
+          "raw_maximum_residual": 0.7865003730841154,
+          "best_scalar": 0.4773288130605883,
+          "scaled_maximum_residual": 0.3048915257146569
+        }
+      }
+    },
+    "3": {
+      "intermediate_size": 3,
+      "intermediate_orbit_count": 5,
+      "universal_coupling_independent": {
+        "equation_count": 128,
+        "variable_count": 5,
+        "rank": 5,
+        "nullity": 0,
+        "maximum_absolute_residual": 0.16642102618461713,
+        "relative_maximum_residual": 0.2625193442432814,
+        "l2_residual": 0.7065892261911345,
+        "minimum_weight": 0.5342560123506984,
+        "maximum_weight": 0.7689071112853552,
+        "negative_weight_count": 0,
+        "solution": [
+          0.7546116763417844,
+          0.7669582562197148,
+          0.5342560123506984,
+          0.7689071112853552,
+          0.7544355603569795
+        ],
+        "singular_values": [
+          1.6287468443128623,
+          1.200828627183095,
+          0.9856899411208478,
+          0.7886498339901097,
+          0.7285272219197955
+        ],
+        "exact_to_tolerance": false,
+        "positive_to_tolerance": true
+      },
+      "per_family": {
+        "percolation_0.2": {
+          "equation_count": 32,
+          "variable_count": 5,
+          "rank": 5,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.19339824754913154,
+          "relative_maximum_residual": 0.30507431836212734,
+          "l2_residual": 0.3168030027297774,
+          "minimum_weight": 0.33103546517733695,
+          "maximum_weight": 0.8571805329995049,
+          "negative_weight_count": 0,
+          "solution": [
+            0.8571805329995049,
+            0.8249863810476241,
+            0.3681597585512796,
+            0.47996624261696796,
+            0.33103546517733695
+          ],
+          "singular_values": [
+            0.9343945936358534,
+            0.6969853851363028,
+            0.3922844041048213,
+            0.3300220658644364,
+            0.15498784190855092
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "percolation_0.7": {
+          "equation_count": 32,
+          "variable_count": 5,
+          "rank": 5,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.15264801777473186,
+          "relative_maximum_residual": 0.37071661459577737,
+          "l2_residual": 0.3504016615432813,
+          "minimum_weight": 0.5506419780570926,
+          "maximum_weight": 0.7667447487688925,
+          "negative_weight_count": 0,
+          "solution": [
+            0.6507011094830245,
+            0.7605336646584613,
+            0.5506419780570926,
+            0.7667447487688925,
+            0.7191847437113829
+          ],
+          "singular_values": [
+            0.7985653188705686,
+            0.6219414414068895,
+            0.4388305531528807,
+            0.408283750694114,
+            0.3514998012318296
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "percolation_1.4": {
+          "equation_count": 32,
+          "variable_count": 5,
+          "rank": 5,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.1365996034770156,
+          "relative_maximum_residual": 0.23417074881774108,
+          "l2_residual": 0.32749110256752345,
+          "minimum_weight": 0.6069470388836363,
+          "maximum_weight": 0.8779630496231392,
+          "negative_weight_count": 0,
+          "solution": [
+            0.6069470388836363,
+            0.7870159101563501,
+            0.642873494180988,
+            0.8779630496231392,
+            0.8624622252815091
+          ],
+          "singular_values": [
+            0.776354330431546,
+            0.6468326665964536,
+            0.5451230582673772,
+            0.41816503021350715,
+            0.29304174332306915
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "generic_positive": {
+          "equation_count": 32,
+          "variable_count": 5,
+          "rank": 5,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.14203373746506726,
+          "relative_maximum_residual": 0.42222858179164696,
+          "l2_residual": 0.34561705298839535,
+          "minimum_weight": 0.5127719134353754,
+          "maximum_weight": 0.7573826762343642,
+          "negative_weight_count": 0,
+          "solution": [
+            0.6866357311161737,
+            0.7573826762343642,
+            0.5127719134353754,
+            0.7033064753451774,
+            0.6167370158094305
+          ],
+          "singular_values": [
+            0.8404577309126644,
+            0.5740671818198028,
+            0.4583677240585652,
+            0.4095535925055155,
+            0.2707356154610356
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        }
+      },
+      "source_dependent_coupling_independent_control": {
+        "equation_count": 128,
+        "variable_count": 10,
+        "rank": 6,
+        "nullity": 4,
+        "maximum_absolute_residual": 0.1695352728089713,
+        "relative_maximum_residual": 0.2674318844455655,
+        "l2_residual": 0.7061400449558738,
+        "minimum_weight": 0.0,
+        "maximum_weight": 0.7791315406540057,
+        "negative_weight_count": 0,
+        "solution": [
+          0.7592821078699536,
+          0.7445696300930724,
+          0.0,
+          0.0,
+          0.7567235627415165,
+          0.0,
+          0.7791315406540057,
+          0.5309904161633623,
+          0.7667615075481518,
+          0.0
+        ],
+        "singular_values": [
+          1.3974201821625645,
+          1.1138728458316094,
+          1.0862173131405468,
+          0.8405339319109872,
+          0.7819767368470282,
+          0.7264722756258278,
+          2.1113054267313154e-17,
+          4.866645339101865e-18,
+          0.0,
+          0.0
+        ],
+        "exact_to_tolerance": false,
+        "positive_to_tolerance": true
+      },
+      "orbit_rows": [
+        {
+          "canonical_key": [],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 6
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 3,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 2
+        }
+      ],
+      "cardinality_candidates": {
+        "identity": {
+          "raw_maximum_residual": 0.3105649968749708,
+          "best_scalar": 0.7344959054791892,
+          "scaled_maximum_residual": 0.1683131732396202
+        },
+        "inverse_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.4226254301737393,
+          "best_scalar": 0.8853682039035727,
+          "scaled_maximum_residual": 0.4468485862421598
+        },
+        "natural_labelling_multiplicity": {
+          "raw_maximum_residual": 1.267876290521218,
+          "best_scalar": 0.35316260340350525,
+          "scaled_maximum_residual": 0.41005489948358287
+        },
+        "inverse_sqrt_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.26793378644482424,
+          "best_scalar": 0.8460934461440679,
+          "scaled_maximum_residual": 0.32426425600641173
+        },
+        "inverse_automorphism_order": {
+          "raw_maximum_residual": 0.5282817877171742,
+          "best_scalar": 0.8615970214266213,
+          "scaled_maximum_residual": 0.5429049423063994
+        },
+        "automorphism_order": {
+          "raw_maximum_residual": 3.169690726303045,
+          "best_scalar": 0.2378322764471652,
+          "scaled_maximum_residual": 0.4831671930465846
+        }
+      }
+    },
+    "4": {
+      "intermediate_size": 4,
+      "intermediate_orbit_count": 16,
+      "universal_coupling_independent": {
+        "equation_count": 1260,
+        "variable_count": 16,
+        "rank": 16,
+        "nullity": 0,
+        "maximum_absolute_residual": 0.17155238896061908,
+        "relative_maximum_residual": 0.29408980964677556,
+        "l2_residual": 1.0749470171819728,
+        "minimum_weight": 0.4486550663340103,
+        "maximum_weight": 0.8209950375576994,
+        "negative_weight_count": 0,
+        "solution": [
+          0.7801148799632573,
+          0.6752634806853062,
+          0.7045222596877451,
+          0.47250546827737905,
+          0.710502513262803,
+          0.5483557043772005,
+          0.7766555007931452,
+          0.7879116043501041,
+          0.705326803376691,
+          0.8040331458927097,
+          0.735630746216635,
+          0.6588445784281636,
+          0.5354930593300538,
+          0.7339488581142651,
+          0.8209950375576994,
+          0.4486550663340103
+        ],
+        "singular_values": [
+          1.4744795396364465,
+          1.2591278801637928,
+          1.2295169954344427,
+          1.22172608469535,
+          1.145203858444574,
+          1.0796024359572105,
+          1.047443949110332,
+          0.9076327489602442,
+          0.7874181347152063,
+          0.7821453598675194,
+          0.7365776696707874,
+          0.7272878977119738,
+          0.5907046833351188,
+          0.5335074688537857,
+          0.475815747291075,
+          0.47147403732917065
+        ],
+        "exact_to_tolerance": false,
+        "positive_to_tolerance": true
+      },
+      "per_family": {
+        "percolation_0.2": {
+          "equation_count": 315,
+          "variable_count": 16,
+          "rank": 16,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.1566491125008525,
+          "relative_maximum_residual": 0.29652567274327024,
+          "l2_residual": 0.5036213263567764,
+          "minimum_weight": 0.3120893487148908,
+          "maximum_weight": 0.8581975716671653,
+          "negative_weight_count": 0,
+          "solution": [
+            0.8581975716671653,
+            0.7034743272567298,
+            0.8028936691076167,
+            0.36288587121029514,
+            0.5398254524822282,
+            0.4237505561577539,
+            0.5280851588247222,
+            0.45188211608561835,
+            0.7688973906867507,
+            0.48947652216842125,
+            0.4543991911430443,
+            0.5087883164933517,
+            0.3158087302990734,
+            0.8421267755546158,
+            0.35204724639765794,
+            0.3120893487148908
+          ],
+          "singular_values": [
+            0.8843692329076535,
+            0.7990671808560631,
+            0.7507443015921774,
+            0.7424258828037622,
+            0.5799627884744926,
+            0.48601340049862296,
+            0.39487030407159823,
+            0.370787902074642,
+            0.35701217935515217,
+            0.3310602867786627,
+            0.2867900849244937,
+            0.2779836662198293,
+            0.16558459976098647,
+            0.15556998214554282,
+            0.1320329006138593,
+            0.05952731700930787
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "percolation_0.7": {
+          "equation_count": 315,
+          "variable_count": 16,
+          "rank": 16,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.11335385897425146,
+          "relative_maximum_residual": 0.2752879432231821,
+          "l2_residual": 0.5268988293090385,
+          "minimum_weight": 0.4939910499760898,
+          "maximum_weight": 0.8152819787919637,
+          "negative_weight_count": 0,
+          "solution": [
+            0.6154223531274219,
+            0.6634154576600122,
+            0.6494616553095888,
+            0.49990666674150663,
+            0.7486025114271951,
+            0.5598705464298329,
+            0.77423815789884,
+            0.7360783414603264,
+            0.6953177731625534,
+            0.8152819787919637,
+            0.6859772159483367,
+            0.6765085576621814,
+            0.4993683304115195,
+            0.695234297820855,
+            0.7621476567000462,
+            0.4939910499760898
+          ],
+          "singular_values": [
+            0.7154234242658448,
+            0.6394825087985585,
+            0.6323241223143757,
+            0.6091665691622609,
+            0.5304928653147762,
+            0.5020175970238192,
+            0.4805236795167121,
+            0.4793629538733098,
+            0.40963565541660313,
+            0.40427884086406685,
+            0.37616030752244717,
+            0.30209987545487393,
+            0.26299924350834325,
+            0.2617240628179857,
+            0.2545268864714791,
+            0.21583748456301605
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "percolation_1.4": {
+          "equation_count": 315,
+          "variable_count": 16,
+          "rank": 16,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.1269782156256695,
+          "relative_maximum_residual": 0.21767694107257626,
+          "l2_residual": 0.5086279339622021,
+          "minimum_weight": 0.5484783202888296,
+          "maximum_weight": 0.9052668999511082,
+          "negative_weight_count": 0,
+          "solution": [
+            0.5484783202888296,
+            0.7018616787386067,
+            0.6595096672210747,
+            0.5670428454186573,
+            0.7941962145551654,
+            0.6437244790721126,
+            0.8787001795020704,
+            0.8617638934148792,
+            0.7496479744926691,
+            0.9052668999511082,
+            0.8065076426759592,
+            0.7288732234096122,
+            0.6161342103688869,
+            0.7823449950171776,
+            0.8841738910272816,
+            0.6050200780913053
+          ],
+          "singular_values": [
+            0.7719334974024504,
+            0.751099479858259,
+            0.6101978059412999,
+            0.6031186489666083,
+            0.5391255975102197,
+            0.534224349842586,
+            0.48651905813693963,
+            0.44536100701623066,
+            0.4183155816424138,
+            0.3942190119647553,
+            0.36136350583292676,
+            0.35496005123942403,
+            0.31390815842791336,
+            0.2663917859711795,
+            0.2256672270100456,
+            0.15316526045925105
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        },
+        "generic_positive": {
+          "equation_count": 315,
+          "variable_count": 16,
+          "rank": 16,
+          "nullity": 0,
+          "maximum_absolute_residual": 0.10477295778694526,
+          "relative_maximum_residual": 0.3343058475011405,
+          "l2_residual": 0.5129964538310068,
+          "minimum_weight": 0.42463313392818053,
+          "maximum_weight": 0.7422072359703695,
+          "negative_weight_count": 0,
+          "solution": [
+            0.6860927525663404,
+            0.6591631431930902,
+            0.6585590317903481,
+            0.49317411408057876,
+            0.7143341249877291,
+            0.5238631078009613,
+            0.7012394040521224,
+            0.6422491611908252,
+            0.6774675115376978,
+            0.7422072359703695,
+            0.6073975223157154,
+            0.6615530761197186,
+            0.43418339595574906,
+            0.679601436629118,
+            0.6463510655473661,
+            0.42463313392818053
+          ],
+          "singular_values": [
+            0.7570177178825669,
+            0.6451687103565324,
+            0.6206653681326536,
+            0.5996152861095063,
+            0.5564070173769008,
+            0.5397101960856074,
+            0.47343075164684195,
+            0.46015888048818315,
+            0.40172945039687463,
+            0.3300094765765502,
+            0.31301746996027957,
+            0.3010637870782191,
+            0.28954638455414694,
+            0.26322056055204396,
+            0.20205243996134367,
+            0.12679623946335858
+          ],
+          "exact_to_tolerance": false,
+          "positive_to_tolerance": true
+        }
+      },
+      "source_dependent_coupling_independent_control": {
+        "equation_count": 1260,
+        "variable_count": 80,
+        "rank": 22,
+        "nullity": 58,
+        "maximum_absolute_residual": 0.16246045848475388,
+        "relative_maximum_residual": 0.27850364311672093,
+        "l2_residual": 1.0634870905180447,
+        "minimum_weight": -4.440892098500626e-16,
+        "maximum_weight": 0.8211322189439816,
+        "negative_weight_count": 0,
+        "solution": [
+          0.7799507940512181,
+          0.6775032899765623,
+          3.3306690738754696e-16,
+          0.0,
+          1.1997524490101907e-17,
+          9.460952573591088e-17,
+          7.598858651745804e-17,
+          4.986344136793642e-17,
+          0.0,
+          0.0,
+          1.6653345369377348e-16,
+          2.7755575615628914e-16,
+          2.7755575615628914e-17,
+          0.7300018477284191,
+          0.8211322189439816,
+          0.0,
+          2.7755575615628914e-17,
+          0.6924738609922887,
+          0.5332993820720586,
+          -2.3435728758638252e-17,
+          2.4596820659427177e-18,
+          6.982672592160613e-17,
+          2.043411466812138e-16,
+          -6.189183501727188e-17,
+          0.6985094468019849,
+          1.2461853186874587e-16,
+          0.7441024929961569,
+          0.6768421902144285,
+          -6.514352759734165e-17,
+          -2.4893216060358343e-17,
+          -8.486645636529351e-17,
+          0.46471664185632044,
+          -4.440892098500626e-16,
+          6.938893903907228e-18,
+          0.7753926675980615,
+          0.436951281787892,
+          0.7608458523766297,
+          0.0,
+          0.0,
+          0.7757849861502606,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6099342415058663,
+          0.5535377849177985,
+          0.7808828830029326,
+          0.0,
+          0.724956891333159,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8042495128501055,
+          0.0,
+          0.6530236397011895,
+          0.5357510622410899,
+          0.735580021055042,
+          0.0,
+          0.0
+        ],
+        "singular_values": [
+          1.2883715130373465,
+          1.2206641450068034,
+          1.0595050889594981,
+          1.0405060471004646,
+          1.0223980512064628,
+          0.9484078820215021,
+          0.8615470120559267,
+          0.8605695438862623,
+          0.7867252234686322,
+          0.782423068980472,
+          0.7778532209168442,
+          0.7286582886864179,
+          0.7064813088629813,
+          0.7026772544459908,
+          0.6289130719175142,
+          0.6000998897653378,
+          0.5802098431738406,
+          0.5622334834341116,
+          0.5273745624041938,
+          0.5226143072882288,
+          0.47240123315172794,
+          0.47091608116723893,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          1.359863068557249e-16,
+          5.1804441147713343e-17
+        ],
+        "exact_to_tolerance": false,
+        "positive_to_tolerance": true
+      },
+      "orbit_rows": [
+        {
+          "canonical_key": [],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 24
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 6,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 4,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 6
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 3,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 4,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 3,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 5,
+          "automorphism_order": 1
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 4
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 4,
+          "automorphism_order": 2
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "natural_labelling_multiplicity": 1,
+          "automorphism_order": 6
+        },
+        {
+          "canonical_key": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "natural_labelling_multiplicity": 3,
+          "automorphism_order": 2
+        }
+      ],
+      "cardinality_candidates": {
+        "identity": {
+          "raw_maximum_residual": 0.2835057572665716,
+          "best_scalar": 0.7008137482218667,
+          "scaled_maximum_residual": 0.17452531353724443
+        },
+        "inverse_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.44023482309764506,
+          "best_scalar": 1.0202304721249018,
+          "scaled_maximum_residual": 0.43845359143422746
+        },
+        "natural_labelling_multiplicity": {
+          "raw_maximum_residual": 2.6414089385858706,
+          "best_scalar": 0.1888896135500352,
+          "scaled_maximum_residual": 0.4731477254291462
+        },
+        "inverse_sqrt_natural_labelling_multiplicity": {
+          "raw_maximum_residual": 0.31261165099844435,
+          "best_scalar": 0.9519183557138663,
+          "scaled_maximum_residual": 0.3229814257952961
+        },
+        "inverse_automorphism_order": {
+          "raw_maximum_residual": 0.5062700465622918,
+          "best_scalar": 0.9030432887317742,
+          "scaled_maximum_residual": 0.5084042325939566
+        },
+        "automorphism_order": {
+          "raw_maximum_residual": 12.150481117495003,
+          "best_scalar": 0.0911522779732245,
+          "scaled_maximum_residual": 0.6274163329753338
+        }
+      }
+    }
+  },
+  "weighted_multistep_audit": [
+    {
+      "family": "percolation_0.2",
+      "start_size": 0,
+      "length": 2,
+      "residual": 4.440892098500626e-16,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 1,
+      "length": 2,
+      "residual": 0.1828942362231229,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 2,
+      "length": 2,
+      "residual": 0.16642102618461713,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 3,
+      "length": 2,
+      "residual": 0.17155238896061903,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 1.3877787807814457e-17
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 0,
+      "length": 3,
+      "residual": 0.18289423622312323,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 1,
+      "length": 3,
+      "residual": 0.22635116198437355,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 2,
+      "length": 3,
+      "residual": 0.21223769175378282,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 0,
+      "length": 4,
+      "residual": 0.22635116198437333,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 1,
+      "length": 4,
+      "residual": 0.21099183535804153,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.2",
+      "start_size": 0,
+      "length": 5,
+      "residual": 0.21099183535804142,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 0,
+      "length": 2,
+      "residual": 3.3306690738754696e-16,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 1,
+      "length": 2,
+      "residual": 0.20292358598893057,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 2,
+      "length": 2,
+      "residual": 0.15513395591539242,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 3,
+      "length": 2,
+      "residual": 0.11945228586539561,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 0,
+      "length": 3,
+      "residual": 0.2029235859889309,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 1,
+      "length": 3,
+      "residual": 0.13768209005931248,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 2,
+      "length": 3,
+      "residual": 0.161413952300824,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 0,
+      "length": 4,
+      "residual": 0.13768209005931265,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 1,
+      "length": 4,
+      "residual": 0.10812812955629311,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "start_size": 0,
+      "length": 5,
+      "residual": 0.1081281295562932,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 0,
+      "length": 2,
+      "residual": 3.3306690738754696e-16,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 1,
+      "length": 2,
+      "residual": 0.17108189249065653,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 2,
+      "length": 2,
+      "residual": 0.13480418508354286,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 3,
+      "length": 2,
+      "residual": 0.1302842912039987,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 1.3877787807814457e-17
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 0,
+      "length": 3,
+      "residual": 0.1710818924906568,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 1,
+      "length": 3,
+      "residual": 0.19519938860434694,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 2,
+      "length": 3,
+      "residual": 0.17946947645229644,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 0,
+      "length": 4,
+      "residual": 0.19519938860434682,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 1,
+      "length": 4,
+      "residual": 0.19178762848030867,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "start_size": 0,
+      "length": 5,
+      "residual": 0.19178762848030861,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 0,
+      "length": 2,
+      "residual": 3.3306690738754696e-16,
+      "within_final_orbit_DGC_residual": 0.0,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 1,
+      "length": 2,
+      "residual": 0.21141014679225473,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 2,
+      "length": 2,
+      "residual": 0.16521109877208762,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 3,
+      "length": 2,
+      "residual": 0.13362922447419465,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 1.3877787807814457e-17
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 0,
+      "length": 3,
+      "residual": 0.21141014679225495,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 1,
+      "length": 3,
+      "residual": 0.16319171633108123,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 2,
+      "length": 3,
+      "residual": 0.20338890376182173,
+      "within_final_orbit_DGC_residual": 2.7755575615628914e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 0,
+      "length": 4,
+      "residual": 0.16319171633108134,
+      "within_final_orbit_DGC_residual": 5.551115123125783e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 1,
+      "length": 4,
+      "residual": 0.13069299021620204,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "start_size": 0,
+      "length": 5,
+      "residual": 0.13069299021620212,
+      "within_final_orbit_DGC_residual": 1.3877787807814457e-17,
+      "initial_relabelling_residual": 0.0
+    }
+  ],
+  "decision": {
+    "direct_Morita_kernels_are_DGC_and_relabelling_invariant": true,
+    "universal_coupling_independent_intermediate_weight_exists": false,
+    "universal_weight_is_positive": false,
+    "coupling_dependent_intermediate_only_weights_suffice": false,
+    "source_dependent_coupling_independent_weights_suffice": false,
+    "universal_weights_pass_all_multistep_cylinders": false,
+    "categorical_Morita_rescue_passes": false
+  },
+  "verdict": "No universal, coupling-dependent intermediate-only, or universal source-dependent orbit weights make Morita contraction functorial. The contraction is terminal in the tested architecture."
+}

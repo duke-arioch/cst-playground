@@ -1,0 +1,206 @@
+{
+  "experiment": "tail-cut/Wilson exchange square",
+  "labels": {
+    "cut_flux": "a in Z3^2 on tail interface edge 0->2",
+    "wilson": "h=e04-e14+e15-e05 in Z3^2",
+    "two_orders": [
+      "tail_then_cycle",
+      "cycle_then_tail"
+    ]
+  },
+  "premortem_correction": {
+    "rejected_candidate": "omega^(a dot h)",
+    "reason": "The dot product is not invariant when both incidence labels transform in the defining GL(2,3) representation.",
+    "derived_candidate": "chi(a,h)=omega^(p_a f_h-p_h f_a)",
+    "source": "The already-certified Weyl commutator/interchanger and its conjugate orientation sector."
+  },
+  "covariance": {
+    "gl2_count": 48,
+    "sl2_count": 24,
+    "dot_preserving_gl2_count": 8,
+    "dot_covariance_failure_count": 1920,
+    "untwisted_gl_invariant_form_count": 1,
+    "sl_invariant_form_count": 3,
+    "determinant_twisted_gl_invariant_form_count": 3,
+    "sl_invariant_forms": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "twisted_gl_invariant_forms": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "orientation_doublet_covariance_failures": 0
+  },
+  "strict_dgc": {
+    "exchange_exponent_counts": {
+      "0": 33,
+      "1": 24,
+      "2": 24
+    },
+    "flat_squares": 33,
+    "nonflat_squares": 48,
+    "gauge_holonomy_residual": 4.577566798522237e-16,
+    "verdict": "A scalar local growth kernel cannot carry chi. Strict DGC forces the phase to one. State rephasing cannot remove it."
+  },
+  "register_locality": {
+    "cycle_later_distinct_reads": 81,
+    "tail_later_distinct_reads": 9,
+    "tail_later_hidden_h_dependence": false,
+    "interpretation": "The compensation is unavailable as a later tail growth kernel; it can occur only as an exchange interchanger."
+  },
+  "braided_dgc": {
+    "plus_projective_residual": 1.2519816037736372e-15,
+    "minus_projective_residual": 1.2519816037736372e-15,
+    "exchange_sewing_residual": 1.336885555457667e-15,
+    "hexagon_residual": 6.497413668604471e-16,
+    "three_move_braid_residual": 1.5700924586837752e-16,
+    "controlled_unitary_residual": 1.1397225222810654e-16,
+    "verdict": "The existing orientation-doublet Weyl interchanger supplies a coherent projective transport between the two slicings."
+  },
+  "observability": {
+    "raw_phase_state_schmidt_values": [
+      0.33333333333333337,
+      0.33333333333333337,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.33333333333333326,
+      0.3333333333333332,
+      0.33333333333333315,
+      0.33333333333333315,
+      0.33333333333333315
+    ],
+    "raw_phase_state_schmidt_rank": 9,
+    "raw_phase_state_entanglement_entropy": 2.1972245773362196,
+    "ln_9": 2.1972245773362196,
+    "arm_transport_commutant_dimension": 2,
+    "arm_transport_commutant_small_singular_values": [
+      0.0,
+      0.0,
+      12.0,
+      12.0
+    ],
+    "fixed_coherent_arm_effect_residual": 0.8660254037844385,
+    "fixed_eraser_probability_range": [
+      0.2499999999999997,
+      0.9999999999999997
+    ],
+    "conditional_eraser_probability_range": [
+      0.9999999999999993,
+      0.9999999999999997
+    ],
+    "interpretation": "The interchanger is maximally entangling if treated as a raw gate on independently fixed mark registers. In this common-future square it is DGC transport: every fixed coherent arm eraser breaks sewing, while the transported eraser returns a constant and creates no geometry response."
+  },
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "All 81 squares and finite bilinear forms are exhausted analytically."
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "Public cut flux, hidden Wilson class, and arm-order reads are kept distinct."
+    },
+    "3_smuggled_assumption": {
+      "status": "FLAG_RESOLVED",
+      "note": "The dot product was rejected; the alternating phase is the existing certified Weyl interchanger."
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "Fixed-slicing interference is separated from transported DGC observables."
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "The phases are exact cube roots and the raw controlled gate has entropy ln(9)."
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "Existing Weyl gauge transport explains the complete effect without new backreaction."
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "A nonzero mark-independent off-diagonal arm commutant would establish an invariant geometry read; none exists."
+    }
+  },
+  "tests": {
+    "gl2_has_48_elements": true,
+    "dot_pairing_is_not_full_gl_covariant": true,
+    "no_nonzero_untwisted_gl_bilinear_form": true,
+    "alternating_form_is_unique_up_to_scale_under_sl2": true,
+    "alternating_form_is_unique_twisted_gl_form": true,
+    "orientation_doublet_restores_full_gl_covariance": true,
+    "strict_dgc_rejects_nontrivial_exchange_phase": true,
+    "tail_later_read_cannot_see_hidden_wilson": true,
+    "square_holonomy_survives_state_rephasing": true,
+    "weyl_projective_products_close": true,
+    "certified_interchanger_sews_exchange_square": true,
+    "bicharacter_hexagons_pass": true,
+    "three_move_braid_passes": true,
+    "controlled_exchange_is_unitary_cp_tp": true,
+    "raw_mark_exchange_is_maximally_entangling": true,
+    "no_mark_independent_coherent_arm_effect": true,
+    "fixed_eraser_has_order_one_slicing_artifact": true,
+    "transported_conditional_eraser_is_trivial": true
+  },
+  "all_tests_pass": true,
+  "conclusion": {
+    "kinematics": "The cut-flux/Wilson exchange has an exact, positive, fully coherent Weyl interchanger.",
+    "dynamics": "It cannot be inserted as an ordinary local scalar growth phase. As DGC transport it creates no invariant arm/geometry observable and hence no derived backreaction.",
+    "next_gate": "Search the other four cyclic six-event common futures for a timelike register interaction in which Wilson memory lies in the causal read of a later birth, rather than merely crossing a spacelike append block."
+  }
+}

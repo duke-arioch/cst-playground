@@ -1,0 +1,173 @@
+{
+  "premortem": {
+    "claim_scope": "classification, not selection, of three distinct weight layers",
+    "falsifiers": [
+      "diamond equations have nullity greater than one on a fixed final causet",
+      "the Q coefficients disagree with exact missing-sector counts",
+      "positive CSG coupling families do not vary the full/partial ratio",
+      "the certified causal affine action is transitive on the newborn carrier"
+    ]
+  },
+  "conditional_natural_orders": {
+    "five_birth_completion": {
+      "birth_count": 5,
+      "natural_order_count": 120,
+      "adjacent_swap_edge_count": 240,
+      "diamond_constraint_rank": 119,
+      "solution_nullity": 1,
+      "normalized_order_weight": 0.008333333333333333
+    },
+    "four_birth_conditioned_completion": {
+      "birth_count": 4,
+      "natural_order_count": 24,
+      "adjacent_swap_edge_count": 36,
+      "diamond_constraint_rank": 23,
+      "solution_nullity": 1,
+      "normalized_order_weight": 0.041666666666666664
+    },
+    "interpretation": "Adjacent-swap diamonds generate the full natural-order graph. DGC therefore leaves one common conditional weight, fixed by normalization."
+  },
+  "Q_branch_counting": {
+    "conditioned_four_sector_weights": {
+      "F": 0.25,
+      "P": 0.25,
+      "Q": 0.25,
+      "R": 0.25
+    },
+    "reduced_shape_weights": {
+      "missing_full_F": 0.25,
+      "missing_one_of_PQR": 0.75
+    },
+    "reduced_Q_amplitudes": {
+      "missing_full_F": 0.5,
+      "missing_one_of_PQR": 0.8660254037844386
+    },
+    "unconditioned_five_sector_weights": {
+      "A": 0.2,
+      "F": 0.2,
+      "P": 0.2,
+      "Q": 0.2,
+      "R": 0.2
+    }
+  },
+  "CSG_law_layer": {
+    "full_signature": {
+      "varpi": 4,
+      "m": 3,
+      "lambda_coefficients_t0_to_t4": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "partial_signature": {
+      "varpi": 3,
+      "m": 2,
+      "lambda_coefficients_t0_to_t4": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    "symbolic": {
+      "full_weight": "t_3 + t_4",
+      "partial_weight": "t_2 + t_3",
+      "common_fixed-final-causet_numerator": "(t_3+t_4)^2 (t_2+t_3)^3"
+    },
+    "positive_transitive_percolation_examples": [
+      {
+        "x": 0.25,
+        "full_weight": 0.01953125,
+        "partial_weight": 0.078125,
+        "full_to_partial_ratio": 0.25,
+        "next_birth_full_type_probability": 0.14285714285714285,
+        "next_birth_partial_type_probability": 0.8571428571428571
+      },
+      {
+        "x": 0.5,
+        "full_weight": 0.1875,
+        "partial_weight": 0.375,
+        "full_to_partial_ratio": 0.5,
+        "next_birth_full_type_probability": 0.25,
+        "next_birth_partial_type_probability": 0.75
+      },
+      {
+        "x": 1.0,
+        "full_weight": 2.0,
+        "partial_weight": 2.0,
+        "full_to_partial_ratio": 1.0,
+        "next_birth_full_type_probability": 0.4,
+        "next_birth_partial_type_probability": 0.6
+      },
+      {
+        "x": 2.0,
+        "full_weight": 24.0,
+        "partial_weight": 12.0,
+        "full_to_partial_ratio": 2.0,
+        "next_birth_full_type_probability": 0.5714285714285714,
+        "next_birth_partial_type_probability": 0.42857142857142855
+      }
+    ],
+    "selected_by_BC_and_DGC": false,
+    "interpretation": "BC and DGC constrain transition weights to the CSG lambda form but retain the nonnegative coupling sequence t_k. This is local law freedom, not an extra probability for each history."
+  },
+  "newborn_payload_state_layer": {
+    "carrier_size": 72,
+    "translation_stabilizer_size": 1,
+    "translation_stabilizers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "causal_generator_count": 3,
+    "orbit_count": 8,
+    "orbit_sizes": [
+      6,
+      6,
+      6,
+      6,
+      12,
+      12,
+      12,
+      12
+    ],
+    "normalized_invariant_diagonal_state_dimension": 7,
+    "transitive": false,
+    "unequal_orbit_mass_control": [
+      0.027777777777777776,
+      0.05555555555555555,
+      0.08333333333333333,
+      0.1111111111111111,
+      0.1388888888888889,
+      0.16666666666666666,
+      0.19444444444444445,
+      0.2222222222222222
+    ],
+    "unequal_orbit_mass_invariance_residual": 0.0
+  },
+  "classification": {
+    "fixed_law": "Once the CSG coupling sequence and any decorated response kernel are fixed, history probabilities are products of transitions; there is no independent p_h per history.",
+    "forced": [
+      "uniform natural-order weights conditional on a fixed final causet",
+      "five raw missing-sector weights 1/5",
+      "four conditioned missing-sector weights 1/4",
+      "reduced Q squared coefficients 1/4 and 3/4"
+    ],
+    "not_forced": [
+      "the CSG coupling sequence t_k",
+      "constant-total decorated response-kernel orbit values",
+      "the automorphism-invariant positive newborn payload state across distinct carrier orbits",
+      "the durable global evaluation-state parameter t in K_t"
+    ]
+  }
+}

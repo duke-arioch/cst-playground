@@ -1,0 +1,1943 @@
+{
+  "experiment": "Wilson activation archive genesis and descent",
+  "verdict": "FIRST_READ_AND_SINGLE_PAIR_GENESIS_FAIL__ELIGIBLE_FAMILY_SURVIVES",
+  "scope": {
+    "rejected": [
+      "first-readable-prefix activation",
+      "minimal cycle archive as a binary geometry response",
+      "spectator-triggered pairwise activation of one archive",
+      "independent pairwise responses on all eligible archives",
+      "single local full-context seal followed by a core-only read"
+    ],
+    "survives": [
+      "order-independent family of all eligible archive ideals",
+      "spectator descent of that archive family"
+    ],
+    "open": [
+      "bounded compression of the archive family",
+      "joint multiway constant-total response",
+      "global overlap coherence",
+      "selection of p(h)"
+    ]
+  },
+  "metrics": {
+    "root_linear_extensions": 32,
+    "root_first_read_archive_variants": 3,
+    "root_target_full_first_read_count": 18,
+    "root_adjacent_extension_edges": 57,
+    "root_archive_changing_adjacent_edges": 14,
+    "root_eligible_archive_count": 3,
+    "root_geometry_nontrivial_eligible_archives": 2,
+    "eligible_family_automorphism_failures": 0,
+    "peer_parent_count": 17,
+    "total_peer_parent_linear_extensions": 1554,
+    "ambiguous_first_read_peer_parents": 17,
+    "total_peer_adjacent_extension_edges": 3417,
+    "total_peer_archive_changing_adjacent_edges": 836,
+    "first_read_spectator_descent_failures": 0,
+    "eligible_family_spectator_descent_failures": 0,
+    "target_full_universal_peer_parents": 0,
+    "distinct_first_read_archives_across_peer_parents": 6,
+    "cycle_only_parents_with_full_archive_failure": 1,
+    "cycle_only_full_archive_automorphism_failures": 2,
+    "root_minimal_nontrivial_archive_count": 1,
+    "recomputed_minimal_selector_ambiguous_parents": 7,
+    "recomputed_minimal_selector_changed_parents": 7,
+    "recomputed_minimal_selector_empty_parents": 0,
+    "minimal_binary_block_cardinality": 1,
+    "minimal_child_same_as_core": true,
+    "overlap_archive_count": 2,
+    "overlap_update_order_failures": 36,
+    "maximum_overlap_update_order_residual": 6.406847999999999,
+    "maximum_overlap_update_order_probability_residual": 0.03352563175154322,
+    "seal_reading_ideal_count": 1,
+    "seal_downward_closure_failures": 0,
+    "core_plus_full_seal_is_legal": false,
+    "single_archive_genesis_bc_failures": 72,
+    "maximum_single_archive_genesis_bc_residual": 2.27,
+    "maximum_single_archive_genesis_normalization_residual": 2.842170943040401e-14
+  },
+  "tests": {
+    "first_read_rule_is_not_natural_order_invariant": true,
+    "single_adjacent_dgc_swaps_can_change_first_read_archive": true,
+    "target_full_is_not_generated_on_every_root_extension": true,
+    "first_read_archive_descends_under_spectator_deletion": true,
+    "first_read_ambiguity_persists_on_peer_parents": true,
+    "minimal_cycle_archive_is_covariant_but_degenerate": true,
+    "eligible_archive_family_is_order_independent_and_covariant": true,
+    "eligible_archive_family_descends_past_every_peer": true,
+    "selecting_target_full_needs_more_than_cycle_support": true,
+    "recomputed_minimal_nontrivial_selector_is_not_stable": true,
+    "turning_on_a_pairwise_archive_response_violates_bc": true,
+    "independent_pairwise_updates_on_archive_family_are_rejected": true,
+    "local_full_seal_cannot_feed_a_later_core_only_branch": true
+  },
+  "root_first_read_distribution": [
+    {
+      "archive": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "count": 4
+    },
+    {
+      "archive": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "count": 10
+    },
+    {
+      "archive": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "count": 18
+    }
+  ],
+  "root_adjacent_archive_changing_examples": [
+    [
+      [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        4,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        4,
+        2,
+        5,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        4,
+        2,
+        5,
+        3
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        5,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        5,
+        2,
+        4,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        5,
+        2,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        5,
+        4,
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        1,
+        4,
+        5,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        5,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        1,
+        5,
+        4,
+        3
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        5,
+        3
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        2,
+        5,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        2,
+        5,
+        4,
+        3
+      ]
+    ]
+  ],
+  "root_eligible_archives": [
+    [
+      0,
+      1,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "root_geometry_nontrivial_archives": [
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "peer_parent_rows": [
+    {
+      "spectator": [],
+      "linear_extension_count": 224,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "count": 16
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 50
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 108
+        }
+      ],
+      "first_read_archive_variant_count": 6,
+      "adjacent_extension_edges": 534,
+      "archive_changing_adjacent_edges": 116,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0
+      ],
+      "linear_extension_count": 180,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 36
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 84
+        }
+      ],
+      "first_read_archive_variant_count": 6,
+      "adjacent_extension_edges": 418,
+      "archive_changing_adjacent_edges": 96,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        1
+      ],
+      "linear_extension_count": 162,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 32
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 70
+        }
+      ],
+      "first_read_archive_variant_count": 6,
+      "adjacent_extension_edges": 375,
+      "archive_changing_adjacent_edges": 92,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1
+      ],
+      "linear_extension_count": 150,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "count": 8
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 28
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 64
+        }
+      ],
+      "first_read_archive_variant_count": 6,
+      "adjacent_extension_edges": 348,
+      "archive_changing_adjacent_edges": 86,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        2
+      ],
+      "linear_extension_count": 120,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 8
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 56
+        }
+      ],
+      "first_read_archive_variant_count": 5,
+      "adjacent_extension_edges": 268,
+      "archive_changing_adjacent_edges": 64,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 5,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 4,
+      "cycle_only_full_archive_failures": 2,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2
+      ],
+      "linear_extension_count": 110,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 8
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 16
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 48
+        }
+      ],
+      "first_read_archive_variant_count": 5,
+      "adjacent_extension_edges": 248,
+      "archive_changing_adjacent_edges": 62,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 5,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        4
+      ],
+      "linear_extension_count": 75,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "count": 2
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 7
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 16
+        }
+      ],
+      "first_read_archive_variant_count": 6,
+      "adjacent_extension_edges": 158,
+      "archive_changing_adjacent_edges": 43,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 1,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        5
+      ],
+      "linear_extension_count": 75,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "count": 2
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 7
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 16
+        }
+      ],
+      "first_read_archive_variant_count": 6,
+      "adjacent_extension_edges": 158,
+      "archive_changing_adjacent_edges": 43,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 1,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        2,
+        3
+      ],
+      "linear_extension_count": 60,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 4
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 28
+        }
+      ],
+      "first_read_archive_variant_count": 4,
+      "adjacent_extension_edges": 118,
+      "archive_changing_adjacent_edges": 32,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 4,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "linear_extension_count": 58,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 4
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 26
+        }
+      ],
+      "first_read_archive_variant_count": 4,
+      "adjacent_extension_edges": 115,
+      "archive_changing_adjacent_edges": 32,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 4,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "linear_extension_count": 65,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 8
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 5
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 14
+        }
+      ],
+      "first_read_archive_variant_count": 5,
+      "adjacent_extension_edges": 137,
+      "archive_changing_adjacent_edges": 37,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 5,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 1,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "linear_extension_count": 65,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 8
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "count": 5
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 14
+        }
+      ],
+      "first_read_archive_variant_count": 5,
+      "adjacent_extension_edges": 137,
+      "archive_changing_adjacent_edges": 37,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 5,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 1,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "linear_extension_count": 50,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 12
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        }
+      ],
+      "first_read_archive_variant_count": 3,
+      "adjacent_extension_edges": 100,
+      "archive_changing_adjacent_edges": 18,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 6,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "linear_extension_count": 41,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 4
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 9
+        }
+      ],
+      "first_read_archive_variant_count": 4,
+      "adjacent_extension_edges": 77,
+      "archive_changing_adjacent_edges": 23,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 4,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 1,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "linear_extension_count": 41,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 4
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 9
+        }
+      ],
+      "first_read_archive_variant_count": 4,
+      "adjacent_extension_edges": 77,
+      "archive_changing_adjacent_edges": 23,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 4,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 1,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "linear_extension_count": 46,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 8
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        }
+      ],
+      "first_read_archive_variant_count": 3,
+      "adjacent_extension_edges": 92,
+      "archive_changing_adjacent_edges": 18,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 5,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "linear_extension_count": 32,
+      "first_read_archive_distribution": [
+        {
+          "archive": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "count": 4
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "count": 10
+        },
+        {
+          "archive": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "count": 18
+        }
+      ],
+      "first_read_archive_variant_count": 3,
+      "adjacent_extension_edges": 57,
+      "archive_changing_adjacent_edges": 14,
+      "first_read_descent_failures": 0,
+      "eligible_archive_count": 4,
+      "old_eligible_family_descends": true,
+      "cycle_preserving_automorphism_count": 2,
+      "cycle_only_full_archive_failures": 0,
+      "target_full_orbit": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "recomputed_minimal_nontrivial_selector": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    }
+  ],
+  "candidate_covariance": {
+    "frozenset({0, 1, 4, 5})": {
+      "parents_with_failures": 0,
+      "automorphism_failures": 0
+    },
+    "frozenset({0, 1, 2, 4, 5})": {
+      "parents_with_failures": 0,
+      "automorphism_failures": 0
+    },
+    "frozenset({0, 1, 2, 3, 4, 5})": {
+      "parents_with_failures": 1,
+      "automorphism_failures": 2
+    }
+  },
+  "root_minimal_nontrivial_archives": [
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ]
+  ],
+  "overlap_update_worst": {
+    "residual": 6.406847999999999,
+    "probability_residual": 0.03352563175154322,
+    "family": "percolation_1.4",
+    "h": [
+      0,
+      0
+    ],
+    "first_archive": [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    "second_archive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "first_then_second": {
+      "frozenset({0, 1, 4, 5})": 43.69075199999999,
+      "frozenset({0, 1, 2, 4, 5})": 6.7737599999999984,
+      "frozenset({0, 1, 2, 3, 4, 5})": 14.563583999999997
+    },
+    "second_then_first": {
+      "frozenset({0, 1, 4, 5})": 39.54182399999999,
+      "frozenset({0, 1, 2, 4, 5})": 13.180607999999998,
+      "frozenset({0, 1, 2, 3, 4, 5})": 12.305663999999998
+    }
+  },
+  "genesis_bc_worst": {
+    "residual": 2.27,
+    "archive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "family": "percolation_1.4",
+    "h": [
+      0,
+      0
+    ],
+    "core_multiplier_after_genesis": 3.27,
+    "comparison_multiplier_after_genesis": 1.0
+  }
+}

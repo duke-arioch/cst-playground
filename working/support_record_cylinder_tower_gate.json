@@ -1,0 +1,130 @@
+{
+  "gate": "fork_resolved_negative_for_parameter_free_quantum_growth",
+  "carrier": "certified F/P/Q/R four-birth support carrier",
+  "D4_natural_orders": 24,
+  "D3_prefixes": 24,
+  "last_birth_cylinder_rank": 24,
+  "last_birth_cylinder_is_bijection": true,
+  "D3_public_endpoint_sectors": 4,
+  "D3_sector_sizes": {
+    "missing_F": 6,
+    "missing_P": 6,
+    "missing_Q": 6,
+    "missing_R": 6
+  },
+  "D3_unlabeled_causal_shapes": {
+    "three_partial": 6,
+    "full_plus_two_partial": 18
+  },
+  "phase_dressed_coherent_branch": [
+    {
+      "phase_policy": "trivial_chart",
+      "D4_minimum_eigenvalue": -5.5324558994517733e-17,
+      "D4_rank": 1,
+      "D4_trace": 1.0000000000000002,
+      "D3_cross_record_nonzero_entries": 432,
+      "D3_cross_record_maximum": 0.04166666666666668,
+      "D3_cross_nonisomorphic_shape_nonzero_entries": 216,
+      "D3_cross_nonisomorphic_shape_maximum": 0.04166666666666668,
+      "D3_shape_dephasing_Frobenius_change": 0.6123724356957949,
+      "D3_record_dephasing_Frobenius_change": 0.8660254037844388,
+      "D3_record_dephased_minimum_eigenvalue": -6.77429115839066e-17,
+      "retained_fine_history_offdiagonal": 0.0,
+      "retained_fine_history_trace": 1.0000000000000002
+    },
+    {
+      "phase_policy": "balanced_section_control",
+      "D4_minimum_eigenvalue": -2.967382796179651e-16,
+      "D4_rank": 1,
+      "D4_trace": 1.0000000000000002,
+      "D3_cross_record_nonzero_entries": 432,
+      "D3_cross_record_maximum": 0.04166666666666668,
+      "D3_cross_nonisomorphic_shape_nonzero_entries": 216,
+      "D3_cross_nonisomorphic_shape_maximum": 0.04166666666666668,
+      "D3_shape_dephasing_Frobenius_change": 0.6123724356957945,
+      "D3_record_dephasing_Frobenius_change": 0.8660254037844392,
+      "D3_record_dephased_minimum_eigenvalue": -4.2926292677636054e-17,
+      "retained_fine_history_offdiagonal": 0.0,
+      "retained_fine_history_trace": 1.0000000000000002
+    },
+    {
+      "phase_policy": "inversion_section_control",
+      "D4_minimum_eigenvalue": -3.799439074582609e-16,
+      "D4_rank": 1,
+      "D4_trace": 1.0000000000000002,
+      "D3_cross_record_nonzero_entries": 432,
+      "D3_cross_record_maximum": 0.04166666666666668,
+      "D3_cross_nonisomorphic_shape_nonzero_entries": 216,
+      "D3_cross_nonisomorphic_shape_maximum": 0.04166666666666668,
+      "D3_shape_dephasing_Frobenius_change": 0.6123724356957946,
+      "D3_record_dephasing_Frobenius_change": 0.8660254037844392,
+      "D3_record_dephased_minimum_eigenvalue": -5.0638037746874443e-17,
+      "retained_fine_history_offdiagonal": 0.0,
+      "retained_fine_history_trace": 1.0000000000000002
+    }
+  ],
+  "phase_independent_obstruction": {
+    "statement": "A rank-one D4 congruence with nonzero unit-modulus amplitudes has a nonzero cross term between every pair of D3 prefixes because the D4-to-D3 cylinder is bijective.",
+    "cross_sector_ordered_pairs": 432,
+    "cross_sector_unordered_pairs": 216,
+    "cross_nonisomorphic_shape_ordered_pairs": 216,
+    "cross_nonisomorphic_shape_unordered_pairs": 108,
+    "unit_phases_can_cancel_cross_sector_terms": false
+  },
+  "record_trace_branch": {
+    "last_birth_record_D4_rank": 4,
+    "last_birth_record_D4_minimum_eigenvalue": -6.77429115839066e-17,
+    "last_birth_record_D3_cross_sector_residual": 0.0,
+    "last_birth_record_remaining_D3_offdiagonal": 0.04166666666666668,
+    "parent_shape_record_D4_rank": 2,
+    "parent_shape_record_D3_cross_shape_residual": 0.0,
+    "full_history_record_D4_rank": 24,
+    "full_history_record_D4_offdiagonal": 0.0,
+    "full_history_record_D3_offdiagonal": 0.0,
+    "all_phase_policies_same_retained_diagonal_residual": 7.005333224126412e-18,
+    "interpretation": "Tracing a record can restore endpoint superselection and preserves PSD, but a full durable history record removes all history interference. Keeping only a last-birth record leaves within-sector coherence but makes natural birth order a physical datum."
+  },
+  "decision": {
+    "coherent_sum_branch": "strongly positive but requires unsupported comparison between two nonisomorphic D3 endpoint shapes",
+    "orthogonal_record_branch": "strongly positive and record-compatible but phase-blind on the retained history measure",
+    "missing_structure": "a canonical boundary/comparison functor between distinct D3 endpoint objects, or a derived rule specifying exactly which append information is broadcast",
+    "certified_associator_alone_selects_durable_quantum_growth": false
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The D4-to-D3 cylinder is a 24-by-24 permutation, so the obstruction is decided before simulation."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The decisive observable is coherence between the two nonisomorphic current endpoint shapes; the finer four marked sectors are reported separately."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN AFTER FORK",
+      "note": "No broadcast policy is selected; coherent and orthogonal-record branches are tested separately."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All 24 natural orders are exhausted and the result is invariant under reindexing."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "All 216 ordered cross-nonisomorphic-shape entries are nonzero with magnitude 1/24 in the uniform test."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "Endpoint-sector orthogonality, not a failed cocycle identity, explains the obstruction."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A non-bijective cylinder cancellation or a certified inter-object comparison map would reopen the coherent branch."
+    }
+  ]
+}

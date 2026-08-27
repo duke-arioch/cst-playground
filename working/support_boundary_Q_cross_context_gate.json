@@ -1,0 +1,558 @@
+{
+  "gate": "cross_context_pins_Q_and_cone_constructs_evaluation",
+  "scope": "shape-multiplicity/common-qutrit reduction with one normalized fold law on every marked decomposition",
+  "marked_support_data": {
+    "sectors": [
+      "F",
+      "P",
+      "Q",
+      "R"
+    ],
+    "histories_per_sector": 6,
+    "binary_tree_contexts_checked": 120,
+    "raw_rectangular_append_maps_added": false
+  },
+  "analytical_witness": {
+    "left_route_proportional_coefficients": [
+      "1",
+      "z",
+      "z"
+    ],
+    "right_route_proportional_coefficients": [
+      "1",
+      "z",
+      "z^2"
+    ],
+    "projective_first_component_fixes_global_phase": true,
+    "unit_circle_equation": "z=z^2 with |z|=1",
+    "solutions": [
+      "z=1"
+    ],
+    "selected_phase": "phi=0 mod 2pi",
+    "common_output_unitary_can_repair_nonzero_phase": false,
+    "reason": "The first input block fixes the common output unitary up to the same global phase; the third block then still requires z=z^2."
+  },
+  "phase_controls": [
+    {
+      "phase_radians": 0.0,
+      "phase_over_pi": 0.0,
+      "contexts_checked": 120,
+      "maximum_cross_context_projective_residual": 2.5438405243138006e-16,
+      "contexts_projectively_equal": true,
+      "maximum_growth_square_residual": 0.0,
+      "maximum_projective_growth_square_residual": 0.0,
+      "growth_squares": [
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        },
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            2
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        },
+        {
+          "block_sector_counts": [
+            1,
+            2,
+            1
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        },
+        {
+          "block_sector_counts": [
+            2,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        }
+      ]
+    },
+    {
+      "phase_radians": 2.0943951023931953,
+      "phase_over_pi": 0.6666666666666666,
+      "contexts_checked": 120,
+      "maximum_cross_context_projective_residual": 1.2247448713915892,
+      "contexts_projectively_equal": false,
+      "maximum_growth_square_residual": 1.224744871391589,
+      "maximum_projective_growth_square_residual": 0.9999999999999999,
+      "growth_squares": [
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.9999999999999998,
+          "projective_residual": 0.919401686761966
+        },
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            2
+          ],
+          "ordinary_residual": 1.224744871391589,
+          "projective_residual": 0.9999999999999999
+        },
+        {
+          "block_sector_counts": [
+            1,
+            2,
+            1
+          ],
+          "ordinary_residual": 0.8660254037844386,
+          "projective_residual": 0.8228756555322952
+        },
+        {
+          "block_sector_counts": [
+            2,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.8660254037844386,
+          "projective_residual": 0.8228756555322951
+        }
+      ]
+    },
+    {
+      "phase_radians": 4.1887902047863905,
+      "phase_over_pi": 1.3333333333333333,
+      "contexts_checked": 120,
+      "maximum_cross_context_projective_residual": 1.2247448713915896,
+      "contexts_projectively_equal": false,
+      "maximum_growth_square_residual": 1.2247448713915894,
+      "maximum_projective_growth_square_residual": 1.0000000000000004,
+      "growth_squares": [
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            1
+          ],
+          "ordinary_residual": 1.0000000000000002,
+          "projective_residual": 0.9194016867619663
+        },
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            2
+          ],
+          "ordinary_residual": 1.2247448713915894,
+          "projective_residual": 1.0000000000000004
+        },
+        {
+          "block_sector_counts": [
+            1,
+            2,
+            1
+          ],
+          "ordinary_residual": 0.8660254037844388,
+          "projective_residual": 0.8228756555322956
+        },
+        {
+          "block_sector_counts": [
+            2,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.8660254037844388,
+          "projective_residual": 0.8228756555322956
+        }
+      ]
+    },
+    {
+      "phase_radians": 3.141592653589793,
+      "phase_over_pi": 1.0,
+      "contexts_checked": 120,
+      "maximum_cross_context_projective_residual": 1.4142135623730951,
+      "contexts_projectively_equal": false,
+      "maximum_growth_square_residual": 1.4142135623730951,
+      "maximum_projective_growth_square_residual": 1.4142135623730951,
+      "growth_squares": [
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            1
+          ],
+          "ordinary_residual": 1.1547005383792515,
+          "projective_residual": 1.1547005383792515
+        },
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            2
+          ],
+          "ordinary_residual": 1.4142135623730951,
+          "projective_residual": 1.4142135623730951
+        },
+        {
+          "block_sector_counts": [
+            1,
+            2,
+            1
+          ],
+          "ordinary_residual": 1.0,
+          "projective_residual": 1.0
+        },
+        {
+          "block_sector_counts": [
+            2,
+            1,
+            1
+          ],
+          "ordinary_residual": 1.0,
+          "projective_residual": 1.0
+        }
+      ]
+    }
+  ],
+  "nonuniform_weight_control": {
+    "masses": {
+      "F": 1.0,
+      "P": 2.0,
+      "Q": 3.0,
+      "R": 5.0
+    },
+    "phase_zero": {
+      "phase_radians": 0.0,
+      "phase_over_pi": 0.0,
+      "contexts_checked": 120,
+      "maximum_cross_context_projective_residual": 1.2412670766236366e-16,
+      "contexts_projectively_equal": true,
+      "maximum_growth_square_residual": 0.0,
+      "maximum_projective_growth_square_residual": 0.0,
+      "growth_squares": [
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        },
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            2
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        },
+        {
+          "block_sector_counts": [
+            1,
+            2,
+            1
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        },
+        {
+          "block_sector_counts": [
+            2,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.0,
+          "projective_residual": 0.0
+        }
+      ]
+    },
+    "phase_two_pi_over_three": {
+      "phase_radians": 2.0943951023931953,
+      "phase_over_pi": 0.6666666666666666,
+      "contexts_checked": 120,
+      "maximum_cross_context_projective_residual": 1.2792042981336627,
+      "contexts_projectively_equal": false,
+      "maximum_growth_square_residual": 1.224744871391589,
+      "maximum_projective_growth_square_residual": 0.9999999999999999,
+      "growth_squares": [
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.9999999999999998,
+          "projective_residual": 0.919401686761966
+        },
+        {
+          "block_sector_counts": [
+            1,
+            1,
+            2
+          ],
+          "ordinary_residual": 1.224744871391589,
+          "projective_residual": 0.9999999999999999
+        },
+        {
+          "block_sector_counts": [
+            1,
+            2,
+            1
+          ],
+          "ordinary_residual": 0.8660254037844386,
+          "projective_residual": 0.8228756555322952
+        },
+        {
+          "block_sector_counts": [
+            2,
+            1,
+            1
+          ],
+          "ordinary_residual": 0.8660254037844386,
+          "projective_residual": 0.8228756555322951
+        }
+      ]
+    }
+  },
+  "cone_evaluation_state": {
+    "sector_state": [
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ]
+    ],
+    "history_state": [
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ],
+      [
+        0.20412414523193154,
+        0.0
+      ]
+    ],
+    "sector_embedding_isometry_residual": 2.220446049250313e-16,
+    "history_to_sector_state_residual": 1.1102230246251565e-16,
+    "coarse_shape_Q": [
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.8660254037844388,
+        0.0
+      ]
+    ],
+    "coarse_shape_Q_expected": [
+      0.5,
+      0.8660254037844386
+    ],
+    "coarse_shape_Q_residual": 2.220446049250313e-16,
+    "sector_kernel_minimum_eigenvalue": -1.4150003977845598e-16,
+    "sector_kernel_rank": 1,
+    "history_kernel_minimum_eigenvalue": -5.5324558994517733e-17,
+    "history_kernel_rank": 1,
+    "reflection_invariance_residual": 0.0,
+    "reflected_form_minimum_eigenvalue": -1.4150003977845598e-16,
+    "fixed_diagonal_reflection_positive_segment": [
+      {
+        "visibility": 0.0,
+        "minimum_eigenvalue": 0.25,
+        "rank": 4,
+        "trace": 1.0,
+        "diagonal_residual_from_growth_weights": 0.0,
+        "reflection_invariance_residual": 0.0,
+        "maximum_offdiagonal": 0.0
+      },
+      {
+        "visibility": 0.5,
+        "minimum_eigenvalue": 0.12499999999999994,
+        "rank": 4,
+        "trace": 1.0,
+        "diagonal_residual_from_growth_weights": 0.0,
+        "reflection_invariance_residual": 0.0,
+        "maximum_offdiagonal": 0.125
+      },
+      {
+        "visibility": 1.0,
+        "minimum_eigenvalue": -1.4150003977845598e-16,
+        "rank": 1,
+        "trace": 1.0,
+        "diagonal_residual_from_growth_weights": 0.0,
+        "reflection_invariance_residual": 0.0,
+        "maximum_offdiagonal": 0.25
+      }
+    ],
+    "reflection_positivity_uniquely_selects_rank_one_state": false,
+    "rank_one_selection_requires": "the minimal no-record coisometric boundary branch, or an equivalent purity/maximal-coherence condition",
+    "qutrit_coisometry_residual": 0.0,
+    "general_weight_formula": "For positive growth weights p_h, |Omega>_h=sqrt(p_h/sum p); Q_A=<Omega_A| tensor I. Additivity of weights makes every growth-composition square commute."
+  },
+  "associator_scope": {
+    "certified_support_associator_retained": true,
+    "acts_on_internal_support_label_orderings": true,
+    "inter_object_associator_on_shape_multiplicity_supplied": false,
+    "scalar_or_common_output_associator_repairs_twisted_fold": false,
+    "branch_dependent_repair_status": "would be new decomposition-dependent comparison data"
+  },
+  "decision": {
+    "single_context_U1_survives": false,
+    "one_Q_cross_context_selected_phase": "phi=0 mod 2pi",
+    "Q_growth_composition_square": "PASS at the selected phase",
+    "evaluation_state_requires_independent_postulate_here": false,
+    "evaluation_state_constructed_from": "normalized positive growth/counting cone from the empty object",
+    "finite_reflection_positive_control": "PASS",
+    "reflection_positivity_selects_coherent_evaluation_uniquely": false,
+    "within_minimal_no_record_coisometric_branch_Q_unique": true,
+    "discrete_Hartle_Hawking_state_needed_for_relative_Q_phase": false,
+    "discrete_Hartle_Hawking_interpretation_remaining": "possible name for the global choice of coherence/record policy and growth weights if later laws do not select them",
+    "remaining_global_state_freedom": "the underlying positive growth weights and, outside the minimal no-record branch, the coherent-versus-recorded completion of their fixed diagonal"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The three-block equation z=z^2 pins the phase before the 120-context exhaustion."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Maps are compared projectively in a single fixed boundary gauge; the growth-square residual is basis invariant."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CAUGHT AND CONTAINED",
+      "note": "No raw append map is invented, and the rank-one cone state is not claimed to follow from reflection positivity alone; it is selected only inside the stated no-record coisometric branch."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All permutations and binary decomposition trees are exhausted, with a nonuniform-weight control."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Nonzero phase controls have order-one cross-context and composition defects."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "A common output phase/unitary cannot absorb the mismatch; a branch-dependent repair would add the missing datum by hand."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Any nonzero phase satisfying all 120 contexts, or a negative reflected Gram eigenvalue, would reverse the conclusion."
+    }
+  ]
+}

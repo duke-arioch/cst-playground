@@ -1,0 +1,645 @@
+{
+  "experiment": "constant-total decorated CSG theorem gate",
+  "verdict": "PASS_LOCAL_CONDITIONAL",
+  "scope": {
+    "proved": [
+      "constant-total normalization",
+      "finite-history isometric/Gram positivity",
+      "exact Bell multiplier criterion",
+      "exact DGC cocycle criterion"
+    ],
+    "concrete_instance": "seven/eight-event Wilson peer cylinder",
+    "not_proved": [
+      "intrinsic responsive blocks on arbitrary causets",
+      "all growth diamonds",
+      "nested or overlapping Wilson reads",
+      "selection of p(h)",
+      "continuum or Einstein limit"
+    ]
+  },
+  "toy_exact_gates": {
+    "base_total": "10",
+    "deformed": {
+      "h0": {
+        "A": "15/4",
+        "B": "5/4",
+        "S": "5"
+      },
+      "h1": {
+        "A": "5/4",
+        "B": "15/4",
+        "S": "5"
+      }
+    },
+    "normalization_preserved": true,
+    "changed_total_is_detected": true,
+    "label_covariance_failure_detected": true,
+    "clean_bc": true,
+    "spectator_bc_failure_detected": true,
+    "clean_cocycle": true,
+    "dirty_path_products": {
+      "AB": "1",
+      "BA": "3/4"
+    },
+    "cocycle_failure_despite_normalization_detected": true,
+    "coherent_probability_residual": 2.220446049250313e-16,
+    "coherent_amplitude_residual": 1.7320508075688772,
+    "coherent_phase_failure_detected": true,
+    "isometry_residual": 0.0,
+    "minimum_gram_eigenvalue": 0.0
+  },
+  "concrete_peer_gate": {
+    "uniform_control": {
+      "ideal_counts": {
+        "X": 17,
+        "A": 20,
+        "B": 18
+      },
+      "path_ratio": "9/10",
+      "fails_peer_cylinder": true
+    },
+    "families": [
+      {
+        "family": "percolation_0.2",
+        "parent_sums": {
+          "X": {
+            "ideal_count": 17,
+            "sum_residual": 8.881784197001252e-16,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "A": {
+            "ideal_count": 20,
+            "sum_residual": 1.3322676295501878e-15,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "B": {
+            "ideal_count": 18,
+            "sum_residual": 8.881784197001252e-16,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          }
+        },
+        "path_rows": [
+          {
+            "h": [
+              0,
+              0
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              0,
+              1
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              0,
+              2
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              0
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              1
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              2
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              0
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              1
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              2
+            ],
+            "AB": 8.939915433051364e-05,
+            "BA": 8.939915433051364e-05,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          }
+        ]
+      },
+      {
+        "family": "percolation_0.7",
+        "parent_sums": {
+          "X": {
+            "ideal_count": 17,
+            "sum_residual": 3.552713678800501e-15,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "A": {
+            "ideal_count": 20,
+            "sum_residual": 7.105427357601002e-15,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "B": {
+            "ideal_count": 18,
+            "sum_residual": 1.4210854715202004e-14,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          }
+        },
+        "path_rows": [
+          {
+            "h": [
+              0,
+              0
+            ],
+            "AB": 0.0018207124813510098,
+            "BA": 0.00182071248135101,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              0,
+              1
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              0,
+              2
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              1,
+              0
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              1,
+              1
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              1,
+              2
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              2,
+              0
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              2,
+              1
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          },
+          {
+            "h": [
+              2,
+              2
+            ],
+            "AB": 0.00182071248135101,
+            "BA": 0.0018207124813510098,
+            "probability_residual": 2.168404344971009e-19,
+            "amplitude_residual": 6.938893903907228e-18
+          }
+        ]
+      },
+      {
+        "family": "percolation_1.4",
+        "parent_sums": {
+          "X": {
+            "ideal_count": 17,
+            "sum_residual": 0.0,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "A": {
+            "ideal_count": 20,
+            "sum_residual": 0.0,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "B": {
+            "ideal_count": 18,
+            "sum_residual": 0.0,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          }
+        },
+        "path_rows": [
+          {
+            "h": [
+              0,
+              0
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              0,
+              1
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              0,
+              2
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              0
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              1
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              2
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              0
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              1
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              2
+            ],
+            "AB": 0.005183047845657598,
+            "BA": 0.005183047845657598,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          }
+        ]
+      },
+      {
+        "family": "generic_positive",
+        "parent_sums": {
+          "X": {
+            "ideal_count": 17,
+            "sum_residual": 3.552713678800501e-15,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "A": {
+            "ideal_count": 20,
+            "sum_residual": 3.552713678800501e-15,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          },
+          "B": {
+            "ideal_count": 18,
+            "sum_residual": 3.552713678800501e-15,
+            "core_signature": [
+              4,
+              2
+            ],
+            "full_signature": [
+              6,
+              3
+            ]
+          }
+        },
+        "path_rows": [
+          {
+            "h": [
+              0,
+              0
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              0,
+              1
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              0,
+              2
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              0
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              1
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              1,
+              2
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              0
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              1
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          },
+          {
+            "h": [
+              2,
+              2
+            ],
+            "AB": 0.0005296714828371026,
+            "BA": 0.0005296714828371026,
+            "probability_residual": 0.0,
+            "amplitude_residual": 0.0
+          }
+        ]
+      }
+    ],
+    "automorphisms": [
+      {
+        "parent": "X",
+        "automorphism_count": 2,
+        "responsive_ideal_failures": 0
+      },
+      {
+        "parent": "A",
+        "automorphism_count": 2,
+        "responsive_ideal_failures": 0
+      },
+      {
+        "parent": "B",
+        "automorphism_count": 2,
+        "responsive_ideal_failures": 0
+      }
+    ],
+    "metrics": {
+      "maximum_csg_sum_residual": 1.4210854715202004e-14,
+      "maximum_kernel_normalization_residual": 4.440892098500626e-16,
+      "maximum_isometry_residual": 4.440892098500626e-16,
+      "maximum_pair_total_drift": 0.0,
+      "maximum_probability_cocycle_residual": 2.168404344971009e-19,
+      "maximum_amplitude_cocycle_residual": 6.938893903907228e-18,
+      "maximum_nonreading_ratio_residual": 0.0,
+      "minimum_probability": 0.0021803253690129178,
+      "automorphism_failures": 0
+    }
+  },
+  "tests": {
+    "constant_total_preserves_normalization_exactly": true,
+    "changed_block_total_changes_parent_sum": true,
+    "normalized_label_biased_selector_is_rejected": true,
+    "spectator_natural_multiplier_ratio_passes_bc": true,
+    "spectator_dependent_response_is_rejected_by_bc": true,
+    "complementary_peer_response_satisfies_cocycle": true,
+    "constant_total_alone_does_not_imply_dgc": true,
+    "probability_sewing_does_not_imply_amplitude_sewing": true,
+    "finite_history_dilation_is_isometric": true,
+    "finite_history_gram_is_positive_semidefinite": true,
+    "uniform_ideal_control_fails_peer_cylinder": true,
+    "csg_parent_sum_identity_holds": true,
+    "concrete_wilson_kernels_are_positive_and_normalized": true,
+    "concrete_responsive_block_total_is_peer_stable": true,
+    "concrete_probability_cocycle_sews": true,
+    "concrete_amplitude_cocycle_sews": true,
+    "concrete_quantum_maps_are_isometric": true,
+    "concrete_nonreading_ratios_ignore_wilson_memory": true,
+    "concrete_responsive_ideals_are_automorphism_invariant": true
+  }
+}

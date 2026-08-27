@@ -1,0 +1,552 @@
+{
+  "gate": "support_endpoint_crossing_decoherence_kernel",
+  "physical_pair": {
+    "shape_0": "missing full F (one marked sector)",
+    "shape_1": "missing one of P,Q,R (three marked sectors)",
+    "nonisomorphic": true,
+    "common_physical_boundary": "their certified common D4 support completion",
+    "conditional_CSG_weights": [
+      "1/4",
+      "3/4"
+    ]
+  },
+  "premortem": {
+    "analytical_first": "CLEAN: two-by-two Schur kernels decide the gate",
+    "observable": "CLEAN: a complete Q^*Q / (I-Q^*Q) cap instrument, not a postselected eraser",
+    "new_assumption": "CLEAN WITH SCOPE: the common boundary and Q are inherited; tau is the already-classified global state datum",
+    "algorithm_artifact": "CLEAN: exact finite linear algebra",
+    "effect_size": "CLEAN: the cross-nonisomorphic-shape probability contribution reaches 3/8",
+    "simplest_explanation": "CLEAN: coherent projection onto the common-child image is the mechanism",
+    "falsifier": "CLEAN: loss of positivity, unread CSG recovery, cross-context phase pinning, shape descent, or spectator pullback would reject the construction"
+  },
+  "four_to_two_shape_channel": {
+    "Kraus_completeness_residual": 2.498001805406602e-16,
+    "maximum_state_descent_residual": 3.3306690738754696e-16,
+    "coherent_Q_descent_residual": 2.220446049250313e-16,
+    "antisymmetric_record_invisibility_residual": 0.0,
+    "rows": [
+      {
+        "tau": 0.0,
+        "four_to_two_state_residual": 0.0,
+        "target": [
+          [
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.75
+          ]
+        ]
+      },
+      {
+        "tau": 0.25,
+        "four_to_two_state_residual": 1.1102230246251565e-16,
+        "target": [
+          [
+            0.25,
+            0.10825317547305485
+          ],
+          [
+            0.10825317547305485,
+            0.7500000000000001
+          ]
+        ]
+      },
+      {
+        "tau": 0.5,
+        "four_to_two_state_residual": 1.1102230246251565e-16,
+        "target": [
+          [
+            0.25,
+            0.2165063509461097
+          ],
+          [
+            0.2165063509461097,
+            0.7500000000000001
+          ]
+        ]
+      },
+      {
+        "tau": 0.75,
+        "four_to_two_state_residual": 3.3306690738754696e-16,
+        "target": [
+          [
+            0.25,
+            0.32475952641916456
+          ],
+          [
+            0.32475952641916456,
+            0.7500000000000002
+          ]
+        ]
+      },
+      {
+        "tau": 1.0,
+        "four_to_two_state_residual": 3.3306690738754696e-16,
+        "target": [
+          [
+            0.25,
+            0.4330127018922194
+          ],
+          [
+            0.4330127018922194,
+            0.7500000000000002
+          ]
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "Q_raw_marked": [
+      "(1/2) I",
+      "(1/2) I",
+      "(1/2) I",
+      "(1/2) I"
+    ],
+    "Q_reduced_coherent_shapes": [
+      "(1/2) I",
+      "(sqrt(3)/2) I"
+    ],
+    "Q_coisometry_residual": 0.0,
+    "E_yes_projector_residual": 0.0,
+    "E_no_projector_residual": 0.0,
+    "effect_completeness_residual": 0.0,
+    "inherited_cross_context_residual": 2.5438405243138006e-16,
+    "inherited_growth_square_residual": 0.0,
+    "selected_phase": "phi=0 mod 2pi",
+    "inherited_all_face_durability": true,
+    "inherited_two_step_path_independence": true
+  },
+  "decoherence_functional": {
+    "formula": "D_y = K_tau o E_y^T",
+    "rows": [
+      {
+        "tau": 0.0,
+        "D_yes_marked": [
+          [
+            0.0625,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0625,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0625,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0625
+          ]
+        ],
+        "D_no_marked": [
+          [
+            0.1875,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.1875,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.1875,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.1875
+          ]
+        ],
+        "D_yes": [
+          [
+            0.0625,
+            0.0
+          ],
+          [
+            0.0,
+            0.1875
+          ]
+        ],
+        "D_no": [
+          [
+            0.1875,
+            0.0
+          ],
+          [
+            0.0,
+            0.5625
+          ]
+        ],
+        "geometry_cross_entry": 0.0,
+        "probability_yes": 0.25,
+        "probability_no": 0.75,
+        "classical_diagonal_yes": 0.25,
+        "interference_shift_yes": 0.0,
+        "unread_CSG_diagonal_residual": 0.0,
+        "normalization_residual": 0.0
+      },
+      {
+        "tau": 0.25,
+        "D_yes_marked": [
+          [
+            0.0625,
+            0.015625,
+            0.015625,
+            0.015625
+          ],
+          [
+            0.015625,
+            0.0625,
+            0.015625,
+            0.015625
+          ],
+          [
+            0.015625,
+            0.015625,
+            0.0625,
+            0.015625
+          ],
+          [
+            0.015625,
+            0.015625,
+            0.015625,
+            0.0625
+          ]
+        ],
+        "D_no_marked": [
+          [
+            0.1875,
+            -0.015625,
+            -0.015625,
+            -0.015625
+          ],
+          [
+            -0.015625,
+            0.1875,
+            -0.015625,
+            -0.015625
+          ],
+          [
+            -0.015625,
+            -0.015625,
+            0.1875,
+            -0.015625
+          ],
+          [
+            -0.015625,
+            -0.015625,
+            -0.015625,
+            0.1875
+          ]
+        ],
+        "D_yes": [
+          [
+            0.0625,
+            0.046875
+          ],
+          [
+            0.046875,
+            0.28125
+          ]
+        ],
+        "D_no": [
+          [
+            0.1875,
+            -0.046875
+          ],
+          [
+            -0.046875,
+            0.46875
+          ]
+        ],
+        "geometry_cross_entry": 0.046875,
+        "probability_yes": 0.4375,
+        "probability_no": 0.5625,
+        "classical_diagonal_yes": 0.25,
+        "interference_shift_yes": 0.1875,
+        "unread_CSG_diagonal_residual": 0.0,
+        "normalization_residual": 0.0
+      },
+      {
+        "tau": 0.5,
+        "D_yes_marked": [
+          [
+            0.0625,
+            0.03125,
+            0.03125,
+            0.03125
+          ],
+          [
+            0.03125,
+            0.0625,
+            0.03125,
+            0.03125
+          ],
+          [
+            0.03125,
+            0.03125,
+            0.0625,
+            0.03125
+          ],
+          [
+            0.03125,
+            0.03125,
+            0.03125,
+            0.0625
+          ]
+        ],
+        "D_no_marked": [
+          [
+            0.1875,
+            -0.03125,
+            -0.03125,
+            -0.03125
+          ],
+          [
+            -0.03125,
+            0.1875,
+            -0.03125,
+            -0.03125
+          ],
+          [
+            -0.03125,
+            -0.03125,
+            0.1875,
+            -0.03125
+          ],
+          [
+            -0.03125,
+            -0.03125,
+            -0.03125,
+            0.1875
+          ]
+        ],
+        "D_yes": [
+          [
+            0.0625,
+            0.09375
+          ],
+          [
+            0.09375,
+            0.375
+          ]
+        ],
+        "D_no": [
+          [
+            0.1875,
+            -0.09375
+          ],
+          [
+            -0.09375,
+            0.375
+          ]
+        ],
+        "geometry_cross_entry": 0.09375,
+        "probability_yes": 0.625,
+        "probability_no": 0.375,
+        "classical_diagonal_yes": 0.25,
+        "interference_shift_yes": 0.375,
+        "unread_CSG_diagonal_residual": 0.0,
+        "normalization_residual": 0.0
+      },
+      {
+        "tau": 0.75,
+        "D_yes_marked": [
+          [
+            0.0625,
+            0.046875,
+            0.046875,
+            0.046875
+          ],
+          [
+            0.046875,
+            0.0625,
+            0.046875,
+            0.046875
+          ],
+          [
+            0.046875,
+            0.046875,
+            0.0625,
+            0.046875
+          ],
+          [
+            0.046875,
+            0.046875,
+            0.046875,
+            0.0625
+          ]
+        ],
+        "D_no_marked": [
+          [
+            0.1875,
+            -0.046875,
+            -0.046875,
+            -0.046875
+          ],
+          [
+            -0.046875,
+            0.1875,
+            -0.046875,
+            -0.046875
+          ],
+          [
+            -0.046875,
+            -0.046875,
+            0.1875,
+            -0.046875
+          ],
+          [
+            -0.046875,
+            -0.046875,
+            -0.046875,
+            0.1875
+          ]
+        ],
+        "D_yes": [
+          [
+            0.0625,
+            0.140625
+          ],
+          [
+            0.140625,
+            0.46875
+          ]
+        ],
+        "D_no": [
+          [
+            0.1875,
+            -0.140625
+          ],
+          [
+            -0.140625,
+            0.28125
+          ]
+        ],
+        "geometry_cross_entry": 0.140625,
+        "probability_yes": 0.8125,
+        "probability_no": 0.1875,
+        "classical_diagonal_yes": 0.25,
+        "interference_shift_yes": 0.5625,
+        "unread_CSG_diagonal_residual": 0.0,
+        "normalization_residual": 0.0
+      },
+      {
+        "tau": 1.0,
+        "D_yes_marked": [
+          [
+            0.0625,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          [
+            0.0625,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          [
+            0.0625,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          [
+            0.0625,
+            0.0625,
+            0.0625,
+            0.0625
+          ]
+        ],
+        "D_no_marked": [
+          [
+            0.1875,
+            -0.0625,
+            -0.0625,
+            -0.0625
+          ],
+          [
+            -0.0625,
+            0.1875,
+            -0.0625,
+            -0.0625
+          ],
+          [
+            -0.0625,
+            -0.0625,
+            0.1875,
+            -0.0625
+          ],
+          [
+            -0.0625,
+            -0.0625,
+            -0.0625,
+            0.1875
+          ]
+        ],
+        "D_yes": [
+          [
+            0.0625,
+            0.1875
+          ],
+          [
+            0.1875,
+            0.5625
+          ]
+        ],
+        "D_no": [
+          [
+            0.1875,
+            -0.1875
+          ],
+          [
+            -0.1875,
+            0.1875
+          ]
+        ],
+        "geometry_cross_entry": 0.1875,
+        "probability_yes": 1.0,
+        "probability_no": 0.0,
+        "classical_diagonal_yes": 0.25,
+        "interference_shift_yes": 0.75,
+        "unread_CSG_diagonal_residual": 0.0,
+        "normalization_residual": 0.0
+      }
+    ],
+    "minimum_eigenvalue": -3.5375009944613996e-17,
+    "maximum_unread_CSG_residual": 0.0,
+    "maximum_normalization_residual": 0.0,
+    "maximum_payload_partial_trace_residual": 5.551115123125783e-17,
+    "maximum_disjoint_spectator_pullback_residual": 5.551115123125783e-17,
+    "maximum_grade2_additivity_residual": 0.0,
+    "maximum_partial_shape_S3_covariance_residual": 0.0,
+    "analytic_probabilities": {
+      "yes": "1/4 + 3 tau/4",
+      "no": "3(1-tau)/4",
+      "total_yes_interference_shift": "3 tau/4",
+      "cross_nonisomorphic_shape_contribution": "3 tau/8",
+      "each_shape_cross_entry": "3 tau/16"
+    }
+  },
+  "verdict": "PASS: for every tau>0, the derived common-cap instrument has nonzero interference between two nonisomorphic intermediate causets; both outcome kernels are strongly positive, their unread sum is exactly the classical CSG diagonal, and the construction descends from the four marked sectors and survives payload/disjoint-spectator pullback.",
+  "scope_boundary": "This is finite completed-region quantum causal geometry. It is not interference between inequivalent final boundary conditions, does not modify unread local CSG growth, and vanishes in the fully recorded tau=0 state."
+}

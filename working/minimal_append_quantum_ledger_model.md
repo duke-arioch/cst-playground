@@ -1,0 +1,556 @@
+# The minimal append--quantum-ledger toy model
+
+## Status and scope
+
+This document extracts the smallest closed model presently justified by the
+project.  Call it
+
+\[
+\mathcal M(s,\mu,\tau).
+\]
+
+It is a causal-set sequential-growth model with a finite decorated ledger and
+a positive quantum comparison/evaluation sector.  It is closed on the
+certified finite support tower and defines classical decorated growth more
+generally; extension of the coherent comparison functor to every causet
+remains open.  Its unread local geometry marginal is classical.  On the
+certified completed support region, however, it has conditioned interference
+between histories containing two nonisomorphic intermediate causets.  It is
+therefore a finite model of completed-region quantum causal geometry, but not
+yet a continuum theory or a quantum local growth law.
+
+This distinction is the main result of the specification, not a disclaimer.
+
+## 1. Inputs
+
+The minimal family has three inputs.
+
+| input | domain | role | selected? |
+|---|---|---|---|
+| `s` | positive real | transitive-percolation CSG rate | no |
+| `mu` | probability masses on eight carrier orbits | bounded newborn payload state | no |
+| `tau` | `[0,1]` | recorded/coherent evaluation-state coordinate | no |
+
+The decoration group is fixed to
+
+\[
+K=\mathbb F_3^2.
+\]
+
+This is the smallest working choice under the project's rank-two alternating,
+complex-character, and three-automorphic-top requirements.  It remains a
+conditional modeling choice, not a theorem of bare CST.
+
+The minimal model includes no decoration-to-geometry backreaction.  This is a
+deliberate zero-coupling definition, justified by the failure of the tested
+repeated Hesse and cycle-memory forces.  More general constant-total decorated
+response kernels remain consistent extensions, but their orbit values would
+add unselected local constants.
+
+## 2. Causal ontology
+
+A state of the geometry is a finite, unlabeled, locally finite partial order
+`C`.  A transition appends one new maximal element `x` with a past-closed
+precursor `P subset C`.
+
+Natural labels and the order in which incomparable elements are appended are
+presentation data when no physical which-order ledger is retained.  An
+explicit retained record can keep the corresponding history sectors
+distinguishable; `tau` below measures precisely this record choice.
+
+An event is interpreted operationally as an irreversible typed append.  It is
+not assumed to be a point of a pre-existing spatial manifold.
+
+## 3. Classical geometry law
+
+For a precursor containing `varpi` elements and `m` maximal elements, general
+classical sequential growth uses
+
+\[
+\lambda(\varpi,m)
+=\sum_{k=m}^{\varpi}{\varpi-m\choose k-m}t_k,
+\qquad
+P(C\to C+x)={\lambda(\varpi,m)\over\lambda(|C|,0)}.
+\]
+
+The minimal finite-parameter model chooses the transitive-percolation fixed
+ray
+
+\[
+t_k=s^k.
+\]
+
+Therefore
+
+\[
+\lambda(\varpi,m)=s^m(1+s)^{\varpi-m},
+\]
+
+and, with `p=s/(1+s)`,
+
+\[
+P(C\to C+x)=p^m(1-p)^{|C|-\varpi}.
+\]
+
+Bell causality, Markov normalization, and discrete general covariance hold.
+The restriction to `t_k=s^k` is motivated by its exact fixed-ray status and
+its basin under post-induced renormalization; neither principle selects the
+number `s`.
+
+## 4. One edge ledger, two boundary reads
+
+Each new Hasse relation carries a value in `K`.  The edge ledger is primitive.
+Two different linear reads must not be conflated:
+
+1. The unoriented endpoint-incidence map `B_+` gives the public reachable
+   vertex register
+
+   \[
+   q=B_+a.
+   \]
+
+   Changing one edge value shifts both endpoint registers with the same sign.
+   Legal public states lie in `Im(B_+)`; opposite-sign neutral moves and
+   isolated vertex shifts generally leave that image.
+
+2. An oriented relative-chain boundary `partial` gives the cut/gluing record
+
+   \[
+   k_i=\partial z_i|_A.
+   \]
+
+   Relative records compose by chain addition.  They define absolute homology
+   only after the total exposed boundary closes.
+
+These are compatible views of the same edge-first data, but they answer
+different questions: reachability of public charges versus gluing of relative
+chains.
+
+For event-indexed records
+
+\[
+R_i=(E_i,z_i,k_i),
+\]
+
+merge is
+
+\[
+R_i\boxplus R_j=(E_i\sqcup E_j,z_i+z_j,k_i+k_j).
+\]
+
+It is associative and commutative up to canonical factor permutation.  A
+completed ledger satisfies
+
+\[
+\sum_i k_i=0.
+\]
+
+Disconnected overlaps contribute reduced-`H_0` cut data and triple overlaps
+impose Cech relations.  The closed quotient, not local homology assigned in
+advance, carries the physical cycle classes.
+
+## 5. Payload state
+
+On the certified support causet the resolved carrier is
+
+\[
+\mathcal H_{\rm car}
+=\mathbb C^3_A\otimes\mathbb C^3_F
+ \otimes\mathbb C^2_P\otimes\mathbb C^2_Q\otimes\mathbb C^2_R,
+\qquad \dim\mathcal H_{\rm car}=72.
+\]
+
+The exact causal affine group generated by middle rotation, middle reflection,
+and full-top exchange has eight carrier orbits of sizes
+
+\[
+6,6,6,6,12,12,12,12.
+\]
+
+For positive history weights the minimal invariant diagonal payload state is
+
+\[
+\rho_\mu
+=\sum_{a=1}^8{\mu_a\over|O_a|}
+  \sum_{x\in O_a}|x\rangle\langle x|,
+\quad
+\mu_a\ge0,
+\quad
+\sum_a\mu_a=1.
+\]
+
+Thus `mu` lies in a seven-simplex.  Covariance does not select a point in it.
+The uniform, neutral, and cone-like preparations are states, not append laws.
+
+This eight-orbit formula is certified on the displayed support carrier.  For a
+general causet the rule is: choose a positive state invariant under the exact
+automorphism action on its resolved finite carrier.  Compatibility of those
+states over every causet is an extension condition still to be proved.
+
+## 6. The resolved append comparison law
+
+Let one completed decorated child `Y` admit `r` last-birth presentations.  In
+sector `i`, resolving the newborn payload supplies an identification
+
+\[
+U_i:\mathcal H_{X_i}\otimes\mathcal N_i\longrightarrow\mathcal H_Y.
+\]
+
+If `pi_i` is the normalized conditional weight of that presentation, define
+
+\[
+Q_Y=
+\begin{bmatrix}
+\sqrt{\pi_1}U_1&\cdots&\sqrt{\pi_r}U_r
+\end{bmatrix}.
+\]
+
+Then
+
+\[
+Q_YQ_Y^\dagger
+=\sum_i\pi_iU_iU_i^\dagger
+=I_{\mathcal H_Y}.
+\]
+
+Hence `Q_Y` is a coisometry for arbitrary positive branch weights.  The law is
+the resolved append-and-fold map; choosing a particular newborn state before
+the append would incorrectly mix law with state.
+
+On the five-sector support object,
+
+\[
+Q_{\rm raw}:\mathbb C^{360}\to\mathbb C^{72}
+\]
+
+is exactly covariant under all certified causal affine and associator actions.
+Discrete general covariance makes the 120 natural orders equiprobable
+conditional on the completed causet.  Therefore the five last-birth sectors
+have weight `1/5` each.  Conditioning on `A` leaves four sectors of weight
+`1/4`; combining the three partial sectors yields
+
+\[
+Q=\begin{bmatrix}{1\over2}I_3&{\sqrt3\over2}I_3\end{bmatrix}.
+\]
+
+The relative phase is zero, fixed by requiring one comparison across every
+decomposition and by the `Q`--growth composition square.
+
+## 7. Evaluation state
+
+For branch weights `pi=(pi_1,...,pi_r)`, let
+
+\[
+|\Omega_\pi\rangle=\sum_i\sqrt{\pi_i}|i\rangle.
+\]
+
+The complete positive recorded/coherent segment is
+
+\[
+K_\tau(\pi)
+=(1-\tau)\operatorname{diag}(\pi)
+ +\tau|\Omega_\pi\rangle\langle\Omega_\pi|,
+\qquad 0\le\tau\le1.
+\]
+
+`tau=0` retains an orthogonal history record.  `tau=1` is the maximally
+coherent no-record evaluation.  Intermediate values retain partial history
+distinguishability.
+
+For any nonempty subset `S` of branches, restriction followed by division by
+the retained mass gives exactly
+
+\[
+{K_\tau(\pi)|_S\over\sum_{i\in S}\pi_i}
+=K_\tau\left({\pi|_S\over\sum_{i\in S}\pi_i}\right).
+\]
+
+Thus every cylinder preserves `tau`.  Positivity at arbitrarily many branch
+counts gives exactly `0<=tau<=1`.  This is global state data, not a local
+coupling.
+
+### Endpoint-crossing completed-region kernel
+
+The four marked D3 prefixes of the support completion split into one
+missing-full sector and three missing-partial sectors.  The derived complete
+cap instrument is
+
+\[
+Q_4={1\over2}[I,I,I,I],
+\qquad
+E_{\rm yes}=Q_4^\dagger Q_4,
+\qquad
+E_{\rm no}=I-E_{\rm yes}.
+\]
+
+For each cap outcome,
+
+\[
+D_y=K_\tau^{(4)}\circ E_y^T.
+\]
+
+Both kernels are strongly positive by the Schur product theorem.  Forming the
+kernels on the marked sectors before summing `P,Q,R` gives
+
+\[
+D_{\rm yes}^{\rm shape}
+={1\over16}\begin{pmatrix}1&3\tau\\3\tau&3+6\tau\end{pmatrix},
+\qquad
+D_{\rm no}^{\rm shape}
+={1\over16}\begin{pmatrix}3&-3\tau\\-3\tau&9-6\tau\end{pmatrix}.
+\]
+
+These two histories contain nonisomorphic D3 causal shapes and meet at the
+same certified D4 completion.  Their unread sum is exactly
+`diag(1/4,3/4)`.  For every `tau>0`, the cross-shape entry is `3 tau/16`,
+contributing `3 tau/8` to the selected cap probability.  No arbitrary filling
+eraser or relative phase has been added.
+
+This is conditioned completed-region quantum geometry.  It neither changes
+the unread CSG transition law nor compares inequivalent final boundary
+conditions.
+
+### Composition of completed-cap reads
+
+In the five-sector raw tower, let `P_x` project onto the normalized uniform
+ray on the four sectors other than `x`.  Every two distinct face rays overlap
+by `3/4`, so
+
+\[
+ \|[P_x,P_y]\|={3\sqrt7\over16}.
+\]
+
+Sharp cap reads are therefore exactly repeatable on the same cap and commute
+on disjoint tensor factors, but distinct overlapping caps have no
+order-independent joint POVM with the two sharp marginals.  Ordered sharp
+reads remain valid quantum measurements; their disturbance records a causal
+measurement context rather than an algebraic inconsistency.
+
+An order-free compatible alternative exists for the unbiased effects
+
+\[
+ A_x(\eta)={1-\eta\over2}I+\eta P_x
+\]
+
+exactly when
+
+\[
+ \eta\le\eta_\ast={4\over3+\sqrt7}.
+\]
+
+At maximal compatible sharpness, the `tau=1` cross-shape probability
+contribution remains `3 eta_*/8 = 0.2656865...`.  The present axioms do not
+select `eta` or choose between an ordered sharp instrument and an order-free
+unsharp joint instrument.  These are observer/boundary alternatives, not
+changes to bulk CSG growth.
+
+## 8. Physical reads
+
+Allowed reads fall into four classes.
+
+1. **Geometry:** unlabeled order invariants such as relations, links,
+   intervals, height, width, and stem events.
+2. **Public decorated boundary:** functions of the incidence-image register
+   and exposed cut data.
+3. **Closed ledger:** characters of the homology/cokernel sector and relational
+   Wilson-type observables.
+4. **Collective quantum boundary:** on three closed public records in
+   characteristic three, the alternating variable
+
+   \[
+   q=s_0-s_1=s_1-s_2=s_2-s_0
+   \]
+
+   supports the certified Hesse-parity positive read.
+
+The Hesse fiducial is a measurement/instrument choice, not a derived force.
+Repeated Hesse backreaction is excluded from the model because its updates do
+not sew and no derived repairing braid exists.
+
+On a closed ledger, an operator changing only one public record generally
+leaves the physical sector unless a compensator is supplied.  Distinct
+compensators are physically inequivalent.  Quantum public coherence is
+therefore relational rather than a tensor product of strictly regional full
+matrix algebras.
+
+## 9. Finite generative prescription
+
+Given `(s,mu,tau)` and a chosen final boundary read:
+
+```text
+start with the empty causet and empty edge ledger
+
+for each classical growth step:
+    enumerate past-closed precursors
+    sample the precursor with TP-CSG probability
+    append one new maximal event
+    resolve its finite edge/payload label using the invariant payload state
+    update public incidence and relative cut records
+
+retain naturally labelled presentations until a declared reconvergence
+identify presentations of the same completed decorated causet
+apply the canonical weighted coisometry Q_Y
+evaluate branch alternatives with K_tau and the chosen positive boundary read
+quotient natural labels and higher-overlap presentation redundancy
+```
+
+`Q_Y` is a comparison/coarse-graining of presentations, not a stochastic
+geometry transition and not an external wavefunction collapse.
+
+## 10. What is derived and what is defined
+
+| component | status in the minimal model |
+|---|---|
+| append-only causal order | CST starting point |
+| TP-CSG formula | consistent minimal fixed-ray definition |
+| numerical `s` | unselected local constant |
+| edge-first reachability | exact classification |
+| relative-chain merge and closure | exact construction |
+| `K=F_3^2` | conditionally minimal choice |
+| no decoration backreaction | minimal zero-coupling definition |
+| eight payload orbits | exact on the support carrier |
+| `mu` | bounded state data |
+| resolved `Q_raw` | exact support theorem; abstract coisometry identity generally |
+| branch multiplicities and zero phase | derived on the support tower |
+| `K_tau` and its cylinder durability | exact theorem |
+| `tau` | global evaluation-state datum |
+| endpoint-crossing cap kernels | exact on the support tower for every `tau` |
+| disjoint and repeated cap composition | exact on the support tower |
+| overlapping sharp cap compatibility | impossible for distinct faces |
+| overlapping unsharp cap compatibility | exact iff `eta <= 4/(3+sqrt(7))`; `eta` unselected |
+| Hesse collective read | certified positive optional instrument |
+| arbitrary-causet coherent carrier functor | open extension problem; model currently support-complete |
+
+## 11. Parameter-insensitive predictions
+
+The robustness gate tests six rates, three payload states, five `tau` values,
+uniform branch counts three through five, an unequal five-branch control, and
+every nonempty proper branch restriction.
+
+The following survive throughout the tested domain:
+
+- conditional natural-order weights of the support causet are uniform;
+- `Q_raw` is a coisometry for every positive branch distribution;
+- `K_tau` is positive and preserves `tau` under all cylinder restrictions;
+- causal payload preparation cannot change geometry when backreaction is zero;
+- incidence reachability, relative-chain closure, and the relational nature of
+  closed reads do not depend on `(s,mu,tau)`;
+- the endpoint-crossing cap instrument is positive, normalized, grade-2
+  additive, and returns the CSG diagonal when unread;
+- repeated cap reads are sharp-nondemolition and disjoint cap reads commute;
+- compatible overlapping reads exist with an order-one retained geometric
+  interference signal, although their resolution is not selected;
+- the structural escape from the Srivastava--Surya hypotheses remains intact.
+
+Numerically, the maximum `Q` coisometry residual is `1.12e-16`, the most
+negative displayed `K_tau` eigenvalue is roundoff (`-1.42e-16`), and the
+largest cylinder residual is `3.34e-16`.
+
+## 12. Parameter-sensitive predictions
+
+The model does not pretend its inputs are invisible:
+
+- the full/partial support ratio is exactly `s`;
+- the next-birth full-support probability is `2s/(2s+3)`;
+- payload-orbit read probabilities depend on `mu`;
+- history off-diagonals are proportional to `tau` and vanish at `tau=0`;
+- conditioned cross-shape interference contributes `3 tau/8` to the selected
+  support-cap probability;
+- any geometry observable comparing different final causets depends on the CSG
+  law.
+
+Consequently the mere presence of the decorated quantum ledger does not make a
+parameter-independent prediction of quantum geometry.
+
+## 13. Robust negative continuum prediction
+
+For fixed `p=s/(1+s)>0`, transitive percolation obeys the analytic lower bound
+
+\[
+\mathbb E[r_N]
+\ge 1-{2(1-p)\over p^2(N-1)}
+\longrightarrow1,
+\]
+
+where `r_N` is the ordering fraction.  The causet becomes asymptotically
+almost totally ordered.  This is not a finite-dimensional Minkowski
+sprinkling.
+
+This failure is independent of `mu` and `tau`, because the minimal model has
+no quantum backreaction on the classical precursor law.  Earlier running
+`p(N)~log(N)/N` experiments created a low-order four-dimensional-looking
+window but failed the more local interval-profile test.  The present model
+therefore has no supported manifoldlike continuum regime.
+
+## 14. Relation to the Srivastava--Surya no-go
+
+The construction remains outside the no-go hypotheses because
+
+- append maps are rectangular maps between changing boundary spaces;
+- Bell comparisons match the full conserved decorated interface;
+- incidence and cycle records produce sectors absent from bare order growth;
+- quantum comparison acts on compatible history fibers and relational ledger
+  variables, not only scalar transition generators.
+
+This proves that decorated conserved growth can avoid algebraic inertness.  The
+new cap kernel goes further: conditioned histories with nonisomorphic
+intermediate causal geometry interfere.  The qualification is that the unread
+live-growth marginal remains deliberately classical; the result is
+completed-region quantum geometry, not a complex local transition law.
+
+## 15. Falsifiers and extension boundary
+
+The finite model would fail internally if any of the following occurred:
+
+1. a natural-label loop changed a completed probability;
+2. a legal causal automorphism failed to intertwine `Q_raw`;
+3. a cylinder changed `tau` or destroyed positivity;
+4. a closed regional read existed without the required compensator;
+5. an allowed decoration update left the incidence-reachable sector.
+
+The endpoint-crossing construction now passes on the support tower.  Its
+nonisomorphic D3 shapes share a certified D4 completion; the complete
+`Q_raw^*Q_raw` cap instrument gives conditioned cross terms for every
+`tau>0`, exact unread CSG recovery, strong positivity, grade-2 additivity, and
+spectator pullback.
+
+Its composition boundary is now classified.  Same-cap repetition and
+disjoint composition pass exactly.  Distinct overlapping sharp caps are
+incompatible because their projectors do not commute.  Sufficiently unsharp
+caps possess explicit positive joint POVMs while retaining a substantial
+cross-shape signal.  Hence overlap does not destroy the construction, but it
+forces a choice between ordered contextual measurement and finite-resolution
+order-free measurement.
+
+The decisive missing construction has moved outward.  The next requirements
+are:
+
+1. extend the natural raw comparison to larger causal regions;
+2. derive, rather than postulate, the joint instrument on a genuine two-cap
+   completion, or retain causal ordering as part of the measurement context;
+3. preserve one pre-cap `tau` across all compatible cap marginals;
+4. retain Bell locality with overlapping exterior data;
+5. determine whether completed-region corrections can influence a later
+   geometry distribution without violating unread CSG recovery; and
+6. find a nondegenerate manifoldlike continuum regime.
+
+## Bottom line
+
+The project now has a genuine minimal finite model, not a unique theory of the
+universe:
+
+```text
+classical append-only CST geometry
++ finite F_3^2 incidence/relative-chain ledger
++ covariant resolved comparison of refoliated histories
++ durable positive global evaluation state
++ collective relational quantum boundary reads.
+```
+
+It explains how decorated conservation escapes the S&S inertness result and
+why quantum information naturally lives in relational boundary records.  On
+the certified completed support, histories with different intermediate causal
+geometry now interfere.  The programme has nevertheless not reached
+macroscopic quantum gravity: the interference is boundary-conditioned, its
+strength depends on the global state, live growth remains classical, and the
+robust continuum geometry of the minimal fixed-rate model is wrong.

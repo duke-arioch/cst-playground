@@ -1,0 +1,739 @@
+{
+  "experiment": "bond-two refoliation groupoid orbit-measure uniqueness gate",
+  "premortem": {
+    "analytical_first": "solve q_(mn)=q_m q_n before using the cap census",
+    "observable": "normalized two-arm cap effect and its projective spread",
+    "smuggled_assumption": "Morita, isometric, and counting contractions are separated",
+    "algorithm_artifact": "every completion swap graph is built from all orders",
+    "effect_size": "deterministic feasible dimension and cap distance",
+    "simplest_alternative": "positivity leaves a cone of multiplicative measures",
+    "falsifier": "zero projective gluing nullity would establish uniqueness"
+  },
+  "groupoid_census": {
+    "groupoid_count": 28,
+    "object_count_histogram": {
+      "1": 9,
+      "2": 8,
+      "3": 11
+    },
+    "disconnected_groupoids": 0,
+    "maximum_swap_graph_diameter": 2,
+    "rows": [
+      {
+        "size": 5,
+        "future_index": 0,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 5,
+        "future_index": 0,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 0,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 0,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 1,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 1,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 2,
+        "stem_index": 0,
+        "kind": "vee",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 2,
+        "stem_index": 1,
+        "kind": "chain",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 3,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 3,
+        "stem_index": 1,
+        "kind": "chain",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 3,
+        "stem_index": 2,
+        "kind": "vee",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 4,
+        "stem_index": 0,
+        "kind": "vee",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 4,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 4,
+        "stem_index": 2,
+        "kind": "chain",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 5,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 5,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 6,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 6,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 7,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 7,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 8,
+        "stem_index": 0,
+        "kind": "vee",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 8,
+        "stem_index": 1,
+        "kind": "chain",
+        "object_count": 3,
+        "generating_edge_count": 2,
+        "component_count": 1,
+        "diameter": 2
+      },
+      {
+        "size": 6,
+        "future_index": 9,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 9,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 10,
+        "stem_index": 0,
+        "kind": "vee",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 10,
+        "stem_index": 1,
+        "kind": "chain",
+        "object_count": 2,
+        "generating_edge_count": 1,
+        "component_count": 1,
+        "diameter": 1
+      },
+      {
+        "size": 6,
+        "future_index": 11,
+        "stem_index": 0,
+        "kind": "chain",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      },
+      {
+        "size": 6,
+        "future_index": 11,
+        "stem_index": 1,
+        "kind": "vee",
+        "object_count": 1,
+        "generating_edge_count": 0,
+        "component_count": 1,
+        "diameter": 0
+      }
+    ]
+  },
+  "gluing_log_system": {
+    "maximum_integer": 36,
+    "variable_count": 35,
+    "equation_count": 37,
+    "rank": 24,
+    "numerical_rank": 24,
+    "exact_and_numerical_ranks_agree": true,
+    "nullity": 11,
+    "prime_count": 11,
+    "free_prime_generators": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31
+    ],
+    "nullity_equals_prime_count": true
+  },
+  "observed_monoid_gluing_system": {
+    "generators": [
+      2,
+      3
+    ],
+    "maximum_integer": 729,
+    "monoid_elements": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      12,
+      16,
+      18,
+      24,
+      27,
+      32,
+      36,
+      48,
+      54,
+      64,
+      72,
+      81,
+      96,
+      108,
+      128,
+      144,
+      162,
+      192,
+      216,
+      243,
+      256,
+      288,
+      324,
+      384,
+      432,
+      486,
+      512,
+      576,
+      648,
+      729
+    ],
+    "variable_count": 36,
+    "equation_count": 142,
+    "rank": 34,
+    "numerical_rank": 34,
+    "exact_and_numerical_ranks_agree": true,
+    "nullity": 2,
+    "nullity_equals_generator_count": true
+  },
+  "candidate_axiom_residuals": {
+    "Morita_gauge_quotient": {
+      "alpha": 0.0,
+      "gluing_residual": 0.0,
+      "counting_additivity_residual": 1.0,
+      "Morita_point_equivalence_residual": 0.0,
+      "invariant_ray_isometry_residual": 5.0
+    },
+    "Hilbert_normalized_quotient": {
+      "alpha": 0.5,
+      "gluing_residual": 8.881784197001252e-16,
+      "counting_additivity_residual": 2.4852813742385695,
+      "Morita_point_equivalence_residual": 5.0,
+      "invariant_ray_isometry_residual": 0.0
+    },
+    "raw_coherent_counting": {
+      "alpha": 1.0,
+      "gluing_residual": 0.0,
+      "counting_additivity_residual": 0.0,
+      "Morita_point_equivalence_residual": 35.0,
+      "invariant_ray_isometry_residual": 30.0
+    }
+  },
+  "power_family_cap_census": {
+    "-1.0": {
+      "alpha": -1.0,
+      "cap_pair_count": 15,
+      "completion_count_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "family_projective_spreads": {
+        "percolation_0.2": 1.1296776024792958,
+        "percolation_0.7": 1.1169757756195569,
+        "percolation_1.4": 1.0919530367922656,
+        "generic_positive": 1.0984170199785233
+      },
+      "maximum_projective_spread": 1.1296776024792958,
+      "minimum_effect_eigenvalue": -5.551115123125783e-17,
+      "minimum_complement_eigenvalue": -1.942890293094024e-16,
+      "maximum_DGC_residual": 1.3877787807814457e-17
+    },
+    "-0.5": {
+      "alpha": -0.5,
+      "cap_pair_count": 15,
+      "completion_count_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "family_projective_spreads": {
+        "percolation_0.2": 0.7049073768502414,
+        "percolation_0.7": 0.6887404780546277,
+        "percolation_1.4": 0.6584863977663933,
+        "generic_positive": 0.6661102810687151
+      },
+      "maximum_projective_spread": 0.7049073768502414,
+      "minimum_effect_eigenvalue": -5.551115123125783e-17,
+      "minimum_complement_eigenvalue": -1.6653345369377348e-16,
+      "maximum_DGC_residual": 1.3877787807814457e-17
+    },
+    "0.0": {
+      "alpha": 0.0,
+      "cap_pair_count": 15,
+      "completion_count_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "family_projective_spreads": {
+        "percolation_0.2": 4.677452743560217e-16,
+        "percolation_0.7": 3.3766115072321297e-16,
+        "percolation_1.4": 4.002966042486721e-16,
+        "generic_positive": 2.0014830212433605e-16
+      },
+      "maximum_projective_spread": 4.677452743560217e-16,
+      "minimum_effect_eigenvalue": -8.326672684688674e-17,
+      "minimum_complement_eigenvalue": -2.220446049250313e-16,
+      "maximum_DGC_residual": 1.3877787807814457e-17
+    },
+    "0.5": {
+      "alpha": 0.5,
+      "cap_pair_count": 15,
+      "completion_count_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "family_projective_spreads": {
+        "percolation_0.2": 0.7049073768502412,
+        "percolation_0.7": 0.6887404780546281,
+        "percolation_1.4": 0.6584863977663928,
+        "generic_positive": 0.6661102810687148
+      },
+      "maximum_projective_spread": 0.7049073768502412,
+      "minimum_effect_eigenvalue": -5.551115123125783e-17,
+      "minimum_complement_eigenvalue": -2.220446049250313e-16,
+      "maximum_DGC_residual": 1.3877787807814457e-17
+    },
+    "1.0": {
+      "alpha": 1.0,
+      "cap_pair_count": 15,
+      "completion_count_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "family_projective_spreads": {
+        "percolation_0.2": 1.1296776024792956,
+        "percolation_0.7": 1.1169757756195569,
+        "percolation_1.4": 1.0919530367922654,
+        "generic_positive": 1.0984170199785233
+      },
+      "maximum_projective_spread": 1.1296776024792956,
+      "minimum_effect_eigenvalue": -5.551115123125783e-17,
+      "minimum_complement_eigenvalue": -1.942890293094024e-16,
+      "maximum_DGC_residual": 1.3877787807814457e-17
+    },
+    "2.0": {
+      "alpha": 2.0,
+      "cap_pair_count": 15,
+      "completion_count_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "family_projective_spreads": {
+        "percolation_0.2": 1.3794436209379366,
+        "percolation_0.7": 1.3773314370502598,
+        "percolation_1.4": 1.372983444957724,
+        "generic_positive": 1.3741311439088868
+      },
+      "maximum_projective_spread": 1.3794436209379366,
+      "minimum_effect_eigenvalue": -5.551115123125783e-17,
+      "minimum_complement_eigenvalue": -1.6653345369377348e-16,
+      "maximum_DGC_residual": 1.3877787807814457e-17
+    }
+  },
+  "exact_covariance_certificate": {
+    "contains_unit_completion_ratio": true,
+    "contains_nonunit_completion_ratio": true,
+    "contains_all_pairs_from_1_2_3": true,
+    "general_multiplicative_equations": "relative q(N_C)/q(N_V) must equal its (1,1) value; pairs (2,1) and (3,1) force q_2=q_3=1",
+    "unique_solution_on_observed_monoid": "q_2 = q_3 = 1",
+    "power_family_equation": "for q_N=N^alpha, 2^alpha=3^alpha=1",
+    "unique_real_power_solution": "alpha = 0",
+    "local_cap_covariance_selects_Morita_quotient_on_observed_monoid": true,
+    "local_cap_covariance_selects_Morita_quotient_within_power_family": true
+  },
+  "decision": {
+    "all_completion_swap_groupoids_connected": true,
+    "DGC_gluing_strong_positivity_select_unique_orbit_measure": false,
+    "positive_completely_multiplicative_measure_family_survives": true,
+    "local_cap_covariance_selects_Morita_measure_within_power_family": true,
+    "local_cap_covariance_selects_Morita_measure_on_observed_monoid": true,
+    "local_measurement_is_derived_without_extra_axiom": false,
+    "interpretation_remains_additional_structure": true
+  },
+  "verdict": "DGC, independent gluing, and strong positivity do not select an orbit measure. Morita/gauge, Hilbert-isometric, and raw-counting contractions all survive those axioms. Requiring local cap covariance uniquely selects the Morita quotient within q_N=N^alpha, but that requirement is the local-measurement interpretation unless Morita invariance is independently elevated to a gauge axiom."
+}

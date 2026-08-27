@@ -1,0 +1,98 @@
+{
+  "gate": "fail",
+  "decision": "certified support cocycle is not canonically applicable to the current D3/D4 history fibers",
+  "current_carrier": {
+    "name": "five-event completed chain/V common future",
+    "relation_edges": 5,
+    "Hasse_edges": 4,
+    "width": 2,
+    "three_element_antichains": 0,
+    "automorphism_group_order": 1
+  },
+  "certified_support_carrier": {
+    "name": "b-m0,m1,m2-A support carrier",
+    "relation_edges": 7,
+    "Hasse_edges": 6,
+    "width": 3,
+    "three_element_antichains": 1,
+    "automorphism_group_order": 6
+  },
+  "carrier_isomorphisms": 0,
+  "canonical_three_middle_support_frame_exists": false,
+  "D3_histories": 4018,
+  "D4_histories": 132283,
+  "D4_pairwise_independent_newborn_histories": 14641,
+  "D4_pairwise_independent_fraction": 0.11067937679066848,
+  "D3_history_schema": [
+    "all_nonneutral",
+    "endpoint_signature",
+    "final",
+    "first",
+    "first_index",
+    "parent_index",
+    "second",
+    "third"
+  ],
+  "D4_history_schema": [
+    "first_precursor",
+    "second_precursor",
+    "third_precursor",
+    "fourth_precursor",
+    "D3_parent_index",
+    "D1_parent_index"
+  ],
+  "support_cocycle_required_fields": [
+    "distinguished_three-middle_support_frame",
+    "F/P/Q/R birth type",
+    "Z3 support charge",
+    "orientation sector"
+  ],
+  "required_fields_present": false,
+  "projective_U3_U4_induced_by_existing_data": false,
+  "cylinder_phase_theorem": {
+    "weighted_phase_sum_bound": "|sum_a q_a exp(i phi_a)| <= 1",
+    "equality_condition": "all positive-weight child phases are equal",
+    "exact_connected_H3_recovery": "remaining parent phases are constant on H3 support",
+    "nontrivial_phase_dressing_compatible_with_current_cylinder": false
+  },
+  "Schur_counting_status": "not_defined_without_new_representation_data",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Carrier isomorphism, width, and the cylinder phase inequality decide applicability before any large solve."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The observable is existence of a canonical induced projective action and an equivariant cylinder map."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG",
+      "note": "Assigning F/P/Q/R and Z3^3 labels to these histories would add a support frame and decoration absent from the model."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "Poset invariants and schema fields do not depend on enumeration order."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The obstruction is exact: zero carrier isomorphisms and zero three-element antichains."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The phase proposal conflated two previously separate certified scopes."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A canonical support frame and cylinder-equivariant cocycle action would have passed the gate."
+    }
+  ],
+  "stopped_after_flag": true,
+  "next_if_extended": "declare and test a canonical support/register functor plus its coarse-graining law before Schur decomposition"
+}

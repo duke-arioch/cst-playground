@@ -1,0 +1,1356 @@
+{
+  "experiment": "full local Wilson-responsive diamond census",
+  "verdict": "PASS_DURABLE_ARCHIVE_REQUIRED",
+  "scope": {
+    "parent": "six-event first timelike Wilson-responsive causet",
+    "policies": [
+      "durable six-event activation archive",
+      "archive-free core/current-parent control"
+    ],
+    "not_tested": [
+      "causally nested noncommuting caps",
+      "intersecting independent Wilson cycles",
+      "arbitrary-rank global loops",
+      "selection of p(h)"
+    ]
+  },
+  "metrics": {
+    "root_ideal_count": 17,
+    "all_unordered_diamonds_with_repetition": 153,
+    "responsive_diamonds_with_repetition": 33,
+    "responsive_distinct_diamonds": 31,
+    "responsive_pair_orbits": 27,
+    "all_final_unlabelled_types": 111,
+    "responsive_final_unlabelled_types": 27,
+    "final_relation_match_failures": 0,
+    "baseline_dgc_failures": 0,
+    "maximum_baseline_dgc_residual": 0.0,
+    "archive_dgc_failures": 0,
+    "maximum_archive_dgc_residual": 8.673617379884035e-19,
+    "maximum_archive_amplitude_residual": 6.938893903907228e-18,
+    "dynamic_dgc_failures": 1116,
+    "maximum_dynamic_dgc_residual": 0.02738931705595207,
+    "maximum_dynamic_amplitude_residual": 0.09837207413747905,
+    "archive_bc_comparisons": 18972,
+    "archive_bc_failures": 0,
+    "maximum_archive_bc_residual": 0.0,
+    "dynamic_bc_failures": 18972,
+    "maximum_dynamic_bc_residual": 15.253714285714285,
+    "maximum_archive_normalization_residual": 6.661338147750939e-16,
+    "maximum_dynamic_normalization_residual": 7.771561172376096e-16,
+    "maximum_archive_block_total_drift": 0.0,
+    "maximum_dynamic_block_total_drift": 229.61111039999994,
+    "parents_with_bare_automorphism_failures": 2,
+    "total_bare_automorphism_failures": 6,
+    "parents_where_cycle_support_does_not_fix_full_archive": 1,
+    "total_cycle_only_full_archive_failures": 2,
+    "activation_archive_automorphism_failures": 0
+  },
+  "tests": {
+    "all_commuting_pairs_reach_same_final_causet_after_swap": true,
+    "baseline_csg_sews_on_all_local_diamonds": true,
+    "durable_archive_policy_normalizes": true,
+    "durable_archive_block_total_is_spectator_stable": true,
+    "durable_archive_policy_sews_every_responsive_diamond": true,
+    "durable_archive_amplitudes_sew": true,
+    "durable_archive_policy_passes_every_bc_comparison": true,
+    "archive_free_current_parent_policy_is_rejected_by_dgc": true,
+    "archive_free_current_parent_policy_is_rejected_by_bc": true,
+    "bare_poset_alone_does_not_always_fix_responsive_archive": true,
+    "activation_archive_restores_automorphism_covariance": true
+  },
+  "families": [
+    {
+      "family": "percolation_0.2",
+      "maximum_baseline_dgc_residual": 0.0,
+      "maximum_archive_dgc_residual": 2.168404344971009e-19,
+      "maximum_dynamic_dgc_residual": 0.00371462840646645,
+      "maximum_archive_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 7.806000000000002
+    },
+    {
+      "family": "percolation_0.7",
+      "maximum_baseline_dgc_residual": 0.0,
+      "maximum_archive_dgc_residual": 4.336808689942018e-19,
+      "maximum_dynamic_dgc_residual": 0.0096107014997341,
+      "maximum_archive_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 8.05617857142857
+    },
+    {
+      "family": "percolation_1.4",
+      "maximum_baseline_dgc_residual": 0.0,
+      "maximum_archive_dgc_residual": 8.673617379884035e-19,
+      "maximum_dynamic_dgc_residual": 0.02738931705595207,
+      "maximum_archive_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 15.253714285714285
+    },
+    {
+      "family": "generic_positive",
+      "maximum_baseline_dgc_residual": 0.0,
+      "maximum_archive_dgc_residual": 4.336808689942018e-19,
+      "maximum_dynamic_dgc_residual": 0.0034535609695107296,
+      "maximum_archive_bc_residual": 0.0,
+      "maximum_dynamic_bc_residual": 6.704310344827585
+    }
+  ],
+  "responsive_pair_orbits": [
+    {
+      "representative": [
+        [],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            1
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 2
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 2
+    },
+    {
+      "representative": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 2
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 2
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 2
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 2
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    },
+    {
+      "representative": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "automorphism_rows": [
+    {
+      "spectator": [],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        1
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1
+      ],
+      "automorphism_count": 6,
+      "bare_block_failures": 4,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        2
+      ],
+      "automorphism_count": 4,
+      "bare_block_failures": 2,
+      "cycle_preserving_automorphisms": 4,
+      "cycle_only_full_archive_failures": 2,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        4
+      ],
+      "automorphism_count": 1,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 1,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        5
+      ],
+      "automorphism_count": 1,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 1,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        2,
+        3
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "automorphism_count": 1,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 1,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "automorphism_count": 1,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 1,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "automorphism_count": 1,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 1,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "automorphism_count": 1,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 1,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 1,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    },
+    {
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "automorphism_count": 2,
+      "bare_block_failures": 0,
+      "cycle_preserving_automorphisms": 2,
+      "cycle_only_full_archive_failures": 0,
+      "activation_archive_preserving_automorphisms": 2,
+      "activation_archive_block_failures": 0
+    }
+  ],
+  "worst_cases": {
+    "archive_dgc": {
+      "residual": 8.673617379884035e-19,
+      "family": "percolation_1.4",
+      "h": [
+        0,
+        0
+      ],
+      "pair": "(0, 1, 4, 5) | (0, 1, 2, 4, 5)",
+      "path_first_second": 0.006657125673321685,
+      "path_second_first": 0.006657125673321686
+    },
+    "dynamic_dgc": {
+      "residual": 0.02738931705595207,
+      "family": "percolation_1.4",
+      "h": [
+        0,
+        0
+      ],
+      "pair": "(0, 1, 4, 5) | (0, 1, 2, 3, 4)",
+      "path_first_second": 0.011412215439980031,
+      "path_second_first": 0.0388015324959321
+    },
+    "archive_bc": {
+      "residual": 0.0,
+      "family": "percolation_0.2",
+      "h": [
+        0,
+        0
+      ],
+      "spectator": [],
+      "comparison": "() | (0, 1, 4, 5)",
+      "root_ratio": 1.0752688172043008,
+      "spectator_ratio": 1.0752688172043008
+    },
+    "dynamic_bc": {
+      "residual": 15.253714285714285,
+      "family": "percolation_1.4",
+      "h": [
+        0,
+        0
+      ],
+      "spectator": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "comparison": "(0, 1, 4, 5) | (0, 1, 2, 3, 4)",
+      "root_ratio": 3.27,
+      "spectator_ratio": 18.523714285714284
+    }
+  }
+}

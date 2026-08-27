@@ -1,0 +1,1127 @@
+{
+  "gate": "raw_support_Q_lift_covariance_fork",
+  "carrier": {
+    "factorization": "M3(A) x M3(F) x M2(P) x M2(Q) x M2(R)",
+    "dimension": 72,
+    "affine_actions": {
+      "middle_rotation": {
+        "shift": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "middle_reflection": {
+        "shift": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "full_top_swap": {
+        "shift": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lift_audits": {
+    "conditioned_four_neutral": {
+      "policy": "neutral",
+      "missing_sectors": [
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "domain_dimension": 132,
+      "accessible_boundary_rank": 66,
+      "ambient_dimension": 72,
+      "inaccessible_dimension": 6,
+      "positive_frame_eigenvalue_range": [
+        0.25,
+        1.0
+      ],
+      "ambient_coisometry_residual": 2.220446049250313e-16,
+      "support_coisometry_residual": 2.220446049250313e-16,
+      "reduction_to_selected_Q": {
+        "state_controls": {
+          "neutral": {
+            "four_marked_sector_reduction_residual": 0.0,
+            "two_shape_selected_Q_residual": 2.220446049250313e-16
+          }
+        },
+        "four_marked_sector_reduction_residual": 0.0,
+        "two_shape_selected_Q_residual": 2.220446049250313e-16
+      },
+      "causal_automorphisms": {
+        "middle_rotation": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "R",
+            "Q": "P",
+            "R": "Q"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.0,
+          "frame_covariance_residual": 0.25,
+          "support_covariance_residual": 1.0,
+          "domain_unitarity_residual": 1.0,
+          "polar_Q_covariance_residual": 1.0
+        },
+        "middle_reflection": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "Q",
+            "Q": "P",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.0,
+          "frame_covariance_residual": 1.0,
+          "support_covariance_residual": 1.0,
+          "domain_unitarity_residual": 1.0,
+          "polar_Q_covariance_residual": 1.0
+        },
+        "full_top_swap": {
+          "sector_mapping": {
+            "F": "OUTSIDE:A",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": false,
+          "maximum_append_image_residual": 1.0,
+          "frame_covariance_residual": 0.25,
+          "support_covariance_residual": 1.0,
+          "domain_unitarity_residual": 1.0,
+          "polar_Q_covariance_residual": 1.0
+        }
+      },
+      "certified_associator_generators": {
+        "j1_PQ": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.577749159213011e-17,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_QR": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.577749159213011e-17,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_RP": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.577749159213011e-17,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_PQ": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.698612611405327e-17,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_QR": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.698612611405327e-17,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_RP": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.698612611405327e-17,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "maximum_causal_Q_covariance_residual": 1.0,
+      "maximum_associator_Q_covariance_residual": 0.0,
+      "causal_covariance_pass": false,
+      "associator_covariance_pass": true
+    },
+    "conditioned_four_cone": {
+      "policy": "cone",
+      "missing_sectors": [
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "domain_dimension": 132,
+      "accessible_boundary_rank": 66,
+      "ambient_dimension": 72,
+      "inaccessible_dimension": 6,
+      "positive_frame_eigenvalue_range": [
+        0.24999999999999944,
+        1.0000000000000004
+      ],
+      "ambient_coisometry_residual": 9.992007221626409e-16,
+      "support_coisometry_residual": 4.884981308350689e-15,
+      "reduction_to_selected_Q": {
+        "state_controls": {
+          "cone": {
+            "four_marked_sector_reduction_residual": 2.0816681711721685e-16,
+            "two_shape_selected_Q_residual": 3.885780586188048e-16
+          }
+        },
+        "four_marked_sector_reduction_residual": 2.0816681711721685e-16,
+        "two_shape_selected_Q_residual": 3.885780586188048e-16
+      },
+      "causal_automorphisms": {
+        "middle_rotation": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "R",
+            "Q": "P",
+            "R": "Q"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.1102230246251565e-16,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 1.2212453270876722e-15,
+          "domain_unitarity_residual": 4.440892098500626e-16,
+          "polar_Q_covariance_residual": 8.396061623727746e-16
+        },
+        "middle_reflection": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "Q",
+            "Q": "P",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.1102230246251565e-16,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 1.1102230246251565e-15,
+          "domain_unitarity_residual": 4.440892098500626e-16,
+          "polar_Q_covariance_residual": 6.661338147750939e-16
+        },
+        "full_top_swap": {
+          "sector_mapping": {
+            "F": "OUTSIDE:A",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": false,
+          "maximum_append_image_residual": 0.3849001794597505,
+          "frame_covariance_residual": 0.08333333333333336,
+          "support_covariance_residual": 0.041666666666667226,
+          "domain_unitarity_residual": 0.6666666666666665,
+          "polar_Q_covariance_residual": 0.25756418959800265
+        }
+      },
+      "certified_associator_generators": {
+        "j1_PQ": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957946,
+          "frame_covariance_residual": 0.2165063509461096,
+          "support_covariance_residual": 0.1443375672974074,
+          "domain_unitarity_residual": 0.7500000000000003,
+          "polar_Q_covariance_residual": 0.42585068008947347
+        },
+        "j1_QR": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957946,
+          "frame_covariance_residual": 0.2165063509461096,
+          "support_covariance_residual": 0.1443375672974074,
+          "domain_unitarity_residual": 0.7500000000000003,
+          "polar_Q_covariance_residual": 0.42585068008947347
+        },
+        "j1_RP": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957946,
+          "frame_covariance_residual": 0.2165063509461096,
+          "support_covariance_residual": 0.1443375672974074,
+          "domain_unitarity_residual": 0.7500000000000003,
+          "polar_Q_covariance_residual": 0.42585068008947347
+        },
+        "j2_PQ": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957945,
+          "frame_covariance_residual": 0.21650635094610962,
+          "support_covariance_residual": 0.14433756729740738,
+          "domain_unitarity_residual": 0.75,
+          "polar_Q_covariance_residual": 0.4258506800894734
+        },
+        "j2_QR": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957945,
+          "frame_covariance_residual": 0.21650635094610962,
+          "support_covariance_residual": 0.14433756729740738,
+          "domain_unitarity_residual": 0.75,
+          "polar_Q_covariance_residual": 0.4258506800894734
+        },
+        "j2_RP": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957945,
+          "frame_covariance_residual": 0.21650635094610962,
+          "support_covariance_residual": 0.14433756729740738,
+          "domain_unitarity_residual": 0.75,
+          "polar_Q_covariance_residual": 0.4258506800894734
+        }
+      },
+      "maximum_causal_Q_covariance_residual": 0.25756418959800265,
+      "maximum_associator_Q_covariance_residual": 0.42585068008947347,
+      "causal_covariance_pass": false,
+      "associator_covariance_pass": false
+    },
+    "conditioned_four_resolved_newborn": {
+      "policy": "resolved_newborn",
+      "missing_sectors": [
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "domain_dimension": 288,
+      "accessible_boundary_rank": 72,
+      "ambient_dimension": 72,
+      "inaccessible_dimension": 0,
+      "positive_frame_eigenvalue_range": [
+        1.0,
+        1.0
+      ],
+      "ambient_coisometry_residual": 0.0,
+      "support_coisometry_residual": 0.0,
+      "reduction_to_selected_Q": {
+        "state_controls": {
+          "neutral": {
+            "four_marked_sector_reduction_residual": 0.0,
+            "two_shape_selected_Q_residual": 2.220446049250313e-16
+          },
+          "cone": {
+            "four_marked_sector_reduction_residual": 0.0,
+            "two_shape_selected_Q_residual": 5.551115123125783e-17
+          }
+        },
+        "four_marked_sector_reduction_residual": 0.0,
+        "two_shape_selected_Q_residual": 2.220446049250313e-16
+      },
+      "causal_automorphisms": {
+        "middle_rotation": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "R",
+            "Q": "P",
+            "R": "Q"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "middle_reflection": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "Q",
+            "Q": "P",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "full_top_swap": {
+          "sector_mapping": {
+            "F": "OUTSIDE:A",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": false,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "certified_associator_generators": {
+        "j1_PQ": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1155498318426022e-16,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_QR": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1155498318426022e-16,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_RP": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1155498318426022e-16,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_PQ": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1397225222810654e-16,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_QR": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1397225222810654e-16,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_RP": {
+          "sector_mapping": {
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1397225222810654e-16,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "maximum_causal_Q_covariance_residual": 0.0,
+      "maximum_associator_Q_covariance_residual": 0.0,
+      "causal_covariance_pass": false,
+      "associator_covariance_pass": true
+    },
+    "unlabeled_five_neutral": {
+      "policy": "neutral",
+      "missing_sectors": [
+        "A",
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "domain_dimension": 156,
+      "accessible_boundary_rank": 68,
+      "ambient_dimension": 72,
+      "inaccessible_dimension": 4,
+      "positive_frame_eigenvalue_range": [
+        0.19999999999999998,
+        0.9999999999999999
+      ],
+      "ambient_coisometry_residual": 4.440892098500626e-16,
+      "support_coisometry_residual": 4.440892098500626e-16,
+      "reduction_to_selected_Q": null,
+      "causal_automorphisms": {
+        "middle_rotation": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "R",
+            "Q": "P",
+            "R": "Q"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.0,
+          "frame_covariance_residual": 0.4,
+          "support_covariance_residual": 1.0,
+          "domain_unitarity_residual": 1.0,
+          "polar_Q_covariance_residual": 1.0
+        },
+        "middle_reflection": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "Q",
+            "Q": "P",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.0,
+          "frame_covariance_residual": 0.9999999999999999,
+          "support_covariance_residual": 1.0,
+          "domain_unitarity_residual": 1.0,
+          "polar_Q_covariance_residual": 1.0
+        },
+        "full_top_swap": {
+          "sector_mapping": {
+            "A": "F",
+            "F": "A",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "certified_associator_generators": {
+        "j1_PQ": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 6.206335383118183e-17,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_QR": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 6.206335383118183e-17,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_RP": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 6.206335383118183e-17,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_PQ": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.587296126448602e-17,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_QR": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.587296126448602e-17,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_RP": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 5.587296126448602e-17,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "maximum_causal_Q_covariance_residual": 1.0,
+      "maximum_associator_Q_covariance_residual": 0.0,
+      "causal_covariance_pass": false,
+      "associator_covariance_pass": true
+    },
+    "unlabeled_five_cone": {
+      "policy": "cone",
+      "missing_sectors": [
+        "A",
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "domain_dimension": 156,
+      "accessible_boundary_rank": 68,
+      "ambient_dimension": 72,
+      "inaccessible_dimension": 4,
+      "positive_frame_eigenvalue_range": [
+        0.1999999999999996,
+        1.0000000000000009
+      ],
+      "ambient_coisometry_residual": 1.6653345369377348e-15,
+      "support_coisometry_residual": 7.771561172376096e-15,
+      "reduction_to_selected_Q": null,
+      "causal_automorphisms": {
+        "middle_rotation": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "R",
+            "Q": "P",
+            "R": "Q"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.1102230246251565e-16,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 1.4432899320127035e-15,
+          "domain_unitarity_residual": 4.440892098500626e-16,
+          "polar_Q_covariance_residual": 8.326672684688674e-16
+        },
+        "middle_reflection": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "Q",
+            "Q": "P",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.1102230246251565e-16,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 1.4432899320127035e-15,
+          "domain_unitarity_residual": 4.440892098500626e-16,
+          "polar_Q_covariance_residual": 6.661338147750939e-16
+        },
+        "full_top_swap": {
+          "sector_mapping": {
+            "A": "F",
+            "F": "A",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 1.1102230246251565e-16,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 1.2212453270876722e-15,
+          "domain_unitarity_residual": 4.440892098500626e-16,
+          "polar_Q_covariance_residual": 7.216449660063518e-16
+        }
+      },
+      "certified_associator_generators": {
+        "j1_PQ": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957946,
+          "frame_covariance_residual": 0.17320508075688767,
+          "support_covariance_residual": 0.0962250448649384,
+          "domain_unitarity_residual": 0.7500000000000003,
+          "polar_Q_covariance_residual": 0.398689300806732
+        },
+        "j1_QR": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957946,
+          "frame_covariance_residual": 0.17320508075688767,
+          "support_covariance_residual": 0.09622504486493814,
+          "domain_unitarity_residual": 0.7500000000000003,
+          "polar_Q_covariance_residual": 0.39868930080673187
+        },
+        "j1_RP": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957946,
+          "frame_covariance_residual": 0.17320508075688767,
+          "support_covariance_residual": 0.0962250448649384,
+          "domain_unitarity_residual": 0.7500000000000003,
+          "polar_Q_covariance_residual": 0.39868930080673204
+        },
+        "j2_PQ": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957945,
+          "frame_covariance_residual": 0.17320508075688765,
+          "support_covariance_residual": 0.09622504486493841,
+          "domain_unitarity_residual": 0.75,
+          "polar_Q_covariance_residual": 0.39868930080673187
+        },
+        "j2_QR": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957945,
+          "frame_covariance_residual": 0.17320508075688765,
+          "support_covariance_residual": 0.09622504486493813,
+          "domain_unitarity_residual": 0.75,
+          "polar_Q_covariance_residual": 0.39868930080673176
+        },
+        "j2_RP": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.6123724356957945,
+          "frame_covariance_residual": 0.17320508075688765,
+          "support_covariance_residual": 0.09622504486493841,
+          "domain_unitarity_residual": 0.75,
+          "polar_Q_covariance_residual": 0.3986893008067319
+        }
+      },
+      "maximum_causal_Q_covariance_residual": 8.326672684688674e-16,
+      "maximum_associator_Q_covariance_residual": 0.39868930080673204,
+      "causal_covariance_pass": true,
+      "associator_covariance_pass": false
+    },
+    "unlabeled_five_resolved_newborn": {
+      "policy": "resolved_newborn",
+      "missing_sectors": [
+        "A",
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "domain_dimension": 360,
+      "accessible_boundary_rank": 72,
+      "ambient_dimension": 72,
+      "inaccessible_dimension": 0,
+      "positive_frame_eigenvalue_range": [
+        1.0,
+        1.0
+      ],
+      "ambient_coisometry_residual": 0.0,
+      "support_coisometry_residual": 0.0,
+      "reduction_to_selected_Q": null,
+      "causal_automorphisms": {
+        "middle_rotation": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "R",
+            "Q": "P",
+            "R": "Q"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "middle_reflection": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "Q",
+            "Q": "P",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "full_top_swap": {
+          "sector_mapping": {
+            "A": "F",
+            "F": "A",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 0.0,
+          "support_covariance_residual": 0.0,
+          "domain_unitarity_residual": 0.0,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "certified_associator_generators": {
+        "j1_PQ": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1155498318426022e-16,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_QR": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1155498318426022e-16,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j1_RP": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1155498318426022e-16,
+          "support_covariance_residual": 1.1155498318426022e-16,
+          "domain_unitarity_residual": 1.1155498318426022e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_PQ": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1397225222810654e-16,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_QR": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1397225222810654e-16,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        },
+        "j2_RP": {
+          "sector_mapping": {
+            "A": "A",
+            "F": "F",
+            "P": "P",
+            "Q": "Q",
+            "R": "R"
+          },
+          "sector_set_closed": true,
+          "maximum_append_image_residual": 0.0,
+          "frame_covariance_residual": 1.1397225222810654e-16,
+          "support_covariance_residual": 1.1397225222810654e-16,
+          "domain_unitarity_residual": 1.1397225222810654e-16,
+          "polar_Q_covariance_residual": 0.0
+        }
+      },
+      "maximum_causal_Q_covariance_residual": 0.0,
+      "maximum_associator_Q_covariance_residual": 0.0,
+      "causal_covariance_pass": true,
+      "associator_covariance_pass": true
+    }
+  },
+  "Kt_segment": {
+    "conditioned_four_neutral": {
+      "classified": false,
+      "reason": "no raw Q passes both covariance families"
+    },
+    "conditioned_four_cone": {
+      "classified": false,
+      "reason": "no raw Q passes both covariance families"
+    },
+    "conditioned_four_resolved_newborn": {
+      "classified": false,
+      "reason": "no raw Q passes both covariance families"
+    },
+    "unlabeled_five_neutral": {
+      "classified": false,
+      "reason": "no raw Q passes both covariance families"
+    },
+    "unlabeled_five_cone": {
+      "classified": false,
+      "reason": "no raw Q passes both covariance families"
+    },
+    "unlabeled_five_resolved_newborn": {
+      "classified": true,
+      "rows": [
+        {
+          "visibility": 0.0,
+          "minimum_eigenvalue": 0.19999999999999998,
+          "maximum_eigenvalue": 0.19999999999999998,
+          "rank": 360,
+          "maximum_covariance_commutator": 0.0
+        },
+        {
+          "visibility": 0.5,
+          "minimum_eigenvalue": 0.09999999999999926,
+          "maximum_eigenvalue": 0.6000000000000012,
+          "rank": 360,
+          "maximum_covariance_commutator": 0.0
+        },
+        {
+          "visibility": 1.0,
+          "minimum_eigenvalue": -9.37312583102821e-16,
+          "maximum_eigenvalue": 1.0000000000000013,
+          "rank": 72,
+          "maximum_covariance_commutator": 0.0
+        }
+      ],
+      "composition_and_covariance_select_endpoint": false
+    }
+  },
+  "decision": {
+    "conditioned_four_reduces_to_selected_Q": true,
+    "full_M72_is_one_step_accessible_with_fixed_pure_state": false,
+    "full_M72_is_one_step_accessible_with_resolved_newborn": true,
+    "conditioned_accessible_rank": 66,
+    "unlabeled_completion_accessible_rank": 68,
+    "resolved_newborn_accessible_rank": 72,
+    "passing_raw_lifts": [
+      "unlabeled_five_resolved_newborn"
+    ],
+    "next_required_structure": "the bounded newborn label/record is required in the raw append domain; after it is retained, the law is covariant but the K_t global-state segment remains"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Frame ranks and exact finite intertwiner residuals decide the lift without simulation."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Coisometry, carrier permutation covariance, associator covariance, and reduction to Q are basis-independent map statements."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN AFTER FORK",
+      "note": "Neutral-label, positive-cone, and resolved-newborn append domains are separately audited; a state is not confused with the append law."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "Exact affine carrier actions from the certified support census replace hand-chosen axis permutations."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Rejected covariance residuals must exceed numerical tolerance by an order-one margin."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "Failure can be explained by missing-factor provenance or pure-state incompatibility before invoking new topology."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Failure of the resolved five-sector coisometry or selection of one K_t endpoint would reverse the two conclusions."
+    }
+  ]
+}

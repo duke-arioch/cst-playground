@@ -1,0 +1,147 @@
+{
+  "gate": "pass",
+  "declared_relaxation": "fine_D3_singleton_diagonal_free_with_exact_CSG_D2_and_D1_diagonals",
+  "seed_histories": [
+    1842,
+    2850
+  ],
+  "endpoint_fiber": [
+    66,
+    67,
+    112
+  ],
+  "seed_offdiagonal_history_edges": 6,
+  "exact_single_orbital_corrections_found": 138,
+  "total_nonzero_perturbation_entries": 4030,
+  "diagonal_correction": {
+    "candidate_basis_size": 2500,
+    "selected_basis_size": 2,
+    "constraint_residual": 2.141624551310617e-15,
+    "selected_basis_rows": [
+      {
+        "basis_kind": "offdiagonal",
+        "basis_index": 2028,
+        "orbit_size": 6,
+        "coefficient": -0.041666666666666664,
+        "affine_weight": 1.0
+      },
+      {
+        "basis_kind": "diagonal_null_direction",
+        "basis_index": "offdiagonal-support-targeted",
+        "orbit_size": 0,
+        "coefficient": 0.052723437491538065,
+        "affine_weight": 1.0
+      }
+    ],
+    "affine_mixtures_tested": 685,
+    "diagonal_null_directions_tested": 792
+  },
+  "invariants": {
+    "maximum_D2_public_diagonal_residual": 3.601584091725285e-16,
+    "maximum_D1_public_diagonal_residual": 6.271025365656158e-16,
+    "normalization_residual": 2.141624551310617e-15,
+    "DGC_residual": 0.0
+  },
+  "families": [
+    {
+      "family": "percolation_0.2",
+      "direction_sign": 1,
+      "epsilon_NPT": 0.0025940434834628586,
+      "epsilon_PSD": 0.0027472140637625373,
+      "threshold_ratio": 0.9442451236981879,
+      "local_adverse_eigenvalue": 385.49854941717206,
+      "global_adverse_eigenvalue": 364.00512547988967,
+      "global_whitened_minimum_eigenvalue": -364.00512547988967,
+      "global_whitened_maximum_eigenvalue": 927.7207843590974,
+      "nontrivial_component_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chosen_epsilon": 0.002669530434323746,
+      "minimum_endpoint_kernel_eigenvalue": 1.8635830984442112e-05,
+      "minimum_endpoint_PT_eigenvalue": -4.7451954673317e-06,
+      "minimum_global_whitened_eigenvalue_at_chosen_epsilon": 0.02827723928160042,
+      "fine_D3_diagonal_L1_deformation": 0.008724734588301255,
+      "fine_D3_diagonal_maximum_absolute_deformation": 0.0001407468209858265
+    },
+    {
+      "family": "percolation_0.7",
+      "direction_sign": 1,
+      "epsilon_NPT": 0.0018370642257318072,
+      "epsilon_PSD": 0.012889823838287203,
+      "threshold_ratio": 0.14252050677954928,
+      "local_adverse_eigenvalue": 544.3467822153268,
+      "global_adverse_eigenvalue": 77.58057926514532,
+      "global_whitened_minimum_eigenvalue": -77.58057926514532,
+      "global_whitened_maximum_eigenvalue": 924.5290526360852,
+      "nontrivial_component_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chosen_epsilon": 0.004866151893365278,
+      "minimum_endpoint_kernel_eigenvalue": 6.24015144921795e-05,
+      "minimum_endpoint_PT_eigenvalue": -0.0001975821933626336,
+      "minimum_global_whitened_eigenvalue_at_chosen_epsilon": 0.6224811173205381,
+      "fine_D3_diagonal_L1_deformation": 0.015903877022749407,
+      "fine_D3_diagonal_maximum_absolute_deformation": 0.0002565602551741738
+    },
+    {
+      "family": "percolation_1.4",
+      "direction_sign": 1,
+      "epsilon_NPT": 8.33258057572135e-05,
+      "epsilon_PSD": 0.0002933442118648375,
+      "threshold_ratio": 0.2840547124741191,
+      "local_adverse_eigenvalue": 12001.08406888619,
+      "global_adverse_eigenvalue": 3408.9644845651983,
+      "global_whitened_minimum_eigenvalue": -3408.9644845651983,
+      "global_whitened_maximum_eigenvalue": 20382.87218243239,
+      "nontrivial_component_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chosen_epsilon": 0.00015634302932287172,
+      "minimum_endpoint_kernel_eigenvalue": 3.1773193131790595e-06,
+      "minimum_endpoint_PT_eigenvalue": -4.762788261134695e-06,
+      "minimum_global_whitened_eigenvalue_at_chosen_epsilon": 0.46703216562899497,
+      "fine_D3_diagonal_L1_deformation": 0.0005109705504888173,
+      "fine_D3_diagonal_maximum_absolute_deformation": 8.24294193374213e-06
+    },
+    {
+      "family": "generic_positive",
+      "direction_sign": 1,
+      "epsilon_NPT": 0.007040355610167959,
+      "epsilon_PSD": 0.017378649295806244,
+      "threshold_ratio": 0.4051152359618025,
+      "local_adverse_eigenvalue": 142.038279793106,
+      "global_adverse_eigenvalue": 57.54187123399266,
+      "global_whitened_minimum_eigenvalue": -57.54187123399266,
+      "global_whitened_maximum_eigenvalue": 249.34340688023062,
+      "nontrivial_component_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chosen_epsilon": 0.01106127800332633,
+      "minimum_endpoint_kernel_eigenvalue": 9.31966768743385e-05,
+      "minimum_endpoint_PT_eigenvalue": -0.00025174055417204763,
+      "minimum_global_whitened_eigenvalue_at_chosen_epsilon": 0.3635133654492009,
+      "fine_D3_diagonal_L1_deformation": 0.03615119481148918,
+      "fine_D3_diagonal_maximum_absolute_deformation": 0.0005831885993849008
+    }
+  ]
+}

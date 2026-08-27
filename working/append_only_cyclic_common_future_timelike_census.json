@@ -1,0 +1,750 @@
+{
+  "experiment": "timelike Wilson-read census of six-event common futures",
+  "criterion": "A candidate exists iff the strict order-theoretic past of a later event has a nonzero unsigned-incidence kernel.",
+  "counts": {
+    "naturally_labelled_common_futures": 271,
+    "unlabelled_common_futures": 12,
+    "graph_cyclic_common_futures": 5,
+    "incidence_cycle_common_futures": 3,
+    "common_futures_with_timelike_cycle_read": 0,
+    "timelike_cycle_read_instances": 0,
+    "relabelled_controls": 2160,
+    "relabelled_failures": 0
+  },
+  "cyclic_representatives": [
+    {
+      "representative": 1,
+      "relation": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "hasse_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "graph_cycle_rank": 1,
+      "unsigned_incidence_kernel_dimension": 0,
+      "unsigned_incidence_kernel_basis": [],
+      "nonzero_final_kernel_vectors": 0,
+      "chain_arm": {
+        "stem_vertices": [
+          0,
+          1,
+          2
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "deletion_path": [
+          3,
+          4,
+          5
+        ],
+        "forward_append_path": [
+          5,
+          4,
+          3
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "vee_arm": {
+        "stem_vertices": [
+          0,
+          4,
+          5
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "deletion_path": [
+          3,
+          2,
+          1
+        ],
+        "forward_append_path": [
+          1,
+          2,
+          3
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "timelike_cycle_reads": [],
+      "timelike_read_count": 0,
+      "public_boundary_violations_for_cycle_flows": 0
+    },
+    {
+      "representative": 2,
+      "relation": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "hasse_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "graph_cycle_rank": 1,
+      "unsigned_incidence_kernel_dimension": 1,
+      "unsigned_incidence_kernel_basis": [
+        [
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "nonzero_final_kernel_vectors": 2,
+      "chain_arm": {
+        "stem_vertices": [
+          0,
+          1,
+          2
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "deletion_path": [
+          3,
+          4,
+          5
+        ],
+        "forward_append_path": [
+          5,
+          4,
+          3
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "vee_arm": {
+        "stem_vertices": [
+          0,
+          4,
+          5
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "deletion_path": [
+          3,
+          2,
+          1
+        ],
+        "forward_append_path": [
+          1,
+          2,
+          3
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "timelike_cycle_reads": [],
+      "timelike_read_count": 0,
+      "public_boundary_violations_for_cycle_flows": 0
+    },
+    {
+      "representative": 4,
+      "relation": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "hasse_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "graph_cycle_rank": 1,
+      "unsigned_incidence_kernel_dimension": 1,
+      "unsigned_incidence_kernel_basis": [
+        [
+          1,
+          2,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nonzero_final_kernel_vectors": 2,
+      "chain_arm": {
+        "stem_vertices": [
+          0,
+          1,
+          3
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "deletion_path": [
+          2,
+          4,
+          5
+        ],
+        "forward_append_path": [
+          5,
+          4,
+          2
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "vee_arm": {
+        "stem_vertices": [
+          0,
+          4,
+          5
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "deletion_path": [
+          2,
+          3,
+          1
+        ],
+        "forward_append_path": [
+          1,
+          3,
+          2
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "timelike_cycle_reads": [],
+      "timelike_read_count": 0,
+      "public_boundary_violations_for_cycle_flows": 0
+    },
+    {
+      "representative": 5,
+      "relation": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "hasse_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "graph_cycle_rank": 1,
+      "unsigned_incidence_kernel_dimension": 0,
+      "unsigned_incidence_kernel_basis": [],
+      "nonzero_final_kernel_vectors": 0,
+      "chain_arm": {
+        "stem_vertices": [
+          0,
+          1,
+          3
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "deletion_path": [
+          2,
+          4,
+          5
+        ],
+        "forward_append_path": [
+          5,
+          4,
+          2
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "vee_arm": {
+        "stem_vertices": [
+          0,
+          4,
+          5
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "deletion_path": [
+          2,
+          3,
+          1
+        ],
+        "forward_append_path": [
+          1,
+          3,
+          2
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "timelike_cycle_reads": [],
+      "timelike_read_count": 0,
+      "public_boundary_violations_for_cycle_flows": 0
+    },
+    {
+      "representative": 9,
+      "relation": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "hasse_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "graph_cycle_rank": 1,
+      "unsigned_incidence_kernel_dimension": 1,
+      "unsigned_incidence_kernel_basis": [
+        [
+          0,
+          1,
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "nonzero_final_kernel_vectors": 2,
+      "chain_arm": {
+        "stem_vertices": [
+          0,
+          1,
+          2
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "deletion_path": [
+          3,
+          4,
+          5
+        ],
+        "forward_append_path": [
+          5,
+          4,
+          3
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "vee_arm": {
+        "stem_vertices": [
+          0,
+          4,
+          5
+        ],
+        "stem_key": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "deletion_path": [
+          2,
+          1,
+          3
+        ],
+        "forward_append_path": [
+          3,
+          1,
+          2
+        ],
+        "timelike_read_events_in_forward_appends": []
+      },
+      "timelike_cycle_reads": [],
+      "timelike_read_count": 0,
+      "public_boundary_violations_for_cycle_flows": 0
+    }
+  ],
+  "timelike_candidates": [],
+  "candidate_hidden_read_audits": [],
+  "read_algebra_scope": {
+    "public_vertex_boundary": "Cannot see a closed cycle: every incidence-kernel flow has identically zero public charge.",
+    "durable_decorated_precursor_ledger": "Can read the Wilson coordinate when the entire supporting cycle lies in the causal past. Treating this ledger as locally available is the append-only durable-memory postulate."
+  },
+  "tests": {
+    "reproduces_twelve_unlabelled_common_futures": true,
+    "reproduces_five_graph_cyclic_common_futures": true,
+    "classifies_unsigned_incidence_cycles_separately": true,
+    "criterion_is_relabelling_invariant": true,
+    "all_final_cycle_flows_are_public_boundary_neutral": true,
+    "timelike_candidates_have_hidden_but_durable_wilson_coordinate": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "1_analytical_test_first": {
+      "status": "CLEAN",
+      "note": "Strict-past incidence kernels decide the question without simulation."
+    },
+    "2_observable_well_defined": {
+      "status": "CLEAN",
+      "note": "Order-theoretic past and incidence kernel are canonical; boundary and ledger reads are separated."
+    },
+    "3_smuggled_assumption": {
+      "status": "CLEAN_WITH_SCOPE",
+      "note": "Local access to the durable precursor ledger is an explicit existing architectural postulate, not inferred from public charges."
+    },
+    "4_physical_vs_artifact": {
+      "status": "CLEAN",
+      "note": "All 720 relabellings per cyclic representative preserve the criterion."
+    },
+    "5_effect_size": {
+      "status": "CLEAN",
+      "note": "Candidates are exact kernel dimensions and nine-fold hidden fibres, not numerical effects."
+    },
+    "6_simplest_alternative": {
+      "status": "CLEAN",
+      "note": "A cycle appearing earlier only in a chosen linear extension is rejected."
+    },
+    "7_falsifiability": {
+      "status": "CLEAN",
+      "note": "Zero strict-past kernels in all five representatives would close the timelike route at six events."
+    }
+  }
+}

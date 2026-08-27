@@ -1,0 +1,235 @@
+{
+  "gate": "overlapping_completed_cap_composition",
+  "premortem": {
+    "analytical_first": "CLEAN: rank-one projector overlap and binary joint measurability decide the gate",
+    "observable": "CLEAN: sharp cap instruments, their L\u00fcders updates, and exact joint POVM marginals",
+    "new_assumption": "CLEAN WITH SCOPE: unsharp effects are an explicit optional observer structure",
+    "algorithm_artifact": "CLEAN: all ten face pairs are exact finite matrices",
+    "effect_size": "CLEAN: incompatibility and retained interference are order one",
+    "simplest_explanation": "CLEAN: ordinary incompatibility of overlapping sharp quantum questions",
+    "falsifier": "CLEAN: a sharp joint POVM, failed noisy marginals, negativity, or a zero compatible signal"
+  },
+  "sharp_caps": {
+    "face_count": 5,
+    "pair_count": 10,
+    "all_pair_ray_overlap": 0.75,
+    "commutator_norm_exact": "3*sqrt(7)/16",
+    "maximum_projector_commutator_operator_norm": 0.4960783708246109,
+    "maximum_second_marginal_entry_residual": 0.28125,
+    "maximum_second_marginal_operator_norm": 0.4960783708246109,
+    "maximum_repeated_same_cap_mismatch": 0.0,
+    "maximum_direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+    "maximum_direct_intersection_vs_staged_operator_norm": 0.6528888746703068,
+    "pairs": [
+      {
+        "faces": [
+          "A",
+          "F"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.49607837082461076,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.49607837082461065,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703068
+      },
+      {
+        "faces": [
+          "A",
+          "P"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.49607837082461076,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.4960783708246109,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "A",
+          "Q"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.49607837082461076,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.49607837082461076,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "A",
+          "R"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.49607837082461076,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.4960783708246107,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "F",
+          "P"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.4960783708246109,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.49607837082461065,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "F",
+          "Q"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.4960783708246108,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.4960783708246107,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "F",
+          "R"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.4960783708246108,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.49607837082461065,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "P",
+          "Q"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.4960783708246107,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.4960783708246108,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "P",
+          "R"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.49607837082461076,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.4960783708246108,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      },
+      {
+        "faces": [
+          "Q",
+          "R"
+        ],
+        "shared_sector_count": 3,
+        "ray_overlap": 0.75,
+        "projector_commutator_operator_norm": 0.49607837082461087,
+        "second_marginal_entry_residual": 0.28125,
+        "second_marginal_operator_norm": 0.4960783708246108,
+        "direct_intersection_vs_staged_entry_residual": 0.19270833333333343,
+        "direct_intersection_vs_staged_operator_norm": 0.6528888746703067
+      }
+    ],
+    "order_independent_exact_joint_with_sharp_marginals": false,
+    "reason": "two sharp binary observables are jointly measurable iff their projectors commute"
+  },
+  "unsharp_compatibility": {
+    "family": "E_eta=(1-eta)I/2+eta E_sharp",
+    "threshold_exact": "4/(3+sqrt(7))",
+    "threshold_float": 0.7084973778708188,
+    "rows": [
+      {
+        "eta": 0.0,
+        "compatibility_left_side": 0.0,
+        "jointly_measurable": true,
+        "single_face_cross_shape_signal_at_tau_1": 0.0,
+        "minimum_joint_effect_eigenvalue": 0.25,
+        "joint_completeness_residual": 0.0,
+        "joint_marginal_residual": 0.0,
+        "joint_decoherence_unread_residual": 2.7755575615628914e-17,
+        "joint_decoherence_marginal_residual": 0.0
+      },
+      {
+        "eta": 0.25,
+        "compatibility_left_side": 0.3528594569415369,
+        "jointly_measurable": true,
+        "single_face_cross_shape_signal_at_tau_1": 0.09375,
+        "minimum_joint_effect_eigenvalue": 0.1406249999999999,
+        "joint_completeness_residual": 1.1102230246251565e-16,
+        "joint_marginal_residual": 5.551115123125783e-17,
+        "joint_decoherence_unread_residual": 5.551115123125783e-17,
+        "joint_decoherence_marginal_residual": 1.3877787807814457e-17
+      },
+      {
+        "eta": 0.5,
+        "compatibility_left_side": 0.7057189138830738,
+        "jointly_measurable": true,
+        "single_face_cross_shape_signal_at_tau_1": 0.1875,
+        "minimum_joint_effect_eigenvalue": 0.062499999999999875,
+        "joint_completeness_residual": 5.551115123125783e-17,
+        "joint_marginal_residual": 5.551115123125783e-17,
+        "joint_decoherence_unread_residual": 5.551115123125783e-17,
+        "joint_decoherence_marginal_residual": 1.3877787807814457e-17
+      },
+      {
+        "eta": 0.7084973778708188,
+        "compatibility_left_side": 1.0,
+        "jointly_measurable": true,
+        "single_face_cross_shape_signal_at_tau_1": 0.2656865167015571,
+        "minimum_joint_effect_eigenvalue": -2.346861481463281e-16,
+        "joint_completeness_residual": 2.220446049250313e-16,
+        "joint_marginal_residual": 5.551115123125783e-17,
+        "joint_decoherence_unread_residual": 5.551115123125783e-17,
+        "joint_decoherence_marginal_residual": 1.3877787807814457e-17
+      },
+      {
+        "eta": 0.75,
+        "compatibility_left_side": 1.0585783708246108,
+        "jointly_measurable": false,
+        "single_face_cross_shape_signal_at_tau_1": 0.28125
+      },
+      {
+        "eta": 1.0,
+        "compatibility_left_side": 1.4114378277661477,
+        "jointly_measurable": false,
+        "single_face_cross_shape_signal_at_tau_1": 0.375
+      }
+    ],
+    "minimum_joint_effect_eigenvalue": -2.346861481463281e-16,
+    "maximum_joint_completeness_residual": 2.220446049250313e-16,
+    "maximum_joint_marginal_residual": 5.551115123125783e-17,
+    "maximum_joint_decoherence_unread_residual": 5.551115123125783e-17,
+    "maximum_joint_decoherence_marginal_residual": 1.3877787807814457e-17,
+    "maximum_joint_decoherence_negativity": 1.1058862159352145e-17,
+    "maximum_compatible_cross_shape_signal_at_tau_1": 0.2656865167015571,
+    "maximal_sharpness_selected_by_existing_axioms": false
+  },
+  "disjoint_control": {
+    "commutator_residual": 0.0,
+    "partial_trace_residual": 0.0,
+    "spacelike_order_independent": true
+  },
+  "verdict": "MIXED: sharp endpoint-crossing caps are repeatable singly and compose on disjoint factors, but overlapping faces are incompatible and fail an order-independent joint marginal/direct-staged gate. Adding sufficient unsharpness restores a positive joint POVM while retaining nonzero geometry interference, but the sharpness/joint instrument is new observer structure."
+}
