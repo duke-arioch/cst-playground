@@ -1,0 +1,300 @@
+{
+  "gate": "decorated_genuine_two_cap_union_carrier",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The two overlapping five-face block equations force Q6=<Omega6| tensor U before the matrix audit."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Comparison-map factorization is invariant under one common output unitary gauge."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "The carrier is the direct cycle-coordinate extension; only the six inherited nontrivial associators are claimed."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All causal generators and inherited associators are exact finite group actions."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Sector-controlled decoration controls fail a required face by order one."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "Resolved-newborn tensor factorization is both the simplest explanation and the unique face-compatible law."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Carrier nonclosure, covariance loss, or a nonzero face-compatible coupling would reverse the conclusion."
+    }
+  ],
+  "incidence_and_carrier": {
+    "vertex_count": 10,
+    "edge_count": 18,
+    "connected_components": 1,
+    "oriented_incidence_rank": 9,
+    "unsigned_incidence_rank": 9,
+    "cycle_rank_E_minus_V_plus_1": 9,
+    "cycle_basis_rank": 9,
+    "oriented_boundary_of_cycle_residual": 0.0,
+    "full_character_group_size": 19683,
+    "supported_carrier_factorization": "TRIANGLE(AL) x TRIANGLE(F) x TRIANGLE(AR) x PAIR(P) x PAIR(Q) x PAIR(R)",
+    "supported_carrier_size": 216
+  },
+  "causal_covariance": {
+    "generators": {
+      "middle_rotation": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "Q",
+          "Q": "R",
+          "R": "P"
+        },
+        "domain_block_unitarity_residual": 0.0,
+        "Q_covariance_residual": 0.0,
+        "affine_shift": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "carrier_permutation_unitarity_residual": 0.0,
+        "cycle_action_rank": 9
+      },
+      "middle_reflection": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "Q",
+          "Q": "P",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 0.0,
+        "Q_covariance_residual": 0.0,
+        "affine_shift": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "carrier_permutation_unitarity_residual": 0.0,
+        "cycle_action_rank": 9
+      },
+      "full_swap_AL_F": {
+        "sector_mapping": {
+          "AL": "F",
+          "F": "AL",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 0.0,
+        "Q_covariance_residual": 0.0,
+        "affine_shift": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carrier_permutation_unitarity_residual": 0.0,
+        "cycle_action_rank": 9
+      },
+      "full_swap_F_AR": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "AR",
+          "AR": "F",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 0.0,
+        "Q_covariance_residual": 0.0,
+        "affine_shift": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carrier_permutation_unitarity_residual": 0.0,
+        "cycle_action_rank": 9
+      }
+    },
+    "maximum_Q_covariance_residual": 0.0,
+    "all_generators_pass": true
+  },
+  "inherited_associator_covariance": {
+    "scope": "the six certified P/Q/R associators from each support face",
+    "generators": {
+      "j1_PQ": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 1.1155498318426022e-16,
+        "Q_covariance_residual": 0.0,
+        "operator_unitarity_residual": 1.1155498318426022e-16
+      },
+      "j1_QR": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 1.1155498318426022e-16,
+        "Q_covariance_residual": 0.0,
+        "operator_unitarity_residual": 1.1155498318426022e-16
+      },
+      "j1_RP": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 1.1155498318426022e-16,
+        "Q_covariance_residual": 0.0,
+        "operator_unitarity_residual": 1.1155498318426022e-16
+      },
+      "j2_PQ": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 1.1397225222810654e-16,
+        "Q_covariance_residual": 0.0,
+        "operator_unitarity_residual": 1.1397225222810654e-16
+      },
+      "j2_QR": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 1.1397225222810654e-16,
+        "Q_covariance_residual": 0.0,
+        "operator_unitarity_residual": 1.1397225222810654e-16
+      },
+      "j2_RP": {
+        "sector_mapping": {
+          "AL": "AL",
+          "F": "F",
+          "AR": "AR",
+          "P": "P",
+          "Q": "Q",
+          "R": "R"
+        },
+        "domain_block_unitarity_residual": 1.1397225222810654e-16,
+        "Q_covariance_residual": 0.0,
+        "operator_unitarity_residual": 1.1397225222810654e-16
+      }
+    },
+    "maximum_Q_covariance_residual": 0.0,
+    "all_generators_pass": true,
+    "new_mixed_union_associator_added": false
+  },
+  "resolved_union_comparison": {
+    "map": "Q6=(1/sqrt(6))[U_AL,U_F,U_AR,U_P,U_Q,U_R]",
+    "domain_dimension": 1296,
+    "codomain_dimension": 216,
+    "coisometry_residual": 2.220446049250313e-16,
+    "left_Q5_face_residual": 5.551115123125783e-17,
+    "right_Q5_face_residual": 5.551115123125783e-17,
+    "transported_multiplicity_decoration_factorization_residual": 0.0
+  },
+  "factorization_theorem": {
+    "left_face": [
+      "AL",
+      "F",
+      "P",
+      "Q",
+      "R"
+    ],
+    "right_face": [
+      "AR",
+      "F",
+      "P",
+      "Q",
+      "R"
+    ],
+    "shared_blocks": [
+      "F",
+      "P",
+      "Q",
+      "R"
+    ],
+    "statement": "If each five-sector face equals its certified Q5 up to a common output unitary, the four shared full-rank blocks identify the two output unitaries. All six Q6 blocks are therefore the same transported unitary divided by sqrt(6).",
+    "face_compatible_nonfactorizing_operator_dimension": 0,
+    "factorization_up_to_common_output_gauge": true,
+    "decoration_can_select_cap_order_or_eta": false
+  },
+  "nonfactorizing_controls": {
+    "control": "apply a nonconstant Z3 decoration phase to one exclusive sector",
+    "left_control_coisometry_residual": 2.220779811144165e-16,
+    "right_control_coisometry_residual": 2.220779811144165e-16,
+    "left_required_face_residual": 0.7745966692414835,
+    "right_required_face_residual": 0.7745966692414835,
+    "interpretation": "Coisometry alone allows sector-controlled decoration, but local Q5 compatibility excludes it at order one."
+  },
+  "decision": {
+    "candidate_216_carrier_exists": true,
+    "incidence_reachability_and_cycle_rank_certified": true,
+    "causal_covariance_certified": true,
+    "all_inherited_associators_certified": true,
+    "resolved_Q6_factorizes": true,
+    "every_two_face_compatible_Q6_factorizes_up_to_output_gauge": true,
+    "forced_nonfactorizing_decoration_order_coupling_exists": false,
+    "observer_fork_promoted_to_support_tower_theorem": true,
+    "verdict": "The enlarged decorated carrier closes and covaries, but the overlapping certified Q5 faces force the union comparison to factorize over cap order and decoration. Decorations therefore cannot derive measurement order or unsharpness without abandoning local face compatibility or adding a new mixed associator."
+  },
+  "scope_boundary": "The theorem covers the explicit support-union carrier, its causal group, the inherited P/Q/R associators, and resolved append maps. It does not prove that no larger theory may postulate a new mixed union-only associator; such an object is absent from the current CST and ledger construction and would be new observer/boundary law."
+}

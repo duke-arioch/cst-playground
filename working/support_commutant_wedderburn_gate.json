@@ -1,0 +1,166 @@
+{
+  "experiment": "center and Wedderburn decomposition of completed support commutant",
+  "verdict": "multiple quantum matrix blocks survive; no canonical minimal memory block is selected",
+  "summary": {
+    "commutant_dimension": 60,
+    "center_dimension": 8,
+    "central_block_count": 8,
+    "wedderburn_formula": "3 M_1(C) \u2295 3 M_2(C) \u2295 M_3(C) \u2295 M_6(C)",
+    "memory_matrix_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "quantum_memory_sizes": [
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "quantum_block_count": 5,
+    "smallest_quantum_memory_size": 2,
+    "smallest_quantum_size_multiplicity": 3,
+    "carrier_dimension_check": 72,
+    "commutant_dimension_check": 60,
+    "unique_quantum_block_selected": false,
+    "unique_smallest_quantum_block_selected": false
+  },
+  "blocks": [
+    {
+      "central_block": 0,
+      "central_eigenvalue": -0.9793846172819158,
+      "carrier_rank": 2,
+      "restricted_commutant_dimension": 1,
+      "memory_matrix_size": 1,
+      "symmetry_irrep_dimension": 2,
+      "minimum_restricted_singular_value": 1.0000000000000002,
+      "maximum_discarded_singular_value": 8.364548211581903e-17
+    },
+    {
+      "central_block": 1,
+      "central_eigenvalue": -0.5892219870297606,
+      "carrier_rank": 2,
+      "restricted_commutant_dimension": 1,
+      "memory_matrix_size": 1,
+      "symmetry_irrep_dimension": 2,
+      "minimum_restricted_singular_value": 1.0000000000000002,
+      "maximum_discarded_singular_value": 1.0116266886861039e-16
+    },
+    {
+      "central_block": 2,
+      "central_eigenvalue": -0.07299508498070617,
+      "carrier_rank": 2,
+      "restricted_commutant_dimension": 1,
+      "memory_matrix_size": 1,
+      "symmetry_irrep_dimension": 2,
+      "minimum_restricted_singular_value": 1.0000000000000004,
+      "maximum_discarded_singular_value": 6.394991685909195e-17
+    },
+    {
+      "central_block": 3,
+      "central_eigenvalue": 0.034602059486026,
+      "carrier_rank": 36,
+      "restricted_commutant_dimension": 36,
+      "memory_matrix_size": 6,
+      "symmetry_irrep_dimension": 6,
+      "minimum_restricted_singular_value": 0.9999999999999996,
+      "maximum_discarded_singular_value": 7.280352074010745e-16
+    },
+    {
+      "central_block": 4,
+      "central_eigenvalue": 0.10798482457133812,
+      "carrier_rank": 4,
+      "restricted_commutant_dimension": 4,
+      "memory_matrix_size": 2,
+      "symmetry_irrep_dimension": 2,
+      "minimum_restricted_singular_value": 0.9999999999999991,
+      "maximum_discarded_singular_value": 2.3918205078937145e-16
+    },
+    {
+      "central_block": 5,
+      "central_eigenvalue": 0.27100036124896715,
+      "carrier_rank": 18,
+      "restricted_commutant_dimension": 9,
+      "memory_matrix_size": 3,
+      "symmetry_irrep_dimension": 6,
+      "minimum_restricted_singular_value": 1.0000000000000002,
+      "maximum_discarded_singular_value": 4.159959743856202e-16
+    },
+    {
+      "central_block": 6,
+      "central_eigenvalue": 0.4946228499062739,
+      "carrier_rank": 4,
+      "restricted_commutant_dimension": 4,
+      "memory_matrix_size": 2,
+      "symmetry_irrep_dimension": 2,
+      "minimum_restricted_singular_value": 0.9999999999999984,
+      "maximum_discarded_singular_value": 2.575707956180622e-16
+    },
+    {
+      "central_block": 7,
+      "central_eigenvalue": 0.8362557569745647,
+      "carrier_rank": 4,
+      "restricted_commutant_dimension": 4,
+      "memory_matrix_size": 2,
+      "symmetry_irrep_dimension": 2,
+      "minimum_restricted_singular_value": 0.9999999999999992,
+      "maximum_discarded_singular_value": 2.8298320077537496e-16
+    }
+  ],
+  "checks": {
+    "structure_constant_reconstruction_dimension": 60,
+    "center_equation_rank": 52,
+    "center_equation_residual": 2.9164519496567335e-16,
+    "central_generator_commutator_residual": 2.7755575615628914e-17,
+    "central_algebra_commutator_residual": 1.0755285551056204e-16,
+    "central_projector_resolution_residual": 1.3322676324299834e-15,
+    "central_projector_orthogonality_residual": 3.1583040423255344e-16,
+    "generic_separation_trial": 1,
+    "alternate_generic_element_separated_all_blocks": true,
+    "alternate_block_multiset_matches": true
+  },
+  "decision": {
+    "center_defines_canonical_superselection_sectors": true,
+    "a_unique_noncommutative_sector_exists": false,
+    "smallest_matrix_size_selects_unique_sector": false,
+    "symmetry_alone_selects_memory_channel": false,
+    "new_selection_principle_required": true
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "FLAG"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN"
+    }
+  ],
+  "stopped_before_selecting_block_or_channel": true
+}

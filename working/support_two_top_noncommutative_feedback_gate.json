@@ -1,0 +1,319 @@
+{
+  "experiment": "two-top noncommutative bridge publication and geometry feedback",
+  "verdict": "QUALIFIED PASS: a canonical real bridge in the earliest two-top matrix block is invariant, noncentral, computational-diagonal blind, and yields nonzero record-mediated causal-geometry response while passing unrelated-growth, completed-cap, Bell, and cylinder gates. It is irreducibly collective: neither its effect nor its Lueder channel descends after one constituent top is forgotten.",
+  "source": {
+    "equal_vector": "|E>=(|00>+|11>+|22>)/sqrt(3)",
+    "unequal_vector": "|U>=sum_{a!=b}|ab>/sqrt(6)",
+    "bridge": "C=|E><U|+|U><E|",
+    "effects": "F_plus/minus=(I +/- C)/2",
+    "selection_status": "minimal reflection-real off-diagonal generator, unique up to outcome sign after choosing the intrinsic E/U partition basis; physical publication remains an added dynamics",
+    "noncentral_commutator_witness": 0.11785113019775798,
+    "computational_diagonal_response": 0.5
+  },
+  "phase_rows": [
+    {
+      "phase": "standard_sector",
+      "one_top_s": 4.625929269271486e-17,
+      "minimum_sigma_eigenvalue": 6.938893903907228e-17,
+      "F_plus_probability": 0.38214886980224216,
+      "bridge_expectation": -0.23570226039551592,
+      "computational_diagonal_F_plus_probability": 0.5000000000000001,
+      "nonselective_two_top_trace_disturbance": 0.041666666666667074
+    },
+    {
+      "phase": "maximally_mixed",
+      "one_top_s": 0.33333333333333337,
+      "minimum_sigma_eigenvalue": 0.33333333333333315,
+      "F_plus_probability": 0.5000000000000001,
+      "bridge_expectation": -2.6168207644729593e-17,
+      "computational_diagonal_F_plus_probability": 0.5000000000000001,
+      "nonselective_two_top_trace_disturbance": 3.6595194301909434e-16
+    },
+    {
+      "phase": "intermediate",
+      "one_top_s": 0.71,
+      "minimum_sigma_eigenvalue": 0.14500000000000002,
+      "F_plus_probability": 0.7277237388811277,
+      "bridge_expectation": 0.4554474777622552,
+      "computational_diagonal_F_plus_probability": 0.5,
+      "nonselective_two_top_trace_disturbance": 0.0805125000000001
+    },
+    {
+      "phase": "coherent_uniform",
+      "one_top_s": 1.0,
+      "minimum_sigma_eigenvalue": 3.758795188811308e-17,
+      "F_plus_probability": 0.9714045207910319,
+      "bridge_expectation": 0.9428090415820637,
+      "computational_diagonal_F_plus_probability": 0.5,
+      "nonselective_two_top_trace_disturbance": 0.16666666666666666
+    },
+    {
+      "phase": "generic_phase",
+      "one_top_s": 0.39794107206247775,
+      "minimum_sigma_eigenvalue": 0.16261223706925254,
+      "F_plus_probability": 0.5347704013056791,
+      "bridge_expectation": 0.06954080261135834,
+      "computational_diagonal_F_plus_probability": 0.4999999999999999,
+      "nonselective_two_top_trace_disturbance": 0.025561887097152416
+    },
+    {
+      "phase": "same_s_anisotropic",
+      "one_top_s": 0.33333333333333326,
+      "minimum_sigma_eigenvalue": 0.033333333333333236,
+      "F_plus_probability": 0.4575735931288069,
+      "bridge_expectation": -0.08485281374238567,
+      "computational_diagonal_F_plus_probability": 0.4999999999999997,
+      "nonselective_two_top_trace_disturbance": 0.0150000000000003
+    }
+  ],
+  "completed_interface_naturality": [
+    {
+      "family": "percolation_0.2",
+      "growth_naturality_residual": 0.0,
+      "completed_cap_naturality_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "growth_naturality_residual": 0.0,
+      "completed_cap_naturality_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "growth_naturality_residual": 0.0,
+      "completed_cap_naturality_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "growth_naturality_residual": 0.0,
+      "completed_cap_naturality_residual": 0.0
+    }
+  ],
+  "constituent_cap_control": {
+    "same_one_top_marginal_residual": 5.551115123125783e-17,
+    "different_effect_response_gap": 0.3142696805273545,
+    "channel_descent_max_residual": 0.06508738195854558,
+    "channel_descent_frobenius_residual": 0.7141083297743027,
+    "interpretation": "legal only as a collective publication in the common future of both tops; not a single-top local observable or channel"
+  },
+  "feedback_families": [
+    {
+      "family": "percolation_0.2",
+      "CSG_core_fraction_p0": 0.8064516129032258,
+      "responsive_block_probability": 0.023919753086419752,
+      "positive_delta_limit": 0.3870967741935485,
+      "representative_delta": 0.30967741935483883,
+      "q_by_record": {
+        "plus": 0.9612903225806452,
+        "minus": 0.6516129032258063
+      },
+      "endpoint_whole_geometry_TV": 0.004364856673991038,
+      "endpoint_TV_formula_residual": 8.673617379884035e-19,
+      "same_s_whole_geometry_TV": 0.00031426968052737083,
+      "same_s_TV_formula_residual": 1.3660947373317356e-17,
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "path_ab_probability": 1.7742150586800784e-05,
+          "path_ba_probability": 1.7742150586800784e-05,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "minus",
+          "path_ab_probability": 0.00010823902606310016,
+          "path_ba_probability": 0.00010823902606310016,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        }
+      ]
+    },
+    {
+      "family": "percolation_0.7",
+      "CSG_core_fraction_p0": 0.45662100456621013,
+      "responsive_block_probability": 0.12848265705630918,
+      "positive_delta_limit": 0.9132420091324203,
+      "representative_delta": 0.7305936073059363,
+      "q_by_record": {
+        "plus": 0.8219178082191783,
+        "minus": 0.091324200913242
+      },
+      "endpoint_whole_geometry_TV": 0.0553126076525917,
+      "endpoint_TV_formula_residual": 6.938893903907228e-18,
+      "same_s_whole_geometry_TV": 0.0039825077509866545,
+      "same_s_TV_formula_residual": 1.9949319973733282e-17,
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "path_ab_probability": 0.001421310550275886,
+          "path_ba_probability": 0.001421310550275886,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "minus",
+          "path_ab_probability": 0.0008058142436037078,
+          "path_ba_probability": 0.0008058142436037078,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        }
+      ]
+    },
+    {
+      "family": "percolation_1.4",
+      "CSG_core_fraction_p0": 0.2293577981651376,
+      "responsive_block_probability": 0.25757137345679015,
+      "positive_delta_limit": 0.4587155963302752,
+      "representative_delta": 0.3669724770642202,
+      "q_by_record": {
+        "plus": 0.4128440366972477,
+        "minus": 0.0458715596330275
+      },
+      "endpoint_whole_geometry_TV": 0.055697389850406454,
+      "endpoint_TV_formula_residual": 6.938893903907228e-18,
+      "same_s_whole_geometry_TV": 0.0040102120692293046,
+      "same_s_TV_formula_residual": 7.806255641895632e-18,
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "path_ab_probability": 0.006700750350080019,
+          "path_ba_probability": 0.006700750350080019,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "minus",
+          "path_ab_probability": 0.0012098577020977807,
+          "path_ba_probability": 0.0012098577020977807,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        }
+      ]
+    },
+    {
+      "family": "generic_positive",
+      "CSG_core_fraction_p0": 0.6671779141104295,
+      "responsive_block_probability": 0.062782859894078,
+      "positive_delta_limit": 0.665644171779141,
+      "representative_delta": 0.5325153374233128,
+      "q_by_record": {
+        "plus": 0.9334355828220859,
+        "minus": 0.4009202453987731
+      },
+      "endpoint_whole_geometry_TV": 0.01970048743604312,
+      "endpoint_TV_formula_residual": 3.469446951953614e-18,
+      "same_s_whole_geometry_TV": 0.0014184350953951562,
+      "same_s_TV_formula_residual": 4.0332320816460765e-17,
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "path_ab_probability": 0.00017552209965664573,
+          "path_ba_probability": 0.00017552209965664573,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "minus",
+          "path_ab_probability": 0.0006784970286760189,
+          "path_ba_probability": 0.000678497028676019,
+          "probability_residual": 1.0842021724855044e-19,
+          "amplitude_residual": 0.0
+        }
+      ]
+    }
+  ],
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "positivity, invariance, noncentrality, and cap descent are finite linear-algebra identities"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "E/U are intrinsic equality-partition orbit sums and the real bridge is top/label invariant"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "publication and feedback remain explicit additions; the bridge is not claimed to be forced dynamics"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "top swap, all label permutations, completed caps, and both birth orders are tested"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "phase response, trace disturbance, and whole-geometry TV are all reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "all computational-diagonal states give exactly 1/2, ruling out raw-label classical statistics"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "centrality, diagonal response, naturality failure, or zero geometry TV would reject genuine sourcing"
+    }
+  ],
+  "residuals": {
+    "partition_vector_invariance": 0.0,
+    "effect_invariance": 0.0,
+    "bridge_reality": 0.0,
+    "bridge_computational_diagonal": 0.0,
+    "noncentral_commutator_witness": 0.11785113019775798,
+    "effect_normalization": 0.0,
+    "effect_minimum_eigenvalue": -2.0816681711721685e-16,
+    "effect_maximum_eigenvalue": 1.0000000000000004,
+    "instrument_trace_preservation": 1.1102230246251565e-15,
+    "probability_bridge_formula": 2.7755575615628914e-16,
+    "classical_diagonal_response": 0.0,
+    "unbroken_response_span": 0.5892556509887897,
+    "unbroken_maximum_disturbance": 0.16666666666666666,
+    "same_s_coordinate": 5.551115123125783e-17,
+    "same_s_response_gap": 0.0424264068711932,
+    "growth_naturality": 0.0,
+    "completed_cap_naturality": 0.0,
+    "same_one_top_marginal_control": 5.551115123125783e-17,
+    "constituent_effect_response_gap": 0.3142696805273545,
+    "constituent_channel_descent_max_residual": 0.06508738195854558,
+    "constituent_channel_descent_frobenius_residual": 0.7141083297743027,
+    "kernel_normalization": 4.440892098500626e-16,
+    "minimum_kernel_probability": 0.0007716049382716046,
+    "reference_CSG_recovery": 2.7755575615628914e-17,
+    "probability_cylinder": 1.0842021724855044e-19,
+    "amplitude_cylinder": 0.0,
+    "nonreading_Bell_ratio": 0.0,
+    "maximum_endpoint_whole_geometry_TV": 0.055697389850406454,
+    "maximum_same_s_whole_geometry_TV": 0.0040102120692293046
+  },
+  "tests": {
+    "equal_unequal_partition_vectors_are_intrinsic": true,
+    "bridge_effect_is_covariant_real_and_computational_diagonal_blind": true,
+    "bridge_effect_is_genuinely_noncentral": true,
+    "binary_bridge_POVM_is_positive_and_normalized": true,
+    "Lueder_publication_instrument_is_trace_preserving": true,
+    "bridge_probability_is_pure_coherence_formula": true,
+    "two_top_read_separates_states_with_same_one_top_s": true,
+    "noncommutative_publication_disturbs_nontrivial_unbroken_phases": true,
+    "publication_is_unrelated_growth_and_completed_cap_natural": true,
+    "collective_effect_does_not_descend_to_one_top_marginal": true,
+    "collective_channel_does_not_descend_through_constituent_cap": true,
+    "feedback_kernels_are_positive_normalized_and_reference_preserving": true,
+    "record_resolved_probability_and_amplitude_cylinders_sew": true,
+    "nonreading_Bell_ratios_ignore_collective_record": true,
+    "noncentral_source_produces_nonzero_whole_geometry_response": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "genuinely_noncentral_source_exists": true,
+    "source_is_computational_classical_shadow": false,
+    "record_local_feedback_after_joint_publication_passes": true,
+    "completed_common_future_cap_naturality_passes": true,
+    "constituent_cap_descent_passes": false,
+    "single_top_local_quantum_source_obtained": false,
+    "collective_two_top_quantum_source_obtained": true
+  }
+}

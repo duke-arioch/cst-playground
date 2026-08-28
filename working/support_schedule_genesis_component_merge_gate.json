@@ -1,0 +1,100 @@
+{
+  "experiment": "genesis schedule versus component-local merge cylinder",
+  "verdict": "GENESIS PASS / INDEPENDENT-TO-GLOBAL FAIL / LOCAL REPAIR WITH COST. One shared schedule register present before disconnection closes the merge cylinder exactly, including branchwise. Independently seeded components cannot later become the homogeneous global colored law without changing their old joint marginal. A positive no-rewrite repair exists, but the connector strength falls from mu=1/2 to mu=1/4 and both schedule ancestors must remain available.",
+  "merge_square": {
+    "initial_components": "two disjoint color-0 bridge supports",
+    "connector": "one color-1 bridge producing path colors (0,1,0)",
+    "genesis_option": "one uniform lambda in the shared boundary state; disconnected components are already classically correlated",
+    "component_option": "independent lambda_left and lambda_right; old effect is the product of two mu=1/2 bridge effects",
+    "obstruction": "the restriction of the homogeneous post-merge law is the shared-lambda correlated old effect, not the independent product effect"
+  },
+  "no_rewrite_repair": {
+    "rule": "keep both old schedules; publish the connector sharply only when both adjacent old supports are in their fair branches",
+    "old_strength": 0.5,
+    "connector_strength": 0.25,
+    "old_schedule_registers_retained": 2,
+    "future_merge_warning": "schedule ancestry grows with independent components unless a new bounded sufficient statistic is derived"
+  },
+  "cosmological_interpretation": {
+    "minimal_homogeneous_option": "a single global palette-phase lambda in the genesis/boundary state",
+    "cost": "disconnected components carry nonzero common-cause correlations before any support path connects them",
+    "classification": "boundary-state freedom, not a new local growth coupling"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the old-region marginal cylinder decides whether independent schedules can merge before any dynamics simulation"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "shared versus independent schedule effects are compared on the same two old anchored supports"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the genesis state and the no-rewrite connector rule are named alternative model choices"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "effect cylinders, branch cylinders, and a state-level probability witness are all checked"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "merge TV, mutual information, connector strength, and retained geometry TV are reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the genesis solution is identified as an ordinary shared classical common cause, not emergent geometry"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "equality of the independent and global old marginals would remove the obstruction; failure of repair positivity would remove the local alternative"
+    }
+  ],
+  "residuals": {
+    "genesis_unconditioned_merge_cylinder": 0.0,
+    "genesis_branch_resolved_merge_cylinder": 0.0,
+    "independent_components_to_global_effect_obstruction": 0.0034722222222222238,
+    "independent_components_to_global_probability_TV": 0.1111111111111111,
+    "independent_old_record_MI_bits": 0.0,
+    "genesis_shared_old_record_MI_bits": 0.055163413080717566,
+    "repair_minimum_effect_eigenvalue": 0.0022425465389668926,
+    "repair_normalization": 0.0,
+    "repair_old_component_cylinder": 0.0,
+    "repair_left_mu_one_half_marginal": 0.0,
+    "repair_right_mu_one_half_marginal": 0.0,
+    "repair_connector_mu_one_quarter_marginal": 0.0,
+    "repair_reflection_covariance": 0.0,
+    "repair_vs_global_law": 0.009101806748470984,
+    "global_connector_geometry_TV": 0.027848694925203227,
+    "repair_connector_geometry_TV": 0.013924347462601613
+  },
+  "tests": {
+    "shared_genesis_schedule_closes_unconditioned_merge_cylinder": true,
+    "shared_genesis_schedule_closes_branch_resolved_merge_cylinder": true,
+    "independent_component_schedules_fail_global_merge_effect_cylinder": true,
+    "independent_component_failure_has_operational_probability_witness": true,
+    "no_rewrite_component_merge_repair_is_positive_and_normalized": true,
+    "no_rewrite_repair_preserves_independent_old_component_cylinder": true,
+    "no_rewrite_repair_keeps_old_mu_one_half_but_connector_mu_one_quarter": true,
+    "no_rewrite_repair_is_path_reflection_covariant": true,
+    "no_rewrite_repair_is_not_the_homogeneous_global_schedule_law": true,
+    "connector_retains_nonzero_but_reduced_geometry_signal": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "global_genesis_schedule_is_merge_consistent": true,
+    "independent_component_schedules_merge_to_homogeneous_global_law": false,
+    "local_no_rewrite_merge_exists": true,
+    "local_no_rewrite_merge_preserves_homogeneous_strength": false,
+    "local_no_rewrite_schedule_memory_is_bounded": false,
+    "minimal_homogeneous_bounded_memory_choice": "one global genesis/boundary schedule register",
+    "next_required_gate": "test whether the genesis schedule can be identified with an already existing conserved/boundary sector rather than adding an independent cosmological variable"
+  }
+}

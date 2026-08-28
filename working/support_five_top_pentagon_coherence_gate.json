@@ -1,0 +1,310 @@
+{
+  "experiment": "five-top Stasheff pentagon and positivity gate",
+  "verdict": "PENTAGON PASS / POSITIVITY PASS / INSTRUMENT FAIL. All five recursive Jordan bracketings agree because every associahedron rotation has commuting separated outer supports. The common sixteen-outcome POVM has a nonzero positivity window and exact four-top end marginals. Its Lueder realization still does not marginalize to the four-top context instruments.",
+  "pentagon": {
+    "bracketings": [
+      "(((AB)C)D)",
+      "((A(BC))D)",
+      "((AB)(CD))",
+      "(A((BC)D))",
+      "(A(B(CD)))"
+    ],
+    "scan": [
+      {
+        "mu": 0.0,
+        "maximum_pentagon_residual": 0.0
+      },
+      {
+        "mu": 0.1,
+        "maximum_pentagon_residual": 2.7755575615628914e-17
+      },
+      {
+        "mu": 0.35,
+        "maximum_pentagon_residual": 2.7755575615628914e-17
+      },
+      {
+        "mu": 0.6,
+        "maximum_pentagon_residual": 2.7755575615628914e-17
+      },
+      {
+        "mu": 0.75,
+        "maximum_pentagon_residual": 1.3877787807814457e-17
+      },
+      {
+        "mu": 1.0,
+        "maximum_pentagon_residual": 2.7755575615628914e-17
+      }
+    ],
+    "analytical_reason": "each binary-tree rotation compares (X o Y) o Z with X o (Y o Z); on a path the supports of X and Z are disjoint, hence commute",
+    "all_depth_path_consequence": "all binary bracketings of a linearly ordered chain of adjacent effects agree; grouping coherence on paths is analytically settled"
+  },
+  "positivity": {
+    "threshold": 0.7557812717799289,
+    "representative_mu": 0.7482234590621296,
+    "representative_worst_outcome": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "grid": [
+      {
+        "mu": 0.0,
+        "minimum_eigenvalue": 0.0625,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.06298177264832741,
+        "minimum_eigenvalue": 0.04847253312080398,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.12596354529665482,
+        "minimum_eigenvalue": 0.03692311940661353,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.18894531794498223,
+        "minimum_eigenvalue": 0.02754458328362761,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.25192709059330964,
+        "minimum_eigenvalue": 0.020049844391118503,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.314908863241637,
+        "minimum_eigenvalue": 0.014171925589325013,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.37789063588996447,
+        "minimum_eigenvalue": 0.009663962481443852,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.4408724085382919,
+        "minimum_eigenvalue": 0.0062992142638866174,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.5038541811866193,
+        "minimum_eigenvalue": 0.0038710754177031545,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.5668359538349467,
+        "minimum_eigenvalue": 0.0021930871863844762,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.629817726483274,
+        "minimum_eigenvalue": 0.0010989464791427027,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.6927994991316015,
+        "minimum_eigenvalue": 0.0004425056429071074,
+        "worst_outcome": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "mu": 0.7557812717799289,
+        "minimum_eigenvalue": -9.999851901168237e-13,
+        "worst_outcome": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "above_threshold_outcome": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "threshold_tower": [
+      {
+        "tops": 2,
+        "adjacent_records": 1,
+        "threshold": 1.0
+      },
+      {
+        "tops": 3,
+        "adjacent_records": 2,
+        "threshold": 0.8460889686788607
+      },
+      {
+        "tops": 4,
+        "adjacent_records": 3,
+        "threshold": 0.7832705240523664
+      },
+      {
+        "tops": 5,
+        "adjacent_records": 4,
+        "threshold": 0.7557812717799289
+      }
+    ]
+  },
+  "instrument_witnesses": {
+    "state": "coherent_uniform sigma_s=1 orbit phase on five tops",
+    "left_context": {
+      "outcome": [
+        1,
+        1,
+        1
+      ],
+      "unnormalized_branch_trace_distance": 0.02786152436595729
+    },
+    "right_context": {
+      "outcome": [
+        1,
+        1,
+        1
+      ],
+      "unnormalized_branch_trace_distance": 0.02786152436595708
+    },
+    "classification": "witness-level refutation, not a full superoperator norm"
+  },
+  "geometry_feedback": {
+    "pair_signal_retention_fraction": 0.7482234590621296,
+    "retained_maximum_whole_geometry_TV": 0.041674093694603065,
+    "retained_same_s_whole_geometry_TV": 0.0030005347460114505
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the full pentagon equality follows from the Jordan associator and path-local commutativity before diagonalization"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "all five binary bracketings of the same four ordered record effects are compared"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the Jordan recursion remains an explicit candidate law, not a consequence of CST alone"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "grouping independence is an exact tensor-algebra identity, not an ordering convention"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the positivity threshold tower, retained signal, and geometry TV are reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the pentagon pass is correctly attributed to locality; positivity, uniqueness, and dynamics remain separate questions"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "collapse of the positivity window with depth or failure on branching/cyclic support would reject scalable recursive sourcing"
+    }
+  ],
+  "residuals": {
+    "maximum_pentagon_bracketing_residual": 2.7755575615628914e-17,
+    "five_top_positivity_threshold": 0.7557812717799289,
+    "four_top_positivity_threshold": 0.7832705240523664,
+    "threshold_retention_from_four_to_five_tops": 0.9649045234969168,
+    "representative_mu": 0.7482234590621296,
+    "representative_minimum_effect_eigenvalue": 0.00010106184389500146,
+    "normalization": 2.220446049250313e-16,
+    "left_four_top_effect_marginal": 2.7755575615628914e-17,
+    "right_four_top_effect_marginal": 5.551115123125783e-17,
+    "label_invariance": 4.163336342344337e-17,
+    "reflection_covariance": 2.7755575615628914e-17,
+    "above_threshold_negative_control": -1.2935565903101351e-08,
+    "left_four_top_Lueder_marginal_witness": 0.02786152436595729,
+    "right_four_top_Lueder_marginal_witness": 0.02786152436595708,
+    "retained_maximum_whole_geometry_TV": 0.041674093694603065,
+    "retained_same_s_whole_geometry_TV": 0.0030005347460114505
+  },
+  "tests": {
+    "all_five_Stasheff_pentagon_bracketings_agree": true,
+    "five_top_recursive_POVM_has_nonzero_positivity_window": true,
+    "representative_POVM_is_positive_and_normalized": true,
+    "sampled_interval_to_threshold_is_positive": true,
+    "threshold_is_detected_by_a_negative_control_above_it": true,
+    "both_four_top_contexts_are_exact_effect_marginals": true,
+    "five_top_law_is_label_and_reflection_covariant": true,
+    "nonzero_geometry_signal_survives_the_pentagon": true,
+    "global_Lueder_update_does_not_reproduce_four_top_context_instruments": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "five_top_effect_pentagon_passes": true,
+    "path_grouping_coherence_requires_further_depth_tests": false,
+    "positivity_requires_scaling_test": true,
+    "four_top_Lueder_instruments_glue": false,
+    "next_required_gate": "derive or compute the large-depth positivity threshold of the path-recursive effect family, then test the first branching support graph"
+  }
+}

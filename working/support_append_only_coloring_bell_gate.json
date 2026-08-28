@@ -1,0 +1,120 @@
+{
+  "experiment": "append-only coloring covariance and register-aware Bell gate",
+  "verdict": "CONDITIONAL PASS. Uniform available-color assignment is covariant, durable, spectator-local, and refoliation independent for disjoint writes. Overlapping greedy writes are genuinely order dependent and must be serialized or assigned by a contextual joint transaction. The colored quantum law preserves unread-spectator Bell ratios, but its uniform color schedule has distant operational content and must be an explicit shared-past durable register.",
+  "color_growth": {
+    "single_edge_rule": "uniform on palette minus colors incident at either endpoint",
+    "durability": "edge-to-color map is grow-only; existing colors never change",
+    "disjoint_composition": {
+      "(3, 2)": 0.25,
+      "(3, 4)": 0.25,
+      "(4, 2)": 0.25,
+      "(4, 4)": 0.25
+    },
+    "overlap_first_then_second": {
+      "(3, 1)": 0.25,
+      "(3, 4)": 0.25,
+      "(4, 1)": 0.5
+    },
+    "overlap_second_then_first": {
+      "(3, 1)": 0.25,
+      "(4, 1)": 0.25,
+      "(3, 4)": 0.5
+    },
+    "overlap_contextual_repair": {
+      "(3, 1)": 0.3333333333333333,
+      "(3, 4)": 0.3333333333333333,
+      "(4, 1)": 0.3333333333333333
+    },
+    "classification": "CRDT on disjoint read closures; transactional/contextual on overlapping read closures"
+  },
+  "schedule_register": {
+    "palette_size": 2,
+    "state": "uniform durable classical register lambda in {0,1}",
+    "conditional_law": "given lambda, measure its disjoint color class and publish fair records elsewhere",
+    "common_cause_requirement": "lambda must lie in the shared causal past or boundary state of every support whose record it coordinates",
+    "distant_record_mutual_information_bits": 1.0569028141912832e-06,
+    "without_register": "an unexplained global coordination assumption"
+  },
+  "bell_gate": {
+    "unread_spectator_effect_residual": 0.0,
+    "geometry_joint_residual": 0.0,
+    "Bell_ratio_residual": 5.551115123125783e-17,
+    "rule": "unread supports are marginalized; conditioned schedule or spectator records belong to the explicit read closure"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "disjoint and overlapping two-write squares decide covariance before larger simulation"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "colors are durable support-register decorations and lambda is an explicit schedule record"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the contextual overlap transaction and shared-past schedule register are named extra dynamics"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "both write orders, a joint repair, palette covariance, and spectator extension are compared"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "overlap order TV and distant schedule-record mutual information are reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the construction is a randomized scheduling/common-cause mechanism, not claimed emergent quantum selection"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "disjoint order dependence, spectator-dependent Bell ratios, or absence of a legitimate shared-past lambda would reject the dynamics"
+    }
+  ],
+  "residuals": {
+    "palette_permutation_covariance": 0.0,
+    "endpoint_exchange_covariance": 0.0,
+    "disjoint_write_order": 0.0,
+    "grow_only_merge_commutator": 0.0,
+    "disjoint_color_spectator": 0.0,
+    "overlapping_greedy_write_TV": 0.25,
+    "overlapping_greedy_write_max": 0.25,
+    "overlap_context_exchange_covariance": 0.0,
+    "overlap_context_vs_nearest_sequential_TV": 0.16666666666666666,
+    "quantum_unread_spectator_marginal": 0.0,
+    "spectator_extended_geometry_joint": 0.0,
+    "register_aware_Bell_ratio": 5.551115123125783e-17,
+    "schedule_branch_normalization": 0.0,
+    "schedule_average_reconstruction": 0.0,
+    "distant_record_mutual_information_bits": 1.0569028141912832e-06
+  },
+  "tests": {
+    "single_edge_stochastic_coloring_is_palette_and_endpoint_covariant": true,
+    "disjoint_color_writes_are_refoliation_independent": true,
+    "disjoint_immutable_assignments_form_a_commutative_grow_only_merge": true,
+    "disjoint_spectators_do_not_change_color_transition_law": true,
+    "overlapping_greedy_writes_fail_the_order_independence_negative_control": true,
+    "overlapping_contextual_batch_coloring_is_exchange_covariant": true,
+    "contextual_overlap_repair_is_not_reusable_single_edge_greedy_dynamics": true,
+    "unread_quantum_spectators_preserve_local_geometry_Bell_ratios": true,
+    "explicit_schedule_register_resolves_the_global_color_mixture": true,
+    "schedule_register_has_nontrivial_distant_operational_content": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "append_only_coloring_is_covariant_on_disjoint_read_closures": true,
+    "overlapping_greedy_coloring_is_refoliation_independent": false,
+    "overlaps_require_contextual_transaction_or_serialization": true,
+    "unread_spectator_Bell_gate_passes": true,
+    "schedule_is_derivable_from_local_coloring_alone": false,
+    "explicit_shared_past_schedule_register_required": true,
+    "next_required_gate": "place the schedule register in the CST causal architecture: test genesis/boundary seeding versus component-local schedules and their merge cylinders"
+  }
+}

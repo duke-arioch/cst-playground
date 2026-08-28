@@ -1,0 +1,192 @@
+{
+  "experiment": "whole-history phase/geometry Gram functional",
+  "verdict": "the proposed single decoherence functional is strongly positive and has the exact CSG diagonal, but every nonzero real cubic cross term breaks normalization; global renormalization breaks the CSG diagonal, while the minimal normalized completion is a complementary final-cap instrument whose unread geometry remains classical; no derived shape-relative cubic transport V_h exists in the current tower",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the two-history normalization identity decides the proposed formula"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "nonisomorphic internal shapes sharing one completed boundary are separated from distinct final universes"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG CAUGHT",
+      "note": "the top three-cycle is a control; no existing law assigns it as relative transport between the two shapes"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "normalization, positivity, and cylinder identities are exact finite matrices"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "normalization failures are order one, not numerical drift"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the normalized repair is exactly a final boundary instrument, not bulk backreaction"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a derived nonidentity shape transport satisfying one-outcome normalization and fixed diagonal would reverse the verdict"
+    }
+  ],
+  "candidate_single_functional": {
+    "formula": "D_sigma(h,h')=sqrt(p_h p_h') Tr[rho_sigma V_h'^dagger V_h]",
+    "shape_probabilities": [
+      0.25,
+      0.75
+    ],
+    "relative_transport_control": "V_C=I, V_V=three-top cycle",
+    "relative_transport_is_derived": false,
+    "transport_unitarity_residual": 0.0,
+    "maximum_state_invariance_residual": 1.3877787807814457e-17,
+    "rows": [
+      {
+        "phase": "standard_sector",
+        "cubic_overlap_real": 0.25,
+        "cubic_overlap_imag": 0.0,
+        "overlap_equals_Tr_sigma_cubed_residual": 0.0,
+        "minimum_kernel_eigenvalue": 0.2275688160287079,
+        "exact_CSG_diagonal_residual": 0.0,
+        "total_quantum_measure": 1.2165063509461096,
+        "normalization_residual": 0.2165063509461096,
+        "diagonal_residual_after_global_normalization": 0.13348040730185673
+      },
+      {
+        "phase": "maximally_mixed",
+        "cubic_overlap_real": 0.11111111111111113,
+        "cubic_overlap_imag": 0.0,
+        "overlap_equals_Tr_sigma_cubed_residual": 1.3877787807814457e-17,
+        "minimum_kernel_eigenvalue": 0.2454124613913422,
+        "exact_CSG_diagonal_residual": 0.0,
+        "total_quantum_measure": 1.0962250448649375,
+        "normalization_residual": 0.09622504486493755,
+        "diagonal_residual_after_global_normalization": 0.06583391246784986
+      },
+      {
+        "phase": "coherent_uniform",
+        "cubic_overlap_real": 0.9999999999999998,
+        "cubic_overlap_imag": 0.0,
+        "overlap_equals_Tr_sigma_cubed_residual": 2.220446049250313e-16,
+        "minimum_kernel_eigenvalue": 1.1102230246251565e-16,
+        "exact_CSG_diagonal_residual": 0.0,
+        "total_quantum_measure": 1.8660254037844384,
+        "normalization_residual": 0.8660254037844384,
+        "diagonal_residual_after_global_normalization": 0.3480762113533159
+      },
+      {
+        "phase": "generic_phase",
+        "cubic_overlap_real": 0.25412403515687604,
+        "cubic_overlap_imag": 3.940263268265515e-20,
+        "overlap_equals_Tr_sigma_cubed_residual": 5.551116521554055e-17,
+        "minimum_kernel_eigenvalue": 0.22685431134039938,
+        "exact_CSG_diagonal_residual": 0.0,
+        "total_quantum_measure": 1.2200778701580643,
+        "normalization_residual": 0.22007787015806435,
+        "diagonal_residual_after_global_normalization": 0.1352851376586025
+      }
+    ],
+    "minimum_kernel_eigenvalue": 1.1102230246251565e-16,
+    "maximum_exact_CSG_diagonal_residual": 0.0,
+    "minimum_normalization_failure": 0.09622504486493755,
+    "normalization_cross_coefficient": 0.8660254037844386,
+    "strong_positivity_passes": true,
+    "normalization_passes": false,
+    "global_renormalization_preserves_CSG_diagonal": false
+  },
+  "two_history_normalization_theorem": {
+    "formula": "mu(Omega)=1+2 sqrt(p(1-p)) Re Tr(rho V_1^dagger V_0)",
+    "fixed_diagonal_and_normalization_require": "Re overlap=0",
+    "consequence": "the same real cross term needed for geometry-event interference must vanish"
+  },
+  "minimal_complete_cap_instrument": {
+    "construction": "D_plus/minus=(1/2)[diag(p) +/- cubic cross terms]",
+    "rows": [
+      {
+        "phase": "standard_sector",
+        "coherent_cap_probability": 0.6082531754730548,
+        "anti_cap_probability": 0.3917468245269452,
+        "probability_sum_residual": 0.0,
+        "unread_classical_shape_recovery_residual": 0.0,
+        "minimum_outcome_kernel_eigenvalue": 0.11378440801435395,
+        "neutral_spectator_cylinder_residual": 0.0
+      },
+      {
+        "phase": "maximally_mixed",
+        "coherent_cap_probability": 0.5481125224324688,
+        "anti_cap_probability": 0.4518874775675312,
+        "probability_sum_residual": 0.0,
+        "unread_classical_shape_recovery_residual": 0.0,
+        "minimum_outcome_kernel_eigenvalue": 0.1227062306956711,
+        "neutral_spectator_cylinder_residual": 0.0
+      },
+      {
+        "phase": "coherent_uniform",
+        "coherent_cap_probability": 0.9330127018922192,
+        "anti_cap_probability": 0.06698729810778081,
+        "probability_sum_residual": 0.0,
+        "unread_classical_shape_recovery_residual": 0.0,
+        "minimum_outcome_kernel_eigenvalue": 5.551115123125783e-17,
+        "neutral_spectator_cylinder_residual": 0.0
+      },
+      {
+        "phase": "generic_phase",
+        "coherent_cap_probability": 0.6100389350790322,
+        "anti_cap_probability": 0.3899610649209678,
+        "probability_sum_residual": 0.0,
+        "unread_classical_shape_recovery_residual": 0.0,
+        "minimum_outcome_kernel_eigenvalue": 0.11342715567019969,
+        "neutral_spectator_cylinder_residual": 6.938893903907228e-18
+      }
+    ],
+    "minimum_outcome_kernel_eigenvalue": 5.551115123125783e-17,
+    "maximum_probability_completeness_residual": 0.0,
+    "maximum_unread_classical_recovery_residual": 0.0,
+    "maximum_neutral_spectator_cylinder_residual": 6.938893903907228e-18,
+    "phase_sensitive": true,
+    "changes_unread_geometry_distribution": false,
+    "classification": "valid completed-boundary measurement, not a future geometry law"
+  },
+  "derived_transport_inventory": {
+    "five_event_common_future": {
+      "loop_holonomy_residual": 2.220446049250313e-16,
+      "classification": "flat DGC/refoliation comparison",
+      "supplies_cubic_shape_transport": false
+    },
+    "six_event_neutral_wilson": {
+      "joint_gram_factorization_residual": 0.0,
+      "shared_amplitude_rank": 1,
+      "classification": "Wilson memory factorizes from chain/V geometry",
+      "supplies_cubic_shape_transport": false
+    },
+    "cut_wilson_exchange_square": {
+      "arm_transport_commutant_dimension": 2,
+      "fixed_coherent_arm_effect_residual": 0.8660254037844385,
+      "classification": "projective transport is kinematic; invariant arm effects are diagonal",
+      "supplies_cubic_shape_transport": false
+    },
+    "completed_qutrit_carrier": {
+      "internal_factorization_residual": 0.0,
+      "classification": "history/cap transport is identity on the internal qutrit",
+      "supplies_cubic_shape_transport": false
+    }
+  },
+  "decision": {
+    "proposed_single_functional_strongly_positive": true,
+    "proposed_single_functional_normalized": false,
+    "proposed_single_functional_preserves_CSG_diagonal_after_normalization": false,
+    "complete_phase_sensitive_cap_instrument_exists": true,
+    "complete_instrument_changes_unread_geometry": false,
+    "existing_transports_supply_nontrivial_shape_relative_cubic_Vh": false,
+    "quantum_causal_geometry_backreaction_derived": false,
+    "new_whole_history_law_installed": false
+  }
+}

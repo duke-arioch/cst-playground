@@ -2063,6 +2063,534 @@ More generally, two omit-one-sector caps in an $n$-sector raw tower have
 Thus causal-overlap combinatorics determines the allowed quantum measurement
 resolution once an order-free reading is demanded.
 
+That face-overlap calculation is not yet the same as overlapping physical
+regions.  The latter has now been constructed explicitly.  Glue two copies of
+the nine-event support causet along the root, middle triangle, and four tops
+$F,P,Q,R$, leaving exclusive full tops $A_L,A_R$.  Both support copies and
+their overlap are past closed.  Conditional on the common middle stem, the
+union has $6!=720$ top-order presentations.
+
+The local DGC folds are rank-six conditional expectations.  Their orbit-basis
+overlap matrix is
+
+\[
+ C={J_6-I_6\over5},
+\]
+
+so their invariant intersection is the rank-one union fold and their five
+nontrivial principal cosines are $1/5$.  Hence
+
+\[
+ \|[P_L,P_R]\|={2\sqrt6\over25}.
+\]
+
+The union fold is the canonical candidate for the sharp yes/yes effect.  With
+both sharp local marginals, the other effects are forced; the no/no effect has
+minimum eigenvalue exactly $-1/5$.  The physical common completion therefore
+does not resolve the incompatibility or induce a sharp joint observer.
+
+A chosen cap order supplies an ordinary sequential Lüders instrument and
+disturbs the second cap by $2\sqrt6/25$.  Equal mixing of the two orders halves
+but does not remove the marginal disturbance.  An order-free unbiased joint
+POVM exists for
+
+\[
+ \eta\le {5\over1+2\sqrt6}=0.8476042\ldots,
+\]
+
+with exact unread CSG recovery and positive $K_\tau$ outcome kernels.  The raw
+union fold still does not choose $\eta$.  Thus the earlier $0.7085$ face
+threshold and the new $0.8476$ regional threshold are both valid but concern
+different observables.
+
+This is an architectural result: bulk append-and-fold determines comparisons,
+not a unique rule for jointly measuring incompatible comparisons.  The result
+is exact in the natural-order multiplicity sector.  The natural enlarged
+decorated carrier has dimension $3^3 2^3=216$, and has now been certified.
+
+The union graph has ten vertices, eighteen edges, and cycle rank nine.  Its
+supported carrier is the product of three triangular qutrit axes for
+$A_L,F,A_R$ and three binary axes for $P,Q,R$.  It is affinely closed under
+middle rotation/reflection and the generated $S_3$ action on the full tops.
+The resolved $Q_6$ is covariant with zero residual under those generators and
+all six inherited nontrivial associators.
+
+Both overlapping five-sector restrictions recover their certified $Q_5$ maps
+to $5.6\times10^{-17}$.  Those two face equations give a stronger theorem.
+Writing the transported union comparison in six blocks, the left face fixes
+five blocks up to output unitary $W_L$ and the right fixes five up to $W_R$.
+Their four shared full-rank blocks force $W_L=W_R$.  Therefore
+
+\[
+ Q_6=\langle\Omega_6|\otimes W
+\]
+
+and the face-compatible nonfactorizing comparison space has dimension zero.
+An explicit sector-controlled $\mathbb Z_3$ phase remains a coisometry but
+fails the corresponding local face by $0.7746$.
+
+The decoration route is therefore closed inside the frozen architecture.
+Only a new union-only mixed associator could reopen it, and no such datum is
+supplied by CST, incidence conservation, or either local region.  Adding one
+would be a new observer law rather than a derivation.
+
+This also changes how the residual freedom should be described.  The theory
+need not select one POVM any more than ordinary quantum dynamics selects which
+detector an experimenter builds.  Ordered sharp instruments and compatible
+finite-resolution joint instruments are allowed operations.  Their selection
+is neither a bulk coupling nor the cosmological state $\tau$.
+
+The operational continuation gate now supplies the complementary dynamical
+theorem.  The completed nine-event support causet has 43 legal next-birth
+ideals, grouped into 17 parent-automorphism orbits and 12 CSG precursor
+signatures.  After cap histories reconverge to this one decorated state,
+ordinary Markov continuation is
+
+\[
+ \rho_{\rm cap,future}
+ =K_\tau\otimes\operatorname{diag}(p_{\rm CSG}).
+\]
+
+Therefore $\Pr(g\mid y)=\Pr_{\rm CSG}(g)$ for every cap outcome and intrinsic
+future geometry event.  Across four positive CSG laws and five $\tau$ values,
+the largest conditional total-variation residual is $1.27\times10^{-16}$.
+Unread CSG recovery, cap/future order independence, intrinsic
+coarse-graining, and spectator pullback all pass below $3.4\times10^{-16}$.
+
+This screening persists at every future depth: each causet-plus-ledger Markov
+Kraus map is scalar on cap memory, and products stay scalar.  Completed-region
+interference consequently has no later geometric effect under the frozen bulk
+law.
+
+Publishing the cap outcome would allow classical causal feedback, but it does
+not solve selection.  With 17 future orbits and a binary cap result, positive
+joint distributions with both marginals fixed already form a 16-dimensional
+transportation polytope.  Explicit controls produce 5.8--7.8 percent
+conditional shifts while recovering unread CSG exactly.  They are consistent
+new response laws, not consequences of $Q_{\rm raw}$.
+
+The present finite architecture is thus a quantum completed-boundary theory
+over a classical stochastic bulk.  To obtain quantum bulk geometry, one must
+relax the statement that future probabilities factor through the common
+current decorated Markov state.  Neither cap reordering, observer unsharpness,
+nor further decoration of the same state can evade this theorem.
+
+The conserved-ledger steering control closes one apparent loophole.  The
+support cap cannot be canonically coupled to the older Wilson response: public
+incidence data and cycle holonomy are independent, with all nine holonomies in
+each nine-lift charge fibre.  On the mature carrier where both the cap and
+Wilson-conditioned response are actually defined, every one of 60 cap-family
+instances instead factors as
+
+\[
+ P(y,g\mid s)=\sum_z P(z)P(y\mid z,s)P(g\mid z).
+\]
+
+The same nonnegative zero/nonzero Wilson variable works for all cap settings.
+The conditioned geometric shifts are real, but they are classical Bayesian
+selection; dephasing leaves the record-likelihood contrast unchanged to
+`2.22e-16`.  This yields a general obstruction: block-diagonal instruments and
+future dynamics that read only a conserved classical ledger cannot produce a
+steerable future assemblage.  The next honest quantum-bulk candidate must
+propagate a noncommutative memory or supply physical operations between ledger
+sectors, not merely condition a classical conserved label.
+
+The completed-carrier commutant classification tests that candidate without
+adding a kernel.  On the 72-state raw support carrier, the commutant of the
+three causal actions and six associator generators has complex dimension 60:
+eight diagonal orbit reads plus 52 coherence-only directions.  It is genuinely
+noncommutative—an explicit invariant coherence and orbit projector have
+commutator norm one—and its canonical blockwise lift intertwines `Q_raw`
+exactly.  Face cylinders preserve the lift.  Noncommutative memory is therefore
+kinematically allowed by the frozen composition laws.
+
+It is not dynamically active.  Transport to the common child gauge factorizes
+the whole `K_t` segment as a five-sector state tensor `I_72`; every existing cap
+acts only on the sector factor.  Conditional internal-state change is below
+`3.5e-18`.  A positive coherence-sensitive geometry effect can be constructed
+with spectrum `[1/4,3/4]` while remaining invisible to all orbit-diagonal
+payload states, but selecting it from a 52-dimensional space and preparing a
+detecting coherence are both new choices.  Hence the architecture contains
+latent quantum memory, not a derived quantum-memory transfer law.
+
+The invariant center calculation closes the possibility that one matrix block
+might nevertheless be distinguished automatically.  The algebra has the
+Wedderburn form
+
+\[
+ 3\mathbb C\oplus3M_2(\mathbb C)\oplus M_3(\mathbb C)
+ \oplus M_6(\mathbb C).
+\]
+
+All eight central sectors are canonical representation-theoretic objects, but
+five are noncommutative and the minimum matrix size occurs three times.  The
+checks `sum d_alpha m_alpha=72` and `sum m_alpha^2=60` close exactly, and a
+second independent generic central element returns the same block multiset.
+Thus symmetry supplies a menu of quantum memories, not a unique memory.  Any
+choice among the three qubit blocks, the qutrit block, or the six-level block
+requires support locality, scale dynamics, a boundary state, or another named
+physical selector.
+
+The complete support-locality ledger removes the first of those possible
+selectors.  All 32 tensor supports are legal past-closed precursor ideals.
+Every individual top support has only scalar invariant reads.  Noncommutativity
+first appears on the unique six-event, cycle-rank-four region containing both
+full tops `A+F`, but its regional algebra is
+
+\[
+ 2\mathbb C\oplus2M_2(\mathbb C),
+\]
+
+so even the earliest quantum region contains two qubit factors.  It acts
+noncommutatively on four global quantum sectors and gives full control of all
+three global qubit blocks at once.  No global central projector is supported
+on any proper region; all require the complete nine-event carrier.  Thus these
+are closed-cycle quantum memories rather than cut artifacts, but support
+locality supplies an operation algebra without selecting the collective sector
+or a unique memory channel.
+
+The evaluation-state restriction gate then asks whether “growth from nothing”
+selects a state on this first quantum region.  It does not, but the surviving
+freedom in the currently reachable orbit-diagonal family is only
+one-dimensional.  All eight extremal causal/associator-invariant diagonal
+carrier states collapse on `A+F` into two restrictions,
+classified solely by whether the parent causal orbit has size six or twelve.
+This split has a direct record meaning: size six occurs exactly for aligned
+full-top triangle labels `A=F`, while size twelve occurs for `A!=F`; full-top
+exchange stabilizes the aligned configurations.  Hence
+
+\[
+ x=\Pr(A=F),
+\]
+
+equivalently the total weight on the four size-six orbits, and
+
+\[
+ \rho_{A+F}(x)=x\rho_6+(1-x)\rho_{12}.
+\]
+
+In canonical block order `M1-d8`, `M1-d16`, `M2-d8`, `M2-d16`, the central
+weights are
+
+\[
+ \left({1-x\over6},{1-x\over3},{1+x\over6},{1+x\over3}\right),
+\]
+
+while both conditional qubit spectra are
+
+\[
+ \left({2x\over1+x},{1-x\over1+x}\right).
+\]
+
+The `x=0` and `x=1` conditional qubits are orthogonal.  Hence the derived
+regional algebra does read one linked cosmological coordinate: increasing
+`x` transfers weight from the scalar sectors into the quantum sectors and
+polarizes both qubit blocks along the same binary axis.  Symmetry reduces the
+original seven-dimensional reachable invariant payload simplex to this line
+but does not choose a point on it.  Uniform label mixing chooses `x=1/3`; the neutral
+causal twirl chooses `x=1`.  These are boundary-state prescriptions, not
+consequences of the frozen bulk law.  As a control, unrestricted positive
+states in the covariant commutant realize the full nine-dimensional state
+space of `2 C + 2 M2`; thus `x` is the only *currently reachable diagonal*
+coordinate visible here, not the only quantum state coordinate covariance
+allows.
+
+The common-`x` face/composition gate closes the cheap selection route
+negatively.  A resolved-newborn `Q_raw` face is unitarily the same complete
+carrier and consequently preserves every internal `rho_x`; all five
+one-step faces and both routes to all ten three-sector faces close below
+`1.4e-17`, including unequal positive sector weights.  The reconstructed `x`
+residual is below `2.3e-16`.
+
+Parent-only marginals behave differently and identify the real support of the
+coordinate.  Removing `A` or `F` erases it completely: the `x=0` and `x=1`
+parent states have trace distance zero.  Removing `P`, `Q`, or `R` retains the
+`A+F` relation, and the same endpoints remain at trace distance one.  Hence
+`x` is created when the second full top is appended rather than inherited
+from either one-top parent alone.
+
+Composition still leaves the full interval.  The complete symmetric
+three-label kernel is
+
+\[
+ P(\hbox{new}=\hbox{old}\mid\hbox{old})=x,
+ \qquad
+ P(\hbox{each unequal label}\mid\hbox{old})={1-x\over2}.
+\]
+
+It is covariant under simultaneous label permutations and full-top exchange;
+forward and reverse append orders give the identical joint distribution and
+positive-cone vector for every `0<=x<=1`.  Independent uniform appends would
+fix `x=1/3`, but independence is a new dynamics premise.  On one completed
+carrier the surviving coordinate can therefore be read either as cosmological
+state data or as a repeatable local append coupling; present composition laws
+do not distinguish the two.
+
+The minimal shared-record overlap supplies the missing discriminator without
+selecting `x`.  Glue `A+F` and `A+G` along `A`.  Common label covariance and
+`F<->G` leave four triple-state orbits of sizes `3,6,12,6`.  Fixing both
+alignment marginals to `x` leaves a two-dimensional positive extension body.
+For
+
+\[
+ y=\Pr(F=G),\qquad z=\Pr(A=F=G),
+\]
+
+the general state permits `max(0,2x-1)<=y<=1`.  Repeated use of the same
+memoryless append kernel selects the maximum-entropy Markov extension
+
+\[
+ y_M=x^2+{(1-x)^2\over2},\qquad z_M=x^2,
+\]
+
+with `I(F:G|A)=0`.  All 27 triples, six label permutations, leaf exchange,
+both leaf append orders, and all three tree roots close exactly.  The pair
+`(y,z)` completely tests the Markov reading within this symmetric family.
+The `y` read alone is only a falsifier: a non-Markov control at `x=1/2` shares
+the Markov `y=3/8` but has `z=0.3` and conditional mutual information `0.0594`.
+
+The proposed three-patch selector has now been put on a legal CST carrier.
+Adding one isomorphic full top `G` gives a 10-event, 18-edge causet with cycle
+rank nine and a 216-state selected incidence carrier.  The full causal group
+has order 36 (`S3_middle x S3_full-top`); all carrier actions close exactly,
+and the new full-top symmetry commutes with the inherited `P/Q/R` associator
+phases.  Each of `A+F`, `A+G`, and `F+G` is a past-closed six-event region of
+cycle rank four.
+
+Geometry alone does not yet license the fixed point.  With the same
+global-commutant definition used in the earlier locality census, every proper
+pair algebra has dimension one.  Full-top transitivity moves any named pair,
+so a pair-supported operator invariant under the complete unlabelled-causet
+symmetry is scalar.  The first orbit-closed full-top read is `A+F+G`; its
+invariant algebra has dimension 31 and is noncommutative.
+
+There is a precise alternative rather than a contradiction.  Under the
+covariant-local-net convention, an algebra need commute only with its region
+stabilizer and is transported to other regions by symmetries that move it.
+Every pair then recovers exactly `2 C + 2 M2`, and the three copies are
+covariant.  This branch can support the all-root Markov equation, but only
+after a physical relational anchor is derived for selecting a pair; retaining
+the gauge names `A,F,G` is not such a derivation.
+
+The relational-anchor gate shows exactly what is and is not already present.
+The resolved newborn qutrit **value** cannot select a full-top pair: the pure
+top `S3` acts transitively on pairs and trivially on a detached value, so all
+27 deterministic value-to-pair maps fail equivariance.  Covariance leaves
+only the uniform POVM `(I/3,I/3,I/3)`.
+
+The direct-sum **sector identity** saying which top was newborn transforms in
+the needed three-point representation.  Before quotienting it anchors the
+complementary pair without a state choice.  The resulting controlled algebra
+on `C3_sector tensor H_AFG` is globally invariant, has dimension ten and
+Wedderburn form `2 C + 2 M2`, and closes under all 36 causal actions with zero
+residual.
+
+However, the passing raw coisometry identifies those sector copies.  In a
+common child gauge its full-top restriction is
+
+\[
+ Q_{\rm top}=3^{-1/2}[I\ I\ I].
+\]
+
+The intertwiner equation for an anchored operator is equivalent to equality
+of its three controlled blocks.  The exact nullspace census reduces the ten
+anchored directions to one scalar direction.  Thus the present completed
+carrier does not retain the relational reference.  Keeping it would alter the
+output law by adding a bounded edge-mode/reference-frame sector; it would not
+select a state or a value of `x`.
+
+The frozen collective branch is now classified.  The `A+F+G` commutant has
+dimension 31 and Wedderburn form
+
+\[
+ 4\mathbb C\oplus3M_3(\mathbb C).
+\]
+
+Thus the first orbit-closed top region contains three qutrit memory blocks,
+not a third copy of the pairwise qubit.  Its unrestricted covariant positive
+state space has affine dimension 30.
+
+The minimal six-sector resolved append extension has exact 216-dimensional
+unitaries in every missing-axis sector and a `216 x 1296` raw coisometry with
+residual `2.22e-16`.  This is full state acceptance, not state preparation.
+Starting from the presently certified diagonal decorated-growth payloads and
+twirling causally, the 14 full-carrier point orbits restrict to three and only
+three collective states.  They are classified by the equality partitions
+`[3]`, `[2,1]`, and `[1,1,1]` of the top qutrit labels and span a
+two-dimensional simplex.
+
+With `z=Pr(A=F=G)` and `x` the average of the three pair-alignment
+probabilities, the exact prepared-diagonal region is
+
+\[
+ 0\le z\le x\le{1+2z\over3}\le1.
+\]
+
+The independent-uniform and neutral prescriptions occupy `(x,z)=(1/3,1/9)`
+and `(1,1)`, respectively.  These coincide with the two all-root pair-Markov
+fixed points, but the full two-simplex remains allowed and no present growth
+map chooses either coordinate.  Coherent collective states are covariant and
+accepted by the law, but are not generated from the certified diagonal
+preparation without an additional newborn-state or coherence-transfer rule.
+
+The legal fourth-top carrier and its marginal map now constrain this state
+simplex.  Adding `H` gives 11 events, 21 Hasse edges, cycle rank 11, carrier
+dimension 648, and an exact `S3_middle x S4_top` action of order 144.  Four
+exchangeable equality-count masses `(u,v,w,t)` map to the three-top masses by
+
+\[
+ a=u+{v\over4},\qquad
+ b={3v\over4}+w+{t\over2},\qquad
+ c={t\over2}.
+\]
+
+The exact extension condition is `b>=c`, equivalently `6x-5z>=1`.  It removes
+the all-distinct vertex and reduces the prepared-state area from `1/6` to
+`1/12`.  A generic allowed point still has a one-dimensional extension fibre,
+so this is consistency rather than dynamics.
+
+Exhausting all count partitions through `n=60` gives nested triangular hulls.
+Their exact infinite-exchangeable limit has vertices
+
+\[
+ U_3=(1/3,1/9),\quad U_2=(1/2,1/4),\quad U_1=(1,1),
+\]
+
+and area `1/36`.  The limiting inequalities follow analytically from
+`x=sum p_i^2`, `z=sum p_i^3`, positivity, Schur's inequality, and
+`e2>=9e3`; the finite census verifies convergence rather than defining it.
+The area contracts by a factor six relative to three tops, but the affine
+dimension remains two.  `U2` is the newly exposed latent-pair phase: it is
+fully exchangeable after averaging over the active label pair, yet is not an
+all-root memoryless Markov state.
+
+Finally, the pair-interaction graph is `K3`, but the actual nerve of the three
+pair event regions is a filled 2-simplex: their triple intersection is the
+common root-plus-three-middle causal base.  Its first Betti number is zero.
+Thus `x^2+(1-x)^2/2=x` is a graph-level reusable-factorization condition, not
+a homological consequence of an unfilled overlap cycle.
+
+The subsequent cluster/extremality gate shows why no further conclusion can
+be read from `(x,z)` alone.  For de Finetti frequency vector `p`, separated
+equality blocks obey
+
+\[
+ \langle E_{12}E_{34}\rangle_c=\operatorname{Var}_\mu(q_2),\qquad
+ \langle T_{123}T_{456}\rangle_c=\operatorname{Var}_\mu(q_3),
+\]
+
+where `q2=sum p_i^2` and `q3=sum p_i^3`.  An extremal orbit phase and a
+nontrivial mixture of `U3`, `U2`, and `U1` were constructed with exactly the
+same `(x,z)` but different separated four/six-top correlations.  Physical
+exchangeable tail clustering therefore removes mixtures of inequivalent label-frequency
+orbits, but leaves the two-dimensional extremal phase space `Delta_2/S3`.
+It does not exclude the latent-pair phase `U2`.
+
+This is an ergodicity/tail-triviality statement, not yet a macroscopic
+spacetime cluster theorem: the top blocks share a causal base and the current
+construction supplies no distance parameter to take to infinity.
+
+Raw-label occupancy clustering selects the classical `U3` shadow inside the
+diagonal sector, with order parameter `(3x-1)/9`, but the raw label is not
+invariant under the present causal automorphism action.
+That stronger rule is an unbroken-reference-frame condition, not a derived
+CST observable.  Moreover the audited `Q_raw`, sector-factorized `K_t`, and
+cap conditioning preserve arbitrary internal states to machine precision;
+they do not secretly impose extremality or clustering.
+
+This result concerns the diagonal exchangeable equality sector only.  It
+does not select or classify the larger coherent state space of
+`4 C + 3 M3`.
+
+The quantum-exchangeable gate supplies that missing classification.  The
+actual three-top causal permutation group is exactly the canonical
+`S3_label x S3_top` action on `(C3)^tensor3`.  Its invariant algebra is the
+certified `4 C + 3 M3`, and the repeated-top commutants have dimensions
+`2,10,31,90` through four tops.  All partial traces close to residual at most
+`2.22e-16`, while an explicit generic coherent orbit phase extends
+consistently through the same tower.
+
+Quantum de Finetti therefore applies on this branch.  An extreme causally
+invariant sequence is the uniform `S3` orbit of one qutrit density matrix
+`sigma`, so the coherent phase space is `D3/S3`, generically eight real
+dimensions.  Its classical diagonal shadow is `Delta2/S3`; the generic
+coherent fibre has six further dimensions.  Restrictions of positive
+product-orbit phases have full affine rank 30 in the three-top covariant
+algebra.  Extendibility changes the nonlinear state geometry, not its affine
+dimension.
+
+Most importantly, even an unbroken raw label frame leaves
+
+\[
+ \sigma_s=sP_+ + {1-s\over2}P_\perp,
+ \qquad 0\le s\le1.
+\]
+
+Every `sigma_s` has the same uniform diagonal and hence the same classical
+`U3=(1/3,1/9)` equality data.  The invariant projector `P_+` distinguishes
+them with expectation `s`.  The old independent-uniform state is `s=1/3`;
+the old coherent-uniform vector is `s=1`; their three-top trace distance is
+`26/27`.  Thus `U3` names a classical shadow, not a unique quantum state.
+
+The cone-selection gate finally checks whether the already-constructed
+positive evaluation resolves this `s=1/3` versus `s=1` fork.  It does not.
+The certified cone is a history/shape-multiplicity state and its qutrit map is
+
+\[
+ Q=\langle\Omega_{\rm history}|\otimes I_3.
+\]
+
+For every reflected-positive history kernel `K_t` and every internal state
+`sigma`, normalized contraction returns `sigma` unchanged.  Twelve controls
+give worst residual `5.55e-17`; the inherited growth square and cap maps also
+transport every `sigma` exactly.
+
+The full 216-carrier positive cone does restrict to the coherent endpoint
+`s=1`, while the uniform resolved-label mixture restricts to `s=1/3`.  These
+are two different internal extensions of the certified history cone.  The
+former coherently sums decoration alternatives; the latter retains or
+dephases their records.  Reflection positivity in the history factor does not
+choose this internal record policy, and equating history visibility with
+internal visibility would be a new law.
+
+The subsequent internal-record audit finds no hidden environment that would
+choose the dephased lift.  The one-top invariant algebra is only
+
+\[
+ \mathcal A_1=\mathbb C P_+\oplus\mathbb C P_\perp.
+\]
+
+The three raw-label projectors are noninvariant and all restrict to `I3/3`;
+there is no invariant three-outcome label PVM.  Relational pair/triple
+equality is lawful but independent of `s`.  Reconstructing the actual
+history-cone contraction gives the identity qutrit channel on every matrix
+unit, with Choi partial-transpose minimum `-1/3`; it is not an
+entanglement-breaking record channel.  Causal twirling measures only the
+trivial-versus-standard irrep sector and leaves every `sigma_s` fixed.
+
+An exact `S3`-equivariant pointer can be added by
+`|a> -> |a>_system |a>_record`.  Tracing it dephases perfectly and sends the
+coherent endpoint to `s=1/3`, but the pointer is a new durable output factor.
+Its mathematical availability does not put it in the growth law.  Conversely,
+the pointer's absence does not imply a singlet Gauss constraint: the current
+covariance/commutant theory admits both `P_+` and `P_perp` sectors.
+
+The Gauss-versus-covariance cap gate tests whether closed-cap naturality closes
+this last fork.  It does not.  Existing `Q` is a `3 x 12` equivariant transport
+map from history times internal qutrit back to the internal qutrit.  It
+intertwines both irreducible sectors exactly, and a state wholly supported on
+`P_perp` survives cap conditioning to residual `5.55e-17`.
+
+A genuinely scalar amplitude cap `epsilon:C3->C` invariant under label `S3`
+is unique at one top and equals `<+|`; it annihilates `P_perp` and would force
+`s=1` if imposed as deterministic closure.  But it is not among the existing
+caps.  At multiple tops even label-plus-refoliation invariance is nonunique:
+the scalar-cap dimensions are `1,2,3,4` for one through four tops.  At three
+tops the three equality-partition orbit sums are independent invariant cap
+rays.  The coherent product cap chooses squared orbit weights
+`(1/9,2/3,2/9)`, but only an additional strict monoidal rule selects that
+superposition.
+
 ## Bottom line
 
 The possibility space is now substantially narrower:
@@ -2084,14 +2612,951 @@ do not revive:
     fitted braid/interchanger repairs
     claims that symmetry selects all local couplings
 
+state-sector conclusion:
+    append/cap does not imply clustering or extremality
+    equality tail clustering removes mixtures but leaves Delta_2/S3
+    U2 remains an admissible clustered phase
+    the coherent extremal phase space is D3/S3, not Delta2/S3
+    even an unbroken label frame leaves the one-parameter sigma_s family
+    U3 is a classical equality shadow, not a unique quantum state
+    the certified history cone acts as identity on sigma and selects neither
+    s=1/3 is the recorded-label lift; s=1 is the coherent-internal lift
+    no current invariant register records three raw label values
+    a covariant pointer can dephase them, but adding it is new dynamics
+    no pointer does not yet imply the closed-universe singlet constraint
+    existing cap naturality transports both trivial and standard sectors
+    a scalar singlet cap or strict monoidality would be new axioms
+    [sigma] in D3/S3 is irreducible state input under the frozen laws
+
 decide next:
-    construct a genuine two-cap completion and ask whether its raw
-    append-and-fold comparison canonically induces a joint cap effect.  Compare
-    the induced marginals with the exact compatibility family above.  A
-    successful induction would derive observer ordering/resolution; failure
-    would locate that freedom cleanly in boundary-observer structure rather
-    than bulk growth.
+    stop seeking unique-state selection from the frozen local laws.  Package
+    the minimal theory as fixed append/coherence laws plus one global quantum
+    phase [sigma] in D3/S3.  Do not add further state-selection axioms merely
+    to obtain a unique vacuum.  Package the finite theory with its explicit
+    boundary-state input, then classify which already-derived collective
+    observables and interference experiments distinguish phases.  Only after
+    that prediction ledger is complete should a benchmark state (for example
+    s=1/3 or s=1) be chosen for continuum experiments, with its status named.
 ```
 
 That is the shortest honest route from the present CST construction toward a
 toy theory deserving the name quantum gravity.
+
+## Operational phase response
+
+The resulting boundary-state freedom is observable rather than merely formal.
+For the unbroken family, the lawful one-top projector `P_+` has expectation
+`s`, so it separates the recorded endpoint `s=1/3` from the coherent endpoint
+`s=1` without a named-label frame.  Pair equality remains `1/3` and triple
+equality remains `1/9`; these classical reads are genuinely blind to the
+coherent coordinate.  Swap and symmetric-cycle reads instead give
+
+\[
+ \operatorname{Tr}(\sigma_s^2)
+ =s^2+{(1-s)^2\over2},\qquad
+ \operatorname{Tr}(\sigma_s^3)
+ =s^3+{(1-s)^3\over4}.
+\]
+
+For a generic phase in `D3/S3`, the complete invariant response has local
+differential ranks `1`, `7`, and `8` at one, two, and three tops.  Thus three
+tops are the first locally tomographically complete depth.  This is witnessed
+by two positive, non-`S3`-equivalent states whose complete one- and two-top
+responses agree to `3.28e-13`, while their three-top trace distance is
+`0.01499`; the optimal separating projector belongs to the certified
+three-top commutant.
+
+The distinction remains boundary-only in the frozen model.  `K_t`, `Q`, and
+the current caps transport `sigma` as an identity factor and hence have no
+phase response in visible growth probabilities.  The finite theory therefore
+makes a sharp collective-interference prediction while still lacking a
+derived channel from that response into scalable causal geometry.
+
+The direct cubic-to-geometry bridge gate proves that ordinary coarse-graining
+cannot supply that channel.  On the seventeen intrinsic next-geometry orbits,
+the inherited Markov POVM is
+
+\[
+ E_g=p_{\rm CSG}(g)I_{27}.
+\]
+
+It has phase-response rank zero.  Composing it with any stochastic geometry
+coarse-graining remains state independent, so no reblocking or change of
+geometric resolution can reveal the cubic phase.  The previous conditioned-
+future census and the new channel calculation agree to worst TV below
+`1.7e-16`.
+
+This is a selection obstruction, not a positivity obstruction.  Perturbing
+two geometry effects by the centered symmetric three-cycle produces positive,
+normalized, fully covariant phase-sensitive POVMs with order-`0.04` response.
+But normalized covariant seventeen-outcome POVMs have 496 local directions;
+even fixing the complete CSG output on one reference phase leaves 480.  The
+effect direction, geometry-output direction, and coupling scale are all new
+data.  Therefore a phase-to-causal-geometry bridge requires either published
+classical feedback or a selected non-Markov whole-history law.  It cannot be
+obtained by renaming a decoration observable as geometry or by further
+coarse-graining the frozen Markov channel.
+
+The minimal whole-history Gram proposal then tests that last option directly:
+
+\[
+ D_\sigma(h,h')=\sqrt{p_hp_{h'}}
+ \operatorname{Tr}(\rho_\sigma V_{h'}^\dagger V_h).
+\]
+
+Although this is strongly positive automatically and preserves every fine CSG
+diagonal entry, it is not a normalized decoherence functional.  On a complete
+two-history sample its total measure is
+
+\[
+ 1+2\sqrt{p(1-p)}\operatorname{ReTr}
+ (\rho_\sigma V_1^\dagger V_0).
+\]
+
+Thus fixed diagonal plus normalization forces the real interference term to
+zero.  With the cubic three-cycle control and shape weights `(1/4,3/4)`, total
+measures range from `1.0962` to `1.8660`; state-dependent normalization then
+changes the CSG diagonal by `0.0658` to `0.3481`.
+
+Splitting the cross term with opposite signs between two complementary cap
+outcomes gives positive, normalized, cylindrically consistent kernels.  Their
+probabilities distinguish the phase, but summing over the cap restores
+`diag(1/4,3/4)` exactly.  This is the already-understood completed-boundary
+quantum instrument, not future geometric backreaction.  Moreover the derived
+transport inventory contains no nonidentity shape-relative cubic `V_h`:
+common-future holonomy is flat, neutral Wilson memory factorizes, projective
+exchange transport has only arm-diagonal invariant reads, and current `Q`/cap
+maps are identity on the qutrit.  A viable non-Markov theory must therefore
+derive a complete family of class operators before inserting the state; an
+operator Gram ansatz alone does not supply the missing law.
+
+## Classical-record feedback composition
+
+The constructive converse is now explicit.  Compose the licensed invariant
+effect `P_+` with its complement as a publication instrument, transport its
+two-valued outcome `y` as a durable decoration, and allow a causally later
+intrinsic core/full CSG block to read that decoration.  No cap record is
+identified with Wilson holonomy; they are separate registers on one serial
+decorated carrier.  With `s0=1/3`, write
+
+\[
+ q_+=p_0+\gamma(1-s_0),\qquad
+ q_\perp=p_0-\gamma s_0,
+\]
+
+where `p0` is the undeformed CSG core fraction.  Since
+`Pr(y=+|sigma_s)=s`, marginal future growth obeys
+
+\[
+ q_{\rm core}(s)=p_0+\gamma(s-s_0).
+\]
+
+On all four tested positive CSG coupling families, both record branches are
+positive and normalized, the same `Q_y` is used on both peer decompositions,
+nonreading Bell ratios are record independent, responsive precursors are
+automorphism invariant, and probability and amplitude cylinders sew to at
+worst `3.47e-18`.  At 80% of the positive response range the largest
+whole-geometry total-variation shift is `0.14178` between `s=0` and `s=1`, or
+`0.09452` between `s=1/3` and `s=1`.  The reference state `s=1/3` recovers the
+ordinary CSG law exactly.
+
+This closes the existence question but not the selection question.  The full
+law factors exactly as
+
+```text
+quantum phase -> published classical record -> causal geometry,
+```
+
+and `I(phase:geometry | record)=0`.  The frozen architecture neither performs
+the measurement nor publishes its result, and it selects neither `gamma` nor
+the responsive block.  Thus record publication plus feedback is the minimal
+admissible extension, not a theorem of the old axioms.  Direct coherent
+backreaction remains excluded; classical-channel backreaction is now a
+machine-checked construction.
+
+## Publication naturality and deeper cylinders
+
+The record is now verified as an interface object rather than a bit inserted
+between two otherwise unrelated formulas.  Branch by branch for `P_+` and
+`P_perp`, publication commutes with every tested unrelated CSG growth
+isometry and with the certified completed-boundary cap
+
+\[
+ V_{\rm grow}=V_{\rm shape}\otimes I_3,
+ \qquad
+ Q=\langle\Omega_{\rm history}|\otimes I_3.
+\]
+
+The publication/growth residual is zero, the publication/cap residual is
+zero, and conditioned cap states agree to `5.55e-17`.  All 24 permutations of
+the four-sector history factor preserve the square, containing the existing
+refoliation action as a subgroup.
+
+Transporting one record, rather than independently sampling a fresh record at
+each descendant, is essential.  The durable model assigns zero probability
+to conflicting descendant records; independent resampling would assign
+`2s(1-s)`, equal to `4/9` at `s=1/3`.  Likewise a birth outside the causal
+future of publication is exactly record blind.  Illegally applying feedback
+there produces whole-kernel TV shifts from `0.00556` to `0.14178` across the
+four CSG controls and is explicitly rejected by register-aware locality.
+
+A complete binary core/full census through four appended births evaluates
+224 record-resolved histories.  For fixed core count all birth words reach one
+final relation class; base automorphisms and same-type newborn permutations
+remain exact symmetries.  Record-resolved probabilities, amplitudes,
+record-marginal probabilities, and two-component record amplitude vectors sew
+with worst residual `3.47e-18`.
+
+The finite functorial conclusion is therefore stronger:
+
+> Given one causally published invariant record, the classical-channel
+> response extends consistently over the tested append/cap history category.
+
+Local consistency is no longer the immediate bottleneck.  Selection of the
+publication event, response function, and strength remains open, as does an
+all-causets or continuum theorem.
+
+## All-depth closure and the sourcing distinction
+
+For the repeated core/full module, finite-depth testing can now be replaced by
+an exact theorem.  If a word has length `d`, contains `k` core births, and all
+descendants carry the same record `y`, then
+
+\[
+ P_y(w)=
+ {B^d q_y^k(1-q_y)^{d-k}\over
+  \prod_{j=0}^{d-1}\lambda(6+j,0)}.
+\]
+
+The responsive signatures and raw pair total `B` are stage invariant because
+both precursors remain subsets of the original six-event parent; the
+denominator depends only on stage.  Consequently the probability, its positive
+square-root amplitude, and every record marginal depend only on `(d,k,y)`, not
+birth order.  A 2,040-word structural audit through depth eight finds zero
+signature drift and one final relation class per `k`, while actual kernels
+match the formula to `3.47e-18`.  Thus deeper cylinders cannot select
+`gamma` in this module.
+
+The canonical invariant unsharp publication family
+
+\[
+ E_+(\mu)={1-\mu\over2}I+\mu P_+,
+ \qquad 0\leq\mu\leq1,
+\]
+
+adds a genuine tradeoff classification.  Its record response has slope `mu`,
+its equal-prior sector information is
+`1-H2((1-mu)/2)`, and it attenuates generic trivial/standard inter-sector
+coherence by `sqrt(1-mu^2)`.  Positivity of the feedback kernels gives
+
+\[
+ |\gamma|\leq\mu,
+ \qquad
+ D_{\rm generic}\geq1-\sqrt{1-\gamma^2},
+\]
+
+with stronger CSG-family-dependent bounds.  The previous response strengths
+require `mu>=0.75` in three controls and `mu>=6/7` in the fourth.
+
+This still does not select `gamma`.  More importantly, every state in the
+unbroken family `sigma_s` commutes with `P_+`; the nonselective publication
+channel fixes it exactly.  The order-`0.1` geometry response therefore reads a
+QND invariant sector population, not a noncommutative phase coordinate.  A
+generic state with inter-sector coherence does pay the disturbance cost, but
+the present geometry law is blind to the additional two- and three-top
+coordinates.
+
+The next quantum-sourcing gate must therefore use the smallest genuinely
+noncommutative two- or three-top invariant instrument.  If no nonzero
+record-local, cap-natural response survives there, the model will have proved
+that causal geometry sees only the classical center.  If one survives, that
+will be the first genuine quantum-coherence source for live geometry.
+
+## Earliest noncommutative source
+
+The two-top gate gives a qualified positive answer.  Let
+
+\[
+ |E\rangle={|00\rangle+|11\rangle+|22\rangle\over\sqrt3},
+ \qquad
+ |U\rangle={\sum_{a\ne b}|ab\rangle\over\sqrt6},
+\]
+
+and form the reflection-real bridge
+
+\[
+ C=|E\rangle\langle U|+|U\rangle\langle E|,
+ \qquad F_\pm={I\pm C\over2}.
+\]
+
+The partition vectors and effects are invariant under simultaneous label
+`S3` and top swap.  Nevertheless
+`||[F_+,P_equal]||_max=0.11785`, so this is a genuine matrix-block read rather
+than an element of the classical center.  `C` has exactly zero computational-
+basis diagonal; every raw-label classical mixture gives `Pr(+)=1/2`.
+
+Across the unbroken `sigma_s` family the response spans `0.58926` and the
+nonselective trace disturbance reaches `1/6`.  An anisotropic state with the
+same one-top coordinate `s=1/3` as the maximally mixed state changes the bridge
+probability by `0.04243`.  Thus the source detects a two-top coordinate absent
+from the complete one-top central read.
+
+After publication at a boundary containing both tops, the record composes
+with the same constant-total CSG response.  Unrelated-growth and completed-cap
+naturality residuals vanish, nonreading Bell ratios remain record independent,
+and probability/amplitude cylinders sew.  The largest full-geometry TV is
+`0.05570`; the equal-`s` control alone produces TV `0.00401`.
+
+The qualification fixes its locality class.  Two invariant states can have
+identical one-top marginals while their bridge probabilities differ by
+`0.31427`, and the best factorization of the Lüders channel through one-top
+partial trace has max residual `0.06509`.  The instrument therefore cannot be
+moved through a cap which removes one of its own support tops.  This is not a
+Bell violation because the read has changed; it proves that the source is
+irreducibly collective.
+
+The resulting hierarchy is
+
+```text
+one-top central source       local, QND, all-depth
+two-top bridge source        collective, disturbing, noncommutative
+published feedback           local to descendants of the joint record
+```
+
+Geometry is therefore not restricted to the classical center, but genuinely
+quantum sourcing currently exists only at a completed common-future boundary.
+The next scalability gate is an overlapping three-top square: two bridge
+publications sharing one top must produce compatible records without order
+dependence or ancestral remeasurement.
+
+## Overlapping noncommutative sources
+
+The overlap gate separates local reuse from global compatibility.  On three
+tops,
+
+\[
+ C_{12}=C\otimes I_3,
+ \qquad C_{23}=I_3\otimes C,
+\]
+
+are label covariant and exchanged by top reflection, but
+`||[C12,C23]||_max=1/9`.  Sequential Lüders publications therefore do not
+define a refoliation-independent overlap law.  At full strength their record
+distributions differ by TV `0.02619` and their final states by trace distance
+`0.05283`; every tested positive unsharp strength remains order dependent.
+
+Statistical compatibility survives through a new three-top context.  The
+Jordan family
+
+\[
+ G_{ab}={1\over4}\left[
+ I+a\mu C_{12}+b\mu C_{23}
+ +{ab\mu^2\over2}\{C_{12},C_{23}\}
+ \right]
+\]
+
+has exact unsharp pair marginals and remains positive through the certified
+threshold `mu=0.84609`.  At `mu=0.83763` it retains `83.76%` of both bridge
+signals, full-geometry TV `0.04665`, and equal-`s` TV `0.00336`.  Once the two
+records exist, their classical feedback products commute exactly.
+
+This is not a repair of the local instruments.  The Lüders update of the four
+joint effects, marginalized to either record, differs from the corresponding
+standalone pair branch by max superoperator residual `0.04744`.  The global
+POVM preserves observable statistics but changes how the shared top is
+disturbed.  It is therefore a new contextual three-top publication law.
+
+The architecture must choose between two claims:
+
+```text
+reusable overlapping pair collapses    rejected
+contextual completed-region records    viable at three tops
+```
+
+The quantum publication layer is consequently better viewed as a net of
+compatible completed-region instruments or whole-region class operators, not
+as independently repeated local Lüders measurements.  Geometry feedback can
+remain descendant-local after publication.  Scalability now requires a
+four-top associativity/refinement condition for the overlapping three-top
+contexts `(123)` and `(234)`.
+
+## Four-top associative effect net
+
+That condition passes for the recursive Jordan law.  Write
+
+\[
+ F^{a}_{ij}={I+a\mu C_{ij}\over2},\qquad X\circ Y={XY+YX\over2}.
+\]
+
+The two four-top bracketings
+
+\[
+ H^{L}_{abc}=(F^{a}_{12}\circ F^{b}_{23})\circ F^{c}_{34},
+ \qquad
+ H^{R}_{abc}=F^{a}_{12}\circ(F^{b}_{23}\circ F^{c}_{34})
+\]
+
+agree to machine precision for every tested strength.  This is structural:
+the Jordan associator is a double commutator involving the two outer effects,
+and `[F12,F34]=0` because their supports are disjoint.  Summing over `c`
+recovers the `(123)` joint law and summing over `a` recovers the `(234)` law,
+with residual `5.55e-17`.
+
+The common eight-outcome POVM is positive through `mu=0.783270524`, retaining
+`92.58%` of the three-top positivity window.  At the interior test strength
+`mu=0.775438`, it retains whole-geometry TV `0.04319` and equal-`s` TV
+`0.00311`.  The noncommutative source has therefore passed its first genuine
+context-gluing square at the level of probabilities.
+
+Two qualifications remain load bearing.  First, the global Lüders update does
+not marginalize to either three-top Lüders instrument; an invariant-state
+witness has unnormalized branch trace distance `0.03682`.  Second, the
+marginal constraints do not uniquely select `H`: a fully symmetrized triple
+product is another common refinement in a smaller positivity window.  The
+recursive law is selected by the explicit associativity prescription, not by
+the two marginals alone.
+
+```text
+four-top effect/probability gluing       passed
+four-top reusable local collapse gluing failed
+uniqueness from overlap marginals        failed
+```
+
+The emerging quantum layer is thus a coherent net of completed-region effects
+or class operators, followed by descendant-local classical feedback.  It is
+not a lattice of independently reusable local collapses.  The next coherence
+gate is five tops: compare the full pentagon of recursive bracketings and test
+whether a nonzero common positivity window survives.
+
+## Five-top pentagon and the path theorem
+
+The five-top gate closes the full Stasheff pentagon.  For the four adjacent
+record effects `A,B,C,D`, all five binary bracketings agree to residual
+`2.78e-17`.  Every edge of the pentagon is a reassociation
+`(X o Y) o Z = X o (Y o Z)` in which `X` and `Z` occupy separated path
+intervals.  They commute, so the Jordan associator vanishes.
+
+This is not merely a depth-five observation.  Any two binary bracketings of a
+path are connected by such tree rotations.  Hence recursive Jordan grouping
+coherence holds at every path depth.  What remains depth dependent is
+positivity, not associativity.
+
+The common sixteen-outcome five-top POVM is positive through
+`mu=0.755781272`, retains `96.49%` of the four-top window, and has both
+four-top end contexts as exact marginals.  At `mu=0.748223459`, it retains
+whole-geometry TV `0.041674` and equal-`s` TV `0.003001`.  The positivity
+threshold sequence is
+
+```text
+adjacent records       1          2          3          4
+mu threshold       1.00000    0.84609    0.78327    0.75578
+```
+
+The global Lüders instrument again fails to recover the smaller context
+instruments after marginalization; the five-to-four-top state witness is
+`0.02786`.  The stable object remains the effect/probability net.
+
+Consequently, a six-top associativity census is unnecessary.  The next path
+question is the large-depth positivity limit.  The next genuinely new
+coherence question is the first branching support graph, where separated
+outer subproducts need not commute.  Together these decide whether the source
+is only a coherent one-dimensional context chain or a causet-wide quantum
+effect net.
+
+## Path-positivity scaling
+
+The positivity question now has an exact matrix-free recursion.  Removing the
+irrelevant normalization with `K_n=2^n H_n`, appending record `n` gives
+
+\[
+ K_n=K_{n-1}+{\mu s_n\over2}\{K_{n-1},C_n\}.
+\]
+
+This acts directly on batched site tensors, avoiding the rapid fill-in of an
+explicit matrix.  Dense and matrix-free minimum eigenvalues agree within
+`1.85e-15` on the validation cases.  The certified/controlled threshold tower
+is now
+
+```text
+adjacent records       1          2          3          4          5          6
+mu threshold       1.00000    0.84609    0.78327    0.75578    0.73849    0.72868
+```
+
+All outcome signs are exhausted through five records, and the all-plus sector
+is limiting at every exhaustively tested depth.  All-minus, alternating, and
+single-flip controls remain positive inside the six-record boundary.  At the
+deepest safely interior point, maximum whole-geometry TV is still `0.04018`.
+
+Simple nonzero-limit fits give an envelope `[0.66391,0.72718]`.  The best fit
+forced to decay to zero has RMSE `0.00464`, versus `0.000181` for the best
+nonzero-limit fit.  This is substantial evidence that the positivity window
+survives with order-one strength, but it is not an infinite-depth theorem; six
+points cannot exclude a later crossover.
+
+The path ledger is therefore
+
+```text
+grouping coherence at all depths       proved
+positivity through six records         numerically certified/controlled
+nonzero infinite-depth positivity      supported, not proved
+```
+
+The next mathematical target is a rigorous transfer-operator lower bound or
+exact fixed point.  The next causet structural target remains the smallest
+branching support graph.
+
+## Bounded-incidence colored compatibility theorem
+
+The attempt to turn the recursive-Jordan extrapolation into a theorem exposed
+two obstructions: the bridge has full operator-Schmidt rank, and the minimum
+scaled eigenvalue at the plausible `mu=1/sqrt(2)` point shrinks with depth.
+No uniform recursive-Jordan lower bound is currently proved.
+
+A different refinement law does admit an exact all-depth certificate.  Give
+each bridge support a proper edge color.  Choose one of `k` colors uniformly,
+sharply publish every mutually disjoint bridge of that color, and publish fair
+independent records on all other supports.  Each branch is a product of
+commuting positive effects; their mixture is positive and normalized.  Every
+single bridge is measured in one branch and fair in `k-1`, so its marginal is
+
+\[
+ E_i^{s_i}={I+s_i C_i/k\over2},\qquad \mu={1\over k}.
+\]
+
+A fixed palette also makes restriction exact: forgetting a record removes
+either one binary POVM factor or one fair factor.  Recoloring smaller regions
+would break this cylinder and is therefore forbidden.
+
+For a path, two permanent colors give `mu=1/2` at arbitrary depth.  The dense
+controls through four records have exact normalization and marginals, and the
+four-to-three restriction residual is zero.  This law differs from the
+recursive Jordan law by `0.00547` at the same strength; it is a new compatible
+scheduling law, not a proof about the prior ansatz.
+
+The first branching support also passes.  Three bridges sharing one top use
+three colors and give exact `mu=1/3` marginals, leaf-permutation covariance,
+and retained geometry TV `0.01857`.  Branching reduces guaranteed strength but
+does not eliminate noncommutative sourcing.
+
+For maximum incidence `Delta`, a completed simple support graph has an offline
+proper palette of at most `Delta+1`, hence
+
+```text
+mu >= 1/(Delta+1).
+```
+
+For permanent append-only coloring without recoloring, a new edge sees at
+most `2(Delta-1)` forbidden colors.  A palette of `2Delta-1` therefore gives
+
+```text
+mu >= 1/(2Delta-1).
+```
+
+This is a direct structural bridge between bounded incidence and durable
+memory: the permanent color is a monotone support-register decoration, and
+bounded local conflict prevents the compatible quantum signal from vanishing
+with universe size.
+
+The theorem establishes existence, not selection.  A fixed coloring is
+covariant as part of the decorated causet; it is not automatically a canonical
+function of the undecorated causet.  The next gate is whether append-only CST
+growth can create the coloring covariantly and whether the global color-choice
+record satisfies register-aware Bell causality.
+
+## Append-only coloring and the schedule register
+
+The coloring/Bell gate gives a conditional pass and locates the exact
+coordination boundary.  A new support reads only the colors incident at its
+two endpoints and chooses uniformly from the fixed palette complement.  This
+transition is natural under endpoint exchange, support automorphisms, and
+palette permutations.  Its edge-to-color write is immutable.
+
+For disjoint read closures, two writes commute exactly, disjoint spectators do
+not alter the transition law, and the colored maps merge by union.  Thus the
+permanent coloring is literally a grow-only CRDT on the domain where
+register-aware Bell causality says the operations are independent.
+
+The overlapping control is deliberately negative.  Two new edges sharing a
+support, with asymmetric pre-existing color constraints, produce greedy-order
+TV `0.25`.  A uniform jointly proper pair assignment restores exchange
+covariance but differs from either sequential law by TV `1/6`.  Overlap must
+therefore be physically serialized or assigned by a contextual transaction;
+it cannot be refoliated as two reusable local writes.
+
+The quantum spectator gate passes.  On the four-record path, marginalizing all
+unread records reproduces the local `mu=1/2` bridge effect exactly, and the
+subsequent geometry Bell-ratio residual is `5.55e-17`.  Conditioned spectator
+or scheduling data enlarge the declared read closure rather than silently
+changing the local law.
+
+The uniform color schedule is not causally empty.  Its two normalized branches
+reconstruct the colored POVM exactly, and even on a product phase the common
+schedule produces nonzero distant record mutual information.  Consequently
+`lambda` must be represented as an explicit durable common-cause register in
+the shared causal past.  Without that register, “choose one color globally”
+would be an unexplained nonlocal coordination rule.
+
+```text
+permanent disjoint color writes       CRDT / Bell / refoliation pass
+overlapping color writes              transaction or serialization required
+unread quantum spectators             Bell pass
+uniform color schedule                shared-past register required
+```
+
+The remaining foundational choice is the location of `lambda`.  A single
+genesis or boundary seed gives exact global cylinders but adds a cosmological
+state variable.  Component-local seeds look more local but need a certified
+merge rule when support components later join.  This genesis-versus-component
+merge square is now the next gate.
+
+## Genesis schedule versus component merges
+
+The minimal merge square selects sharply between the two placements.  Start
+with two disconnected color-0 bridge supports and later add a color-1
+connector.  If a single `lambda` was already shared in the genesis/boundary
+state, both the unconditioned and branch-resolved connector cylinders close
+exactly.
+
+If the two components instead carried independent schedules, their old joint
+POVM is the product of two `mu=1/2` effects.  The restriction of the homogeneous
+post-merge law is the correlated shared-`lambda` POVM.  These differ by max
+effect residual `0.003472`; on the coherent product phase their outcome laws
+differ by TV `1/9`.  No future connector kernel can repair this mismatch
+without changing an already published marginal.
+
+A component-local no-rewrite repair does exist.  Retain both old schedules and
+publish the connector sharply only when both adjacent old supports are in
+their fair branches.  The eight effects are positive, normalized, reflection
+covariant, and preserve the old independent-component cylinder exactly.  But
+the connector has only `mu=1/4`, reducing its geometry TV from `0.02785` to
+`0.01392`, and both schedule ancestors remain part of the future read state.
+
+```text
+one genesis/boundary lambda    homogeneous mu, exact merges, bounded memory
+independent component lambdas  cannot become the homogeneous law
+no-rewrite local merge         exact but weaker and accumulates ancestry
+```
+
+Within the colored scheduling family, one global palette-phase register is
+therefore the minimal homogeneous bounded-memory choice.  It is an ordinary
+common cause, not a Bell violation, but it correlates disconnected components:
+the test old-record mutual information rises from zero for independent seeds
+to `0.05516` bits for the shared seed.
+
+This identifies `lambda` as boundary-state freedom rather than a local growth
+coupling.  The next unification test is whether it can be identified with an
+already existing conserved or boundary sector—the incidence/homology ledger,
+a palette character, or the cone-completion evaluation state—rather than
+postulating an independent cosmological variable.
+
+## Existing-sector identification of the schedule
+
+The unification gate separates an exact algebraic match from physical register
+availability.  Exhaustive finite-group enumeration gives
+
+```text
+|Hom(Z3^2,Z2)| = 1       (only the trivial map)
+|Hom(Z3^2,Z3)| = 9       (eight nontrivial characters).
+```
+
+Thus the path-optimized binary schedule cannot be a nontrivial conserved read
+of the present odd-order ledger.  A ternary palette phase can.  In the marked
+Hesse summand the character `lambda(a,b)=b` is invariant under the certified
+causal middle swap, is uniform on the uniform ledger state, and survives the
+direct-sum spectator pushforward.  Resolving the colored branches by this
+character reproduces the three-color law exactly.
+
+The resulting effect net is positive, normalized, and append/restriction
+consistent with
+
+```text
+mu = 1/3,
+maximum whole-geometry TV = 0.0185658.
+```
+
+This retains exactly `2/3` of the binary schedule's signal and also handles the
+three-leg star without changing palettes.
+
+The strict physical identification nevertheless fails under the frozen
+architecture.  The actual homology qutrit first exists at stage four; using it
+at genesis would preallocate future topology.  The constructive history cone
+is `<Omega_history| tensor I3` and transports every internal qutrit state
+without selecting or generating a schedule.  Finally, every admissible
+`sigma_v` has a uniform raw-label diagonal, so its label would produce the
+right ternary schedule, but durable classical publication dephases
+`sigma_v -> I3/3`.  At the coherent endpoint the trace distance is `2/3` and
+`s` falls from `1` to `1/3`.
+
+The surviving alternatives are therefore:
+
+```text
+preserve the free quantum phase:
+    retain lambda as one explicit classical coordinate of the global state
+
+avoid a second state coordinate:
+    choose the recorded-label lift s=1/3 and use that same durable label as lambda
+```
+
+The second option is an economical absorption, but it selects the record
+policy and removes the coherent internal phase.  A state-preserving instrument
+with three effects `I3/3` does not improve the situation: it contains no qutrit
+information and is merely an independent uniform coin written as an
+instrument.  Hence the positive unification is a common `Z3` language, not a
+zero-cost identity of physical registers.
+
+## Coherent schedule-pointer audit
+
+The nearest proposed escape is to retain the qutrit label coherently in the
+schedule pointer,
+
+\[
+V|a\rangle=|a\rangle_{\rm phase}|a\rangle_\lambda.
+\]
+
+This passes every kinematic interface.  The copy isometry is exactly
+`S3`-equivariant, commutes with the history cap, and gives a uniform ternary
+pointer diagonal for every `sigma_s`.  Its controlled three-color law retains
+the previously certified `mu=1/3` marginals, palette covariance, unread
+spectator Bell locality, and branch-resolved component-merge cylinder.  Thus
+one qutrit can supply the schedule without a second independent *state
+parameter* at the level of a global dilation.
+
+That statement does not survive the classical-record requirement.  The
+colored growth effects are block diagonal in `lambda`; therefore they cannot
+distinguish the copied coherent state from its pointer-dephased state.  At
+`s=1`, making the pointer classical has trace distance `2/3`, and the reduced
+phase qutrit is `I3/3`.  The inverse copy map recovers the original state only
+by erasing the durable schedule.
+
+Actual schedule use worsens the obstruction because published geometry
+outcomes carry which-`lambda` information.  For maximally mixed, coherent
+product, and generic product geometry inputs, the offdiagonal branch
+visibilities range from `0.353553` to `0.934913`, all strictly below one.
+After coherently erasing the pointer, the recovered coherent endpoint has
+`s=0.917132`, `0.680147`, and `0.904188`, respectively.  The existing history
+cap cannot reverse this leakage while retaining the published records.
+
+A complete Stinespring dilation is of course reversible, but reversing it also
+reverses or erases the schedule and geometry records.  Counting that as causal
+phase recovery would be tautological.  The architectural fork is therefore:
+
+```text
+independent classical lambda       preserves the operational sigma phase
+qutrit-derived classical lambda    selects the recorded s=1/3 branch
+quantum lambda + quantum records   needs a new recovery/cap algebra
+```
+
+The third line is a coherent extension worth naming, but it is new quantum
+memory dynamics, not something derived by the present cap.  It should not be
+installed merely to avoid one global classical coordinate.
+
+## Quantitative read/unread complementarity
+
+The schedule-pointer obstruction admits an algebra-relative quantitative
+form.  For schedule values `i,j`, let `V_ij` be the offdiagonal multiplier of
+their controlled Lüders dilations, `D_record` the total-variation
+distinguishability available from the published geometry outcomes, and
+`B_record` the classical root fidelity of those outcomes.  Outcome-block
+resolution and the classical fidelity/variation bound give
+
+\[
+ |V_{ij}|\le B_{\rm record},
+ \qquad
+ B_{\rm record}^2+D_{\rm record}^2\le1,
+\]
+
+hence
+
+\[
+ |V_{ij}|^2+D_{\rm record}^2\le1.
+\]
+
+The path and star census checks 42 schedule-pair/state rows.  On the coherent
+path the exact triples `(V,D_record,B_record)` are
+
+```text
+(0,1): (1/(2 sqrt(2)), 1/sqrt(2),       2 sqrt(6)/9)
+(0,2): (1/2,           2/9+sqrt(2)/3,   2/3)
+(1,2): (1/sqrt(2),     sqrt(2)/3,        sqrt(6)/3).
+```
+
+The corresponding complementarity gaps are `0.375000`, `0.268882`, and
+`0.277778`.  They are strictly positive.  The complete quantum dilation does
+saturate `V^2+D_full^2=1` for every pure control, but that is the general
+two-pure-state identity and uses coherent postmeasurement geometry unavailable
+to the published record algebra.
+
+Thus the CST-specific content is a placement theorem rather than a new proof
+of abstract wave-particle duality:
+
+```text
+full dilation       contains the saturating which-schedule information
+geometry record     receives a strict coarse-graining of that information
+```
+
+This is the common read/unread exclusivity principle behind the bare-history
+phase obstruction, classical-channel gravity, and the schedule pointer.
+
+## Schedule-channel spectrum and einselection
+
+After copying the qutrit label, using it as the controlled schedule, forgetting
+the geometry outcome, and coherently erasing the pointer, the internal channel
+is exactly
+
+\[
+ \Phi_F(|a\rangle\langle b|)=F_{ab}|a\rangle\langle b|.
+\]
+
+Every tested overlap matrix `F` is positive semidefinite with unit diagonal,
+so `Phi_F` is a CPTP unital Schur channel.  The matrix units are its complete
+eigenoperator basis.  All offdiagonal moduli lie between `0.353553` and
+`0.934913`; the three diagonal units have eigenvalue one.  Therefore the fixed
+operator algebra is exactly
+
+\[
+ \mathbb C^3,
+\]
+
+the raw-label diagonal algebra.  Repeated use kills all raw-label coherence
+and sends every uniform-diagonal state, including every `sigma_s`, to `I3/3`.
+It does not select among arbitrary diagonal states and therefore does not
+derive a unique global qutrit vacuum.
+
+Support symmetry controls finite-time closure.  On the three-leg star all
+three pair multipliers agree; for the coherent product they are exactly `1/2`
+and
+
+\[
+ s'={1+\frac12(3s-1)\over3}.
+\]
+
+On the asymmetric path `(0,1,0)`, the multipliers differ and the output leaves
+the one-parameter `sigma_s` family by trace distance up to `0.086888`.
+An `S3` twirl returns it to that family, but is an extra operation.  The fixed
+coloring therefore creates transient relational anisotropy before the common
+diagonal attractor is reached.
+
+Crucially, `K_tau` is a separate history factor.  The schedule channel leaves
+its diagonal and offdiagonal entries unchanged to residual `4.44e-16`.  It
+derives an internal recorded-state attractor conditional on repeated Lüders
+scheduling; it does not delete the history coordinate `tau` from
+`M(s,mu,tau)`.
+
+The formerly repeated new-physics exits can now be consolidated into one
+priced item:
+
+> enlarge the geometry/read algebra so that coherent schedule and outcome
+> records remain operational quantum memory, together with a derived
+> record-preserving cap.
+
+This is the same extension whether described as quantizing gravity, allowing
+coherent steering, or recovering the schedule phase.  It is not three separate
+loopholes.
+
+## Worst-case contraction and bridge-dark sectors
+
+The representative-state contraction factors do not extend to a uniform
+all-state bound.  For schedule values `a,b`, the exact worst-case coefficient
+is the numerical radius
+
+\[
+ \sup_\rho |F_{ab}(\rho)|=w(A_{ab}),
+ \qquad A_{ab}=W_b^*W_a.
+\]
+
+It equals one for every pair on both the minimal path and the first branching
+star.  The failure is structural rather than numerical.  Pairwise dark-space
+dimensions are `36,49,63` on the path and `48,48,48` on the star.  More
+strongly, all three schedule values share a common 36-dimensional dark space
+on each 81-dimensional carrier.  This common space is exactly the joint kernel
+of the three bridge observables.
+
+The dark space is physically compatible with the tested label symmetry.  Its
+intersection with the global-label-invariant sector has dimension seven on
+the path and four on the star.  For invariant dark witnesses,
+
+```text
+all bridge-read norms       < 1.03e-15
+schedule visibility V        1
+published D_record           0.
+```
+
+Thus these are not unexplained coherence-protected states.  Every schedule
+branch acts identically because the geometry supplies no bridge signal.  The
+read/unread principle is exact: coherence is preserved precisely where no
+which-schedule information is read.
+
+There is no weaker uniform theorem based only on nonzero activity.  Mixtures
+with arbitrarily small active weight have `D_record>0` while `V` approaches
+one continuously.  A quantitative activity floor is required.  If every
+effective use satisfies
+
+\[
+ D_{\rm record}\ge\delta>0,
+\]
+
+then complementarity gives
+
+\[
+ |V|\le\sqrt{1-\delta^2},
+ \qquad
+ |V_{\rm total}|\le(1-\delta^2)^{n/2}.
+\]
+
+The recorded internal endpoint is therefore selected along persistently
+active histories, not uniformly on the complete geometry carrier.  The next
+question is dynamical: whether CST growth almost surely leaves the common
+bridge kernel often enough to produce a positive long-run information rate.
+This is an ergodicity/recurrence question and cannot be decided by another
+single-support compatibility gate.
+
+## Growth-activity identifiability boundary
+
+The proposed recurrence census fails its analytical applicability gate before
+Monte Carlo.  The public decorated CSG history does not currently determine
+
+```text
+D_record,n,
+```
+
+because three maps are absent: an intrinsic assignment of arbitrary births to
+bridge supports, a reconvergence/read-closure predicate saying when collective
+publication occurs, and a covariant CP preparation/transport law for the
+changing support carrier.  Existing path and star instruments are normalized
+operations on chosen completed boundaries, not automatic actions at each CSG
+birth.
+
+This underdetermination is constructive.  On both the four-site path and star,
+an `S3`-invariant joint-bridge-kernel state is preserved by every colored
+Lüders branch to trace distance below `1.46e-15`; it has
+
+```text
+D_record = 0,
+A_N = 0
+```
+
+forever.  A second normalized completion attaches a fresh coherent support at
+each effective closure and has the exact uniform floor
+
+```text
+D_record >= sqrt(2)/3,
+A_N >= (2/9) N,
+|V_N| <= exp(-N/9).
+```
+
+Both completions marginalize to the identical positive CSG transition law to
+residual `1.11e-16`.  Therefore no simulation of the present causet marginal,
+however deep, can decide einselection.  The conditional theorem survives:
+`A_N -> infinity` implies schedule coherence vanishes.  The almost-sure claim
+does not yet have a defined stochastic observable.
+
+The minimal next dynamical object is an augmented append kernel on
+
+```text
+(causet, incidence ledger, permanent support colors,
+ schedule register, active completed-read carriers),
+```
+
+with the closure predicate and carrier CP map explicit.  Birth indices must
+not stand in for physical read time, and coherent support resets must be named
+as a state-preparation law rather than inferred from CST.

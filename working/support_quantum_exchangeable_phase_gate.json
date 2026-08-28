@@ -1,0 +1,185 @@
+{
+  "experiment": "quantum exchangeable collective-phase classification",
+  "verdict": "the collective algebra is an exact exchangeable-qutrit commutant tower; infinite extremal invariant phases are parameterized by D_3/S3 (eight real dimensions), while even unbroken label symmetry leaves a one-parameter unbroken-symmetry family inside the six-dimensional coherent fibre above the classical U3 point",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the actual and canonical finite permutation groups are compared exactly"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "commutant reads are physical; named-frame reads are controls"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "repeatable full-top exchangeability is classified, not made dynamical"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "group actions, partial traces, and state extensions are order independent"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "dimensions and residuals are exact or machine precision"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "global boundary-state freedom is the explicit null explanation"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "group mismatch or failure of partial-trace closure would reject the classification"
+    }
+  ],
+  "tower_license": {
+    "actual_three_top_group_order": 36,
+    "canonical_S3_label_x_S3_top_order": 36,
+    "actual_equals_canonical": true,
+    "three_top_commutant_dimension": 31,
+    "three_top_wedderburn_algebra": "4 C + 3 M3(C)",
+    "commutant_dimensions_n1_to_n4": {
+      "1": 2,
+      "2": 10,
+      "3": 31,
+      "4": 90
+    },
+    "partial_trace_closure_residuals": {
+      "A2_to_A1": 2.220446049250313e-16,
+      "A3_to_A2": 1.6653345369377348e-16,
+      "A4_to_A3": 1.1102230246251565e-16
+    }
+  },
+  "quantum_de_finetti_classification": {
+    "general_sequence": "rho_n=int sigma^tensor(n) dmu(sigma)",
+    "label_covariance": "mu is invariant under sigma -> P_g sigma P_g^*",
+    "extreme_invariant_sequence": "uniform measure on one finite S3 orbit of sigma",
+    "phase_space": "D_3/S3",
+    "phase_space_real_dimension": 8,
+    "classical_diagonal_shadow": "Delta_2/S3",
+    "classical_shadow_dimension": 2,
+    "generic_coherent_fiber_dimension": 6,
+    "gauge_invariant_tail_clustering": true,
+    "raw_frame_tail_clustering": "iff sigma commutes with every label permutation"
+  },
+  "explicit_generic_phase": {
+    "label_orbit_size": 6,
+    "minimum_sigma_eigenvalue": 0.16261223706925254,
+    "phase_projection_residuals": {
+      "1": 5.551115123125783e-17,
+      "2": 4.163336342344337e-17,
+      "3": 1.3877787807814457e-17,
+      "4": 1.0408340855860843e-17
+    },
+    "phase_consistency_residuals": {
+      "rho2_to_rho1": 7.517135062566164e-18,
+      "rho3_to_rho2": 1.3877787807814457e-17,
+      "rho4_to_rho3": 1.3877787807814457e-17
+    },
+    "invariant_P_plus_mean": 0.3979410720624777,
+    "invariant_P_plus_tail_variance": 3.0814879110195774e-33,
+    "raw_P0_mean": 0.3333333333333333,
+    "raw_P0_tail_variance": 0.009663676680794339,
+    "raw_X01_mean": 0.032303869364572226,
+    "raw_X01_tail_variance": 0.012370000134837309
+  },
+  "finite_three_top_extendible_set": {
+    "sample_count": 97,
+    "affine_rank": 30,
+    "full_covariant_state_affine_dimension": 30,
+    "smallest_kept_singular_value": 0.044514505514802474,
+    "largest_rejected_singular_value": 4.265359557316801e-16,
+    "interpretation": "infinite extendibility has full affine hull at three tops; its restrictions are nonlinear positivity/separability constraints"
+  },
+  "unbroken_S3_family": {
+    "formula": "sigma_s=s P_trivial + (1-s) P_standard/2, 0<=s<=1",
+    "matrix_diagonal": "1/3",
+    "matrix_off_diagonal": "(3s-1)/6",
+    "eigenvalues": "s,(1-s)/2,(1-s)/2",
+    "classical_equality_shadow": "U3=(1/3,1/9) for every s",
+    "full_U3_coherent_fiber_real_dimension": 6,
+    "rows": [
+      {
+        "name": "standard",
+        "s": 0.0,
+        "eigenvalues": [
+          6.938893903907228e-17,
+          0.5,
+          0.5
+        ],
+        "purity": 0.5,
+        "entropy_nats": 0.6931471805599453,
+        "off_diagonal_entry": -0.16666666666666666,
+        "P_plus_expectation": 4.625929269271486e-17,
+        "label_commutator_residual": 0.0,
+        "uniform_diagonal_residual": 5.551115123125783e-17,
+        "classical_x": 0.3333333333333333,
+        "classical_z": 0.1111111111111111,
+        "raw_P0_tail_variance": 3.0814879110195774e-33,
+        "raw_X01_tail_variance": 0.0,
+        "three_top_algebra_projection_residual": 1.3877787807814457e-17
+      },
+      {
+        "name": "maximally_mixed",
+        "s": 0.3333333333333333,
+        "eigenvalues": [
+          0.33333333333333315,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "purity": 0.33333333333333337,
+        "entropy_nats": 1.0986122886681096,
+        "off_diagonal_entry": -1.3877787807814457e-17,
+        "P_plus_expectation": 0.33333333333333337,
+        "label_commutator_residual": 0.0,
+        "uniform_diagonal_residual": 5.551115123125783e-17,
+        "classical_x": 0.3333333333333333,
+        "classical_z": 0.1111111111111111,
+        "raw_P0_tail_variance": 3.0814879110195774e-33,
+        "raw_X01_tail_variance": 0.0,
+        "three_top_algebra_projection_residual": 1.3877787807814457e-17
+      },
+      {
+        "name": "coherent_uniform",
+        "s": 1.0,
+        "eigenvalues": [
+          3.758795188811308e-17,
+          1.8445665303691819e-16,
+          1.0000000000000002
+        ],
+        "purity": 1.0,
+        "entropy_nats": -2.220446049250313e-16,
+        "off_diagonal_entry": 0.3333333333333333,
+        "P_plus_expectation": 1.0,
+        "label_commutator_residual": 0.0,
+        "uniform_diagonal_residual": 0.0,
+        "classical_x": 0.3333333333333333,
+        "classical_z": 0.1111111111111111,
+        "raw_P0_tail_variance": 0.0,
+        "raw_X01_tail_variance": 0.0,
+        "three_top_algebra_projection_residual": 1.3877787807814457e-17
+      }
+    ],
+    "three_top_trace_distances": {
+      "maximally_mixed--coherent_uniform": 0.9629629629629625,
+      "standard--maximally_mixed": 0.7037037037037036,
+      "standard--coherent_uniform": 1.0
+    }
+  },
+  "decision": {
+    "quantum_exchangeable_tower_licensed": true,
+    "exchangeability_selects_unique_quantum_state": false,
+    "gauge_invariant_tail_clustering_selects_unique_phase": false,
+    "unbroken_label_symmetry_selects_unique_phase": false,
+    "classical_U3_specifies_unique_quantum_state": false,
+    "maximum_entropy_selects_s_one_third_but_is_new_state_input": true,
+    "purity_selects_s_one_but_is_new_state_input": true,
+    "new_state_axiom_installed": false
+  }
+}

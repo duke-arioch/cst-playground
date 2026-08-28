@@ -1,0 +1,725 @@
+{
+  "experiment": "classical-record phase-to-geometry feedback composition",
+  "verdict": "PASS: an invariant qutrit measurement, explicit durable record, and constant-total CSG response compose into state-dependent causal geometry while retaining normalization, register-aware Bell locality, covariance, and the Wilson peer cylinder.  The channel remains exactly hidden-ledger simulable, and its publication instrument and feedback strength are new dynamical choices rather than consequences of the frozen axioms.",
+  "serial_carrier": {
+    "map": "sigma -> P_plus/P_perp instrument -> durable y -> q_y(core/full) CSG kernel",
+    "record_values": [
+      "plus",
+      "perp"
+    ],
+    "record_is_identified_with_Wilson_h": false,
+    "causal_read_rule": "only births to whose completed causal past the published record is transported may use q_y",
+    "unread_birth_rule": "use the undeformed CSG kernel"
+  },
+  "phase_measurement_rows": [
+    {
+      "phase": "standard_sector",
+      "s": 0.0,
+      "record_probabilities": {
+        "plus": 6.707597440443655e-17,
+        "perp": 1.0
+      }
+    },
+    {
+      "phase": "maximally_mixed",
+      "s": 0.3333333333333333,
+      "record_probabilities": {
+        "plus": 0.3333333333333335,
+        "perp": 0.6666666666666666
+      }
+    },
+    {
+      "phase": "intermediate",
+      "s": 0.71,
+      "record_probabilities": {
+        "plus": 0.7100000000000002,
+        "perp": 0.2899999999999998
+      }
+    },
+    {
+      "phase": "coherent_uniform",
+      "s": 1.0,
+      "record_probabilities": {
+        "plus": 1.0000000000000002,
+        "perp": -3.3306690738754696e-16
+      }
+    }
+  ],
+  "families": [
+    {
+      "family": "percolation_0.2",
+      "response": {
+        "base_fraction": 0.8064516129032258,
+        "positive_gamma_limit": 0.2903225806451613,
+        "response_fraction_of_positive_limit": 0.8,
+        "gamma": 0.23225806451612907,
+        "q_plus": 0.9612903225806452,
+        "q_perp": 0.7290322580645161
+      },
+      "q_by_record": {
+        "plus": 0.9612903225806452,
+        "perp": 0.7290322580645161
+      },
+      "parent_rows": [
+        {
+          "parent": "X",
+          "ideal_count": 17,
+          "pair_total": 0.07142400000000002,
+          "denominator": 2.9859840000000006,
+          "pair_probability": 0.023919753086419752,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "A",
+          "ideal_count": 20,
+          "pair_total": 0.07142400000000002,
+          "denominator": 3.583180800000001,
+          "pair_probability": 0.01993312757201646,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "B",
+          "ideal_count": 18,
+          "pair_total": 0.07142400000000002,
+          "denominator": 3.583180800000001,
+          "pair_probability": 0.01993312757201646,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        }
+      ],
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "q_core": 0.9612903225806452,
+          "path_ab_probability": 1.7742150586800784e-05,
+          "path_ba_probability": 1.7742150586800784e-05,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "perp",
+          "q_core": 0.7290322580645161,
+          "path_ab_probability": 9.418819539704312e-05,
+          "path_ba_probability": 9.418819539704314e-05,
+          "probability_residual": 1.3552527156068805e-20,
+          "amplitude_residual": 0.0
+        }
+      ],
+      "phase_geometry_rows": [
+        {
+          "phase": "standard_sector",
+          "s": 0.0,
+          "core_fraction_within_responsive_block": 0.7290322580645161,
+          "whole_geometry_core_probability": 0.01743827160493827,
+          "whole_geometry_full_probability": 0.006481481481481482,
+          "marginal_path_ab_probability": 9.418819539704312e-05,
+          "marginal_path_ba_probability": 9.418819539704314e-05
+        },
+        {
+          "phase": "maximally_mixed",
+          "s": 0.3333333333333333,
+          "core_fraction_within_responsive_block": 0.8064516129032259,
+          "whole_geometry_core_probability": 0.019290123456790126,
+          "whole_geometry_full_probability": 0.004629629629629631,
+          "marginal_path_ab_probability": 6.870618046029569e-05,
+          "marginal_path_ba_probability": 6.87061804602957e-05
+        },
+        {
+          "phase": "intermediate",
+          "s": 0.71,
+          "core_fraction_within_responsive_block": 0.8939354838709677,
+          "whole_geometry_core_probability": 0.021382716049382716,
+          "whole_geometry_full_probability": 0.0025370370370370373,
+          "marginal_path_ab_probability": 3.991150358177107e-05,
+          "marginal_path_ba_probability": 3.991150358177107e-05
+        },
+        {
+          "phase": "coherent_uniform",
+          "s": 1.0,
+          "core_fraction_within_responsive_block": 0.9612903225806451,
+          "whole_geometry_core_probability": 0.022993827160493828,
+          "whole_geometry_full_probability": 0.0009259259259259255,
+          "marginal_path_ab_probability": 1.7742150586800784e-05,
+          "marginal_path_ba_probability": 1.7742150586800784e-05
+        }
+      ],
+      "total_variation_rows": [
+        {
+          "left": "standard_sector",
+          "right": "maximally_mixed",
+          "whole_geometry_total_variation": 0.0018518518518518606,
+          "responsive_block_total_variation": 0.07741935483870968,
+          "closed_formula": 0.001851851851851852
+        },
+        {
+          "left": "standard_sector",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.003944444444444445,
+          "responsive_block_total_variation": 0.16490322580645164,
+          "closed_formula": 0.003944444444444444
+        },
+        {
+          "left": "standard_sector",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.005555555555555557,
+          "responsive_block_total_variation": 0.23225806451612907,
+          "closed_formula": 0.005555555555555556
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.0020925925925926,
+          "responsive_block_total_variation": 0.08748387096774195,
+          "closed_formula": 0.0020925925925925925
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.0037037037037037117,
+          "responsive_block_total_variation": 0.1548387096774194,
+          "closed_formula": 0.0037037037037037043
+        },
+        {
+          "left": "intermediate",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.0016111111111111118,
+          "responsive_block_total_variation": 0.06735483870967744,
+          "closed_formula": 0.0016111111111111113
+        }
+      ],
+      "hidden_ledger_information": {
+        "I_phase_record_bits": 1.0,
+        "I_phase_geometry_bits": 0.0019666985050457273,
+        "I_phase_geometry_given_record_bits": -4.738882327392014e-16,
+        "data_processing_margin_bits": 0.9980333014949543
+      }
+    },
+    {
+      "family": "percolation_0.7",
+      "response": {
+        "base_fraction": 0.45662100456621013,
+        "positive_gamma_limit": 0.8150684931506847,
+        "response_fraction_of_positive_limit": 0.8,
+        "gamma": 0.6520547945205478,
+        "q_plus": 0.891324200913242,
+        "q_perp": 0.2392694063926942
+      },
+      "q_by_record": {
+        "plus": 0.891324200913242,
+        "perp": 0.2392694063926942
+      },
+      "parent_rows": [
+        {
+          "parent": "X",
+          "ideal_count": 17,
+          "pair_total": 3.101258999999999,
+          "denominator": 24.137568999999996,
+          "pair_probability": 0.12848265705630918,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "A",
+          "ideal_count": 20,
+          "pair_total": 3.101258999999999,
+          "denominator": 41.03386729999998,
+          "pair_probability": 0.07557803356253483,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "B",
+          "ideal_count": 18,
+          "pair_total": 3.101258999999999,
+          "denominator": 41.03386729999998,
+          "pair_probability": 0.07557803356253483,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        }
+      ],
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "q_core": 0.891324200913242,
+          "path_ab_probability": 0.0009406079347649148,
+          "path_ba_probability": 0.0009406079347649149,
+          "probability_residual": 1.0842021724855044e-19,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "perp",
+          "q_core": 0.2392694063926942,
+          "path_ab_probability": 0.0017674948282365315,
+          "path_ba_probability": 0.0017674948282365315,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        }
+      ],
+      "phase_geometry_rows": [
+        {
+          "phase": "standard_sector",
+          "s": 0.0,
+          "core_fraction_within_responsive_block": 0.23926940639269423,
+          "whole_geometry_core_probability": 0.030741969085619197,
+          "whole_geometry_full_probability": 0.09774068797068997,
+          "marginal_path_ab_probability": 0.0017674948282365315,
+          "marginal_path_ba_probability": 0.0017674948282365315
+        },
+        {
+          "phase": "maximally_mixed",
+          "s": 0.3333333333333333,
+          "core_fraction_within_responsive_block": 0.45662100456621013,
+          "whole_geometry_core_probability": 0.05866787993438777,
+          "whole_geometry_full_probability": 0.06981477712192141,
+          "marginal_path_ab_probability": 0.0014918658637459927,
+          "marginal_path_ba_probability": 0.0014918658637459927
+        },
+        {
+          "phase": "intermediate",
+          "s": 0.71,
+          "core_fraction_within_responsive_block": 0.7022283105022831,
+          "whole_geometry_core_probability": 0.09022415919349623,
+          "whole_geometry_full_probability": 0.038258497862812935,
+          "marginal_path_ab_probability": 0.0011804051338716835,
+          "marginal_path_ba_probability": 0.0011804051338716837
+        },
+        {
+          "phase": "coherent_uniform",
+          "s": 1.0,
+          "core_fraction_within_responsive_block": 0.8913242009132419,
+          "whole_geometry_core_probability": 0.11451970163192489,
+          "whole_geometry_full_probability": 0.01396295542438428,
+          "marginal_path_ab_probability": 0.0009406079347649148,
+          "marginal_path_ba_probability": 0.0009406079347649149
+        }
+      ],
+      "total_variation_rows": [
+        {
+          "left": "standard_sector",
+          "right": "maximally_mixed",
+          "whole_geometry_total_variation": 0.027925910848768568,
+          "responsive_block_total_variation": 0.21735159817351593,
+          "closed_formula": 0.02792591084876856
+        },
+        {
+          "left": "standard_sector",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.05948219010787703,
+          "responsive_block_total_variation": 0.46295890410958895,
+          "closed_formula": 0.05948219010787704
+        },
+        {
+          "left": "standard_sector",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.08377773254630569,
+          "responsive_block_total_variation": 0.6520547945205478,
+          "closed_formula": 0.08377773254630569
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.03155627925910848,
+          "responsive_block_total_variation": 0.245607305936073,
+          "closed_formula": 0.03155627925910848
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.055851821697537135,
+          "responsive_block_total_variation": 0.4347031963470319,
+          "closed_formula": 0.055851821697537135
+        },
+        {
+          "left": "intermediate",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.024295542438428658,
+          "responsive_block_total_variation": 0.1890958904109589,
+          "closed_formula": 0.024295542438428654
+        }
+      ],
+      "hidden_ledger_information": {
+        "I_phase_record_bits": 1.0,
+        "I_phase_geometry_bits": 0.04404339524123876,
+        "I_phase_geometry_given_record_bits": -3.27743863642621e-16,
+        "data_processing_margin_bits": 0.9559566047587612
+      }
+    },
+    {
+      "family": "percolation_1.4",
+      "response": {
+        "base_fraction": 0.2293577981651376,
+        "positive_gamma_limit": 0.6880733944954128,
+        "response_fraction_of_positive_limit": 0.8,
+        "gamma": 0.5504587155963303,
+        "q_plus": 0.5963302752293579,
+        "q_perp": 0.0458715596330275
+      },
+      "q_by_record": {
+        "plus": 0.5963302752293579,
+        "perp": 0.0458715596330275
+      },
+      "parent_rows": [
+        {
+          "parent": "X",
+          "ideal_count": 17,
+          "pair_total": 49.22265599999999,
+          "denominator": 191.10297599999996,
+          "pair_probability": 0.25757137345679015,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "A",
+          "ideal_count": 20,
+          "pair_total": 49.22265599999999,
+          "denominator": 458.6471423999999,
+          "pair_probability": 0.10732140560699589,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "B",
+          "ideal_count": 18,
+          "pair_total": 49.22265599999999,
+          "denominator": 458.6471423999999,
+          "pair_probability": 0.10732140560699589,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        }
+      ],
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "q_core": 0.5963302752293579,
+          "path_ab_probability": 0.006654217361537797,
+          "path_ba_probability": 0.006654217361537796,
+          "probability_residual": 8.673617379884035e-19,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "perp",
+          "q_core": 0.0458715596330275,
+          "path_ab_probability": 0.0012098577020977807,
+          "path_ba_probability": 0.0012098577020977807,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        }
+      ],
+      "phase_geometry_rows": [
+        {
+          "phase": "standard_sector",
+          "s": 0.0,
+          "core_fraction_within_responsive_block": 0.0458715596330275,
+          "whole_geometry_core_probability": 0.011815200617283946,
+          "whole_geometry_full_probability": 0.2457561728395062,
+          "marginal_path_ab_probability": 0.0012098577020977807,
+          "marginal_path_ba_probability": 0.0012098577020977807
+        },
+        {
+          "phase": "maximally_mixed",
+          "s": 0.3333333333333333,
+          "core_fraction_within_responsive_block": 0.2293577981651376,
+          "whole_geometry_core_probability": 0.059076003086419755,
+          "whole_geometry_full_probability": 0.1984953703703704,
+          "marginal_path_ab_probability": 0.0030246442552444523,
+          "marginal_path_ba_probability": 0.0030246442552444523
+        },
+        {
+          "phase": "intermediate",
+          "s": 0.71,
+          "core_fraction_within_responsive_block": 0.436697247706422,
+          "whole_geometry_core_probability": 0.11248070987654321,
+          "whole_geometry_full_probability": 0.14509066358024691,
+          "marginal_path_ab_probability": 0.005075353060300191,
+          "marginal_path_ba_probability": 0.005075353060300191
+        },
+        {
+          "phase": "coherent_uniform",
+          "s": 1.0,
+          "core_fraction_within_responsive_block": 0.5963302752293578,
+          "whole_geometry_core_probability": 0.15359760802469138,
+          "whole_geometry_full_probability": 0.10397376543209876,
+          "marginal_path_ab_probability": 0.006654217361537797,
+          "marginal_path_ba_probability": 0.006654217361537796
+        }
+      ],
+      "total_variation_rows": [
+        {
+          "left": "standard_sector",
+          "right": "maximally_mixed",
+          "whole_geometry_total_variation": 0.04726080246913582,
+          "responsive_block_total_variation": 0.1834862385321101,
+          "closed_formula": 0.04726080246913581
+        },
+        {
+          "left": "standard_sector",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.10066550925925928,
+          "responsive_block_total_variation": 0.3908256880733945,
+          "closed_formula": 0.10066550925925928
+        },
+        {
+          "left": "standard_sector",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.14178240740740744,
+          "responsive_block_total_variation": 0.5504587155963303,
+          "closed_formula": 0.14178240740740744
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.05340470679012349,
+          "responsive_block_total_variation": 0.20733944954128442,
+          "closed_formula": 0.05340470679012347
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.09452160493827165,
+          "responsive_block_total_variation": 0.36697247706422026,
+          "closed_formula": 0.09452160493827164
+        },
+        {
+          "left": "intermediate",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.04111689814814817,
+          "responsive_block_total_variation": 0.15963302752293582,
+          "closed_formula": 0.04111689814814816
+        }
+      ],
+      "hidden_ledger_information": {
+        "I_phase_record_bits": 1.0,
+        "I_phase_geometry_bits": 0.07334328427637136,
+        "I_phase_geometry_given_record_bits": 0.0,
+        "data_processing_margin_bits": 0.9266567157236286
+      }
+    },
+    {
+      "family": "generic_positive",
+      "response": {
+        "base_fraction": 0.6671779141104295,
+        "positive_gamma_limit": 0.4992331288343557,
+        "response_fraction_of_positive_limit": 0.8,
+        "gamma": 0.3993865030674846,
+        "q_plus": 0.9334355828220859,
+        "q_perp": 0.5340490797546014
+      },
+      "q_by_record": {
+        "plus": 0.9334355828220859,
+        "perp": 0.5340490797546014
+      },
+      "parent_rows": [
+        {
+          "parent": "X",
+          "ideal_count": 17,
+          "pair_total": 0.652,
+          "denominator": 10.385,
+          "pair_probability": 0.062782859894078,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "A",
+          "ideal_count": 20,
+          "pair_total": 0.652,
+          "denominator": 14.4905,
+          "pair_probability": 0.04499499672199027,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        },
+        {
+          "parent": "B",
+          "ideal_count": 18,
+          "pair_total": 0.652,
+          "denominator": 14.4905,
+          "pair_probability": 0.04499499672199027,
+          "automorphism_count": 2,
+          "automorphism_failures": 0
+        }
+      ],
+      "cylinder_rows": [
+        {
+          "record": "plus",
+          "q_core": 0.9334355828220859,
+          "path_ab_probability": 0.00017552209965664573,
+          "path_ba_probability": 0.00017552209965664573,
+          "probability_residual": 0.0,
+          "amplitude_residual": 0.0
+        },
+        {
+          "record": "perp",
+          "q_core": 0.5340490797546014,
+          "path_ab_probability": 0.0007029536077934746,
+          "path_ba_probability": 0.0007029536077934745,
+          "probability_residual": 1.0842021724855044e-19,
+          "amplitude_residual": 3.469446951953614e-18
+        }
+      ],
+      "phase_geometry_rows": [
+        {
+          "phase": "standard_sector",
+          "s": 0.0,
+          "core_fraction_within_responsive_block": 0.5340490797546014,
+          "whole_geometry_core_probability": 0.03352912855079443,
+          "whole_geometry_full_probability": 0.029253731343283573,
+          "marginal_path_ab_probability": 0.0007029536077934746,
+          "marginal_path_ba_probability": 0.0007029536077934745
+        },
+        {
+          "phase": "maximally_mixed",
+          "s": 0.3333333333333333,
+          "core_fraction_within_responsive_block": 0.6671779141104296,
+          "whole_geometry_core_probability": 0.04188733750601831,
+          "whole_geometry_full_probability": 0.020895522388059695,
+          "marginal_path_ab_probability": 0.0005271431050811984,
+          "marginal_path_ba_probability": 0.0005271431050811983
+        },
+        {
+          "phase": "intermediate",
+          "s": 0.71,
+          "core_fraction_within_responsive_block": 0.8176134969325154,
+          "whole_geometry_core_probability": 0.05133211362542129,
+          "whole_geometry_full_probability": 0.011450746268656713,
+          "marginal_path_ab_probability": 0.00032847723701632614,
+          "marginal_path_ba_probability": 0.0003284772370163261
+        },
+        {
+          "phase": "coherent_uniform",
+          "s": 1.0,
+          "core_fraction_within_responsive_block": 0.9334355828220859,
+          "whole_geometry_core_probability": 0.05860375541646606,
+          "whole_geometry_full_probability": 0.004179104477611937,
+          "marginal_path_ab_probability": 0.00017552209965664573,
+          "marginal_path_ba_probability": 0.00017552209965664573
+        }
+      ],
+      "total_variation_rows": [
+        {
+          "left": "standard_sector",
+          "right": "maximally_mixed",
+          "whole_geometry_total_variation": 0.008358208955223927,
+          "responsive_block_total_variation": 0.13312883435582817,
+          "closed_formula": 0.008358208955223878
+        },
+        {
+          "left": "standard_sector",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.01780298507462688,
+          "responsive_block_total_variation": 0.28356441717791403,
+          "closed_formula": 0.01780298507462686
+        },
+        {
+          "left": "standard_sector",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.025074626865671634,
+          "responsive_block_total_variation": 0.3993865030674846,
+          "closed_formula": 0.025074626865671638
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "intermediate",
+          "whole_geometry_total_variation": 0.00944477611940301,
+          "responsive_block_total_variation": 0.15043558282208586,
+          "closed_formula": 0.009444776119402983
+        },
+        {
+          "left": "maximally_mixed",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.016716417910447805,
+          "responsive_block_total_variation": 0.2662576687116564,
+          "closed_formula": 0.01671641791044776
+        },
+        {
+          "left": "intermediate",
+          "right": "coherent_uniform",
+          "whole_geometry_total_variation": 0.007271641791044797,
+          "responsive_block_total_variation": 0.11582208588957055,
+          "closed_formula": 0.007271641791044776
+        }
+      ],
+      "hidden_ledger_information": {
+        "I_phase_record_bits": 1.0,
+        "I_phase_geometry_bits": 0.010122614370556393,
+        "I_phase_geometry_given_record_bits": -3.1209116660902696e-16,
+        "data_processing_margin_bits": 0.9898773856294436
+      }
+    }
+  ],
+  "residuals": {
+    "instrument_trace_preservation": 2.220446049250313e-16,
+    "instrument_effect": 1.1102230246251565e-16,
+    "P_plus_covariance": 0.0,
+    "phase_probability_formula": 2.220446049250313e-16,
+    "kernel_normalization": 4.440892098500626e-16,
+    "minimum_transition_probability": 0.0007716049382716046,
+    "reference_CSG_recovery": 2.7755575615628914e-17,
+    "same_Q_across_decompositions": 0.0,
+    "pair_total_stage_drift": 0.0,
+    "probability_cylinder": 8.673617379884035e-19,
+    "amplitude_cylinder": 3.469446951953614e-18,
+    "marginal_cylinder": 8.673617379884035e-19,
+    "nonreading_Bell_ratio": 0.0,
+    "automorphism_failures": 0,
+    "hidden_ledger_factorization": 1.1102230246251565e-16,
+    "conditional_mutual_information_bits": 4.738882327392014e-16,
+    "serial_trace_preservation": 4.440892098500626e-16
+  },
+  "tests": {
+    "P_plus_complement_instrument_is_trace_preserving": true,
+    "publication_effects_are_exactly_P_plus_and_complement": true,
+    "P_plus_is_label_covariant": true,
+    "record_probability_equals_s_on_sigma_s": true,
+    "conditional_growth_kernels_are_positive_and_normalized": true,
+    "maximally_mixed_reference_recovers_undeformed_CSG": true,
+    "one_response_Q_is_used_across_all_decompositions": true,
+    "responsive_pair_total_is_stage_independent": true,
+    "record_aware_probability_cylinder_sews": true,
+    "record_aware_amplitude_cylinder_sews": true,
+    "record_marginalized_probability_cylinder_sews": true,
+    "nonreading_Bell_ratios_ignore_record": true,
+    "responsive_precursors_are_automorphism_invariant": true,
+    "phase_to_geometry_law_factors_through_record": true,
+    "geometry_and_phase_are_conditionally_independent_given_record": true,
+    "serial_measurement_feedback_channel_is_trace_preserving": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "analytical test first",
+      "status": "CLEAN",
+      "note": "the affine response gives q(s)=p0+gamma(s-1/3) and a closed positivity interval"
+    },
+    {
+      "check": "observable well-defined",
+      "status": "CLEAN",
+      "note": "P_plus is invariant under the causal label group and core/full are automorphism-invariant ideals"
+    },
+    {
+      "check": "smuggled assumptions",
+      "status": "FLAG RETAINED",
+      "note": "turning P_plus into a durable publication instrument and choosing gamma are explicit additions"
+    },
+    {
+      "check": "physical versus artifact",
+      "status": "CLEAN",
+      "note": "no cap/Wilson carrier identification or hidden-lift choice is made"
+    },
+    {
+      "check": "effect size",
+      "status": "CLEAN",
+      "note": "total variation is reported both inside the responsive block and in the complete all-birth distribution"
+    },
+    {
+      "check": "simplest alternative",
+      "status": "CLEAN",
+      "note": "the exact S->Y->G factorization is retained and tested as the classical-channel signature"
+    },
+    {
+      "check": "falsifiability",
+      "status": "CLEAN",
+      "note": "failure of branch normalization, causal-read Bell ratios, or either cylinder equality rejects the composition"
+    }
+  ]
+}

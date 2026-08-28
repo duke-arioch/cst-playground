@@ -1,0 +1,990 @@
+{
+  "experiment": "evaluation-state restriction to earliest A+F quantum region",
+  "verdict": "the existing CST architecture does not fix the regional state; positive global evaluation-state data remains",
+  "summary": {
+    "regional_algebra_dimension": 10,
+    "regional_center_dimension": 4,
+    "regional_wedderburn_formula": "2 M_1(C) + 2 M_2(C)",
+    "canonical_block_labels": [
+      "M1-d8",
+      "M1-d16",
+      "M2-d8",
+      "M2-d16"
+    ],
+    "invariant_payload_simplex_dimension": 7,
+    "invariant_regional_state_affine_dimension": 1,
+    "full_covariant_regional_state_affine_dimension": 9,
+    "invariant_central_weight_affine_dimension": 1,
+    "maximum_candidate_regional_trace_distance": 0.9106836025229603,
+    "maximum_invariant_vertex_regional_trace_distance": 1.0000000000000009,
+    "invariant_vertex_nonmaximally_mixed_qubit_exists": true,
+    "invariant_regional_parameter": "x = Pr(A=F), equivalently total mass on the four size-6 causal orbits",
+    "orbit_size_classifier": "size 6 iff A=F; size 12 iff A!=F",
+    "alignment_classifier_matches_orbit_size": true,
+    "size6_and_size12_within_class_restriction_residual": 3.7575086343117396e-16,
+    "one_parameter_central_weight_formula": [
+      "(1-x)/6",
+      "(1-x)/3",
+      "(1+x)/6",
+      "(1+x)/3"
+    ],
+    "one_parameter_qubit_spectrum_formula": [
+      "2x/(1+x)",
+      "(1-x)/(1+x)"
+    ],
+    "one_parameter_formula_residual": 3.885780586188048e-16,
+    "qubit_endpoint_trace_distances": {
+      "M2-d8": 1.0,
+      "M2-d16": 1.0
+    },
+    "minimum_qubit_endpoint_trace_distance": 1.0,
+    "regional_state_uniquely_fixed": false
+  },
+  "candidate_states": [
+    {
+      "name": "uniform resolved-label mixture",
+      "trace": 1.0000000000000002,
+      "minimum_eigenvalue": 0.013888888888888888,
+      "regional_trace": 1.0000000000000004,
+      "regional_minimum_eigenvalue": 0.013888888888888873,
+      "full_top_alignment_probability": 0.3333333333333334,
+      "regional_idempotence_residual": 1.214306433183765e-17,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0,
+      "central_weights": [
+        0.11111111111111116,
+        0.22222222222222235,
+        0.22222222222222232,
+        0.44444444444444464
+      ],
+      "blocks": [
+        {
+          "label": "M1-d8",
+          "central_weight": 0.11111111111111116,
+          "normalized_memory_eigenvalues": [
+            0.9999999999999999
+          ],
+          "normalized_memory_purity": 0.9999999999999998,
+          "factorized_spectrum_residual": 2.2551405187698492e-17
+        },
+        {
+          "label": "M1-d16",
+          "central_weight": 0.22222222222222235,
+          "normalized_memory_eigenvalues": [
+            0.9999999999999999
+          ],
+          "normalized_memory_purity": 0.9999999999999998,
+          "factorized_spectrum_residual": 3.122502256758253e-17
+        },
+        {
+          "label": "M2-d8",
+          "central_weight": 0.22222222222222232,
+          "normalized_memory_eigenvalues": [
+            0.4999999999999996,
+            0.5000000000000004
+          ],
+          "normalized_memory_purity": 0.5,
+          "factorized_spectrum_residual": 1.3877787807814457e-17
+        },
+        {
+          "label": "M2-d16",
+          "central_weight": 0.44444444444444464,
+          "normalized_memory_eigenvalues": [
+            0.49999999999999944,
+            0.5000000000000007
+          ],
+          "normalized_memory_purity": 0.5000000000000001,
+          "factorized_spectrum_residual": 2.42861286636753e-17
+        }
+      ]
+    },
+    {
+      "name": "coherent positive-cone vector",
+      "trace": 1.0000000000000002,
+      "minimum_eigenvalue": -8.696836792332767e-16,
+      "regional_trace": 1.0000000000000004,
+      "regional_minimum_eigenvalue": -9.033724546963987e-17,
+      "full_top_alignment_probability": 0.3333333333333334,
+      "regional_idempotence_residual": 3.642919299551295e-17,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.02405626121623441,
+      "central_weights": [
+        -1.2769492253718147e-17,
+        1.7805009010373064e-16,
+        1.0000000000000002,
+        -4.249707209358332e-17
+      ],
+      "blocks": [
+        {
+          "label": "M1-d8",
+          "central_weight": -1.2769492253718147e-17,
+          "normalized_memory_eigenvalues": [
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 4.7644600003814734e-18
+        },
+        {
+          "label": "M1-d16",
+          "central_weight": 1.7805009010373064e-16,
+          "normalized_memory_eigenvalues": [
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 7.270827178136336e-18
+        },
+        {
+          "label": "M2-d8",
+          "central_weight": 1.0000000000000002,
+          "normalized_memory_eigenvalues": [
+            -3.800051698802394e-16,
+            1.0000000000000002
+          ],
+          "normalized_memory_purity": 1.0000000000000004,
+          "factorized_spectrum_residual": 1.942890293094024e-16
+        },
+        {
+          "label": "M2-d16",
+          "central_weight": -4.249707209358332e-17,
+          "normalized_memory_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 2.481857601839443e-17
+        }
+      ]
+    },
+    {
+      "name": "bare neutral product label",
+      "trace": 1.0,
+      "minimum_eigenvalue": 0.0,
+      "regional_trace": 1.0000000000000004,
+      "regional_minimum_eigenvalue": 0.0,
+      "full_top_alignment_probability": 1.0,
+      "regional_idempotence_residual": 2.7755575615628914e-17,
+      "causal_commutator_residual": 1.0,
+      "associator_commutator_residual": 0.0,
+      "central_weights": [
+        2.3243492353816253e-32,
+        1.366330843097704e-31,
+        0.3333333333333335,
+        0.666666666666667
+      ],
+      "blocks": [
+        {
+          "label": "M1-d8",
+          "central_weight": 2.3243492353816253e-32,
+          "normalized_memory_eigenvalues": [
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 6.859123490540409e-33
+        },
+        {
+          "label": "M1-d16",
+          "central_weight": 1.366330843097704e-31,
+          "normalized_memory_eigenvalues": [
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 3.290320511763419e-32
+        },
+        {
+          "label": "M2-d8",
+          "central_weight": 0.3333333333333335,
+          "normalized_memory_eigenvalues": [
+            -1.1046868992013654e-16,
+            1.0000000000000002
+          ],
+          "normalized_memory_purity": 1.0000000000000004,
+          "factorized_spectrum_residual": 5.551115123125783e-17
+        },
+        {
+          "label": "M2-d16",
+          "central_weight": 0.666666666666667,
+          "normalized_memory_eigenvalues": [
+            1.0581802669944778e-16,
+            1.0000000000000002
+          ],
+          "normalized_memory_purity": 1.0000000000000004,
+          "factorized_spectrum_residual": 8.326672684688674e-17
+        }
+      ]
+    },
+    {
+      "name": "neutral causal twirl",
+      "trace": 1.0,
+      "minimum_eigenvalue": 0.0,
+      "regional_trace": 1.0000000000000004,
+      "regional_minimum_eigenvalue": 0.0,
+      "full_top_alignment_probability": 0.9999999999999999,
+      "regional_idempotence_residual": 2.7755575615628914e-17,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0,
+      "central_weights": [
+        2.3243492353816247e-32,
+        1.366330843097704e-31,
+        0.3333333333333334,
+        0.6666666666666669
+      ],
+      "blocks": [
+        {
+          "label": "M1-d8",
+          "central_weight": 2.3243492353816247e-32,
+          "normalized_memory_eigenvalues": [
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 6.859123490540409e-33
+        },
+        {
+          "label": "M1-d16",
+          "central_weight": 1.366330843097704e-31,
+          "normalized_memory_eigenvalues": [
+            0.0
+          ],
+          "normalized_memory_purity": null,
+          "factorized_spectrum_residual": 3.290320511763419e-32
+        },
+        {
+          "label": "M2-d8",
+          "central_weight": 0.3333333333333334,
+          "normalized_memory_eigenvalues": [
+            -2.3292109785302544e-17,
+            1.0000000000000002
+          ],
+          "normalized_memory_purity": 1.0000000000000004,
+          "factorized_spectrum_residual": 4.85722573273506e-17
+        },
+        {
+          "label": "M2-d16",
+          "central_weight": 0.6666666666666669,
+          "normalized_memory_eigenvalues": [
+            5.353402200924249e-17,
+            1.0
+          ],
+          "normalized_memory_purity": 1.0,
+          "factorized_spectrum_residual": 6.938893903907228e-17
+        }
+      ]
+    },
+    {
+      "name": "unequal invariant orbit mixture",
+      "trace": 1.0,
+      "minimum_eigenvalue": 0.004629629629629629,
+      "regional_trace": 1.0000000000000004,
+      "regional_minimum_eigenvalue": 0.011574074074074068,
+      "full_top_alignment_probability": 0.27777777777777773,
+      "regional_idempotence_residual": 8.673617379884035e-18,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0,
+      "central_weights": [
+        0.12037037037037046,
+        0.24074074074074092,
+        0.21296296296296308,
+        0.42592592592592615
+      ],
+      "blocks": [
+        {
+          "label": "M1-d8",
+          "central_weight": 0.12037037037037046,
+          "normalized_memory_eigenvalues": [
+            0.9999999999999998
+          ],
+          "normalized_memory_purity": 0.9999999999999996,
+          "factorized_spectrum_residual": 2.949029909160572e-17
+        },
+        {
+          "label": "M1-d16",
+          "central_weight": 0.24074074074074092,
+          "normalized_memory_eigenvalues": [
+            0.9999999999999997
+          ],
+          "normalized_memory_purity": 0.9999999999999993,
+          "factorized_spectrum_residual": 4.163336342344337e-17
+        },
+        {
+          "label": "M2-d8",
+          "central_weight": 0.21296296296296308,
+          "normalized_memory_eigenvalues": [
+            0.43478260869565205,
+            0.5652173913043477
+          ],
+          "normalized_memory_purity": 0.5085066162570886,
+          "factorized_spectrum_residual": 1.9081958235744878e-17
+        },
+        {
+          "label": "M2-d16",
+          "central_weight": 0.42592592592592615,
+          "normalized_memory_eigenvalues": [
+            0.43478260869565233,
+            0.5652173913043478
+          ],
+          "normalized_memory_purity": 0.5085066162570889,
+          "factorized_spectrum_residual": 2.949029909160572e-17
+        }
+      ]
+    }
+  ],
+  "invariant_simplex": {
+    "point_orbit_count": 8,
+    "point_orbit_sizes": [
+      6,
+      6,
+      6,
+      6,
+      12,
+      12,
+      12,
+      12
+    ],
+    "regional_equivalence_classes_by_orbit_size": {
+      "size_6": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "size_12": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "physical_classifier": {
+      "size_6": "aligned full-top triangle labels A=F",
+      "size_12": "misaligned full-top triangle labels A!=F",
+      "classifier_exact": true
+    },
+    "within_class_restriction_residual": 3.7575086343117396e-16,
+    "size6_endpoint_central_weights": [
+      2.3243492353816247e-32,
+      1.366330843097704e-31,
+      0.3333333333333334,
+      0.6666666666666669
+    ],
+    "size12_endpoint_central_weights": [
+      0.1666666666666668,
+      0.3333333333333337,
+      0.16666666666666674,
+      0.3333333333333335
+    ],
+    "qubit_endpoint_trace_distances": {
+      "M2-d8": 1.0,
+      "M2-d16": 1.0
+    },
+    "regional_state_affine_dimension": 1,
+    "regional_affine_singular_values": [
+      0.49999999999999994,
+      1.3514865695150845e-16,
+      8.317413112941128e-17,
+      7.670439176078054e-17,
+      5.925016990341648e-17,
+      2.944699281917924e-17,
+      1.8862842122290865e-17
+    ],
+    "central_weight_affine_dimension": 1,
+    "central_affine_singular_values": [
+      1.0540925533894603,
+      5.496658985821528e-16,
+      8.357793182675553e-17,
+      4.278821950903798e-17,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "central_weight_ranges": [
+      {
+        "label": "M1-d8",
+        "minimum": 2.3243492353816247e-32,
+        "maximum": 0.1666666666666668,
+        "span": 0.1666666666666668
+      },
+      {
+        "label": "M1-d16",
+        "minimum": 1.366330843097704e-31,
+        "maximum": 0.3333333333333337,
+        "span": 0.3333333333333337
+      },
+      {
+        "label": "M2-d8",
+        "minimum": 0.1666666666666666,
+        "maximum": 0.3333333333333336,
+        "span": 0.166666666666667
+      },
+      {
+        "label": "M2-d16",
+        "minimum": 0.33333333333333326,
+        "maximum": 0.6666666666666672,
+        "span": 0.3333333333333339
+      }
+    ],
+    "vertices": [
+      {
+        "name": "orbit vertex 0",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000004,
+        "regional_minimum_eigenvalue": 0.0,
+        "full_top_alignment_probability": 0.9999999999999999,
+        "regional_idempotence_residual": 2.7755575615628914e-17,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          2.3243492353816247e-32,
+          1.366330843097704e-31,
+          0.3333333333333334,
+          0.6666666666666669
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 2.3243492353816247e-32,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 6.859123490540409e-33
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 1.366330843097704e-31,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 3.290320511763419e-32
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.3333333333333334,
+            "normalized_memory_eigenvalues": [
+              -2.3292109785302544e-17,
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 4.85722573273506e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.6666666666666669,
+            "normalized_memory_eigenvalues": [
+              5.353402200924249e-17,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 6.938893903907228e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 1",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000009,
+        "regional_minimum_eigenvalue": -2.5458952342178215e-17,
+        "full_top_alignment_probability": 0.9999999999999999,
+        "regional_idempotence_residual": 2.7755575615628914e-17,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          2.3243492353816255e-32,
+          1.3663308430977044e-31,
+          0.3333333333333336,
+          0.6666666666666672
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 2.3243492353816255e-32,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 6.859123490540409e-33
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 1.3663308430977044e-31,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 3.2903205117634157e-32
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.3333333333333336,
+            "normalized_memory_eigenvalues": [
+              -2.261669277934962e-17,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 6.245004513516506e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.6666666666666672,
+            "normalized_memory_eigenvalues": [
+              -3.44663640610274e-19,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 7.632783294297951e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 2",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000009,
+        "regional_minimum_eigenvalue": -2.458884022136114e-17,
+        "full_top_alignment_probability": 0.9999999999999999,
+        "regional_idempotence_residual": 2.7755575615628914e-17,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          2.3243492353816255e-32,
+          1.3663308430977044e-31,
+          0.3333333333333336,
+          0.6666666666666672
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 2.3243492353816255e-32,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 6.859123490540413e-33
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 1.3663308430977044e-31,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 3.290320511763415e-32
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.3333333333333336,
+            "normalized_memory_eigenvalues": [
+              -2.5528687899969545e-17,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 4.85722573273506e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.6666666666666672,
+            "normalized_memory_eigenvalues": [
+              4.798682661944282e-17,
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 7.632783294297951e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 3",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000009,
+        "regional_minimum_eigenvalue": -1.8082103329143298e-17,
+        "full_top_alignment_probability": 0.9999999999999999,
+        "regional_idempotence_residual": 2.7755575615628914e-17,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          2.3243492353816258e-32,
+          1.3663308430977044e-31,
+          0.3333333333333336,
+          0.6666666666666672
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 2.3243492353816258e-32,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 6.859123490540413e-33
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 1.3663308430977044e-31,
+            "normalized_memory_eigenvalues": [
+              0.0
+            ],
+            "normalized_memory_purity": null,
+            "factorized_spectrum_residual": 3.290320511763418e-32
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.3333333333333336,
+            "normalized_memory_eigenvalues": [
+              6.81212766543597e-17,
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 6.245004513516506e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.6666666666666672,
+            "normalized_memory_eigenvalues": [
+              5.586772238758249e-17,
+              0.9999999999999999
+            ],
+            "normalized_memory_purity": 0.9999999999999998,
+            "factorized_spectrum_residual": 9.71445146547012e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 4",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000009,
+        "regional_minimum_eigenvalue": -5.9531931484687164e-18,
+        "full_top_alignment_probability": 0.0,
+        "regional_idempotence_residual": 6.938893903907228e-18,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          0.1666666666666668,
+          0.3333333333333337,
+          0.16666666666666674,
+          0.3333333333333335
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 0.1666666666666668,
+            "normalized_memory_eigenvalues": [
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 5.898059818321144e-17
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 0.3333333333333337,
+            "normalized_memory_eigenvalues": [
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 5.898059818321144e-17
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.16666666666666674,
+            "normalized_memory_eigenvalues": [
+              -4.460947142553984e-17,
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 2.0816681711721685e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.3333333333333335,
+            "normalized_memory_eigenvalues": [
+              2.576118162002616e-18,
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 4.85722573273506e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 5",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0,
+        "regional_minimum_eigenvalue": -8.080979114662934e-18,
+        "full_top_alignment_probability": 0.0,
+        "regional_idempotence_residual": 6.938893903907228e-18,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          0.16666666666666674,
+          0.33333333333333337,
+          0.1666666666666666,
+          0.33333333333333326
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 0.16666666666666674,
+            "normalized_memory_eigenvalues": [
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 5.551115123125783e-17
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 0.33333333333333337,
+            "normalized_memory_eigenvalues": [
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 4.85722573273506e-17
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.1666666666666666,
+            "normalized_memory_eigenvalues": [
+              -6.221465055699881e-17,
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 2.7755575615628914e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.33333333333333326,
+            "normalized_memory_eigenvalues": [
+              3.4625860652386153e-18,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 4.5102810375396984e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 6",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000004,
+        "regional_minimum_eigenvalue": -5.501671520554072e-18,
+        "full_top_alignment_probability": 0.0,
+        "regional_idempotence_residual": 1.0408340855860843e-17,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          0.16666666666666674,
+          0.3333333333333335,
+          0.16666666666666663,
+          0.33333333333333337
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 0.16666666666666674,
+            "normalized_memory_eigenvalues": [
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 5.204170427930421e-17
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 0.3333333333333335,
+            "normalized_memory_eigenvalues": [
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 4.85722573273506e-17
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.16666666666666663,
+            "normalized_memory_eigenvalues": [
+              -3.34671763168868e-17,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 2.0816681711721685e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.33333333333333337,
+            "normalized_memory_eigenvalues": [
+              9.309995674434806e-17,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 4.163336342344337e-17
+          }
+        ]
+      },
+      {
+        "name": "orbit vertex 7",
+        "trace": 1.0,
+        "minimum_eigenvalue": 0.0,
+        "regional_trace": 1.0000000000000004,
+        "regional_minimum_eigenvalue": -9.323790076439739e-18,
+        "full_top_alignment_probability": 0.0,
+        "regional_idempotence_residual": 1.3877787807814457e-17,
+        "causal_commutator_residual": 0.0,
+        "associator_commutator_residual": 0.0,
+        "central_weights": [
+          0.16666666666666666,
+          0.3333333333333335,
+          0.16666666666666674,
+          0.3333333333333336
+        ],
+        "blocks": [
+          {
+            "label": "M1-d8",
+            "central_weight": 0.16666666666666666,
+            "normalized_memory_eigenvalues": [
+              1.0000000000000002
+            ],
+            "normalized_memory_purity": 1.0000000000000004,
+            "factorized_spectrum_residual": 5.898059818321144e-17
+          },
+          {
+            "label": "M1-d16",
+            "central_weight": 0.3333333333333335,
+            "normalized_memory_eigenvalues": [
+              0.9999999999999997
+            ],
+            "normalized_memory_purity": 0.9999999999999993,
+            "factorized_spectrum_residual": 5.551115123125783e-17
+          },
+          {
+            "label": "M2-d8",
+            "central_weight": 0.16666666666666674,
+            "normalized_memory_eigenvalues": [
+              -9.751181474550446e-17,
+              0.9999999999999997
+            ],
+            "normalized_memory_purity": 0.9999999999999993,
+            "factorized_spectrum_residual": 2.0816681711721685e-17
+          },
+          {
+            "label": "M2-d16",
+            "central_weight": 0.3333333333333336,
+            "normalized_memory_eigenvalues": [
+              8.82831725029788e-18,
+              1.0
+            ],
+            "normalized_memory_purity": 1.0,
+            "factorized_spectrum_residual": 4.85722573273506e-17
+          }
+        ]
+      }
+    ]
+  },
+  "full_covariant_state_control": {
+    "regional_hermitian_dimension": 10,
+    "regional_traceless_hermitian_dimension": 9,
+    "constructed_positive_state_count": 10,
+    "regional_state_affine_dimension": 9,
+    "affine_singular_values": [
+      0.04810447663770599,
+      0.04255375154331971,
+      0.041953841871499906,
+      0.037915690371545976,
+      0.034413835345151224,
+      0.03401500163595144,
+      0.031643728723825405,
+      0.029209879960833116,
+      0.028783352499253144
+    ],
+    "maximum_generator_commutator_residual": 0.0,
+    "minimum_density_eigenvalue": 0.006944444444444444,
+    "interpretation": "covariance alone permits the full nine-dimensional state space; current orbit-diagonal reachability restricts it to the x line"
+  },
+  "regional_blocks": [
+    {
+      "label": "M1-d8",
+      "matrix_size": 1,
+      "representation_multiplicity": 8,
+      "representation_rank": 8,
+      "restricted_algebra_dimension": 1,
+      "minimum_kept_singular_value": 1.0
+    },
+    {
+      "label": "M1-d16",
+      "matrix_size": 1,
+      "representation_multiplicity": 16,
+      "representation_rank": 16,
+      "restricted_algebra_dimension": 1,
+      "minimum_kept_singular_value": 0.9999999999999999
+    },
+    {
+      "label": "M2-d8",
+      "matrix_size": 2,
+      "representation_multiplicity": 8,
+      "representation_rank": 16,
+      "restricted_algebra_dimension": 4,
+      "minimum_kept_singular_value": 1.0
+    },
+    {
+      "label": "M2-d16",
+      "matrix_size": 2,
+      "representation_multiplicity": 16,
+      "representation_rank": 32,
+      "restricted_algebra_dimension": 4,
+      "minimum_kept_singular_value": 1.0000000000000004
+    }
+  ],
+  "checks": {
+    "commutant_basis_dimension": 60,
+    "regional_basis_gram_residual": 2.220446049250313e-15,
+    "regional_intersection_residual": 1.7489773054789965e-16,
+    "regional_constraint_rank": 50,
+    "center_equation_residual": 2.847500637904138e-16,
+    "central_projector_resolution_residual": 8.88178746915048e-16,
+    "candidate_maximum_projection_idempotence_residual": 3.642919299551295e-17,
+    "invariant_vertex_maximum_causal_residual": 0.0,
+    "invariant_vertex_maximum_associator_residual": 0.0,
+    "invariant_vertex_minimum_regional_eigenvalue": -2.5458952342178215e-17,
+    "full_covariant_state_commutator_residual": 0.0,
+    "full_covariant_state_minimum_eigenvalue": 0.006944444444444444
+  },
+  "decision": {
+    "candidate_grown_from_nothing_recipes_agree": false,
+    "all_symmetry_invariant_states_restrict_identically": false,
+    "CST_kinematics_fixes_regional_evaluation_state": false,
+    "one_positive_global_state_remains_boundary_data": true,
+    "new_bulk_coupling_installed": false,
+    "preferred_state_selected": false
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "FLAG"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN"
+    }
+  ],
+  "stopped_before_selecting_evaluation_state": true
+}

@@ -1,0 +1,343 @@
+{
+  "gate": "legal_three_patch_cst_carrier",
+  "construction": {
+    "vertices": 10,
+    "hasse_edges": 18,
+    "graph_cycle_rank": 9,
+    "incidence_rank_mod_3": 9,
+    "cycle_basis_rank_mod_3": 9,
+    "incidence_cycle_residual_mod_3": 0,
+    "carrier_dimension": 216,
+    "carrier_factorization": "TRIANGLE(A)xTRIANGLE(F)xTRIANGLE(G)xPAIR(P)xPAIR(Q)xPAIR(R)",
+    "causal_group_order": 36,
+    "distinct_carrier_actions": 36,
+    "carrier_actions_factor_across_top_and_PQR": true,
+    "causal_actions_normalizing_associator_span": 18,
+    "all_new_full_top_actions_normalize_associator_span": true,
+    "all_new_full_top_actions_commute_with_associators": true
+  },
+  "pair_regions": [
+    {
+      "pair": "A+F",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "events": 6,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "global_invariant_dimension": 1,
+      "global_invariant_noncommutativity": 0.0,
+      "global_intersection_residual": 6.895562546102122e-17,
+      "stabilizer_order": 12,
+      "stabilizer_covariant_dimension": 10,
+      "stabilizer_covariant_noncommutativity": 0.11108562355206077,
+      "stabilizer_intersection_residual": 1.087043630826358e-16,
+      "stabilizer_wedderburn": "2 M_1(C) + 2 M_2(C)",
+      "stabilizer_decomposition": {
+        "dimension": 10,
+        "center_dimension": 4,
+        "matrix_sizes": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "formula": "2 M_1(C) + 2 M_2(C)"
+      }
+    },
+    {
+      "pair": "A+G",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "events": 6,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "global_invariant_dimension": 1,
+      "global_invariant_noncommutativity": 0.0,
+      "global_intersection_residual": 5.630827157328696e-17,
+      "stabilizer_order": 12,
+      "stabilizer_covariant_dimension": 10,
+      "stabilizer_covariant_noncommutativity": 0.07899422746463443,
+      "stabilizer_intersection_residual": 1.6353522098483916e-15,
+      "stabilizer_wedderburn": "2 M_1(C) + 2 M_2(C)",
+      "stabilizer_decomposition": {
+        "dimension": 10,
+        "center_dimension": 4,
+        "matrix_sizes": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "formula": "2 M_1(C) + 2 M_2(C)"
+      }
+    },
+    {
+      "pair": "F+G",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "events": 6,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "global_invariant_dimension": 1,
+      "global_invariant_noncommutativity": 0.0,
+      "global_intersection_residual": 4.36609176855527e-17,
+      "stabilizer_order": 12,
+      "stabilizer_covariant_dimension": 10,
+      "stabilizer_covariant_noncommutativity": 0.07702149091917807,
+      "stabilizer_intersection_residual": 1.570419527213244e-15,
+      "stabilizer_wedderburn": "2 M_1(C) + 2 M_2(C)",
+      "stabilizer_decomposition": {
+        "dimension": 10,
+        "center_dimension": 4,
+        "matrix_sizes": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "formula": "2 M_1(C) + 2 M_2(C)"
+      }
+    }
+  ],
+  "global_invariant_top_region_census": [
+    {
+      "axes": [],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 7.979727989493313e-17
+    },
+    {
+      "axes": [
+        "A"
+      ],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 3.8163916471489756e-17
+    },
+    {
+      "axes": [
+        "F"
+      ],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 3.469446951953614e-17
+    },
+    {
+      "axes": [
+        "G"
+      ],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 3.8163916471489756e-17
+    },
+    {
+      "axes": [
+        "A",
+        "F"
+      ],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 6.895562546102122e-17
+    },
+    {
+      "axes": [
+        "A",
+        "G"
+      ],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 5.630827157328696e-17
+    },
+    {
+      "axes": [
+        "F",
+        "G"
+      ],
+      "dimension": 1,
+      "noncommutativity": 0.0,
+      "intersection_residual": 4.36609176855527e-17
+    },
+    {
+      "axes": [
+        "A",
+        "F",
+        "G"
+      ],
+      "dimension": 31,
+      "noncommutativity": 0.3333333333333334,
+      "intersection_residual": 0.0
+    }
+  ],
+  "overlap_geometry": {
+    "pair_interaction_graph": "K3",
+    "pair_interaction_graph_cycle_rank": 1,
+    "nerve_faces": [
+      {
+        "patches": [
+          "AF"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "patches": [
+          "AG"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          9
+        ]
+      },
+      {
+        "patches": [
+          "FG"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          9
+        ]
+      },
+      {
+        "patches": [
+          "AF",
+          "AG"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "patches": [
+          "AF",
+          "FG"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "patches": [
+          "AG",
+          "FG"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3,
+          9
+        ]
+      },
+      {
+        "patches": [
+          "AF",
+          "AG",
+          "FG"
+        ],
+        "intersection_vertices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "cech_nerve": "filled 2-simplex",
+    "cech_nerve_betti_1": 0
+  },
+  "summary": {
+    "causal_group_order": 36,
+    "legal_minimal_extension": true,
+    "incidence_and_inherited_associator_compatibility_pass": true,
+    "new_top_symmetry_associator_commutation_pass": true,
+    "all_causal_actions_normalize_named_associator_span": false,
+    "geometric_pair_graph_is_triangle": true,
+    "cech_nerve_has_unfilled_one_cycle": false,
+    "global_invariant_pair_quantum_cycle": false,
+    "stabilizer_covariant_pair_quantum_cycle": true,
+    "pair_global_invariant_dimension": 1,
+    "pair_stabilizer_covariant_dimension": 10,
+    "pair_stabilizer_wedderburn": "2 C + 2 M_2(C)",
+    "triple_global_invariant_dimension": 31,
+    "triple_global_invariant_noncommutative": true,
+    "fixed_point_gate_licensed": false,
+    "blocking_question": "derive a relational pair anchor from bounded append provenance before treating the stabilizer-local x reads as observables"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The extension adds one isomorphic maximal event."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "FLAG/OPEN",
+      "note": "Global-invariant and stabilizer-covariant reads disagree."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CAUGHT",
+      "note": "A,F,G labels are not physical anchors in an unlabelled causet."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "Exact finite incidence, group, algebra, and nerve invariants are reported."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The pair algebra changes from dimension 10 to 1."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "A collective triple read requires no pair fixed point."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A derived relational selector must recover three covariant pair algebras."
+    }
+  ]
+}

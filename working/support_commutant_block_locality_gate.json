@@ -1,0 +1,1679 @@
+{
+  "experiment": "past-closed support locality of completed-carrier Wedderburn blocks",
+  "tolerance": 1e-09,
+  "summary": {
+    "tensor_supports_exhausted": 32,
+    "all_axis_supports_are_past_closed_cycles": true,
+    "all_tested_event_regions_are_legal_precursor_ideals": true,
+    "minimum_noncommutative_region": "A+F",
+    "minimum_noncommutative_event_count": 6,
+    "minimum_noncommutative_cycle_rank": 4,
+    "minimum_noncommutative_region_multiplicity": 1,
+    "earliest_region_noncommutative_quantum_blocks": 4,
+    "earliest_region_fully_controlled_quantum_blocks": 3,
+    "earliest_regional_wedderburn_formula": "2 M_1(C) + 2 M_2(C)",
+    "earliest_regional_quantum_factor_count": 2,
+    "central_block_count": 8,
+    "proper_region_readable_central_projectors": 0,
+    "quantum_block_count": 5,
+    "quantum_locality_signature_count": 3,
+    "uniquely_profiled_quantum_block_count": 2,
+    "locality_selects_unique_quantum_block": false,
+    "selection_obstruction": "the unique earliest quantum region controls several global central sectors, while no sector projector is locally readable"
+  },
+  "axis_supports": {
+    "A": {
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "event_count": 5,
+      "cycle_rank": 2,
+      "past_closed": true
+    },
+    "F": {
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "event_count": 5,
+      "cycle_rank": 2,
+      "past_closed": true
+    },
+    "P": {
+      "vertices": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "event_count": 4,
+      "cycle_rank": 1,
+      "past_closed": true
+    },
+    "Q": {
+      "vertices": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "event_count": 4,
+      "cycle_rank": 1,
+      "past_closed": true
+    },
+    "R": {
+      "vertices": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "event_count": 4,
+      "cycle_rank": 1,
+      "past_closed": true
+    }
+  },
+  "minimal_region_frontier": [
+    {
+      "axis_indices": [],
+      "axes": [],
+      "axis_label": "identity",
+      "event_vertices": [],
+      "event_count": 0,
+      "cycle_rank": 0,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.3183898417423734e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        1
+      ],
+      "axes": [
+        "A",
+        "F"
+      ],
+      "axis_label": "A+F",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "event_count": 6,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.03721088362120537,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 1.7489773054789965e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        2,
+        3,
+        4
+      ],
+      "axes": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "axis_label": "P+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 2,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.152056265848189e-16,
+      "constraint_rank": 58
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "axes": [
+        "A",
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "axis_label": "A+F+P+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "event_count": 9,
+      "cycle_rank": 7,
+      "past_closed": true,
+      "local_commutant_dimension": 60,
+      "local_commutant_noncommutativity": 0.1666666666666667,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 0.0,
+      "constraint_rank": 0
+    }
+  ],
+  "earliest_regional_algebra": {
+    "dimension": 10,
+    "center_dimension": 4,
+    "matrix_sizes": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "quantum_matrix_sizes": [
+      2,
+      2
+    ],
+    "formula": "2 M_1(C) + 2 M_2(C)",
+    "blocks": [
+      {
+        "representation_rank": 16,
+        "matrix_size": 1,
+        "restricted_algebra_dimension": 1,
+        "representation_multiplicity": 16
+      },
+      {
+        "representation_rank": 8,
+        "matrix_size": 1,
+        "restricted_algebra_dimension": 1,
+        "representation_multiplicity": 8
+      },
+      {
+        "representation_rank": 32,
+        "matrix_size": 2,
+        "restricted_algebra_dimension": 4,
+        "representation_multiplicity": 16
+      },
+      {
+        "representation_rank": 16,
+        "matrix_size": 2,
+        "restricted_algebra_dimension": 4,
+        "representation_multiplicity": 8
+      }
+    ],
+    "center_residual": 2.847500637904138e-16,
+    "generic_separation_trial": 1,
+    "center_equation_rank": 6
+  },
+  "regions": [
+    {
+      "axis_indices": [],
+      "axes": [],
+      "axis_label": "identity",
+      "event_vertices": [],
+      "event_count": 0,
+      "cycle_rank": 0,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.3183898417423734e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0
+      ],
+      "axes": [
+        "A"
+      ],
+      "axis_label": "A",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "event_count": 5,
+      "cycle_rank": 2,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.1102230246251565e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1
+      ],
+      "axes": [
+        "F"
+      ],
+      "axis_label": "F",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "event_count": 5,
+      "cycle_rank": 2,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.0408340855860843e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        2
+      ],
+      "axes": [
+        "P"
+      ],
+      "axis_label": "P",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "event_count": 4,
+      "cycle_rank": 1,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 6.245004513516506e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        3
+      ],
+      "axes": [
+        "Q"
+      ],
+      "axis_label": "Q",
+      "event_vertices": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "event_count": 4,
+      "cycle_rank": 1,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 6.245004513516506e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        4
+      ],
+      "axes": [
+        "R"
+      ],
+      "axis_label": "R",
+      "event_vertices": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "event_count": 4,
+      "cycle_rank": 1,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 6.245004513516506e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        1
+      ],
+      "axes": [
+        "A",
+        "F"
+      ],
+      "axis_label": "A+F",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "event_count": 6,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.03721088362120537,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 1.7489773054789965e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        2
+      ],
+      "axes": [
+        "A",
+        "P"
+      ],
+      "axis_label": "A+P",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "event_count": 6,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 7.632783294297951e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        3
+      ],
+      "axes": [
+        "A",
+        "Q"
+      ],
+      "axis_label": "A+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "event_count": 6,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 4.85722573273506e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        4
+      ],
+      "axes": [
+        "A",
+        "R"
+      ],
+      "axis_label": "A+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "event_count": 6,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.0408340855860843e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1,
+        2
+      ],
+      "axes": [
+        "F",
+        "P"
+      ],
+      "axis_label": "F+P",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "event_count": 6,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 5.551115123125783e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1,
+        3
+      ],
+      "axes": [
+        "F",
+        "Q"
+      ],
+      "axis_label": "F+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "event_count": 6,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 5.898059818321144e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1,
+        4
+      ],
+      "axes": [
+        "F",
+        "R"
+      ],
+      "axis_label": "F+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "event_count": 6,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.1102230246251565e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        2,
+        3
+      ],
+      "axes": [
+        "P",
+        "Q"
+      ],
+      "axis_label": "P+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "event_count": 6,
+      "cycle_rank": 2,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 9.614813431917822e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        2,
+        4
+      ],
+      "axes": [
+        "P",
+        "R"
+      ],
+      "axis_label": "P+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      "event_count": 6,
+      "cycle_rank": 2,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 3.677613769070831e-16,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        3,
+        4
+      ],
+      "axes": [
+        "Q",
+        "R"
+      ],
+      "axis_label": "Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "event_count": 6,
+      "cycle_rank": 2,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 6.409875621278547e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        2
+      ],
+      "axes": [
+        "A",
+        "F",
+        "P"
+      ],
+      "axis_label": "A+F+P",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "event_count": 7,
+      "cycle_rank": 5,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.03244748116751048,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 7.388307202932004e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        3
+      ],
+      "axes": [
+        "A",
+        "F",
+        "Q"
+      ],
+      "axis_label": "A+F+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "event_count": 7,
+      "cycle_rank": 5,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.03728780117997371,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 3.572453032419016e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        4
+      ],
+      "axes": [
+        "A",
+        "F",
+        "R"
+      ],
+      "axis_label": "A+F+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 5,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.03878603617368875,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 1.1488693856576988e-15,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        2,
+        3
+      ],
+      "axes": [
+        "A",
+        "P",
+        "Q"
+      ],
+      "axis_label": "A+P+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "event_count": 7,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 4.163336342344337e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        2,
+        4
+      ],
+      "axes": [
+        "A",
+        "P",
+        "R"
+      ],
+      "axis_label": "A+P+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 9.020562075079397e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        0,
+        3,
+        4
+      ],
+      "axes": [
+        "A",
+        "Q",
+        "R"
+      ],
+      "axis_label": "A+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 5.5166670148976555e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1,
+        2,
+        3
+      ],
+      "axes": [
+        "F",
+        "P",
+        "Q"
+      ],
+      "axis_label": "F+P+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "event_count": 7,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 5.551115123125783e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1,
+        2,
+        4
+      ],
+      "axes": [
+        "F",
+        "P",
+        "R"
+      ],
+      "axis_label": "F+P+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 5.551115123125783e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        1,
+        3,
+        4
+      ],
+      "axes": [
+        "F",
+        "Q",
+        "R"
+      ],
+      "axis_label": "F+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 4,
+      "past_closed": true,
+      "local_commutant_dimension": 1,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 6.265513441209059e-17,
+      "constraint_rank": 59
+    },
+    {
+      "axis_indices": [
+        2,
+        3,
+        4
+      ],
+      "axes": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "axis_label": "P+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "event_count": 7,
+      "cycle_rank": 3,
+      "past_closed": true,
+      "local_commutant_dimension": 2,
+      "local_commutant_noncommutativity": 0.0,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.152056265848189e-16,
+      "constraint_rank": 58
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "axes": [
+        "A",
+        "F",
+        "P",
+        "Q"
+      ],
+      "axis_label": "A+F+P+Q",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "event_count": 8,
+      "cycle_rank": 6,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.032842413259006574,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 5.272123979005852e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "axes": [
+        "A",
+        "F",
+        "P",
+        "R"
+      ],
+      "axis_label": "A+F+P+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "event_count": 8,
+      "cycle_rank": 6,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.037161569191518716,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 2.76492514564738e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "axes": [
+        "A",
+        "F",
+        "Q",
+        "R"
+      ],
+      "axis_label": "A+F+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "event_count": 8,
+      "cycle_rank": 6,
+      "past_closed": true,
+      "local_commutant_dimension": 10,
+      "local_commutant_noncommutativity": 0.040573054762211326,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 2.0834308184080928e-16,
+      "constraint_rank": 50
+    },
+    {
+      "axis_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "axes": [
+        "A",
+        "P",
+        "Q",
+        "R"
+      ],
+      "axis_label": "A+P+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "event_count": 8,
+      "cycle_rank": 5,
+      "past_closed": true,
+      "local_commutant_dimension": 2,
+      "local_commutant_noncommutativity": 4.622231866529366e-33,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.152056265848189e-16,
+      "constraint_rank": 58
+    },
+    {
+      "axis_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "axes": [
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "axis_label": "F+P+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "event_count": 8,
+      "cycle_rank": 5,
+      "past_closed": true,
+      "local_commutant_dimension": 2,
+      "local_commutant_noncommutativity": 3.0814879110195774e-33,
+      "local_commutant_noncommutative": false,
+      "intersection_residual": 1.152056265848189e-16,
+      "constraint_rank": 58
+    },
+    {
+      "axis_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "axes": [
+        "A",
+        "F",
+        "P",
+        "Q",
+        "R"
+      ],
+      "axis_label": "A+F+P+Q+R",
+      "event_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "event_count": 9,
+      "cycle_rank": 7,
+      "past_closed": true,
+      "local_commutant_dimension": 60,
+      "local_commutant_noncommutativity": 0.1666666666666667,
+      "local_commutant_noncommutative": true,
+      "intersection_residual": 0.0,
+      "constraint_rank": 0
+    }
+  ],
+  "blocks": [
+    {
+      "carrier_rank": 2,
+      "memory_matrix_size": 1,
+      "symmetry_irrep_dimension": 2,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 1,
+          "compressed_noncommutativity": 1.2116718426892884e-38
+        }
+      ],
+      "minimum_noncommutative_control_regions": [],
+      "minimum_full_control_regions": [
+        {
+          "axes": [],
+          "axis_label": "identity",
+          "event_count": 0,
+          "cycle_rank": 0,
+          "projector_locality_residual": 0.16666666666666688,
+          "compressed_algebra_dimension": 1,
+          "compressed_noncommutativity": 0.0
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "none",
+      "minimum_full_control_region": "identity",
+      "locality_signature": [
+        1,
+        2,
+        [
+          "A+F+P+Q+R"
+        ],
+        [],
+        [
+          "identity"
+        ]
+      ],
+      "canonical_label": "M1-d2-1",
+      "locality_status": "collective classical sector"
+    },
+    {
+      "carrier_rank": 2,
+      "memory_matrix_size": 1,
+      "symmetry_irrep_dimension": 2,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 1,
+          "compressed_noncommutativity": 1.893237254202013e-40
+        }
+      ],
+      "minimum_noncommutative_control_regions": [],
+      "minimum_full_control_regions": [
+        {
+          "axes": [],
+          "axis_label": "identity",
+          "event_count": 0,
+          "cycle_rank": 0,
+          "projector_locality_residual": 0.16666666666666685,
+          "compressed_algebra_dimension": 1,
+          "compressed_noncommutativity": 0.0
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "none",
+      "minimum_full_control_region": "identity",
+      "locality_signature": [
+        1,
+        2,
+        [
+          "A+F+P+Q+R"
+        ],
+        [],
+        [
+          "identity"
+        ]
+      ],
+      "canonical_label": "M1-d2-2",
+      "locality_status": "collective classical sector"
+    },
+    {
+      "carrier_rank": 2,
+      "memory_matrix_size": 1,
+      "symmetry_irrep_dimension": 2,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 1,
+          "compressed_noncommutativity": 3.527072252932953e-39
+        }
+      ],
+      "minimum_noncommutative_control_regions": [],
+      "minimum_full_control_regions": [
+        {
+          "axes": [],
+          "axis_label": "identity",
+          "event_count": 0,
+          "cycle_rank": 0,
+          "projector_locality_residual": 0.16666666666666685,
+          "compressed_algebra_dimension": 1,
+          "compressed_noncommutativity": 0.0
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "none",
+      "minimum_full_control_region": "identity",
+      "locality_signature": [
+        1,
+        2,
+        [
+          "A+F+P+Q+R"
+        ],
+        [],
+        [
+          "identity"
+        ]
+      ],
+      "canonical_label": "M1-d2-3",
+      "locality_status": "collective classical sector"
+    },
+    {
+      "carrier_rank": 4,
+      "memory_matrix_size": 2,
+      "symmetry_irrep_dimension": 2,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.1666666666666666
+        }
+      ],
+      "minimum_noncommutative_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.25000000000000006,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.07566814116909334
+        }
+      ],
+      "minimum_full_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.25000000000000006,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.07566814116909334
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "A+F",
+      "minimum_full_control_region": "A+F",
+      "locality_signature": [
+        2,
+        2,
+        [
+          "A+F+P+Q+R"
+        ],
+        [
+          "A+F"
+        ],
+        [
+          "A+F"
+        ]
+      ],
+      "canonical_label": "M2-d2-1",
+      "locality_status": "global sector; proper-region control"
+    },
+    {
+      "carrier_rank": 4,
+      "memory_matrix_size": 2,
+      "symmetry_irrep_dimension": 2,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.16666666666666638
+        }
+      ],
+      "minimum_noncommutative_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.3145764348029478,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.040351481873477486
+        }
+      ],
+      "minimum_full_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.3145764348029478,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.040351481873477486
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "A+F",
+      "minimum_full_control_region": "A+F",
+      "locality_signature": [
+        2,
+        2,
+        [
+          "A+F+P+Q+R"
+        ],
+        [
+          "A+F"
+        ],
+        [
+          "A+F"
+        ]
+      ],
+      "canonical_label": "M2-d2-2",
+      "locality_status": "global sector; proper-region control"
+    },
+    {
+      "carrier_rank": 4,
+      "memory_matrix_size": 2,
+      "symmetry_irrep_dimension": 2,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.16666666666666652
+        }
+      ],
+      "minimum_noncommutative_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.3145764348029479,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.04035148187347749
+        }
+      ],
+      "minimum_full_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.3145764348029479,
+          "compressed_algebra_dimension": 4,
+          "compressed_noncommutativity": 0.04035148187347749
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "A+F",
+      "minimum_full_control_region": "A+F",
+      "locality_signature": [
+        2,
+        2,
+        [
+          "A+F+P+Q+R"
+        ],
+        [
+          "A+F"
+        ],
+        [
+          "A+F"
+        ]
+      ],
+      "canonical_label": "M2-d2-3",
+      "locality_status": "global sector; proper-region control"
+    },
+    {
+      "carrier_rank": 18,
+      "memory_matrix_size": 3,
+      "symmetry_irrep_dimension": 6,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 9,
+          "compressed_noncommutativity": 0.08203031810838092
+        }
+      ],
+      "minimum_noncommutative_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 9,
+          "compressed_noncommutativity": 0.08203031810838092
+        }
+      ],
+      "minimum_full_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 9,
+          "compressed_noncommutativity": 0.08203031810838092
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "A+F+P+Q+R",
+      "minimum_full_control_region": "A+F+P+Q+R",
+      "locality_signature": [
+        3,
+        6,
+        [
+          "A+F+P+Q+R"
+        ],
+        [
+          "A+F+P+Q+R"
+        ],
+        [
+          "A+F+P+Q+R"
+        ]
+      ],
+      "canonical_label": "M3-d6-1",
+      "locality_status": "global sector and control"
+    },
+    {
+      "carrier_rank": 36,
+      "memory_matrix_size": 6,
+      "symmetry_irrep_dimension": 6,
+      "minimum_projector_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 36,
+          "compressed_noncommutativity": 0.12384614959503049
+        }
+      ],
+      "minimum_noncommutative_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F"
+          ],
+          "axis_label": "A+F",
+          "event_count": 6,
+          "cycle_rank": 4,
+          "projector_locality_residual": 0.7500000000000002,
+          "compressed_algebra_dimension": 8,
+          "compressed_noncommutativity": 0.044167995973546814
+        }
+      ],
+      "minimum_full_control_regions": [
+        {
+          "axes": [
+            "A",
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "axis_label": "A+F+P+Q+R",
+          "event_count": 9,
+          "cycle_rank": 7,
+          "projector_locality_residual": 0.0,
+          "compressed_algebra_dimension": 36,
+          "compressed_noncommutativity": 0.12384614959503049
+        }
+      ],
+      "minimum_projector_region": "A+F+P+Q+R",
+      "minimum_noncommutative_control_region": "A+F",
+      "minimum_full_control_region": "A+F+P+Q+R",
+      "locality_signature": [
+        6,
+        6,
+        [
+          "A+F+P+Q+R"
+        ],
+        [
+          "A+F"
+        ],
+        [
+          "A+F+P+Q+R"
+        ]
+      ],
+      "canonical_label": "M6-d6-1",
+      "locality_status": "global sector; proper-region control"
+    }
+  ],
+  "decision": {
+    "any_quantum_block_is_open_cut_artifact": false,
+    "proper_closed_regions_have_noncommutative_reads": true,
+    "support_locality_selects_memory_sector": false,
+    "earliest_regional_algebra_has_unique_quantum_factor": false,
+    "new_selector_still_required": true
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "FLAG"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN"
+    }
+  ],
+  "stopped_before_selecting_locality_block": true
+}

@@ -1,0 +1,2299 @@
+{
+  "experiment": "common-x Q_raw face and append-composition square",
+  "verdict": "Q_raw preserves every x and covariant append-order consistency leaves the full interval 0<=x<=1",
+  "summary": {
+    "x_definition": "Pr(A=F)",
+    "x_values_tested": [
+      0.0,
+      0.2,
+      0.3333333333333333,
+      0.7,
+      1.0
+    ],
+    "Q_sector_weight_controls": {
+      "uniform": {
+        "A": 1.0,
+        "F": 1.0,
+        "P": 1.0,
+        "Q": 1.0,
+        "R": 1.0
+      },
+      "unequal": {
+        "A": 1.0,
+        "F": 2.0,
+        "P": 3.0,
+        "Q": 5.0,
+        "R": 7.0
+      }
+    },
+    "maximum_Q_face_residual": 1.3877787807814457e-17,
+    "maximum_Q_x_residual": 2.220446049250313e-16,
+    "maximum_append_square_residual": 0.0,
+    "regional_endpoint_trace_distance": 1.0000000000000004,
+    "Q_raw_fixes_x": false,
+    "append_composition_fixes_x": false,
+    "independent_uniform_append_value": 0.3333333333333333,
+    "independence_is_derived": false
+  },
+  "state_family": [
+    {
+      "x": 0.0,
+      "trace": 0.9999999999999999,
+      "minimum_eigenvalue": 0.0,
+      "recovered_x": 0.0,
+      "regional_projection_trace": 1.0000000000000004,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0
+    },
+    {
+      "x": 0.2,
+      "trace": 0.9999999999999999,
+      "minimum_eigenvalue": 0.008333333333333333,
+      "recovered_x": 0.19999999999999998,
+      "regional_projection_trace": 1.0000000000000004,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0
+    },
+    {
+      "x": 0.3333333333333333,
+      "trace": 1.0000000000000002,
+      "minimum_eigenvalue": 0.013888888888888888,
+      "recovered_x": 0.3333333333333334,
+      "regional_projection_trace": 1.0000000000000004,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0
+    },
+    {
+      "x": 0.7,
+      "trace": 1.0,
+      "minimum_eigenvalue": 0.006250000000000001,
+      "recovered_x": 0.7000000000000001,
+      "regional_projection_trace": 1.0000000000000004,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0
+    },
+    {
+      "x": 1.0,
+      "trace": 1.0,
+      "minimum_eigenvalue": 0.0,
+      "recovered_x": 0.9999999999999996,
+      "regional_projection_trace": 1.0000000000000004,
+      "causal_commutator_residual": 0.0,
+      "associator_commutator_residual": 0.0
+    }
+  ],
+  "resolved_Q_raw_faces": [
+    {
+      "x": 0.0,
+      "weight_control": "uniform",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 1.0,
+        "P": 1.0,
+        "Q": 1.0,
+        "R": 1.0
+      },
+      "full_isometry_residual": 0.0,
+      "full_Q_coisometry_residual": 0.0,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 3.469446951953614e-18,
+      "maximum_two_step_residual": 3.469446951953614e-18,
+      "maximum_x_residual": 0.0
+    },
+    {
+      "x": 0.0,
+      "weight_control": "unequal",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 2.0,
+        "P": 3.0,
+        "Q": 5.0,
+        "R": 7.0
+      },
+      "full_isometry_residual": 1.1102230246251565e-16,
+      "full_Q_coisometry_residual": 1.1102230246251565e-16,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 5.204170427930421e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 5.204170427930421e-18,
+          "route_1_expected_residual": 6.938893903907228e-18,
+          "route_2_expected_residual": 6.938893903907228e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 5.204170427930421e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 5.204170427930421e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 3.469446951953614e-18,
+      "maximum_two_step_residual": 6.938893903907228e-18,
+      "maximum_x_residual": 0.0
+    },
+    {
+      "x": 0.2,
+      "weight_control": "uniform",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 1.0,
+        "P": 1.0,
+        "Q": 1.0,
+        "R": 1.0
+      },
+      "full_isometry_residual": 0.0,
+      "full_Q_coisometry_residual": 0.0,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 0.0,
+          "route_2_expected_residual": 0.0,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 0.0,
+      "maximum_two_step_residual": 3.469446951953614e-18,
+      "maximum_x_residual": 0.0
+    },
+    {
+      "x": 0.2,
+      "weight_control": "unequal",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 2.0,
+        "P": 3.0,
+        "Q": 5.0,
+        "R": 7.0
+      },
+      "full_isometry_residual": 1.1102230246251565e-16,
+      "full_Q_coisometry_residual": 1.1102230246251565e-16,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 2.7755575615628914e-17,
+          "face_isometry_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 2.7755575615628914e-17,
+          "face_isometry_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 2.7755575615628914e-17,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 2.6020852139652106e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 2.6020852139652106e-18,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 3.469446951953614e-18,
+      "maximum_two_step_residual": 3.469446951953614e-18,
+      "maximum_x_residual": 2.7755575615628914e-17
+    },
+    {
+      "x": 0.3333333333333333,
+      "weight_control": "uniform",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 1.0,
+        "P": 1.0,
+        "Q": 1.0,
+        "R": 1.0
+      },
+      "full_isometry_residual": 0.0,
+      "full_Q_coisometry_residual": 0.0,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 5.204170427930421e-18
+        }
+      ],
+      "maximum_one_step_residual": 0.0,
+      "maximum_two_step_residual": 5.204170427930421e-18,
+      "maximum_x_residual": 0.0
+    },
+    {
+      "x": 0.3333333333333333,
+      "weight_control": "unequal",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 2.0,
+        "P": 3.0,
+        "Q": 5.0,
+        "R": 7.0
+      },
+      "full_isometry_residual": 1.1102230246251565e-16,
+      "full_Q_coisometry_residual": 1.1102230246251565e-16,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 1.734723475976807e-18,
+          "reconstructed_x_residual": 5.551115123125783e-17,
+          "face_isometry_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 2.6020852139652106e-18,
+          "Q_reconstruction_residual": 1.734723475976807e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 5.551115123125783e-17,
+          "face_isometry_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 5.551115123125783e-17,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 1.734723475976807e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 1.734723475976807e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 1.734723475976807e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 4.336808689942018e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 8.673617379884035e-19,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 1.734723475976807e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 8.673617379884035e-19,
+          "route_1_expected_residual": 8.673617379884035e-19,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 1.734723475976807e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 1.734723475976807e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 2.6020852139652106e-18,
+          "route_1_expected_residual": 2.6020852139652106e-18,
+          "route_2_expected_residual": 2.6020852139652106e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 3.469446951953614e-18,
+      "maximum_two_step_residual": 3.469446951953614e-18,
+      "maximum_x_residual": 5.551115123125783e-17
+    },
+    {
+      "x": 0.7,
+      "weight_control": "uniform",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 1.0,
+        "P": 1.0,
+        "Q": 1.0,
+        "R": 1.0
+      },
+      "full_isometry_residual": 0.0,
+      "full_Q_coisometry_residual": 0.0,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 0.0,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 4.336808689942018e-19,
+          "route_2_expected_residual": 4.336808689942018e-19,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 0.0,
+      "maximum_two_step_residual": 3.469446951953614e-18,
+      "maximum_x_residual": 0.0
+    },
+    {
+      "x": 0.7,
+      "weight_control": "unequal",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 2.0,
+        "P": 3.0,
+        "Q": 5.0,
+        "R": 7.0
+      },
+      "full_isometry_residual": 1.1102230246251565e-16,
+      "full_Q_coisometry_residual": 1.1102230246251565e-16,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 8.673617379884035e-19,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 8.673617379884035e-19
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 6.938893903907228e-18,
+          "route_1_expected_residual": 6.938893903907228e-18,
+          "route_2_expected_residual": 6.938893903907228e-18,
+          "two_route_residual": 8.673617379884035e-19,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 5.204170427930421e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 5.204170427930421e-18,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.734723475976807e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 3.469446951953614e-18
+        }
+      ],
+      "maximum_one_step_residual": 3.469446951953614e-18,
+      "maximum_two_step_residual": 6.938893903907228e-18,
+      "maximum_x_residual": 0.0
+    },
+    {
+      "x": 1.0,
+      "weight_control": "uniform",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 1.0,
+        "P": 1.0,
+        "Q": 1.0,
+        "R": 1.0
+      },
+      "full_isometry_residual": 0.0,
+      "full_Q_coisometry_residual": 0.0,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 0.0,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 0.0,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        }
+      ],
+      "maximum_one_step_residual": 6.938893903907228e-18,
+      "maximum_two_step_residual": 6.938893903907228e-18,
+      "maximum_x_residual": 2.220446049250313e-16
+    },
+    {
+      "x": 1.0,
+      "weight_control": "unequal",
+      "sector_weights": {
+        "A": 1.0,
+        "F": 2.0,
+        "P": 3.0,
+        "Q": 5.0,
+        "R": 7.0
+      },
+      "full_isometry_residual": 1.1102230246251565e-16,
+      "full_Q_coisometry_residual": 1.1102230246251565e-16,
+      "one_step": [
+        {
+          "omitted_sector": "A",
+          "face": [
+            "F",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 2.220446049250313e-16
+        },
+        {
+          "omitted_sector": "F",
+          "face": [
+            "A",
+            "P",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 6.938893903907228e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "P",
+          "face": [
+            "A",
+            "F",
+            "Q",
+            "R"
+          ],
+          "normalized_face_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 1.1102230246251565e-16
+        },
+        {
+          "omitted_sector": "Q",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "R"
+          ],
+          "normalized_face_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18,
+          "reconstructed_x_residual": 2.220446049250313e-16,
+          "face_isometry_residual": 0.0
+        },
+        {
+          "omitted_sector": "R",
+          "face": [
+            "A",
+            "F",
+            "P",
+            "Q"
+          ],
+          "normalized_face_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 0.0,
+          "reconstructed_x_residual": 0.0,
+          "face_isometry_residual": 0.0
+        }
+      ],
+      "two_step": [
+        {
+          "target": [
+            "A",
+            "F",
+            "P"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 6.938893903907228e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "Q"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "F",
+            "R"
+          ],
+          "direct_expected_residual": 6.938893903907228e-18,
+          "route_1_expected_residual": 6.938893903907228e-18,
+          "route_2_expected_residual": 1.0408340855860843e-17,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "A",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 1.734723475976807e-18,
+          "route_2_expected_residual": 1.734723475976807e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 1.3877787807814457e-17
+        },
+        {
+          "target": [
+            "A",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 6.938893903907228e-18,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "Q"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 0.0
+        },
+        {
+          "target": [
+            "F",
+            "P",
+            "R"
+          ],
+          "direct_expected_residual": 1.0408340855860843e-17,
+          "route_1_expected_residual": 1.3877787807814457e-17,
+          "route_2_expected_residual": 1.3877787807814457e-17,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "F",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 1.0408340855860843e-17,
+          "route_1_expected_residual": 6.938893903907228e-18,
+          "route_2_expected_residual": 1.0408340855860843e-17,
+          "two_route_residual": 3.469446951953614e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        },
+        {
+          "target": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "direct_expected_residual": 3.469446951953614e-18,
+          "route_1_expected_residual": 3.469446951953614e-18,
+          "route_2_expected_residual": 3.469446951953614e-18,
+          "two_route_residual": 1.734723475976807e-18,
+          "Q_reconstruction_residual": 6.938893903907228e-18
+        }
+      ],
+      "maximum_one_step_residual": 6.938893903907228e-18,
+      "maximum_two_step_residual": 1.3877787807814457e-17,
+      "maximum_x_residual": 2.220446049250313e-16
+    }
+  ],
+  "parent_only_faces": [
+    {
+      "missing_axis": "A",
+      "endpoint_parent_marginal_trace_distance": 0.0,
+      "x_status": "erased",
+      "marginal_trace_residual": 1.1102230246251565e-16
+    },
+    {
+      "missing_axis": "F",
+      "endpoint_parent_marginal_trace_distance": 0.0,
+      "x_status": "erased",
+      "marginal_trace_residual": 1.1102230246251565e-16
+    },
+    {
+      "missing_axis": "P",
+      "endpoint_parent_marginal_trace_distance": 1.0,
+      "x_status": "retained",
+      "marginal_trace_residual": 1.1102230246251565e-16
+    },
+    {
+      "missing_axis": "Q",
+      "endpoint_parent_marginal_trace_distance": 1.0,
+      "x_status": "retained",
+      "marginal_trace_residual": 1.1102230246251565e-16
+    },
+    {
+      "missing_axis": "R",
+      "endpoint_parent_marginal_trace_distance": 1.0,
+      "x_status": "retained",
+      "marginal_trace_residual": 1.1102230246251565e-16
+    }
+  ],
+  "append_composition_square": {
+    "complete_covariant_classical_kernel": "P(equal|old)=x; P(each unequal|old)=(1-x)/2",
+    "rows": [
+      {
+        "x": 0.0,
+        "conditional_equal_probability": 0.0,
+        "conditional_each_unequal_probability": 0.5,
+        "minimum_kernel_entry": 0.0,
+        "maximum_row_normalization_residual": 0.0,
+        "uniform_A_marginal_residual": 0.0,
+        "uniform_F_marginal_residual": 0.0,
+        "classical_two_order_residual": 0.0,
+        "positive_cone_two_order_residual": 0.0,
+        "full_top_swap_residual": 0.0,
+        "simultaneous_label_covariance_residual": 0.0,
+        "recovered_alignment_probability": 0.0
+      },
+      {
+        "x": 0.2,
+        "conditional_equal_probability": 0.2,
+        "conditional_each_unequal_probability": 0.4,
+        "minimum_kernel_entry": 0.2,
+        "maximum_row_normalization_residual": 0.0,
+        "uniform_A_marginal_residual": 5.551115123125783e-17,
+        "uniform_F_marginal_residual": 5.551115123125783e-17,
+        "classical_two_order_residual": 0.0,
+        "positive_cone_two_order_residual": 0.0,
+        "full_top_swap_residual": 0.0,
+        "simultaneous_label_covariance_residual": 0.0,
+        "recovered_alignment_probability": 0.2
+      },
+      {
+        "x": 0.3333333333333333,
+        "conditional_equal_probability": 0.3333333333333333,
+        "conditional_each_unequal_probability": 0.33333333333333337,
+        "minimum_kernel_entry": 0.3333333333333333,
+        "maximum_row_normalization_residual": 0.0,
+        "uniform_A_marginal_residual": 5.551115123125783e-17,
+        "uniform_F_marginal_residual": 5.551115123125783e-17,
+        "classical_two_order_residual": 0.0,
+        "positive_cone_two_order_residual": 0.0,
+        "full_top_swap_residual": 0.0,
+        "simultaneous_label_covariance_residual": 0.0,
+        "recovered_alignment_probability": 0.3333333333333333
+      },
+      {
+        "x": 0.7,
+        "conditional_equal_probability": 0.7,
+        "conditional_each_unequal_probability": 0.15000000000000002,
+        "minimum_kernel_entry": 0.15000000000000002,
+        "maximum_row_normalization_residual": 0.0,
+        "uniform_A_marginal_residual": 0.0,
+        "uniform_F_marginal_residual": 0.0,
+        "classical_two_order_residual": 0.0,
+        "positive_cone_two_order_residual": 0.0,
+        "full_top_swap_residual": 0.0,
+        "simultaneous_label_covariance_residual": 0.0,
+        "recovered_alignment_probability": 0.7
+      },
+      {
+        "x": 1.0,
+        "conditional_equal_probability": 1.0,
+        "conditional_each_unequal_probability": 0.0,
+        "minimum_kernel_entry": 0.0,
+        "maximum_row_normalization_residual": 0.0,
+        "uniform_A_marginal_residual": 0.0,
+        "uniform_F_marginal_residual": 0.0,
+        "classical_two_order_residual": 0.0,
+        "positive_cone_two_order_residual": 0.0,
+        "full_top_swap_residual": 0.0,
+        "simultaneous_label_covariance_residual": 0.0,
+        "recovered_alignment_probability": 1.0
+      }
+    ],
+    "allowed_interval": [
+      0.0,
+      1.0
+    ],
+    "positive_cone_phase_used": 0.0,
+    "phase_selection_source": "previous cross-context Q-growth theorem; not re-fitted here"
+  },
+  "checks": {
+    "regional_intersection_residual": 1.7489773054789965e-16,
+    "parent_missing_A_erases_x": true,
+    "parent_missing_F_erases_x": true,
+    "parents_missing_PQR_retain_x": true,
+    "all_state_samples_covariant": true,
+    "all_Q_faces_pass": true,
+    "all_append_squares_pass": true
+  },
+  "decision": {
+    "one_common_x_survives_all_resolved_faces": true,
+    "one_common_x_survives_append_order_exchange": true,
+    "x_selected_by_current_composition_laws": false,
+    "x_may_be_boundary_state_data": true,
+    "x_may_be_repeatable_append_kernel_parameter": true,
+    "single_carrier_gate_distinguishes_state_from_law": false,
+    "next_gate": "overlapping A+F regions sharing one full-top record, with one global state versus one reusable local kernel"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CAUGHT"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN"
+    }
+  ],
+  "stopped_before_imposing_newborn_independence": true
+}

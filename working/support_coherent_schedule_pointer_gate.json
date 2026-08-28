@@ -1,0 +1,322 @@
+{
+  "experiment": "coherent internal-qutrit pointer as the ternary colored schedule",
+  "verdict": "KINEMATIC POINTER PASS / CLASSICAL-RECORD PHASE RECOVERY FAIL. The equivariant copy pointer supplies an exact uniform ternary schedule for every sigma_s, preserves the colored Bell and merge cylinders, and commutes with the history cap. As a global isometric encoding it retains the phase. But the schedule algebra is block diagonal in lambda and cannot observe that coherence; classicalizing the durable record costs trace distance 2/3 at s=1. Actual controlled schedule use leaks further which-lambda information into published geometry records, so even coherent pointer erasure does not restore the phase. Full recovery exists only in the complete Stinespring dilation while erasing/reversing the durable schedule and its outcomes, which is not the existing cap. The pointer therefore removes a second state parameter only if the schedule is promoted from a classical record to new quantum memory with a larger recovery algebra.",
+  "pointer_kinematics": {
+    "isometry_residual": 0.0,
+    "S3_covariance_residual": 0.0,
+    "history_cap_naturality_residual": 0.0,
+    "family_rows": [
+      {
+        "s": 0.0,
+        "schedule_probabilities": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "schedule_uniformity_residual": 5.551115123125783e-17,
+        "global_copy_decode_residual": 0.0,
+        "phase_reduced_s": 0.33333333333333337,
+        "copied_vs_classicalized_trace_distance": 0.3333333333333333,
+        "decoded_after_classicalization_s": 0.33333333333333337
+      },
+      {
+        "s": 0.3333333333333333,
+        "schedule_probabilities": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "schedule_uniformity_residual": 5.551115123125783e-17,
+        "global_copy_decode_residual": 0.0,
+        "phase_reduced_s": 0.33333333333333337,
+        "copied_vs_classicalized_trace_distance": 2.7755575615628914e-17,
+        "decoded_after_classicalization_s": 0.33333333333333337
+      },
+      {
+        "s": 0.5,
+        "schedule_probabilities": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "schedule_uniformity_residual": 5.551115123125783e-17,
+        "global_copy_decode_residual": 0.0,
+        "phase_reduced_s": 0.33333333333333337,
+        "copied_vs_classicalized_trace_distance": 0.16666666666666666,
+        "decoded_after_classicalization_s": 0.33333333333333337
+      },
+      {
+        "s": 0.71,
+        "schedule_probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "schedule_uniformity_residual": 0.0,
+        "global_copy_decode_residual": 0.0,
+        "phase_reduced_s": 0.3333333333333333,
+        "copied_vs_classicalized_trace_distance": 0.3766666666666667,
+        "decoded_after_classicalization_s": 0.3333333333333333
+      },
+      {
+        "s": 1.0,
+        "schedule_probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "schedule_uniformity_residual": 0.0,
+        "global_copy_decode_residual": 0.0,
+        "phase_reduced_s": 0.3333333333333333,
+        "copied_vs_classicalized_trace_distance": 0.6666666666666666,
+        "decoded_after_classicalization_s": 0.3333333333333333
+      }
+    ],
+    "maximum_schedule_uniformity_residual": 5.551115123125783e-17,
+    "maximum_global_copy_decode_residual": 0.0
+  },
+  "colored_schedule": {
+    "palette_size": 3,
+    "mu": 0.3333333333333333,
+    "branch_normalization_residual": 0.0,
+    "uniform_resolution_residual": 1.734723475976807e-18,
+    "palette_permutation_covariance_residual": 0.0,
+    "branch_resolved_merge_residual": 0.0,
+    "unread_spectator_Bell_marginal_residual": 6.938893903907228e-18
+  },
+  "classical_record_obstruction": {
+    "schedule_algebra": "direct sum over lambda; all growth effects are block diagonal in the pointer",
+    "copied_and_dephased_restriction_residual": 0.0,
+    "coherent_pointer_classicalization_trace_distance": 0.6666666666666666,
+    "coherent_phase_reduced_trace_distance": 0.6666666666666667,
+    "record_erasing_inverse_copy_recovers_before_use_residual": 0.0,
+    "inverse_copy_preserves_durable_lambda_record": false
+  },
+  "controlled_schedule_use": {
+    "interpretation": "offdiagonal visibility is the overlap of the three branch Lueders instruments after published geometry records are unread",
+    "rows": [
+      {
+        "geometry_state": "maximally_mixed",
+        "visibility_matrix": [
+          [
+            [
+              0.9999999999999993,
+              0.0
+            ],
+            [
+              0.8181182980489481,
+              0.0
+            ],
+            [
+              0.8740616044129688,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.8181182980489479,
+              0.0
+            ],
+            [
+              1.0000000000000002,
+              0.0
+            ],
+            [
+              0.9349126183655463,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.8740616044129688,
+              0.0
+            ],
+            [
+              0.9349126183655463,
+              0.0
+            ],
+            [
+              1.0,
+              0.0
+            ]
+          ]
+        ],
+        "minimum_offdiagonal_visibility": 0.8181182980489479,
+        "maximum_offdiagonal_visibility": 0.9349126183655463,
+        "decoded_s_after_pointer_erasure": 0.9171316712949916,
+        "decoded_trace_distance_from_coherent": 0.08490761879224737
+      },
+      {
+        "geometry_state": "coherent_product",
+        "visibility_matrix": [
+          [
+            [
+              0.9999999999999953,
+              0.0
+            ],
+            [
+              0.353553393230408,
+              0.0
+            ],
+            [
+              0.5000000030214307,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.353553393230408,
+              0.0
+            ],
+            [
+              0.9999999999999999,
+              0.0
+            ],
+            [
+              0.7071067821878676,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.5000000030214307,
+              0.0
+            ],
+            [
+              0.7071067821878676,
+              0.0
+            ],
+            [
+              1.0,
+              0.0
+            ]
+          ]
+        ],
+        "minimum_offdiagonal_visibility": 0.353553393230408,
+        "maximum_offdiagonal_visibility": 0.7071067821878676,
+        "decoded_s_after_pointer_erasure": 0.6801467063199341,
+        "decoded_trace_distance_from_coherent": 0.32457317528015145
+      },
+      {
+        "geometry_state": "generic_product",
+        "visibility_matrix": [
+          [
+            [
+              0.9999999999999993,
+              2.168404344971009e-18
+            ],
+            [
+              0.7910466981068061,
+              2.730742308708692e-12
+            ],
+            [
+              0.8537910422883652,
+              -1.3010426069826053e-18
+            ]
+          ],
+          [
+            [
+              0.7910466981068061,
+              -2.7307446939534713e-12
+            ],
+            [
+              1.0000000000000002,
+              -3.903127820947816e-18
+            ],
+            [
+              0.9240081394104147,
+              -1.734723475976807e-18
+            ]
+          ],
+          [
+            [
+              0.8537910422883652,
+              6.505213034913027e-19
+            ],
+            [
+              0.9240081394104147,
+              -1.951563910473908e-18
+            ],
+            [
+              1.0,
+              0.0
+            ]
+          ]
+        ],
+        "minimum_offdiagonal_visibility": 0.7910466981068061,
+        "maximum_offdiagonal_visibility": 0.9240081394104147,
+        "decoded_s_after_pointer_erasure": 0.90418797329013,
+        "decoded_trace_distance_from_coherent": 0.09808859003159598
+      }
+    ],
+    "maximum_visibility_diagonal_residual": 4.6629367034256575e-15,
+    "minimum_offdiagonal_visibility": 0.353553393230408,
+    "maximum_offdiagonal_visibility": 0.9349126183655463,
+    "full_Stinespring_dilation_is_reversible": true,
+    "full_reversal_preserves_published_schedule_and_geometry_records": false,
+    "existing_history_cap_supplies_full_reversal": false
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "copy/cap tensor identities and the pointer-algebra conditional expectation decide the core claim"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "FLAG CAUGHT",
+      "note": "global Hilbert-space coherence is separated from coherence visible to the classical schedule algebra and existing cap"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG CAUGHT",
+      "note": "the copy pointer is the new durable schedule law already under test; a later nonclassical pointer recovery algebra is not assumed"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all six palette permutations, branch cylinders, cap order, and unread spectators are checked"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "classicalization costs trace distance 2/3 and the post-use recovery losses are reported for three geometry states"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "trivial reversibility of a complete Stinespring dilation is not counted as cap-accessible phase preservation"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "unit offdiagonal branch visibility or an existing record-preserving cap recovery would reverse the failure verdict"
+    }
+  ],
+  "tests": {
+    "copy_pointer_is_isometric_and_S3_equivariant": true,
+    "copy_pointer_commutes_with_certified_history_cap": true,
+    "pointer_diagonal_is_uniform_for_every_sigma_s": true,
+    "uniform_pointer_resolves_exact_ternary_colored_law": true,
+    "pointer_palette_is_fully_permutation_covariant": true,
+    "shared_pointer_closes_branch_resolved_component_merge": true,
+    "unread_ternary_spectators_preserve_local_Bell_marginal": true,
+    "global_copy_dilation_retains_phase_before_schedule_use": true,
+    "classical_schedule_algebra_cannot_see_pointer_coherence": true,
+    "making_lambda_a_classical_record_has_order_one_phase_cost": true,
+    "actual_controlled_schedule_use_leaks_phase_information": true,
+    "existing_cap_plus_pointer_erasure_does_not_fully_recover_phase_after_use": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "coherent_pointer_supplies_uniform_ternary_schedule": true,
+    "colored_Bell_refoliation_and_merge_kinematics_survive": true,
+    "copy_isometry_preserves_phase_globally_before_use": true,
+    "classical_schedule_record_preserves_operational_phase": false,
+    "existing_cap_recovers_phase_while_retaining_schedule": false,
+    "second_independent_state_coordinate_can_be_removed_kinematically": true,
+    "second_coordinate_removed_within_frozen_classical_record_architecture": false,
+    "required_upgrade_for_full_unification": "treat lambda and its geometry records as quantum memory and derive a larger record-aware recovery/cap algebra",
+    "recommended_next_step": "do not add that upgrade yet; first decide whether the programme needs the internal sigma phase to remain operational after it has supplied the schedule. If yes, lambda remains independent under the frozen laws. If no, adopt the recorded s=1/3 branch."
+  }
+}

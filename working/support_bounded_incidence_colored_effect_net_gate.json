@@ -1,0 +1,135 @@
+{
+  "experiment": "bounded-incidence colored all-depth effect net",
+  "verdict": "CONSTRUCTIVE ALL-DEPTH PASS. A fixed proper coloring of the support graph gives an exactly positive, normalized, restriction-consistent joint POVM at mu=1/k, where k is the palette size. Paths admit k=2 and the three-branch star admits k=3. This proves a scalable nonzero compatibility window for bounded incidence, but for a new colored scheduling law rather than the recursive Jordan refinement.",
+  "theorem": {
+    "construction": "choose one of k proper edge colors uniformly; sharply publish all disjoint supports of that color and publish fair independent records on every other support",
+    "single_record_strength": "mu=1/k",
+    "positivity_reason": "each branch is a product of commuting positive effects times positive fair-record scalars; the joint law is their convex sum",
+    "restriction_reason": "a fixed palette makes summing any forgotten record remove either one binary POVM factor or one fair factor exactly",
+    "bounded_incidence_offline_bound": "for a simple support graph of maximum incidence Delta, Vizing gives a proper edge palette k<=Delta+1, hence mu>=1/(Delta+1)",
+    "append_only_no_recolor_bound": "a greedy permanent coloring has at most 2(Delta-1) forbidden colors at a new edge, so k=2Delta-1 and mu>=1/(2Delta-1)",
+    "scope": "existence theorem for a colored contextual effect net; it neither proves recursive-Jordan positivity nor derives the coloring law"
+  },
+  "path_controls": [
+    {
+      "records": 1,
+      "tops": 2,
+      "same_color_commutator": 0.0,
+      "minimum_effect_eigenvalue": 0.24999999999999994,
+      "normalization_residual": 0.0,
+      "single_record_marginal_residual": 0.0
+    },
+    {
+      "records": 2,
+      "tops": 3,
+      "same_color_commutator": 0.0,
+      "minimum_effect_eigenvalue": 0.004735436776138588,
+      "normalization_residual": 0.0,
+      "single_record_marginal_residual": 0.0
+    },
+    {
+      "records": 3,
+      "tops": 4,
+      "same_color_commutator": 0.0,
+      "minimum_effect_eigenvalue": 0.0012435852143094176,
+      "normalization_residual": 0.0,
+      "single_record_marginal_residual": 0.0
+    },
+    {
+      "records": 4,
+      "tops": 5,
+      "same_color_commutator": 0.0,
+      "minimum_effect_eigenvalue": -2.0688894337012348e-16,
+      "normalization_residual": 0.0,
+      "single_record_marginal_residual": 0.0
+    }
+  ],
+  "branching_star": {
+    "leaves": 3,
+    "palette_size": 3,
+    "mu": 0.3333333333333333,
+    "minimum_effect_eigenvalue": 0.0035485151688081917
+  },
+  "geometry_feedback": {
+    "path_mu": 0.5,
+    "path_maximum_whole_geometry_TV": 0.027848694925203227,
+    "path_same_s_whole_geometry_TV": 0.0020051060346146523,
+    "star_mu": 0.3333333333333333,
+    "star_maximum_whole_geometry_TV": 0.01856579661680215
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "positivity, normalization, marginals, and restriction follow algebraically from the color mixture"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the outputs are one binary record per anchored bridge support with explicit fair records when unread"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "proper coloring and uniform scheduling are named new durable decoration/dynamics, not derived from CST"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "fixed-palette restriction and label/reflection/leaf covariance are tested; recoloring under restriction is forbidden"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the exact strengths 1/k and retained geometry TVs are reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "this is correctly described as randomized compatible scheduling, not spontaneous quantum dynamical selection"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "unbounded incidence drives the guaranteed strength to zero; failure of fixed-palette covariance or restriction would reject the construction"
+    }
+  ],
+  "residuals": {
+    "maximum_same_color_path_commutator": 0.0,
+    "minimum_tested_path_effect_eigenvalue": -2.0688894337012348e-16,
+    "maximum_path_normalization": 0.0,
+    "maximum_path_mu_one_half_marginal": 0.0,
+    "path_append_restriction": 0.0,
+    "path_label_invariance": 0.0,
+    "path_reflection_covariance": 0.0,
+    "colored_vs_recursive_Jordan": 0.005467189462148886,
+    "star_minimum_effect_eigenvalue": 0.0035485151688081917,
+    "star_normalization": 0.0,
+    "star_mu_one_third_marginal": 0.0,
+    "star_label_invariance": 0.0,
+    "star_leaf_permutation_covariance": 0.0,
+    "path_retained_maximum_whole_geometry_TV": 0.027848694925203227,
+    "path_retained_same_s_whole_geometry_TV": 0.0020051060346146523,
+    "star_retained_maximum_whole_geometry_TV": 0.01856579661680215
+  },
+  "tests": {
+    "path_color_classes_are_commuting": true,
+    "colored_path_effects_are_positive_and_normalized": true,
+    "every_path_record_has_exact_mu_one_half_marginal": true,
+    "fixed_palette_path_law_is_append_restriction_consistent": true,
+    "path_law_is_label_and_reflection_covariant": true,
+    "colored_law_is_distinct_from_recursive_Jordan_law": true,
+    "three_branch_star_has_positive_normalized_mu_one_third_law": true,
+    "star_law_is_label_and_leaf_permutation_covariant": true,
+    "nonzero_noncommutative_geometry_signal_survives_coloring": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "uniform_nonzero_path_effect_net_proved": true,
+    "uniform_nonzero_bounded_incidence_effect_net_proved": true,
+    "recursive_Jordan_uniform_positivity_proved": false,
+    "smallest_branching_support_has_compatible_effect_net": true,
+    "new_durable_coloring_decoration_required": true,
+    "next_required_gate": "test whether the permanent support coloring can be generated covariantly by append-only CST growth and whether its color schedule satisfies register-aware Bell causality"
+  }
+}

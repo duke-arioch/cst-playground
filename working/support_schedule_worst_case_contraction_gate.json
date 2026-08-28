@@ -1,0 +1,341 @@
+{
+  "experiment": "worst-case schedule contraction and invariant dark-sector census",
+  "verdict": "UNIFORM ALL-STATE CONTRACTION FAIL / INVARIANT DARK SECTORS FOUND / ACTIVITY-CONDITIONAL EINSELECTION PASS. The numerical radius of every pairwise schedule-overlap operator is one on both the minimal path and star. Each pair has a large dark subspace, and all three schedule values share a common 36-dimensional dark space. This space is exactly the joint kernel of the bridge observables and contains label-invariant states (dimensions 7 on the path and 4 on the star). On those states all schedule branches have identical dilations and published distributions: V=1 and D_record=0. Thus there is no state-independent contraction coefficient below one. This does not weaken read/unread complementarity: the dark states preserve coherence precisely because the schedule reads no bridge signal. Whenever D_record is bounded below by delta on each use, the existing theorem gives |V|<=sqrt(1-delta^2), hence exponential einselection. Nonzero activity without a quantitative lower bound is insufficient because states can approach the dark sector continuously.",
+  "analytical_classification": {
+    "worst_case_coefficient": "sup_rho |Tr(rho A_ab)| = numerical radius w(A_ab)",
+    "dark_condition": "W_a |psi> = exp(i theta) W_b |psi>",
+    "common_dark_mechanism": "O_edge |psi>=0 for every colored bridge read, so every sharp/fair branch acts identically",
+    "activity_conditioned_rate": "D_record>=delta implies |V|<=sqrt(1-delta^2); after n uses |V_total|<=(1-delta^2)^(n/2)",
+    "scope": "path and first branching star already counterexample any universal all-state contraction theorem"
+  },
+  "contexts": [
+    {
+      "context": "path_010",
+      "dimension": 81,
+      "sites": 4,
+      "colors": [
+        0,
+        1,
+        0
+      ],
+      "invariant_subspace_dimension": 14,
+      "invariant_projector_residual": 2.7755575615628914e-17,
+      "pair_rows": [
+        {
+          "schedule_pair": [
+            0,
+            1
+          ],
+          "numerical_radius": 1.0000000000000033,
+          "maximizing_phase": 6.283185292042769,
+          "operator_norm": 1.0000000000000009,
+          "overlap_hermiticity_residual": 0.009066525249592464,
+          "dark_subspace_dimension": 36,
+          "invariant_dark_subspace_dimension": 7,
+          "minimum_gram_eigenvalue": -3.306292554117674e-15
+        },
+        {
+          "schedule_pair": [
+            0,
+            2
+          ],
+          "numerical_radius": 1.0000000000000024,
+          "maximizing_phase": 1.4839182312320437e-08,
+          "operator_norm": 1.0000000000000004,
+          "overlap_hermiticity_residual": 6.938893903907228e-17,
+          "dark_subspace_dimension": 49,
+          "invariant_dark_subspace_dimension": 10,
+          "minimum_gram_eigenvalue": -2.752766964423539e-15
+        },
+        {
+          "schedule_pair": [
+            1,
+            2
+          ],
+          "numerical_radius": 1.000000000000003,
+          "maximizing_phase": 1.62220509066239e-08,
+          "operator_norm": 1.0000000000000013,
+          "overlap_hermiticity_residual": 1.1796119636642288e-16,
+          "dark_subspace_dimension": 63,
+          "invariant_dark_subspace_dimension": 10,
+          "minimum_gram_eigenvalue": -3.9672083657543415e-15
+        }
+      ],
+      "common_dark_subspace_dimension": 36,
+      "invariant_common_dark_subspace_dimension": 7,
+      "joint_bridge_kernel_dimension": 36,
+      "common_dark_equals_joint_bridge_kernel_by_dimension": true,
+      "witness_invariance_residual": 6.13896065250564e-16,
+      "witness_bridge_observable_norms": [
+        5.981981388250946e-16,
+        7.545172629172392e-16,
+        6.072921072666857e-16
+      ],
+      "witness_pair_rows": [
+        {
+          "schedule_pair": [
+            0,
+            1
+          ],
+          "visibility": 1.0000000000000002,
+          "record_distinguishability": 6.938893903907228e-17,
+          "record_distribution_residual": 4.163336342344337e-17,
+          "full_output_vector_residual": 0.0
+        },
+        {
+          "schedule_pair": [
+            0,
+            2
+          ],
+          "visibility": 1.0,
+          "record_distinguishability": 6.938893903907228e-17,
+          "record_distribution_residual": 2.7755575615628914e-17,
+          "full_output_vector_residual": 0.0
+        },
+        {
+          "schedule_pair": [
+            1,
+            2
+          ],
+          "visibility": 1.0,
+          "record_distinguishability": 1.1102230246251565e-16,
+          "record_distribution_residual": 2.7755575615628914e-17,
+          "full_output_vector_residual": 0.0
+        }
+      ]
+    },
+    {
+      "context": "star_012",
+      "dimension": 81,
+      "sites": 4,
+      "colors": [
+        0,
+        1,
+        2
+      ],
+      "invariant_subspace_dimension": 14,
+      "invariant_projector_residual": 2.7755575615628914e-17,
+      "pair_rows": [
+        {
+          "schedule_pair": [
+            0,
+            1
+          ],
+          "numerical_radius": 1.0000000000000038,
+          "maximizing_phase": 1.6790926790093762e-08,
+          "operator_norm": 1.000000000000001,
+          "overlap_hermiticity_residual": 0.007148869834190684,
+          "dark_subspace_dimension": 48,
+          "invariant_dark_subspace_dimension": 7,
+          "minimum_gram_eigenvalue": -5.8509139846588606e-15
+        },
+        {
+          "schedule_pair": [
+            0,
+            2
+          ],
+          "numerical_radius": 1.0000000000000033,
+          "maximizing_phase": 6.283185302981742,
+          "operator_norm": 1.000000000000001,
+          "overlap_hermiticity_residual": 0.007148869876470886,
+          "dark_subspace_dimension": 48,
+          "invariant_dark_subspace_dimension": 7,
+          "minimum_gram_eigenvalue": -4.628653812632665e-15
+        },
+        {
+          "schedule_pair": [
+            1,
+            2
+          ],
+          "numerical_radius": 1.0000000000000038,
+          "maximizing_phase": 8.737343985850713e-14,
+          "operator_norm": 1.0000000000000007,
+          "overlap_hermiticity_residual": 0.007148869960608809,
+          "dark_subspace_dimension": 48,
+          "invariant_dark_subspace_dimension": 7,
+          "minimum_gram_eigenvalue": -4.092488241335472e-15
+        }
+      ],
+      "common_dark_subspace_dimension": 36,
+      "invariant_common_dark_subspace_dimension": 4,
+      "joint_bridge_kernel_dimension": 36,
+      "common_dark_equals_joint_bridge_kernel_by_dimension": true,
+      "witness_invariance_residual": 7.801428772294056e-16,
+      "witness_bridge_observable_norms": [
+        9.224165279267064e-16,
+        1.0271177135704764e-15,
+        7.727295972179086e-16
+      ],
+      "witness_pair_rows": [
+        {
+          "schedule_pair": [
+            0,
+            1
+          ],
+          "visibility": 1.0000000000000007,
+          "record_distinguishability": 0.0,
+          "record_distribution_residual": 0.0,
+          "full_output_vector_residual": 0.0
+        },
+        {
+          "schedule_pair": [
+            0,
+            2
+          ],
+          "visibility": 1.0000000000000007,
+          "record_distinguishability": 5.551115123125783e-17,
+          "record_distribution_residual": 2.7755575615628914e-17,
+          "full_output_vector_residual": 0.0
+        },
+        {
+          "schedule_pair": [
+            1,
+            2
+          ],
+          "visibility": 1.0000000000000004,
+          "record_distinguishability": 5.551115123125783e-17,
+          "record_distribution_residual": 2.7755575615628914e-17,
+          "full_output_vector_residual": 0.0
+        }
+      ]
+    }
+  ],
+  "near_dark_activity_sequence": [
+    {
+      "active_fraction": 0.0,
+      "visibility": 1.0,
+      "record_distinguishability": 6.938893903907228e-17,
+      "complementarity_gap": -4.8148248609680896e-33
+    },
+    {
+      "active_fraction": 1e-06,
+      "visibility": 0.9999993535533935,
+      "record_distinguishability": 7.071067812114418e-07,
+      "complementarity_gap": 1.2928922950461854e-06
+    },
+    {
+      "active_fraction": 0.0001,
+      "visibility": 0.9999353553393233,
+      "record_distinguishability": 7.071067811860454e-05,
+      "complementarity_gap": 0.00012928014242116496
+    },
+    {
+      "active_fraction": 0.01,
+      "visibility": 0.9935355339323042,
+      "record_distinguishability": 0.00707106781186552,
+      "complementarity_gap": 0.01283714281385117
+    },
+    {
+      "active_fraction": 0.1,
+      "visibility": 0.9353553393230409,
+      "record_distinguishability": 0.07071067811865475,
+      "complementarity_gap": 0.12011038919987893
+    },
+    {
+      "active_fraction": 0.5,
+      "visibility": 0.6767766966152041,
+      "record_distinguishability": 0.35355339059327384,
+      "complementarity_gap": 0.41697330291861195
+    },
+    {
+      "active_fraction": 1.0,
+      "visibility": 0.353553393230408,
+      "record_distinguishability": 0.7071067811865477,
+      "complementarity_gap": 0.3749999981352643
+    }
+  ],
+  "activity_conditioned_rate_examples": [
+    {
+      "record_distinguishability_floor": 0.05,
+      "per_use_visibility_bound": 0.998749217771909,
+      "ten_use_visibility_bound": 0.9875623439452149,
+      "hundred_use_visibility_bound": 0.8823587930030046
+    },
+    {
+      "record_distinguishability_floor": 0.1,
+      "per_use_visibility_bound": 0.99498743710662,
+      "ten_use_visibility_bound": 0.9509900499000001,
+      "hundred_use_visibility_bound": 0.6050060671375372
+    },
+    {
+      "record_distinguishability_floor": 0.25,
+      "per_use_visibility_bound": 0.9682458365518543,
+      "ten_use_visibility_bound": 0.7241964340209963,
+      "hundred_use_visibility_bound": 0.03967928337324786
+    },
+    {
+      "record_distinguishability_floor": 0.5,
+      "per_use_visibility_bound": 0.8660254037844386,
+      "ten_use_visibility_bound": 0.23730468749999986,
+      "hundred_use_visibility_bound": 5.663216564269343e-07
+    }
+  ],
+  "summary": {
+    "minimum_pair_dark_dimension": 36,
+    "minimum_pair_invariant_dark_dimension": 7,
+    "minimum_common_dark_dimension": 36,
+    "minimum_invariant_common_dark_dimension": 4,
+    "maximum_numerical_radius_residual_from_one": 3.774758283725532e-15,
+    "maximum_dark_record_distinguishability": 1.1102230246251565e-16,
+    "maximum_dark_bridge_observable_norm": 1.0271177135704764e-15
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "numerical radius and the joint bridge kernel decide the state-independent question without long simulation"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "contraction uses the full pairwise dilation overlap while activity uses only published-record distinguishability"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "no activity floor is assumed; its necessity is the result"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "both path and star dark spaces contain exact global-label-invariant states"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "common dark dimensions are 36 of 81, not isolated numerical vectors"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "dark preservation is identified with zero bridge signal, not a new protected quantum phase"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "w(A)<1 or absence of invariant common kernels would have established uniform contraction"
+    }
+  ],
+  "tests": {
+    "state_independent_numerical_radius_is_one_for_every_schedule_pair": true,
+    "every_pair_has_a_nonzero_dark_subspace": true,
+    "every_pair_has_label_invariant_dark_states": true,
+    "all_three_schedule_values_share_a_common_dark_subspace": true,
+    "common_dark_subspace_contains_label_invariant_states": true,
+    "common_dark_space_matches_joint_kernel_of_bridge_reads": true,
+    "dark_states_have_unit_visibility_and_zero_published_distinguishability": true,
+    "arbitrarily_weak_nonzero_activity_has_no_uniform_contraction_gap": true,
+    "activity_conditioned_complementarity_bound_remains_positive": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "uniform_state_independent_einselection_theorem": false,
+    "decoherence_free_geometry_sectors_exist": true,
+    "dark_sectors_are_physically_label_invariant": true,
+    "dark_sectors_carry_nonzero_schedule_signal": false,
+    "activity_conditioned_einselection_theorem": true,
+    "new_required_input_for_uniform_rate": "a lower bound delta on published which-schedule distinguishability per effective use",
+    "architectural_consequence": "the recorded endpoint is dynamically selected along persistently active geometry histories, while bridge-dark histories retain schedule coherence because no geometry read occurs",
+    "recommended_next_step": "classify whether CST growth almost surely leaves the common dark kernel and supplies a positive long-run activity rate; this is a dynamical recurrence/ergodicity question, not another local operator-algebra gate"
+  }
+}

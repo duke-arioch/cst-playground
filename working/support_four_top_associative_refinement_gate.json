@@ -1,0 +1,150 @@
+{
+  "experiment": "four-top associativity and common-refinement gate",
+  "verdict": "EFFECT-LEVEL PASS / INSTRUMENT-LEVEL FAIL. The two recursive Jordan groupings agree exactly because the disjoint outer bridge effects commute. Their common eight-outcome POVM is positive in a nonzero window and has both overlapping three-top laws as exact marginals. However, its global Lueder update does not marginalize to either three-top Lueder instrument, and the effect marginals do not uniquely select a refinement.",
+  "construction": {
+    "binary_effect": "F_i^a=(I+a mu C_i)/2",
+    "three_top_law": "G_ab=F_a Jordan F_b",
+    "left_grouping": "H_abc=(F12_a Jordan F23_b) Jordan F34_c",
+    "right_grouping": "H_abc=F12_a Jordan (F23_b Jordan F34_c)",
+    "associator_reason": "the Jordan associator is proportional to a double commutator with [F12_a,F34_c], which vanishes by disjoint support",
+    "grouping_scan": [
+      {
+        "mu": 0.0,
+        "left_vs_right_max_residual": 0.0
+      },
+      {
+        "mu": 0.1,
+        "left_vs_right_max_residual": 2.7755575615628914e-17
+      },
+      {
+        "mu": 0.35,
+        "left_vs_right_max_residual": 2.7755575615628914e-17
+      },
+      {
+        "mu": 0.6,
+        "left_vs_right_max_residual": 2.7755575615628914e-17
+      },
+      {
+        "mu": 0.75,
+        "left_vs_right_max_residual": 1.3877787807814457e-17
+      },
+      {
+        "mu": 1.0,
+        "left_vs_right_max_residual": 2.7755575615628914e-17
+      }
+    ]
+  },
+  "positivity": {
+    "three_top_threshold": 0.8460889686788607,
+    "four_top_recursive_threshold": 0.7832705240523664,
+    "representative_mu": 0.7754378188118427,
+    "minimum_eigenvalue": 0.000380271030262962,
+    "threshold_retention_fraction": 0.9257543273202307
+  },
+  "instrument_witnesses": {
+    "context123": {
+      "state": "coherent_uniform",
+      "outcome": [
+        1,
+        1
+      ],
+      "unnormalized_branch_trace_distance": 0.03682142294169982
+    },
+    "context234": {
+      "state": "coherent_uniform",
+      "outcome": [
+        1,
+        1
+      ],
+      "unnormalized_branch_trace_distance": 0.036821422941699294
+    },
+    "classification": "witness-level refutation, not a full superoperator norm"
+  },
+  "nonuniqueness_control": {
+    "fully_symmetric_formula": "average over all six ordered triple products",
+    "positivity_threshold": 0.7612626997359491,
+    "difference_from_recursive_at_representative": 0.00025440224238892917,
+    "note": "recursive associativity selects a coherent candidate, but the two three-top marginals alone do not force it"
+  },
+  "geometry_feedback": {
+    "pair_signal_retention_fraction": 0.7754378188118427,
+    "retained_maximum_whole_geometry_TV": 0.043189862499112046,
+    "retained_same_s_whole_geometry_TV": 0.003109670099936098
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the Jordan associator reduces to disjoint-support commutativity before numerical diagonalization"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the three adjacent pair supports and both overlapping contexts are explicit"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the recursive four-top rule is an explicit candidate, not claimed unique or derived from the marginals"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "both parenthesizations and a distinct fully symmetrized common refinement are compared"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "positivity thresholds, signal retention, geometry TV, and update mismatch are reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "effect-level gluing is kept separate from state-update instrument gluing"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "zero positivity window, grouping dependence, or failed marginals would reverse the effect-level pass"
+    }
+  ],
+  "residuals": {
+    "maximum_left_vs_right_grouping_residual": 2.7755575615628914e-17,
+    "recursive_positivity_threshold": 0.7832705240523664,
+    "three_top_positivity_threshold": 0.8460889686788607,
+    "threshold_retention_from_three_to_four_tops": 0.9257543273202307,
+    "representative_mu": 0.7754378188118427,
+    "representative_minimum_effect_eigenvalue": 0.000380271030262962,
+    "normalization": 2.220446049250313e-16,
+    "context123_effect_marginal": 5.551115123125783e-17,
+    "context234_effect_marginal": 5.551115123125783e-17,
+    "label_invariance": 5.551115123125783e-17,
+    "reflection_covariance": 2.7755575615628914e-17,
+    "context123_Lueder_marginal_witness": 0.03682142294169982,
+    "context234_Lueder_marginal_witness": 0.036821422941699294,
+    "fully_symmetric_alternative_threshold": 0.7612626997359491,
+    "recursive_vs_fully_symmetric_refinement": 0.00025440224238892917,
+    "fully_symmetric_minimum_eigenvalue_at_representative": -0.0007966877310208582,
+    "retained_maximum_whole_geometry_TV": 0.043189862499112046,
+    "retained_same_s_whole_geometry_TV": 0.003109670099936098
+  },
+  "tests": {
+    "recursive_Jordan_groupings_agree_on_the_four_top_chain": true,
+    "recursive_refinement_has_nonzero_positivity_window": true,
+    "representative_refinement_is_positive_and_normalized": true,
+    "four_top_refinement_has_both_three_top_effect_marginals": true,
+    "four_top_refinement_is_label_and_reflection_covariant": true,
+    "nonzero_geometry_signal_survives_four_top_refinement": true,
+    "global_Lueder_update_does_not_reproduce_context_Lueder_instruments": true,
+    "common_refinement_is_not_fixed_by_marginals_alone": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "four_top_effect_common_refinement_exists": true,
+    "recursive_effect_grouping_is_associative_here": true,
+    "four_top_refinement_is_unique_from_marginals": false,
+    "three_top_Lueder_instruments_glue": false,
+    "nonzero_geometry_signal_survives": true,
+    "next_required_gate": "five-top pentagon/coherence for the recursive effect net, while treating state update as global/contextual rather than reusable Lueder collapse"
+  }
+}

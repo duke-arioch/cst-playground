@@ -1,0 +1,228 @@
+{
+  "gate": "genuine_overlapping_support_cap_derivability",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Subgroup-averaging projectors and their six-by-six overlap matrix decide the gate."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Both caps are canonical natural-order folds of specified past-closed support subcausets."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "The gluing is an explicit test geometry and the conclusion is limited to the multiplicity/fold sector; no enlarged decoration carrier is presumed certified."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All 720 top orders are included; norms and principal angles are presentation-basis invariant."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The obstruction is the exact negative eigenvalue -1/5."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The mechanism is ordinary noncommutation of overlapping conditional expectations."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Commuting folds or a positive sharp four-outcome completion would reverse the result."
+    }
+  ],
+  "causal_gluing": {
+    "events": [
+      "root",
+      "m1",
+      "m2",
+      "m3",
+      "AL",
+      "F",
+      "P",
+      "Q",
+      "R",
+      "AR"
+    ],
+    "cover_edge_count": 18,
+    "left_region": [
+      "AL",
+      "F",
+      "P",
+      "Q",
+      "R",
+      "m1",
+      "m2",
+      "m3",
+      "root"
+    ],
+    "right_region": [
+      "AR",
+      "F",
+      "P",
+      "Q",
+      "R",
+      "m1",
+      "m2",
+      "m3",
+      "root"
+    ],
+    "overlap_region": [
+      "F",
+      "P",
+      "Q",
+      "R",
+      "m1",
+      "m2",
+      "m3",
+      "root"
+    ],
+    "left_past_closed": true,
+    "right_past_closed": true,
+    "overlap_past_closed": true,
+    "left_is_original_nine_event_support_shape": true,
+    "right_is_original_nine_event_support_shape": true,
+    "conditioned_top_order_count": 720
+  },
+  "raw_fold_geometry": {
+    "natural_order_dimension": 720,
+    "left_fold_rank": 6,
+    "right_fold_rank": 6,
+    "union_fold_rank": 1,
+    "overlap_matrix_residual": 5.551115123125783e-17,
+    "nontrivial_principal_cosine": 0.2,
+    "nontrivial_principal_cosine_multiplicity": 5,
+    "intersection_dimension": 1,
+    "commutator_norm_exact": "2*sqrt(6)/25",
+    "commutator_operator_norm": 0.19595917942265428,
+    "union_fold_is_projector_intersection_residual": 1.0842021724855044e-18
+  },
+  "global_fold_induced_sharp_joint": {
+    "yes_yes_effect": "union fold projector",
+    "effect_completeness_residual": 0.0,
+    "left_marginal_residual": 0.0,
+    "right_marginal_residual": 0.0,
+    "effect_minimum_eigenvalues": {
+      "(1, 1)": -1.4395553971319251e-15,
+      "(1, -1)": -1.1302674075150672e-15,
+      "(-1, 1)": -1.9888677000221685e-15,
+      "(-1, -1)": -0.20000000000000023
+    },
+    "forced_no_no_minimum_exact": "-1/5",
+    "positive_joint_instrument": false
+  },
+  "causal_order_instruments": {
+    "left_then_right_completeness": 3.552713678800501e-15,
+    "right_then_left_completeness": 4.218847493575595e-15,
+    "left_first_left_marginal_residual": 6.938893903907228e-18,
+    "left_first_right_marginal_operator_disturbance": 0.19595917942265428,
+    "right_first_right_marginal_residual": 1.3877787807814457e-17,
+    "right_first_left_marginal_operator_disturbance": 0.19595917942265428,
+    "symmetric_order_left_marginal_operator_disturbance": 0.09797958971132721,
+    "symmetric_order_right_marginal_operator_disturbance": 0.09797958971132727,
+    "two_orders_joint_effect_difference_operator_norm": 0.19200000000000017
+  },
+  "unsharp_comparison": {
+    "family": "A_eta=(1-eta)I/2+eta P",
+    "threshold_exact": "5/(1+2*sqrt(6))",
+    "threshold_float": 0.8476042359926862,
+    "retained_sharp_signal_fraction": 0.8476042359926862,
+    "rows": [
+      {
+        "eta": 0.0,
+        "compatibility_left_side": 0.0,
+        "jointly_measurable": true,
+        "minimum_joint_effect_eigenvalue": 0.24999999999999922,
+        "joint_completeness_residual": 2.220446049250313e-16,
+        "left_marginal_residual": 1.1102230246251565e-16,
+        "right_marginal_residual": 1.1102230246251565e-16,
+        "reconstruction": {
+          "P_residual": 3.469446951953614e-18,
+          "Q_residual": 3.469446951953614e-18,
+          "outside_projector_residual": 2.4424906541753444e-15
+        }
+      },
+      {
+        "eta": 0.5,
+        "compatibility_left_side": 0.5898979485566356,
+        "jointly_measurable": true,
+        "minimum_joint_effect_eigenvalue": 0.062499999999999716,
+        "joint_completeness_residual": 1.1102230246251565e-16,
+        "left_marginal_residual": 5.551115123125783e-17,
+        "right_marginal_residual": 5.551115123125783e-17,
+        "reconstruction": {
+          "P_residual": 3.469446951953614e-18,
+          "Q_residual": 3.469446951953614e-18,
+          "outside_projector_residual": 2.4424906541753444e-15
+        }
+      },
+      {
+        "eta": 0.8476042359926862,
+        "compatibility_left_side": 1.0,
+        "jointly_measurable": true,
+        "minimum_joint_effect_eigenvalue": -7.136904604876229e-16,
+        "joint_completeness_residual": 3.469446951953614e-18,
+        "left_marginal_residual": 4.163336342344337e-17,
+        "right_marginal_residual": 4.163336342344337e-17,
+        "reconstruction": {
+          "P_residual": 3.469446951953614e-18,
+          "Q_residual": 3.469446951953614e-18,
+          "outside_projector_residual": 2.4424906541753444e-15
+        },
+        "joint_decoherence_kernel_rows": [
+          {
+            "tau": 0.0,
+            "minimum_joint_kernel_eigenvalue": 1.1222129049949958e-05,
+            "unread_CSG_diagonal_residual": 0.0,
+            "left_kernel_marginal_residual": 6.776263578034403e-20,
+            "right_kernel_marginal_residual": 6.776263578034403e-20
+          },
+          {
+            "tau": 0.5,
+            "minimum_joint_kernel_eigenvalue": 5.611064524974958e-06,
+            "unread_CSG_diagonal_residual": 2.541098841762901e-21,
+            "left_kernel_marginal_residual": 6.776263578034403e-20,
+            "right_kernel_marginal_residual": 6.776263578034403e-20
+          },
+          {
+            "tau": 1.0,
+            "minimum_joint_kernel_eigenvalue": -6.254412970325503e-19,
+            "unread_CSG_diagonal_residual": 5.082197683525802e-21,
+            "left_kernel_marginal_residual": 6.776263578034403e-20,
+            "right_kernel_marginal_residual": 6.776263578034403e-20
+          }
+        ]
+      },
+      {
+        "eta": 0.9,
+        "compatibility_left_side": 1.061816307401944,
+        "jointly_measurable": false
+      },
+      {
+        "eta": 1.0,
+        "compatibility_left_side": 1.1797958971132712,
+        "jointly_measurable": false
+      }
+    ],
+    "maximum_joint_kernel_negativity": 6.254412970325503e-19,
+    "eta_selected_by_raw_union_fold": false
+  },
+  "decision": {
+    "genuine_overlapping_support_completion_exists": true,
+    "raw_folds_select_local_sharp_effects": true,
+    "raw_union_fold_selects_sharp_yes_yes_intersection": true,
+    "raw_union_fold_completes_to_positive_sharp_joint_POVM": false,
+    "causal_order_selects_a_valid_sequential_instrument": true,
+    "unread_other_cap_preserves_local_sharp_marginal": false,
+    "compatible_unsharp_joint_POVM_exists": true,
+    "raw_append_and_fold_selects_eta": false,
+    "verdict": "The genuine two-cap completion confirms rather than removes the observer fork. Raw append-and-fold determines each local sharp fold and their global invariant intersection, but these data cannot form a positive sharp joint POVM. A chosen causal order gives a valid contextual sequential instrument; an order-free read requires an additional compatible unsharp observer law."
+  },
+  "scope_boundary": "This is exact for the DGC natural-order multiplicity sector and all resolved-newborn factors that tensor trivially. The 216-state enlarged decorated union carrier and its full associator covariance remain to be certified before claiming a complete decorated two-region functor."
+}

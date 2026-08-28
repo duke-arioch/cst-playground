@@ -1,0 +1,100 @@
+{
+  "experiment": "completed support-carrier commutant and reachability gate",
+  "verdict": "noncommutative covariant carrier algebra exists, but current Q_raw/K_t/cap operations leave it operationally inaccessible",
+  "completed_carrier_commutant": {
+    "carrier_dimension": 72,
+    "causal_generator_count": 3,
+    "associator_generator_count": 6,
+    "causal_group_order": 12,
+    "point_orbit_sizes": [
+      6,
+      6,
+      6,
+      6,
+      12,
+      12,
+      12,
+      12
+    ],
+    "ordered_pair_orbits": 480,
+    "rejected_pair_orbits": 420,
+    "complex_dimension": 60,
+    "hermitian_real_dimension": 60,
+    "diagonal_dimension": 8,
+    "offdiagonal_dimension": 52,
+    "witness_covariance_residual": 0.0,
+    "noncommutative_witness_commutator_norm": 1.0,
+    "algebra_is_noncommutative": true
+  },
+  "Q_raw_and_cylinder": {
+    "Q_raw_shape": [
+      72,
+      360
+    ],
+    "Q_raw_coisometry_residual": 0.0,
+    "witness_Q_intertwiner_residual": 0.0,
+    "canonical_lift_formula": "direct_sum_s U_s^* X U_s",
+    "normalized_face_restriction_preserves_lift": true
+  },
+  "reachability": {
+    "tested_visibility": 0.37,
+    "Kt_sector_internal_factorization_residual": 0.0,
+    "cap_outcome_probabilities": [
+      0.49599999999999994,
+      0.504
+    ],
+    "maximum_conditioned_internal_state_residual": 3.469446951953614e-18,
+    "existing_cap_populates_internal_coherence": false,
+    "coherence_only_commutant_directions_operationally_visible": false
+  },
+  "recovery_classification": {
+    "universal_quantum_recovery_dimension": 1,
+    "orbit_diagonal_payload_family_dimension": 7,
+    "diagonal_state_invisible_dimension": 52,
+    "witness_epsilon": 0.25,
+    "witness_effect_minimum_eigenvalue": 0.24999999999999997,
+    "witness_effect_maximum_eigenvalue": 0.75,
+    "maximum_diagonal_payload_shift": 0.0,
+    "maximum_coherent_probability_shift": 0.24999999999999967,
+    "selecting_witness_is_new_dynamics": true,
+    "preparing_detecting_coherence_is_new_state_or_transfer_law": true
+  },
+  "decision": {
+    "completed_carrier_commutant_is_scalar": false,
+    "noncommutative_memory_is_kinematically_allowed": true,
+    "noncommutative_memory_is_activated_by_existing_dynamics": false,
+    "quantum_bulk_backreaction_derived": false,
+    "frozen_architecture_remains_operationally_boundary_quantum": true
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "FLAG"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN"
+    }
+  ],
+  "stopped_before_installing_new_response_kernel": true
+}

@@ -1,0 +1,565 @@
+{
+  "experiment": "operational phase-response ledger",
+  "verdict": "the free boundary phase is operational rather than formal: P_plus separates the whole unbroken sigma_s family at one top, while the complete invariant response becomes locally complete for a generic D3/S3 phase first at three tops; current growth and caps remain phase-transparent",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "closed formulas and differential ranks replace a large simulation"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "only operators in the causal S3-by-top commutants count as intrinsic reads"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG CAUGHT",
+      "note": "raw qutrit entries, pointers, and scalar caps are excluded from the prediction set"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "responses are group-twirled states and invariant operator expectations"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "trace distances and optimal discrimination probabilities quantify every benchmark"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "phase dependence is boundary phenomenology, not misreported growth backreaction"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "failure of the 1,7,8 rank sequence or separation of the blind pair below three tops would reject the claim"
+    }
+  ],
+  "generic_local_identifiability": {
+    "phase_space": "D3/S3",
+    "generic_real_dimension": 8,
+    "rank_rows": [
+      {
+        "tops": 1,
+        "generic_differential_rank": 1,
+        "phase_dimension": 8,
+        "singular_values": [
+          1.0000000000057665,
+          3.9252311467094374e-11,
+          8.177564888977996e-13,
+          1.013490324081353e-16,
+          9.744520381096137e-33,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "tops": 2,
+        "generic_differential_rank": 7,
+        "phase_dimension": 8,
+        "singular_values": [
+          0.8316920259826197,
+          0.4728155861429923,
+          0.3455482683504378,
+          0.33433110721311987,
+          0.12350155062295902,
+          0.08732878392700967,
+          0.017390768496671212,
+          8.927868590596906e-12
+        ]
+      },
+      {
+        "tops": 3,
+        "generic_differential_rank": 8,
+        "phase_dimension": 8,
+        "singular_values": [
+          0.6149793279048482,
+          0.5045780150963369,
+          0.35843567468794485,
+          0.35080965678051107,
+          0.1356594166641884,
+          0.09643150066412072,
+          0.07499237848349023,
+          0.05348991923200374
+        ]
+      }
+    ],
+    "first_locally_complete_collective_depth": 3,
+    "global_injectivity_claimed": false,
+    "random_full_rank_controls": [
+      {
+        "control": 0,
+        "minimum_sigma_eigenvalue": 0.05275805300392819,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.9999999999910469,
+          0.3986449427174625,
+          0.3496457081823887
+        ]
+      },
+      {
+        "control": 1,
+        "minimum_sigma_eigenvalue": 0.05368333143783762,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.9999999999894117,
+          0.08864186463547732,
+          0.0844817447043111
+        ]
+      },
+      {
+        "control": 2,
+        "minimum_sigma_eigenvalue": 0.01814147157780695,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          1.0000000000155795,
+          0.2193695657869987,
+          0.24652508501495307
+        ]
+      },
+      {
+        "control": 3,
+        "minimum_sigma_eigenvalue": 0.0448478743957661,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.999999999994318,
+          0.12029867966273501,
+          0.1847307866958265
+        ]
+      },
+      {
+        "control": 4,
+        "minimum_sigma_eigenvalue": 0.006224869496934923,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          1.0000000000155795,
+          0.14413808989936241,
+          0.29816296366958905
+        ]
+      },
+      {
+        "control": 5,
+        "minimum_sigma_eigenvalue": 0.056914035719750004,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          1.0000000000024953,
+          0.21620607104345593,
+          0.18298097332860888
+        ]
+      },
+      {
+        "control": 6,
+        "minimum_sigma_eigenvalue": 0.06726683974127658,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.9999999999984066,
+          0.03286635212882576,
+          0.12886233006568532
+        ]
+      },
+      {
+        "control": 7,
+        "minimum_sigma_eigenvalue": 0.011755581575204748,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.999999999979598,
+          0.10362631121154339,
+          0.2597979558327206
+        ]
+      },
+      {
+        "control": 8,
+        "minimum_sigma_eigenvalue": 0.08235407441308784,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          1.0000000000009621,
+          0.011661138143414235,
+          0.06186875189153427
+        ]
+      },
+      {
+        "control": 9,
+        "minimum_sigma_eigenvalue": 0.06815390763825532,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.9999999999975892,
+          0.16793794708188997,
+          0.16214459952580806
+        ]
+      },
+      {
+        "control": 10,
+        "minimum_sigma_eigenvalue": 0.0056294210639315076,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          1.0000000000024956,
+          0.13596599649196853,
+          0.2938761915226932
+        ]
+      },
+      {
+        "control": 11,
+        "minimum_sigma_eigenvalue": 0.005113385236001189,
+        "ranks_n1_n2_n3": [
+          1,
+          7,
+          8
+        ],
+        "smallest_kept_singular_values_n1_n2_n3": [
+          0.9999999999959537,
+          0.1231134447318458,
+          0.1929618040219606
+        ]
+      }
+    ],
+    "all_random_controls_have_ranks_1_7_8": true
+  },
+  "two_top_blind_pair": {
+    "construction": "sigma_plus/minus=generic_sigma +/- 0.05 v_null",
+    "jacobian_null_residual": 8.927898845011051e-12,
+    "minimum_density_eigenvalue": 0.14372332210151248,
+    "minimum_single_copy_S3_orbit_trace_distance": 0.07150975003231116,
+    "response_rows": [
+      {
+        "tops": 1,
+        "max_entry_response_difference": 7.319145290755011e-14,
+        "trace_distance": 1.4635515431931148e-13
+      },
+      {
+        "tops": 2,
+        "max_entry_response_difference": 3.955322573570531e-14,
+        "trace_distance": 3.2781644312550835e-13
+      },
+      {
+        "tops": 3,
+        "max_entry_response_difference": 0.0005766754046147918,
+        "trace_distance": 0.014986612785023449
+      }
+    ],
+    "three_top_Helstrom_effect_rank": 15,
+    "three_top_Helstrom_effect_invariance_residual": 6.383782392213331e-15,
+    "three_top_Helstrom_response_minus": 0.5410815486205652,
+    "three_top_Helstrom_response_plus": 0.5560681614055887,
+    "three_top_Helstrom_gap": 0.014986612785023445,
+    "symmetric_three_cycle_response_minus": 0.25537452513655257,
+    "symmetric_three_cycle_response_plus": 0.2562417494293448,
+    "symmetric_three_cycle_gap": 0.0008672242927922347
+  },
+  "named_observables": {
+    "invariance_residuals": {
+      "P_plus": 0.0,
+      "E_equal_12": 0.0,
+      "Swap_12": 0.0,
+      "E_equal_123": 0.0,
+      "Symmetric_3_cycle": 0.0
+    },
+    "benchmark_rows": [
+      {
+        "phase": "standard_sector",
+        "P_plus": 1.1333526709715141e-16,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 0.5000000000000001,
+        "triple_equality": 0.11111111111111113,
+        "symmetric_cycle_Tr_sigma_cubed": 0.25,
+        "sigma_minimum_eigenvalue": 6.938893903907228e-17
+      },
+      {
+        "phase": "maximally_mixed",
+        "P_plus": 0.3333333333333335,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 0.33333333333333337,
+        "triple_equality": 0.11111111111111113,
+        "symmetric_cycle_Tr_sigma_cubed": 0.11111111111111113,
+        "sigma_minimum_eigenvalue": 0.33333333333333315
+      },
+      {
+        "phase": "coherent_uniform",
+        "P_plus": 1.0,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 1.0,
+        "triple_equality": 0.1111111111111111,
+        "symmetric_cycle_Tr_sigma_cubed": 0.9999999999999998,
+        "sigma_minimum_eigenvalue": 3.758795188811308e-17
+      },
+      {
+        "phase": "generic_phase",
+        "P_plus": 0.39794107206247786,
+        "pair_equality": 0.36232436337571633,
+        "swap_purity": 0.4590737886474292,
+        "triple_equality": 0.13991712685711769,
+        "symmetric_cycle_Tr_sigma_cubed": 0.25412403515687604,
+        "sigma_minimum_eigenvalue": 0.16261223706925254
+      }
+    ],
+    "unbroken_family_rows": [
+      {
+        "s": 0.0,
+        "P_plus": 1.1333526709715141e-16,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 0.5000000000000001,
+        "triple_equality": 0.11111111111111113,
+        "symmetric_cycle": 0.25,
+        "formula_residuals": {
+          "P_plus_equals_s": 1.1333526709715141e-16,
+          "pair_equality_equals_one_third": 5.551115123125783e-17,
+          "purity": 1.1102230246251565e-16,
+          "triple_equality_equals_one_ninth": 2.7755575615628914e-17,
+          "cubic": 0.0
+        }
+      },
+      {
+        "s": 0.3333333333333333,
+        "P_plus": 0.3333333333333335,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 0.33333333333333337,
+        "triple_equality": 0.11111111111111113,
+        "symmetric_cycle": 0.11111111111111113,
+        "formula_residuals": {
+          "P_plus_equals_s": 1.6653345369377348e-16,
+          "pair_equality_equals_one_third": 5.551115123125783e-17,
+          "purity": 0.0,
+          "triple_equality_equals_one_ninth": 2.7755575615628914e-17,
+          "cubic": 0.0
+        }
+      },
+      {
+        "s": 0.71,
+        "P_plus": 0.71,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 0.5461499999999999,
+        "triple_equality": 0.1111111111111111,
+        "symmetric_cycle": 0.36400824999999987,
+        "formula_residuals": {
+          "P_plus_equals_s": 0.0,
+          "pair_equality_equals_one_third": 5.551115123125783e-17,
+          "purity": 1.1102230246251565e-16,
+          "triple_equality_equals_one_ninth": 0.0,
+          "cubic": 5.551115123125783e-17
+        }
+      },
+      {
+        "s": 1.0,
+        "P_plus": 1.0,
+        "pair_equality": 0.33333333333333337,
+        "swap_purity": 1.0,
+        "triple_equality": 0.1111111111111111,
+        "symmetric_cycle": 0.9999999999999998,
+        "formula_residuals": {
+          "P_plus_equals_s": 0.0,
+          "pair_equality_equals_one_third": 5.551115123125783e-17,
+          "purity": 0.0,
+          "triple_equality_equals_one_ninth": 0.0,
+          "cubic": 2.220446049250313e-16
+        }
+      }
+    ]
+  },
+  "operational_distinguishability": [
+    {
+      "left": "standard_sector",
+      "right": "maximally_mixed",
+      "trace_distance_n1": 0.33333333333333326,
+      "optimal_equal_prior_success_n1": 0.6666666666666666,
+      "trace_distance_n2": 0.5555555555555556,
+      "optimal_equal_prior_success_n2": 0.7777777777777778,
+      "trace_distance_n3": 0.7037037037037036,
+      "optimal_equal_prior_success_n3": 0.8518518518518519
+    },
+    {
+      "left": "standard_sector",
+      "right": "coherent_uniform",
+      "trace_distance_n1": 0.9999999999999998,
+      "optimal_equal_prior_success_n1": 0.9999999999999999,
+      "trace_distance_n2": 1.0000000000000002,
+      "optimal_equal_prior_success_n2": 1.0,
+      "trace_distance_n3": 1.0,
+      "optimal_equal_prior_success_n3": 1.0
+    },
+    {
+      "left": "standard_sector",
+      "right": "generic_phase",
+      "trace_distance_n1": 0.3979410720624777,
+      "optimal_equal_prior_success_n1": 0.6989705360312388,
+      "trace_distance_n2": 0.6434233052684837,
+      "optimal_equal_prior_success_n2": 0.8217116526342418,
+      "trace_distance_n3": 0.7882367699470203,
+      "optimal_equal_prior_success_n3": 0.8941183849735101
+    },
+    {
+      "left": "maximally_mixed",
+      "right": "coherent_uniform",
+      "trace_distance_n1": 0.6666666666666665,
+      "optimal_equal_prior_success_n1": 0.8333333333333333,
+      "trace_distance_n2": 0.8888888888888888,
+      "optimal_equal_prior_success_n2": 0.9444444444444444,
+      "trace_distance_n3": 0.9629629629629625,
+      "optimal_equal_prior_success_n3": 0.9814814814814812
+    },
+    {
+      "left": "maximally_mixed",
+      "right": "generic_phase",
+      "trace_distance_n1": 0.0646077387291445,
+      "optimal_equal_prior_success_n1": 0.5323038693645723,
+      "trace_distance_n2": 0.14120247094604987,
+      "optimal_equal_prior_success_n2": 0.570601235473025,
+      "trace_distance_n3": 0.1669239491289989,
+      "optimal_equal_prior_success_n3": 0.5834619745644994
+    },
+    {
+      "left": "coherent_uniform",
+      "right": "generic_phase",
+      "trace_distance_n1": 0.6020589279375221,
+      "optimal_equal_prior_success_n1": 0.8010294639687611,
+      "trace_distance_n2": 0.8427476037208799,
+      "optimal_equal_prior_success_n2": 0.9213738018604399,
+      "trace_distance_n3": 0.937506343967931,
+      "optimal_equal_prior_success_n3": 0.9687531719839655
+    }
+  ],
+  "response_ledger": [
+    {
+      "read": "P_plus",
+      "minimum_tops": 1,
+      "status": "intrinsic",
+      "response": "Tr(sigma P_plus); equals s on sigma_s",
+      "separates": "the complete unbroken one-parameter family",
+      "scope": "collective boundary read, not a birth weight"
+    },
+    {
+      "read": "pair equality E12",
+      "minimum_tops": 2,
+      "status": "intrinsic",
+      "response": "sum_a sigma_aa^2",
+      "separates": "part of the diagonal classical shadow; blind to s on sigma_s",
+      "scope": "relational boundary read"
+    },
+    {
+      "read": "swap S12",
+      "minimum_tops": 2,
+      "status": "intrinsic",
+      "response": "Tr(sigma^2)",
+      "separates": "purity and part of the coherent phase",
+      "scope": "collective boundary read"
+    },
+    {
+      "read": "complete A2 commutant response",
+      "minimum_tops": 2,
+      "status": "intrinsic",
+      "response": "rho_2=(1/6) sum_g (P_g sigma P_g*)^tensor2",
+      "separates": "generic differential rank 7 of 8; one continuous direction remains",
+      "scope": "collective boundary tomography"
+    },
+    {
+      "read": "triple equality E123",
+      "minimum_tops": 3,
+      "status": "intrinsic",
+      "response": "sum_a sigma_aa^3",
+      "separates": "third diagonal moment; blind to s on sigma_s",
+      "scope": "relational boundary read"
+    },
+    {
+      "read": "symmetric three-cycle",
+      "minimum_tops": 3,
+      "status": "intrinsic",
+      "response": "Tr(sigma^3)",
+      "separates": "a cubic spectral coordinate",
+      "scope": "collective boundary read"
+    },
+    {
+      "read": "complete A3 commutant response",
+      "minimum_tops": 3,
+      "status": "intrinsic",
+      "response": "rho_3=(1/6) sum_g (P_g sigma P_g*)^tensor3",
+      "separates": "all eight generic phase directions locally",
+      "scope": "collective boundary tomography, not a proof of global injectivity"
+    },
+    {
+      "read": "history K_t, Q, and current caps",
+      "minimum_tops": 1,
+      "status": "intrinsic null response",
+      "response": "identity transport on sigma",
+      "separates": "no phases through growth probability or current cap conditioning",
+      "scope": "frozen dynamics"
+    },
+    {
+      "read": "named-label projectors",
+      "minimum_tops": 1,
+      "status": "excluded",
+      "response": "frame dependent",
+      "separates": "not a physical read without a retained reference frame",
+      "scope": "would smuggle in gauge/frame structure"
+    },
+    {
+      "read": "durable label pointer or scalar singlet cap",
+      "minimum_tops": 1,
+      "status": "new structure",
+      "response": "dephases sigma or projects onto P_plus",
+      "separates": "changes/selects the state rather than merely reading it",
+      "scope": "not in the frozen architecture"
+    }
+  ],
+  "frozen_dynamics": {
+    "Kt_sector_internal_factorization_residual": 0.0,
+    "growth_or_current_caps_select_phase": false,
+    "phase_dependence_is_currently_boundary_only": true
+  },
+  "decision": {
+    "remaining_phase_is_operationally_measurable": true,
+    "s_one_third_and_s_one_distinguishable_at_one_top": true,
+    "classical_equality_reads_distinguish_unbroken_s": false,
+    "generic_one_top_response_complete": false,
+    "generic_two_top_response_complete": false,
+    "generic_three_top_response_locally_complete": true,
+    "generic_three_top_response_globally_complete_proved": false,
+    "current_growth_dynamics_responds_to_phase": false,
+    "new_state_selection_axiom_installed": false
+  }
+}

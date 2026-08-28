@@ -1,0 +1,858 @@
+{
+  "experiment": "record-algebra complementarity for the ternary CST schedule",
+  "verdict": "STRICT RECORD-ALGEBRA COMPLEMENTARITY PASS / ENGLERT SATURATION ONLY IN THE FULL DILATION. For every tested schedule pair, support context, and pure or mixed geometry control, |V|<=B_record and B_record^2+D_record^2<=1, hence V^2+D_record^2<=1. The published classical record lies strictly below saturation; on the coherent path its gaps are 0.375, 0.268882, and 0.277778. Pure controls saturate V^2+D_full^2=1 only when D_full is allowed to use the complete quantum Stinespring output. That saturation is a general pure-state identity, not additional CST dynamics. The CST-specific content is the derived placement of geometry in the smaller record algebra and the resulting information deficit.",
+  "analytical_theorem": {
+    "visibility_bound": "|V| <= B_record by triangle inequality within each published outcome block",
+    "classical_bound": "B_record^2 + D_record^2 <= 1",
+    "record_complementarity": "V^2 + D_record^2 <= 1",
+    "full_pure_control": "D_full=sqrt(1-|V|^2) for the two conditional pure dilation states",
+    "scope": "D_record uses only the durable published outcome algebra; D_full additionally reads coherent postmeasurement geometry"
+  },
+  "coherent_path_exact_values": [
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.353553393230408,
+      "record_distinguishability_D": 0.7071067811865477,
+      "record_root_fidelity_B": 0.5443310539518169,
+      "V_leq_B_gap": 0.1907776607214089,
+      "record_fidelity_duality_gap": 0.20370370370370394,
+      "record_complementarity_gap": 0.3749999981352643,
+      "full_dilation_distinguishability_D": 0.9354143456967423,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.5000000030214307,
+      "record_distinguishability_D": 0.6936267430132541,
+      "record_root_fidelity_B": 0.6666666666666662,
+      "V_leq_B_gap": 0.16666666364523552,
+      "record_fidelity_duality_gap": 0.07443749693238139,
+      "record_complementarity_gap": 0.2688819383553945,
+      "full_dilation_distinguishability_D": 0.8660254020400149,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.7071067821878676,
+      "record_distinguishability_D": 0.4714045207910318,
+      "record_root_fidelity_B": 0.8164965809277258,
+      "V_leq_B_gap": 0.10938979873985821,
+      "record_fidelity_duality_gap": 0.11111111111111138,
+      "record_complementarity_gap": 0.2777777763616972,
+      "full_dilation_distinguishability_D": 0.7071067801852274,
+      "full_dilation_pure_duality_residual": 0.0
+    }
+  ],
+  "all_rows": [
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.353553393230408,
+      "record_distinguishability_D": 0.7071067811865477,
+      "record_root_fidelity_B": 0.5443310539518169,
+      "V_leq_B_gap": 0.1907776607214089,
+      "record_fidelity_duality_gap": 0.20370370370370394,
+      "record_complementarity_gap": 0.3749999981352643,
+      "full_dilation_distinguishability_D": 0.9354143456967423,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.5000000030214307,
+      "record_distinguishability_D": 0.6936267430132541,
+      "record_root_fidelity_B": 0.6666666666666662,
+      "V_leq_B_gap": 0.16666666364523552,
+      "record_fidelity_duality_gap": 0.07443749693238139,
+      "record_complementarity_gap": 0.2688819383553945,
+      "full_dilation_distinguishability_D": 0.8660254020400149,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.7071067821878676,
+      "record_distinguishability_D": 0.4714045207910318,
+      "record_root_fidelity_B": 0.8164965809277258,
+      "V_leq_B_gap": 0.10938979873985821,
+      "record_fidelity_duality_gap": 0.11111111111111138,
+      "record_complementarity_gap": 0.2777777763616972,
+      "full_dilation_distinguishability_D": 0.7071067801852274,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "raw_zero_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.7347716580242217,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.26522834197577827,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.4601106105643361,
+      "full_dilation_distinguishability_D": 0.6783145366010787,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "raw_zero_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8142696806021429,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.1857303193978571,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.3369648872520842,
+      "full_dilation_distinguishability_D": 0.58048676750817,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "raw_zero_product",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.9023689270621826,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.09763107293781736,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.1857303194726453,
+      "full_dilation_distinguishability_D": 0.4309644062711505,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_0",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.7997487271525533,
+      "record_distinguishability_D": 0.028512584010222525,
+      "record_root_fidelity_B": 0.9994062311094265,
+      "V_leq_B_gap": 0.1996575039568732,
+      "record_fidelity_duality_gap": 0.000374217772711557,
+      "record_complementarity_gap": 0.35958900597093085,
+      "full_dilation_distinguishability_D": 0.6003348843919291,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_0",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.851986440189882,
+      "record_distinguishability_D": 0.023506668221484187,
+      "record_root_fidelity_B": 0.9996660157152476,
+      "V_leq_B_gap": 0.1476795755253656,
+      "record_fidelity_duality_gap": 0.00011529357312735952,
+      "record_complementarity_gap": 0.27356654228169763,
+      "full_dilation_distinguishability_D": 0.5235638506739867,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_0",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.9364917610432523,
+      "record_distinguishability_D": 0.022790462962481883,
+      "record_root_fidelity_B": 0.9997401286012161,
+      "V_leq_B_gap": 0.06324836755796381,
+      "record_fidelity_duality_gap": 2.7006237972141984e-07,
+      "record_complementarity_gap": 0.1224637762960638,
+      "full_dilation_distinguishability_D": 0.35068957996796546,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_1",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.8473650427963433,
+      "record_distinguishability_D": 0.04673344281476083,
+      "record_root_fidelity_B": 0.9983350518863201,
+      "V_leq_B_gap": 0.15097000908997682,
+      "record_fidelity_duality_gap": 0.0011431094978180643,
+      "record_complementarity_gap": 0.2797884695694308,
+      "full_dilation_distinguishability_D": 0.531010813681559,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_1",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.9050246991806872,
+      "record_distinguishability_D": 0.03229282206064532,
+      "record_root_fidelity_B": 0.9993598869633451,
+      "V_leq_B_gap": 0.09433518778265793,
+      "record_fidelity_duality_gap": 0.00023698997196957162,
+      "record_complementarity_gap": 0.17988746751626622,
+      "full_dilation_distinguishability_D": 0.425359017622651,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_1",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.9362721367002114,
+      "record_distinguishability_D": 0.045229737601624465,
+      "record_root_fidelity_B": 0.9989745084924927,
+      "V_leq_B_gap": 0.06270237179228133,
+      "record_fidelity_duality_gap": 4.2022186708774376e-06,
+      "record_complementarity_gap": 0.12134875687530895,
+      "full_dilation_distinguishability_D": 0.35127551300769705,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_2",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.8249893423810954,
+      "record_distinguishability_D": 0.05115212602342867,
+      "record_root_fidelity_B": 0.9985216805234701,
+      "V_leq_B_gap": 0.17353233814237468,
+      "record_fidelity_duality_gap": 0.0003379135278683927,
+      "record_complementarity_gap": 0.31677604496089096,
+      "full_dilation_distinguishability_D": 0.5651482858132082,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_2",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8770117579205576,
+      "record_distinguishability_D": 0.01629617881272255,
+      "record_root_fidelity_B": 0.9998340352768798,
+      "V_leq_B_gap": 0.12282227735632212,
+      "record_fidelity_duality_gap": 6.633645805497639e-05,
+      "record_complementarity_gap": 0.230584811025197,
+      "full_dilation_distinguishability_D": 0.48046891311415063,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "seeded_random_pure_2",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.938691138266309,
+      "record_distinguishability_D": 0.05115212602342867,
+      "record_root_fidelity_B": 0.9986874274058429,
+      "V_leq_B_gap": 0.05999628913953392,
+      "record_fidelity_duality_gap": 6.88234478253124e-06,
+      "record_complementarity_gap": 0.11624240694358447,
+      "full_dilation_distinguishability_D": 0.3447592593974833,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "maximally_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.8181182980489481,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.1818817019510519,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.33068245039749256,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "maximally_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8740616044129688,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.12593839558703124,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.23601631169102688,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "maximally_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.9349126183655463,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.06508738163445371,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.12593839602087842,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "generic_product_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.7910466981068061,
+      "record_distinguishability_D": 0.05215560195851868,
+      "record_root_fidelity_B": 0.9981848805735365,
+      "V_leq_B_gap": 0.20713818246673044,
+      "record_fidelity_duality_gap": 0.0009067373787392508,
+      "record_complementarity_gap": 0.3715249145986642,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "generic_product_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8537910422883652,
+      "record_distinguishability_D": 0.03597938211263707,
+      "record_root_fidelity_B": 0.9987895540135558,
+      "V_leq_B_gap": 0.14499851172519063,
+      "record_fidelity_duality_gap": 0.0011249108561950866,
+      "record_complementarity_gap": 0.26974634017093985,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "generic_product_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.9240081394104147,
+      "record_distinguishability_D": 0.0347704013056791,
+      "record_root_fidelity_B": 0.999394593748413,
+      "V_leq_B_gap": 0.07538645433799829,
+      "record_fidelity_duality_gap": 1.4651794866262727e-06,
+      "record_complementarity_gap": 0.14499997749634563,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.5000000051591327,
+      "record_distinguishability_D": 0.4714045207910318,
+      "record_root_fidelity_B": 0.6666666666666663,
+      "V_leq_B_gap": 0.16666666150753362,
+      "record_fidelity_duality_gap": 0.3333333333333337,
+      "record_complementarity_gap": 0.527777772618645,
+      "full_dilation_distinguishability_D": 0.866025400805812,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.5000000036414448,
+      "record_distinguishability_D": 0.4714045207910318,
+      "record_root_fidelity_B": 0.6666666666666663,
+      "V_leq_B_gap": 0.16666666302522148,
+      "record_fidelity_duality_gap": 0.3333333333333337,
+      "record_complementarity_gap": 0.5277777741363329,
+      "full_dilation_distinguishability_D": 0.8660254016820496,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "coherent_product",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.5000000052264881,
+      "record_distinguishability_D": 0.4714045207910318,
+      "record_root_fidelity_B": 0.6666666666666663,
+      "V_leq_B_gap": 0.16666666144017817,
+      "record_fidelity_duality_gap": 0.3333333333333337,
+      "record_complementarity_gap": 0.5277777725512895,
+      "full_dilation_distinguishability_D": 0.8660254007669244,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "raw_zero_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.8142696816467023,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.18573031835329767,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.33696488555097803,
+      "full_dilation_distinguishability_D": 0.5804867660429288,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "raw_zero_product",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8142696816467028,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.18573031835329723,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.33696488555097737,
+      "full_dilation_distinguishability_D": 0.5804867660429283,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "raw_zero_product",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.8142696805273553,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.18573031947264473,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.33696488737387875,
+      "full_dilation_distinguishability_D": 0.5804867676130773,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_0",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.8554803052095161,
+      "record_distinguishability_D": 0.05091326440262428,
+      "record_root_fidelity_B": 0.9986993276097577,
+      "V_leq_B_gap": 0.14321902240024154,
+      "record_fidelity_duality_gap": 7.49253968644354e-06,
+      "record_complementarity_gap": 0.2655612869065016,
+      "full_dilation_distinguishability_D": 0.517835347768606,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_0",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8381937779994978,
+      "record_distinguishability_D": 0.04192049743354942,
+      "record_root_fidelity_B": 0.9991190289395507,
+      "V_leq_B_gap": 0.16092525094005294,
+      "record_fidelity_duality_gap": 3.837905812935751e-06,
+      "record_complementarity_gap": 0.29567386241785243,
+      "full_dilation_distinguishability_D": 0.5453725245398128,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_0",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.8143920229786834,
+      "record_distinguishability_D": 0.05091326440262428,
+      "record_root_fidelity_B": 0.9978202408955487,
+      "V_leq_B_gap": 0.18342821791686525,
+      "record_fidelity_duality_gap": 0.001762606367017733,
+      "record_complementarity_gap": 0.33417347241655604,
+      "full_dilation_distinguishability_D": 0.5803151151819911,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_1",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.935171767183438,
+      "record_distinguishability_D": 0.017765072625039846,
+      "record_root_fidelity_B": 0.9997439910127567,
+      "V_leq_B_gap": 0.06457222382931871,
+      "record_fidelity_duality_gap": 0.0001963546285121921,
+      "record_complementarity_gap": 0.12513816805763278,
+      "full_dilation_distinguishability_D": 0.3541945311026212,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_1",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.91582420509119,
+      "record_distinguishability_D": 0.01400993933036343,
+      "record_root_fidelity_B": 0.999898447768122,
+      "V_leq_B_gap": 0.08407424267693198,
+      "record_fidelity_duality_gap": 6.8157508597874e-06,
+      "record_complementarity_gap": 0.1610697469690495,
+      "full_dilation_distinguishability_D": 0.4015794135274989,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_1",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.9065528447959633,
+      "record_distinguishability_D": 0.017765072625039846,
+      "record_root_fidelity_B": 0.9998387500634498,
+      "V_leq_B_gap": 0.09328590526748648,
+      "record_fidelity_duality_gap": 6.876066185430678e-06,
+      "record_complementarity_gap": 0.17784634178697312,
+      "full_dilation_distinguishability_D": 0.42209233538687485,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_2",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.8529733806080605,
+      "record_distinguishability_D": 0.03205448027037197,
+      "record_root_fidelity_B": 0.9994538502025618,
+      "V_leq_B_gap": 0.14648046959450134,
+      "record_fidelity_duality_gap": 6.451160987142697e-05,
+      "record_complementarity_gap": 0.2714089222686531,
+      "full_dilation_distinguishability_D": 0.5219544156093104,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_2",
+      "pure_input": true,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8639668880477781,
+      "record_distinguishability_D": 0.008771698225093827,
+      "record_root_fidelity_B": 0.9999297661560224,
+      "V_leq_B_gap": 0.13596287810824426,
+      "record_fidelity_duality_gap": 6.352006541032625e-05,
+      "record_complementarity_gap": 0.253484273667286,
+      "full_dilation_distinguishability_D": 0.5035486236273893,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "seeded_random_pure_2",
+      "pure_input": true,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.8650937696387035,
+      "record_distinguishability_D": 0.03205448027037197,
+      "record_root_fidelity_B": 0.9994471386315874,
+      "V_leq_B_gap": 0.13435336899288386,
+      "record_fidelity_duality_gap": 7.79273757288766e-05,
+      "record_complementarity_gap": 0.25058528002689406,
+      "full_dilation_distinguishability_D": 0.5016101770621263,
+      "full_dilation_pure_duality_residual": 0.0
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "maximally_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.874591150992355,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.12540884900764504,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.23509031860586782,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "maximally_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8745911503699335,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.1254088496300665,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.23509031969459637,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "maximally_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.8745911505931666,
+      "record_distinguishability_D": 0.0,
+      "record_root_fidelity_B": 1.0,
+      "V_leq_B_gap": 0.1254088494068334,
+      "record_fidelity_duality_gap": 0.0,
+      "record_complementarity_gap": 0.23509031930412094,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "generic_product_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        1
+      ],
+      "visibility_V": 0.854999148540468,
+      "record_distinguishability_D": 0.03477040130567918,
+      "record_root_fidelity_B": 0.9987895540135557,
+      "V_leq_B_gap": 0.14379040547308775,
+      "record_fidelity_duality_gap": 0.0012104459864444805,
+      "record_complementarity_gap": 0.26776747518811683,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "generic_product_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        0,
+        2
+      ],
+      "visibility_V": 0.8549991480662451,
+      "record_distinguishability_D": 0.03477040130567918,
+      "record_root_fidelity_B": 0.9987895540135557,
+      "V_leq_B_gap": 0.14379040594731063,
+      "record_fidelity_duality_gap": 0.0012104459864444805,
+      "record_complementarity_gap": 0.26776747599903705,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "generic_product_mixed",
+      "pure_input": false,
+      "schedule_pair": [
+        1,
+        2
+      ],
+      "visibility_V": 0.8549991481293892,
+      "record_distinguishability_D": 0.034770401305679155,
+      "record_root_fidelity_B": 0.9987895540135558,
+      "V_leq_B_gap": 0.1437904058841667,
+      "record_fidelity_duality_gap": 0.0012104459864442604,
+      "record_complementarity_gap": 0.26776747589106087,
+      "full_dilation_distinguishability_D": null,
+      "full_dilation_pure_duality_residual": null
+    }
+  ],
+  "summary": {
+    "contexts": [
+      "path_010",
+      "star_012"
+    ],
+    "geometry_states": [
+      "coherent_product",
+      "raw_zero_product",
+      "seeded_random_pure_0",
+      "seeded_random_pure_1",
+      "seeded_random_pure_2",
+      "maximally_mixed",
+      "generic_product_mixed"
+    ],
+    "pairwise_rows": 42,
+    "branch_normalization_residual": 0.0,
+    "exact_value_residual": 3.0214306612208475e-09,
+    "minimum_V_leq_B_gap": 0.05999628913953392,
+    "minimum_record_fidelity_duality_gap": 0.0,
+    "minimum_record_complementarity_gap": 0.11624240694358447,
+    "maximum_record_complementarity_gap": 0.5277777741363329,
+    "maximum_full_pure_saturation_residual": 0.0
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the two inequalities prove the record-algebra relation before the finite census"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "D_record and D_full are defined on explicitly different algebras and never interchanged"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN WITH SCOPE",
+      "note": "the Lueders instrument is inherited from the coherent-pointer gate and is not claimed unique"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "both path and symmetric star, five pure controls, and two mixed controls are included"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the strict record gaps are order one and reported pairwise"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "full-dilation saturation is explicitly identified as the general pure-state identity"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "V>B_record, a negative classical gap, or equality of record and full distinguishability would reject the ledger"
+    }
+  ],
+  "tests": {
+    "every_conditional_schedule_instrument_is_normalized": true,
+    "coherent_path_values_match_exact_algebraic_numbers": true,
+    "instrument_visibility_never_exceeds_record_root_fidelity": true,
+    "classical_record_fidelity_and_TV_obey_duality_bound": true,
+    "record_algebra_visibility_and_distinguishability_obey_complementarity": true,
+    "published_record_is_strictly_below_saturation_on_coherent_path": true,
+    "full_quantum_dilation_saturates_for_all_pure_controls": true,
+    "record_and_full_dilation_distinguishability_are_not_conflated": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "read_unread_exclusivity_has_quantitative_record_bound": true,
+    "published_record_saturates_Englert_relation": false,
+    "complete_pure_dilation_saturates_Englert_relation": true,
+    "full_dilation_saturation_is_new_CST_dynamics": false,
+    "CST_specific_result": "geometry is confined to a strict subalgebra and therefore receives less which-schedule information than exists globally"
+  }
+}

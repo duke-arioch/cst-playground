@@ -1,0 +1,96 @@
+{
+  "gate": "resolved_append_relational_pair_anchor",
+  "resolved_newborn_value": {
+    "pure_top_group_order": 6,
+    "equivariant_deterministic_anchor_count": 0,
+    "unique_covariant_POVM": [
+      "I/3",
+      "I/3",
+      "I/3"
+    ],
+    "POVM_is_sharp": false,
+    "interpretation": "the resolved label carries no top-index representation; pure top covariance forces an uncorrelated uniform random pair outcome"
+  },
+  "retained_sector_anchor": {
+    "sector_register_dimension": 3,
+    "sector_meaning": "which full top was the resolved newborn",
+    "relational_rule": "sector s selects the complementary old pair",
+    "seed_pair": "A+F with G distinguished",
+    "seed_stabilizer_order": 12,
+    "seed_algebra": {
+      "dimension": 10,
+      "center_dimension": 4,
+      "matrix_sizes": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "formula": "2 M_1(C) + 2 M_2(C)"
+    },
+    "anchored_algebra_dimension": 10,
+    "maximum_transporter_ambiguity": 0.0,
+    "maximum_pair_support_residual": 1.1102230246251565e-16,
+    "maximum_joint_covariance_residual": 0.0,
+    "state_or_boundary_choice_required": false,
+    "commutes_with_inherited_PQR_associators": true
+  },
+  "Q_quotient_descent": {
+    "constraint_rank": 9,
+    "dimension": 1,
+    "maximum_Q_intertwining_residual": 4.807406715958911e-17,
+    "maximum_non_scalar_residual": 8.326672684688674e-17,
+    "constraint_residual": 1.249000902703301e-16
+  },
+  "summary": {
+    "resolved_value_equivariant_anchor_count": 0,
+    "retained_sector_anchor_exists": true,
+    "retained_anchor_algebra_dimension": 10,
+    "retained_anchor_wedderburn": "2 C + 2 M_2(C)",
+    "anchor_is_state_independent": true,
+    "current_Q_raw_retains_sector": false,
+    "descent_dimension": 1,
+    "noncommutative_anchor_descends_through_current_Q": false,
+    "fixed_point_gate_licensed_on_frozen_carrier": false,
+    "fixed_point_gate_licensed_if_sector_is_retained": true,
+    "minimal_frozen_continuation": "classify the collective A+F+G evaluation state",
+    "alternative_new_postulate": "retain a bounded S3 reference/provenance sector after reconvergence"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Finite equivariance and nullspace calculations decide the gate."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "FLAG",
+      "note": "The anchored observable is defined before Q_raw, not on its present output."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CAUGHT",
+      "note": "Retaining the sector after reconvergence modifies the law."
+    },
+    {
+      "check": "4. Physical vs algorithmic",
+      "status": "CLEAN",
+      "note": "Only jointly transformed relational sectors are used."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The algebra dimension falls exactly from ten to one."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The collective triple needs no new reference."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A non-scalar Q-intertwiner would reverse the conclusion."
+    }
+  ]
+}

@@ -1,0 +1,1355 @@
+{
+  "experiment": "large-depth path positivity scaling",
+  "verdict": "FINITE-DEPTH PASS / NONZERO-LIMIT EVIDENCE. Matrix-free recursion extends the positivity threshold tower beyond the dense five-top gate. Every exhaustive sign control remains positive inside the all-plus boundary, and conservative finite-size fits approach an order-one limit. This is strong evidence, not a proof, that the path effect window survives at infinite depth.",
+  "analytical_reduction": {
+    "scaled_effect": "K_n=2^n H_n",
+    "recursion": "K_n=K_(n-1)+mu*s_n {K_(n-1),C_n}/2",
+    "storage": "matrix-free batched tensor recursion",
+    "positivity_equivalence": "H_n positive iff K_n positive"
+  },
+  "validation": [
+    {
+      "records": 1,
+      "mu": 0.63,
+      "matrix_free_minimum": 0.3700000000000001,
+      "dense_minimum": 0.36999999999999966,
+      "agreement": 4.440892098500626e-16,
+      "Lanczos_residual": 3.2009291313835888e-16
+    },
+    {
+      "records": 3,
+      "mu": 0.71,
+      "matrix_free_minimum": 0.03295546407371529,
+      "dense_minimum": 0.03295546407371582,
+      "agreement": 5.342948306008566e-16,
+      "Lanczos_residual": 1.7190169777508523e-12
+    },
+    {
+      "records": 4,
+      "mu": 0.748,
+      "matrix_free_minimum": 0.0016664196995041314,
+      "dense_minimum": 0.0016664196995022846,
+      "agreement": 1.8468299806118083e-15,
+      "Lanczos_residual": 2.0180459219957983e-12
+    }
+  ],
+  "thresholds": [
+    {
+      "records": 1,
+      "tops": 2,
+      "threshold_lower": 1.0,
+      "threshold_upper": 1.0,
+      "threshold_midpoint": 1.0,
+      "bracket_width": 0.0,
+      "source": "previous dense certification"
+    },
+    {
+      "records": 2,
+      "tops": 3,
+      "threshold_lower": 0.8460889686788607,
+      "threshold_upper": 0.8460889686788607,
+      "threshold_midpoint": 0.8460889686788607,
+      "bracket_width": 0.0,
+      "source": "previous dense certification"
+    },
+    {
+      "records": 3,
+      "tops": 4,
+      "threshold_lower": 0.7832705240523664,
+      "threshold_upper": 0.7832705240523664,
+      "threshold_midpoint": 0.7832705240523664,
+      "bracket_width": 0.0,
+      "source": "previous dense certification"
+    },
+    {
+      "records": 4,
+      "tops": 5,
+      "threshold_lower": 0.7557812717799289,
+      "threshold_upper": 0.7557812717799289,
+      "threshold_midpoint": 0.7557812717799289,
+      "bracket_width": 0.0,
+      "source": "previous dense certification"
+    },
+    {
+      "records": 5,
+      "tops": 6,
+      "threshold_lower": 0.738488278531028,
+      "threshold_upper": 0.7384890088369589,
+      "threshold_midpoint": 0.7384886436839935,
+      "bracket_width": 7.30305930840558e-07,
+      "upper_control_eigenvalue": -0.009292654432601147,
+      "upper_control_residual": 1.4927971967925134e-11,
+      "iterations": [
+        {
+          "mu": 0.38289063588996447,
+          "minimum_scaled_eigenvalue": 0.16370284222144368,
+          "Lanczos_residual": 1.9968249191047342e-12
+        },
+        {
+          "mu": 0.5743359538349467,
+          "minimum_scaled_eigenvalue": 0.03463787716889024,
+          "Lanczos_residual": 8.358264131218855e-15
+        },
+        {
+          "mu": 0.6700586128074378,
+          "minimum_scaled_eigenvalue": 0.008539278596818302,
+          "Lanczos_residual": 6.933891080779779e-15
+        },
+        {
+          "mu": 0.7179199422936834,
+          "minimum_scaled_eigenvalue": 0.0018560796999452166,
+          "Lanczos_residual": 1.244019696468285e-12
+        },
+        {
+          "mu": 0.7418506070368062,
+          "minimum_scaled_eigenvalue": -0.0002543022105394172,
+          "Lanczos_residual": 3.9870169180125046e-14
+        },
+        {
+          "mu": 0.7298852746652448,
+          "minimum_scaled_eigenvalue": 0.0007103614177319178,
+          "Lanczos_residual": 8.456182944408299e-13
+        },
+        {
+          "mu": 0.7358679408510255,
+          "minimum_scaled_eigenvalue": 0.00020693147929919662,
+          "Lanczos_residual": 1.0224575458031903e-14
+        },
+        {
+          "mu": 0.7388592739439158,
+          "minimum_scaled_eigenvalue": -2.8605349584233555e-05,
+          "Lanczos_residual": 4.7012569905609963e-14
+        },
+        {
+          "mu": 0.7373636073974706,
+          "minimum_scaled_eigenvalue": 8.787117821263748e-05,
+          "Lanczos_residual": 1.1317900627885837e-13
+        },
+        {
+          "mu": 0.7381114406706932,
+          "minimum_scaled_eigenvalue": 2.9315876964733958e-05,
+          "Lanczos_residual": 4.642108114272581e-14
+        },
+        {
+          "mu": 0.7384853573073045,
+          "minimum_scaled_eigenvalue": 2.7686107054603754e-07,
+          "Lanczos_residual": 1.7455839166111221e-15
+        },
+        {
+          "mu": 0.7386723156256101,
+          "minimum_scaled_eigenvalue": -1.418372899429247e-05,
+          "Lanczos_residual": 2.367882360566663e-14
+        },
+        {
+          "mu": 0.7385788364664573,
+          "minimum_scaled_eigenvalue": -6.958320069346822e-06,
+          "Lanczos_residual": 1.1631560400762281e-14
+        },
+        {
+          "mu": 0.7385320968868809,
+          "minimum_scaled_eigenvalue": -3.3419528521526015e-06,
+          "Lanczos_residual": 5.562748388664855e-15
+        },
+        {
+          "mu": 0.7385087270970927,
+          "minimum_scaled_eigenvalue": -1.5328519539900753e-06,
+          "Lanczos_residual": 3.450353434457424e-15
+        },
+        {
+          "mu": 0.7384970422021986,
+          "minimum_scaled_eigenvalue": -6.280719877838012e-07,
+          "Lanczos_residual": 2.9946839618491208e-15
+        },
+        {
+          "mu": 0.7384911997547515,
+          "minimum_scaled_eigenvalue": -1.756245968175845e-07,
+          "Lanczos_residual": 2.5948902412686116e-15
+        },
+        {
+          "mu": 0.738488278531028,
+          "minimum_scaled_eigenvalue": 5.06134519906734e-08,
+          "Lanczos_residual": 2.113419979774611e-15
+        },
+        {
+          "mu": 0.7384897391428897,
+          "minimum_scaled_eigenvalue": -6.250677073774773e-08,
+          "Lanczos_residual": 3.377501358230634e-15
+        },
+        {
+          "mu": 0.7384890088369589,
+          "minimum_scaled_eigenvalue": -5.946957771370243e-09,
+          "Lanczos_residual": 1.7834053655943112e-15
+        }
+      ],
+      "source": "matrix-free Lanczos all-plus boundary"
+    },
+    {
+      "records": 6,
+      "tops": 7,
+      "threshold_lower": 0.7286731560620494,
+      "threshold_upper": 0.7286845770923791,
+      "threshold_midpoint": 0.7286788665772143,
+      "bracket_width": 1.1421030329694659e-05,
+      "upper_control_eigenvalue": -0.00334730725583575,
+      "upper_control_residual": 6.319242061423244e-12,
+      "iterations": [
+        {
+          "mu": 0.37424432184199674,
+          "minimum_scaled_eigenvalue": 0.1306980115415789,
+          "Lanczos_residual": 1.73204353614893e-10
+        },
+        {
+          "mu": 0.5613664827629952,
+          "minimum_scaled_eigenvalue": 0.023474722477536864,
+          "Lanczos_residual": 3.298586883379841e-12
+        },
+        {
+          "mu": 0.6549275632234943,
+          "minimum_scaled_eigenvalue": 0.005304646459787252,
+          "Lanczos_residual": 9.465984961074552e-12
+        },
+        {
+          "mu": 0.7017081034537439,
+          "minimum_scaled_eigenvalue": 0.0012670507828937934,
+          "Lanczos_residual": 3.507146711190032e-13
+        },
+        {
+          "mu": 0.7250983735688687,
+          "minimum_scaled_eigenvalue": 0.0001321096478474424,
+          "Lanczos_residual": 1.2850659969422755e-13
+        },
+        {
+          "mu": 0.7367935086264311,
+          "minimum_scaled_eigenvalue": -0.00028442708785007706,
+          "Lanczos_residual": 2.803696898239191e-13
+        },
+        {
+          "mu": 0.73094594109765,
+          "minimum_scaled_eigenvalue": -7.895550247626052e-05,
+          "Lanczos_residual": 7.86570531195804e-14
+        },
+        {
+          "mu": 0.7280221573332594,
+          "minimum_scaled_eigenvalue": 2.3624898188844968e-05,
+          "Lanczos_residual": 4.327275012739645e-14
+        },
+        {
+          "mu": 0.7294840492154546,
+          "minimum_scaled_eigenvalue": -2.8326375491510538e-05,
+          "Lanczos_residual": 3.675107385949727e-14
+        },
+        {
+          "mu": 0.728753103274357,
+          "minimum_scaled_eigenvalue": -2.528523110824135e-06,
+          "Lanczos_residual": 7.43066220014999e-15
+        },
+        {
+          "mu": 0.7283876303038082,
+          "minimum_scaled_eigenvalue": 1.0502508498481556e-05,
+          "Lanczos_residual": 1.852951901375873e-14
+        },
+        {
+          "mu": 0.7285703667890826,
+          "minimum_scaled_eigenvalue": 3.975715610398501e-06,
+          "Lanczos_residual": 7.903059496447497e-15
+        },
+        {
+          "mu": 0.7286617350317198,
+          "minimum_scaled_eigenvalue": 7.207957339557423e-07,
+          "Lanczos_residual": 4.571076432471983e-15
+        },
+        {
+          "mu": 0.7287074191530385,
+          "minimum_scaled_eigenvalue": -9.045614105443995e-07,
+          "Lanczos_residual": 4.630353429382931e-15
+        },
+        {
+          "mu": 0.7286845770923791,
+          "minimum_scaled_eigenvalue": -9.205757307726791e-08,
+          "Lanczos_residual": 4.086782187192785e-15
+        },
+        {
+          "mu": 0.7286731560620494,
+          "minimum_scaled_eigenvalue": 3.1432535980459023e-07,
+          "Lanczos_residual": 2.8343416295532337e-15
+        }
+      ],
+      "source": "matrix-free Lanczos all-plus boundary"
+    }
+  ],
+  "sign_controls": [
+    {
+      "classification": "exhaustive",
+      "mu": 0.8418585238354664,
+      "minimum_scaled_eigenvalue": 0.003735540547578434,
+      "worst_control": "++",
+      "rows": [
+        {
+          "name": "++",
+          "signs": [
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.003735540547578434,
+          "Lanczos_residual": 6.580340771508912e-16
+        },
+        {
+          "name": "+-",
+          "signs": [
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.07832351260551668,
+          "Lanczos_residual": 6.256035563128233e-16
+        },
+        {
+          "name": "-+",
+          "signs": [
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0783235126055166,
+          "Lanczos_residual": 3.0890379289377097e-16
+        },
+        {
+          "name": "--",
+          "signs": [
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.011108835631693263,
+          "Lanczos_residual": 6.585277632623222e-16
+        }
+      ]
+    },
+    {
+      "classification": "exhaustive",
+      "mu": 0.7793541714321046,
+      "minimum_scaled_eigenvalue": 0.0015071040341294295,
+      "worst_control": "+++",
+      "rows": [
+        {
+          "name": "+++",
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0015071040341294295,
+          "Lanczos_residual": 7.307221262844296e-15
+        },
+        {
+          "name": "++-",
+          "signs": [
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.039630394059613654,
+          "Lanczos_residual": 2.957034451840389e-14
+        },
+        {
+          "name": "+-+",
+          "signs": [
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.04264051407632887,
+          "Lanczos_residual": 8.249214633080944e-14
+        },
+        {
+          "name": "+--",
+          "signs": [
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.028651085873396133,
+          "Lanczos_residual": 1.3121747775086742e-15
+        },
+        {
+          "name": "-++",
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.03963039405961386,
+          "Lanczos_residual": 2.631869509862344e-14
+        },
+        {
+          "name": "-+-",
+          "signs": [
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.042028171314054535,
+          "Lanczos_residual": 9.914372454134397e-13
+        },
+        {
+          "name": "--+",
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.028651085873396303,
+          "Lanczos_residual": 9.59279161505505e-16
+        },
+        {
+          "name": "---",
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.005215375095117161,
+          "Lanczos_residual": 1.1540401893680068e-10
+        }
+      ]
+    },
+    {
+      "classification": "exhaustive",
+      "mu": 0.7520023654210293,
+      "minimum_scaled_eigenvalue": 0.0007952294711387199,
+      "worst_control": "++++",
+      "rows": [
+        {
+          "name": "++++",
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0007952294711387199,
+          "Lanczos_residual": 3.53375191302153e-11
+        },
+        {
+          "name": "+++-",
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.009333416724437079,
+          "Lanczos_residual": 3.95737764934192e-11
+        },
+        {
+          "name": "++-+",
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.019008904760819054,
+          "Lanczos_residual": 2.1309938826573193e-10
+        },
+        {
+          "name": "++--",
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.012308059104072493,
+          "Lanczos_residual": 2.0073055148579764e-10
+        },
+        {
+          "name": "+-++",
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.01900890476081876,
+          "Lanczos_residual": 8.185297592068357e-10
+        },
+        {
+          "name": "+-+-",
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.038428777153945146,
+          "Lanczos_residual": 3.341752385870487e-10
+        },
+        {
+          "name": "+--+",
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.033295007362153954,
+          "Lanczos_residual": 1.1810742685226057e-10
+        },
+        {
+          "name": "+---",
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.008360985672511425,
+          "Lanczos_residual": 2.3683105483599534e-11
+        },
+        {
+          "name": "-+++",
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.009333416724436855,
+          "Lanczos_residual": 2.8257771533424365e-10
+        },
+        {
+          "name": "-++-",
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.03966720767421355,
+          "Lanczos_residual": 2.590610849936223e-10
+        },
+        {
+          "name": "-+-+",
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.038428777153944986,
+          "Lanczos_residual": 5.419788254169601e-10
+        },
+        {
+          "name": "-+--",
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.0128940241051182,
+          "Lanczos_residual": 4.749547451204259e-11
+        },
+        {
+          "name": "--++",
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.012308059104072504,
+          "Lanczos_residual": 7.492215041957054e-11
+        },
+        {
+          "name": "--+-",
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.012894024105118009,
+          "Lanczos_residual": 1.7706190266253792e-10
+        },
+        {
+          "name": "---+",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.008360985672512117,
+          "Lanczos_residual": 7.706106471826779e-11
+        },
+        {
+          "name": "----",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.001786599129559154,
+          "Lanczos_residual": 3.6292636074782813e-12
+        }
+      ]
+    },
+    {
+      "classification": "exhaustive",
+      "mu": 0.7347962004655735,
+      "minimum_scaled_eigenvalue": 0.00029387969679042547,
+      "worst_control": "+++++",
+      "rows": [
+        {
+          "name": "+++++",
+          "signs": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.00029387969679042547,
+          "Lanczos_residual": 9.93500503116233e-12
+        },
+        {
+          "name": "++++-",
+          "signs": [
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.003693161653190837,
+          "Lanczos_residual": 1.272062030190756e-10
+        },
+        {
+          "name": "+++-+",
+          "signs": [
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.004844616980905121,
+          "Lanczos_residual": 1.0805492908752326e-10
+        },
+        {
+          "name": "+++--",
+          "signs": [
+            1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.004232942144176085,
+          "Lanczos_residual": 1.62085009868788e-10
+        },
+        {
+          "name": "++-++",
+          "signs": [
+            1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.009327822805470641,
+          "Lanczos_residual": 1.9788807047509032e-10
+        },
+        {
+          "name": "++-+-",
+          "signs": [
+            1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.01768254693285747,
+          "Lanczos_residual": 7.954630976443083e-10
+        },
+        {
+          "name": "++--+",
+          "signs": [
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.012891137365308086,
+          "Lanczos_residual": 4.2682520278609085e-10
+        },
+        {
+          "name": "++---",
+          "signs": [
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.0034913003039960997,
+          "Lanczos_residual": 1.6277968821710242e-10
+        },
+        {
+          "name": "+-+++",
+          "signs": [
+            1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.004844616980905094,
+          "Lanczos_residual": 1.901377668587415e-10
+        },
+        {
+          "name": "+-++-",
+          "signs": [
+            1,
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.016235352059084853,
+          "Lanczos_residual": 2.2317188159016169e-10
+        },
+        {
+          "name": "+-+-+",
+          "signs": [
+            1,
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.01682837461711909,
+          "Lanczos_residual": 1.1190790284346659e-10
+        },
+        {
+          "name": "+-+--",
+          "signs": [
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.011709006728251087,
+          "Lanczos_residual": 3.779196983145347e-10
+        },
+        {
+          "name": "+--++",
+          "signs": [
+            1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.012891137365307755,
+          "Lanczos_residual": 4.227434685566445e-10
+        },
+        {
+          "name": "+--+-",
+          "signs": [
+            1,
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.014648472190443382,
+          "Lanczos_residual": 5.137911434515783e-10
+        },
+        {
+          "name": "+---+",
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.009823525171372003,
+          "Lanczos_residual": 8.139469292367146e-11
+        },
+        {
+          "name": "+----",
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.0025206027264865873,
+          "Lanczos_residual": 6.658241159536425e-11
+        },
+        {
+          "name": "-++++",
+          "signs": [
+            -1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0036931616531905255,
+          "Lanczos_residual": 1.3708533034644174e-10
+        },
+        {
+          "name": "-+++-",
+          "signs": [
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.013599392425790965,
+          "Lanczos_residual": 2.5030880696254353e-10
+        },
+        {
+          "name": "-++-+",
+          "signs": [
+            -1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.01623535205908474,
+          "Lanczos_residual": 3.594138495219117e-10
+        },
+        {
+          "name": "-++--",
+          "signs": [
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.01207897062384432,
+          "Lanczos_residual": 2.785347611564431e-10
+        },
+        {
+          "name": "-+-++",
+          "signs": [
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.017682546932857403,
+          "Lanczos_residual": 3.717699604554096e-10
+        },
+        {
+          "name": "-+-+-",
+          "signs": [
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.02068179711005331,
+          "Lanczos_residual": 3.4912638172465205e-10
+        },
+        {
+          "name": "-+--+",
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.014648472190443263,
+          "Lanczos_residual": 6.085446501622863e-10
+        },
+        {
+          "name": "-+---",
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.003844440866182454,
+          "Lanczos_residual": 1.0090559168693384e-10
+        },
+        {
+          "name": "--+++",
+          "signs": [
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.004232942144176664,
+          "Lanczos_residual": 2.0288132227547433e-10
+        },
+        {
+          "name": "--++-",
+          "signs": [
+            -1,
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.01207897062384442,
+          "Lanczos_residual": 3.4991336974403155e-10
+        },
+        {
+          "name": "--+-+",
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.011709006728250853,
+          "Lanczos_residual": 2.0855243065879728e-10
+        },
+        {
+          "name": "--+--",
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.004146683310692619,
+          "Lanczos_residual": 1.618441877267596e-10
+        },
+        {
+          "name": "---++",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0034913003039955485,
+          "Lanczos_residual": 6.142246706116524e-11
+        },
+        {
+          "name": "---+-",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.0038444408661825018,
+          "Lanczos_residual": 7.481520724381032e-11
+        },
+        {
+          "name": "----+",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.002520602726486348,
+          "Lanczos_residual": 1.0903293767693505e-10
+        },
+        {
+          "name": "-----",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.0006108973215153123,
+          "Lanczos_residual": 5.174819416766295e-12
+        }
+      ]
+    },
+    {
+      "classification": "deterministic controls",
+      "mu": 0.7250354722443282,
+      "minimum_scaled_eigenvalue": 0.0001345150974459179,
+      "worst_control": "all_plus",
+      "rows": [
+        {
+          "name": "all_plus",
+          "signs": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0001345150974459179,
+          "Lanczos_residual": 5.8899212336275195e-12
+        },
+        {
+          "name": "all_minus",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.000190360026334186,
+          "Lanczos_residual": 7.2484124532136795e-12
+        },
+        {
+          "name": "alternating_plus",
+          "signs": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.01366914329881329,
+          "Lanczos_residual": 2.661050110138377e-10
+        },
+        {
+          "name": "alternating_minus",
+          "signs": [
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.013669143298813146,
+          "Lanczos_residual": 1.6661272649768194e-10
+        },
+        {
+          "name": "single_minus_0",
+          "signs": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0008929397415921313,
+          "Lanczos_residual": 4.24209503361219e-11
+        },
+        {
+          "name": "single_minus_1",
+          "signs": [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0017810396422436932,
+          "Lanczos_residual": 8.049479892308534e-11
+        },
+        {
+          "name": "single_minus_2",
+          "signs": [
+            1,
+            1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0025335955405255683,
+          "Lanczos_residual": 1.082877363042432e-10
+        },
+        {
+          "name": "single_minus_3",
+          "signs": [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0025335955405252093,
+          "Lanczos_residual": 1.0176167863898996e-10
+        },
+        {
+          "name": "single_minus_4",
+          "signs": [
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          "minimum_scaled_eigenvalue": 0.0017810396422430917,
+          "Lanczos_residual": 8.024945108735814e-11
+        },
+        {
+          "name": "single_minus_5",
+          "signs": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "minimum_scaled_eigenvalue": 0.0008929397415919743,
+          "Lanczos_residual": 3.9602064798341646e-11
+        }
+      ]
+    }
+  ],
+  "fits": {
+    "all_depths": {
+      "inverse_depth": {
+        "parameters": [
+          0.6639062687812896,
+          0.38510668648449203,
+          0.14474925976045236
+        ],
+        "limit": 0.6639062687812896,
+        "RMSE": 0.0019209428197451462,
+        "maximum_absolute_residual": 0.0030959648209463175,
+        "parameter_standard_errors": [
+          0.005141677981668271,
+          0.025956658071292972,
+          0.06326800978340136
+        ],
+        "predicted": [
+          1.0003176559920388,
+          0.8434641750176133,
+          0.7863664888733127,
+          0.7568206195294334,
+          0.7387605847139621,
+          0.7265787506360667
+        ]
+      },
+      "exponential": {
+        "parameters": [
+          0.7271780469505018,
+          0.6065124445043897,
+          0.8018276440489225
+        ],
+        "limit": 0.7271780469505018,
+        "RMSE": 0.0025974863643466826,
+        "maximum_absolute_residual": 0.0040605196054195325,
+        "parameter_standard_errors": [
+          0.00329165380682063,
+          0.02108486874582191,
+          0.035738725999886214
+        ],
+        "predicted": [
+          0.9992040340885531,
+          0.8491840145921034,
+          0.7818987605733854,
+          0.7517207521745094,
+          0.7381856588735421,
+          0.7321150544703466
+        ]
+      }
+    },
+    "tail_from_three_records": {
+      "inverse_depth": {
+        "parameters": [
+          0.67692346260244,
+          0.29898671499576845,
+          -0.19037601760988795
+        ],
+        "limit": 0.67692346260244,
+        "RMSE": 0.00038396077672857163,
+        "maximum_absolute_residual": 0.0005990787629736039,
+        "parameter_standard_errors": [
+          0.007224210331353464,
+          0.05740591985547899,
+          0.35795156951796697
+        ],
+        "predicted": [
+          0.7833386686477073,
+          0.7554054115763614,
+          0.7390877224469671,
+          0.728387501566415
+        ]
+      },
+      "exponential": {
+        "parameters": [
+          0.71281074737589,
+          0.315727698335742,
+          0.4997309429225154
+        ],
+        "limit": 0.71281074737589,
+        "RMSE": 0.00018050401095813905,
+        "maximum_absolute_residual": 0.00027349993666636596,
+        "parameter_standard_errors": [
+          0.0016065519112812832,
+          0.01468704268382492,
+          0.0219544938679432
+        ],
+        "predicted": [
+          0.7833160061236322,
+          0.755585855874907,
+          0.7387621436206598,
+          0.7285553004743007
+        ]
+      }
+    },
+    "forced_zero_controls": {
+      "zero_power": {
+        "parameters": [
+          0.9827751796737249,
+          0.18362732141918428
+        ],
+        "forced_limit": 0.0,
+        "RMSE": 0.016400117846027084,
+        "maximum_absolute_residual": 0.0214428816739608,
+        "parameter_standard_errors": [
+          0.017745179650039602,
+          0.015719223170697908
+        ],
+        "predicted": [
+          0.9827751796737249,
+          0.865320211820608,
+          0.803233257053647,
+          0.761902706205759,
+          0.731314509496626,
+          0.7072359849032535
+        ]
+      },
+      "zero_shifted_power": {
+        "parameters": [
+          0.8586453162617764,
+          0.1040677634477025,
+          -0.7694749651205183
+        ],
+        "forced_limit": 0.0,
+        "RMSE": 0.00464275651377929,
+        "maximum_absolute_residual": 0.00659990911513364,
+        "parameter_standard_errors": [
+          0.0118108532771772,
+          0.010074361599561014,
+          0.06579855986922448
+        ],
+        "predicted": [
+          1.0003093026566687,
+          0.8403076034561026,
+          0.7898704331675,
+          0.7600022738263098,
+          0.7389692291027163,
+          0.7228303919592617
+        ]
+      },
+      "zero_exponential": {
+        "parameters": [
+          1.0019356438198463,
+          0.06292338756310402
+        ],
+        "forced_limit": 0.0,
+        "RMSE": 0.03953271194695346,
+        "maximum_absolute_residual": 0.059166989430206374,
+        "parameter_standard_errors": [
+          0.05150492810618208,
+          0.014441414733646017
+        ],
+        "predicted": [
+          0.9408330105697936,
+          0.8834566962835583,
+          0.8295794529313659,
+          0.7789878911110951,
+          0.7314816348855689,
+          0.6868725281617459
+        ]
+      }
+    },
+    "conservative_limit_interval": [
+      0.6639062687812896,
+      0.7271780469505018
+    ],
+    "best_nonzero_RMSE": 0.00018050401095813905,
+    "best_forced_zero_RMSE": 0.00464275651377929,
+    "classification": "finite-size extrapolation, not theorem"
+  },
+  "geometry": {
+    "deepest_interior_mu": 0.7213920779114421,
+    "retained_maximum_whole_geometry_TV": 0.04017965579842838
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the exact scaled recursion was derived before the Lanczos calculation"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the smallest eigenvalue of each record effect is the positivity criterion itself"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Jordan recursion remains a candidate law and the infinite-depth fit is labelled evidence"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "matrix-free results are checked against dense spectra and Lanczos residuals"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "thresholds, fit limits, and retained geometry TV are reported without rescaling away decay"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "multiple nonzero-limit laws, tail selections, and explicitly forced-zero null models are compared"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a threshold trend toward zero, a worse sign sector, or an unstable fit would reject the nonzero-limit claim"
+    }
+  ],
+  "tests": {
+    "matrix_free_recursion_matches_dense_controls": true,
+    "Lanczos_controls_are_converged": true,
+    "computed_thresholds_decrease_monotonically": true,
+    "all_exhaustive_sign_controls_are_positive_inside_all_plus_boundary": true,
+    "all_plus_is_the_worst_exhaustively_tested_outcome": true,
+    "deepest_computed_window_remains_order_one": true,
+    "all_conservative_fit_limits_are_nonzero": true,
+    "nonzero_limit_fits_outperform_forced_zero_controls": true,
+    "nonzero_geometry_signal_survives_at_deepest_computed_path": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "path_positivity_proved_at_infinite_depth": false,
+    "path_positivity_supported_at_computed_depths": true,
+    "nonzero_infinite_depth_limit_supported": true,
+    "next_required_gate": "derive a rigorous transfer-operator lower bound or exact limit; then test the smallest branching support graph"
+  }
+}

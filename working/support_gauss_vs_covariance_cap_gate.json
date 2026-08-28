@@ -1,0 +1,207 @@
+{
+  "experiment": "Gauss-singlet quotient versus cap/refoliation covariance",
+  "verdict": "existing cap/refoliation naturality is equivariant transport, not scalar closure, and preserves the standard S3 sector exactly; a new scalar cap to the empty boundary projects onto the singlet at one top, but multi-top label/refoliation-invariant cap spaces are nonunique unless strict monoidal factorization is added",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Schur intertwiners and invariant-vector multiplicities decide the gate"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "transport caps and scalar empty-boundary caps are kept distinct"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG CAUGHT",
+      "note": "the existing cap effect is not reinterpreted as a scalar amplitude cap"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all residuals are representation and orbit invariants"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the standard sector survives existing caps with zero residual"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "equivariant identity transport explains naturality without a Gauss law"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "annihilation of P_standard by existing Q or a unique multi-top invariant cap would reverse the conclusion"
+    }
+  ],
+  "existing_cap_classification": {
+    "Q_shape": [
+      3,
+      12
+    ],
+    "Q_output_is_scalar": false,
+    "Q_coisometry_residual": 0.0,
+    "Q_S3_naturality_residual": 0.0,
+    "Q_trivial_sector_intertwiner_residual": 0.0,
+    "Q_standard_sector_intertwiner_residual": 0.0,
+    "standard_state_conditioned_cap_residual": 5.551115123125783e-17,
+    "Kt_cap_internal_factorization_residual": 0.0,
+    "bond2_cap_interpretation": "positive covariant contractions exist at chosen terminal caps, but causal structure does not select a normalization-independent movable cap ray; the bond supports a final-boundary-condition reading rather than a derived local measurement",
+    "consequence": "naturality preserves irreps; it does not select one"
+  },
+  "new_scalar_empty_boundary_cap": {
+    "formula": "epsilon=<+|",
+    "Hom_S3_H3_to_C_dimension": 1,
+    "invariance_residual": 0.0,
+    "P_standard_annihilation_residual": 2.220446049250313e-16,
+    "P_trivial_norm": 1.0000000000000004,
+    "sigma_s_probabilities": [
+      {
+        "s": 0.0,
+        "scalar_cap_probability": 4.807406715958911e-17,
+        "residual_from_s": 4.807406715958911e-17
+      },
+      {
+        "s": 0.3333333333333333,
+        "scalar_cap_probability": 0.3333333333333334,
+        "residual_from_s": 1.1102230246251565e-16
+      },
+      {
+        "s": 0.71,
+        "scalar_cap_probability": 0.71,
+        "residual_from_s": 0.0
+      },
+      {
+        "s": 1.0,
+        "scalar_cap_probability": 1.0,
+        "residual_from_s": 0.0
+      }
+    ],
+    "would_select_s1_if_required_deterministic": true,
+    "exists_in_current_cap_family": false
+  },
+  "positive_invariant_algebra_states": {
+    "formula": "omega_s(aP+ + bPstd)=s a+(1-s)b",
+    "rows": [
+      {
+        "s": 0.0,
+        "omega_identity": 1.0,
+        "omega_P_trivial": 6.707597440443655e-17,
+        "omega_P_standard": 1.0,
+        "minimum_density_eigenvalue": 6.938893903907228e-17
+      },
+      {
+        "s": 0.3333333333333333,
+        "omega_identity": 1.0,
+        "omega_P_trivial": 0.3333333333333335,
+        "omega_P_standard": 0.6666666666666666,
+        "minimum_density_eigenvalue": 0.33333333333333315
+      },
+      {
+        "s": 0.71,
+        "omega_identity": 1.0,
+        "omega_P_trivial": 0.7100000000000002,
+        "omega_P_standard": 0.2899999999999998,
+        "minimum_density_eigenvalue": 0.14500000000000002
+      },
+      {
+        "s": 1.0,
+        "omega_identity": 1.0,
+        "omega_P_trivial": 1.0000000000000002,
+        "omega_P_standard": -3.3306690738754696e-16,
+        "minimum_density_eigenvalue": 3.758795188811308e-17
+      }
+    ],
+    "naturality_selects_s": false
+  },
+  "multi_top_scalar_cap_spaces": {
+    "rows": [
+      {
+        "n": 1,
+        "label_singlet_subspace_dimension": 1,
+        "label_and_top_refoliation_invariant_dimension": 1,
+        "equality_partition_orbit_sizes": [
+          3
+        ]
+      },
+      {
+        "n": 2,
+        "label_singlet_subspace_dimension": 2,
+        "label_and_top_refoliation_invariant_dimension": 2,
+        "equality_partition_orbit_sizes": [
+          3,
+          6
+        ]
+      },
+      {
+        "n": 3,
+        "label_singlet_subspace_dimension": 5,
+        "label_and_top_refoliation_invariant_dimension": 3,
+        "equality_partition_orbit_sizes": [
+          3,
+          6,
+          18
+        ]
+      },
+      {
+        "n": 4,
+        "label_singlet_subspace_dimension": 14,
+        "label_and_top_refoliation_invariant_dimension": 4,
+        "equality_partition_orbit_sizes": [
+          3,
+          18,
+          24,
+          36
+        ]
+      }
+    ],
+    "three_top_orbit_caps": [
+      {
+        "equality_partition": [
+          3
+        ],
+        "orbit_size": 3
+      },
+      {
+        "equality_partition": [
+          2,
+          1
+        ],
+        "orbit_size": 18
+      },
+      {
+        "equality_partition": [
+          1,
+          1,
+          1
+        ],
+        "orbit_size": 6
+      }
+    ],
+    "three_top_product_cone_orbit_probabilities": [
+      0.11111111111111124,
+      0.6666666666666674,
+      0.22222222222222254
+    ],
+    "product_cone_reconstruction_residual": 8.326672684688674e-17,
+    "alternative_cap_invariance_residual": 0.0,
+    "refoliation_and_label_symmetry_select_unique_cap_for_n_ge_2": false,
+    "strict_monoidal_cap_family": "epsilon_n=<+|^tensor n",
+    "strict_monoidality_currently_derived": false
+  },
+  "decision": {
+    "existing_cap_naturality_demands_singlet_quotient": false,
+    "standard_sector_passes_existing_caps": true,
+    "scalar_one_top_empty_cap_would_select_s1": true,
+    "scalar_empty_cap_is_existing_structure": false,
+    "multi_top_refoliation_invariance_makes_scalar_cap_unique": false,
+    "monoidal_factorization_would_select_product_singlet": true,
+    "monoidal_factorization_is_currently_derived": false,
+    "s1_derived": false,
+    "remaining_state_freedom_is_irreducible_under_current_axioms": true
+  }
+}

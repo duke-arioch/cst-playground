@@ -1,0 +1,293 @@
+{
+  "experiment": "identifiability of cumulative schedule-read activity under public CST growth",
+  "verdict": "DYNAMICAL IDENTIFIABILITY FAIL / CONSTRUCTIVE TWO-COMPLETION PASS. The current public decorated CSG history does not determine the bridge support, read-closure event, or quantum carrier state needed to define D_record,n. An invariant bridge-dark completion and a fresh coherent-support completion have exactly the same public CSG marginal but respectively A_N=0 and A_N>=(2/9)N. Therefore the almost-sure recurrence question is underdetermined until an augmented append/read kernel is supplied.",
+  "public_CSG_control": {
+    "stage": 5,
+    "raw_subset_count": 32,
+    "coupling_parameters": {
+      "s": 0.37,
+      "u2": 0.21,
+      "u3": 0.08
+    },
+    "normalization_residual": 0.0,
+    "minimum_probability": 9.023561847678997e-05,
+    "maximum_probability": 0.23649576958793708
+  },
+  "conditional_theorem": {
+    "activity": "A_N=sum_n D_record,n^2",
+    "visibility_bound": "|V_N|<=product_n sqrt(1-D_n^2)<=exp(-A_N/2)",
+    "scope": "valid after an effective read sequence and its input states are defined"
+  },
+  "interface_inventory": [
+    {
+      "ingredient": "positive normalized CSG birth kernel",
+      "status": "present",
+      "evidence": "exact raw-subset CSG law and existing growth generators"
+    },
+    {
+      "ingredient": "append-only support colors and durable schedule register",
+      "status": "conditional/present",
+      "evidence": "colored effect net plus register-aware Bell gate"
+    },
+    {
+      "ingredient": "normalized bridge instruments on completed supports",
+      "status": "present",
+      "evidence": "path/star branch instruments and complementarity theorem"
+    },
+    {
+      "ingredient": "intrinsic map from arbitrary births to bridge supports",
+      "status": "absent",
+      "evidence": "current path/star support graphs are declared test contexts"
+    },
+    {
+      "ingredient": "intrinsic reconvergence/read-closure predicate",
+      "status": "absent",
+      "evidence": "collective publication is legal at a chosen completed boundary, not forced by each birth"
+    },
+    {
+      "ingredient": "covariant carrier preparation and CP update across growth",
+      "status": "absent",
+      "evidence": "geometry states are supplied independently to fixed-dimension support tests"
+    }
+  ],
+  "context_rows": [
+    {
+      "context": "path_010",
+      "sites": 4,
+      "instrument_normalization_residual": 0.0,
+      "invariant_projector_residual": 2.7755575615628914e-17,
+      "dark_kernel_minimum": -6.750198852683846e-16,
+      "dark_bridge_norm": 1.4409033909789097e-16,
+      "dark_Lueders_invariance_trace_distance": 1.4542126892316094e-15,
+      "completions": [
+        {
+          "state": "invariant_bridge_dark",
+          "pair_rows": [
+            {
+              "schedule_pair": [
+                0,
+                1
+              ],
+              "record_distinguishability_D": 5.551115123125783e-17,
+              "activity_D_squared": 3.0814879110195774e-33
+            },
+            {
+              "schedule_pair": [
+                0,
+                2
+              ],
+              "record_distinguishability_D": 5.551115123125783e-17,
+              "activity_D_squared": 3.0814879110195774e-33
+            },
+            {
+              "schedule_pair": [
+                1,
+                2
+              ],
+              "record_distinguishability_D": 0.0,
+              "activity_D_squared": 0.0
+            }
+          ],
+          "minimum_D": 0.0,
+          "maximum_D": 5.551115123125783e-17,
+          "maximum_CSG_marginal_residual": 1.1102230246251565e-16
+        },
+        {
+          "state": "fresh_coherent_support",
+          "pair_rows": [
+            {
+              "schedule_pair": [
+                0,
+                1
+              ],
+              "record_distinguishability_D": 0.7071067811865477,
+              "activity_D_squared": 0.5000000000000002
+            },
+            {
+              "schedule_pair": [
+                0,
+                2
+              ],
+              "record_distinguishability_D": 0.6936267430132541,
+              "activity_D_squared": 0.48111805862317486
+            },
+            {
+              "schedule_pair": [
+                1,
+                2
+              ],
+              "record_distinguishability_D": 0.4714045207910318,
+              "activity_D_squared": 0.22222222222222232
+            }
+          ],
+          "minimum_D": 0.4714045207910318,
+          "maximum_D": 0.7071067811865477,
+          "maximum_CSG_marginal_residual": 0.0
+        }
+      ],
+      "dark_maximum_D": 5.551115123125783e-17,
+      "active_minimum_D": 0.4714045207910318,
+      "active_minimum_D_squared": 0.22222222222222232
+    },
+    {
+      "context": "star_012",
+      "sites": 4,
+      "instrument_normalization_residual": 0.0,
+      "invariant_projector_residual": 2.7755575615628914e-17,
+      "dark_kernel_minimum": -1.4532641141213248e-15,
+      "dark_bridge_norm": 4.401170001730004e-16,
+      "dark_Lueders_invariance_trace_distance": 1.3595149234123336e-15,
+      "completions": [
+        {
+          "state": "invariant_bridge_dark",
+          "pair_rows": [
+            {
+              "schedule_pair": [
+                0,
+                1
+              ],
+              "record_distinguishability_D": 5.551115123125783e-17,
+              "activity_D_squared": 3.0814879110195774e-33
+            },
+            {
+              "schedule_pair": [
+                0,
+                2
+              ],
+              "record_distinguishability_D": 5.551115123125783e-17,
+              "activity_D_squared": 3.0814879110195774e-33
+            },
+            {
+              "schedule_pair": [
+                1,
+                2
+              ],
+              "record_distinguishability_D": 5.551115123125783e-17,
+              "activity_D_squared": 3.0814879110195774e-33
+            }
+          ],
+          "minimum_D": 5.551115123125783e-17,
+          "maximum_D": 5.551115123125783e-17,
+          "maximum_CSG_marginal_residual": 2.7755575615628914e-17
+        },
+        {
+          "state": "fresh_coherent_support",
+          "pair_rows": [
+            {
+              "schedule_pair": [
+                0,
+                1
+              ],
+              "record_distinguishability_D": 0.4714045207910318,
+              "activity_D_squared": 0.22222222222222232
+            },
+            {
+              "schedule_pair": [
+                0,
+                2
+              ],
+              "record_distinguishability_D": 0.4714045207910318,
+              "activity_D_squared": 0.22222222222222232
+            },
+            {
+              "schedule_pair": [
+                1,
+                2
+              ],
+              "record_distinguishability_D": 0.4714045207910318,
+              "activity_D_squared": 0.22222222222222232
+            }
+          ],
+          "minimum_D": 0.4714045207910318,
+          "maximum_D": 0.4714045207910318,
+          "maximum_CSG_marginal_residual": 2.7755575615628914e-17
+        }
+      ],
+      "dark_maximum_D": 5.551115123125783e-17,
+      "active_minimum_D": 0.4714045207910318,
+      "active_minimum_D_squared": 0.22222222222222232
+    }
+  ],
+  "activity_comparison": [
+    {
+      "effective_reads": 1,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 0.22222222222222232,
+      "active_visibility_upper_bound": 0.8948393168143697
+    },
+    {
+      "effective_reads": 2,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 0.44444444444444464,
+      "active_visibility_upper_bound": 0.800737402916808
+    },
+    {
+      "effective_reads": 4,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 0.8888888888888893,
+      "active_visibility_upper_bound": 0.6411803884299545
+    },
+    {
+      "effective_reads": 8,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 1.7777777777777786,
+      "active_visibility_upper_bound": 0.4111122905071873
+    },
+    {
+      "effective_reads": 16,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 3.555555555555557,
+      "active_visibility_upper_bound": 0.16901331540606596
+    },
+    {
+      "effective_reads": 32,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 7.111111111111114,
+      "active_visibility_upper_bound": 0.028565500784550328
+    },
+    {
+      "effective_reads": 64,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 14.222222222222229,
+      "active_visibility_upper_bound": 0.0008159878350721453
+    },
+    {
+      "effective_reads": 128,
+      "dark_A_N": 0.0,
+      "active_A_N_lower_bound": 28.444444444444457,
+      "active_visibility_upper_bound": 6.658361469857267e-07
+    }
+  ],
+  "summary": {
+    "maximum_instrument_normalization_residual": 0.0,
+    "maximum_public_CSG_marginal_residual": 1.1102230246251565e-16,
+    "maximum_dark_bridge_norm": 4.401170001730004e-16,
+    "maximum_dark_record_D": 5.551115123125783e-17,
+    "maximum_dark_update_trace_distance": 1.4542126892316094e-15,
+    "active_uniform_D_floor": 0.4714045207910318,
+    "active_uniform_D_squared_floor": 0.22222222222222232
+  },
+  "decision": {
+    "A_N_is_defined_by_current_public_decorated_CST_history": false,
+    "public_CSG_monte_carlo_can_decide_einselection_without_new_dynamics": false,
+    "conditional_activity_theorem_survives": true,
+    "required_next_object": "augmented append kernel with intrinsic completed-read closure and covariant CP carrier transport"
+  },
+  "premortem": {
+    "observable_definition_flag": "caught before Monte Carlo",
+    "forbidden_shortcut": "identify effective reads with birth indices or reset a fixed support silently",
+    "comparison_status": "fresh coherent support is an explicit completion, not a derived CST prediction"
+  },
+  "tests": {
+    "public_CSG_transition_is_normalized": true,
+    "every_conditional_schedule_instrument_is_normalized": true,
+    "both_quantum_completions_recover_exactly_the_same_public_CSG_marginal": true,
+    "label_invariant_dark_completion_is_in_the_joint_bridge_kernel": true,
+    "dark_completion_is_preserved_by_every_schedule_Lueders_branch": true,
+    "dark_completion_has_zero_record_activity": true,
+    "coherent_support_completion_has_uniform_sqrt2_over_3_activity_floor": true,
+    "active_completion_has_linear_cumulative_activity": true,
+    "same_public_CSG_law_admits_opposite_asymptotic_pointer_fates": true
+  },
+  "all_tests_pass": true
+}

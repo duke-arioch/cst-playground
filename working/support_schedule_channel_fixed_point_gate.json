@@ -1,0 +1,894 @@
+{
+  "experiment": "fixed points and spectrum of the schedule-induced internal qutrit channel",
+  "verdict": "EINSELECTION ATTRACTOR PASS / UNIQUE GLOBAL STATE FAIL / TAU DELETION FAIL. Every tested schedule-use channel is the CPTP unital Schur multiplier Phi_F(sigma)=F o sigma with positive correlation matrix F, unit diagonal, and all offdiagonal moduli strictly below one. Its fixed operator algebra is exactly the three-dimensional raw-label diagonal algebra. Thus repeated use kills every raw-label coherence and sends every uniform-diagonal state, including all sigma_s, to I3/3. It does not select among arbitrary diagonal states. The symmetric star closes on the sigma_s family; the asymmetric path generates additional anisotropic coherence coordinates before they decay. An S3 twirl closes that family but is an extra operation. The history kernel K_tau is unchanged exactly because it is a separate tensor factor, so no parameter of M(s,mu,tau) is deleted by this gate.",
+  "analytical_classification": {
+    "channel": "Phi_F(|a><b|)=F_ab |a><b|",
+    "CPTP_condition": "F is positive semidefinite with F_aa=1",
+    "superoperator_spectrum": "the nine entries F_ab",
+    "fixed_algebra_when_all_offdiagonal_moduli_are_below_one": "C^3, the raw-label diagonal algebra",
+    "uniform_diagonal_attractor": "I3/3",
+    "arbitrary_state_limit": "diag(sigma), not universally I3/3",
+    "time_dependent_extension": "products of the successive F_ab; coherence dies whenever every pair product tends to zero"
+  },
+  "channel_rows": [
+    {
+      "context": "path_010",
+      "geometry_state": "maximally_mixed",
+      "correlation_matrix": [
+        [
+          [
+            0.9999999999999993,
+            0.0
+          ],
+          [
+            0.8181182980489481,
+            0.0
+          ],
+          [
+            0.8740616044129688,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.8181182980489479,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            0.9349126183655463,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.8740616044129688,
+            0.0
+          ],
+          [
+            0.9349126183655463,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "minimum_correlation_eigenvalue": 0.05645873517041017,
+      "maximum_correlation_eigenvalue": 2.752262824137741,
+      "diagonal_residual": 6.661338147750939e-16,
+      "minimum_offdiagonal_modulus": 0.8181182980489479,
+      "maximum_offdiagonal_modulus": 0.9349126183655463,
+      "offdiagonal_spread": 0.1167943203165982,
+      "superoperator_fixed_dimension": 3,
+      "fixed_algebra": "all raw-label diagonal matrices",
+      "family_rows": [
+        {
+          "input_s": 0.3333333333333333,
+          "output_s": 0.33333333333333326,
+          "distance_from_sigma_s_family": 1.5622760419604837e-16,
+          "twirled_family_residual": 1.1102230246251568e-16
+        },
+        {
+          "input_s": 0.5,
+          "output_s": 0.4792829178237479,
+          "distance_from_sigma_s_family": 0.006951320536874368,
+          "twirled_family_residual": 1.1102230246251565e-16
+        },
+        {
+          "input_s": 0.71,
+          "output_s": 0.6631793942816702,
+          "distance_from_sigma_s_family": 0.015709984413336004,
+          "twirled_family_residual": 2.0606929776173657e-16
+        },
+        {
+          "input_s": 1.0,
+          "output_s": 0.9171316712949916,
+          "distance_from_sigma_s_family": 0.027805282147497362,
+          "twirled_family_residual": 1.1102230246251565e-16
+        }
+      ],
+      "repeated_use": [
+        {
+          "uses": 0,
+          "s": 1.0,
+          "trace_distance_to_I3_over_3": 0.6666666666666667
+        },
+        {
+          "uses": 1,
+          "s": 0.9171316712949916,
+          "trace_distance_to_I3_over_3": 0.5840876080459139
+        },
+        {
+          "uses": 2,
+          "s": 0.8460806315312448,
+          "trace_distance_to_I3_over_3": 0.5137665913866402
+        },
+        {
+          "uses": 4,
+          "s": 0.7323646101685868,
+          "trace_distance_to_I3_over_3": 0.40223340062004986
+        },
+        {
+          "uses": 8,
+          "s": 0.5833409866795279,
+          "trace_distance_to_I3_over_3": 0.25820722007564595
+        },
+        {
+          "uses": 16,
+          "s": 0.44377918627924534,
+          "trace_distance_to_I3_over_3": 0.12457525779303293
+        },
+        {
+          "uses": 32,
+          "s": 0.3624775358990754,
+          "trace_distance_to_I3_over_3": 0.03901096906683019
+        },
+        {
+          "uses": 64,
+          "s": 0.3363674143788934,
+          "trace_distance_to_I3_over_3": 0.00449018938703117
+        },
+        {
+          "uses": 128,
+          "s": 0.3333736567226126,
+          "trace_distance_to_I3_over_3": 6.04741112749575e-05
+        },
+        {
+          "uses": 256,
+          "s": 0.33333334064755693,
+          "trace_distance_to_I3_over_3": 1.0971382458781142e-08
+        }
+      ]
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "coherent_product",
+      "correlation_matrix": [
+        [
+          [
+            0.9999999999999953,
+            0.0
+          ],
+          [
+            0.353553393230408,
+            0.0
+          ],
+          [
+            0.5000000030214307,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.353553393230408,
+            0.0
+          ],
+          [
+            0.9999999999999999,
+            0.0
+          ],
+          [
+            0.7071067821878676,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.5000000030214307,
+            0.0
+          ],
+          [
+            0.7071067821878676,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "minimum_correlation_eigenvalue": 0.27036934895345394,
+      "maximum_correlation_eigenvalue": 2.054546679814413,
+      "diagonal_residual": 4.6629367034256575e-15,
+      "minimum_offdiagonal_modulus": 0.353553393230408,
+      "maximum_offdiagonal_modulus": 0.7071067821878676,
+      "offdiagonal_spread": 0.3535533889574596,
+      "superoperator_fixed_dimension": 3,
+      "fixed_algebra": "all raw-label diagonal matrices",
+      "family_rows": [
+        {
+          "input_s": 0.3333333333333333,
+          "output_s": 0.3333333333333328,
+          "distance_from_sigma_s_family": 1.0834271913966138e-15,
+          "twirled_family_residual": 8.326672684688675e-16
+        },
+        {
+          "input_s": 0.5,
+          "output_s": 0.42003667657998317,
+          "distance_from_sigma_s_family": 0.021721985470555538,
+          "twirled_family_residual": 7.494005416219807e-16
+        },
+        {
+          "input_s": 0.71,
+          "output_s": 0.5292828890707625,
+          "distance_from_sigma_s_family": 0.04909168716345523,
+          "twirled_family_residual": 9.714451465470118e-16
+        },
+        {
+          "input_s": 1.0,
+          "output_s": 0.6801467063199341,
+          "distance_from_sigma_s_family": 0.08688794188222138,
+          "twirled_family_residual": 9.714451465470118e-16
+        }
+      ],
+      "repeated_use": [
+        {
+          "uses": 0,
+          "s": 1.0,
+          "trace_distance_to_I3_over_3": 0.6666666666666667
+        },
+        {
+          "uses": 1,
+          "s": 0.6801467063199341,
+          "trace_distance_to_I3_over_3": 0.35151555993813843
+        },
+        {
+          "uses": 2,
+          "s": 0.527777779178276,
+          "trace_distance_to_I3_over_3": 0.20518100091289965
+        },
+        {
+          "uses": 4,
+          "s": 0.4062500007539933,
+          "trace_distance_to_I3_over_3": 0.08725174512013927
+        },
+        {
+          "uses": 8,
+          "s": 0.3481445314525397,
+          "trace_distance_to_I3_over_3": 0.020879207205857314
+        },
+        {
+          "uses": 16,
+          "s": 0.33420479299636807,
+          "trace_distance_to_I3_over_3": 0.0013020933746793278
+        },
+        {
+          "uses": 32,
+          "s": 0.3333367242272248,
+          "trace_distance_to_I3_over_3": 5.086263276776319e-06
+        },
+        {
+          "uses": 64,
+          "s": 0.3333333333850395,
+          "trace_distance_to_I3_over_3": 7.765995958571793e-11
+        },
+        {
+          "uses": 128,
+          "s": 0.3333333333332654,
+          "trace_distance_to_I3_over_3": 1.0183520693381168e-13
+        },
+        {
+          "uses": 256,
+          "s": 0.3333333333331975,
+          "trace_distance_to_I3_over_3": 2.036981694431006e-13
+        }
+      ]
+    },
+    {
+      "context": "path_010",
+      "geometry_state": "generic_product",
+      "correlation_matrix": [
+        [
+          [
+            0.9999999999999993,
+            2.168404344971009e-18
+          ],
+          [
+            0.7910466981068061,
+            2.730742308708692e-12
+          ],
+          [
+            0.8537910422883652,
+            -1.3010426069826053e-18
+          ]
+        ],
+        [
+          [
+            0.7910466981068061,
+            -2.7307446939534713e-12
+          ],
+          [
+            1.0000000000000002,
+            -3.903127820947816e-18
+          ],
+          [
+            0.9240081394104147,
+            -1.734723475976807e-18
+          ]
+        ],
+        [
+          [
+            0.8537910422883652,
+            6.505213034913027e-19
+          ],
+          [
+            0.9240081394104147,
+            -1.951563910473908e-18
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "minimum_correlation_eigenvalue": 0.06640712899144176,
+      "maximum_correlation_eigenvalue": 2.713715970829525,
+      "diagonal_residual": 6.661373440696913e-16,
+      "minimum_offdiagonal_modulus": 0.7910466981068061,
+      "maximum_offdiagonal_modulus": 0.9240081394104147,
+      "offdiagonal_spread": 0.13296144130360865,
+      "superoperator_fixed_dimension": 3,
+      "fixed_algebra": "all raw-label diagonal matrices",
+      "family_rows": [
+        {
+          "input_s": 0.3333333333333333,
+          "output_s": 0.33333333333333326,
+          "distance_from_sigma_s_family": 1.564613843889749e-16,
+          "twirled_family_residual": 1.1102230246251565e-16
+        },
+        {
+          "input_s": 0.5,
+          "output_s": 0.47604699332253253,
+          "distance_from_sigma_s_family": 0.007940608325724323,
+          "twirled_family_residual": 1.1102230246251563e-16
+        },
+        {
+          "input_s": 0.71,
+          "output_s": 0.6558662049089234,
+          "distance_from_sigma_s_family": 0.017945774816136906,
+          "twirled_family_residual": 1.942890293094024e-16
+        },
+        {
+          "input_s": 1.0,
+          "output_s": 0.90418797329013,
+          "distance_from_sigma_s_family": 0.031762433302897075,
+          "twirled_family_residual": 1.9770589680994268e-16
+        }
+      ],
+      "repeated_use": [
+        {
+          "uses": 0,
+          "s": 1.0,
+          "trace_distance_to_I3_over_3": 0.6666666666666667
+        },
+        {
+          "uses": 1,
+          "s": 0.90418797329013,
+          "trace_distance_to_I3_over_3": 0.5712386569431751
+        },
+        {
+          "uses": 2,
+          "s": 0.824112236483162,
+          "trace_distance_to_I3_over_3": 0.49210601562811096
+        },
+        {
+          "uses": 4,
+          "s": 0.7004243876486338,
+          "trace_distance_to_I3_over_3": 0.37111590752639406
+        },
+        {
+          "uses": 8,
+          "s": 0.548238682934741,
+          "trace_distance_to_I3_over_3": 0.22457377270536022
+        },
+        {
+          "uses": 16,
+          "s": 0.41902353376110574,
+          "trace_distance_to_I3_over_3": 0.1000919166054781
+        },
+        {
+          "uses": 32,
+          "s": 0.3525867423753868,
+          "trace_distance_to_I3_over_3": 0.026676455192912337
+        },
+        {
+          "uses": 64,
+          "s": 0.3347550442043951,
+          "trace_distance_to_I3_over_3": 0.002119037547388793
+        },
+        {
+          "uses": 128,
+          "s": 0.33334231396809555,
+          "trace_distance_to_I3_over_3": 1.3470407791225699e-05
+        },
+        {
+          "uses": 256,
+          "s": 0.3333333336962244,
+          "trace_distance_to_I3_over_3": 5.443840779398257e-10
+        }
+      ]
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "maximally_mixed",
+      "correlation_matrix": [
+        [
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            0.874591150992355,
+            0.0
+          ],
+          [
+            0.8745911503699335,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.874591150992355,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            0.8745911505931666,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.8745911503699335,
+            0.0
+          ],
+          [
+            0.8745911505931666,
+            0.0
+          ],
+          [
+            0.9999999999999998,
+            0.0
+          ]
+        ]
+      ],
+      "minimum_correlation_eigenvalue": 0.12540884898407112,
+      "maximum_correlation_eigenvalue": 2.749182301303636,
+      "diagonal_residual": 2.220446049250313e-16,
+      "minimum_offdiagonal_modulus": 0.8745911503699335,
+      "maximum_offdiagonal_modulus": 0.874591150992355,
+      "offdiagonal_spread": 6.224214477157375e-10,
+      "superoperator_fixed_dimension": 3,
+      "fixed_algebra": "all raw-label diagonal matrices",
+      "family_rows": [
+        {
+          "input_s": 0.3333333333333333,
+          "output_s": 0.33333333333333337,
+          "distance_from_sigma_s_family": 9.697821420421939e-17,
+          "twirled_family_residual": 5.2030356430305354e-17
+        },
+        {
+          "input_s": 0.5,
+          "output_s": 0.4790985251086364,
+          "distance_from_sigma_s_family": 3.932801551760337e-11,
+          "twirled_family_residual": 5.551115123125783e-17
+        },
+        {
+          "input_s": 0.71,
+          "output_s": 0.6627626667455181,
+          "distance_from_sigma_s_family": 8.888135357404119e-11,
+          "twirled_family_residual": 1.1102230246251565e-16
+        },
+        {
+          "input_s": 1.0,
+          "output_s": 0.9163941004345456,
+          "distance_from_sigma_s_family": 1.573121016142882e-10,
+          "twirled_family_residual": 2.7755575615628914e-17
+        }
+      ],
+      "repeated_use": [
+        {
+          "uses": 0,
+          "s": 1.0,
+          "trace_distance_to_I3_over_3": 0.6666666666666667
+        },
+        {
+          "uses": 1,
+          "s": 0.9163941004345456,
+          "trace_distance_to_I3_over_3": 0.5830607671012122
+        },
+        {
+          "uses": 2,
+          "s": 0.8432731205323144,
+          "trace_distance_to_I3_over_3": 0.509939787198981
+        },
+        {
+          "uses": 4,
+          "s": 0.7233912131861465,
+          "trace_distance_to_I3_over_3": 0.3900578798528131
+        },
+        {
+          "uses": 8,
+          "s": 0.5615510577862409,
+          "trace_distance_to_I3_over_3": 0.2282177244529073
+        },
+        {
+          "uses": 16,
+          "s": 0.41145832796502846,
+          "trace_distance_to_I3_over_3": 0.07812499463169456
+        },
+        {
+          "uses": 32,
+          "s": 0.3424886055126376,
+          "trace_distance_to_I3_over_3": 0.00915527217930311
+        },
+        {
+          "uses": 64,
+          "s": 0.33345906184635055,
+          "trace_distance_to_I3_over_3": 0.0001257285130149068
+        },
+        {
+          "uses": 128,
+          "s": 0.3333333570448249,
+          "trace_distance_to_I3_over_3": 2.3711486895640716e-08
+        },
+        {
+          "uses": 256,
+          "s": 0.3333333333333404,
+          "trace_distance_to_I3_over_3": 2.840324153540681e-14
+        }
+      ]
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "coherent_product",
+      "correlation_matrix": [
+        [
+          [
+            0.9999999999999998,
+            0.0
+          ],
+          [
+            0.5000000051591327,
+            0.0
+          ],
+          [
+            0.5000000036414448,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.5000000051591327,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            0.5000000052264881,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.5000000036414448,
+            0.0
+          ],
+          [
+            0.5000000052264881,
+            0.0
+          ],
+          [
+            0.9999999999999999,
+            0.0
+          ]
+        ]
+      ],
+      "minimum_correlation_eigenvalue": 0.49999999428933695,
+      "maximum_correlation_eigenvalue": 2.0000000093513766,
+      "diagonal_residual": 2.220446049250313e-16,
+      "minimum_offdiagonal_modulus": 0.5000000036414448,
+      "maximum_offdiagonal_modulus": 0.5000000052264881,
+      "offdiagonal_spread": 1.585043318819146e-09,
+      "superoperator_fixed_dimension": 3,
+      "fixed_algebra": "all raw-label diagonal matrices",
+      "family_rows": [
+        {
+          "input_s": 0.3333333333333333,
+          "output_s": 0.3333333333333333,
+          "distance_from_sigma_s_family": 8.418383183919821e-17,
+          "twirled_family_residual": 8.326672684688675e-17
+        },
+        {
+          "input_s": 0.5,
+          "output_s": 0.41666666744594805,
+          "distance_from_sigma_s_family": 1.1774995123365274e-10,
+          "twirled_family_residual": 9.71445146547012e-17
+        },
+        {
+          "input_s": 0.71,
+          "output_s": 0.5216666684278426,
+          "distance_from_sigma_s_family": 2.661148324808002e-10,
+          "twirled_family_residual": 1.6653345369377346e-16
+        },
+        {
+          "input_s": 1.0,
+          "output_s": 0.6666666697837923,
+          "distance_from_sigma_s_family": 4.709997236493863e-10,
+          "twirled_family_residual": 1.6653345369377346e-16
+        }
+      ],
+      "repeated_use": [
+        {
+          "uses": 0,
+          "s": 1.0,
+          "trace_distance_to_I3_over_3": 0.6666666666666667
+        },
+        {
+          "uses": 1,
+          "s": 0.6666666697837923,
+          "trace_distance_to_I3_over_3": 0.33333333645045904
+        },
+        {
+          "uses": 2,
+          "s": 0.5000000031171257,
+          "trace_distance_to_I3_over_3": 0.16666666978379233
+        },
+        {
+          "uses": 4,
+          "s": 0.37500000155856283,
+          "trace_distance_to_I3_over_3": 0.04166666822522955
+        },
+        {
+          "uses": 8,
+          "s": 0.3359375001948202,
+          "trace_distance_to_I3_over_3": 0.002604166861487074
+        },
+        {
+          "uses": 16,
+          "s": 0.3333435058608968,
+          "trace_distance_to_I3_over_3": 1.017252756380257e-05
+        },
+        {
+          "uses": 32,
+          "s": 0.33333333348855343,
+          "trace_distance_to_I3_over_3": 1.552206698580814e-10
+        },
+        {
+          "uses": 64,
+          "s": 0.3333333333333325,
+          "trace_distance_to_I3_over_3": 5.9119376062095155e-15
+        },
+        {
+          "uses": 128,
+          "s": 0.3333333333333317,
+          "trace_distance_to_I3_over_3": 1.1851630787873548e-14
+        },
+        {
+          "uses": 256,
+          "s": 0.33333333333333015,
+          "trace_distance_to_I3_over_3": 2.3675506000131457e-14
+        }
+      ]
+    },
+    {
+      "context": "star_012",
+      "geometry_state": "generic_product",
+      "correlation_matrix": [
+        [
+          [
+            1.0000000000000002,
+            -3.469446951953614e-18
+          ],
+          [
+            0.854999148540468,
+            1.133487422845525e-11
+          ],
+          [
+            0.8549991480662451,
+            5.520758546498361e-12
+          ]
+        ],
+        [
+          [
+            0.854999148540468,
+            -1.1334868807444387e-11
+          ],
+          [
+            1.0000000000000004,
+            -1.734723475976807e-18
+          ],
+          [
+            0.8549991481293892,
+            1.4344623579243265e-13
+          ]
+        ],
+        [
+          [
+            0.854999148066245,
+            -5.520757245455754e-12
+          ],
+          [
+            0.8549991481293892,
+            -1.4344905471808111e-13
+          ],
+          [
+            0.9999999999999998,
+            -1.734723475976807e-18
+          ]
+        ]
+      ],
+      "minimum_correlation_eigenvalue": 0.14500085145726913,
+      "maximum_correlation_eigenvalue": 2.709998296490735,
+      "diagonal_residual": 4.44092597968927e-16,
+      "minimum_offdiagonal_modulus": 0.854999148066245,
+      "maximum_offdiagonal_modulus": 0.854999148540468,
+      "offdiagonal_spread": 4.742228831844386e-10,
+      "superoperator_fixed_dimension": 3,
+      "fixed_algebra": "all raw-label diagonal matrices",
+      "family_rows": [
+        {
+          "input_s": 0.3333333333333333,
+          "output_s": 0.3333333333333334,
+          "distance_from_sigma_s_family": 1.9952880359079e-16,
+          "twirled_family_residual": 1.3475329597293826e-16
+        },
+        {
+          "input_s": 0.5,
+          "output_s": 0.4758331913742279,
+          "distance_from_sigma_s_family": 3.36552035601837e-11,
+          "twirled_family_residual": 8.326672684688674e-17
+        },
+        {
+          "input_s": 0.71,
+          "output_s": 0.6553830125057549,
+          "distance_from_sigma_s_family": 7.606081283692188e-11,
+          "twirled_family_residual": 1.1552641233004643e-16
+        },
+        {
+          "input_s": 1.0,
+          "output_s": 0.9033327654969117,
+          "distance_from_sigma_s_family": 1.3462093642965526e-10,
+          "twirled_family_residual": 1.239037099348071e-16
+        }
+      ],
+      "repeated_use": [
+        {
+          "uses": 0,
+          "s": 1.0,
+          "trace_distance_to_I3_over_3": 0.6666666666666667
+        },
+        {
+          "uses": 1,
+          "s": 0.9033327654969117,
+          "trace_distance_to_I3_over_3": 0.5699994321635782
+        },
+        {
+          "uses": 2,
+          "s": 0.8206823623335359,
+          "trace_distance_to_I3_over_3": 0.4873490290002024
+        },
+        {
+          "uses": 4,
+          "s": 0.6895969474344938,
+          "trace_distance_to_I3_over_3": 0.35626361410116014
+        },
+        {
+          "uses": 8,
+          "s": 0.5237189774319644,
+          "trace_distance_to_I3_over_3": 0.1903856440986305
+        },
+        {
+          "uses": 16,
+          "s": 0.3877033735516098,
+          "trace_distance_to_I3_over_3": 0.05437004021827532
+        },
+        {
+          "uses": 32,
+          "s": 0.3377674852433402,
+          "trace_distance_to_I3_over_3": 0.004434151910004594
+        },
+        {
+          "uses": 64,
+          "s": 0.333362825888078,
+          "trace_distance_to_I3_over_3": 2.949255473992447e-05
+        },
+        {
+          "uses": 128,
+          "s": 0.3333333346380558,
+          "trace_distance_to_I3_over_3": 1.3047130229590012e-09
+        },
+        {
+          "uses": 256,
+          "s": 0.3333333333333459,
+          "trace_distance_to_I3_over_3": 3.788636078706158e-14
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "minimum_correlation_eigenvalue": 0.05645873517041017,
+    "minimum_offdiagonal_contraction": 0.353553393230408,
+    "maximum_offdiagonal_contraction": 0.9349126183655463,
+    "fixed_operator_dimensions": [
+      3
+    ],
+    "maximum_path_distance_from_sigma_s_family": 0.08688794188222138,
+    "maximum_star_distance_from_sigma_s_family": 4.709997236493863e-10,
+    "maximum_twirled_family_residual": 9.714451465470118e-16,
+    "maximum_distance_to_I3_over_3_after_256_uses": 1.0971382458781142e-08,
+    "history_K_tau_factor_residual": 4.440892098500626e-16,
+    "history_K_tau_offdiagonal_residual": 4.440892098500626e-16
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the Schur form supplies the complete superoperator spectrum and fixed algebra"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "full qutrit density matrices are compared; s alone is reported only as one projection"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN WITH SCOPE",
+      "note": "the geometry input and inherited Lueders schedule instrument are named; S3 twirling is a control, not installed dynamics"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "asymmetric path and symmetric star separate coloring-pattern anisotropy from universal dephasing"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "contraction factors and finite-use convergence are reported rather than only the asymptotic limit"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the fixed diagonal simplex prevents the I3/3 attractor from being overclaimed as a unique vacuum"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "an offdiagonal unit eigenvalue, nonpositive F, or changed K_tau would reverse the corresponding conclusions"
+    }
+  ],
+  "tests": {
+    "every_overlap_matrix_is_a_positive_correlation_matrix": true,
+    "every_schedule_channel_is_CPTP_unital_Schur_dephasing": true,
+    "full_fixed_operator_algebra_is_exactly_three_dimensional_diagonal": true,
+    "all_offdiagonal_qutrit_coherences_are_strictly_contracted": true,
+    "uniform_diagonal_states_converge_to_I3_over_3_under_repetition": true,
+    "symmetric_star_closes_on_sigma_s_family": true,
+    "asymmetric_path_generically_exits_sigma_s_family": true,
+    "S3_twirl_returns_outputs_to_sigma_s_family_but_is_extra_operation": true,
+    "coherent_star_has_exact_one_half_visibility_map": true,
+    "internal_schedule_channel_leaves_history_K_tau_exactly_unchanged": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "schedule_use_derives_raw_label_einselection": true,
+    "schedule_use_selects_unique_qutrit_state_on_full_state_space": false,
+    "schedule_use_selects_I3_over_3_within_uniform_diagonal_sector_asymptotically": true,
+    "single_effective_internal_s_is_closed_on_all_supports": false,
+    "symmetric_star_has_single_s_closure": true,
+    "asymmetric_path_requires_full_qutrit_state_or_extra_twirl": true,
+    "history_tau_is_derived_or_changed": false,
+    "parameter_tau_in_M_s_mu_tau_is_deleted": false,
+    "architectural_consequence": "repeated classical scheduling can dynamically justify the recorded internal endpoint in the invariant sector, but it does not choose the global history evaluation state and does not remove the full diagonal boundary simplex"
+  }
+}

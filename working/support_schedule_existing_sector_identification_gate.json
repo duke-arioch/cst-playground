@@ -1,0 +1,329 @@
+{
+  "experiment": "existing-sector identification for the global colored schedule",
+  "verdict": "ALGEBRAIC Z3 MATCH / STRICT PHYSICAL REUSE FAIL. Replacing the binary schedule by a ternary palette phase makes it an exact character of the existing Z3^2 ledger and retains a positive all-depth mu=1/3 effect net. But the actual homology qutrit first exists at stage 4, the history cone acts as identity on the internal qutrit and selects no schedule, and publishing the internal raw qutrit label dephases the free quantum phase. Thus the frozen architecture cannot identify lambda with an existing register at zero cost. A no-new-state-parameter branch exists only by choosing the recorded-label lift s=1/3 and using its durable label record as lambda; otherwise lambda remains an extra classical boundary coordinate.",
+  "group_theory": {
+    "hom_Z3_squared_to_Z2_count": 1,
+    "hom_Z3_squared_to_Z3_count": 9,
+    "nontrivial_Z3_character_count": 8,
+    "nontrivial_characters_invariant_under_causal_middle_swap": 2,
+    "selected_character": "lambda(a,b)=b mod 3",
+    "uniform_fiber_counts": {
+      "0": 3,
+      "1": 3,
+      "2": 3
+    },
+    "causal_automorphism_residual": 0,
+    "direct_sum_spectator_transport_violations": 0,
+    "inherited_enumerated_homology_pushforward_residual": 0,
+    "consequence": "binary lambda cannot be a conserved character of the odd-order ledger; ternary lambda can, and one nonzero character line is preserved by the certified causal middle swap"
+  },
+  "ternary_colored_law": {
+    "path_rows": [
+      {
+        "records": 1,
+        "minimum_effect_eigenvalue": 0.3333333333333332,
+        "normalization_residual": 0.0,
+        "mu_one_third_marginal_residual": 0.0
+      },
+      {
+        "records": 2,
+        "minimum_effect_eigenvalue": 0.08649029118409238,
+        "normalization_residual": 0.0,
+        "mu_one_third_marginal_residual": 0.0
+      },
+      {
+        "records": 3,
+        "minimum_effect_eigenvalue": 0.04249572347620619,
+        "normalization_residual": 8.673617379884035e-19,
+        "mu_one_third_marginal_residual": 8.673617379884035e-19
+      },
+      {
+        "records": 4,
+        "minimum_effect_eigenvalue": 0.020833333333333183,
+        "normalization_residual": 8.673617379884035e-19,
+        "mu_one_third_marginal_residual": 6.938893903907228e-18
+      }
+    ],
+    "path_restriction_residual": 0.0,
+    "character_resolution_residual": 1.734723475976807e-18,
+    "palette_covariance_residual": 0.0,
+    "star_minimum_effect_eigenvalue": 0.0035485151688081917,
+    "star_normalization_residual": 0.0,
+    "star_mu_one_third_marginal_residual": 0.0,
+    "mu": 0.3333333333333333,
+    "retained_maximum_whole_geometry_TV": 0.01856579661680215,
+    "retained_same_s_whole_geometry_TV": 0.0013367373564097682,
+    "signal_relative_to_binary_mu_one_half_schedule": 0.6666666666666666
+  },
+  "physical_availability": {
+    "first_stage_with_nonzero_H1": 4,
+    "homology_available_at_genesis": false,
+    "using_cycle_character_at_genesis_would_require": "preallocating an unsupported future-topology register or treating it as independent boundary data"
+  },
+  "cone_and_internal_qutrit": {
+    "cone_factorization_residual": 1.1102230246251565e-16,
+    "cone_rows": [
+      {
+        "history_visibility": 0.0,
+        "internal_visibility": 0.0,
+        "contraction_probability": 0.25,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.5,
+        "internal_visibility": 0.0,
+        "contraction_probability": 0.625,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 1.0,
+        "internal_visibility": 0.0,
+        "contraction_probability": 1.0,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.0,
+        "internal_visibility": 0.25,
+        "contraction_probability": 0.25,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.5,
+        "internal_visibility": 0.25,
+        "contraction_probability": 0.6250000000000001,
+        "conditioned_state_residual": 5.551115123125783e-17
+      },
+      {
+        "history_visibility": 1.0,
+        "internal_visibility": 0.25,
+        "contraction_probability": 1.0,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.0,
+        "internal_visibility": 0.5,
+        "contraction_probability": 0.25,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.5,
+        "internal_visibility": 0.5,
+        "contraction_probability": 0.6250000000000001,
+        "conditioned_state_residual": 5.551115123125783e-17
+      },
+      {
+        "history_visibility": 1.0,
+        "internal_visibility": 0.5,
+        "contraction_probability": 1.0,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.0,
+        "internal_visibility": 0.75,
+        "contraction_probability": 0.25,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.5,
+        "internal_visibility": 0.75,
+        "contraction_probability": 0.6250000000000001,
+        "conditioned_state_residual": 5.551115123125783e-17
+      },
+      {
+        "history_visibility": 1.0,
+        "internal_visibility": 0.75,
+        "contraction_probability": 1.0,
+        "conditioned_state_residual": 0.0
+      },
+      {
+        "history_visibility": 0.0,
+        "internal_visibility": 1.0,
+        "contraction_probability": 0.25000000000000006,
+        "conditioned_state_residual": 5.551115123125783e-17
+      },
+      {
+        "history_visibility": 0.5,
+        "internal_visibility": 1.0,
+        "contraction_probability": 0.6250000000000002,
+        "conditioned_state_residual": 1.1102230246251565e-16
+      },
+      {
+        "history_visibility": 1.0,
+        "internal_visibility": 1.0,
+        "contraction_probability": 1.0000000000000002,
+        "conditioned_state_residual": 5.551115123125783e-17
+      }
+    ],
+    "raw_label_publication": [
+      {
+        "internal_visibility": 0.0,
+        "schedule_probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "schedule_uniformity_residual": 0.0,
+        "input_s": 0.33333333333333337,
+        "post_publication_s": 0.33333333333333337,
+        "state_trace_distance": 0.0
+      },
+      {
+        "internal_visibility": 0.25,
+        "schedule_probabilities": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "schedule_uniformity_residual": 5.551115123125783e-17,
+        "input_s": 0.5000000000000002,
+        "post_publication_s": 0.3333333333333334,
+        "state_trace_distance": 0.16666666666666674
+      },
+      {
+        "internal_visibility": 0.5,
+        "schedule_probabilities": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "schedule_uniformity_residual": 5.551115123125783e-17,
+        "input_s": 0.666666666666667,
+        "post_publication_s": 0.3333333333333334,
+        "state_trace_distance": 0.3333333333333335
+      },
+      {
+        "internal_visibility": 0.75,
+        "schedule_probabilities": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "schedule_uniformity_residual": 5.551115123125783e-17,
+        "input_s": 0.8333333333333337,
+        "post_publication_s": 0.3333333333333334,
+        "state_trace_distance": 0.5000000000000001
+      },
+      {
+        "internal_visibility": 1.0,
+        "schedule_probabilities": [
+          0.3333333333333334,
+          0.3333333333333334,
+          0.3333333333333334
+        ],
+        "schedule_uniformity_residual": 1.1102230246251565e-16,
+        "input_s": 1.0000000000000007,
+        "post_publication_s": 0.33333333333333354,
+        "state_trace_distance": 0.666666666666667
+      }
+    ],
+    "central_qnd_read": [
+      {
+        "internal_visibility": 0.0,
+        "p_plus_probability": 0.33333333333333337,
+        "p_perp_probability": 0.6666666666666666,
+        "binary_uniformity_residual": 0.16666666666666663
+      },
+      {
+        "internal_visibility": 0.25,
+        "p_plus_probability": 0.5000000000000002,
+        "p_perp_probability": 0.4999999999999998,
+        "binary_uniformity_residual": 2.220446049250313e-16
+      },
+      {
+        "internal_visibility": 0.5,
+        "p_plus_probability": 0.666666666666667,
+        "p_perp_probability": 0.33333333333333304,
+        "binary_uniformity_residual": 0.16666666666666696
+      },
+      {
+        "internal_visibility": 0.75,
+        "p_plus_probability": 0.8333333333333337,
+        "p_perp_probability": 0.1666666666666663,
+        "binary_uniformity_residual": 0.3333333333333337
+      },
+      {
+        "internal_visibility": 1.0,
+        "p_plus_probability": 1.0000000000000007,
+        "p_perp_probability": -6.661338147750939e-16,
+        "binary_uniformity_residual": 0.5000000000000007
+      }
+    ],
+    "maximum_raw_label_schedule_uniformity_residual": 1.1102230246251565e-16,
+    "maximum_raw_label_phase_disturbance": 0.666666666666667,
+    "coherent_endpoint_s_loss": 0.6666666666666672,
+    "central_read_is_uniform_only_at_visibility": 0.25,
+    "state_preserving_uniform_coin_effects": "E_lambda=I3/3",
+    "state_preserving_uniform_coin_depends_on_qutrit": false
+  },
+  "three_way_tradeoff": {
+    "preserve_free_quantum_phase_and_keep_uniform_schedule": "requires an independent schedule coin/register; effects I/3 do not read the qutrit",
+    "reuse_raw_qutrit_label_as_ternary_schedule": "uniform for every sigma_v, but durable classical publication sends sigma_v to I3/3",
+    "reuse_qnd_central_qutrit_read": "preserves sigma_v, but is binary and has probabilities (s,1-s), uniform only at v=1/4",
+    "minimal_absorption_branch": "choose the already classified recorded-label lift s=1/3 and let the same durable raw-label record be the palette phase; this adds no second state coordinate but selects a record policy and gives up the free coherent qutrit phase"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "all homomorphisms Z3^2->Z2 and Z3 are exhausted"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN WITH SCOPE",
+      "note": "the surviving ternary character is invariant under the certified marked-support automorphism; no full GL(2,3)-invariance is claimed"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CAUGHT",
+      "note": "an H1 register that first appears at stage 4 is not counted as a genesis register"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "algebraic type, causal availability, and boundary-state selection are reported separately"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "ternary scheduling retains exactly 2/3 of the binary schedule signal; raw-label publication can disturb the qutrit by trace distance 2/3"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CAUGHT",
+      "note": "a state-preserving uniform instrument with effects I/3 is merely an independent coin written as a qutrit instrument"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a pre-stage-4 conserved trit, a cone map selecting one internal state, or a uniform nondisturbing informative qutrit read would reverse the strict-reuse verdict"
+    }
+  ],
+  "tests": {
+    "no_nontrivial_binary_character_of_existing_z3_squared_ledger": true,
+    "nontrivial_ternary_characters_exist": true,
+    "causal_automorphism_preserves_a_nontrivial_ternary_character": true,
+    "selected_character_is_uniform_on_uniform_ledger_state": true,
+    "character_survives_certified_direct_sum_spectator_transport": true,
+    "ternary_path_law_is_positive_normalized_and_mu_one_third": true,
+    "ternary_path_restriction_and_palette_covariance_pass": true,
+    "uniform_character_resolution_equals_ternary_colored_law": true,
+    "ternary_star_law_is_positive_normalized_and_mu_one_third": true,
+    "homology_register_fails_genesis_availability_gate": true,
+    "cone_completion_transports_but_does_not_select_internal_state": true,
+    "raw_qutrit_label_gives_uniform_schedule_but_disturbs_phase": true,
+    "central_qnd_binary_read_is_not_generically_uniform": true
+  },
+  "all_tests_pass": true,
+  "decision": {
+    "binary_schedule_is_existing_conserved_character": false,
+    "ternary_schedule_has_exact_existing_Z3_character_dictionary": true,
+    "ternary_schedule_effect_net_is_viable": true,
+    "homology_character_is_physically_available_at_genesis": false,
+    "cone_completion_selects_or_generates_schedule": false,
+    "internal_qutrit_can_supply_uniform_raw_label": true,
+    "internal_qutrit_supplies_classical_schedule_without_phase_cost": false,
+    "strict_zero_cost_existing_register_identification": false,
+    "conditional_no_second_state_coordinate_branch": "recorded-label lift s=1/3",
+    "recommended_architecture": "do not add a second free coupling; either retain lambda explicitly as one classical coordinate of the global boundary state, or adopt the recorded-label lift and acknowledge that this selects the internal record policy and removes the coherent phase freedom"
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "experiment": "publication naturality and depth-4 record-aware cylinder census",
+  "verdict": "PASS: the durable P_plus/P_perp publication instrument is natural with respect to every tested unrelated CSG growth map and the certified cap/refoliation map; one carried record preserves all core/full probability and amplitude cylinders through depth four. Premature reads and independent re-publication are correctly rejected.",
+  "scope": {
+    "publication_and_gamma_are_model_inputs": true,
+    "record_is_carried_once_not_resampled": true,
+    "responsive_growth_must_lie_in_record_future": true,
+    "depths": [
+      2,
+      3,
+      4
+    ],
+    "positive_CSG_families": [
+      "percolation_0.2",
+      "percolation_0.7",
+      "percolation_1.4",
+      "generic_positive"
+    ],
+    "depth_four_t9_continuation": {
+      "percolation_0.2": 5.120000000000002e-07,
+      "percolation_0.7": 0.04035360699999998,
+      "percolation_1.4": 20.66104678399999,
+      "generic_positive": 0.0002
+    },
+    "record_resolved_histories_tested": 224
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "tensor-factor identities are checked before the finite census"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "P_plus is invariant and core/full are intrinsic precursor ideals"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "publication, causal placement, and gamma remain explicitly declared model inputs"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all birth-order words through depth four are compared, not one chosen labelling"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "premature-read and republishing controls report finite total variation/conflict probabilities"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "independent resampling is separated explicitly from transport of one durable common record"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "any nonzero naturality or same-final-causet path residual rejects the extension"
+    }
+  ],
+  "growth_naturality_rows": [
+    {
+      "family": "percolation_0.2",
+      "ideal_count": 17,
+      "growth_isometry_residual": 3.3306690738754696e-16,
+      "publication_growth_naturality_residual": 0.0
+    },
+    {
+      "family": "percolation_0.7",
+      "ideal_count": 17,
+      "growth_isometry_residual": 2.220446049250313e-16,
+      "publication_growth_naturality_residual": 0.0
+    },
+    {
+      "family": "percolation_1.4",
+      "ideal_count": 17,
+      "growth_isometry_residual": 0.0,
+      "publication_growth_naturality_residual": 0.0
+    },
+    {
+      "family": "generic_positive",
+      "ideal_count": 17,
+      "growth_isometry_residual": 2.220446049250313e-16,
+      "publication_growth_naturality_residual": 0.0
+    }
+  ],
+  "cap_density_rows": [
+    {
+      "history_visibility": 0.0,
+      "phase": "standard_sector",
+      "record": "plus",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "standard_sector",
+      "record": "perp",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "maximally_mixed",
+      "record": "plus",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "maximally_mixed",
+      "record": "perp",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "intermediate",
+      "record": "plus",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "intermediate",
+      "record": "perp",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "coherent_uniform",
+      "record": "plus",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.0,
+      "phase": "coherent_uniform",
+      "record": "perp",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "standard_sector",
+      "record": "plus",
+      "unnormalized_state_residual": 3.83084767611545e-18,
+      "branch_probability_residual": 1.1492543028346347e-17
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "standard_sector",
+      "record": "perp",
+      "unnormalized_state_residual": 2.7755575615628914e-17,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "maximally_mixed",
+      "record": "plus",
+      "unnormalized_state_residual": 1.3877787807814457e-17,
+      "branch_probability_residual": 5.551115123125783e-17
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "maximally_mixed",
+      "record": "perp",
+      "unnormalized_state_residual": 1.3877787807814457e-17,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "intermediate",
+      "record": "plus",
+      "unnormalized_state_residual": 2.7755575615628914e-17,
+      "branch_probability_residual": 5.551115123125783e-17
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "intermediate",
+      "record": "perp",
+      "unnormalized_state_residual": 6.938893903907228e-18,
+      "branch_probability_residual": 2.7755575615628914e-17
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "coherent_uniform",
+      "record": "plus",
+      "unnormalized_state_residual": 2.7755575615628914e-17,
+      "branch_probability_residual": 1.1102230246251565e-16
+    },
+    {
+      "history_visibility": 0.5,
+      "phase": "coherent_uniform",
+      "record": "perp",
+      "unnormalized_state_residual": 4.8790225257809966e-33,
+      "branch_probability_residual": 1.345743548640581e-32
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "standard_sector",
+      "record": "plus",
+      "unnormalized_state_residual": 4.625929269271488e-18,
+      "branch_probability_residual": 1.3877787807814463e-17
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "standard_sector",
+      "record": "perp",
+      "unnormalized_state_residual": 5.551115123125783e-17,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "maximally_mixed",
+      "record": "plus",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "maximally_mixed",
+      "record": "perp",
+      "unnormalized_state_residual": 2.7755575615628914e-17,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "intermediate",
+      "record": "plus",
+      "unnormalized_state_residual": 2.7755575615628914e-17,
+      "branch_probability_residual": 1.1102230246251565e-16
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "intermediate",
+      "record": "perp",
+      "unnormalized_state_residual": 2.7755575615628914e-17,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "coherent_uniform",
+      "record": "plus",
+      "unnormalized_state_residual": 0.0,
+      "branch_probability_residual": 0.0
+    },
+    {
+      "history_visibility": 1.0,
+      "phase": "coherent_uniform",
+      "record": "perp",
+      "unnormalized_state_residual": 8.902076187389891e-33,
+      "branch_probability_residual": 8.474091755303838e-33
+    }
+  ],
+  "causal_read_rows": [
+    {
+      "family": "percolation_0.2",
+      "correct_unread_record_total_variation": 0.0,
+      "incorrect_premature_read_total_variation": 0.005555555555555557
+    },
+    {
+      "family": "percolation_0.7",
+      "correct_unread_record_total_variation": 0.0,
+      "incorrect_premature_read_total_variation": 0.08377773254630569
+    },
+    {
+      "family": "percolation_1.4",
+      "correct_unread_record_total_variation": 0.0,
+      "incorrect_premature_read_total_variation": 0.14178240740740744
+    },
+    {
+      "family": "generic_positive",
+      "correct_unread_record_total_variation": 0.0,
+      "incorrect_premature_read_total_variation": 0.025074626865671634
+    }
+  ],
+  "independent_republication_rows": [
+    {
+      "phase": "standard_sector",
+      "s": 0.0,
+      "durable_common_record_conflict_probability": 0.0,
+      "independent_republication_conflict_probability": 0.0
+    },
+    {
+      "phase": "maximally_mixed",
+      "s": 0.3333333333333333,
+      "durable_common_record_conflict_probability": 0.0,
+      "independent_republication_conflict_probability": 0.4444444444444445
+    },
+    {
+      "phase": "intermediate",
+      "s": 0.71,
+      "durable_common_record_conflict_probability": 0.0,
+      "independent_republication_conflict_probability": 0.41180000000000005
+    },
+    {
+      "phase": "coherent_uniform",
+      "s": 1.0,
+      "durable_common_record_conflict_probability": 0.0,
+      "independent_republication_conflict_probability": 0.0
+    }
+  ],
+  "deep_census": [
+    {
+      "family": "percolation_0.2",
+      "depth": 2,
+      "labelled_words": 4,
+      "record_resolved_histories": 8,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 2,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 1.3552527156068805e-20,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 1.3552527156068805e-20,
+          "record_amplitude_vector_residual": 1.734723475976807e-18,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_0.2",
+      "depth": 3,
+      "labelled_words": 8,
+      "record_resolved_histories": 16,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 1.0587911840678754e-22,
+          "record_amplitude_residual": 1.0842021724855044e-19,
+          "record_marginal_residual": 1.0587911840678754e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 2.117582368135751e-22,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 2.117582368135751e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_0.2",
+      "depth": 4,
+      "labelled_words": 16,
+      "record_resolved_histories": 32,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 4.1359030627651384e-25,
+          "record_amplitude_residual": 6.776263578034403e-21,
+          "record_marginal_residual": 4.1359030627651384e-25,
+          "record_amplitude_vector_residual": 6.776263578034403e-21,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 6,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 8.271806125530277e-25,
+          "record_amplitude_residual": 1.3552527156068805e-20,
+          "record_marginal_residual": 8.271806125530277e-25,
+          "record_amplitude_vector_residual": 1.3552527156068805e-20,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 1.6543612251060553e-24,
+          "record_amplitude_residual": 1.3552527156068805e-20,
+          "record_marginal_residual": 1.6543612251060553e-24,
+          "record_amplitude_vector_residual": 1.3552527156068805e-20,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 4,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_0.7",
+      "depth": 2,
+      "labelled_words": 4,
+      "record_resolved_histories": 8,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 2,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 1.0842021724855044e-19,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 2.168404344971009e-19,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_0.7",
+      "depth": 3,
+      "labelled_words": 8,
+      "record_resolved_histories": 16,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 8.470329472543003e-22,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 8.470329472543003e-22,
+          "record_amplitude_vector_residual": 2.168404344971009e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 6.776263578034403e-21,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 6.776263578034403e-21,
+          "record_amplitude_vector_residual": 8.673617379884035e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_0.7",
+      "depth": 4,
+      "labelled_words": 16,
+      "record_resolved_histories": 32,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 2.117582368135751e-22,
+          "record_amplitude_residual": 1.3552527156068805e-20,
+          "record_marginal_residual": 2.117582368135751e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 6,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 1.0587911840678754e-22,
+          "record_amplitude_residual": 1.0842021724855044e-19,
+          "record_marginal_residual": 1.0587911840678754e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 2.117582368135751e-22,
+          "record_amplitude_residual": 1.0842021724855044e-19,
+          "record_marginal_residual": 2.117582368135751e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 4,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_1.4",
+      "depth": 2,
+      "labelled_words": 4,
+      "record_resolved_histories": 8,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 2,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 8.673617379884035e-19,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 8.673617379884035e-19,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_1.4",
+      "depth": 3,
+      "labelled_words": 8,
+      "record_resolved_histories": 16,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 2.710505431213761e-20,
+          "record_amplitude_residual": 1.734723475976807e-18,
+          "record_marginal_residual": 2.710505431213761e-20,
+          "record_amplitude_vector_residual": 1.734723475976807e-18,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 2.710505431213761e-20,
+          "record_amplitude_residual": 2.168404344971009e-19,
+          "record_marginal_residual": 2.710505431213761e-20,
+          "record_amplitude_vector_residual": 2.168404344971009e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "percolation_1.4",
+      "depth": 4,
+      "labelled_words": 16,
+      "record_resolved_histories": 32,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 2.117582368135751e-22,
+          "record_amplitude_residual": 1.0842021724855044e-19,
+          "record_marginal_residual": 2.117582368135751e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 6,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 4.235164736271502e-22,
+          "record_amplitude_residual": 2.710505431213761e-20,
+          "record_marginal_residual": 4.235164736271502e-22,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 4.235164736271502e-22,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 4.235164736271502e-22,
+          "record_amplitude_vector_residual": 2.168404344971009e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 4,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "generic_positive",
+      "depth": 2,
+      "labelled_words": 4,
+      "record_resolved_histories": 8,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 2,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 1.0842021724855044e-19,
+          "record_amplitude_residual": 3.469446951953614e-18,
+          "record_marginal_residual": 1.0842021724855044e-19,
+          "record_amplitude_vector_residual": 3.469446951953614e-18,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "generic_positive",
+      "depth": 3,
+      "labelled_words": 8,
+      "record_resolved_histories": 16,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 3.3881317890172014e-21,
+          "record_amplitude_residual": 8.673617379884035e-19,
+          "record_marginal_residual": 3.3881317890172014e-21,
+          "record_amplitude_vector_residual": 4.336808689942018e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 3,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 3.3881317890172014e-21,
+          "record_amplitude_residual": 4.336808689942018e-19,
+          "record_marginal_residual": 3.3881317890172014e-21,
+          "record_amplitude_vector_residual": 4.336808689942018e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    },
+    {
+      "family": "generic_positive",
+      "depth": 4,
+      "labelled_words": 16,
+      "record_resolved_histories": 32,
+      "count_rows": [
+        {
+          "core_count": 0,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 1,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 3.970466940254533e-23,
+          "record_amplitude_residual": 5.421010862427522e-20,
+          "record_marginal_residual": 3.970466940254533e-23,
+          "record_amplitude_vector_residual": 5.421010862427522e-20,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 2,
+          "history_count": 6,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 5.293955920339377e-23,
+          "record_amplitude_residual": 5.421010862427522e-20,
+          "record_marginal_residual": 5.293955920339377e-23,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 3,
+          "history_count": 4,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 5.293955920339377e-23,
+          "record_amplitude_residual": 1.0842021724855044e-19,
+          "record_marginal_residual": 5.293955920339377e-23,
+          "record_amplitude_vector_residual": 1.0842021724855044e-19,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        },
+        {
+          "core_count": 4,
+          "history_count": 1,
+          "unique_final_relation_keys": 1,
+          "record_probability_residual": 0.0,
+          "record_amplitude_residual": 0.0,
+          "record_marginal_residual": 0.0,
+          "record_amplitude_vector_residual": 0.0,
+          "extended_base_covariance_failures": 0,
+          "same_type_newborn_permutation_failures": 0
+        }
+      ]
+    }
+  ],
+  "residuals": {
+    "growth_publication_naturality": 0.0,
+    "cap_publication_naturality": 0.0,
+    "cap_refoliation": 0.0,
+    "conditioned_cap_state": 5.551115123125783e-17,
+    "conditioned_cap_probability": 1.1102230246251565e-16,
+    "correct_unread_record_dependence": 0.0,
+    "minimum_detected_premature_read_dependence": 0.005555555555555557,
+    "maximum_detected_premature_read_dependence": 0.14178240740740744,
+    "minimum_detected_independent_republication_conflict": 0.41180000000000005,
+    "deep_probability_cylinder": 8.673617379884035e-19,
+    "deep_amplitude_cylinder": 3.469446951953614e-18,
+    "deep_record_marginal_cylinder": 8.673617379884035e-19,
+    "deep_record_amplitude_vector_cylinder": 3.469446951953614e-18,
+    "deep_kernel_normalization": 6.661338147750939e-16,
+    "minimum_deep_transition_probability": 0.0005358367626886143,
+    "maximum_unique_final_relation_keys_per_refoliation_class": 1,
+    "extended_base_covariance_failures": 0,
+    "same_type_newborn_permutation_failures": 0
+  },
+  "tests": {
+    "publication_commutes_with_every_tested_unrelated_CSG_growth": true,
+    "publication_commutes_with_certified_cap": true,
+    "publication_cap_square_is_refoliation_covariant": true,
+    "conditioned_cap_states_and_probabilities_are_path_independent": true,
+    "births_outside_record_future_are_exactly_record_blind": true,
+    "premature_record_read_control_is_detected": true,
+    "independent_republication_control_is_detected": true,
+    "all_depth_2_to_4_refoliations_reach_one_final_relation_class": true,
+    "all_depth_2_to_4_record_resolved_probability_cylinders_sew": true,
+    "all_depth_2_to_4_record_resolved_amplitude_cylinders_sew": true,
+    "all_depth_2_to_4_record_marginal_cylinders_sew": true,
+    "all_depth_2_to_4_record_amplitude_vectors_sew": true,
+    "all_depth_2_to_4_kernels_are_positive_and_normalized": true,
+    "base_covariance_extends_over_appended_caps": true,
+    "same_type_newborn_permutations_are_exact_symmetries": true
+  },
+  "all_tests_pass": true
+}

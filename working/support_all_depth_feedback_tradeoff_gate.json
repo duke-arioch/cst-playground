@@ -1,0 +1,574 @@
+{
+  "experiment": "all-depth record-feedback theorem and publication tradeoff",
+  "verdict": "MIXED POSITIVE/NEGATIVE: the repeated core/full feedback cylinder closes analytically at every depth, and invariant unsharp publication imposes a precise information/dephasing/feedback admissible cone.  The cone bounds gamma but does not select it.  Moreover the sigma_s family is QND, so its order-0.1 geometry response carries no nonselective decoherence cost; only generic inter-sector coherence obeys the disturbance tradeoff.",
+  "all_depth_theorem": {
+    "assumptions": [
+      "each appended cap chooses CORE or FULL contained in the original parent",
+      "appended caps are mutually incomparable",
+      "one durable record y fixes q_y for all descendants",
+      "the CSG coupling sequence is positive through every required stage"
+    ],
+    "formula": "P_y(w)=B^d q_y^k (1-q_y)^(d-k) / product_{j=0}^{d-1} lambda(6+j,0)",
+    "variables": {
+      "d": "word length",
+      "k": "number of CORE births",
+      "B": "stage-invariant raw CORE+FULL pair total"
+    },
+    "consequence": "probabilities, positive amplitudes, and record marginals depend only on (d,k,y), never on birth order",
+    "scope_not_claimed": "arbitrary responsive blocks on arbitrary causal sets",
+    "structural_words_checked": 2040,
+    "family_rows": [
+      {
+        "family": "percolation_0.2",
+        "base_core_signature": [
+          4,
+          2
+        ],
+        "base_full_signature": [
+          6,
+          3
+        ],
+        "pair_total": 0.07142400000000002,
+        "maximum_actual_vs_formula_residual_through_depth_4": 1.3552527156068805e-20,
+        "signature_drift_through_depth_8": 0
+      },
+      {
+        "family": "percolation_0.7",
+        "base_core_signature": [
+          4,
+          2
+        ],
+        "base_full_signature": [
+          6,
+          3
+        ],
+        "pair_total": 3.101258999999999,
+        "maximum_actual_vs_formula_residual_through_depth_4": 1.734723475976807e-18,
+        "signature_drift_through_depth_8": 0
+      },
+      {
+        "family": "percolation_1.4",
+        "base_core_signature": [
+          4,
+          2
+        ],
+        "base_full_signature": [
+          6,
+          3
+        ],
+        "pair_total": 49.22265599999999,
+        "maximum_actual_vs_formula_residual_through_depth_4": 3.469446951953614e-18,
+        "signature_drift_through_depth_8": 0
+      },
+      {
+        "family": "generic_positive",
+        "base_core_signature": [
+          4,
+          2
+        ],
+        "base_full_signature": [
+          6,
+          3
+        ],
+        "pair_total": 0.652,
+        "maximum_actual_vs_formula_residual_through_depth_4": 1.0842021724855044e-19,
+        "signature_drift_through_depth_8": 0
+      }
+    ]
+  },
+  "unsharp_publication_family": {
+    "effect": "E_plus(mu)=(1-mu)I/2 + mu P_plus",
+    "mu_interval": [
+      0.0,
+      1.0
+    ],
+    "record_probability": "r_mu(s)=(1-mu)/2+mu s",
+    "coherence_factor": "c(mu)=sqrt(1-mu^2)",
+    "intersector_dephasing": "D(mu)=1-sqrt(1-mu^2)",
+    "equal_prior_sector_information": "1-H_2((1-mu)/2)",
+    "sigma_s_is_QND": true,
+    "model_family_is_uniquely_selected_by_CST": false,
+    "instrument_rows": [
+      {
+        "mu": 0.0,
+        "record_response_slope": 0.0,
+        "intersector_coherence_factor": 1.0,
+        "intersector_dephasing": 0.0,
+        "equal_prior_sector_information_bits": 0.0,
+        "sigma_s_nonselective_disturbance": 5.551115123125783e-17,
+        "trace_preservation_residual": 2.220446049250313e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 0.0,
+        "coherence_formula_residual": 5.551115123125783e-17,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      },
+      {
+        "mu": 0.1,
+        "record_response_slope": 0.1,
+        "intersector_coherence_factor": 0.99498743710662,
+        "intersector_dephasing": 0.005012562893380035,
+        "equal_prior_sector_information_bits": 0.007225546012191608,
+        "sigma_s_nonselective_disturbance": 5.551115123125783e-17,
+        "trace_preservation_residual": 2.220446049250313e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 1.1102230246251565e-16,
+        "coherence_formula_residual": 5.551115123125783e-17,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      },
+      {
+        "mu": 0.25,
+        "record_response_slope": 0.25,
+        "intersector_coherence_factor": 0.9682458365518543,
+        "intersector_dephasing": 0.031754163448145745,
+        "equal_prior_sector_information_bits": 0.04556599707503495,
+        "sigma_s_nonselective_disturbance": 1.1102230246251565e-16,
+        "trace_preservation_residual": 1.1102230246251565e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 1.6653345369377348e-16,
+        "coherence_formula_residual": 5.551115123125783e-17,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      },
+      {
+        "mu": 0.5,
+        "record_response_slope": 0.5,
+        "intersector_coherence_factor": 0.8660254037844386,
+        "intersector_dephasing": 0.1339745962155614,
+        "equal_prior_sector_information_bits": 0.18872187554086717,
+        "sigma_s_nonselective_disturbance": 1.1102230246251565e-16,
+        "trace_preservation_residual": 2.220446049250313e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 1.1102230246251565e-16,
+        "coherence_formula_residual": 1.1102230246251565e-16,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      },
+      {
+        "mu": 0.75,
+        "record_response_slope": 0.75,
+        "intersector_coherence_factor": 0.6614378277661477,
+        "intersector_dephasing": 0.3385621722338523,
+        "equal_prior_sector_information_bits": 0.4564355568004036,
+        "sigma_s_nonselective_disturbance": 8.326672684688674e-17,
+        "trace_preservation_residual": 1.1102230246251565e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 1.1102230246251565e-16,
+        "coherence_formula_residual": 1.1102230246251565e-16,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      },
+      {
+        "mu": 0.9,
+        "record_response_slope": 0.9,
+        "intersector_coherence_factor": 0.4358898943540673,
+        "intersector_dephasing": 0.5641101056459328,
+        "equal_prior_sector_information_bits": 0.7136030428840439,
+        "sigma_s_nonselective_disturbance": 1.6653345369377348e-16,
+        "trace_preservation_residual": 2.220446049250313e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 3.3306690738754696e-16,
+        "coherence_formula_residual": 1.3877787807814457e-16,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      },
+      {
+        "mu": 1.0,
+        "record_response_slope": 1.0,
+        "intersector_coherence_factor": 0.0,
+        "intersector_dephasing": 1.0,
+        "equal_prior_sector_information_bits": 1.0,
+        "sigma_s_nonselective_disturbance": 2.220446049250313e-16,
+        "trace_preservation_residual": 2.220446049250313e-16,
+        "effect_covariance_residual": 0.0,
+        "record_probability_formula_residual": 2.220446049250313e-16,
+        "coherence_formula_residual": 1.2952601953960158e-16,
+        "growth_naturality_residual": 0.0,
+        "cap_naturality_residual": 0.0
+      }
+    ]
+  },
+  "feedback_tradeoff": {
+    "reference_state_s0": 0.3333333333333333,
+    "reference_record_probability": "r0=(1-mu)/2+mu/3",
+    "response": {
+      "q_plus": "p0+(1-r0)gamma/mu",
+      "q_perp": "p0-r0 gamma/mu",
+      "marginal": "q(s)=p0+gamma(s-1/3)"
+    },
+    "universal_bounds": [
+      "|gamma|<=mu",
+      "D>=1-sqrt(1-gamma^2) for generic inter-sector coherence"
+    ],
+    "record_induced_between_geometry_variance": "r(s)(1-r(s))(gamma/mu)^2",
+    "family_rows": [
+      {
+        "family": "percolation_0.2",
+        "CSG_core_fraction_p0": 0.8064516129032258,
+        "responsive_block_probability": 0.023919753086419752,
+        "previous_representative_target_gamma": 0.23225806451612907,
+        "minimum_mu_for_target": 0.75,
+        "minimum_intersector_dephasing_for_target": 0.3385621722338523,
+        "minimum_equal_prior_sector_information_bits_for_target": 0.4564355568004036,
+        "between_record_geometry_variance_at_minimum_mu": 0.022476586888657658,
+        "between_record_geometry_variance_at_sharp_mu": 0.011987513007284083,
+        "whole_geometry_TV_s0_to_s1_at_target": 0.005555555555555556,
+        "minimum_mu_capacity_residual": 0.0,
+        "cone_rows": [
+          {
+            "mu": 0.0,
+            "negative_gamma_limit": -0.0,
+            "positive_gamma_limit": 0.0,
+            "universal_absolute_gamma_limit": 0.0,
+            "intersector_dephasing": 0.0,
+            "sector_information_bits": 0.0
+          },
+          {
+            "mu": 0.1,
+            "negative_gamma_limit": -0.04004449388209122,
+            "positive_gamma_limit": 0.037460978147762766,
+            "universal_absolute_gamma_limit": 0.1,
+            "intersector_dephasing": 0.005012562893380035,
+            "sector_information_bits": 0.007225546012191608
+          },
+          {
+            "mu": 0.25,
+            "negative_gamma_limit": -0.10557184750733141,
+            "positive_gamma_limit": 0.08933002481389579,
+            "universal_absolute_gamma_limit": 0.25,
+            "intersector_dephasing": 0.031754163448145745,
+            "sector_information_bits": 0.04556599707503495
+          },
+          {
+            "mu": 0.5,
+            "negative_gamma_limit": -0.23225806451612913,
+            "positive_gamma_limit": 0.16589861751152077,
+            "universal_absolute_gamma_limit": 0.5,
+            "intersector_dephasing": 0.1339745962155614,
+            "sector_information_bits": 0.18872187554086717
+          },
+          {
+            "mu": 0.75,
+            "negative_gamma_limit": -0.3870967741935485,
+            "positive_gamma_limit": 0.23225806451612907,
+            "universal_absolute_gamma_limit": 0.75,
+            "intersector_dephasing": 0.3385621722338523,
+            "sector_information_bits": 0.4564355568004036
+          },
+          {
+            "mu": 0.9,
+            "negative_gamma_limit": -0.4976958525345624,
+            "positive_gamma_limit": 0.26799007444168743,
+            "universal_absolute_gamma_limit": 0.9,
+            "intersector_dephasing": 0.5641101056459328,
+            "sector_information_bits": 0.7136030428840439
+          },
+          {
+            "mu": 1.0,
+            "negative_gamma_limit": -0.5806451612903227,
+            "positive_gamma_limit": 0.2903225806451613,
+            "universal_absolute_gamma_limit": 1.0,
+            "intersector_dephasing": 1.0,
+            "sector_information_bits": 1.0
+          }
+        ]
+      },
+      {
+        "family": "percolation_0.7",
+        "CSG_core_fraction_p0": 0.45662100456621013,
+        "responsive_block_probability": 0.12848265705630918,
+        "previous_representative_target_gamma": 0.6520547945205478,
+        "minimum_mu_for_target": 0.7499999999999999,
+        "minimum_intersector_dephasing_for_target": 0.3385621722338523,
+        "minimum_equal_prior_sector_information_bits_for_target": 0.4564355568004035,
+        "between_record_geometry_variance_at_minimum_mu": 0.1771564396071808,
+        "between_record_geometry_variance_at_sharp_mu": 0.09448343445716309,
+        "whole_geometry_TV_s0_to_s1_at_target": 0.08377773254630569,
+        "minimum_mu_capacity_residual": 0.0,
+        "cone_rows": [
+          {
+            "mu": 0.0,
+            "negative_gamma_limit": -0.0,
+            "positive_gamma_limit": 0.0,
+            "universal_absolute_gamma_limit": 0.0,
+            "intersector_dephasing": 0.0,
+            "sector_information_bits": 0.0
+          },
+          {
+            "mu": 0.1,
+            "negative_gamma_limit": -0.08837825894829876,
+            "positive_gamma_limit": 0.09447331128956071,
+            "universal_absolute_gamma_limit": 0.1,
+            "intersector_dephasing": 0.005012562893380035,
+            "sector_information_bits": 0.007225546012191608
+          },
+          {
+            "mu": 0.25,
+            "negative_gamma_limit": -0.2107481559536354,
+            "positive_gamma_limit": 0.24906600249066008,
+            "universal_absolute_gamma_limit": 0.25,
+            "intersector_dephasing": 0.031754163448145745,
+            "sector_information_bits": 0.04556599707503495
+          },
+          {
+            "mu": 0.5,
+            "negative_gamma_limit": -0.39138943248532293,
+            "positive_gamma_limit": 0.46575342465753417,
+            "universal_absolute_gamma_limit": 0.5,
+            "intersector_dephasing": 0.1339745962155614,
+            "sector_information_bits": 0.18872187554086717
+          },
+          {
+            "mu": 0.75,
+            "negative_gamma_limit": -0.5479452054794522,
+            "positive_gamma_limit": 0.6520547945205479,
+            "universal_absolute_gamma_limit": 0.75,
+            "intersector_dephasing": 0.3385621722338523,
+            "sector_information_bits": 0.4564355568004036
+          },
+          {
+            "mu": 0.9,
+            "negative_gamma_limit": -0.6322444678609063,
+            "positive_gamma_limit": 0.7523709167544783,
+            "universal_absolute_gamma_limit": 0.9,
+            "intersector_dephasing": 0.5641101056459328,
+            "sector_information_bits": 0.7136030428840439
+          },
+          {
+            "mu": 1.0,
+            "negative_gamma_limit": -0.6849315068493151,
+            "positive_gamma_limit": 0.8150684931506847,
+            "universal_absolute_gamma_limit": 1.0,
+            "intersector_dephasing": 1.0,
+            "sector_information_bits": 1.0
+          }
+        ]
+      },
+      {
+        "family": "percolation_1.4",
+        "CSG_core_fraction_p0": 0.2293577981651376,
+        "responsive_block_probability": 0.25757137345679015,
+        "previous_representative_target_gamma": 0.5504587155963303,
+        "minimum_mu_for_target": 0.8571428571428572,
+        "minimum_intersector_dephasing_for_target": 0.4849212463622874,
+        "minimum_equal_prior_sector_information_bits_for_target": 0.6287676733591245,
+        "between_record_geometry_variance_at_minimum_mu": 0.094688999242488,
+        "between_record_geometry_variance_at_sharp_mu": 0.06733439946132481,
+        "whole_geometry_TV_s0_to_s1_at_target": 0.14178240740740744,
+        "minimum_mu_capacity_residual": 0.0,
+        "cone_rows": [
+          {
+            "mu": 0.0,
+            "negative_gamma_limit": -0.0,
+            "positive_gamma_limit": 0.0,
+            "universal_absolute_gamma_limit": 0.0,
+            "intersector_dephasing": 0.0,
+            "sector_information_bits": 0.0
+          },
+          {
+            "mu": 0.1,
+            "negative_gamma_limit": -0.04439183190292986,
+            "positive_gamma_limit": 0.047453337551407786,
+            "universal_absolute_gamma_limit": 0.1,
+            "intersector_dephasing": 0.005012562893380035,
+            "sector_information_bits": 0.007225546012191608
+          },
+          {
+            "mu": 0.25,
+            "negative_gamma_limit": -0.10585744530698657,
+            "positive_gamma_limit": 0.12510425354462051,
+            "universal_absolute_gamma_limit": 0.25,
+            "intersector_dephasing": 0.031754163448145745,
+            "sector_information_bits": 0.04556599707503495
+          },
+          {
+            "mu": 0.5,
+            "negative_gamma_limit": -0.19659239842726078,
+            "positive_gamma_limit": 0.27522935779816515,
+            "universal_absolute_gamma_limit": 0.5,
+            "intersector_dephasing": 0.1339745962155614,
+            "sector_information_bits": 0.18872187554086717
+          },
+          {
+            "mu": 0.75,
+            "negative_gamma_limit": -0.2752293577981651,
+            "positive_gamma_limit": 0.4587155963302752,
+            "universal_absolute_gamma_limit": 0.75,
+            "intersector_dephasing": 0.3385621722338523,
+            "sector_information_bits": 0.4564355568004036
+          },
+          {
+            "mu": 0.9,
+            "negative_gamma_limit": -0.31757233592095974,
+            "positive_gamma_limit": 0.5897771952817825,
+            "universal_absolute_gamma_limit": 0.9,
+            "intersector_dephasing": 0.5641101056459328,
+            "sector_information_bits": 0.7136030428840439
+          },
+          {
+            "mu": 1.0,
+            "negative_gamma_limit": -0.34403669724770636,
+            "positive_gamma_limit": 0.6880733944954128,
+            "universal_absolute_gamma_limit": 1.0,
+            "intersector_dephasing": 1.0,
+            "sector_information_bits": 1.0
+          }
+        ]
+      },
+      {
+        "family": "generic_positive",
+        "CSG_core_fraction_p0": 0.6671779141104295,
+        "responsive_block_probability": 0.062782859894078,
+        "previous_representative_target_gamma": 0.3993865030674846,
+        "minimum_mu_for_target": 0.75,
+        "minimum_intersector_dephasing_for_target": 0.3385621722338523,
+        "minimum_equal_prior_sector_information_bits_for_target": 0.4564355568004036,
+        "between_record_geometry_variance_at_minimum_mu": 0.06646232451353079,
+        "between_record_geometry_variance_at_sharp_mu": 0.03544657307388309,
+        "whole_geometry_TV_s0_to_s1_at_target": 0.025074626865671638,
+        "minimum_mu_capacity_residual": 0.0,
+        "cone_rows": [
+          {
+            "mu": 0.0,
+            "negative_gamma_limit": -0.0,
+            "positive_gamma_limit": 0.0,
+            "universal_absolute_gamma_limit": 0.0,
+            "intersector_dephasing": 0.0,
+            "sector_information_bits": 0.0
+          },
+          {
+            "mu": 0.1,
+            "negative_gamma_limit": -0.068859741908187,
+            "positive_gamma_limit": 0.06441717791411043,
+            "universal_absolute_gamma_limit": 0.1,
+            "intersector_dephasing": 0.005012562893380035,
+            "sector_information_bits": 0.007225546012191608
+          },
+          {
+            "mu": 0.25,
+            "negative_gamma_limit": -0.18153931957612937,
+            "positive_gamma_limit": 0.15361019348749405,
+            "universal_absolute_gamma_limit": 0.25,
+            "intersector_dephasing": 0.031754163448145745,
+            "sector_information_bits": 0.04556599707503495
+          },
+          {
+            "mu": 0.5,
+            "negative_gamma_limit": -0.39938650306748463,
+            "positive_gamma_limit": 0.28527607361963186,
+            "universal_absolute_gamma_limit": 0.5,
+            "intersector_dephasing": 0.1339745962155614,
+            "sector_information_bits": 0.18872187554086717
+          },
+          {
+            "mu": 0.75,
+            "negative_gamma_limit": -0.665644171779141,
+            "positive_gamma_limit": 0.3993865030674846,
+            "universal_absolute_gamma_limit": 0.75,
+            "intersector_dephasing": 0.3385621722338523,
+            "sector_information_bits": 0.4564355568004036
+          },
+          {
+            "mu": 0.9,
+            "negative_gamma_limit": -0.8558282208588956,
+            "positive_gamma_limit": 0.4608305804624823,
+            "universal_absolute_gamma_limit": 0.9,
+            "intersector_dephasing": 0.5641101056459328,
+            "sector_information_bits": 0.7136030428840439
+          },
+          {
+            "mu": 1.0,
+            "negative_gamma_limit": -0.9984662576687116,
+            "positive_gamma_limit": 0.4992331288343557,
+            "universal_absolute_gamma_limit": 1.0,
+            "intersector_dephasing": 1.0,
+            "sector_information_bits": 1.0
+          }
+        ]
+      }
+    ],
+    "gamma_is_uniquely_selected": false
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the cylinder product and Lueder coherence factor are derived before enumeration"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "P_plus, sector information, and core/full geometry are invariant reads"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the unsharp Lueder family is explicitly a model family, not a derived unique instrument"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "the all-depth formula removes birth-order and finite-depth artifacts"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "minimum mu, dephasing, information, geometry TV, and feedback variance are reported"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "positivity, rather than a new gravity principle, explains the capacity bound"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "signature drift, formula failure, CP failure, or violation of the cone rejects the claim"
+    }
+  ],
+  "residuals": {
+    "responsive_signature_drift_through_depth_8": 0,
+    "actual_vs_all_depth_formula_through_depth_4": 3.469446951953614e-18,
+    "maximum_final_relation_keys_per_count_through_depth_8": 1,
+    "instrument_trace_preservation": 2.220446049250313e-16,
+    "effect_covariance": 0.0,
+    "record_probability_formula": 3.3306690738754696e-16,
+    "intersector_dephasing_formula": 1.3877787807814457e-16,
+    "sigma_s_QND_disturbance": 2.220446049250313e-16,
+    "unsharp_growth_naturality": 0.0,
+    "unsharp_cap_naturality": 0.0,
+    "feedback_reference_recovery": 1.1102230246251565e-16,
+    "feedback_slope_formula": 1.1102230246251565e-16,
+    "minimum_feedback_probability": -1.1102230246251565e-16,
+    "maximum_feedback_probability": 1.0,
+    "universal_gamma_bound_violation": 0.0,
+    "universal_dephasing_bound_violation": 0.0,
+    "target_minimum_mu_capacity": 0.0
+  },
+  "tests": {
+    "core_full_signatures_are_stage_invariant_through_depth_8": true,
+    "actual_paths_match_closed_all_depth_formula_through_depth_4": true,
+    "final_causet_depends_only_on_core_count_through_depth_8": true,
+    "unsharp_publication_instruments_are_CP_and_trace_preserving": true,
+    "unsharp_effects_are_label_covariant": true,
+    "record_response_is_affine_with_slope_mu": true,
+    "intersector_coherence_factor_is_sqrt_one_minus_mu_squared": true,
+    "entire_sigma_s_family_is_QND_under_nonselective_publication": true,
+    "unsharp_publication_remains_growth_and_cap_natural": true,
+    "feedback_cone_is_positive_and_recovers_reference_CSG": true,
+    "feedback_slope_equals_mu_times_record_response_gap": true,
+    "universal_absolute_gamma_bound_holds": true,
+    "universal_dephasing_lower_bound_holds_for_generic_coherence": true,
+    "minimum_mu_for_previous_targets_saturates_capacity": true
+  },
+  "all_tests_pass": true,
+  "selection_result": {
+    "all_depth_consistency_selects_gamma": false,
+    "CP_naturality_and_positivity_select_gamma": false,
+    "canonical_unsharp_family_bounds_gamma": true,
+    "generic_intersector_coherence_pays_dephasing_cost": true,
+    "unbroken_sigma_s_family_pays_nonselective_dephasing_cost": false,
+    "next_required_input": "a physical optimization, continuum condition, or coupling to the genuinely noncommutative multi-top phase coordinates"
+  }
+}

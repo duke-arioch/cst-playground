@@ -1,0 +1,601 @@
+{
+  "gate": "cap_conditioned_future_geometry",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Markov screening after common completion forces a product cap/future state."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Future geometry is read by intrinsic precursor signatures and parent-automorphism orbits."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "The inherited gate contains no outcome-dependent transition; feedback appears only as a labelled underdetermination control."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "Every legal ideal and all twelve parent automorphisms are included."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The inherited conditional dependence is identically zero."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The null result is exactly causet-plus-ledger Markov screening at the common completion."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Any inherited nonfactorizing transition or nonzero conditional TV would reverse the conclusion."
+    }
+  ],
+  "future_census": {
+    "completed_parent_events": 9,
+    "legal_ideal_count": 43,
+    "parent_automorphism_group_order": 12,
+    "automorphism_relation_residual": 0,
+    "future_geometry_orbit_count": 17,
+    "precursor_signature_count": 12,
+    "precursor_signatures": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        5
+      ]
+    ]
+  },
+  "inherited_markov_continuation": {
+    "formula": "rho_cap_future = K_tau tensor diag(p_CSG)",
+    "families": [
+      {
+        "family": "percolation_0.2",
+        "denominator": 5.159780352000001,
+        "fine_ideal_count": 43,
+        "orbit_count": 17,
+        "signature_count": 12,
+        "CSG_normalization_residual": 2.220446049250313e-16,
+        "orbit_distribution": {
+          "0": 0.1938066994678148,
+          "1": 0.038761339893562965,
+          "3": 0.13954082361682668,
+          "7": 0.02790816472336534,
+          "15": 0.0018605443148910228,
+          "31": 0.16075102880658435,
+          "63": 0.016075102880658432,
+          "71": 0.20093878600823045,
+          "79": 0.040187757201646086,
+          "95": 0.09645061728395059,
+          "127": 0.009645061728395063,
+          "207": 0.0482253086419753,
+          "223": 0.019290123456790122,
+          "255": 0.0019290123456790122,
+          "463": 0.0032150205761316874,
+          "479": 0.001286008230452675,
+          "511": 0.0001286008230452675
+        },
+        "signature_distribution": {
+          "(0, 0)": 0.1938066994678148,
+          "(1, 1)": 0.038761339893562965,
+          "(2, 1)": 0.13954082361682668,
+          "(3, 2)": 0.02790816472336534,
+          "(4, 3)": 0.0018605443148910228,
+          "(5, 1)": 0.16075102880658435,
+          "(6, 2)": 0.16075102880658435,
+          "(4, 1)": 0.20093878600823045,
+          "(5, 2)": 0.040187757201646086,
+          "(7, 3)": 0.03215020576131687,
+          "(8, 4)": 0.0032150205761316874,
+          "(9, 5)": 0.0001286008230452675
+        },
+        "tau_rows": [
+          {
+            "tau": 0.0,
+            "cap_outcome_probabilities": {
+              "yes": 0.25,
+              "no": 0.75
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 8.890457814381136e-18,
+            "maximum_signature_conditional_TV_from_CSG": 1.7564075194265172e-17,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 2.7755575615628914e-17,
+            "fine_to_orbit_coarse_graining_residual": 3.469446951953614e-18,
+            "spectator_pullback_residual": 3.469446951953614e-18
+          },
+          {
+            "tau": 0.25,
+            "cap_outcome_probabilities": {
+              "yes": 0.4375,
+              "no": 0.5625
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 5.4969050145015075e-17,
+            "maximum_signature_conditional_TV_from_CSG": 6.071532165918825e-17,
+            "unread_fine_CSG_residual": 2.168404344971009e-19,
+            "cap_future_order_residual": 3.469446951953614e-18,
+            "fine_to_orbit_coarse_graining_residual": 6.938893903907228e-18,
+            "spectator_pullback_residual": 3.469446951953614e-18
+          },
+          {
+            "tau": 0.5,
+            "cap_outcome_probabilities": {
+              "yes": 0.625,
+              "no": 0.375
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 3.5778671692021646e-17,
+            "maximum_signature_conditional_TV_from_CSG": 4.683753385137379e-17,
+            "unread_fine_CSG_residual": 1.3877787807814457e-17,
+            "cap_future_order_residual": 1.3877787807814457e-17,
+            "fine_to_orbit_coarse_graining_residual": 1.734723475976807e-18,
+            "spectator_pullback_residual": 3.469446951953614e-18
+          },
+          {
+            "tau": 0.75,
+            "cap_outcome_probabilities": {
+              "yes": 0.8125,
+              "no": 0.1875
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 8.609920502250512e-17,
+            "maximum_signature_conditional_TV_from_CSG": 1.060485249962384e-16,
+            "unread_fine_CSG_residual": 1.3877787807814457e-17,
+            "cap_future_order_residual": 1.3877787807814457e-17,
+            "fine_to_orbit_coarse_graining_residual": 1.3877787807814457e-17,
+            "spectator_pullback_residual": 3.469446951953614e-18
+          },
+          {
+            "tau": 1.0,
+            "cap_outcome_probabilities": {
+              "yes": 1.0,
+              "no": 0.0
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 0.0,
+            "maximum_signature_conditional_TV_from_CSG": 0.0,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 3.469446951953614e-18,
+            "fine_to_orbit_coarse_graining_residual": 1.3877787807814457e-17,
+            "spectator_pullback_residual": 3.469446951953614e-18
+          }
+        ]
+      },
+      {
+        "family": "percolation_0.7",
+        "denominator": 118.58787649699997,
+        "fine_ideal_count": 43,
+        "orbit_count": 17,
+        "signature_count": 12,
+        "CSG_normalization_residual": 0.0,
+        "orbit_distribution": {
+          "0": 0.008432565195863828,
+          "1": 0.0059027956371046795,
+          "3": 0.030104257749233865,
+          "7": 0.021072980424463702,
+          "15": 0.004917028765708197,
+          "31": 0.09860147888132398,
+          "63": 0.03451051760846339,
+          "71": 0.08700130489528587,
+          "79": 0.06090091342670009,
+          "95": 0.20706310565078032,
+          "127": 0.0724720869777731,
+          "207": 0.10353155282539017,
+          "223": 0.1449441739555462,
+          "255": 0.05073046088444118,
+          "463": 0.02415736232592437,
+          "479": 0.03382030725629412,
+          "511": 0.011837107539702938
+        },
+        "signature_distribution": {
+          "(0, 0)": 0.008432565195863828,
+          "(1, 1)": 0.0059027956371046795,
+          "(2, 1)": 0.030104257749233865,
+          "(3, 2)": 0.021072980424463702,
+          "(4, 3)": 0.004917028765708197,
+          "(5, 1)": 0.09860147888132398,
+          "(6, 2)": 0.3451051760846339,
+          "(4, 1)": 0.08700130489528587,
+          "(5, 2)": 0.06090091342670009,
+          "(7, 3)": 0.24157362325924364,
+          "(8, 4)": 0.0845507681407353,
+          "(9, 5)": 0.011837107539702938
+        },
+        "tau_rows": [
+          {
+            "tau": 0.0,
+            "cap_outcome_probabilities": {
+              "yes": 0.25,
+              "no": 0.75
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 3.903127820947816e-17,
+            "maximum_signature_conditional_TV_from_CSG": 2.168404344971009e-17,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 1.3877787807814457e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.25,
+            "cap_outcome_probabilities": {
+              "yes": 0.4375,
+              "no": 0.5625
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 3.469446951953614e-17,
+            "maximum_signature_conditional_TV_from_CSG": 9.020562075079397e-17,
+            "unread_fine_CSG_residual": 3.469446951953614e-18,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 0.0,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.5,
+            "cap_outcome_probabilities": {
+              "yes": 0.625,
+              "no": 0.375
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 4.380176776841438e-17,
+            "maximum_signature_conditional_TV_from_CSG": 6.071532165918825e-17,
+            "unread_fine_CSG_residual": 1.734723475976807e-18,
+            "cap_future_order_residual": 8.673617379884035e-19,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.75,
+            "cap_outcome_probabilities": {
+              "yes": 0.8125,
+              "no": 0.1875
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 6.765421556309548e-17,
+            "maximum_signature_conditional_TV_from_CSG": 7.676151381197371e-17,
+            "unread_fine_CSG_residual": 3.469446951953614e-18,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 1.0,
+            "cap_outcome_probabilities": {
+              "yes": 1.0,
+              "no": 0.0
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 0.0,
+            "maximum_signature_conditional_TV_from_CSG": 0.0,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 2.6020852139652106e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          }
+        ]
+      },
+      {
+        "family": "percolation_1.4",
+        "denominator": 2641.8075402239992,
+        "fine_ideal_count": 43,
+        "orbit_count": 17,
+        "signature_count": 12,
+        "CSG_normalization_residual": 3.3306690738754696e-16,
+        "orbit_distribution": {
+          "0": 0.000378528709898076,
+          "1": 0.0005299401938573064,
+          "3": 0.0038155693957726057,
+          "7": 0.005341797154081647,
+          "15": 0.002492838671904769,
+          "31": 0.03516428755144033,
+          "63": 0.02461500128600823,
+          "71": 0.021977679719650207,
+          "79": 0.030768751607510286,
+          "95": 0.14769000771604937,
+          "127": 0.10338300540123456,
+          "207": 0.07384500385802469,
+          "223": 0.2067660108024691,
+          "255": 0.1447362075617284,
+          "463": 0.03446100180041152,
+          "479": 0.09649080504115226,
+          "511": 0.06754356352880657
+        },
+        "signature_distribution": {
+          "(0, 0)": 0.000378528709898076,
+          "(1, 1)": 0.0005299401938573064,
+          "(2, 1)": 0.0038155693957726057,
+          "(3, 2)": 0.005341797154081647,
+          "(4, 3)": 0.002492838671904769,
+          "(5, 1)": 0.03516428755144033,
+          "(6, 2)": 0.2461500128600823,
+          "(4, 1)": 0.021977679719650207,
+          "(5, 2)": 0.030768751607510286,
+          "(7, 3)": 0.3446100180041151,
+          "(8, 4)": 0.24122701260288065,
+          "(9, 5)": 0.06754356352880657
+        },
+        "tau_rows": [
+          {
+            "tau": 0.0,
+            "cap_outcome_probabilities": {
+              "yes": 0.25,
+              "no": 0.75
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 1.6046192152785466e-17,
+            "maximum_signature_conditional_TV_from_CSG": 4.380176776841438e-17,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 3.469446951953614e-18,
+            "fine_to_orbit_coarse_graining_residual": 1.3877787807814457e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.25,
+            "cap_outcome_probabilities": {
+              "yes": 0.4375,
+              "no": 0.5625
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 8.226383983733765e-17,
+            "maximum_signature_conditional_TV_from_CSG": 1.1348886240492018e-16,
+            "unread_fine_CSG_residual": 2.168404344971009e-19,
+            "cap_future_order_residual": 0.0,
+            "fine_to_orbit_coarse_graining_residual": 1.734723475976807e-18,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.5,
+            "cap_outcome_probabilities": {
+              "yes": 0.625,
+              "no": 0.375
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 3.3393426912553537e-17,
+            "maximum_signature_conditional_TV_from_CSG": 4.380176776841438e-17,
+            "unread_fine_CSG_residual": 8.673617379884035e-19,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.75,
+            "cap_outcome_probabilities": {
+              "yes": 0.8125,
+              "no": 0.1875
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 7.22078646875346e-17,
+            "maximum_signature_conditional_TV_from_CSG": 1.2709559966961326e-16,
+            "unread_fine_CSG_residual": 4.336808689942018e-19,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 1.0,
+            "cap_outcome_probabilities": {
+              "yes": 1.0,
+              "no": 0.0
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 0.0,
+            "maximum_signature_conditional_TV_from_CSG": 0.0,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 5.204170427930421e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          }
+        ]
+      },
+      {
+        "family": "generic_positive",
+        "denominator": 27.764699999999998,
+        "fine_ideal_count": 43,
+        "orbit_count": 17,
+        "signature_count": 12,
+        "CSG_normalization_residual": 2.220446049250313e-16,
+        "orbit_distribution": {
+          "0": 0.03601695678325356,
+          "1": 0.02197034363778467,
+          "3": 0.09076273109379897,
+          "7": 0.034252125900874134,
+          "15": 0.00425000090042392,
+          "31": 0.1575381689699511,
+          "63": 0.02924576890800189,
+          "71": 0.172016985596819,
+          "79": 0.0642902678581076,
+          "95": 0.17547461344801135,
+          "127": 0.031820981318004524,
+          "207": 0.08773730672400568,
+          "223": 0.06364196263600905,
+          "255": 0.011399366821899752,
+          "463": 0.010606993772668175,
+          "479": 0.007599577881266501,
+          "511": 0.0013758477491202861
+        },
+        "signature_distribution": {
+          "(0, 0)": 0.03601695678325356,
+          "(1, 1)": 0.02197034363778467,
+          "(2, 1)": 0.09076273109379897,
+          "(3, 2)": 0.034252125900874134,
+          "(4, 3)": 0.00425000090042392,
+          "(5, 1)": 0.1575381689699511,
+          "(6, 2)": 0.29245768908001896,
+          "(4, 1)": 0.172016985596819,
+          "(5, 2)": 0.0642902678581076,
+          "(7, 3)": 0.10606993772668175,
+          "(8, 4)": 0.018998944703166255,
+          "(9, 5)": 0.0013758477491202861
+        },
+        "tau_rows": [
+          {
+            "tau": 0.0,
+            "cap_outcome_probabilities": {
+              "yes": 0.25,
+              "no": 0.75
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 2.949029909160572e-17,
+            "maximum_signature_conditional_TV_from_CSG": 1.5612511283791264e-17,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 3.469446951953614e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.25,
+            "cap_outcome_probabilities": {
+              "yes": 0.4375,
+              "no": 0.5625
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 4.5536491244391186e-17,
+            "maximum_signature_conditional_TV_from_CSG": 9.194034422677078e-17,
+            "unread_fine_CSG_residual": 3.469446951953614e-18,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 3.469446951953614e-18,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.5,
+            "cap_outcome_probabilities": {
+              "yes": 0.625,
+              "no": 0.375
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 4.597017211338539e-17,
+            "maximum_signature_conditional_TV_from_CSG": 2.949029909160572e-17,
+            "unread_fine_CSG_residual": 3.469446951953614e-18,
+            "cap_future_order_residual": 0.0,
+            "fine_to_orbit_coarse_graining_residual": 1.3877787807814457e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 0.75,
+            "cap_outcome_probabilities": {
+              "yes": 0.8125,
+              "no": 0.1875
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 7.936359902593892e-17,
+            "maximum_signature_conditional_TV_from_CSG": 9.71445146547012e-17,
+            "unread_fine_CSG_residual": 3.469446951953614e-18,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 2.7755575615628914e-17,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          },
+          {
+            "tau": 1.0,
+            "cap_outcome_probabilities": {
+              "yes": 1.0,
+              "no": 0.0
+            },
+            "maximum_orbit_conditional_TV_from_CSG": 0.0,
+            "maximum_signature_conditional_TV_from_CSG": 0.0,
+            "unread_fine_CSG_residual": 0.0,
+            "cap_future_order_residual": 1.734723475976807e-18,
+            "fine_to_orbit_coarse_graining_residual": 0.0,
+            "spectator_pullback_residual": 1.734723475976807e-18
+          }
+        ]
+      }
+    ],
+    "maximum_CSG_normalization_residual": 3.3306690738754696e-16,
+    "maximum_conditional_orbit_TV_from_CSG": 8.609920502250512e-17,
+    "maximum_conditional_signature_TV_from_CSG": 1.2709559966961326e-16,
+    "maximum_unread_CSG_recovery_residual": 1.3877787807814457e-17,
+    "maximum_cap_future_order_residual": 2.7755575615628914e-17,
+    "maximum_fine_to_orbit_residual": 2.7755575615628914e-17,
+    "maximum_spectator_pullback_residual": 3.469446951953614e-18,
+    "nontrivial_conditioned_future_geometry": false
+  },
+  "feedback_underdetermination_control": {
+    "purpose": "show that fixed cap and CSG marginals plus positivity do not select a joint correlation",
+    "rows": [
+      {
+        "family": "percolation_0.2",
+        "tau": 0.5,
+        "transportation_polytope_dimension": 16,
+        "minimum_joint_probability": 4.822530864197531e-05,
+        "cap_marginal_residual": 1.1102230246251565e-16,
+        "unread_CSG_orbit_residual": 0.0,
+        "conditional_yes_no_TV": 0.07752267978712594,
+        "status": "allowed classical causal feedback if the outcome is retained, but not selected by the inherited Markov law"
+      },
+      {
+        "family": "percolation_0.7",
+        "tau": 0.5,
+        "transportation_polytope_dimension": 16,
+        "minimum_joint_probability": 0.0018438857871405738,
+        "cap_marginal_residual": 0.0,
+        "unread_CSG_orbit_residual": 2.7755575615628914e-17,
+        "conditional_yes_no_TV": 0.057977669582218484,
+        "status": "allowed classical causal feedback if the outcome is retained, but not selected by the inherited Markov law"
+      },
+      {
+        "family": "percolation_1.4",
+        "tau": 0.5,
+        "transportation_polytope_dimension": 16,
+        "minimum_joint_probability": 0.0001419482662117785,
+        "cap_marginal_residual": 5.551115123125783e-17,
+        "unread_CSG_orbit_residual": 1.3877787807814457e-17,
+        "conditional_yes_no_TV": 0.059076003086419714,
+        "status": "allowed classical causal feedback if the outcome is retained, but not selected by the inherited Markov law"
+      },
+      {
+        "family": "generic_positive",
+        "tau": 0.5,
+        "transportation_polytope_dimension": 16,
+        "minimum_joint_probability": 0.0005159429059201073,
+        "cap_marginal_residual": 1.1102230246251565e-16,
+        "unread_CSG_orbit_residual": 8.673617379884035e-19,
+        "conditional_yes_no_TV": 0.0688067942387276,
+        "status": "allowed classical causal feedback if the outcome is retained, but not selected by the inherited Markov law"
+      }
+    ],
+    "interpretation": "If a classical cap outcome is retained in the causal past, many positive feedback channels preserve unread CSG exactly. Choosing one is new response dynamics, not a prediction of Q_raw."
+  },
+  "decision": {
+    "conditioned_future_dependence_gate": false,
+    "unread_CSG_recovery_gate": true,
+    "spacelike_Bell_spectator_gate": true,
+    "legal_factorization_gate": true,
+    "reason": "The completed cap alternatives have reconverged to the same decorated Markov state, so standard CSG continuation is identity on cap memory tensor the classical future distribution.",
+    "nontrivial_dependence_requires": [
+      "a causally retained outcome followed by an explicit feedback law",
+      "or a non-Markov whole-history decoherence functional coupling the cap and future"
+    ],
+    "verdict": "Three consistency requirements pass, but the requested nontrivial conditional prediction fails exactly. Completed-region quantum interference has no later geometric consequence under the frozen Markov CSG continuation."
+  }
+}
