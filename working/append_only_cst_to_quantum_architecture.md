@@ -3560,3 +3560,1259 @@ The minimal next dynamical object is an augmented append kernel on
 with the closure predicate and carrier CP map explicit.  Birth indices must
 not stand in for physical read time, and coherent support resets must be named
 as a state-preparation law rather than inferred from CST.
+
+## Reconvergence kernel and the bounded-admission theorem
+
+The smallest explicit augmentation now exists as a model family.  A newborn
+closes a read when its precursor ideal has exactly two maximal elements; those
+intrinsic Hasse parents support the two-qutrit bridge.  The carrier append is
+
+```text
+rho -> rho tensor sigma_s,
+```
+
+and the durable schedule `lambda` sharply reads a support precisely when its
+permanent ternary color equals `lambda`, writing a fair binary record
+otherwise.  The append and read maps are CPTP and label covariant, with maximum
+residual `1.11e-15`; outcome-resolved unrelated-append naturality holds to
+`6.94e-18`.
+
+For two spacelike reconvergences sharing one parent, distinct proper colors
+make the complete Kraus families commute identically: the commutator is zero
+for every schedule branch, and the record-resolved refoliation distance is
+`1.26e-16`.  Giving the overlapping supports the same color produces Kraus
+commutator `0.03949` and order distance `0.11161`.  Proper coloring is therefore
+part of the dynamics, not bookkeeping.
+
+The newborn state remains visible.  On a fresh support,
+
+```text
+<C> = sqrt(2) (3s-1)(s+1)/6,
+D_sharp,fair = |<C>|/2.
+```
+
+Balanced ternary colors give schedule-pair activity rate `(2/3)D^2` per
+closure: zero at the recorded state `s=1/3` and `4/27` at the coherent state
+`s=1`.  Neither CP consistency nor covariance selects `s`.
+
+More importantly, support **admission** has a new all-depth obstruction.  Let
+arbitrarily many spacelike closure candidates compete for a parent with fixed
+capacity `B`.  If acceptance is immutable and its marginal is preserved under
+later appends, exchangeability assigns every one of `n` competitors the same
+marginal `q`.  Bounded capacity requires
+
+```text
+n q <= B
+```
+
+for arbitrary `n`, so `q=0`.  The minimal greedy contention diamond already
+has order TV one.  A symmetric final selection repairs exchange covariance
+only by changing the earlier acceptance marginal, with cylinder TV `1/2`.
+
+Thus the desired ingredients form an append-only CAP-style tradeoff:
+
+```text
+fixed bounded local capacity
++ immutable convergent support records
++ unrestricted symmetric spacelike competition
+    -> only trivial nonzero admission is impossible.
+```
+
+A nontrivial theory must derive a structural bound or causal serialization of
+competitors, allow rewrite/rebalancing, retain growing ancestry, use a
+contextual whole-region law, or supply a physical port/reference register.
+The closure predicate and `sigma_s` are also still declared inputs, not derived
+CST consequences.
+
+## Four-port marked-core assembly and exact recurrence
+
+The physical-port escape has now been instantiated using the frozen interface
+contracts catalogued in `frozen_interface_inventory.md`. One genesis event
+emits four persistent token/qutrit lines. Every birth chooses one of the six
+unordered token pairs uniformly, consumes their current tips, and replaces
+both tips at the newborn event. The selected pair plus its cut register is the
+marked read core. Incomparable tip owners give an intrinsic two-parent common
+future; comparable owners give a timelike core.
+
+The six pairs form `K4`, whose three perfect matchings supply a canonical
+ternary palette. All 24 port permutations induce permutations of the three
+colors, so the palette is covariant rather than externally named. The bridge
+Lüders map acts only when a two-parent closure has color `lambda`; otherwise a
+fair record is written. The other two qutrits are exact archive spectators and
+the four-qutrit carrier is transported as `81 -> 81`, with no fresh internal
+state prepared per birth.
+
+This realizes the prior interface skeletons in one law:
+
+```text
+marked-core/cut contract       selected token pair
+common-future closure          incomparable current owners
+retained-record Stinespring    local bridge Kraus + orthogonal record
+cone-Q transport lesson       identity on unselected internal factors
+```
+
+All quantum-interface residuals are below `1.11e-15`. Disjoint token updates
+reach the same decorated child with equal path weight and have zero Kraus
+commutator. Overlapping updates share a physical token, change the second
+marked core, and become causally serialized; they are not false spacelike
+spectators. Because each event emits two tokens and each is consumed once, the
+Hasse in- and out-degrees are bounded by two. A depth-six census over 55,987
+history nodes verifies the bound.
+
+The geometry recurrence problem is exactly finite. The preorder of the four
+current tips has 28 states reachable from genesis and a unique stationary law,
+with subleading eigenvalue modulus `1/6`. Exact rational transfer gives
+
+```text
+two-parent closure frequency       4/25
+each color                         4/75
+coherent schedule-pair A_N/N       16/675
+visibility exponent bound          -8/675 per birth.
+```
+
+Thus the coherent boundary carrier has almost-sure persistent activity without
+using birth index as time or resetting a fixed support. The maximally mixed
+carrier is initially unbiased and invariant under the nonselective channel.
+This gate did not establish pathwise `A_N=0`: once records are retained and the
+same ports are remeasured, the all-depth transfer below shows QND spectral
+sorting and later predictive activity. The augmented law still does not select
+the boundary state.
+
+The interface criticism after context compression is resolved with one
+qualification: the predecessors were real, but none alone was the composed
+colored-bridge map. Conversely, `tau` must not be reinterpreted as this
+activity. `K_tau` remains the separate history-presentation factor and is
+unchanged by the port channel; identifying it with internal carrier activity
+would be a new coupling law.
+
+The price is explicit. Four physical token lines and their genesis carrier are
+new finite boundary structure, and the unread pair-selection geometry remains
+classical. The model is a bounded-width quantum causal circuit, not yet a
+continuum spacetime or a derived gravitational backreaction law.
+
+## Published-record geometry backreaction
+
+The first nonzero carrier-to-geometry coupling now closes in the same four-port
+model. A sharp bridge outcome is retained at the head of its edge in the
+schedule matching. For one recorded edge `e`, the six possible future pairs
+fall into the stabilizer orbits `e`, its disjoint complement, and four crossing
+pairs. Register-aware Bell locality forces the complement response to vanish;
+constant total weight then leaves the unique response direction
+
+```text
+h_e(e)          = +4,
+h_e(complement) =  0,
+h_e(crossing)   = -1  (four times).
+```
+
+With the two schedule-edge heads `r_e in {0,+1,-1}`, the append kernel is
+
+```text
+p(q|r) = [1 + gamma sum_e r_e h_e(q)] / 6.
+```
+
+Its denominator is the constant six, not a state-dependent global
+normalization. The law is positive for every two-head configuration exactly
+when `|gamma|<=1/4`; the response direction is derived, but `|gamma|` is a new
+unselected coupling. Its sign can be absorbed into the binary outcome labels.
+
+All 24 joint port/schedule/record permutations close exactly. A record leaves
+the probability of its disjoint complementary birth at `1/6`, while crossing
+births may respond because their marked cores meet the record's causal future.
+Two complementary sharp births have zero geometry and path-probability
+residual and record-resolved weighted-state residual `2.17e-19`. Combining the
+pair kernel with the bridge Kraus maps is trace preserving to `6.66e-16`.
+
+This is state-to-geometry backreaction rather than observer conditioning. At
+`gamma=1/4`, after the physical record is marginalized, coherent and maximally
+mixed carriers induce next-pair distributions at exact total-variation
+distance
+
+```text
+TV = sqrt(2)/9 = 0.157134840... .
+```
+
+Positive and negative recorded branches differ by TV `1/3`. Fair records and
+failed closures do not enter the sharp-head register, so random publication
+does not manufacture the signal.
+
+The durable history is still append-only. For either edge of the schedule
+matching, successive sharp records are causally ordered, so its active value
+is the unique latest record; only two heads are read although the audit log
+grows. Summing all past outcomes is a rejected control: at maximal coupling,
+two adverse records already make an unnormalized weight negative.
+
+The interpretation must remain narrow. This is an objective quantum
+instrument followed by classical causal feedback: a small semiclassical
+quantum causal growth law, not yet a coherent superposition of causal-set
+geometries, continuum gravity, or an Einstein equation. The four-port genesis
+state, active versus dark carrier, and `|gamma|` remain boundary/dynamical
+freedoms. `tau` remains a separate history-presentation coordinate.
+
+## All-depth backreaction transfer and the dark-state correction
+
+Because the two bridge observables in one schedule matching are disjoint, they
+commute and have joint spectrum `{-1,0,+1}^2`. Full 81-dimensional Lüders path
+probabilities agree with the corresponding nine-sector model to `2.78e-16`.
+The all-depth geometry problem is therefore an exact finite transfer on the
+28 current-tip preorders and two latest record heads, with at most 190 states
+reachable from genesis in any sector.
+
+A scan from `gamma=0` through `gamma=1/4` gives normalized rational transition
+rows and stationary residual at most `3.23e-16`. The coherent and maximally
+mixed boundary states have identical stationary geometry only at `gamma=0`.
+At the smallest tested nonzero value `gamma=1/32`, stationary tip-geometry TV
+is `0.0412074`; at `gamma=1/4` it is `0.573529`. The one-step response therefore
+does not wash out. Closure rates are also state dependent, reaching
+`0.153787` versus `0.196836` at the endpoint.
+
+The reduction exposes a correction to the earlier use of "dark." On one edge,
+
+```text
+coherent spectral weights: p0=0,   p±=1/2 ± sqrt(2)/3
+mixed spectral weights:    p0=7/9, p±=1/9.
+```
+
+Although the mixed carrier is fixed nonselectively and its first sharp record
+is fair, two consecutive sharp records repeat with probability `11/18`, not
+`1/2`. Retained QND records progressively reveal the spectral sector. Every
+interior sector has positive asymptotic sharp-closure rate, so this sorting is
+almost sure and gives nonzero long-run predictive activity. Thus
+"nonselectively invariant" is correct; "pathwise immortal dark state" is not.
+
+Every tested interior coupling has one recurrent class on its reachable
+support. The endpoint is valid but singular: a negative head can make its own
+edge probability zero permanently. A strict positive-remeasurement axiom
+would replace `|gamma|<=1/4` by `|gamma|<1/4`, but recurrence and stationarity
+do not choose a unique magnitude. Any further selection must come from a new
+cross-context, refinement, or infrared principle.
+
+## Port refinement: local dilution versus causal block gluing
+
+The first refinement gate gives a sharp negative/conditional result. Refine
+each of the four coarse ports into `m` anonymous microports and allow births on
+the `6m^2` inter-block microedges. For a record supported on one fine edge,
+strict token locality permits a response only on that edge and fine edges
+sharing one endpoint. Stabilizer covariance and constant total weight then
+fix the unique direction
+
+```text
+h(same fine edge) = 6m-2,
+h(shared endpoint) = -1,
+h(disjoint)        = 0.
+```
+
+Aggregating the fine probabilities by coarse block gives
+
+```text
+gamma_coarse = gamma_fine/m,
+|gamma_coarse| <= 1/[m(6m-2)].
+```
+
+Thus a point-supported, strictly local record affects only `O(m)` of the
+`O(m^2)` microedges in a coarse pair. Arbitrary anonymous refinement drives
+this backreaction to zero. Preserving a fixed nonzero coarse coupling would
+eventually violate fine positivity.
+
+A lineage-preserving alternative exists algebraically. If every descendant
+microport can read a record attached to its coarse endpoint block, all `m^2`
+microedges in one coarse pair receive the same response. This broadcast lift
+intertwines the coarse and fine kernels exactly for `m=1,...,8`, preserves
+`gamma`, and keeps the bound `|gamma|<=1/4`.
+
+Immediate dynamic broadcast is not Bell/DGC local. At `m=2`, a record on one
+fine edge changes the probability of a token-disjoint sibling by `1/12`; even
+a commutative parity merge leaves a record-resolved path residual `1/288`.
+The failure occurs before final record reconciliation, so it is not an
+overwrite-order bug.
+
+The causal repair is to retain concurrent fine records locally and install
+their aggregate block record only at a later common future. Both spacelike
+orders then close exactly, and the subsequent coarse law is well defined.
+However, the refinement intertwiner exists only for the whole blocked region
+ending at that cap; the coarse and fine theories disagree at intermediate
+append boundaries.
+
+The resulting refinement trilemma is
+
+```text
+anonymous event-local refinement   -> gamma flows to zero;
+immediate block-wide broadcast     -> exact scaling but DGC failure;
+causal common-future aggregation   -> nonzero blocked law plus a collective
+                                      lineage/edge-mode and regional cap.
+```
+
+This is the precise role of the earlier CRDT intuition. Commutative record
+merge guarantees final convergence, but global availability must wait for
+causal communication. The four-port law therefore remains a valid finite
+semiclassical model, but nonzero scale-independent backreaction now requires
+new collective causal structure rather than another choice of `gamma`.
+
+## Explicit causal block: priority-selected common-future cap
+
+The smallest causally aggregated block has now been constructed. Two
+token-disjoint bridge births publish local binary records and commute
+outcome-by-outcome. A later common future maps them to one coarse record before
+that record is allowed to drive geometry.
+
+There is no deterministic binary merge `{+,-}^2 -> {+,-}` that is both
+commutative and covariant under flipping all record signs. The conflicting
+input `(+,-)` is fixed by swap followed by sign flip, so a binary output would
+have to equal its negative. The obvious controls do not solve the scaling
+problem:
+
+```text
+parity merge       associative, but sign-even and mean -> m^N;
+ternary consensus  associative/sign-covariant, but conflict -> 0 and signal fades;
+fair binary choice preserves a two-leaf law, but nested merges have
+                   three-leaf bracketing TV 1/4.
+```
+
+A scale-stable regional law exists after adding a selector edge mode. Give
+each fine record a unique iid priority and let the common-future cap retain the
+minimum-priority record and its postmeasurement carrier. This min-register is
+a commutative, associative, idempotent CRDT; it is covariant under record sign
+flip and under permutations because the priority travels with the physical
+record rather than naming a birth position.
+
+For bridge effects `E_y=(I+yC)/2`, averaging the two possible winners gives
+
+```text
+F_y = [E_y tensor I + I tensor E_y]/2.
+```
+
+The block effects are positive and normalized. Fine Lüders refoliation closes
+to `1.73e-18`. On a declared iid refinement `rho tensor rho`, retaining the
+winning measured carrier reproduces the original single-carrier branch to
+`1.55e-17`. All five four-leaf bracketings have the same winner, so nested
+common-future caps satisfy the pentagon exactly. The selected record has the
+same law as any iid leaf and the subsequent feedback kernel retains the same
+`gamma` at arbitrary blocking depth.
+
+This cap may occur at any causal reconvergence, not only at a distinguished
+terminal boundary. Conditional on the selector structure, the result favors
+local completed-region measurement over a final-boundary-only reading.
+
+The selector is not free. A fixed finite priority alphabet develops collisions
+with scale: 16-bit priorities collide with probability `0.999676` among 1,024
+leaves. Exact covariance therefore needs an unbounded unique key, a multivalue
+tie register, or regionally supplied random permutation data. Raw minimum
+priorities also run toward zero even though the selected record law is fixed.
+This cross-validates the earlier relational-anchor result: an equivariant
+selector requires a retained reference/edge-mode sector.
+
+The construction also stops at the commutative record quotient. A universal
+CPTP map cannot refine an arbitrary unknown carrier as `rho -> rho tensor rho`:
+for two nonorthogonal pure states this would lower squared fidelity from
+`1/2` to `1/4`. Thus the exact block applies to the published-record algebra or
+an explicitly supplied iid/exchangeable carrier family, not to a universal
+noncommutative quantum refinement.
+
+The resulting positive architecture is therefore
+
+```text
+local quantum births
+ -> durable local records
+ -> causal common-future cap
+ -> associative selector/edge mode
+ -> scale-stable coarse geometry feedback.
+```
+
+This is a genuine regional semiclassical growth model. It is not yet a
+parameter-free or fully quantum scale-independent CST theory.
+
+## Weighted-reservoir cap: universal external coarse-graining
+
+The priority edge mode is not necessary if the cap is required to agree only
+on its external coarse algebra.  Let a completed block carry its atomic-record
+count `n` and one representative record/carrier.  Exchangeability uniquely
+fixes the merge of blocks of sizes `n` and `m`:
+
+```text
+retain the left representative  with probability n/(n+m),
+retain the right representative with probability m/(n+m),
+new count = n+m.
+```
+
+Every atomic leaf consequently has probability `1/N` of representing an
+`N`-leaf region, independently of the binary bracketing.  All Catalan
+bracketings through seven leaves close exactly; a size-blind fair merge fails
+already on sizes `(2,1)` at TV `1/6`.  The probability rule is therefore
+derived from exchangeability rather than fitted.
+
+The construction extends to arbitrary correlated quantum carriers in the
+coarse-graining direction.  For block sizes `n_i`, define
+
+```text
+R(rho) = sum_i [n_i/sum_j n_j] Tr_(not i)(rho).
+```
+
+This is a convex mixture of partial traces and hence a universal CPTP channel.
+Its two three-block bracketings agree with the direct cap to `5.55e-17`.  No
+inverse broadcasting map, iid refinement assumption, or unique priority is
+required.  Because the record-to-geometry kernel is affine in the published
+record, the cap preserves the same `gamma` to `5.55e-17`; fine disjoint births
+still close before the cap to `1.73e-18`.
+
+The observable-algebra qualification is decisive.  After internal selector
+coins are marginalized, the three-leaf external pentagon has TV zero.  If
+those provisional coin outcomes are instead demanded to remain public durable
+records, the two natural history laws differ at TV `2/3`.  Thus this is an
+effective completed-region coarse-graining, not equality of the microscopic
+record histories.  Fine records may remain in the immutable interior log, but
+they are not all exposed in the coarse boundary algebra.
+
+The memory price is smaller and more geometric than the priority key, but is
+not bounded.  The cap needs the additive atomic-event count, costing `O(log n)`
+bits or a regional-volume read.  That count is intrinsic to the completed
+causal region and can be recomputed from the log.  The updated architecture is
+
+```text
+local quantum births and durable fine records
+ -> completed causal region
+ -> exchangeable CPTP reservoir cap (count + one representative)
+ -> scale-stable coarse record-to-geometry feedback.
+```
+
+This strengthens the regional semiclassical model: it supplies a universal
+quantum coarse-graining law and removes the artificial continuous-priority
+mode.  It does not yet show that CST uniquely selects the coarse observable
+hierarchy, nor that repeated caps produce continuum gravitational dynamics.
+
+## Overlapping reservoir regions: contextual cap or latent order
+
+The reservoir theorem is exact for one completed region, nested blockings, and
+disjoint partitions.  It does not by itself define correlations between
+non-nested regions that share fine events.  The minimal overlap already shows
+the missing datum.  For `A={a,b}` and `B={b,c}`, all uniform, overlap-reflection
+covariant joint representative laws form the interval
+
+```text
+P(a,b)=t,       P(a,c)=1/2-t,
+P(b,b)=1/2-t,   P(b,c)=t,       0 <= t <= 1/2.
+```
+
+Thus neither one-region exchangeability nor covariance selects the joint cap.
+At `t=1/2` there is a useful contextual construction: the selector chooses
+`(a,b)` or `(b,c)` with equal probability, so no carrier is selected twice.
+For an arbitrary correlated tripartite carrier,
+
+```text
+J(rho_abc) = [rho_ab + rho_bc]/2
+```
+
+is CPTP and has the two reservoir channels as exact marginals, with numerical
+residual `5.55e-17`.  This proves that the first non-nested quantum overlap is
+not forbidden.  Its collision-free coupling is nevertheless additional
+contextual dynamics.
+
+A stronger, global requirement changes the answer.  Demand one choice for
+every finite region satisfying path independence,
+
+```text
+C(S union T) = C({C(S),C(T)}).
+```
+
+On three events only six of the 24 possible choice functions pass, and these
+are precisely selection by the least element of a total order.  In general,
+define `x<y` when `C({x,y})=x`; path independence makes this relation transitive,
+and induction makes `C(S)` its least element.  Requiring exchangeable choices
+then uniquely gives the uniform random order.  Fresh independent regional
+coins pass this condition with probability only `1/4`.
+
+The strong extension therefore restores an order/priority edge mode in
+distribution.  On the minimal overlap it corresponds to `t=1/6` and selects
+the shared event for both regions with probability `1/3`.  A classical record
+can be copied on that branch, but two independent quantum carrier outputs
+would require exact cloning.  A random total order also carries growing state:
+`log2(N!)` bits as a finite permutation, or an equivalent append-consistent
+rank structure.
+
+The resulting architectural rule is
+
+```text
+physical quantum caps:       laminar and consuming;
+non-nested overlapping caps: alternative coarse observable views;
+simultaneous overlap output: requires an explicit contextual joint channel;
+published classical records: may fan out causally after the cap.
+```
+
+This is a narrowing, not a retraction.  The weighted reservoir supplies a
+canonical renormalization tree/forest.  What it cannot supply for free is a
+projective selector over every overlapping region.  Enforcing that stronger
+object either brings back a latent random order or requires context-dependent
+overlap channels.
+
+## Intrinsic cap-forest gate: bare reconvergence versus linear ownership
+
+Bare causal order does not itself select the laminar forest needed above.
+Already on four events, two spacelike tops can have the same parents `{a,b}`.
+Their regions are equal and therefore set-laminar, but they cannot both consume
+the same unknown quantum inputs.  Genuine non-nested overlap first appears on
+five events, with three incomparable events `a,b,c` and two spacelike
+two-parent reconvergences
+
+```text
+x <- {a,b},
+y <- {b,c}.
+```
+
+Their two-parent supports and their full strict pasts overlap on `b` without
+nested inclusion.  Exhaustion of all naturally-labelled posets through six
+events confirms both thresholds: shared-input consumption conflict at four,
+and nonlaminar overlap at five.  Among the 357 five-event posets, 16 have
+nonlaminar two-parent supports and 8 still have nonlaminar full pasts.  These
+are census counts, not a measure on causets.
+
+The witness has an automorphism exchanging `a<->c` and `x<->y`.  A deterministic
+invariant admission rule can therefore retain neither candidate or both; both
+is nonlaminar.  Greedily consuming the shared event retains `x` in one growth
+order and `y` in the other, producing durable-record TV `1` on the same bare
+final causet.  Independent half-coins admit both with probability `1/4`.
+A deferred fair resolution is possible, but is a new common-future transaction
+and shared coin.
+
+The positive repair is a linear block-ownership decoration.  At every cut the
+active handles form a partition of the atomic records.  A cap consumes two
+complete active blocks, publishes their union, and appends that union to a
+merge forest.  Laminarity is then an induction theorem.  Exhausting all 2,700
+ordered binary histories on six leaves gives exact laminarity and zero
+reservoir residual.  Disjoint merges commute.  Merges sharing a handle are
+physically serialized, but `(ab)c` and `a(bc)` end in the same partition and
+have external reservoir TV zero.
+
+At the classical level this is a monotone partition-coarsening ledger—close to
+union-find or a grow-only equivalence-relation CRDT.  At the quantum level the
+cap channels are sequential, so no carrier is copied.  Relabeling covariance
+holds for the entire transition relation; the stochastic law selecting which
+currently legal merge occurs remains dynamics.
+
+This result gives the existing token idea a more precise job.  A port token is
+useful here only if it is promoted from a bounded-incidence marker to a linear
+handle certifying exclusive ownership of a whole current block.  The existing
+four-port construction already consumes local token tips, but it does not yet
+derive or implement the reservoir block partition and its one-output quantum
+cap.  That integration remains a construction step, not a retroactive theorem
+about the port model.
+
+The refined architecture is
+
+```text
+bare causal order
+ + atomic record/block handles
+ + consuming union events
+ -> laminar causal merge forest
+ -> weighted-reservoir CPTP caps
+ -> published classical record
+ -> local geometry feedback.
+```
+
+The extra decoration is therefore sharply identified: exclusive linear
+ownership/consumption, not an arbitrary priority, foliation, or global cap
+schedule.
+
+## Integrated birth-merge instrument: composition passes, effective process gels
+
+The positive quantum components now compose in one minimal instrument
+skeleton.  An atomic event
+prepares a coherent qubit and applies a complete unsharp binary instrument,
+creating a singleton block with a published record.  A consuming union event
+maps two complete blocks to one through the count-weighted reservoir CPTP
+channel.  Their carried records locally bias the next candidate pair through
+
+```text
+w_ij = 1 + gamma r_i r_j,       |gamma| < 1.
+```
+
+One macro-update merges one old pair and creates one disjoint singleton.  These
+two events are not ordered: their record-resolved quantum square closes.  The
+active block count remains fixed while total atomic mass grows by one.
+
+All composition gates pass on arbitrary correlated carriers.  Disjoint
+birth/merge residual is `2.78e-17` record-resolved; two disjoint merges commute
+to `5.55e-17`; overlapping carrier serializations agree to `2.89e-34`; and the
+public record-carrier CQ cap is exactly associative after internal selector
+coins are marginalized.  Every branch is Kraus CP or a convex mixture of
+partial traces, so no inverse broadcasting is used.
+
+The pair kernel is positive in the open interval, fully permutation covariant,
+and preserves ratios of two old moves under addition of a disjoint spectator.
+Pair selection followed by reservoir selection is normalized exactly.  The
+endpoints have zero-rate record sectors.  Both the form and magnitude of this
+feedback, and the one-birth/one-merge balance, remain explicit dynamics.
+
+This is a Bell-ratio result, not yet full discrete general covariance.  The
+subsequent normalized growth-cylinder gate below finds a record-resolved
+disjoint square with relative residual `1/2`.  Thus the quantum channels and
+their operator squares remain valid; the normalized pair-choice kernel is only
+an effective coagulation control, not an accepted fundamental growth law.
+
+The first infrared gate is a theorem rather than a simulation.  For `K` active
+blocks of masses `n_i`, write `T=sum_i n_i` and `Q=sum_i n_i^2`.  Uniform pair
+merging obeys
+
+```text
+E[Q_(t+1)] = (1-alpha) E[Q_t] + alpha T_t^2 + 1,
+alpha = 2/[K(K-1)],             T_t=K+t.
+```
+
+For any strictly positive record-only kernel above, the pair rates remain
+bounded independently of mass, giving the same lower recurrence with
+
+```text
+alpha_gamma=(1-|gamma|)/[(1+|gamma|) binom(K,2)] > 0.
+```
+
+Hence `E[Q/T^2] -> 1`.  Since the largest mass fraction is at least `Q/T^2`,
+one block asymptotically absorbs all mass.  At `K=16` and one million updates,
+the analytic lower bound is `0.999760` for `gamma=0`, `0.995450` for
+`|gamma|=0.9`, and `0.953381` even for `|gamma|=0.99`.  Constant active width
+therefore hides a coagulation gel rather than producing a sustainable scale
+hierarchy.
+
+This is a valuable negative control.  Record feedback alone cannot repair the
+infrared because it is blind to block mass, even before imposing the stronger
+growth cylinder.
+
+## Scale-sensitive kernel classification: DGC versus anti-gel tension
+
+For disjoint merges `e,f`, normalized sequential growth requires
+
+```text
+p(e|S)p(f|S_e)=p(f|S)p(e|S_f).
+```
+
+The local rates themselves commute, so only the total outgoing normalization
+after the first move can spoil the square.  An exact rational classification
+with arbitrary symmetric `w(n,m)` through total mass 12 and spectator width 6
+has 30 variables, rank 28, and nullity 2.  The surviving basis is
+
+```text
+w(n,m)=1,      w(n,m)=n+m,
+```
+
+and 3,072 affine controls close exactly.  The all-width result has an analytic
+continuation: stage-only normalization with an added spectator makes
+`sum_i w(n_i,z)` depend only on `sum_i n_i`, so `w` is separately affine;
+symmetry gives `c nm+a(n+m)+b`, and fixed-total partition independence forces
+`c=0`.  Strict positivity at unbounded size excludes a negative slope.
+
+These DGC-compatible rates are constant or increasing and do not suppress
+macroscopic mergers.  A necessary anti-gel condition follows from the mass
+moment: a macro-macro merge changes `Q` by `O(T^2)`, while sustainable drift is
+only `O(T)`, so its probability must be `O(1/T)` or smaller.  Product-inverse
+rates `(nm)^(-theta)` have suppression exponent `theta`, making `theta>=1`
+necessary-gate candidates.  Sum-inverse rates have exponent zero for every
+finite `theta`.
+
+The candidates fail the other side.  On sizes `(1,2,3,5,7)`, inverse-product
+`theta=1` has normalized-cylinder relative residual `0.599569`; inverse-sum
+`theta=1` has `0.173770`.  The earlier record kernel has residual `1/2`.
+Bounded record factors change constants but not the suppression exponent.
+
+Therefore no tested scale-free, symmetric, pair-local normalized kernel passes
+both DGC and the necessary anti-gel gate.  Reservoir CPTP associativity is
+unchanged; the obstruction lies in choosing growth moves.  The honest escape
+routes are now architectural rather than parametric:
+
+```text
+covariant unnormalized local rates + a derived lapse/evaluation measure;
+a genuinely non-additive boundary/topological normalization state;
+a contextual whole-matching transaction;
+or a causal retirement/sink with the affine DGC kernel.
+```
+
+The conserved-ledger route is closest to the original decorated-CST thesis,
+but it must genuinely alter the outgoing normalization rather than merely
+decorate an inverse-rate law that already fails the cylinder.
+
+## Additive conserved ledger: direct DGC classification
+
+The proposed additive-normalization escape has now been tested and does not
+change the no-go.  Let an active block carry additive data `x`, with consuming
+merge `(x,y)->x+y`.  Subtracting a four-block disjoint cylinder from the same
+cylinder with spectator `z` forces
+
+```text
+w(x+y,z)-w(x,z)-w(y,z)
+```
+
+to be independent of `x,y`.  Thus the kernel is separately affine.  Symmetry
+allows an affine part plus a symmetric biadditive part, and the original
+four-block cylinder forces the biadditive part to vanish.  At every spectator
+width the surviving class is
+
+```text
+w(x,y)=b+a(x+y).
+```
+
+For integer mass and charge this becomes
+`b+a(n+m)+c(q+p)`; charge conjugation removes `c`.  The direct machine control
+uses 31,568 exact disjoint-cylinder equations in a nine-dimensional symmetric
+quadratic ansatz.  Their rank is 6 and their nullity is 3, leaving exactly
+`1,n+m,q+p`.  The independent fixed-`(K,N,Q)` normalization census gives the
+same rank and nullity.
+
+Nonlinear conserved reads do not evade the result.  A positive bounded
+magnetization kernel conserves integer charge but has nonzero cylinder
+residual.  More decisively, the positive `Z3` character kernel on initial
+charges `(0,1,1,1)` conserves total charge zero on both branches while its
+post-first-move normalizations are `9/2` and `9/4`, giving relative residual
+`1/2`.  The full six-variable symmetric `Z3` kernel classification through
+width 6 has rank 5 and nullity 1: only the constant kernel survives.  Adding
+`(nm)^(-1)` supplies the necessary anti-gel exponent one but still fails DGC;
+affine DGC-compatible rates retain exponent zero.
+
+This does not weaken the incidence-image/homology conservation theorem or the
+quantum reservoir construction.  It separates their role: decorations
+classify admissible states and motions, but an additive conserved total does
+not determine nonlinear competition among the active blocks.  The clean next
+gate is causal retirement/sink dynamics with the affine selector.  A
+non-additive topological boundary state remains open, but it is additional
+architecture rather than ordinary conservation.
+
+## Causal retirement sink: a positive infrared construction
+
+The causal-sink escape passes, with its assumptions exposed.  Keep `K`
+exclusive active block handles.  A selected pair meets at a local
+common-future cap.  With probability `1-rho` the merged block returns to the
+frontier and one fresh singleton fills the other port; with probability `rho`
+the merged block enters an immutable sink and two singletons fill the ports.
+Both outcomes keep `K` fixed and obey the exact append-only invariant
+
+```text
+M_active + M_sink = M_initial + M_births.
+```
+
+All survive/retire transaction maps commute on disjoint pairs, including their
+sink records and replacement births.  With constant pair weight, every
+branch-resolved normalized cylinder closes exactly because its outgoing
+normalization is always `binom(K,2)`.  The nonconstant affine member `n+m`
+fails once retirement has positive support: the active mass after a retirement
+depends on the selected pair and changes the next normalization.  Thus the
+full retirement gate narrows the DGC selector to the constant member rather
+than rescuing an inverse or mass-weighted rate.
+
+The infrared result is analytic.  For active mass `M=sum_i n_i` and second
+moment `Q=sum_i n_i^2`, uniform pair choice gives
+
+```text
+E[Delta M|S] = 1+rho-(2rho/K)M,
+E[M]_stationary = K(1+rho)/(2rho).
+```
+
+The conditional drift of `M^2` has upper bound
+
+```text
+-(2rho/K)M^2 + [2(1-rho)+4rho-8rho/K]M + (1-rho)+4rho,
+```
+
+and the `Q` drift has negative coefficient
+`2(1-rho)/[K(K-1)]+2rho/K`.  Every `rho>0` therefore gives a
+positive-recurrent active frontier; `rho=0` is the original gelling boundary.
+The two stationary moment equations close exactly.  Simulations at `K=16`
+across four `rho` values and three seeds agree with the predicted `E[M]` and
+`E[Q]` within `2.1%`, while exact mass conservation holds in every run.
+
+This is a genuine existence proof for reconciling normalized DGC with
+infrared stability.  It also sharpens the append-only-log interpretation:
+retired blocks remain durable history but leave the bounded working frontier.
+It is not yet a derivation from bare CST.  Exclusive active ownership, fixed
+width, outcome-dependent replacement births, and the unfixed coupling `rho`
+are additional dynamics.  The next load-bearing gate is the quantum lift: a
+branch-resolved CPTP retirement instrument that moves arbitrary carrier state
+into the sink while preserving cap/refoliation covariance.
+
+## Quantum retirement lift: immutable archive plus active pointer
+
+The required quantum sink instrument exists without tracing away or cloning an
+unknown carrier.  The microscopic ontology is an immutable quantum archive of
+every born carrier, together with a classical active-pointer ledger.  A block's
+coarse carrier is therefore a read into its archive rather than a new tensor
+copy.  For a cap joining masses `n,m`, the direct-sum instrument has flags
+
+```text
+survive-left  : (1-rho)n/(n+m),
+survive-right : (1-rho)m/(n+m),
+retire        : rho,
+```
+
+and Kraus maps `K_f=sqrt(p_f)|f> tensor I_archive`.  Their completeness
+residual is zero and the Choi minimum eigenvalue is `-9.36e-16`.  Every branch
+leaves an arbitrary correlated archive unchanged; survival appends one fresh
+carrier and retirement appends two.  Tracing those births returns the old
+archive exactly.
+
+Conditioned on survival, the active-pointer read is
+
+```text
+R_nm(rho_AB)=[n rho_A+m rho_B]/(n+m),
+```
+
+recovering the weighted-reservoir channel to `5.55e-17`.  This pointer
+interpretation is necessary: the tempting map
+`rho_AB -> rho_AB tensor R_nm(rho_AB)` has a nonzero convex-linearity residual
+and is not a quantum channel.
+
+On an arbitrary correlated four-carrier state, all nine joint combinations of
+`survive-left`, `survive-right`, and `retire` for two disjoint caps have exact
+record-law TV zero and quantum residual zero before outcome averaging.  Thus
+the constant-selector normalized DGC result lifts branch by branch.
+
+Overlapping survival caps retain the previous reservoir distinction.  For
+masses `(2,3,5)`, both bracketings give the same external pointer law
+`(1/5,3/10,1/2)`, the same active quantum read, and the same pointer-plus-archive
+CQ channel exactly.  Their complete durable binary-selector transcripts differ
+by TV `7/10`.  Therefore cap covariance is exact on the current active pointer
+and immutable archive, but not on every internal selector record.  Those
+records must either lie outside the cap read or label distinct bracketed causal
+histories; making them all public while claiming full associativity is
+inconsistent.
+
+Together with the classical drift theorem, this supplies a coherent
+no-deletion quantum retirement toy: immutable quantum history, bounded active
+incidence, constant DGC-compatible competition, and local causal retirement.
+It still contains modelling choices—pointer ontology, external read
+restriction, fixed-width replacement, and unfixed `rho`.  The next gate is
+compatibility with the original decorated-CST core: register-aware Bell
+causality and the `Z3` incidence/homology conservation law under retirement and
+reactivation.
+
+## Decorated retirement: local persistence backreaction
+
+The retirement architecture is compatible with the original `Z3` ledgers, but
+only in the archive representation.  Geometry and every edge decoration remain
+immutable; retirement toggles active eligibility rather than projecting the
+incidence complex onto its active handles.  On the minimal causal diamond, the
+full archive has one oriented `H1` direction and one unsigned-incidence
+cokernel direction.  Retiring one edge leaves all 81 archive decorations and
+vertex registers unchanged.  The rejected active-only projection changes the
+vertex register on `2/3` of decorations and collapses `H1` from rank one to
+zero.  Every visible three-edge record is compatible with all three missing
+holonomies, so pointer-only reconstruction has genuinely lost `log2(3)` bits.
+
+This gate also retains the earlier distinction:
+
+```text
+unsigned coker(B)       ambient incidence-image constraint;
+oriented H1             cycle/cut-flux memory;
+active status           growth eligibility only.
+```
+
+They must not be identified.  All 1,944 tested squares between an incidence
+shift and retirement of a disjoint handle commute exactly on decorations and
+vertex registers.  Reactivating archived memory in a later causal read restores
+the stored decoration exactly.  At a disconnected overlap, the archived
+reduced-`H0` cut flux must re-enter as an orthogonal read sector; coherent flux
+erasure retains its inherited order-one Bell failure.
+
+More importantly, the decoration now has a nontrivial dynamical role that
+avoids the normalized-selector obstruction.  Let a cap read
+
+```text
+g=z_0-z_1 mod 3
+```
+
+on its incidence boundary and choose the charge-conjugation-symmetric local
+retirement hazard
+
+```text
+rho(0)=1/5,       rho(1)=rho(2)=1/3.
+```
+
+The globally normalized pair selector remains constant.  The decoration
+changes only whether the already-selected merged lineage persists.  Disjoint
+incidence shifts have hazard residual zero, while overlapping shifts change it
+on `2/3` of cases.  Every survive-left/right/retire product square commutes.
+Unread boundary-neutral cycles factor with identity and give zero Bell-odds
+residual; a positive normalized hidden-cycle control fails.
+
+Any local hazard with `rho(g)>=rho_min>0` inherits the infrared theorem.
+Retirement is pointwise more stabilizing than survival for both `M^2` and `Q`,
+so the constant-`rho_min` process upper-bounds their drift.  The exhaustive
+audit gives zero violations and, for `rho_min=1/5`, active mass scale at most
+`3K`.
+
+This is the cleanest dynamical connection yet between decoration and the
+growth law:
+
+```text
+decoration does not choose the competing pair;
+decoration controls causal persistence after the local cap fires.
+```
+
+Consistency no longer blocks this mechanism.  Selection does: covariance,
+charge conjugation, Bell locality, and stability allow a family of positive
+functions `rho(g)` and do not fix its values or overall scale.  The next gate
+should classify that family using fusion/composition and evaluation-state
+consistency rather than fitting it.
+
+## Fusion classification of the decorated retirement hazard
+
+There are now two logically distinct versions of decorated retirement.  If
+overlapping binary growth histories remain distinct physical histories, the
+preceding output-charge hazard is a consistent local Bell-causal model.  If
+instead their all-survival branches are required to define one
+bracket-independent regional cap, survival must obey the additional fusion
+equation
+
+```text
+c(g,h)c(g+h,k)=c(h,k)c(g,h+k),    c=1-rho.
+```
+
+The exact positive `Z3` classification has nine log-survival variables, rank
+six, and nullity three.  Every solution is a coboundary
+
+```text
+c(g,h)=a(g)a(h)/a(g+h).
+```
+
+Exchange symmetry is automatic.  Charge conjugation leaves
+`a(0)=q,a(1)=a(2)=x`, hence the three survival values `q,x,x^2/q`; strict
+survival and retirement require `0<x<sqrt(q)<1`.  The old output-only choice
+`rho(0)=1/5,rho(1)=rho(2)=1/3` fails this stronger equation with maximum
+relative defect `1/6`.  More generally, output-charge-only fusion forces a
+charge-independent hazard.  No positive final-boundary/Doob reweighting can
+repair a nonzero cocycle defect.
+
+For a valid cocycle, every binary tree telescopes exactly:
+
+```text
+product_caps c = product_leaves a(g_i) / a(sum_i g_i).
+```
+
+This was checked on all 323,175 bracketings of all `Z3` charge strings through
+seven leaves.  A concrete choice `q=1/2,x=1/3` has survival values
+`1/2,1/3,2/9`, retirement floor `1/2`, exact disjoint products, and inherits
+the non-gel active-mass bound `3K/2`.
+
+The conceptual conclusion is sharper than a fitted hazard.  Regional fusion
+selects the pair-local cocycle form, but the cocycle is cohomologically trivial:
+inverse evaluation reweighting removes it.  Nonuniform decorated persistence
+is therefore boundary/evaluation-state shaped, not a new bulk `H2` coupling.
+Fusion does not select `q`, `x`, or `x/q`.  The next selector question is
+whether the already-constructed cone-completion/Hartle-Hawking evaluation state
+fixes that reflection-state ratio or leaves it as cosmological state data.
+
+## First-availability incidence state: one free ratio remains
+
+The history cone cannot answer the preceding selector question directly.  Its
+certified map is `Q=<Omega_history| tensor I3`, so normalized contraction
+transports every internal state unchanged.  The physical test must instead use
+the first actual incidence-cycle carrier, which appears on the four-event
+causal diamond at stage four.
+
+For edge order `(01,02,13,23)`, the cycle read is
+
+```text
+g=(1,-1,1,-1) dot z mod 3.
+```
+
+All 81 archive decorations are reachable.  The 27 vertex-gauge shifts divide
+them into exactly three 27-element orbits, precisely the three values of `g`.
+The causal automorphism exchanging the middle events sends `g` to `-g`.
+Consequently the complete gauge- and reflection-invariant diagonal state
+family at first availability is
+
+```text
+p=(t,(1-t)/2,(1-t)/2),
+x/q=p(1)/p(0)=(1-t)/(2t),       0<=t<=1.
+```
+
+Every point has a constructive causal extension from the acyclic parent.  If
+the old edge labels are `a,b`, choose `g` with law `p`, choose one new top-edge
+label `c` uniformly, and set `d=a-b+c-g`.  The top-birth conditional is
+normalized, its parent marginal is unchanged, and the two middle-birth orders
+agree exactly.  Thus nonselection at register birth is not merely regional
+state-space counting.
+
+For every strict positive ratio, `a(g)=alpha p(g)` can be scaled so that the
+fusion cocycle `c(g,h)=a(g)a(h)/a(g+h)` has maximum survival `1/2`; all such
+models retain retirement floor at least `1/2` and the infrared bound.  Neither
+fusion, positivity, nor the cone narrows the ratio.
+
+Full stationarity under holonomy translations would uniquely select the
+uniform state and `x/q=1`.  That translation is not vertex gauge: it changes
+the physical `H1` value.  The prior incidence-flow result established closure
+of such motions, while its overlapping-weight control showed they are not a
+symmetry of the current measure.  Uniformity would therefore be a new axiom if
+imposed now.
+
+This is a first-availability theorem, not an all-depth extension theorem for
+every `t`.  The next legitimate selector is repeated-cycle append/reflection
+stationarity: determine whether cross-scale composition dynamically forces the
+uniform fixed point or continues to transport the full state segment.
+
+## Repeated-cycle stationarity: the state segment extends to all depths
+
+The minimal legal repeated-cycle family resolves that question negatively.
+Let `P_N` have one minimum, two incomparable middle events, and `N`
+incomparable tops above both middles.  Each new top appends one independent
+cycle and exact incidence gives
+
+```text
+H1(P_N;F3)=F3^N.
+```
+
+The causal automorphism group is `S2(middles) x S_N(tops)`.  It permutes the
+cycle coordinates and reverses all of them together; it contains no shear.
+For every reflection-symmetric one-cycle state `p`, both
+
+```text
+P_N(g_1,...,g_N)=product_j p(g_j)
+```
+
+and the correlated construction with all `g_j` equal to one common draw from
+`p` are normalized, automorphism covariant, and cylindrically consistent for
+every `N`.  Marginalizing the newest cycle returns the ancestral state exactly.
+
+The product family also has a full archive realization.  Retain the two shared
+old labels `a,b`; at each top choose `g_j~p` and `c_j` uniformly, then set
+`d_j=a-b+c_j-g_j`.  Exact enumeration through four tops (59,049 archive
+states at the largest stage) gives zero normalization, parent-marginal,
+holonomy-product, reflection, and top-order residuals.  The holonomy theorem
+was exhausted through seven tops and holds algebraically at all depths.
+
+There is a sharp conditional selector.  The oppositely oriented theta causet
+with three middle branches and one top has four genuine shear automorphisms.
+A product state on its two named cycle coordinates is shear invariant only at
+the uniform state `p0=1/3` and the zero-flux endpoint `p0=1`; strict positivity
+would leave uniformity.  But that causet is not isomorphic to the two-top
+repeated-cycle causet, so DGC cannot transfer its shear equation.
+
+Moreover, theta symmetry alone does not select the marginal.  Its complete
+conjugation-symmetric invariant joint state has weights
+
+```text
+J(0,0)=a,
+J(g,h)=b for g!=h,
+J(1,1)=J(2,2)=c,
+a+6b+2c=1.
+```
+
+Every reflection-symmetric marginal occurs, with one correlation coordinate
+remaining at fixed interior marginal.  Uniformity was produced by the joint
+assumption of shear covariance **and product/Markov factorization**.  The latter
+is dynamics, not a consequence of append covariance.
+
+Thus `x/q` is now known to extend as genuine global state data on an infinite
+legal causet family.  A state assignment on every causet is not yet proved.
+The next possible selector is the smallest common larger causet containing a
+repeated-top region and a shear-rich theta region: classify its global positive
+states and compatible restrictions without assuming product factorization.
+
+## Common `K3,3` cross-context state: covariance still does not select
+
+That common carrier is the six-event causet with one minimum, three middles,
+and two incomparable tops.  Its nine Hasse edges have incidence rank five and
+`H1=F3^4`.  Writing the four holonomies as a `2 x 2` matrix makes the two
+contexts literal restrictions of one carrier: a row is a shear-rich theta
+region, a column is a repeated-top region, and one entry is their shared
+diamond.
+
+The actual `S3(middles) x S2(tops)` action, together with charge conjugation,
+has 24 elements on the 81 global records.  Exact enumeration gives ten orbits
+of sizes
+
+```text
+1,12,4,6,6,12,12,24,2,2.
+```
+
+The corresponding invariant-state simplex has affine dimension nine.  Orbit
+states realize every `p0=Pr(g=0)` between zero and one, and strictly positive
+states on all 81 records exist for every tested interior value.  Hence the
+complete one-cycle ratio `x/q=(1-p0)/(2p0)` survives on the first common
+cross-context carrier.
+
+The regional maps make the reason precise.  The theta invariant state space
+has affine dimension two, the repeated-top space dimension three, and their
+combined restriction image dimension four—the maximum possible after imposing
+their one shared scalar equation, equality of the common diamond marginal.
+The map from global states retains a five-dimensional kernel of correlations
+invisible to both regional reads.
+
+Two exact orbit families demonstrate this freedom.  They have the same theta
+restriction and the same one-cycle marginal but place the nonzero top fluxes
+in aligned versus anti-aligned two-point orbits.  Their repeated-top
+restrictions differ by TV `1-p0`, while their theta TV is zero.  Global
+correlations therefore reconcile shear covariance with every common marginal;
+product factorization was precisely what removed those correlations in the
+conditional uniformity argument.
+
+This closes the most plausible finite-kinematic selector route.  Fusion,
+positivity, Bell locality, repeated append, actual shear covariance, and
+cross-context agreement determine the state spaces and restriction maps but
+not `x/q`.  The remaining options are:
+
+1. prove an all-tower invariant-state theorem on `K_(N+1,3)` and see whether a
+   projective-limit condition narrows the finite freedom;
+2. derive a primitive positive transfer whose unique stationary state supplies
+   the ratio;
+3. adopt an explicitly named state principle such as maximum caliber; or
+4. retain the ratio as cosmological boundary-state data.
+
+Finite covariance and positivity alone should no longer be expected to select
+the numerical retirement contrast.
+
+## Projective-limit classification and the law/state dichotomy
+
+The full common-context tower settles the last kinematic selector.  Let `C_N`
+have one minimum, three middles, and `N` incomparable tops above every middle.
+Its Hasse graph is `K_(N+1,3)` and exact incidence gives
+
+```text
+H1(C_N;F3)=F3^(2N).
+```
+
+The holonomies form `N` rows in `X=F3^2`.  Actual middle automorphisms act by
+the certified theta representation on every row, top automorphisms permute
+rows, and charge conjugation negates them.  Assuming the explicit projective
+rule that marginalizing a top returns the ancestral state, every invariant
+one-row law `mu` has the all-depth extension
+
+```text
+P_N=mu^tensor N.
+```
+
+The one-row causal/conjugation orbit sizes are `(1,6,2)`, with `p0` values
+`(1,1/3,0)`.  Their convex hull is the full interval.  Full-support product
+towers exist at every interior `p0`, and common-latent towers with the same
+marginals retain order-one correlations.  Exact finite censuses give
+`3,10,26,66` global orbits through four tops and reproduce the `K3,3` result
+at `N=2`.
+
+Classical finite-alphabet de Finetti gives the complete diagonal projective
+classification:
+
+```text
+P_N = integral mu^tensor N dLambda(mu).
+```
+
+The mixing measure `Lambda` must be invariant under the induced finite middle
+and conjugation action.  It is cosmological state data; its nontrivial support
+stores durable relational correlations.  Projectivity classifies this state
+space but cannot select `x/q`.
+
+This supplies a qualified composition--marginalization dichotomy for the
+architecture.  Law-side maps meet nonlinear composition and coherence
+equations, which can isolate their parameters.  These diagonal state-side
+objects meet affine restriction maps, and the explicit product section
+preserves every invariant marginal.  This is not a universal theorem that all
+regional state assignments extend; it is the mechanism theorem for the
+certified incidence tower.
+
+The maximum-entropy calculation is exact but conditional.  Uniform counting
+measure on the 81 `K3,3` records gives `p0=27/81=1/3`, hence `x/q=1`.  At every
+depth, `H(P_N)<=N log 9`, with equality only for the iid uniform tower.  Thus
+maximum **record** entropy selects the symmetric point, but only after adding
+a counting/Haar prior with no further dynamical constraints.  This is the
+zero-extra-constraint specialization of maximum caliber, not a derived path
+caliber law.
+
+The finite and projective kinematic state-selection funnel is therefore
+closed.  The remaining physical choice is recorded once in
+`state_selection_principles.md`: maximum record entropy, a separately derived
+primitive reflection-positive transfer, or cosmological boundary-state data.
+
+## Reflection-transfer classification: the metric is the state
+
+The final dynamical selector audit finds no hidden parameter-free primitive
+transfer in the certified maps.  Normalized cone contraction, schedule use on
+diagonal probabilities, and ancestral row transport act as identity.  Charge-
+conjugation averaging projects onto the full reflection-state segment.  The
+fusion hazard retains its evaluation weights, and the positive incidence heat
+kernel was already rejected as the measured growth transfer.  None is
+primitive on the one-cycle probabilities.
+
+There is an exact conditional selector.  Every counting-self-adjoint,
+charge-conjugation-covariant Markov kernel on `Z3` has the form
+
+```text
+K(b,d)=((1-2b,b,b),
+        (b,(1-b+d)/2,(1-b-d)/2),
+        (b,(1-b-d)/2,(1-b+d)/2)),
+```
+
+with spectrum `(1,1-3b,d)`.  In the positive region
+`0<=b<=1/3, 0<=d<=1-b`, every `b>0` member is primitive and has the unique
+uniform stationary state.  Thus a whole rate family robustly predicts
+`x/q=1` once the counting/Haar reflection metric is adopted.
+
+The converse closes the loophole.  For every strictly positive reflection
+state `pi=(t,(1-t)/2,(1-t)/2)` and `0<epsilon<=1`,
+
+```text
+K_(pi,epsilon)=(1-epsilon)I+epsilon 1 pi
+```
+
+is primitive, `pi`-reversible, and positive self-adjoint in the `pi` reflection
+metric.  Its unique stationary state is `pi`.  Reflection positivity and
+primitivity therefore cannot select the evaluation state until their inner
+product has been fixed independently.  Choosing the counting metric is the
+maximum-record-entropy/Haar prior in transfer language.
+
+The fork/join selector does not evade this result.  Its one-cycle shadow
+`k=g+h` sends iid branches by convolution, but an allowed common-latent joint
+state with `h=g` gives `k=-g` and preserves every reflection marginal.  An
+anti-latent state with the same marginals and `h=-g` gives `k=0`.  The join is
+not a closed map of the marginal without a correlation law.  Fresh branch
+independence was the load-bearing selector in the previous diamond theorem.
+
+Consequently the transfer route is closed with the present architecture.
+State selection now requires either the explicit Haar/maximum-entropy
+principle or genuinely new dynamics that fixes both a primitive transfer and
+its reflection metric without using the desired state.  Otherwise the
+symmetry-invariant de Finetti mixing measure remains cosmological boundary
+data.
+
+## Integrated toy-model status and the law/state compatibility cone
+
+The shared archive, locality, comparison, and state interfaces now define a
+closed finite model family, but not one unique geometry kernel.  The honest
+specification has two variants:
+
+```text
+passive decorated CSG    ordinary precursor append; unread geometry classical
+bounded retirement      effective active-block dynamics; diagonal state feedback
+```
+
+No theorem identifies the retirement process with a CSG coupling sequence.
+It is a consistent alternative coarse dynamics requiring exclusive handles,
+fixed active width, replacement births, and a survival scale.
+
+Integrating the fusion and state results produces one new exact constraint.
+Let the one-cycle state be
+
+```text
+p=(t,(1-t)/2,(1-t)/2),
+r=x/q=(1-t)/(2t),
+```
+
+and let `q0=a(0)` be the law's neutral survival scale.  Charge conjugation
+gives `a=(q0,r q0,r q0)`, so the only survival values are
+
+```text
+(q0,r q0,r^2 q0).
+```
+
+Strict survival and retirement require
+
+```text
+0<t<1,
+0<q0<min(1,r^-2),
+```
+
+or, at fixed `q0`, `t>sqrt(q0)/(2+sqrt(q0))`.  Law and state therefore form a
+compatibility cone rather than a Cartesian product.  Positivity narrows but
+does not select the cosmological state.  Rescaling `q0` separately for every
+state restores the full interior family at the price of a state-dependent law
+timescale.
+
+The canonical integrated specification is
+`minimal_cst_quantum_cosmology_model.md`.  Its prediction ledger distinguishes
+derived contracts, finite-support theorems, state-dependent observables,
+conditional bridges, and open claims.  The current accurate label is a
+decorated quantum-causal process toy model with optional semiclassical
+backreaction—not quantum gravity.  The missing decisive object remains a
+normalized gauge-invariant off-diagonal measure between distinct final
+unlabelled geometries.

@@ -72,14 +72,15 @@ present CSG marginal can decide whether bridge activity recurs almost surely.
 | positive normalized CSG birth kernel | present | exact raw-subset CSG law and existing growth generators |
 | append-only support colors and durable schedule register | conditional/present | colored effect net plus register-aware Bell gate |
 | normalized bridge instruments on completed supports | present | path/star branch instruments and complementarity theorem |
-| intrinsic map from arbitrary births to bridge supports | absent | current path/star support graphs are declared test contexts |
-| intrinsic reconvergence/read-closure predicate | absent | collective publication is legal at a chosen completed boundary, not forced by each birth |
-| covariant carrier preparation and CP update across growth | absent | geometry states are supplied independently to fixed-dimension support tests |
+| intrinsic map from arbitrary births to bridge supports | abstract predecessor present; colored instantiation absent | marked-core/cut-boundary contract is frozen, but current colored path/star supports are declared test contexts |
+| intrinsic reconvergence/read-closure predicate | topological predecessor present; general colored trigger absent | common-future and cap censuses locate legal completed boundaries but do not select every bridge publication |
+| covariant carrier preparation and CP update across growth | transport templates present; colored assembly absent | retained-record Stinespring and cone-Q transport exist, but do not prepare/select the colored bridge state |
 
 The first three ingredients establish a consistent local instrument family.
-The last three are the missing augmented dynamics.  In particular, a birth
-index must not be used as a surrogate clock and a fresh coherent state must
-not be silently installed as if it were derived.
+The last three have frozen abstract or instrument-specific predecessors, but
+their colored-bridge instantiation and composition theorem are still missing.
+In particular, a birth index must not be used as a surrogate clock and a fresh
+coherent state must not be silently installed as if it were derived.
 
 ## What this changes
 

@@ -1,0 +1,263 @@
+{
+  "experiment": "integrated singleton-birth and consuming weighted-reservoir merge growth",
+  "verdict": "CPTP BIRTH-MERGE INSTRUMENT COMPOSITION PASS / SIZE-BLIND EFFECTIVE PROCESS GELS. Singleton quantum births, consuming weighted-reservoir merges, public record-carrier caps, and local record-controlled pair rates form a Bell-ratio-local instrument skeleton. Quantum disjoint squares close and overlapping serializations agree externally. The normalized record-resolved merge-selection cylinder is outside this gate and is rejected by the later scale-kernel classification. As an effective balanced fixed-width immigration-coagulation process has an exact second-moment condensation law: for every strictly positive size-blind record-feedback kernel, the expected largest-block mass fraction tends to one. The instrument architecture is consistent, but the candidate normalized growth law is neither DGC nor a sustainable hierarchy of scales.",
+  "quantum_composition": {
+    "birth": {
+      "unsharpness_mu": 0.6,
+      "effect_completeness_residual": 0.0,
+      "branch_probability_sum_residual": 3.3306690738754696e-16,
+      "minimum_effect_eigenvalue": 0.2,
+      "minimum_branch_eigenvalue": 0.0,
+      "record_probabilities": {
+        "-1": 0.49999999999999983,
+        "1": 0.49999999999999983
+      },
+      "record_bias": 0.0
+    },
+    "birth_merge_square": {
+      "counts": [
+        2,
+        5
+      ],
+      "unread_residual": 7.757919228897728e-18,
+      "record_resolved_residual": 2.7755575615628914e-17
+    },
+    "disjoint_merge_square": {
+      "counts": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "arbitrary_correlated_input": true,
+      "maximum_residual": 5.551115123125783e-17
+    },
+    "overlap_serialization": {
+      "counts": [
+        2,
+        3,
+        5
+      ],
+      "records": [
+        1,
+        -1,
+        1
+      ],
+      "carrier_residual": 2.8888949165808538e-34,
+      "public_record_carrier_CQ_residual": 6.938893903907228e-18,
+      "CQ_total_trace_residual": 0.0,
+      "CQ_minimum_eigenvalue": 0.09618567713340215,
+      "internal_selector_coins_marginalized": true
+    },
+    "universal_CPTP_reason": "every birth branch is Kraus CP; every merge is a convex mixture of partial traces"
+  },
+  "local_record_geometry_feedback": {
+    "kernel": "w_ij=1+gamma r_i r_j, p_ij=w_ij/sum_kl w_kl",
+    "records": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "gamma": "3/5",
+    "pair_probabilities": {
+      "(0, 1)": "1/3",
+      "(0, 2)": "1/12",
+      "(0, 3)": "1/12",
+      "(1, 2)": "1/12",
+      "(1, 3)": "1/12",
+      "(2, 3)": "1/3"
+    },
+    "normalization_residual": "0",
+    "minimum_probability": "1/12",
+    "maximum_permutation_covariance_residual": "0",
+    "spectator_Bell_ratio_residual": "0",
+    "combined_pair_and_reservoir_branch_normalization_residual": "0",
+    "strict_positivity_interval": "|gamma|<1",
+    "endpoint_zero_probability_pair_count_across_both_signs": 6,
+    "size_blind": true,
+    "new_dynamics": true
+  },
+  "block_mass_moment_gate": {
+    "process": "from K active blocks, consume one pair into its union and add one disjoint singleton per macro-update",
+    "active_block_count": 16,
+    "total_atomic_mass_after_t_updates": "K+t",
+    "second_moment": "Q=sum_i n_i^2",
+    "zero_feedback_exact_recurrence": "E[Q_(t+1)]=(1-alpha)E[Q_t]+alpha T_t^2+1, alpha=2/[K(K-1)]",
+    "bounded_feedback_lower_recurrence": "E[Q_(t+1)]>=(1-alpha_g)E[Q_t]+alpha_g T_t^2+1",
+    "alpha_g": "(1-|gamma|)/[(1+|gamma|) binom(K,2)]",
+    "largest_block_bound": "max_i n_i/T >= Q/T^2",
+    "rows": [
+      {
+        "absolute_gamma": 0.0,
+        "pair_rate_lower_bound_alpha": 0.008333333333333333,
+        "recurrence_is_exact": true,
+        "checkpoints": {
+          "1000": {
+            "total_mass": 1016,
+            "second_moment_lower_bound": 817210.1505385179,
+            "expected_Simpson_concentration_lower_bound": 0.7916739166820226,
+            "expected_largest_block_fraction_lower_bound": 0.7916739166820226
+          },
+          "10000": {
+            "total_mass": 10016,
+            "second_moment_lower_bound": 97945216.0000003,
+            "expected_Simpson_concentration_lower_bound": 0.9763254192652807,
+            "expected_largest_block_fraction_lower_bound": 0.9763254192652807
+          },
+          "100000": {
+            "total_mass": 100016,
+            "second_moment_lower_bound": 9979225216.000027,
+            "expected_Simpson_concentration_lower_bound": 0.9976032630171936,
+            "expected_largest_block_fraction_lower_bound": 0.9976032630171936
+          },
+          "1000000": {
+            "total_mass": 1000016,
+            "second_moment_lower_bound": 999792025216.0022,
+            "expected_Simpson_concentration_lower_bound": 0.9997600326390191,
+            "expected_largest_block_fraction_lower_bound": 0.9997600326390191
+          }
+        },
+        "asymptotic_Simpson_lower_bound": 1.0
+      },
+      {
+        "absolute_gamma": 0.5,
+        "pair_rate_lower_bound_alpha": 0.002777777777777778,
+        "recurrence_is_exact": false,
+        "checkpoints": {
+          "1000": {
+            "total_mass": 1016,
+            "second_moment_lower_bound": 544580.6622214499,
+            "expected_Simpson_concentration_lower_bound": 0.5275635716541729,
+            "expected_largest_block_fraction_lower_bound": 0.5275635716541729
+          },
+          "10000": {
+            "total_mass": 10016,
+            "second_moment_lower_bound": 93367936.00000028,
+            "expected_Simpson_concentration_lower_bound": 0.9306987414386212,
+            "expected_largest_block_fraction_lower_bound": 0.9306987414386212
+          },
+          "100000": {
+            "total_mass": 100016,
+            "second_moment_lower_bound": 9931447936.000027,
+            "expected_Simpson_concentration_lower_bound": 0.9928270635233024,
+            "expected_largest_block_fraction_lower_bound": 0.9928270635233024
+          },
+          "1000000": {
+            "total_mass": 1000016,
+            "second_moment_lower_bound": 999312247936.0017,
+            "expected_Simpson_concentration_lower_bound": 0.9992802707115231,
+            "expected_largest_block_fraction_lower_bound": 0.9992802707115231
+          }
+        },
+        "asymptotic_Simpson_lower_bound": 1.0
+      },
+      {
+        "absolute_gamma": 0.9,
+        "pair_rate_lower_bound_alpha": 0.0004385964912280701,
+        "recurrence_is_exact": false,
+        "checkpoints": {
+          "1000": {
+            "total_mass": 1016,
+            "second_moment_lower_bound": 138314.4533468666,
+            "expected_Simpson_concentration_lower_bound": 0.13399239466456633,
+            "expected_largest_block_fraction_lower_bound": 0.13399239466456633
+          },
+          "10000": {
+            "total_mass": 10016,
+            "second_moment_lower_bound": 64915675.85368861,
+            "expected_Simpson_concentration_lower_bound": 0.6470844318189202,
+            "expected_largest_block_fraction_lower_bound": 0.6470844318189202
+          },
+          "100000": {
+            "total_mass": 100016,
+            "second_moment_lower_bound": 9557524096.001158,
+            "expected_Simpson_concentration_lower_bound": 0.9554466422151728,
+            "expected_largest_block_fraction_lower_bound": 0.9554466422151728
+          },
+          "1000000": {
+            "total_mass": 1000016,
+            "second_moment_lower_bound": 995482324096.1215,
+            "expected_Simpson_concentration_lower_bound": 0.9954504694262645,
+            "expected_largest_block_fraction_lower_bound": 0.9954504694262645
+          }
+        },
+        "asymptotic_Simpson_lower_bound": 1.0
+      },
+      {
+        "absolute_gamma": 0.99,
+        "pair_rate_lower_bound_alpha": 4.1876046901172565e-05,
+        "recurrence_is_exact": false,
+        "checkpoints": {
+          "1000": {
+            "total_mass": 1016,
+            "second_moment_lower_bound": 15458.740764267197,
+            "expected_Simpson_concentration_lower_bound": 0.01497568506675398,
+            "expected_largest_block_fraction_lower_bound": 0.01497568506675398
+          },
+          "10000": {
+            "total_mass": 10016,
+            "second_moment_lower_bound": 12676903.729349421,
+            "expected_Simpson_concentration_lower_bound": 0.12636434788752354,
+            "expected_largest_block_fraction_lower_bound": 0.12636434788752354
+          },
+          "100000": {
+            "total_mass": 100016,
+            "second_moment_lower_bound": 6349642113.023019,
+            "expected_Simpson_concentration_lower_bound": 0.6347610715095354,
+            "expected_largest_block_fraction_lower_bound": 0.6347610715095354
+          },
+          "1000000": {
+            "total_mass": 1000016,
+            "second_moment_lower_bound": 953411744895.3783,
+            "expected_Simpson_concentration_lower_bound": 0.9533812364517462,
+            "expected_largest_block_fraction_lower_bound": 0.9533812364517462
+          }
+        },
+        "asymptotic_Simpson_lower_bound": 1.0
+      }
+    ],
+    "strictly_positive_size_blind_feedback_has_condensation_limit": true,
+    "endpoint_gamma_absolute_one_covered_by_the_theorem": false,
+    "endpoint_note": "zero pair rates split record sectors and lose strict remeasurement; they do not derive a broad scale distribution"
+  },
+  "decision": {
+    "integrated_birth_merge_quantum_process_is_CPTP": true,
+    "birth_and_disjoint_merge_are_refoliation_covariant": true,
+    "disjoint_merges_are_refoliation_covariant": true,
+    "overlapping_merges_are_serialized_with_external_cap_associativity": true,
+    "record_to_pair_geometry_feedback_is_local_and_covariant": true,
+    "record_to_pair_geometry_feedback_passes_Bell_ratios": true,
+    "record_to_pair_geometry_feedback_passes_normalized_two_step_DGC": false,
+    "normalized_DGC_correction_source": "support_scale_sensitive_merge_kernel_classification_gate.py",
+    "feedback_coupling_gamma_is_selected": false,
+    "one_birth_one_merge_balance_is_selected": false,
+    "size_blind_strictly_positive_feedback_sustains_a_multiscale_distribution": false,
+    "new_scale_control_required": "size/age/curvature-dependent merge rates, a causal sink/retirement channel, or another derived infrared mechanism",
+    "fragmentation_by_inverse_quantum_refinement_is_allowed": false,
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "singleton_birth_instrument_is_positive_and_complete": true,
+    "coherent_singleton_birth_publishes_a_balanced_binary_record": true,
+    "disjoint_singleton_birth_and_consuming_merge_commute_unread": true,
+    "disjoint_singleton_birth_and_consuming_merge_commute_record_resolved": true,
+    "two_disjoint_consuming_merges_commute_on_arbitrary_correlated_input": true,
+    "overlapping_consuming_merge_serializations_have_the_same_external_carrier": true,
+    "overlapping_serializations_have_the_same_public_record_carrier_CQ_state": true,
+    "public_record_carrier_cap_is_positive_and_normalized": true,
+    "birth_merge_process_is_CPTP_without_inverse_broadcasting": true,
+    "local_record_pair_feedback_is_exactly_normalized_and_positive_interior": true,
+    "local_record_pair_feedback_is_fully_permutation_covariant": true,
+    "local_record_pair_feedback_preserves_disjoint_spectator_Bell_ratios": true,
+    "pair_selection_and_reservoir_selector_form_a_normalized_combined_instrument": true,
+    "feedback_endpoints_are_correctly_flagged_as_non_strictly_positive": true,
+    "zero_feedback_second_moment_recurrence_is_exact": true,
+    "zero_feedback_expected_largest_block_fraction_exceeds_0_999_by_one_million_births": true,
+    "strictly_positive_record_feedback_still_forces_asymptotic_condensation": true,
+    "even_gamma_0_9_has_largest_block_fraction_lower_bound_above_0_99_at_one_million": true,
+    "near_endpoint_gamma_0_99_converges_more_slowly_but_has_the_same_limit": true,
+    "constant_active_width_does_not_imply_a_sustainable_multiscale_mass_distribution": true
+  },
+  "all_tests_pass": true
+}

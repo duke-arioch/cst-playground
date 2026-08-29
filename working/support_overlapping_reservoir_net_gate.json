@@ -1,0 +1,218 @@
+{
+  "experiment": "overlapping-region weighted-reservoir cap consistency",
+  "verdict": "WEAK CONTEXTUAL OVERLAP PASS / STRONG REGIONAL NET RESTORES A LATENT TOTAL ORDER. Uniform reservoir marginals and covariance leave a one-parameter overlap law. A collision-free contextual CPTP joint cap exists for the minimal overlap, but fresh region coins are path-independent only 1/4 of the time. Exact path independence on all three-event regions is equivalent to choosing by one exchangeable random total order; that law reuses the shared carrier with probability 1/3, so simultaneous public quantum outputs would require forbidden fanout.",
+  "weak_overlap_couplings": {
+    "regions": {
+      "A": [
+        "a",
+        "b"
+      ],
+      "B": [
+        "b",
+        "c"
+      ]
+    },
+    "general_law": {
+      "(a,b)": "t",
+      "(a,c)": "1/2-t",
+      "(b,b)": "1/2-t",
+      "(b,c)": "t",
+      "parameter_interval": "0<=t<=1/2"
+    },
+    "sample_rows": [
+      {
+        "t": "0",
+        "joint_law": {
+          "('a', 'c')": "1/2",
+          "('b', 'b')": "1/2"
+        },
+        "shared_event_collision_probability": "1/2",
+        "reflection_TV": "0"
+      },
+      {
+        "t": "1/12",
+        "joint_law": {
+          "('a', 'b')": "1/12",
+          "('a', 'c')": "5/12",
+          "('b', 'b')": "5/12",
+          "('b', 'c')": "1/12"
+        },
+        "shared_event_collision_probability": "5/12",
+        "reflection_TV": "0"
+      },
+      {
+        "t": "1/6",
+        "joint_law": {
+          "('a', 'b')": "1/6",
+          "('a', 'c')": "1/3",
+          "('b', 'b')": "1/3",
+          "('b', 'c')": "1/6"
+        },
+        "shared_event_collision_probability": "1/3",
+        "reflection_TV": "0"
+      },
+      {
+        "t": "1/4",
+        "joint_law": {
+          "('a', 'b')": "1/4",
+          "('a', 'c')": "1/4",
+          "('b', 'b')": "1/4",
+          "('b', 'c')": "1/4"
+        },
+        "shared_event_collision_probability": "1/4",
+        "reflection_TV": "0"
+      },
+      {
+        "t": "1/3",
+        "joint_law": {
+          "('a', 'b')": "1/3",
+          "('a', 'c')": "1/6",
+          "('b', 'b')": "1/6",
+          "('b', 'c')": "1/3"
+        },
+        "shared_event_collision_probability": "1/6",
+        "reflection_TV": "0"
+      },
+      {
+        "t": "5/12",
+        "joint_law": {
+          "('a', 'b')": "5/12",
+          "('a', 'c')": "1/12",
+          "('b', 'b')": "1/12",
+          "('b', 'c')": "5/12"
+        },
+        "shared_event_collision_probability": "1/12",
+        "reflection_TV": "0"
+      },
+      {
+        "t": "1/2",
+        "joint_law": {
+          "('a', 'b')": "1/2",
+          "('b', 'c')": "1/2"
+        },
+        "shared_event_collision_probability": "0",
+        "reflection_TV": "0"
+      }
+    ],
+    "maximum_region_marginal_residual": "0",
+    "maximum_reflection_covariance_TV": "0",
+    "independent_coin_parameter": "1/4",
+    "collision_free_parameter": "1/2",
+    "marginals_or_symmetry_select_t": false
+  },
+  "collision_free_quantum_joint_cap": {
+    "formula": "J(rho_abc)=[Tr_c rho + Tr_a rho]/2, with output order (A representative,B representative)",
+    "selector_support": {
+      "(a,b)": "1/2",
+      "(b,c)": "1/2"
+    },
+    "arbitrary_correlated_input_dimension": 27,
+    "maximum_reservoir_marginal_residual": 5.551115123125783e-17,
+    "joint_output_trace_residual": 1.1102230246251565e-16,
+    "joint_output_minimum_eigenvalue": 0.07784718578447444,
+    "is_context_specific": true,
+    "is_selected_by_one_region_axioms": false
+  },
+  "strong_path_independent_net": {
+    "all_three_event_choice_functions": 24,
+    "path_independent_choice_functions": 6,
+    "path_independent_fraction_under_fresh_independent_subset_coins": "1/4",
+    "path_independence_failure_probability": "3/4",
+    "path_independent_functions_equal_total_order_choices": true,
+    "exchangeability_equation_rank": 6,
+    "exchangeable_total_order_weights": [
+      "1/6",
+      "1/6",
+      "1/6",
+      "1/6",
+      "1/6",
+      "1/6"
+    ],
+    "overlap_joint_law": {
+      "('a', 'b')": "1/6",
+      "('a', 'c')": "1/3",
+      "('b', 'b')": "1/3",
+      "('b', 'c')": "1/6"
+    },
+    "equivalent_overlap_parameter_t": "1/6",
+    "shared_representative_collision_probability": "1/3",
+    "latent_structure": "one exchangeable random total order (equivalently continuous iid ranks/priorities)"
+  },
+  "quantum_fanout_obstruction": {
+    "input_nonorthogonal_squared_fidelity": 0.4999999999999999,
+    "hypothetical_exact_clone_squared_fidelity": 0.2499999999999999,
+    "public_same_carrier_two_output_branch_is_universal_CPTP": false,
+    "safe_readings": [
+      "overlapping caps are alternative coarse views, not simultaneous carrier outputs",
+      "only a laminar/consuming family of quantum caps is dynamically active",
+      "the cap publishes a classical record and does not fan out an unknown quantum carrier",
+      "a context-specific collision-free joint cap is declared as additional dynamics"
+    ]
+  },
+  "order_memory": {
+    "rows": [
+      {
+        "event_count": 3,
+        "log2_number_of_total_orders": 2.584962500721156,
+        "bits_per_event": 0.861654166907052
+      },
+      {
+        "event_count": 4,
+        "log2_number_of_total_orders": 4.584962500721156,
+        "bits_per_event": 1.146240625180289
+      },
+      {
+        "event_count": 8,
+        "log2_number_of_total_orders": 15.29920801838728,
+        "bits_per_event": 1.91240100229841
+      },
+      {
+        "event_count": 16,
+        "log2_number_of_total_orders": 44.25014046988262,
+        "bits_per_event": 2.765633779367664
+      },
+      {
+        "event_count": 32,
+        "log2_number_of_total_orders": 117.6632636523603,
+        "bits_per_event": 3.6769769891362594
+      },
+      {
+        "event_count": 64,
+        "log2_number_of_total_orders": 295.99514394172405,
+        "bits_per_event": 4.624924124089438
+      }
+    ],
+    "finite_realization": "random permutation requires log2(N!) bits",
+    "append_consistent_realization": "iid continuous ranks/priorities or equivalent latent random order",
+    "bounded_memory": false
+  },
+  "decision": {
+    "single_region_weighted_reservoir_result_survives": true,
+    "minimal_nonnested_overlap_has_a_universal_collision_free_CPTP_joint_cap": true,
+    "overlap_joint_law_is_fixed_by_exchangeability_and_covariance": false,
+    "fresh_independent_region_caps_form_a_path_independent_net": false,
+    "strong_path_independent_exchangeable_selector_net_avoids_priority_order_structure": false,
+    "strong_net_can_supply_two_independent_unknown_quantum_carriers_on_shared_winner_branches": false,
+    "recommended_dynamic_cap_family": "laminar and consuming; treat other overlaps as alternative observable views",
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "all_overlap_couplings_have_the_required_uniform_region_marginals": true,
+    "region_exchange_and_a_c_reflection_leave_every_t_coupling_covariant": true,
+    "one_region_marginals_and_covariance_do_not_select_the_overlap_parameter": true,
+    "collision_free_contextual_selector_coupling_exists": true,
+    "independent_region_coins_have_a_nonzero_shared_carrier_collision": true,
+    "collision_free_joint_cap_has_both_reservoir_channels_as_exact_marginals": true,
+    "collision_free_joint_cap_is_positive_and_trace_preserving_on_the_test_state": true,
+    "joint_cap_formula_is_CPTP_by_convex_partial_trace_construction": true,
+    "exactly_six_of_twenty_four_three_event_choice_functions_are_path_independent": true,
+    "every_path_independent_choice_function_is_choice_by_a_total_order": true,
+    "exchangeability_uniquely_fixes_the_six_total_orders_to_weight_one_sixth": true,
+    "fresh_independent_subset_coins_fail_path_independence_with_probability_three_quarters": true,
+    "the_unique_exchangeable_strong_net_is_the_t_one_sixth_overlap_coupling": true,
+    "the_strong_path_independent_net_reuses_the_shared_representative_with_probability_one_third": true,
+    "public_shared_winner_fanout_is_rejected_by_the_no_cloning_fidelity_witness": true,
+    "a_strong_all_region_selector_requires_growing_total_order_information": true
+  },
+  "all_tests_pass": true
+}

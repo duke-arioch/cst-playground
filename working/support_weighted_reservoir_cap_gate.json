@@ -1,0 +1,227 @@
+{
+  "experiment": "exchangeable weighted-reservoir common-future cap",
+  "verdict": "EXTERNAL CPTP CAP PASS / STRONG DURABLE-SELECTOR COHERENCE FAIL. Exchangeability uniquely gives n/(n+m) reservoir weights. After internal selector coins are marginalized, every bracketing gives the uniform leaf law, arbitrary correlated carriers coarse-grain by an associative CPTP mixture of partial traces, and gamma is unchanged. Public durable coin histories differ at TV 2/3. The cap needs an unbounded/additive regional count but no priority key.",
+  "exchangeability_associativity": {
+    "rows": [
+      {
+        "leaf_count": 1,
+        "Catalan_bracketings": 1,
+        "representative_law": {
+          "0": "1"
+        }
+      },
+      {
+        "leaf_count": 2,
+        "Catalan_bracketings": 1,
+        "representative_law": {
+          "0": "1/2",
+          "1": "1/2"
+        }
+      },
+      {
+        "leaf_count": 3,
+        "Catalan_bracketings": 2,
+        "representative_law": {
+          "0": "1/3",
+          "1": "1/3",
+          "2": "1/3"
+        }
+      },
+      {
+        "leaf_count": 4,
+        "Catalan_bracketings": 5,
+        "representative_law": {
+          "0": "1/4",
+          "1": "1/4",
+          "2": "1/4",
+          "3": "1/4"
+        }
+      },
+      {
+        "leaf_count": 5,
+        "Catalan_bracketings": 14,
+        "representative_law": {
+          "0": "1/5",
+          "1": "1/5",
+          "2": "1/5",
+          "3": "1/5",
+          "4": "1/5"
+        }
+      },
+      {
+        "leaf_count": 6,
+        "Catalan_bracketings": 42,
+        "representative_law": {
+          "0": "1/6",
+          "1": "1/6",
+          "2": "1/6",
+          "3": "1/6",
+          "4": "1/6",
+          "5": "1/6"
+        }
+      },
+      {
+        "leaf_count": 7,
+        "Catalan_bracketings": 132,
+        "representative_law": {
+          "0": "1/7",
+          "1": "1/7",
+          "2": "1/7",
+          "3": "1/7",
+          "4": "1/7",
+          "5": "1/7",
+          "6": "1/7"
+        }
+      }
+    ],
+    "maximum_exchangeable_weight_formula_residual": "0",
+    "maximum_three_block_associativity_residual": "0",
+    "maximum_all_bracketings_uniformity_residual": "0",
+    "maximum_leaf_permutation_covariance_residual": "0",
+    "size_blind_fair_merge_three_leaf_law": {
+      "0": "1/4",
+      "1": "1/4",
+      "2": "1/2"
+    },
+    "size_blind_fair_merge_exchangeability_TV": "1/6",
+    "uniqueness_statement": "exchangeability forces w(n,m)=n/(n+m); associativity then follows"
+  },
+  "carrier_channel": {
+    "block_sizes": [
+      2,
+      3,
+      5
+    ],
+    "maximum_input_marginal_trace_residual": 2.220446049250313e-16,
+    "minimum_input_marginal_eigenvalue": 0.269166003465572,
+    "maximum_arbitrary_correlated_carrier_associativity_residual": 5.551115123125783e-17,
+    "reservoir_output_trace_residual": 0.0,
+    "reservoir_output_minimum_eigenvalue": 0.3105853383860986,
+    "channel_formula": "R_{n_i}(rho)=sum_i n_i Tr_{not i}(rho)/sum_i n_i",
+    "universal_CPTP_coarse_graining": true,
+    "inverse_quantum_broadcast_required": false
+  },
+  "record_feedback": {
+    "block_sizes": [
+      2,
+      3,
+      5
+    ],
+    "leaf_record_means": [
+      -0.7,
+      0.2,
+      0.9
+    ],
+    "reservoir_coarse_record_mean": 0.37,
+    "maximum_after_cap_feedback_affinity_residual": 5.551115123125783e-17,
+    "pre_cap_fine_Kraus_refoliation_residual": 1.734978854611197e-18,
+    "gamma_is_renormalized": false
+  },
+  "selector_coin_histories": {
+    "left_bracket_durable_selector_trace": {
+      "('a', 'a')": "1/3",
+      "('b', 'b')": "1/3",
+      "('a', 'c')": "1/6",
+      "('b', 'c')": "1/6"
+    },
+    "right_bracket_durable_selector_trace": {
+      "('b', 'a')": "1/6",
+      "('c', 'a')": "1/6",
+      "('b', 'b')": "1/3",
+      "('c', 'c')": "1/3"
+    },
+    "strong_durable_selector_history_TV": "2/3",
+    "left_external_final_record_law": {
+      "a": "1/3",
+      "b": "1/3",
+      "c": "1/3"
+    },
+    "right_external_final_record_law": {
+      "a": "1/3",
+      "b": "1/3",
+      "c": "1/3"
+    },
+    "external_cap_record_TV_after_marginalizing_internal_coins": "0",
+    "strong_record_resolved_pentagon_closes": false,
+    "coarse_external_pentagon_closes": true
+  },
+  "count_memory": {
+    "rows": [
+      {
+        "atomic_record_count": 1,
+        "minimum_binary_count_bits": 1
+      },
+      {
+        "atomic_record_count": 2,
+        "minimum_binary_count_bits": 2
+      },
+      {
+        "atomic_record_count": 4,
+        "minimum_binary_count_bits": 3
+      },
+      {
+        "atomic_record_count": 16,
+        "minimum_binary_count_bits": 5
+      },
+      {
+        "atomic_record_count": 256,
+        "minimum_binary_count_bits": 9
+      },
+      {
+        "atomic_record_count": 65536,
+        "minimum_binary_count_bits": 17
+      },
+      {
+        "atomic_record_count": 4294967296,
+        "minimum_binary_count_bits": 33
+      }
+    ],
+    "count_is_additive_under_every_bracketing": true,
+    "count_is_intrinsic": "number of atomic record-producing events in the completed read region",
+    "new_random_priority_key_required": false,
+    "active_non_geometric_memory_is_bounded": false,
+    "count_can_be_recomputed_from_immutable_causal_log": true,
+    "interpretation": "the cap trades unbounded selector-key precision for logarithmic regional-volume memory/read access"
+  },
+  "summary": {
+    "maximum_bracketing_residual": 0.0,
+    "size_blind_fair_merge_TV": 0.16666666666666666,
+    "carrier_associativity_residual": 5.551115123125783e-17,
+    "after_cap_feedback_residual": 5.551115123125783e-17,
+    "pre_cap_refoliation_residual": 1.734978854611197e-18,
+    "external_cap_pentagon_TV": 0.0,
+    "strong_durable_coin_history_TV": 0.6666666666666666,
+    "priority_key_required": false,
+    "count_memory_is_bounded": false
+  },
+  "decision": {
+    "weighted_reservoir_cap_is_derived_by_exchangeability": true,
+    "external_coarse_cap_is_associative_and_CPTP": true,
+    "external_cap_preserves_nonzero_gamma": true,
+    "arbitrary_correlated_quantum_carriers_can_be_coarse_grained": true,
+    "inverse_quantum_refinement_or_cloning_is_required": false,
+    "full_durable_selector_record_algebra_is_refoliation_equivalent": false,
+    "coarse_observable_algebra_marginalizes_internal_selector_records": true,
+    "unbounded_priority_edge_mode_is_required": false,
+    "unbounded_regional_count_or_volume_read_is_required": true,
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "exchangeability_uniquely_forces_n_over_n_plus_m_selection_weights": true,
+    "weighted_reservoir_merge_is_exactly_associative_for_all_tested_block_sizes": true,
+    "all_Catalan_bracketings_through_seven_leaves_give_the_uniform_leaf_law": true,
+    "external_reservoir_cap_is_leaf_permutation_covariant": true,
+    "size_blind_fair_merge_is_correctly_rejected_for_unequal_blocks": true,
+    "reservoir_carrier_output_is_positive_and_normalized_on_arbitrary_correlated_input": true,
+    "reservoir_carrier_cap_is_associative_on_arbitrary_correlated_input": true,
+    "reservoir_cap_is_universal_CPTP_coarse_graining_without_quantum_broadcast": true,
+    "record_mean_and_after_cap_feedback_preserve_the_same_gamma": true,
+    "fine_disjoint_births_remain_refoliation_covariant_before_the_cap": true,
+    "external_final_record_pentagon_closes_after_marginalizing_selector_coins": true,
+    "strong_durable_selector_coin_pentagon_is_correctly_rejected": true,
+    "record_count_is_additive_and_intrinsic_to_the_completed_region": true,
+    "continuous_or_unique_priority_keys_are_no_longer_required": true,
+    "unbounded_regional_count_memory_is_not_hidden": true
+  },
+  "all_tests_pass": true
+}

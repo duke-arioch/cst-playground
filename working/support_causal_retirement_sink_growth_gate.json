@@ -1,0 +1,1046 @@
+{
+  "experiment": "causal retirement sink growth gate",
+  "verdict": "CAUSAL RETIREMENT GIVES A DGC-COMPATIBLE NON-GELLING ACTIVE FRONTIER, AT AN EXPLICIT PRICE. Embedding retirement in the local cap transaction keeps every disjoint transaction map and every constant-selector branch cylinder exact while preserving mass in an immutable sink. For rho>0, E[Delta M|S]=1+rho-(2rho/K)M, the M^2 drift has a negative quadratic term, and the active second mass moment has a strict negative coefficient; hence the active frontier is positive recurrent rather than gelling. The price is real: branch-resolved DGC eliminates the nonconstant affine selector, rho and fixed-width replacement are new inputs, and a quantum sink instrument remains to be built.",
+  "transaction": {
+    "active_width": "K fixed exclusive block handles",
+    "survive_branch": "consume masses n,m; return n+m and append one active singleton",
+    "retire_branch": "consume masses n,m; append n+m to immutable sink and append two active singletons",
+    "retirement_probability": "rho in (0,1), local branch coin",
+    "append_only_invariant": "M_active + M_sink = K + singleton_birth_mass",
+    "causal_reading": "retirement is attached to the common-future merge cap, not to an external age or step counter"
+  },
+  "branch_resolved_DGC": {
+    "witness_masses": [
+      2,
+      3,
+      5,
+      7,
+      11
+    ],
+    "rho": "1/4",
+    "rows": {
+      "constant": {
+        "survive_survive": {
+          "outcome_e": "survive",
+          "outcome_f": "survive",
+          "initial_total_weight": "10",
+          "total_after_e": "10",
+          "total_after_f": "10",
+          "path_e_then_f": "9/1600",
+          "path_f_then_e": "9/1600",
+          "absolute_cylinder_residual": "0",
+          "relative_cylinder_residual": "0",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            []
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            []
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        },
+        "survive_retire": {
+          "outcome_e": "survive",
+          "outcome_f": "retire",
+          "initial_total_weight": "10",
+          "total_after_e": "10",
+          "total_after_f": "10",
+          "path_e_then_f": "3/1600",
+          "path_f_then_e": "3/1600",
+          "absolute_cylinder_residual": "0",
+          "relative_cylinder_residual": "0",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        },
+        "retire_survive": {
+          "outcome_e": "retire",
+          "outcome_f": "survive",
+          "initial_total_weight": "10",
+          "total_after_e": "10",
+          "total_after_f": "10",
+          "path_e_then_f": "3/1600",
+          "path_f_then_e": "3/1600",
+          "absolute_cylinder_residual": "0",
+          "relative_cylinder_residual": "0",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ]
+            ]
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ]
+            ]
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        },
+        "retire_retire": {
+          "outcome_e": "retire",
+          "outcome_f": "retire",
+          "initial_total_weight": "10",
+          "total_after_e": "10",
+          "total_after_f": "10",
+          "path_e_then_f": "1/1600",
+          "path_f_then_e": "1/1600",
+          "absolute_cylinder_residual": "0",
+          "relative_cylinder_residual": "0",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ],
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ],
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        }
+      },
+      "pair_sum": {
+        "survive_survive": {
+          "outcome_e": "survive",
+          "outcome_f": "survive",
+          "initial_total_weight": "112",
+          "total_after_e": "116",
+          "total_after_f": "116",
+          "path_e_then_f": "135/51968",
+          "path_f_then_e": "135/51968",
+          "absolute_cylinder_residual": "0",
+          "relative_cylinder_residual": "0",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            []
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            []
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        },
+        "survive_retire": {
+          "outcome_e": "survive",
+          "outcome_f": "retire",
+          "initial_total_weight": "112",
+          "total_after_e": "116",
+          "total_after_f": "72",
+          "path_e_then_f": "45/51968",
+          "path_f_then_e": "5/3584",
+          "absolute_cylinder_residual": "55/103936",
+          "relative_cylinder_residual": "11/29",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:merged",
+                5
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        },
+        "retire_survive": {
+          "outcome_e": "retire",
+          "outcome_f": "survive",
+          "initial_total_weight": "112",
+          "total_after_e": "100",
+          "total_after_f": "116",
+          "path_e_then_f": "9/8960",
+          "path_f_then_e": "45/51968",
+          "absolute_cylinder_residual": "9/64960",
+          "relative_cylinder_residual": "4/29",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ]
+            ]
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:merged",
+                12
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ]
+            ]
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        },
+        "retire_retire": {
+          "outcome_e": "retire",
+          "outcome_f": "retire",
+          "initial_total_weight": "112",
+          "total_after_e": "100",
+          "total_after_f": "72",
+          "path_e_then_f": "3/8960",
+          "path_f_then_e": "5/10752",
+          "absolute_cylinder_residual": "1/7680",
+          "relative_cylinder_residual": "7/25",
+          "final_state_e_then_f": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ],
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "final_state_f_then_e": [
+            [
+              [
+                "e",
+                11
+              ],
+              [
+                "e:birth:0",
+                1
+              ],
+              [
+                "e:birth:1",
+                1
+              ],
+              [
+                "f:birth:0",
+                1
+              ],
+              [
+                "f:birth:1",
+                1
+              ]
+            ],
+            [
+              [
+                "e:retired",
+                5
+              ],
+              [
+                "f:retired",
+                12
+              ]
+            ]
+          ],
+          "transaction_maps_commute": true,
+          "active_width_after_e": 5,
+          "active_width_after_f": 5
+        }
+      }
+    },
+    "maximum_constant_residual": "0",
+    "maximum_pair_sum_residual": "55/103936",
+    "all_transaction_maps_commute": true
+  },
+  "analytic_drift": {
+    "mass_identity": "E[Delta M|S]=1+rho-(2rho/K)M",
+    "stationary_mean": "E[M]=K(1+rho)/(2rho)",
+    "mass_square_bound": "E[Delta M^2|S] <= -(2rho/K)M^2 + [2(1-rho)+4rho-8rho/K]M + (1-rho)+4rho",
+    "second_moment_identity": "E[Delta Q|S]=(1-rho)+2rho+2(1-rho)M^2/[K(K-1)]-[2(1-rho)/[K(K-1)]+2rho/K]Q",
+    "stationary_moment_solution": "the M^2 and Q drift equations are a closed two-by-two linear system once E[M] is inserted",
+    "exact_stationary_moments_width_16": {
+      "1/20": {
+        "mean_active_mass": "168",
+        "mean_active_mass_square": "119062/3",
+        "mean_active_second_moment": "66757/3",
+        "linear_system_determinant": "1/8000"
+      },
+      "1/10": {
+        "mean_active_mass": "88",
+        "mean_active_mass_square": "183496/19",
+        "mean_active_second_moment": "69856/19",
+        "linear_system_determinant": "19/48000"
+      },
+      "1/4": {
+        "mean_active_mass": "40",
+        "mean_active_mass_square": "1759",
+        "mean_active_second_moment": "653/2",
+        "linear_system_determinant": "1/480"
+      },
+      "1/2": {
+        "mean_active_mass": "24",
+        "mean_active_mass_square": "8936/15",
+        "mean_active_second_moment": "896/15",
+        "linear_system_determinant": "1/128"
+      }
+    },
+    "interpretation": "rho>0 gives a Foster-Lyapunov negative drift for M^2 and then a negative linear drift for Q",
+    "representative_exact_row": {
+      "width": "5",
+      "mass": "19",
+      "second_mass_moment": "103",
+      "pair_sum_mean": "38/5",
+      "pair_product_mean": "129/10",
+      "pair_sum_square_mean": "67",
+      "mass_drift_direct": "-13/20",
+      "mass_drift_closed_form": "-13/20",
+      "q_drift_direct": "103/10",
+      "q_drift_closed_form": "103/10",
+      "mass_square_drift": "-69/5",
+      "mass_square_drift_upper_bound": "111/20",
+      "equilibrium_mean_active_mass": "25/2",
+      "q_negative_coefficient": "7/40",
+      "mass_square_negative_quadratic_coefficient": "1/10"
+    },
+    "exhaustive_identity_audit": {
+      "tested_states_and_rhos": 87296,
+      "maximum_mass_drift_identity_residual": "0",
+      "maximum_q_drift_identity_residual": "0",
+      "mass_square_upper_bound_violations": 0
+    }
+  },
+  "simulation_confirmation": {
+    "rows": [
+      {
+        "width": 16,
+        "rho": 0.05,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 1729,
+        "predicted_stationary_mean_active_mass": 168.0,
+        "empirical_mean_active_mass": 167.68347777777777,
+        "relative_mean_mass_error": 0.0018840608465609083,
+        "empirical_mean_active_second_moment": 21670.754566666667,
+        "first_half_mean_active_mass": 169.9286111111111,
+        "second_half_mean_active_mass": 165.43834444444445,
+        "first_half_mean_active_second_moment": 23275.016344444444,
+        "second_half_mean_active_second_moment": 20066.49278888889,
+        "active_mass_at_end": 138,
+        "sink_mass_at_end": 209886,
+        "retired_block_count": 10008,
+        "largest_retired_block": 680,
+        "universe_mass_at_end": 210024,
+        "active_mass_fraction_of_universe": 0.0006570677636841504,
+        "largest_retired_fraction_of_universe": 0.003237725212356683,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.05,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 2718,
+        "predicted_stationary_mean_active_mass": 168.0,
+        "empirical_mean_active_mass": 170.7145,
+        "relative_mean_mass_error": 0.016157738095238017,
+        "empirical_mean_active_second_moment": 25003.64352222222,
+        "first_half_mean_active_mass": 185.4555777777778,
+        "second_half_mean_active_mass": 155.9734222222222,
+        "first_half_mean_active_second_moment": 30828.30248888889,
+        "second_half_mean_active_second_moment": 19178.984555555555,
+        "active_mass_at_end": 180,
+        "sink_mass_at_end": 209842,
+        "retired_block_count": 10006,
+        "largest_retired_block": 852,
+        "universe_mass_at_end": 210022,
+        "active_mass_fraction_of_universe": 0.0008570530706306958,
+        "largest_retired_fraction_of_universe": 0.00405671786765196,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.05,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 31415,
+        "predicted_stationary_mean_active_mass": 168.0,
+        "empirical_mean_active_mass": 164.65735555555557,
+        "relative_mean_mass_error": 0.019896693121693045,
+        "empirical_mean_active_second_moment": 21459.878733333335,
+        "first_half_mean_active_mass": 155.80166666666668,
+        "second_half_mean_active_mass": 173.51304444444443,
+        "first_half_mean_active_second_moment": 17669.910822222224,
+        "second_half_mean_active_second_moment": 25249.846644444446,
+        "active_mass_at_end": 60,
+        "sink_mass_at_end": 210004,
+        "retired_block_count": 10048,
+        "largest_retired_block": 878,
+        "universe_mass_at_end": 210064,
+        "active_mass_fraction_of_universe": 0.00028562723741335975,
+        "largest_retired_fraction_of_universe": 0.004179678574148831,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.1,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 1729,
+        "predicted_stationary_mean_active_mass": 88.0,
+        "empirical_mean_active_mass": 89.04303888888889,
+        "relative_mean_mass_error": 0.011852714646464625,
+        "empirical_mean_active_second_moment": 3947.816672222222,
+        "first_half_mean_active_mass": 89.18217777777778,
+        "second_half_mean_active_mass": 88.9039,
+        "first_half_mean_active_second_moment": 3890.2620666666667,
+        "second_half_mean_active_second_moment": 4005.371277777778,
+        "active_mass_at_end": 91,
+        "sink_mass_at_end": 219994,
+        "retired_block_count": 20069,
+        "largest_retired_block": 424,
+        "universe_mass_at_end": 220085,
+        "active_mass_fraction_of_universe": 0.00041347661130926685,
+        "largest_retired_fraction_of_universe": 0.001926528386759661,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.1,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 2718,
+        "predicted_stationary_mean_active_mass": 88.0,
+        "empirical_mean_active_mass": 86.80042222222222,
+        "relative_mean_mass_error": 0.013631565656565637,
+        "empirical_mean_active_second_moment": 3627.891777777778,
+        "first_half_mean_active_mass": 87.0653,
+        "second_half_mean_active_mass": 86.53554444444444,
+        "first_half_mean_active_second_moment": 3568.546788888889,
+        "second_half_mean_active_second_moment": 3687.236766666667,
+        "active_mass_at_end": 155,
+        "sink_mass_at_end": 219906,
+        "retired_block_count": 20045,
+        "largest_retired_block": 358,
+        "universe_mass_at_end": 220061,
+        "active_mass_fraction_of_universe": 0.0007043501574563417,
+        "largest_retired_fraction_of_universe": 0.0016268216539959376,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.1,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 31415,
+        "predicted_stationary_mean_active_mass": 88.0,
+        "empirical_mean_active_mass": 87.42278888888889,
+        "relative_mean_mass_error": 0.006559217171717177,
+        "empirical_mean_active_second_moment": 3678.1991444444443,
+        "first_half_mean_active_mass": 86.04352222222222,
+        "second_half_mean_active_mass": 88.80205555555555,
+        "first_half_mean_active_second_moment": 3540.999388888889,
+        "second_half_mean_active_second_moment": 3815.3989,
+        "active_mass_at_end": 57,
+        "sink_mass_at_end": 219997,
+        "retired_block_count": 20038,
+        "largest_retired_block": 318,
+        "universe_mass_at_end": 220054,
+        "active_mass_fraction_of_universe": 0.00025902732965544823,
+        "largest_retired_fraction_of_universe": 0.0014450998391303952,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.25,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 1729,
+        "predicted_stationary_mean_active_mass": 40.0,
+        "empirical_mean_active_mass": 39.946222222222225,
+        "relative_mean_mass_error": 0.0013444444444443704,
+        "empirical_mean_active_second_moment": 327.5336222222222,
+        "first_half_mean_active_mass": 39.60051111111111,
+        "second_half_mean_active_mass": 40.29193333333333,
+        "first_half_mean_active_second_moment": 309.3605333333333,
+        "second_half_mean_active_second_moment": 345.70671111111113,
+        "active_mass_at_end": 38,
+        "sink_mass_at_end": 250118,
+        "retired_block_count": 50140,
+        "largest_retired_block": 70,
+        "universe_mass_at_end": 250156,
+        "active_mass_fraction_of_universe": 0.0001519052111482435,
+        "largest_retired_fraction_of_universe": 0.0002798253889572907,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.25,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 2718,
+        "predicted_stationary_mean_active_mass": 40.0,
+        "empirical_mean_active_mass": 39.90025555555555,
+        "relative_mean_mass_error": 0.0024936111111111712,
+        "empirical_mean_active_second_moment": 319.8798888888889,
+        "first_half_mean_active_mass": 39.88044444444444,
+        "second_half_mean_active_mass": 39.92006666666666,
+        "first_half_mean_active_second_moment": 317.0149333333333,
+        "second_half_mean_active_second_moment": 322.7448444444444,
+        "active_mass_at_end": 56,
+        "sink_mass_at_end": 249931,
+        "retired_block_count": 49971,
+        "largest_retired_block": 84,
+        "universe_mass_at_end": 249987,
+        "active_mass_fraction_of_universe": 0.0002240116486057275,
+        "largest_retired_fraction_of_universe": 0.0003360174729085912,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.25,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 31415,
+        "predicted_stationary_mean_active_mass": 40.0,
+        "empirical_mean_active_mass": 39.64160555555556,
+        "relative_mean_mass_error": 0.008959861111111068,
+        "empirical_mean_active_second_moment": 316.65445,
+        "first_half_mean_active_mass": 39.63965555555556,
+        "second_half_mean_active_mass": 39.64355555555556,
+        "first_half_mean_active_second_moment": 316.1905,
+        "second_half_mean_active_second_moment": 317.1184,
+        "active_mass_at_end": 35,
+        "sink_mass_at_end": 250238,
+        "retired_block_count": 50257,
+        "largest_retired_block": 84,
+        "universe_mass_at_end": 250273,
+        "active_mass_fraction_of_universe": 0.00013984728676285496,
+        "largest_retired_fraction_of_universe": 0.0003356334882308519,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.5,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 1729,
+        "predicted_stationary_mean_active_mass": 24.0,
+        "empirical_mean_active_mass": 23.993966666666665,
+        "relative_mean_mass_error": 0.00025138888888894445,
+        "empirical_mean_active_second_moment": 59.69052222222222,
+        "first_half_mean_active_mass": 24.012711111111113,
+        "second_half_mean_active_mass": 23.97522222222222,
+        "first_half_mean_active_second_moment": 59.455644444444445,
+        "second_half_mean_active_second_moment": 59.9254,
+        "active_mass_at_end": 21,
+        "sink_mass_at_end": 300413,
+        "retired_block_count": 100418,
+        "largest_retired_block": 28,
+        "universe_mass_at_end": 300434,
+        "active_mass_fraction_of_universe": 6.989887962081522e-05,
+        "largest_retired_fraction_of_universe": 9.319850616108696e-05,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.5,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 2718,
+        "predicted_stationary_mean_active_mass": 24.0,
+        "empirical_mean_active_mass": 23.987122222222222,
+        "relative_mean_mass_error": 0.0005365740740740735,
+        "empirical_mean_active_second_moment": 59.644333333333336,
+        "first_half_mean_active_mass": 23.98881111111111,
+        "second_half_mean_active_mass": 23.985433333333333,
+        "first_half_mean_active_second_moment": 59.917744444444445,
+        "second_half_mean_active_second_moment": 59.37092222222222,
+        "active_mass_at_end": 35,
+        "sink_mass_at_end": 300084,
+        "retired_block_count": 100103,
+        "largest_retired_block": 31,
+        "universe_mass_at_end": 300119,
+        "active_mass_fraction_of_universe": 0.00011662040723846207,
+        "largest_retired_fraction_of_universe": 0.00010329236069692356,
+        "append_only_mass_conservation_residual": 0
+      },
+      {
+        "width": 16,
+        "rho": 0.5,
+        "steps": 200000,
+        "burn_in": 20000,
+        "seed": 31415,
+        "predicted_stationary_mean_active_mass": 24.0,
+        "empirical_mean_active_mass": 23.843844444444443,
+        "relative_mean_mass_error": 0.006506481481481548,
+        "empirical_mean_active_second_moment": 57.8149,
+        "first_half_mean_active_mass": 23.87638888888889,
+        "second_half_mean_active_mass": 23.8113,
+        "first_half_mean_active_second_moment": 57.81823333333333,
+        "second_half_mean_active_second_moment": 57.811566666666664,
+        "active_mass_at_end": 18,
+        "sink_mass_at_end": 300143,
+        "retired_block_count": 100145,
+        "largest_retired_block": 29,
+        "universe_mass_at_end": 300161,
+        "active_mass_fraction_of_universe": 5.996781727139768e-05,
+        "largest_retired_fraction_of_universe": 9.66148167150296e-05,
+        "append_only_mass_conservation_residual": 0
+      }
+    ],
+    "by_rho": [
+      {
+        "rho": 0.05,
+        "predicted_stationary_mean_active_mass": 168.0,
+        "mean_empirical_active_mass": 167.68511111111113,
+        "maximum_relative_mean_mass_error": 0.019896693121693045,
+        "predicted_stationary_mean_active_second_moment": 22252.333333333332,
+        "mean_empirical_active_second_moment": 22711.425607407407,
+        "relative_ensemble_second_moment_error": 0.020631197061315304,
+        "maximum_active_mass_fraction_of_universe": 0.0008570530706306958,
+        "maximum_largest_retired_fraction_of_universe": 0.004179678574148831,
+        "maximum_second_to_first_half_q_ratio": 1.4289741979166901,
+        "minimum_second_to_first_half_q_ratio": 0.6221226278179938
+      },
+      {
+        "rho": 0.1,
+        "predicted_stationary_mean_active_mass": 88.0,
+        "mean_empirical_active_mass": 87.75541666666668,
+        "maximum_relative_mean_mass_error": 0.013631565656565637,
+        "predicted_stationary_mean_active_second_moment": 3676.6315789473683,
+        "mean_empirical_active_second_moment": 3751.3025314814818,
+        "relative_ensemble_second_moment_error": 0.020309609742157515,
+        "maximum_active_mass_fraction_of_universe": 0.0007043501574563417,
+        "maximum_largest_retired_fraction_of_universe": 0.001926528386759661,
+        "maximum_second_to_first_half_q_ratio": 1.0774921091407512,
+        "minimum_second_to_first_half_q_ratio": 1.0295890634457285
+      },
+      {
+        "rho": 0.25,
+        "predicted_stationary_mean_active_mass": 40.0,
+        "mean_empirical_active_mass": 39.82936111111111,
+        "maximum_relative_mean_mass_error": 0.008959861111111068,
+        "predicted_stationary_mean_active_second_moment": 326.5,
+        "mean_empirical_active_second_moment": 321.35598703703704,
+        "relative_ensemble_second_moment_error": 0.015755016731892682,
+        "maximum_active_mass_fraction_of_universe": 0.0002240116486057275,
+        "maximum_largest_retired_fraction_of_universe": 0.0003360174729085912,
+        "maximum_second_to_first_half_q_ratio": 1.117488088691052,
+        "minimum_second_to_first_half_q_ratio": 1.0029346232729952
+      },
+      {
+        "rho": 0.5,
+        "predicted_stationary_mean_active_mass": 24.0,
+        "mean_empirical_active_mass": 23.941644444444446,
+        "maximum_relative_mean_mass_error": 0.006506481481481548,
+        "predicted_stationary_mean_active_second_moment": 59.733333333333334,
+        "mean_empirical_active_second_moment": 59.04991851851852,
+        "relative_ensemble_second_moment_error": 0.011441096230158772,
+        "maximum_active_mass_fraction_of_universe": 0.00011662040723846207,
+        "maximum_largest_retired_fraction_of_universe": 0.00010329236069692356,
+        "maximum_second_to_first_half_q_ratio": 1.0079009412805962,
+        "minimum_second_to_first_half_q_ratio": 0.9908737849314532
+      }
+    ]
+  },
+  "decision": {
+    "classical_active_frontier_is_non_gelling_for_positive_rho": true,
+    "global_append_only_mass_is_conserved": true,
+    "constant_normalized_pair_selector_is_DGC": true,
+    "nonconstant_affine_selector_survives_full_retirement_DGC": false,
+    "retirement_is_derived_from_bare_CST": false,
+    "retirement_probability_is_fixed": false,
+    "fixed_active_width_is_derived": false,
+    "this_is_an_existence_proof": true,
+    "next_gate": "construct a CPTP branch-resolved quantum retirement instrument and test cap/refoliation covariance",
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "retirement_transaction_preserves_fixed_active_width_in_every_branch": true,
+    "disjoint_retirement_transaction_maps_commute_branch_by_branch": true,
+    "constant_selector_closes_every_supported_branch_resolved_cylinder": true,
+    "nonconstant_pair_sum_selector_fails_with_supported_retirement_branches": true,
+    "positive_retirement_reduces_the_affine_DGC_selector_to_constant_rate": true,
+    "active_plus_sink_mass_equals_initial_plus_birth_mass_in_every_simulation": true,
+    "mass_drift_identity_is_exact_on_the_exhaustive_grid": true,
+    "stationary_mean_active_mass_formula_is_finite_for_every_positive_rho": true,
+    "mass_square_has_a_strict_negative_quadratic_drift_for_positive_rho": true,
+    "mass_square_drift_bound_holds_on_the_exhaustive_grid": true,
+    "second_mass_moment_drift_identity_is_exact_on_the_exhaustive_grid": true,
+    "second_mass_moment_has_a_strict_negative_coefficient_for_positive_rho": true,
+    "simulation_mean_active_mass_matches_the_exact_stationary_formula": true,
+    "simulation_active_mass_is_negligible_relative_to_append_only_universe_mass": true,
+    "simulation_largest_retired_block_is_nonmacroscopic": true,
+    "simulation_ensemble_second_moment_matches_the_exact_stationary_formula": true,
+    "near_boundary_time_window_second_moment_is_reported_without_threshold_relaxation": true,
+    "rho_zero_recovers_the_unretired_gelling_boundary": true,
+    "rho_is_a_new_unfixed_coupling_not_a_CST_prediction": true,
+    "exclusive_active_handles_and_replacement_births_are_new_structure": true,
+    "classical_growth_stability_does_not_yet_supply_a_quantum_sink_lift": true
+  },
+  "all_tests_pass": true
+}

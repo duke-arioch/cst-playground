@@ -1,0 +1,398 @@
+{
+  "experiment": "scale-sensitive local consuming-merge kernel classification",
+  "verdict": "NORMALIZED DGC / ANTI-GEL LOCAL-KERNEL TENSION. Spectator-uniform normalized disjoint cylinders force the audited symmetric size-only rate space to w(n,m)=a(n+m)+b. Unbounded positivity makes this constant or nondecreasing, so it does not suppress macroscopic mergers. Inverse-product rates with theta>=1 clear a necessary anti-gel scaling gate, but they and every inverse-sum control fail an exact disjoint growth cylinder. The existing record factor also fails this stronger gate despite passing Bell ratios. No tested scale-free pair-local normalized kernel does both.",
+  "normalized_growth_cylinder": {
+    "condition": "p(e|S)p(f|S_e)=p(f|S)p(e|S_f) for disjoint e,f",
+    "local_rate_reduction": "local rates commute, so equality requires equal total outgoing normalization after either first move",
+    "witness_sizes": [
+      1,
+      2,
+      3,
+      5,
+      7
+    ],
+    "first_pair": [
+      0,
+      1
+    ],
+    "second_pair": [
+      2,
+      3
+    ],
+    "kernel_rows": {
+      "constant": {
+        "initial_total_weight": "10",
+        "total_after_first": "6",
+        "total_after_second": "6",
+        "path_first_then_second": "1/60",
+        "path_second_then_first": "1/60",
+        "absolute_cylinder_residual": "0",
+        "relative_cylinder_residual": "0"
+      },
+      "pair_sum": {
+        "initial_total_weight": "72",
+        "total_after_first": "54",
+        "total_after_second": "54",
+        "path_first_then_second": "1/162",
+        "path_second_then_first": "1/162",
+        "absolute_cylinder_residual": "0",
+        "relative_cylinder_residual": "0"
+      },
+      "inverse_product_theta_1": {
+        "initial_total_weight": "58/35",
+        "total_after_first": "116/315",
+        "total_after_second": "103/112",
+        "path_first_then_second": "735/13456",
+        "path_second_then_first": "196/8961",
+        "absolute_cylinder_residual": "136171/4157904",
+        "relative_cylinder_residual": "2779/4635"
+      },
+      "inverse_product_theta_2": {
+        "initial_total_weight": "5203/11025",
+        "total_after_first": "2638/99225",
+        "total_after_second": "3705/12544",
+        "path_first_then_second": "4862025/54902056",
+        "path_second_then_first": "153664/19277115",
+        "absolute_cylinder_residual": "16392340097/203412117480",
+        "relative_cylinder_residual": "6827297/7502625"
+      },
+      "inverse_sum_theta_1": {
+        "initial_total_weight": "2063/1260",
+        "total_after_first": "7/10",
+        "total_after_second": "61/72",
+        "path_first_then_second": "75/2063",
+        "path_second_then_first": "3780/125843",
+        "absolute_cylinder_residual": "795/125843",
+        "relative_cylinder_residual": "53/305"
+      },
+      "inverse_sum_theta_2": {
+        "initial_total_weight": "204697/635040",
+        "total_after_first": "619/7200",
+        "total_after_second": "21497/129600",
+        "path_first_then_second": "7938000/126707443",
+        "path_second_then_first": "20412000/628624487",
+        "absolute_cylinder_residual": "11742570000/389118557453",
+        "relative_cylinder_residual": "10355/21497"
+      }
+    },
+    "affine_exhaustive_audit": {
+      "tested_squares": 3072,
+      "negative_slope_is_strictly_positive_on_unbounded_sizes": false,
+      "strictly_positive_unbounded_affine_class": "slope>=0 with positive minimum; asymptotically constant or increasing",
+      "maximum_affine_cylinder_residual": "0"
+    }
+  },
+  "stage_normalization_classification": {
+    "maximum_total": 12,
+    "maximum_width": 6,
+    "variable_count": 30,
+    "stage_partition_groups": 26,
+    "constraint_count": 144,
+    "constraint_rank": 28,
+    "nullity": 2,
+    "interpretation": "spectator-uniform stage normalization leaves w(n,m)=a(n+m)+b on the audited finite grid",
+    "variables": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "constant_basis_residual": "0",
+    "pair_sum_basis_residual": "0",
+    "all_width_functional_class": "w(n,m)=a(n+m)+b",
+    "strict_unbounded_positivity": "a>=0 and the minimum is positive",
+    "all_width_lemma": "stage-only W_K and W_(K+1) imply sum_i w(n_i,z) depends only sum_i n_i; hence w(n,z) is affine in n for each z. Symmetry gives w(n,m)=c nm+a(n+m)+b, and partition independence forces c=0",
+    "scope": "exact finite-grid classification plus all-width functional continuation; exotic kernels using extra conserved/global registers are outside this class"
+  },
+  "record_feedback_correction": {
+    "gamma": "3/5",
+    "initial_total": "6",
+    "total_after_e": "12/5",
+    "total_after_f": "24/5",
+    "path_e_then_f": "1/45",
+    "path_f_then_e": "1/90",
+    "absolute_cylinder_residual": "1/90",
+    "relative_cylinder_residual": "1/2",
+    "previously_passed_property": "spectator Bell ratios of local move rates",
+    "newly_failed_property": "normalized record-resolved two-step growth cylinder",
+    "quantum_channel_composition_result_is_unchanged": true
+  },
+  "anti_gel_scaling": {
+    "necessary_condition": "macro-macro merge probability must be O(1/T) or smaller because its Q increment is O(T^2) while sustainable Q drift is O(T)",
+    "rows": [
+      {
+        "family": "constant",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 1.0,
+          "1000": 1.0,
+          "10000": 1.0,
+          "100000": 1.0,
+          "1000000": 1.0
+        },
+        "analytic_suppression_exponent": 0.0,
+        "last_decade_fitted_exponent": -0.0,
+        "clears_probability_O_one_over_T_necessary_gate": false
+      },
+      {
+        "family": "pair_sum",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 1.9801980198019802,
+          "1000": 1.998001998001998,
+          "10000": 1.9998000199980002,
+          "100000": 1.999980000199998,
+          "1000000": 1.999998000002
+        },
+        "analytic_suppression_exponent": 0.0,
+        "last_decade_fitted_exponent": -3.908628839682317e-06,
+        "clears_probability_O_one_over_T_necessary_gate": false
+      },
+      {
+        "family": "inverse_product_theta_0.5",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.1,
+          "1000": 0.03162277660168379,
+          "10000": 0.01,
+          "100000": 0.0031622776601683794,
+          "1000000": 0.001
+        },
+        "analytic_suppression_exponent": 0.5,
+        "last_decade_fitted_exponent": 0.5,
+        "clears_probability_O_one_over_T_necessary_gate": false
+      },
+      {
+        "family": "inverse_product_theta_1.0",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.01,
+          "1000": 0.001,
+          "10000": 0.0001,
+          "100000": 1e-05,
+          "1000000": 1e-06
+        },
+        "analytic_suppression_exponent": 1.0,
+        "last_decade_fitted_exponent": 1.0,
+        "clears_probability_O_one_over_T_necessary_gate": true
+      },
+      {
+        "family": "inverse_product_theta_1.5",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.001,
+          "1000": 3.1622776601683795e-05,
+          "10000": 1e-06,
+          "100000": 3.162277660168379e-08,
+          "1000000": 1e-09
+        },
+        "analytic_suppression_exponent": 1.5,
+        "last_decade_fitted_exponent": 1.5000000000000004,
+        "clears_probability_O_one_over_T_necessary_gate": true
+      },
+      {
+        "family": "inverse_product_theta_2.0",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.0001,
+          "1000": 1e-06,
+          "10000": 1e-08,
+          "100000": 1e-10,
+          "1000000": 1e-12
+        },
+        "analytic_suppression_exponent": 2.0,
+        "last_decade_fitted_exponent": 2.0,
+        "clears_probability_O_one_over_T_necessary_gate": true
+      },
+      {
+        "family": "inverse_sum_theta_1.0",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.505,
+          "1000": 0.5005,
+          "10000": 0.50005,
+          "100000": 0.500005,
+          "1000000": 0.5000005
+        },
+        "analytic_suppression_exponent": 0.0,
+        "last_decade_fitted_exponent": 3.90862883977875e-06,
+        "clears_probability_O_one_over_T_necessary_gate": false
+      },
+      {
+        "family": "inverse_sum_theta_2.0",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.255025,
+          "1000": 0.2505002499999999,
+          "10000": 0.2500500025,
+          "100000": 0.25000500002500003,
+          "1000000": 0.25000050000025
+        },
+        "analytic_suppression_exponent": 0.0,
+        "last_decade_fitted_exponent": 7.817257679461066e-06,
+        "clears_probability_O_one_over_T_necessary_gate": false
+      },
+      {
+        "family": "inverse_sum_theta_4.0",
+        "macro_macro_to_singleton_macro_ratios": {
+          "100": 0.065037750625,
+          "1000": 0.06275037525006247,
+          "10000": 0.06252500375025,
+          "100000": 0.06250250003750027,
+          "1000000": 0.06250025000037499
+        },
+        "analytic_suppression_exponent": 0.0,
+        "last_decade_fitted_exponent": 1.5634515359115e-05,
+        "clears_probability_O_one_over_T_necessary_gate": false
+      }
+    ],
+    "inverse_product_classification": "theta<1 fails; theta>=1 is only a necessary-gate candidate",
+    "inverse_sum_classification": "finite theta never suppresses macro-macro relative to singleton-macro by a power of T"
+  },
+  "decision": {
+    "current_record_pair_probability_kernel_is_full_DGC": false,
+    "current_quantum_birth_merge_channels_remain_CPTP_and_refoliation_covariant": true,
+    "stage_normalized_size_only_DGC_class_is_affine_pair_sum": true,
+    "strictly_positive_affine_pair_sum_class_is_anti_gelling": false,
+    "inverse_product_theta_at_least_one_is_proven_sustainable": false,
+    "inverse_product_theta_at_least_one_passes_a_necessary_anti_gel_scaling_test": true,
+    "inverse_product_family_passes_normalized_discrete_growth_DGC": false,
+    "inverse_sum_family_passes_the_necessary_anti_gel_test": false,
+    "one_local_normalized_pair_kernel_solves_both_requirements": false,
+    "escape_routes": [
+      "use covariant unnormalized local rates plus a separately justified lapse/evaluation measure",
+      "add an additive conserved normalization ledger and reclassify allowed kernels",
+      "select a whole disjoint matching in one contextual transaction",
+      "introduce a causal retirement/sink rather than suppressing mergers"
+    ],
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "finite_exact_stage_normalization_system_has_two_dimensional_solution_space": true,
+    "constant_and_pair_sum_rates_span_the_stage_normalized_solution_space": true,
+    "all_tested_affine_pair_sum_kernels_close_normalized_disjoint_cylinders": true,
+    "negative_affine_slope_is_rejected_by_unbounded_strict_positivity": true,
+    "constant_kernel_closes_the_witness_cylinder": true,
+    "pair_sum_kernel_closes_the_witness_cylinder": true,
+    "inverse_product_kernels_fail_the_normalized_witness_cylinder": true,
+    "inverse_sum_kernels_fail_the_normalized_witness_cylinder": true,
+    "existing_record_pair_kernel_fails_the_stronger_record_resolved_growth_cylinder": true,
+    "existing_record_pair_kernel_still_passes_only_the_weaker_Bell_ratio_test": true,
+    "constant_and_pair_sum_DGC_kernels_fail_the_macro_collision_suppression_gate": true,
+    "inverse_sum_family_fails_macro_collision_suppression_for_every_tested_exponent": true,
+    "inverse_product_theta_below_one_fails_the_necessary_anti_gel_gate": true,
+    "inverse_product_theta_at_least_one_clears_only_the_necessary_anti_gel_gate": true,
+    "bounded_strict_record_factor_does_not_change_the_mass_suppression_exponent": true,
+    "no_tested_scale_free_local_kernel_passes_both_normalized_DGC_and_anti_gel_gates": true,
+    "reservoir_CPTP_associativity_is_independent_of_the_pair_rate_failure": true
+  },
+  "all_tests_pass": true
+}

@@ -1,0 +1,295 @@
+{
+  "experiment": "intrinsic laminarity of causal reconvergence caps",
+  "verdict": "BARE RECONVERGENCE LAMINARITY FAIL / CONSUMING BLOCK-FOREST REPAIR PASS. Exact-two-parent closures already have nonnested overlapping pasts on five events. The symmetric witness admits no nonempty deterministic covariant laminar selector, and greedy consumption has growth-order TV 1. A durable partition of linear block handles repairs the problem: every tested merge history is laminar, disjoint merges commute, and weighted-reservoir associativity makes overlapping serializations externally identical. The ownership/consumption decoration is necessary new structure, not a theorem of bare CST.",
+  "minimal_witness": {
+    "event_names": {
+      "0": "a",
+      "1": "b",
+      "2": "c",
+      "3": "x",
+      "4": "y"
+    },
+    "hasse_edges": [
+      [
+        "a",
+        "x"
+      ],
+      [
+        "b",
+        "x"
+      ],
+      [
+        "b",
+        "y"
+      ],
+      [
+        "c",
+        "y"
+      ]
+    ],
+    "candidate_caps": {
+      "x": {
+        "Hasse_parents": [
+          "a",
+          "b"
+        ],
+        "strict_past": [
+          "a",
+          "b"
+        ]
+      },
+      "y": {
+        "Hasse_parents": [
+          "b",
+          "c"
+        ],
+        "strict_past": [
+          "b",
+          "c"
+        ]
+      }
+    },
+    "two_parent_support_conflicts": [
+      [
+        "x",
+        "y"
+      ]
+    ],
+    "strict_past_conflicts": [
+      [
+        "x",
+        "y"
+      ]
+    ],
+    "automorphism_group_size": 2,
+    "cap_exchange_automorphism": [
+      "c",
+      "b",
+      "a",
+      "y",
+      "x"
+    ],
+    "invariant_candidate_subsets": [
+      [],
+      [
+        "x",
+        "y"
+      ]
+    ],
+    "invariant_laminar_candidate_subsets": [
+      []
+    ]
+  },
+  "four_event_duplicate_consumption_control": {
+    "hasse_edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "candidate_parent_regions": {
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "regions_are_set_laminar": true,
+    "spacelike_shared_input_conflicts": [
+      [
+        2,
+        3
+      ]
+    ],
+    "both_caps_can_consume_the_same_unknown_quantum_inputs": false
+  },
+  "exhaustive_poset_census": {
+    "rows": [
+      {
+        "vertices": 1,
+        "naturally_labelled_posets": 1,
+        "posets_with_at_least_two_candidate_caps": 0,
+        "spacelike_shared_input_conflict_posets": 0,
+        "nonlaminar_two_parent_support_posets": 0,
+        "nonlaminar_strict_past_posets": 0
+      },
+      {
+        "vertices": 2,
+        "naturally_labelled_posets": 2,
+        "posets_with_at_least_two_candidate_caps": 0,
+        "spacelike_shared_input_conflict_posets": 0,
+        "nonlaminar_two_parent_support_posets": 0,
+        "nonlaminar_strict_past_posets": 0
+      },
+      {
+        "vertices": 3,
+        "naturally_labelled_posets": 7,
+        "posets_with_at_least_two_candidate_caps": 0,
+        "spacelike_shared_input_conflict_posets": 0,
+        "nonlaminar_two_parent_support_posets": 0,
+        "nonlaminar_strict_past_posets": 0
+      },
+      {
+        "vertices": 4,
+        "naturally_labelled_posets": 40,
+        "posets_with_at_least_two_candidate_caps": 1,
+        "spacelike_shared_input_conflict_posets": 1,
+        "nonlaminar_two_parent_support_posets": 0,
+        "nonlaminar_strict_past_posets": 0
+      },
+      {
+        "vertices": 5,
+        "naturally_labelled_posets": 357,
+        "posets_with_at_least_two_candidate_caps": 46,
+        "spacelike_shared_input_conflict_posets": 37,
+        "nonlaminar_two_parent_support_posets": 16,
+        "nonlaminar_strict_past_posets": 8
+      },
+      {
+        "vertices": 6,
+        "naturally_labelled_posets": 4824,
+        "posets_with_at_least_two_candidate_caps": 1383,
+        "spacelike_shared_input_conflict_posets": 1004,
+        "nonlaminar_two_parent_support_posets": 608,
+        "nonlaminar_strict_past_posets": 409
+      }
+    ],
+    "scope_note": "counts are naturally-labelled presentations and are a counterexample census, not a probability measure on causets",
+    "minimum_nonlaminar_event_count": 5,
+    "minimum_shared_input_consumption_conflict_event_count": 4
+  },
+  "immediate_admission": {
+    "greedy_order_x_then_y": {
+      "active_cap": "x"
+    },
+    "greedy_order_y_then_x": {
+      "active_cap": "y"
+    },
+    "bare_final_causet_is_the_same": true,
+    "record_resolved_growth_order_TV": "1",
+    "deferred_covariant_joint_law": {
+      "x": "1/2",
+      "y": "1/2"
+    },
+    "deferred_joint_law_is_new_contextual_dynamics": true,
+    "independent_half_coin_double_acceptance_probability": "1/4",
+    "nontrivial_immediate_deterministic_covariant_laminar_rule_exists": false
+  },
+  "consuming_partition_repair": {
+    "state": "a partition of active atomic-record blocks plus the append-only merge forest",
+    "transition": "consume two entire active blocks and publish their union",
+    "history_rows": [
+      {
+        "leaf_count": 1,
+        "ordered_consuming_merge_histories": 1,
+        "every_active_state_is_a_partition": true,
+        "every_historical_block_family_is_laminar": true,
+        "maximum_final_uniform_reservoir_residual": "0"
+      },
+      {
+        "leaf_count": 2,
+        "ordered_consuming_merge_histories": 1,
+        "every_active_state_is_a_partition": true,
+        "every_historical_block_family_is_laminar": true,
+        "maximum_final_uniform_reservoir_residual": "0"
+      },
+      {
+        "leaf_count": 3,
+        "ordered_consuming_merge_histories": 3,
+        "every_active_state_is_a_partition": true,
+        "every_historical_block_family_is_laminar": true,
+        "maximum_final_uniform_reservoir_residual": "0"
+      },
+      {
+        "leaf_count": 4,
+        "ordered_consuming_merge_histories": 18,
+        "every_active_state_is_a_partition": true,
+        "every_historical_block_family_is_laminar": true,
+        "maximum_final_uniform_reservoir_residual": "0"
+      },
+      {
+        "leaf_count": 5,
+        "ordered_consuming_merge_histories": 180,
+        "every_active_state_is_a_partition": true,
+        "every_historical_block_family_is_laminar": true,
+        "maximum_final_uniform_reservoir_residual": "0"
+      },
+      {
+        "leaf_count": 6,
+        "ordered_consuming_merge_histories": 2700,
+        "every_active_state_is_a_partition": true,
+        "every_historical_block_family_is_laminar": true,
+        "maximum_final_uniform_reservoir_residual": "0"
+      }
+    ],
+    "disjoint_merge_square_closes": true,
+    "overlapping_serializations_final_partition_equal": true,
+    "left_three_leaf_reservoir_law": {
+      "0": "1/3",
+      "1": "1/3",
+      "2": "1/3"
+    },
+    "right_three_leaf_reservoir_law": {
+      "0": "1/3",
+      "1": "1/3",
+      "2": "1/3"
+    },
+    "overlap_serialization_external_TV": "0",
+    "transition_relabeling_covariant": true,
+    "bare_CST_derives_ownership_consumption": false
+  },
+  "decision": {
+    "bare_exact_two_parent_reconvergences_are_intrinsically_laminar": false,
+    "set_laminarity_alone_prevents_duplicate_quantum_consumption": false,
+    "bare_CST_selects_a_nontrivial_covariant_immediate_cap_forest": false,
+    "deferred_contextual_conflict_resolution_is_possible": true,
+    "consuming_partition_decoration_guarantees_a_laminar_merge_forest": true,
+    "consuming_partition_rule_is_relabeling_covariant": true,
+    "disjoint_merges_are_refoliation_equivalent": true,
+    "overlapping_merges_are_physical_serializations_not_spacelike_commuting_moves": true,
+    "reservoir_external_output_is_independent_of_overlap_serialization": true,
+    "new_structure_required": "durable linear block ownership/consumption (a monotone partition-coarsening ledger)",
+    "growth_probabilities_selecting_which_legal_merge_occurs_are_derived": false,
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "four_event_duplicate_cap_witness_has_two_equal_candidate_regions": true,
+    "equal_regions_are_set_laminar_but_have_a_shared_input_consumption_conflict": true,
+    "five_event_witness_is_a_valid_finite_causet": true,
+    "witness_has_exactly_the_two_expected_two_parent_reconvergences": true,
+    "two_parent_supports_are_nonlaminar_in_the_witness": true,
+    "full_strict_past_regions_are_also_nonlaminar_in_the_witness": true,
+    "exhaustive_census_finds_no_nonlaminar_two_cap_poset_below_five_events": true,
+    "exhaustive_census_confirms_five_events_are_sufficient": true,
+    "exhaustive_census_confirms_shared_input_consumption_conflict_at_four_events": true,
+    "witness_has_an_automorphism_exchanging_the_two_candidate_caps": true,
+    "no_nonempty_deterministic_covariant_laminar_admission_exists_on_the_witness": true,
+    "greedy_consumption_reaches_the_same_bare_final_causet_in_both_orders": true,
+    "greedy_consumption_has_record_resolved_growth_order_TV_one": true,
+    "deferred_fair_joint_resolution_is_covariant_and_laminar": true,
+    "independent_local_half_coins_violate_capacity_with_probability_one_quarter": true,
+    "all_consuming_active_states_through_six_leaves_are_partitions": true,
+    "all_historical_consuming_block_families_through_six_leaves_are_laminar": true,
+    "every_consuming_merge_history_through_six_leaves_has_exact_uniform_reservoir_output": true,
+    "disjoint_consuming_merges_commute_exactly": true,
+    "overlapping_merge_proposals_are_serialized_to_the_same_final_partition": true,
+    "reservoir_associativity_erases_the_external_overlap_serialization_order": true,
+    "consuming_partition_transition_relation_is_fully_relabeling_covariant": true
+  },
+  "all_tests_pass": true
+}

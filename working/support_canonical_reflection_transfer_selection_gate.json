@@ -1,0 +1,1154 @@
+{
+  "gate": "canonical reflection-positive transfer selector",
+  "verdict": "NO EXISTING PARAMETER-FREE PRIMITIVE TRANSFER SELECTS x/q. COUNTING-METRIC REFLECTION POSITIVITY SELECTS HAAR, BUT CHOOSING THAT METRIC IS THE STATE PRINCIPLE.",
+  "target": "p=(t,(1-t)/2,(1-t)/2), x/q=(1-t)/(2t)",
+  "inherited_transfer_inventory": {
+    "history_cone": {
+      "conditioned_state_residual": "0",
+      "distinct_transported_ratios": [
+        "1/8",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "action_on_p": "identity after normalized contraction",
+      "primitive_on_diagonal_probabilities": false
+    },
+    "schedule_channel": {
+      "fixed_operator_dimensions": [
+        3
+      ],
+      "action_on_p": "identity; only off-diagonal qutrit coherences contract",
+      "primitive_on_diagonal_probabilities": false
+    },
+    "projective_top_append": {
+      "tower_gate_pass": true,
+      "action_on_old_rows": "identity while a new exchangeable row is appended",
+      "primitive_on_one_row_probabilities": false
+    },
+    "fusion_hazard": {
+      "gate_pass": true,
+      "family_parameters": "q=a(0), x=a(1)=a(2), with 0<x<sqrt(q)<1 for strict survival and retirement",
+      "fixes_numerical_hazard": false,
+      "parameter_free_transfer": false
+    },
+    "incidence_heat": {
+      "kinematically_closed": true,
+      "heat_kernel_gate_pass": false,
+      "status": "a positive primitive candidate only after choosing rates/time; rejected as the measured growth transfer"
+    },
+    "fork_join_diamond": {
+      "gate_pass": true,
+      "fixed_points": {
+        "classical_uniform": {
+          "RG_residual": 0.0,
+          "stability": "globally attracting within every tested noncopying sector"
+        },
+        "dephased_copy": {
+          "RG_residual": 0.0,
+          "stability": "isolated nonmixing endpoint"
+        }
+      },
+      "status": "uniform attraction is derived for fresh independent branch environments, not arbitrary projective correlations"
+    }
+  },
+  "named_candidate_channels": {
+    "identity_transport": {
+      "kernel": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "fixed_dimension": 3,
+      "primitive": false,
+      "derived_status": "realized by cone normalization, schedule diagonals, and ancestral row transport"
+    },
+    "reflection_twirl": {
+      "kernel": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "fixed_dimension": 2,
+      "primitive": false,
+      "derived_status": "licensed by charge conjugation averaging but fixes the whole reflection segment"
+    },
+    "Haar_reset": {
+      "kernel": [
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ]
+      ],
+      "fixed_dimension": 1,
+      "primitive": true,
+      "derived_status": "selects uniformity but implements full holonomy-translation averaging; prior gates classified this as a new state symmetry"
+    }
+  },
+  "euclidean_counting_metric_classification": {
+    "classification": "K(b,d)=((1-2b,b,b),(b,(1-b+d)/2,(1-b-d)/2),(b,(1-b-d)/2,(1-b+d)/2))",
+    "spectrum": "(1,1-3b,d)",
+    "Markov_PSD_region": "0<=b<=1/3 and 0<=d<=1-b",
+    "primitive_region": "b>0 inside the Markov_PSD region",
+    "parameter_dimension": 2,
+    "stationary_state_when_primitive": "(1/3,1/3,1/3)",
+    "maximum_exact_residual": "0",
+    "samples": [
+      {
+        "b": "1/12",
+        "odd_eigenvalue": "0",
+        "kernel": [
+          [
+            "5/6",
+            "1/12",
+            "1/12"
+          ],
+          [
+            "1/12",
+            "11/24",
+            "11/24"
+          ],
+          [
+            "1/12",
+            "11/24",
+            "11/24"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "3/4",
+          "0"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/12",
+        "odd_eigenvalue": "11/24",
+        "kernel": [
+          [
+            "5/6",
+            "1/12",
+            "1/12"
+          ],
+          [
+            "1/12",
+            "11/16",
+            "11/48"
+          ],
+          [
+            "1/12",
+            "11/48",
+            "11/16"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "3/4",
+          "11/24"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/12",
+        "odd_eigenvalue": "11/12",
+        "kernel": [
+          [
+            "5/6",
+            "1/12",
+            "1/12"
+          ],
+          [
+            "1/12",
+            "11/12",
+            "0"
+          ],
+          [
+            "1/12",
+            "0",
+            "11/12"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "3/4",
+          "11/12"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/6",
+        "odd_eigenvalue": "0",
+        "kernel": [
+          [
+            "2/3",
+            "1/6",
+            "1/6"
+          ],
+          [
+            "1/6",
+            "5/12",
+            "5/12"
+          ],
+          [
+            "1/6",
+            "5/12",
+            "5/12"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "1/2",
+          "0"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/6",
+        "odd_eigenvalue": "5/12",
+        "kernel": [
+          [
+            "2/3",
+            "1/6",
+            "1/6"
+          ],
+          [
+            "1/6",
+            "5/8",
+            "5/24"
+          ],
+          [
+            "1/6",
+            "5/24",
+            "5/8"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "1/2",
+          "5/12"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/6",
+        "odd_eigenvalue": "5/6",
+        "kernel": [
+          [
+            "2/3",
+            "1/6",
+            "1/6"
+          ],
+          [
+            "1/6",
+            "5/6",
+            "0"
+          ],
+          [
+            "1/6",
+            "0",
+            "5/6"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "1/2",
+          "5/6"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/4",
+        "odd_eigenvalue": "0",
+        "kernel": [
+          [
+            "1/2",
+            "1/4",
+            "1/4"
+          ],
+          [
+            "1/4",
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/4",
+            "3/8",
+            "3/8"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "1/4",
+          "0"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/4",
+        "odd_eigenvalue": "3/8",
+        "kernel": [
+          [
+            "1/2",
+            "1/4",
+            "1/4"
+          ],
+          [
+            "1/4",
+            "9/16",
+            "3/16"
+          ],
+          [
+            "1/4",
+            "3/16",
+            "9/16"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "1/4",
+          "3/8"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/4",
+        "odd_eigenvalue": "3/4",
+        "kernel": [
+          [
+            "1/2",
+            "1/4",
+            "1/4"
+          ],
+          [
+            "1/4",
+            "3/4",
+            "0"
+          ],
+          [
+            "1/4",
+            "0",
+            "3/4"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "1/4",
+          "3/4"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/3",
+        "odd_eigenvalue": "0",
+        "kernel": [
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "0",
+          "0"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/3",
+        "odd_eigenvalue": "1/3",
+        "kernel": [
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          [
+            "1/3",
+            "1/2",
+            "1/6"
+          ],
+          [
+            "1/3",
+            "1/6",
+            "1/2"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "0",
+          "1/3"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      },
+      {
+        "b": "1/3",
+        "odd_eigenvalue": "2/3",
+        "kernel": [
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          [
+            "1/3",
+            "2/3",
+            "0"
+          ],
+          [
+            "1/3",
+            "0",
+            "2/3"
+          ]
+        ],
+        "spectrum": [
+          "1",
+          "0",
+          "2/3"
+        ],
+        "nonnegative": true,
+        "positive_semidefinite": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "symmetry": "0",
+          "conjugation": "0",
+          "uniform_stationarity": "0"
+        }
+      }
+    ]
+  },
+  "weighted_reflection_metric_classification": {
+    "construction": "K_(pi,epsilon)=(1-epsilon)I+epsilon 1 pi",
+    "allowed_stationary_family": "pi=(t,(1-t)/2,(1-t)/2), 0<t<1",
+    "weighted_positive_form": "D_pi^(1/2) K D_pi^(-1/2)=(1-epsilon)I+epsilon |sqrt(pi)><sqrt(pi)|",
+    "interpretation": "every positive reflection state is the unique Perron state of a primitive transfer that is positive and self-adjoint in its own reflection metric",
+    "maximum_exact_residual": "0",
+    "rows": [
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "epsilon": "1/3",
+        "kernel": [
+          [
+            "11/15",
+            "2/15",
+            "2/15"
+          ],
+          [
+            "1/15",
+            "4/5",
+            "2/15"
+          ],
+          [
+            "1/15",
+            "2/15",
+            "4/5"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "2/3",
+          "2/3"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "epsilon": "1/2",
+        "kernel": [
+          [
+            "3/5",
+            "1/5",
+            "1/5"
+          ],
+          [
+            "1/10",
+            "7/10",
+            "1/5"
+          ],
+          [
+            "1/10",
+            "1/5",
+            "7/10"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "1/2",
+          "1/2"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "epsilon": "1",
+        "kernel": [
+          [
+            "1/5",
+            "2/5",
+            "2/5"
+          ],
+          [
+            "1/5",
+            "2/5",
+            "2/5"
+          ],
+          [
+            "1/5",
+            "2/5",
+            "2/5"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "0",
+          "0"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "epsilon": "1/3",
+        "kernel": [
+          [
+            "7/9",
+            "1/9",
+            "1/9"
+          ],
+          [
+            "1/9",
+            "7/9",
+            "1/9"
+          ],
+          [
+            "1/9",
+            "1/9",
+            "7/9"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "2/3",
+          "2/3"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "epsilon": "1/2",
+        "kernel": [
+          [
+            "2/3",
+            "1/6",
+            "1/6"
+          ],
+          [
+            "1/6",
+            "2/3",
+            "1/6"
+          ],
+          [
+            "1/6",
+            "1/6",
+            "2/3"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "1/2",
+          "1/2"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "epsilon": "1",
+        "kernel": [
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          [
+            "1/3",
+            "1/3",
+            "1/3"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "0",
+          "0"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "epsilon": "1/3",
+        "kernel": [
+          [
+            "5/6",
+            "1/12",
+            "1/12"
+          ],
+          [
+            "1/6",
+            "3/4",
+            "1/12"
+          ],
+          [
+            "1/6",
+            "1/12",
+            "3/4"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "2/3",
+          "2/3"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "epsilon": "1/2",
+        "kernel": [
+          [
+            "3/4",
+            "1/8",
+            "1/8"
+          ],
+          [
+            "1/4",
+            "5/8",
+            "1/8"
+          ],
+          [
+            "1/4",
+            "1/8",
+            "5/8"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "1/2",
+          "1/2"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "epsilon": "1",
+        "kernel": [
+          [
+            "1/2",
+            "1/4",
+            "1/4"
+          ],
+          [
+            "1/2",
+            "1/4",
+            "1/4"
+          ],
+          [
+            "1/2",
+            "1/4",
+            "1/4"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "0",
+          "0"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "epsilon": "1/3",
+        "kernel": [
+          [
+            "14/15",
+            "1/30",
+            "1/30"
+          ],
+          [
+            "4/15",
+            "7/10",
+            "1/30"
+          ],
+          [
+            "4/15",
+            "1/30",
+            "7/10"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "2/3",
+          "2/3"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "epsilon": "1/2",
+        "kernel": [
+          [
+            "9/10",
+            "1/20",
+            "1/20"
+          ],
+          [
+            "2/5",
+            "11/20",
+            "1/20"
+          ],
+          [
+            "2/5",
+            "1/20",
+            "11/20"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "1/2",
+          "1/2"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "epsilon": "1",
+        "kernel": [
+          [
+            "4/5",
+            "1/10",
+            "1/10"
+          ],
+          [
+            "4/5",
+            "1/10",
+            "1/10"
+          ],
+          [
+            "4/5",
+            "1/10",
+            "1/10"
+          ]
+        ],
+        "weighted_reflection_spectrum": [
+          "1",
+          "0",
+          "0"
+        ],
+        "strictly_positive": true,
+        "primitive": true,
+        "fixed_space_dimension": 1,
+        "residuals": {
+          "row_sum": "0",
+          "conjugation": "0",
+          "stationarity": "0",
+          "detailed_balance": "0"
+        }
+      }
+    ]
+  },
+  "diamond_branch_correlation_control": {
+    "join_shadow": "k=g+h mod 3",
+    "independent_rule": "P(g,h)=p(g)p(h), giving Fourier contrast s->s^2",
+    "common_latent_rule": "P(g,h)=p(g)delta_(h,g), giving k=2g=-g and hence p->p",
+    "anti_latent_rule": "P(g,h)=p(g)delta_(h,-g), giving k=0",
+    "consequence": "the diamond convolution is not a closed transfer on the one-row state unless a branch-correlation law is supplied; fresh independence is the selector",
+    "rows": [
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "independent_output": [
+          "9/25",
+          "8/25",
+          "8/25"
+        ],
+        "common_latent_output": [
+          "1/5",
+          "2/5",
+          "2/5"
+        ],
+        "anti_latent_output": [
+          "1",
+          "0",
+          "0"
+        ],
+        "independent_output_p0": "9/25",
+        "common_latent_output_p0": "1/5",
+        "anti_latent_output_p0": "1",
+        "common_latent_preserves_input": true,
+        "all_three_joints_have_same_left_marginal": true,
+        "all_three_joints_have_same_right_marginal": true,
+        "join_output_is_not_determined_by_one_row_marginal": true
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "independent_output": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "common_latent_output": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "anti_latent_output": [
+          "1",
+          "0",
+          "0"
+        ],
+        "independent_output_p0": "1/3",
+        "common_latent_output_p0": "1/3",
+        "anti_latent_output_p0": "1",
+        "common_latent_preserves_input": true,
+        "all_three_joints_have_same_left_marginal": true,
+        "all_three_joints_have_same_right_marginal": true,
+        "join_output_is_not_determined_by_one_row_marginal": true
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "independent_output": [
+          "3/8",
+          "5/16",
+          "5/16"
+        ],
+        "common_latent_output": [
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        "anti_latent_output": [
+          "1",
+          "0",
+          "0"
+        ],
+        "independent_output_p0": "3/8",
+        "common_latent_output_p0": "1/2",
+        "anti_latent_output_p0": "1",
+        "common_latent_preserves_input": true,
+        "all_three_joints_have_same_left_marginal": true,
+        "all_three_joints_have_same_right_marginal": true,
+        "join_output_is_not_determined_by_one_row_marginal": true
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "independent_output": [
+          "33/50",
+          "17/100",
+          "17/100"
+        ],
+        "common_latent_output": [
+          "4/5",
+          "1/10",
+          "1/10"
+        ],
+        "anti_latent_output": [
+          "1",
+          "0",
+          "0"
+        ],
+        "independent_output_p0": "33/50",
+        "common_latent_output_p0": "4/5",
+        "anti_latent_output_p0": "1",
+        "common_latent_preserves_input": true,
+        "all_three_joints_have_same_left_marginal": true,
+        "all_three_joints_have_same_right_marginal": true,
+        "join_output_is_not_determined_by_one_row_marginal": true
+      }
+    ]
+  },
+  "reference_state_circularity_theorem": {
+    "statement": "For every strictly positive reflection state pi and 0<epsilon<=1, K=(1-epsilon)I+epsilon 1 pi is primitive, pi-reversible, positive in the pi reflection metric, and has unique stationary state pi.",
+    "consequence": "reflection positivity and primitivity select a state only after the reflection metric/evaluation state is fixed independently",
+    "counting_metric_special_case": "pi=uniform gives x/q=1 and is equivalent here to the Haar/counting prior used by maximum record entropy"
+  },
+  "decision": {
+    "option_2_status": "closed with the current certified maps",
+    "derived_endpoint": "nonprimitive identity/reflection transport of the holonomy probabilities",
+    "conditional_endpoint": "uniform x/q=1 after adding Haar/counting reflection metric or fresh independent branch mixing",
+    "remaining_honest_choices": "adopt maximum record entropy/Haar mixing, retain the de Finetti boundary state, or introduce genuinely new dynamics that fixes both the transfer and its reflection metric independently"
+  },
+  "tests": {
+    "all_inherited_source_gates_are_read_successfully": true,
+    "history_cone_transports_multiple_ratios_without_change": true,
+    "schedule_channel_has_three_dimensional_diagonal_fixed_algebra": true,
+    "projective_top_append_is_not_primitive_on_the_ancestral_row": true,
+    "fusion_hazard_retains_free_evaluation_parameters": true,
+    "previous_incidence_heat_candidate_failed_the_growth_kernel_gate": true,
+    "euclidean_reflection_positive_family_is_two_dimensional": true,
+    "every_sampled_euclidean_kernel_is_exactly_stochastic_symmetric_and_covariant": true,
+    "every_sampled_euclidean_PSD_primitive_kernel_selects_uniformity": true,
+    "counting_metric_does_not_select_a_unique_transfer": true,
+    "every_tested_reflection_state_is_a_unique_weighted_Perron_state": true,
+    "weighted_reflection_positivity_does_not_select_x_over_q": true,
+    "identity_transport_has_three_fixed_probabilities": true,
+    "reflection_twirl_fixes_the_full_reflection_segment": true,
+    "Haar_reset_is_primitive_and_selects_uniformity": true,
+    "common_latent_diamond_join_preserves_every_tested_reflection_state": true,
+    "same_branch_marginals_can_produce_distinct_join_outputs": true,
+    "fresh_branch_independence_is_load_bearing_for_diamond_selection": true,
+    "no_existing_parameter_free_primitive_holonomy_transfer_is_derived": true,
+    "continuum_quantum_gravity_is_not_established": true
+  },
+  "all_tests_pass": true
+}

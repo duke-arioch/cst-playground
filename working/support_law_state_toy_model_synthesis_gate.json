@@ -1,0 +1,655 @@
+{
+  "gate": "law/state toy-model synthesis and prediction classification",
+  "verdict": "A CLOSED FINITE DECORATED-CST QUANTUM-CAUSAL MODEL FAMILY IS SPECIFIED, WITH AN EXACT LAW/STATE COMPATIBILITY CONE. IT IS NOT YET A QUANTUM-GRAVITY MODEL.",
+  "source_certificates": {
+    "incidence_flow": {
+      "source": "incidence_flow_kinematics.json",
+      "pass": true,
+      "certifies": "edge-first reachable sectors and local incidence-flow covariance"
+    },
+    "chain_complex": {
+      "source": "append_only_chain_complex_theorem_gate.json",
+      "pass": true,
+      "certifies": "relative-chain addition, Cech descent, and Bell-local reads"
+    },
+    "decorated_retirement_Bell": {
+      "source": "support_retirement_incidence_bell_compatibility_gate.json",
+      "pass": true,
+      "certifies": "immutable decorated archive and local state-sensitive persistence"
+    },
+    "fusion_hazard": {
+      "source": "support_z3_retirement_hazard_fusion_classification_gate.json",
+      "pass": true,
+      "certifies": "positive survival coboundary c(g,h)=a(g)a(h)/a(g+h)"
+    },
+    "retirement_sink": {
+      "source": "support_causal_retirement_sink_growth_gate.json",
+      "pass": true,
+      "certifies": "fixed-width active process, exact mass ledger, and non-gel drift"
+    },
+    "quantum_archive": {
+      "source": "support_quantum_archive_retirement_instrument_gate.json",
+      "pass": true,
+      "certifies": "CPTP immutable-archive pointer instrument and disjoint refoliation"
+    },
+    "first_cycle_state": {
+      "source": "support_first_available_incidence_evaluation_state_gate.json",
+      "pass": true,
+      "certifies": "p=(t,(1-t)/2,(1-t)/2) and fusion-state pullback"
+    },
+    "projective_state": {
+      "source": "support_parallel_top_projective_limit_state_gate.json",
+      "pass": true,
+      "certifies": "parallel-top de Finetti projective state classification"
+    },
+    "transfer_nonselection": {
+      "source": "support_canonical_reflection_transfer_selection_gate.json",
+      "pass": true,
+      "certifies": "reference-state circularity and absence of an inherited primitive selector"
+    },
+    "retained_record_measure": {
+      "source": "retained_record_quantum_measure_gate.json",
+      "pass": true,
+      "certifies": "normalized recorded measure and failure of parameter-free geometry interference"
+    },
+    "Weyl_interchanger": {
+      "source": "coherent_weyl_interchanger.json",
+      "pass": true,
+      "certifies": "finite retained-record Weyl comparison package"
+    },
+    "Yang_Baxter_obstruction": {
+      "source": "support_weyl_yang_baxter.json",
+      "pass": true,
+      "certifies": "pairwise comparison alone is insufficient on triples"
+    },
+    "associator_pentagon": {
+      "source": "support_associator_pentagon.json",
+      "pass": true,
+      "certifies": "nontrivial conjugate associator with exact pentagon"
+    },
+    "winding_scope": {
+      "source": "crown_frame_groupoid_winding_gate.json",
+      "pass": true,
+      "certifies": "orientation doublet and the still-conditional winding bridge"
+    }
+  },
+  "model_specification": {
+    "name": "minimal decorated-CST quantum-causal model family with two geometry-law variants",
+    "finite_state_at_stem": "Sigma_C=(C,a,q=B_+a,h,A,S,H_C,R), with causal stem C, immutable edge archive a, public incidence q, cycle/cut memory h, active ownership A, sink S, quantum boundary H_C, and durable records R",
+    "law_layers": [
+      {
+        "layer": "causal geometry",
+        "rule": "append a new maximal event from a past-closed precursor",
+        "input": "a declared CSG coupling sequence t_n; transitive percolation t_n=s^n is the minimal one-parameter choice",
+        "status": "model input, not selected"
+      },
+      {
+        "layer": "edge-first decoration",
+        "rule": "new Hasse edges carry F3^2 records; q=B_+a and relative chains glue additively",
+        "input": "G=F3^2",
+        "status": "conditionally minimal from odd orientation-sensitive symplectic decoration, not bare-CST theorem"
+      },
+      {
+        "layer": "local quantum process",
+        "rule": "rectangular read-local instruments retain ancestry and records; independent births compare by Weyl interchanger and triples by associator",
+        "input": "certified finite support category",
+        "status": "derived on certified supports; all-causet 2-functor open"
+      },
+      {
+        "layer": "bounded backreaction extension",
+        "rule": "constant pair selection plus survive/retire transaction on exclusive active handles; archive is immutable",
+        "input": "active width K, ownership handles, and neutral survival scale q0",
+        "status": "consistent alternative effective geometry dynamics, not derived from bare CST and not proved to be the same kernel as CSG"
+      },
+      {
+        "layer": "fusion-compatible decorated persistence",
+        "rule": "c(g,h)=a(g)a(h)/a(g+h), a=(q0,r q0,r q0)",
+        "input": "q0 from the law and r from the cosmological state",
+        "status": "form derived conditionally on bracket-independent regional caps; numerical scale/state remain free and compatible only in the exact cone"
+      }
+    ],
+    "geometry_law_variants": {
+      "passive_CSG_variant": "ordinary CSG precursor append plus the conserved quantum ledger; the unread geometry marginal remains classical",
+      "bounded_retirement_variant": "coarse active-block merge/survive/retire transactions with immutable archive and state-sensitive diagonal feedback",
+      "relationship": "the variants share ledger, locality, archive, and state interfaces; no theorem identifies the retirement process with a CSG coupling sequence"
+    },
+    "cosmological_state": {
+      "symbol": "Omega",
+      "definition": "positive projectively compatible state on the retained archive/history algebra",
+      "certified_restrictions": [
+        "parallel-top H1 sector: symmetry-invariant de Finetti mixing measure Lambda on Prob(F3^2)",
+        "one-cycle marginal: p=(t,(1-t)/2,(1-t)/2)",
+        "finite payload carrier: orbit masses mu",
+        "history presentation sector: recorded/coherent coordinate tau",
+        "orientation sector: reflection-conjugate doublet weights"
+      ],
+      "scope_warning": "these restrictions are separately certified; one all-causet Omega jointly realizing every sector has not been constructed",
+      "minimal_finite_realization": "a tensor-product state exists on the distinct certified registers, but choosing it deletes allowed cross-register correlations"
+    },
+    "bridge_choices": [
+      "faithful winding k!=0 if the faithful-winding principle is adopted; k=0 remains coherent",
+      "Haar/maximum-record-entropy state if state selection is imposed; otherwise Lambda is boundary data",
+      "fresh branch independence only if explicitly installed as dynamics"
+    ]
+  },
+  "fusion_hazard_law_state_compatibility": {
+    "state": "p=(t,(1-t)/2,(1-t)/2), r=x/q=(1-t)/(2t)",
+    "law": "a=(q0,r q0,r q0), c(g,h)=a(g)a(h)/a(g+h)",
+    "distinct_survival_values": "(q0,r q0,r^2 q0)",
+    "strict_admissibility": "0<t<1 and 0<q0<min(1,r^-2)",
+    "fixed_q0_state_bound": "t>sqrt(q0)/(2+sqrt(q0))",
+    "consequence": "law scale and cosmological ratio are jointly constrained; fixing q0 narrows but does not select the state",
+    "state_rows": [
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "strict_q0_interval": "0<q0<1/4",
+        "q0_supremum": "1/4",
+        "half_margin_q0": "1/8",
+        "survival_values_q_x_x2_over_q": [
+          "1/8",
+          "1/4",
+          "1/2"
+        ],
+        "retirement_values": [
+          "7/8",
+          "3/4",
+          "1/2"
+        ],
+        "maximum_survival": "1/2",
+        "minimum_retirement": "1/2"
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "strict_q0_interval": "0<q0<1",
+        "q0_supremum": "1",
+        "half_margin_q0": "1/2",
+        "survival_values_q_x_x2_over_q": [
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "retirement_values": [
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "maximum_survival": "1/2",
+        "minimum_retirement": "1/2"
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "strict_q0_interval": "0<q0<1",
+        "q0_supremum": "1",
+        "half_margin_q0": "1/2",
+        "survival_values_q_x_x2_over_q": [
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "retirement_values": [
+          "1/2",
+          "3/4",
+          "7/8"
+        ],
+        "maximum_survival": "1/2",
+        "minimum_retirement": "1/2"
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "strict_q0_interval": "0<q0<1",
+        "q0_supremum": "1",
+        "half_margin_q0": "1/2",
+        "survival_values_q_x_x2_over_q": [
+          "1/2",
+          "1/16",
+          "1/128"
+        ],
+        "retirement_values": [
+          "1/2",
+          "15/16",
+          "127/128"
+        ],
+        "maximum_survival": "1/2",
+        "minimum_retirement": "1/2"
+      }
+    ],
+    "fixed_q0_rows": [
+      {
+        "q0": "1/8",
+        "exact_condition": "t>sqrt(q0)/(2+sqrt(q0))",
+        "p0_lower_bound": 0.15022110482233483,
+        "maximum_x_over_q": 2.82842712474619
+      },
+      {
+        "q0": "1/4",
+        "exact_condition": "t>sqrt(q0)/(2+sqrt(q0))",
+        "p0_lower_bound": 0.2,
+        "maximum_x_over_q": 2.0
+      },
+      {
+        "q0": "1/2",
+        "exact_condition": "t>sqrt(q0)/(2+sqrt(q0))",
+        "p0_lower_bound": 0.2612038749637415,
+        "maximum_x_over_q": 1.414213562373095
+      },
+      {
+        "q0": "3/4",
+        "exact_condition": "t>sqrt(q0)/(2+sqrt(q0))",
+        "p0_lower_bound": 0.30216947925196225,
+        "maximum_x_over_q": 1.1547005383792517
+      }
+    ],
+    "cross_grid": [
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "q0": "1/8",
+        "strictly_admissible": true,
+        "maximum_survival": "1/2"
+      },
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "q0": "1/4",
+        "strictly_admissible": false,
+        "maximum_survival": "1"
+      },
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "q0": "1/2",
+        "strictly_admissible": false,
+        "maximum_survival": "2"
+      },
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "q0": "3/4",
+        "strictly_admissible": false,
+        "maximum_survival": "3"
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "q0": "1/8",
+        "strictly_admissible": true,
+        "maximum_survival": "1/8"
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "q0": "1/4",
+        "strictly_admissible": true,
+        "maximum_survival": "1/4"
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "q0": "1/2",
+        "strictly_admissible": true,
+        "maximum_survival": "1/2"
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "q0": "3/4",
+        "strictly_admissible": true,
+        "maximum_survival": "3/4"
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "q0": "1/8",
+        "strictly_admissible": true,
+        "maximum_survival": "1/8"
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "q0": "1/4",
+        "strictly_admissible": true,
+        "maximum_survival": "1/4"
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "q0": "1/2",
+        "strictly_admissible": true,
+        "maximum_survival": "1/2"
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "q0": "3/4",
+        "strictly_admissible": true,
+        "maximum_survival": "3/4"
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "q0": "1/8",
+        "strictly_admissible": true,
+        "maximum_survival": "1/8"
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "q0": "1/4",
+        "strictly_admissible": true,
+        "maximum_survival": "1/4"
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "q0": "1/2",
+        "strictly_admissible": true,
+        "maximum_survival": "1/2"
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "q0": "3/4",
+        "strictly_admissible": true,
+        "maximum_survival": "3/4"
+      }
+    ]
+  },
+  "prediction_ledger": [
+    {
+      "id": "D1",
+      "status": "derived_contract",
+      "observable": "reachable public vertex record",
+      "prediction": "q lies in Im(B_+); a legal edge change shifts both endpoint registers with the same sign",
+      "dependencies": [
+        "edge archive",
+        "unsigned incidence read"
+      ],
+      "scope": "all tested stages; algebraic edge-first rule",
+      "source": "incidence_flow_kinematics.json",
+      "falsifier": "a reachable isolated-vertex or opposite-sign neutral shift"
+    },
+    {
+      "id": "D2",
+      "status": "derived_contract",
+      "observable": "disjoint decorated transaction odds/channel",
+      "prediction": "register-disjoint operations commute and unread ancestry tensors with identity",
+      "dependencies": [
+        "register-aware read closure",
+        "immutable archive"
+      ],
+      "scope": "certified local instruments and retirement branches",
+      "source": "support_retirement_incidence_bell_compatibility_gate.json",
+      "falsifier": "nonzero disjoint Bell-odds or branch-refoliation residual"
+    },
+    {
+      "id": "D3",
+      "status": "derived_contract",
+      "observable": "retired incidence/homology record",
+      "prediction": "retirement changes active status but preserves the full archive, incidence register, and H1 memory",
+      "dependencies": [
+        "archive ontology"
+      ],
+      "scope": "bounded retirement model",
+      "source": "support_quantum_archive_retirement_instrument_gate.json",
+      "falsifier": "loss of an archived edge or changed stored cycle read"
+    },
+    {
+      "id": "D4",
+      "status": "derived_contract",
+      "observable": "regional all-survival amplitude",
+      "prediction": "bracket independence forces c(g,h)=a(g)a(h)/a(g+h)",
+      "dependencies": [
+        "regional-cap identification",
+        "strict positivity"
+      ],
+      "scope": "Z3 pair fusion",
+      "source": "support_z3_retirement_hazard_fusion_classification_gate.json",
+      "falsifier": "a positive associative survival law outside the coboundary family"
+    },
+    {
+      "id": "D5",
+      "status": "derived_contract",
+      "observable": "active mass process",
+      "prediction": "a positive retirement floor gives positive recurrence and prevents active-front gelation",
+      "dependencies": [
+        "fixed active width K",
+        "constant pair selector",
+        "rho_min>0"
+      ],
+      "scope": "bounded active-front extension",
+      "source": "support_causal_retirement_sink_growth_gate.json",
+      "falsifier": "failure of exact drift identities or unbounded active mass at positive rho_min"
+    },
+    {
+      "id": "D6",
+      "status": "derived_finite_support",
+      "observable": "comparison of legal birth orders",
+      "prediction": "Weyl interchangers are isometric/covariant and triple overlap requires the certified pentagon associator",
+      "dependencies": [
+        "certified support category",
+        "F3^2 carrier"
+      ],
+      "scope": "finite tested squares, hexagons, and pentagon",
+      "source": "coherent_weyl_interchanger.json; support_associator_pentagon.json",
+      "falsifier": "failed square/hexagon/pentagon or loss of strong positivity"
+    },
+    {
+      "id": "D7",
+      "status": "derived_finite_support",
+      "observable": "fine retained-record geometry histories",
+      "prediction": "the normalized retained-record measure has zero fine-history interference",
+      "dependencies": [
+        "orthogonal durable records"
+      ],
+      "scope": "certified microscopic quantum-measure gate",
+      "source": "retained_record_quantum_measure_gate.json",
+      "falsifier": "normalized off-diagonal fine-history decoherence functional"
+    },
+    {
+      "id": "D8",
+      "status": "derived_contract",
+      "observable": "parallel-top projective state space",
+      "prediction": "states are de Finetti mixtures; covariance/projectivity do not select x/q",
+      "dependencies": [
+        "diagonal H1 records",
+        "top exchangeability",
+        "projective deletion"
+      ],
+      "scope": "K_(N+1,3) tower",
+      "source": "support_parallel_top_projective_limit_state_gate.json",
+      "falsifier": "a narrowed one-row projective image or failure of the product section"
+    },
+    {
+      "id": "S1",
+      "status": "state_dependent",
+      "observable": "one-cycle zero-flux probability and hazard contrast",
+      "prediction": "p0=t and x/q=(1-t)/(2t) are supplied by Omega",
+      "dependencies": [
+        "one-cycle marginal of Omega"
+      ],
+      "scope": "first diamond and parallel-top restrictions",
+      "source": "support_first_available_incidence_evaluation_state_gate.json",
+      "falsifier": "not applicable without a state proposal; data can infer t"
+    },
+    {
+      "id": "S2",
+      "status": "state_dependent",
+      "observable": "multi-cycle correlations",
+      "prediction": "Lambda controls persistent correlations invisible to one-cycle marginals",
+      "dependencies": [
+        "de Finetti mixing measure Lambda"
+      ],
+      "scope": "parallel-top tower",
+      "source": "support_parallel_top_projective_limit_state_gate.json",
+      "falsifier": "observed factorization inconsistent with inferred Lambda, or vice versa"
+    },
+    {
+      "id": "S3",
+      "status": "state_dependent",
+      "observable": "decorated retirement probabilities",
+      "prediction": "survival values are (q0,r q0,r^2 q0) inside the law/state compatibility cone",
+      "dependencies": [
+        "law scale q0",
+        "state ratio r",
+        "fusion cap axiom"
+      ],
+      "scope": "fusion-compatible bounded backreaction",
+      "source": "this synthesis plus fusion classification",
+      "falsifier": "a measured pair survival outside the three-value coboundary pattern"
+    },
+    {
+      "id": "S4",
+      "status": "state_dependent",
+      "observable": "history-order interference visibility",
+      "prediction": "tau controls recorded versus coherent comparison on certified completed regions",
+      "dependencies": [
+        "history-sector marginal of Omega",
+        "record erasure/read choice"
+      ],
+      "scope": "certified history comparison carrier",
+      "source": "minimal_append_quantum_ledger_model.md",
+      "falsifier": "visibility inconsistent with the positive K_tau segment"
+    },
+    {
+      "id": "S5",
+      "status": "state_dependent",
+      "observable": "finite payload orbit frequencies",
+      "prediction": "mu supplies the invariant carrier-orbit masses",
+      "dependencies": [
+        "payload marginal of Omega"
+      ],
+      "scope": "certified 72-dimensional support carrier",
+      "source": "minimal_append_quantum_ledger_model.md",
+      "falsifier": "orbit frequencies incompatible with any positive invariant mu"
+    },
+    {
+      "id": "S6",
+      "status": "state_dependent",
+      "observable": "long-run active geometry and record activity",
+      "prediction": "state-sensitive retirement/record sectors can change stationary active-front statistics",
+      "dependencies": [
+        "Omega",
+        "q0",
+        "active-front inputs"
+      ],
+      "scope": "bounded backreaction extensions",
+      "source": "support_retirement_incidence_bell_compatibility_gate.json",
+      "falsifier": "state-independence for every nonconstant admissible local hazard"
+    },
+    {
+      "id": "C1",
+      "status": "conditional_extension",
+      "observable": "one-cycle state under Haar/maximum record entropy",
+      "prediction": "p0=1/3 and x/q=1",
+      "dependencies": [
+        "counting/Haar reference measure",
+        "no extra caliber constraints"
+      ],
+      "scope": "diagonal H1 records",
+      "source": "support_parallel_top_projective_limit_state_gate.json",
+      "falsifier": "a different entropy maximizer under the same declared prior and constraints"
+    },
+    {
+      "id": "C2",
+      "status": "conditional_extension",
+      "observable": "closed winding response",
+      "prediction": "faithful winding uses the reflection-conjugate k=+/-1 doublet",
+      "dependencies": [
+        "faithful-winding bridge principle"
+      ],
+      "scope": "classified seam/braid/ribbon sector",
+      "source": "crown_frame_groupoid_winding_gate.json",
+      "falsifier": "a nontrivial Wilson cycle invisible to every closed oriented transport despite the principle"
+    },
+    {
+      "id": "C3",
+      "status": "conditional_extension",
+      "observable": "classical causal-set distribution",
+      "prediction": "transitive percolation gives P(C->C+x)=p^m(1-p)^(|C|-varpi)",
+      "dependencies": [
+        "choice t_n=s^n"
+      ],
+      "scope": "classical geometry base law",
+      "source": "minimal_append_quantum_ledger_model.md",
+      "falsifier": "transition weights disagree after s is fixed"
+    },
+    {
+      "id": "O1",
+      "status": "open",
+      "observable": "global cosmological state",
+      "prediction": "none yet",
+      "dependencies": [
+        "all-causet projective Omega"
+      ],
+      "scope": "all decorated causets and all register sectors jointly",
+      "source": "open problem",
+      "falsifier": "construction or obstruction theorem"
+    },
+    {
+      "id": "O2",
+      "status": "open",
+      "observable": "normalized interference between distinct final unlabeled geometries",
+      "prediction": "not derived; current retained-record measure is block diagonal and coherent erasure lacks canonical normalization/gauge invariance",
+      "dependencies": [
+        "complete growth 2-functor",
+        "strongly positive decoherence functional"
+      ],
+      "scope": "quantum geometry",
+      "source": "retained_record_quantum_measure_gate.json",
+      "falsifier": "a parameter-free normalized gauge-invariant off-diagonal geometry measure"
+    },
+    {
+      "id": "O3",
+      "status": "open",
+      "observable": "continuum spacetime, dimension, metric, Einstein limit",
+      "prediction": "none",
+      "dependencies": [
+        "scaling limit",
+        "manifoldlikeness",
+        "infrared observables"
+      ],
+      "scope": "continuum quantum gravity",
+      "source": "open problem",
+      "falsifier": "a controlled continuum derivation or a no-go theorem"
+    }
+  ],
+  "prediction_status_counts": {
+    "derived_contract": 6,
+    "derived_finite_support": 2,
+    "state_dependent": 6,
+    "conditional_extension": 3,
+    "open": 3
+  },
+  "program_status": {
+    "CST_substrate": "present",
+    "conserved_decorated_growth": "present",
+    "finite_quantum_history_comparison": "present",
+    "state_sensitive_diagonal_backreaction": "present in the bounded active-front extension",
+    "parameter_free_interference_between_distinct_geometries": "absent",
+    "all_causet_quantum_growth_functor": "open",
+    "continuum_gravity": "open",
+    "accurate_label": "decorated quantum-causal process toy model with semiclassical backreaction"
+  },
+  "tests": {
+    "all_fourteen_source_certificates_match_their_declared_scope": true,
+    "every_prediction_has_a_unique_identifier": true,
+    "every_prediction_has_dependencies_scope_source_and_falsifier": true,
+    "every_prediction_uses_one_declared_status": true,
+    "no_open_claim_is_labeled_as_derived": true,
+    "derived_contracts_are_backed_by_non_open_sources": true,
+    "state_and_law_inputs_are_kept_separate_in_the_specification": true,
+    "all_causet_joint_Omega_is_explicitly_unproved": true,
+    "retained_record_geometry_interference_is_not_promoted_to_QG": true,
+    "CSG_and_retirement_are_not_spliced_into_one_unproved_kernel": true,
+    "strict_fusion_survival_has_the_exact_joint_law_state_cone": true,
+    "half_margin_construction_has_retirement_floor_one_half": true,
+    "fixed_law_scale_does_not_admit_every_cosmological_state": true,
+    "uniform_Haar_state_is_a_conditional_not_derived_prediction": true,
+    "continuum_quantum_gravity_remains_open": true
+  },
+  "all_tests_pass": true
+}

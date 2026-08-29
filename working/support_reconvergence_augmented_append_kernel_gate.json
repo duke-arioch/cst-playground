@@ -1,0 +1,502 @@
+{
+  "experiment": "minimal reconvergence-triggered augmented append/read kernel and bounded-admission obstruction",
+  "verdict": "LOCAL AUGMENTED KERNEL PASS / BOUNDED DURABLE ADMISSION NO-GO. An exact-two-Hasse-parent closure predicate and invariant newborn sigma_s give an explicit label-covariant CPTP append/read family. Proper support colors make the first overlapping record-resolved refoliation square commute exactly and generate nonzero schedule activity whenever s is not 1/3. But no nonzero exchangeable, spectator-invariant, immutable admission law can keep fixed local capacity under arbitrarily many spacelike competitors: n q<=B for all n forces q=0.",
+  "declared_model_inputs": {
+    "read_closure": "newborn precursor has exactly two maximal/Hasse-parent events",
+    "newborn_carrier": "one qutrit in sigma_s",
+    "support_color": "durable proper ternary edge color",
+    "schedule": "durable shared-past lambda in Z3",
+    "read_rule": "sharp bridge if color=lambda; fair binary record otherwise"
+  },
+  "causal_trigger": {
+    "supports": {
+      "A": [
+        0,
+        1
+      ],
+      "B": [
+        1,
+        2
+      ]
+    },
+    "final_relation_forward": [
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "final_relation_reverse": [
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "independent_birth_final_relation_residual": 0.0,
+    "trigger_relabeling_residual": 0.0,
+    "negative_control_false_trigger_count": 0
+  },
+  "append_rows": [
+    {
+      "s": 0.0,
+      "kraus_count": 2,
+      "trace_preservation_residual": 4.440892098500626e-16,
+      "rho_tensor_sigma_residual": 6.938893903907228e-18,
+      "label_covariance_residual": 8.673617379884035e-18
+    },
+    {
+      "s": 0.3333333333333333,
+      "kraus_count": 3,
+      "trace_preservation_residual": 4.440892098500626e-16,
+      "rho_tensor_sigma_residual": 2.0816681711721685e-17,
+      "label_covariance_residual": 2.42861286636753e-17
+    },
+    {
+      "s": 0.71,
+      "kraus_count": 3,
+      "trace_preservation_residual": 0.0,
+      "rho_tensor_sigma_residual": 5.204170427930421e-18,
+      "label_covariance_residual": 6.938893903907228e-18
+    },
+    {
+      "s": 1.0,
+      "kraus_count": 1,
+      "trace_preservation_residual": 1.1102230246251565e-16,
+      "rho_tensor_sigma_residual": 1.0408340855860843e-17,
+      "label_covariance_residual": 1.734723475976807e-17
+    }
+  ],
+  "read_composition": {
+    "proper_color_rows": [
+      {
+        "s": 0.0,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 9.010621302325414e-17,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.0,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 9.862626148445615e-17,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.0,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.3333333333333333,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 6.091607772020632e-17,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.3333333333333333,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 6.091607772020633e-17,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.3333333333333333,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.71,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 1.2647005444977248e-16,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.71,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 1.1769304029056017e-16,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.71,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 1.0,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 1.209753872765618e-16,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 1.0,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 1.2097538727656177e-16,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 1.0,
+        "colors": [
+          0,
+          1
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      }
+    ],
+    "same_color_rows": [
+      {
+        "s": 0.0,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 0.0541049692670065,
+        "maximum_Kraus_commutator": 0.03948813542371701
+      },
+      {
+        "s": 0.0,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.0,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.3333333333333333,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 0.025224454277292925,
+        "maximum_Kraus_commutator": 0.03948813542371701
+      },
+      {
+        "s": 0.3333333333333333,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.3333333333333333,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.71,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 0.05806608448719455,
+        "maximum_Kraus_commutator": 0.03948813542371701
+      },
+      {
+        "s": 0.71,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 0.71,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 1.0,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 0,
+        "record_resolved_trace_distance": 0.11160566475192474,
+        "maximum_Kraus_commutator": 0.03948813542371701
+      },
+      {
+        "s": 1.0,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 1,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      },
+      {
+        "s": 1.0,
+        "colors": [
+          0,
+          0
+        ],
+        "schedule": 2,
+        "record_resolved_trace_distance": 0.0,
+        "maximum_Kraus_commutator": 0.0
+      }
+    ],
+    "instrument_trace_preservation_residual": 1.1102230246251565e-15,
+    "instrument_label_covariance_residual": 4.996003610813204e-16,
+    "append_read_spectator_naturality_residual": 6.938893903907228e-18,
+    "proper_color_maximum_Kraus_commutator": 0.0,
+    "same_color_maximum_Kraus_commutator": 0.03948813542371701,
+    "proper_color_maximum_composition_distance": 1.2647005444977248e-16,
+    "same_color_maximum_composition_distance": 0.11160566475192474,
+    "joint_proper_color_transaction_swap_residual": 0.0
+  },
+  "activity_rows": [
+    {
+      "s": 0.0,
+      "bridge_expectation": -0.23570226039551592,
+      "sharp_vs_fair_D": 0.11785113019775796,
+      "D_squared_on_relevant_color": 0.013888888888888899,
+      "balanced_ternary_pair_activity_per_closure": 0.009259259259259266,
+      "visibility_exponent_per_balanced_closure": 0.004629629629629633
+    },
+    {
+      "s": 0.2,
+      "bridge_expectation": -0.11313708498984763,
+      "sharp_vs_fair_D": 0.05656854249492382,
+      "D_squared_on_relevant_color": 0.0032000000000000015,
+      "balanced_ternary_pair_activity_per_closure": 0.0021333333333333343,
+      "visibility_exponent_per_balanced_closure": 0.0010666666666666672
+    },
+    {
+      "s": 0.3333333333333333,
+      "bridge_expectation": -2.6168207644729593e-17,
+      "sharp_vs_fair_D": 1.3084103822364797e-17,
+      "D_squared_on_relevant_color": 1.7119377283442108e-34,
+      "balanced_ternary_pair_activity_per_closure": 1.1412918188961406e-34,
+      "visibility_exponent_per_balanced_closure": 5.706459094480703e-35
+    },
+    {
+      "s": 0.5,
+      "bridge_expectation": 0.17677669529663692,
+      "sharp_vs_fair_D": 0.08838834764831846,
+      "D_squared_on_relevant_color": 0.007812500000000003,
+      "balanced_ternary_pair_activity_per_closure": 0.005208333333333336,
+      "visibility_exponent_per_balanced_closure": 0.002604166666666668
+    },
+    {
+      "s": 0.71,
+      "bridge_expectation": 0.4554474777622552,
+      "sharp_vs_fair_D": 0.2277237388811276,
+      "D_squared_on_relevant_color": 0.05185810124999998,
+      "balanced_ternary_pair_activity_per_closure": 0.034572067499999984,
+      "visibility_exponent_per_balanced_closure": 0.017286033749999992
+    },
+    {
+      "s": 1.0,
+      "bridge_expectation": 0.9428090415820634,
+      "sharp_vs_fair_D": 0.4714045207910317,
+      "D_squared_on_relevant_color": 0.2222222222222222,
+      "balanced_ternary_pair_activity_per_closure": 0.14814814814814814,
+      "visibility_exponent_per_balanced_closure": 0.07407407407407407
+    }
+  ],
+  "activity_exact_formula_residual": 1.1102230246251565e-16,
+  "admission": {
+    "greedy_contention_diamond_TV": 1.0,
+    "symmetric_joint_repair_one_step_cylinder_TV": 0.5,
+    "horizon_rows": [
+      {
+        "exchangeable_competitors": 1,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 1.0
+      },
+      {
+        "exchangeable_competitors": 2,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.5
+      },
+      {
+        "exchangeable_competitors": 4,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.25
+      },
+      {
+        "exchangeable_competitors": 8,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.125
+      },
+      {
+        "exchangeable_competitors": 16,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.0625
+      },
+      {
+        "exchangeable_competitors": 32,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.03125
+      },
+      {
+        "exchangeable_competitors": 64,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.015625
+      },
+      {
+        "exchangeable_competitors": 128,
+        "capacity": 1,
+        "maximum_common_durable_acceptance_marginal": 0.0078125
+      }
+    ],
+    "positive_q_violation_horizons": {
+      "0.5": 3,
+      "0.1": 11,
+      "0.01": 101
+    },
+    "all_depth_exchangeable_durable_q": 0.0,
+    "theorem": "durability/spectator invariance fixes each candidate marginal q; exchangeability gives E[accepted]=n q; capacity B gives n q<=B for all n; therefore q=0"
+  },
+  "summary": {
+    "maximum_append_TP_residual": 4.440892098500626e-16,
+    "maximum_append_product_residual": 2.0816681711721685e-17,
+    "maximum_append_covariance_residual": 2.42861286636753e-17,
+    "maximum_read_instrument_residual": 1.1102230246251565e-15,
+    "append_read_naturality_residual": 6.938893903907228e-18,
+    "proper_color_composition_distance": 1.2647005444977248e-16,
+    "proper_color_Kraus_commutator": 0.0,
+    "same_color_composition_distance": 0.11160566475192474,
+    "same_color_Kraus_commutator": 0.03948813542371701,
+    "joint_color_covariance_residual": 0.0,
+    "activity_formula_residual": 1.1102230246251565e-16,
+    "recorded_state_activity": 1.1412918188961406e-34,
+    "coherent_state_activity": 0.14814814814814814,
+    "greedy_admission_TV": 1.0,
+    "joint_repair_cylinder_TV": 0.5
+  },
+  "decision": {
+    "minimal_local_augmented_append_read_family_exists": true,
+    "closure_predicate_is_derived_uniquely": false,
+    "newborn_state_s_is_selected": false,
+    "properly_colored_admitted_reads_are_DGC_compatible": true,
+    "bounded_nonzero_durable_admission_is_possible_with_unbounded_exchangeable_competitors": false,
+    "required_relaxation": "structural competitor bound/serialization, rewrite, unbounded ancestry, contextual whole-region admission, or physical port reference"
+  },
+  "premortem": {
+    "flags": [
+      "exact-two-parent closure is selected, not derived",
+      "sigma_s newborn preparation is selected, not derived"
+    ],
+    "caught_before_claim": "bounded incidence cannot be assumed as an innocuous ledger constraint"
+  },
+  "tests": {
+    "exact_two_parent_trigger_is_relabeling_covariant": true,
+    "independent_reconvergence_births_reach_the_same_final_causet": true,
+    "trigger_rejects_zero_one_and_three_parent_controls": true,
+    "newborn_sigma_s_append_family_is_CPTP_and_label_covariant": true,
+    "colored_bridge_read_instruments_are_CPTP_and_label_covariant": true,
+    "read_then_unrelated_append_equals_append_then_read_outcome_by_outcome": true,
+    "proper_colors_make_overlapping_record_resolved_reads_refoliation_covariant": true,
+    "proper_color_refoliation_is_an_all_state_Kraus_identity": true,
+    "same_color_overlapping_negative_control_detects_order_dependence": true,
+    "same_color_negative_control_has_noncommuting_Kraus_maps": true,
+    "joint_proper_color_transaction_is_exchange_covariant": true,
+    "single_closure_activity_matches_exact_sigma_s_formula": true,
+    "recorded_s_one_third_is_activity_dark": true,
+    "coherent_s_one_has_positive_balanced_activity_rate_four_over_27": true,
+    "greedy_bounded_admission_fails_the_minimal_contention_diamond": true,
+    "symmetric_final_repair_breaks_the_one_step_durable_cylinder": true,
+    "all_depth_exchangeable_durable_bounded_admission_is_trivial": true
+  },
+  "all_tests_pass": true
+}

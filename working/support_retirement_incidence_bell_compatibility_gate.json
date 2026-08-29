@@ -1,0 +1,266 @@
+{
+  "experiment": "retirement / Z3 incidence-homology / register-aware Bell compatibility",
+  "verdict": "RETIREMENT IS COMPATIBLE WITH THE Z3 INCIDENCE/HOMOLOGY CORE, AND IT OPENS A NONTRIVIAL LOCAL BACKREACTION CHANNEL. When geometry and decorations live in the immutable archive, retirement changes only eligibility: unsigned incidence-image registers, oriented H1 records, and reduced-H0 cut flux are retained and restored exactly on a later read. A conjugation-covariant local Z3 boundary value may control the retirement hazard without changing pair selection. Disjoint incidence shifts leave that hazard invariant, every branch-resolved disjoint square commutes, unread neutral cycles factor with identity, and any positive hazard floor inherits the non-gel drift bounds. Projecting the ledger onto active handles fails sharply: it changes two thirds of diamond vertex registers and erases its H1 cycle. The remaining freedom is dynamical, not consistency: CST does not yet select the function rho(g) or its scale.",
+  "immutable_archive_ledger": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "retired_edge": 3,
+    "archive_oriented_rank": 3,
+    "archive_unsigned_rank": 3,
+    "archive_H1_dimension": 1,
+    "archive_unsigned_cokernel_dimension": 1,
+    "archive_unsigned_kernel_dimension": 1,
+    "cycle_basis": [
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "active_projection_edge_count": 3,
+    "active_projection_oriented_rank": 3,
+    "active_projection_H1_dimension": 0,
+    "active_projection_unsigned_cokernel_dimension": 1,
+    "decoration_count": 81,
+    "archive_vertex_register_maximum_retirement_residual": 0,
+    "active_projection_vertex_register_change_count": 54,
+    "active_projection_vertex_register_change_fraction": "2/3",
+    "visible_active_edge_records": 27,
+    "visible_records_with_all_three_possible_archive_holonomies": 27,
+    "forgotten_edge_conditional_holonomy_ambiguity": 3,
+    "forgotten_edge_information_bits": 1.584962500721156,
+    "exact_archive_reactivation_residual": 0,
+    "one_edge_H1_dimension": 0,
+    "one_edge_unsigned_cokernel_dimension": 3,
+    "classification_warning": "unsigned coker(B) and oriented graph H1 are distinct conserved ledgers"
+  },
+  "incidence_flow_status_commutation": {
+    "tested_disjoint_flow_retirement_squares": 1944,
+    "maximum_decoration_commutator_residual": 0,
+    "maximum_vertex_register_commutator_residual": 0,
+    "same_edge_scope": "a flow on a retired edge is not an enabled active move; no commutation claim is made for overlapping operations"
+  },
+  "local_Z3_retirement_hazard": {
+    "hazard": {
+      "0": "1/5",
+      "1": "1/3",
+      "2": "1/3"
+    },
+    "charge_conjugation_residual": "0",
+    "minimum_hazard": "1/5",
+    "maximum_hazard": "1/3",
+    "disjoint_incidence_shift_comparisons": 324,
+    "maximum_disjoint_hazard_residual": "0",
+    "overlap_incidence_shift_comparisons": 324,
+    "overlap_hazard_changed_fraction": "2/3",
+    "tested_disjoint_outcome_branch_squares": 81,
+    "maximum_disjoint_branch_product_residual": "0",
+    "constant_pair_selector_normalization": "binom(K,2), unchanged by every fixed-width survive/retire branch",
+    "interpretation": "the decoration backreacts on causal persistence, not pair competition"
+  },
+  "register_aware_Bell_gate": {
+    "allowed_rows": [
+      [
+        0,
+        0,
+        "1/5",
+        "1/4"
+      ],
+      [
+        0,
+        1,
+        "1/5",
+        "1/4"
+      ],
+      [
+        0,
+        2,
+        "1/5",
+        "1/4"
+      ],
+      [
+        1,
+        0,
+        "1/3",
+        "1/2"
+      ],
+      [
+        1,
+        1,
+        "1/3",
+        "1/2"
+      ],
+      [
+        1,
+        2,
+        "1/3",
+        "1/2"
+      ],
+      [
+        2,
+        0,
+        "1/3",
+        "1/2"
+      ],
+      [
+        2,
+        1,
+        "1/3",
+        "1/2"
+      ],
+      [
+        2,
+        2,
+        "1/3",
+        "1/2"
+      ]
+    ],
+    "maximum_unread_neutral_cycle_Bell_odds_residual": "0",
+    "allowed_effect_factorization": "E_retire=sum_g rho(g)|g><g| tensor I_neutral_cycle; E_survive=I-E_retire",
+    "forbidden_rows": [
+      [
+        0,
+        0,
+        "1/5",
+        "1/4"
+      ],
+      [
+        0,
+        1,
+        "1/10",
+        "1/9"
+      ],
+      [
+        0,
+        2,
+        "1/10",
+        "1/9"
+      ],
+      [
+        1,
+        0,
+        "1/3",
+        "1/2"
+      ],
+      [
+        1,
+        1,
+        "1/6",
+        "1/5"
+      ],
+      [
+        1,
+        2,
+        "1/6",
+        "1/5"
+      ],
+      [
+        2,
+        0,
+        "1/3",
+        "1/2"
+      ],
+      [
+        2,
+        1,
+        "1/6",
+        "1/5"
+      ],
+      [
+        2,
+        2,
+        "1/6",
+        "1/5"
+      ]
+    ],
+    "forbidden_effects_remain_positive_and_normalized": true,
+    "forbidden_unread_cycle_factorization_residual": "1/6",
+    "forbidden_unread_cycle_Bell_odds_shift": "3/10",
+    "register_aware_rule": "local boundary/cut flux may change rho when declared in the cap read; boundary-neutral archive cycles are transported with identity"
+  },
+  "state_dependent_hazard_infrared_bound": {
+    "minimum_hazard": "1/5",
+    "tested_pair_state_read_cases": 809250,
+    "maximum_retire_minus_survive_M2_delta": -7,
+    "maximum_retire_minus_survive_Q_delta": -3,
+    "constant_rho_min_upper_bound_violations": 0,
+    "all_mass_M2_sign_proof": "with U=n+m and K>=3, M>=U+1; Delta_retire(M^2)-Delta_survive(M^2)=2M(1-U)+(U-2)^2-1 <= 5-4U-U^2 < 0 for U>=2",
+    "all_mass_Q_sign_proof": "Delta_retire(Q)-Delta_survive(Q)=1-(n+m)^2<0",
+    "mass_drift_upper_bound": "E[Delta M|S] <= 1+rho_min-(2 rho_min/K)M",
+    "mass_square_and_Q_bound": "pointwise retire-minus-survive increments are negative, so replacing rho(g) by rho_min gives an upper drift bound",
+    "stationary_mean_mass_upper_scale": "K(1+rho_min)/(2rho_min)=3K for rho_min=1/5",
+    "conclusion": "the positive local hazard deformation retains the previous Foster-Lyapunov non-gel bounds"
+  },
+  "inherited_gate_cross_checks": {
+    "incidence_flow_all_gates_pass": true,
+    "incidence_flow_stage_4_closure_fraction": 1.0,
+    "neutral_flow_stage_4_closure_fraction": 0.0,
+    "single_vertex_stage_4_closure_fraction": 0.0,
+    "cut_flux_all_checks_pass": true,
+    "cut_flux_conditioned_CP_residual": 4.8849813083558866e-15,
+    "cut_flux_conditioned_covariance_residual": 2.478893377259149e-17,
+    "coherent_flux_erasure_Bell_shift": 1.0000000000000027,
+    "reactivation_rule": "restoring an archived attachment into a cap read restores its reduced-H0 cut flux as an orthogonal sector; pointer-only coherent erasure is forbidden"
+  },
+  "decision": {
+    "retirement_preserves_incidence_image_kinematics": true,
+    "retirement_preserves_H1_and_cut_flux_memory": true,
+    "active_only_decoration_ledger_is_consistent": false,
+    "local_decoration_dependent_retirement_is_DGC_compatible": true,
+    "local_decoration_dependent_retirement_is_Bell_compatible": true,
+    "unread_global_homology_dependent_retirement_is_Bell_compatible": false,
+    "positive_local_hazard_floor_preserves_non_gel_control": true,
+    "new_structural_connection": "decorations may govern causal persistence/retirement while the normalized pair selector remains constant",
+    "hazard_function_is_selected": false,
+    "next_gate": "classify rho(g) from Z3 covariance, reflection/charge conjugation, composition under block fusion, and boundary-state/evaluation consistency",
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "diamond_archive_has_one_H1_and_one_unsigned_cokernel_dimension": true,
+    "retirement_status_does_not_change_archive_vertex_registers": true,
+    "active_projection_wrongly_changes_vertex_registers_on_two_thirds_of_decorations": true,
+    "active_projection_wrongly_erases_the_diamond_H1_cycle": true,
+    "forgetting_the_retired_edge_leaves_all_three_holonomies_ambiguous": true,
+    "archive_backed_read_reactivation_restores_the_exact_decoration": true,
+    "unsigned_cokernel_and_oriented_H1_are_kept_distinct": true,
+    "disjoint_incidence_flows_and_retirement_status_maps_commute": true,
+    "local_Z3_retirement_hazard_is_charge_conjugation_covariant": true,
+    "disjoint_incidence_shifts_cannot_change_the_local_hazard": true,
+    "overlapping_incidence_shifts_can_change_the_local_hazard": true,
+    "all_local_hazard_disjoint_outcome_branches_commute": true,
+    "unread_boundary_neutral_cycles_preserve_retirement_Bell_odds": true,
+    "forbidden_hidden_cycle_coupling_is_positive_normalized_but_Bell_nonlocal": true,
+    "positive_hazard_floor_retains_M2_and_Q_drift_upper_bounds": true,
+    "retirement_is_strictly_more_stabilizing_than_survival_for_M2_and_Q": true,
+    "inherited_incidence_flow_closure_still_passes": true,
+    "inherited_reduced_H0_cut_flux_conditioned_Bell_gate_still_passes": true,
+    "coherent_cut_flux_erasure_remains_a_reactivation_falsifier": true,
+    "decorations_backreact_through_local_persistence_not_pair_selection": true,
+    "hazard_function_and_rho_scale_are_not_derived": true,
+    "continuum_quantum_gravity_is_not_established": true
+  },
+  "all_tests_pass": true
+}

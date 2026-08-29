@@ -1,0 +1,421 @@
+{
+  "gate": "parallel-top projective-limit incidence-state classification",
+  "verdict": "PROJECTIVE CONSISTENCY CLASSIFIES BUT DOES NOT SELECT THE STATE RATIO; MAXIMUM RECORD ENTROPY CONDITIONALLY SELECTS x/q=1",
+  "scope": "diagonal positive H1-record states on the one-bottom/three-middle/N-top tower, invariant under actual causal automorphisms and charge conjugation",
+  "derived_structure": {
+    "causet_family": "C_N: one bottom, three middles, N incomparable tops above every middle",
+    "Hasse_graph": "K_(N+1,3)",
+    "H1": "F3^(2N)",
+    "row_alphabet": "X=F3^2",
+    "causal_action": "S_N permutes rows; S3 acts diagonally by the certified theta representation",
+    "charge_conjugation": "global row negation"
+  },
+  "explicit_projective_assumption": "deleting/marginalizing any newest parallel top returns the ancestral state",
+  "incidence_controls": [
+    {
+      "top_count": 1,
+      "vertices": 5,
+      "edges": 6,
+      "boundary_rank": 4,
+      "H1_dimension": 2,
+      "displayed_cycle_count": 2,
+      "displayed_cycle_rank": 2,
+      "cycle_boundary_residual": 0
+    },
+    {
+      "top_count": 2,
+      "vertices": 6,
+      "edges": 9,
+      "boundary_rank": 5,
+      "H1_dimension": 4,
+      "displayed_cycle_count": 4,
+      "displayed_cycle_rank": 4,
+      "cycle_boundary_residual": 0
+    },
+    {
+      "top_count": 3,
+      "vertices": 7,
+      "edges": 12,
+      "boundary_rank": 6,
+      "H1_dimension": 6,
+      "displayed_cycle_count": 6,
+      "displayed_cycle_rank": 6,
+      "cycle_boundary_residual": 0
+    },
+    {
+      "top_count": 4,
+      "vertices": 8,
+      "edges": 15,
+      "boundary_rank": 7,
+      "H1_dimension": 8,
+      "displayed_cycle_count": 8,
+      "displayed_cycle_rank": 8,
+      "cycle_boundary_residual": 0
+    },
+    {
+      "top_count": 5,
+      "vertices": 9,
+      "edges": 18,
+      "boundary_rank": 8,
+      "H1_dimension": 10,
+      "displayed_cycle_count": 10,
+      "displayed_cycle_rank": 10,
+      "cycle_boundary_residual": 0
+    }
+  ],
+  "finite_orbit_census": [
+    {
+      "top_count": 1,
+      "record_count": 9,
+      "expected_action_count": 12,
+      "listed_action_count": 12,
+      "orbit_count": 3,
+      "orbit_sizes": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "top_count": 2,
+      "record_count": 81,
+      "expected_action_count": 24,
+      "listed_action_count": 24,
+      "orbit_count": 10,
+      "orbit_sizes": [
+        1,
+        2,
+        2,
+        4,
+        6,
+        6,
+        12,
+        12,
+        12,
+        24
+      ]
+    },
+    {
+      "top_count": 3,
+      "record_count": 729,
+      "expected_action_count": 72,
+      "listed_action_count": 72,
+      "orbit_count": 26,
+      "orbit_sizes": [
+        1,
+        2,
+        6,
+        6,
+        6,
+        6,
+        6,
+        12,
+        18,
+        18,
+        18,
+        18,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "top_count": 4,
+      "record_count": 6561,
+      "expected_action_count": 288,
+      "listed_action_count": 288,
+      "orbit_count": 66,
+      "orbit_sizes": [
+        1,
+        2,
+        6,
+        6,
+        8,
+        8,
+        8,
+        12,
+        12,
+        18,
+        24,
+        24,
+        24,
+        24,
+        36,
+        36,
+        36,
+        36,
+        48,
+        48,
+        48,
+        48,
+        48,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        96,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        144,
+        288,
+        288,
+        288,
+        288,
+        288
+      ]
+    }
+  ],
+  "one_row_classification": {
+    "orbits": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    ],
+    "rows": [
+      {
+        "orbit": 0,
+        "representative": [
+          0,
+          0
+        ],
+        "size": 1,
+        "p0": "1",
+        "members": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "orbit": 1,
+        "representative": [
+          0,
+          1
+        ],
+        "size": 6,
+        "p0": "1/3",
+        "members": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "orbit": 2,
+        "representative": [
+          1,
+          2
+        ],
+        "size": 2,
+        "p0": "0",
+        "members": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    "orbit_sizes": [
+      1,
+      6,
+      2
+    ],
+    "affine_dimension": 2,
+    "p0_hull": [
+      "0",
+      "1"
+    ]
+  },
+  "constructive_towers": {
+    "rows": [
+      {
+        "p0": "1/5",
+        "x_over_q": "2",
+        "iid_two_row_equality_probability": "9/25",
+        "common_latent_two_row_equality_probability": "1",
+        "correlation_witness_gap": "16/25",
+        "full_support_one_row_minimum_probability": "1/20"
+      },
+      {
+        "p0": "1/3",
+        "x_over_q": "1",
+        "iid_two_row_equality_probability": "1/3",
+        "common_latent_two_row_equality_probability": "1",
+        "correlation_witness_gap": "2/3",
+        "full_support_one_row_minimum_probability": "1/12"
+      },
+      {
+        "p0": "1/2",
+        "x_over_q": "1/2",
+        "iid_two_row_equality_probability": "3/8",
+        "common_latent_two_row_equality_probability": "1",
+        "correlation_witness_gap": "5/8",
+        "full_support_one_row_minimum_probability": "1/16"
+      },
+      {
+        "p0": "4/5",
+        "x_over_q": "1/8",
+        "iid_two_row_equality_probability": "33/50",
+        "common_latent_two_row_equality_probability": "1",
+        "correlation_witness_gap": "17/50",
+        "full_support_one_row_minimum_probability": "1/40"
+      }
+    ],
+    "maximum_normalization_residual": "0",
+    "maximum_projective_residual": "0",
+    "maximum_invariance_residual": "0",
+    "minimum_full_support_probability_through_four_tops": "1/2560000"
+  },
+  "de_Finetti_classification": {
+    "theorem": "Every projectively consistent S_N-invariant diagonal tower is a unique mixture integral mu^tensorN dLambda(mu) over probability laws mu on X.",
+    "causal_symmetry_condition": "Lambda must be invariant under the induced finite S3 x conjugation action on Delta(X).",
+    "extreme_invariant_towers": "uniform finite-symmetry-orbit averages of iid laws; iid invariant laws are the singleton-orbit cases",
+    "consequence": "x/q is a coordinate of the projective state family, while the mixing law stores persistent relational correlations"
+  },
+  "entropy_audit": {
+    "K33_uniform_record_count": 81,
+    "K33_uniform_first_coordinate_zero_count": 27,
+    "K33_uniform_p0": "1/3",
+    "K33_uniform_x_over_q": "1",
+    "finite_unique_max_entropy": "H(P_N)<=log(9^N)=N log 9, equality iff P_N is uniform",
+    "projective_max_entropy_rate": "h<=log 9, equality iff the row process is iid uniform",
+    "selected_row_law": "mu(g,h)=1/9",
+    "principle_scope": "conditional on Shannon entropy relative to counting/Haar measure over diagonal H1 records, with no additional dynamical constraints",
+    "terminology": "maximum record entropy; it is the zero-extra-constraint specialization of maximum caliber, not yet a path-caliber derivation"
+  },
+  "composition_marginalization_dichotomy": {
+    "law_side": "growth/intertwiner maps obey nonlinear composition/coherence equations, which can isolate parameters",
+    "state_side": "diagonal states obey affine restriction and projective marginalization; in this tower explicit sections mu -> mu^tensorN preserve every invariant one-row state",
+    "qualified_claim": "This is a theorem for the certified incidence tower, not the universal assertion that every compatible family of state marginals always has a global extension."
+  },
+  "tests": {
+    "parallel_top_tower_has_H1_dimension_two_N": true,
+    "displayed_cycles_are_closed_independent_and_complete": true,
+    "actual_one_row_causal_conjugation_orbits_have_sizes_one_six_two": true,
+    "one_row_invariant_states_span_full_p0_interval": true,
+    "N2_census_reproduces_K33_ten_orbits": true,
+    "finite_censuses_exhaust_every_record": true,
+    "iid_and_common_latent_towers_normalize_exactly": true,
+    "iid_and_common_latent_towers_are_projectively_consistent": true,
+    "constructive_towers_are_exactly_causal_and_conjugation_invariant": true,
+    "strict_full_support_projective_towers_exist_for_tested_interior_ratios": true,
+    "same_marginal_projective_towers_retain_nonzero_correlation_freedom": true,
+    "uniform_K33_arithmetic_gives_p0_one_third": true,
+    "uniform_K33_arithmetic_gives_x_over_q_one": true,
+    "projective_limit_does_not_select_x_over_q": true,
+    "maximum_record_entropy_selects_x_over_q_one_conditionally": true,
+    "projectivity_is_not_claimed_as_a_CST_axiom": true,
+    "maximum_entropy_is_not_claimed_as_derived_dynamics": true,
+    "off_diagonal_quantum_state_classification_is_not_established": true,
+    "all_causet_global_state_is_not_established": true,
+    "continuum_quantum_gravity_is_not_established": true
+  },
+  "all_tests_pass": true
+}

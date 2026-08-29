@@ -1,0 +1,241 @@
+{
+  "experiment": "quantum archive active-pointer retirement instrument",
+  "verdict": "QUANTUM RETIREMENT SINK LIFT PASSES AS AN EXTERNAL POINTER-ARCHIVE INSTRUMENT. A direct-sum CPTP flag instrument leaves every arbitrary correlated microscopic carrier in an immutable archive, appends fresh birth carriers, and changes only which archived carrier is the active read. The survival read is exactly the weighted-reservoir channel. All nine disjoint survive-left/survive-right/retire branches commute record by record, and overlapping survival caps are associative on the external current-pointer CQ channel. The limitation is exact and unchanged from the reservoir theorem: durable binary selector transcripts are bracketing-dependent, so full-log associativity does not hold unless those internal choices are outside the cap read.",
+  "construction": {
+    "microscopic_quantum_state": "immutable correlated archive of every born carrier",
+    "active_block_state": "classical pointer law into its archive plus additive block mass",
+    "survival": "union archives, select left/right current pointer with n/(n+m), m/(n+m), append one singleton carrier",
+    "retirement": "clear the merged lineage pointer, retain both archives in the sink, append two singleton carriers",
+    "instrument": "direct sum of survive-left, survive-right, retire CP branches; pointer probabilities are carrier-state independent",
+    "no_cloning": "the selected carrier is a read/pointer, never a tensor copy of an unknown state"
+  },
+  "CPTP_archive_instrument": {
+    "carrier_dimension": 2,
+    "archive_carrier_count": 3,
+    "left_mass": 2,
+    "right_mass": 5,
+    "rho": "1/4",
+    "branch_weights": {
+      "survive_left": "3/14",
+      "survive_right": "15/28",
+      "retire": "1/4"
+    },
+    "branch_weight_sum_residual": 0.0,
+    "kraus_completeness_residual": 0.0,
+    "choi_minimum_eigenvalue": -9.356637808289418e-16,
+    "choi_rank": 3,
+    "output_trace_residual": 0.0,
+    "output_minimum_eigenvalue": 0.0001835068736854393,
+    "maximum_branch_archive_residual": 2.7755575615628914e-17,
+    "unread_archive_state_residual": 2.7755575615628914e-17,
+    "survival_old_archive_after_birth_trace_residual": 5.551115123125783e-17,
+    "retirement_old_archive_after_birth_trace_residual": 5.551115123125783e-17,
+    "input_carrier_count": 3,
+    "survival_output_carrier_count": 4,
+    "retirement_output_carrier_count": 5,
+    "arbitrary_spectator_correlation_preserved": true,
+    "instrument_formula": "K_flag=sqrt(p_flag)|flag> tensor I_archive; singleton preparation follows in each direct-sum sector"
+  },
+  "active_read_and_no_cloning": {
+    "carrier_dimension": 3,
+    "block_masses": [
+      3,
+      7
+    ],
+    "pointer_law": {
+      "left": "3/10",
+      "right": "7/10"
+    },
+    "weighted_reservoir_active_read_residual": 5.551115123125783e-17,
+    "active_read_trace_residual": 2.220446049250313e-16,
+    "active_read_minimum_eigenvalue": 0.24726979583511713,
+    "valid_pointer_archive_channel_linearity_residual": 1.3877787807814457e-17,
+    "rejected_archive_tensor_active_copy_nonlinearity_residual": 0.003131449917036716,
+    "no_broadcasting_resolution": "the active carrier is a classical pointer/read into one archive, not a second quantum output tensor factor"
+  },
+  "disjoint_branch_refoliation": {
+    "rho": "1/4",
+    "e_masses": [
+      2,
+      3
+    ],
+    "f_masses": [
+      5,
+      7
+    ],
+    "branch_count": 9,
+    "branch_rows": [
+      {
+        "outcome_e": "survive",
+        "selector_e": "left",
+        "outcome_f": "survive",
+        "selector_f": "left",
+        "probability": "3/32",
+        "birth_carriers": 2,
+        "final_carrier_count": 6
+      },
+      {
+        "outcome_e": "survive",
+        "selector_e": "left",
+        "outcome_f": "survive",
+        "selector_f": "right",
+        "probability": "21/160",
+        "birth_carriers": 2,
+        "final_carrier_count": 6
+      },
+      {
+        "outcome_e": "survive",
+        "selector_e": "left",
+        "outcome_f": "retire",
+        "selector_f": null,
+        "probability": "3/40",
+        "birth_carriers": 3,
+        "final_carrier_count": 7
+      },
+      {
+        "outcome_e": "survive",
+        "selector_e": "right",
+        "outcome_f": "survive",
+        "selector_f": "left",
+        "probability": "9/64",
+        "birth_carriers": 2,
+        "final_carrier_count": 6
+      },
+      {
+        "outcome_e": "survive",
+        "selector_e": "right",
+        "outcome_f": "survive",
+        "selector_f": "right",
+        "probability": "63/320",
+        "birth_carriers": 2,
+        "final_carrier_count": 6
+      },
+      {
+        "outcome_e": "survive",
+        "selector_e": "right",
+        "outcome_f": "retire",
+        "selector_f": null,
+        "probability": "9/80",
+        "birth_carriers": 3,
+        "final_carrier_count": 7
+      },
+      {
+        "outcome_e": "retire",
+        "selector_e": null,
+        "outcome_f": "survive",
+        "selector_f": "left",
+        "probability": "5/64",
+        "birth_carriers": 3,
+        "final_carrier_count": 7
+      },
+      {
+        "outcome_e": "retire",
+        "selector_e": null,
+        "outcome_f": "survive",
+        "selector_f": "right",
+        "probability": "7/64",
+        "birth_carriers": 3,
+        "final_carrier_count": 7
+      },
+      {
+        "outcome_e": "retire",
+        "selector_e": null,
+        "outcome_f": "retire",
+        "selector_f": null,
+        "probability": "1/16",
+        "birth_carriers": 4,
+        "final_carrier_count": 8
+      }
+    ],
+    "joint_record_total_variation": "0",
+    "maximum_record_resolved_quantum_residual": 0.0,
+    "maximum_old_archive_state_residual": 5.551115123125783e-17,
+    "constant_selector_normalized_growth_residual_inherited_from_classical_gate": 0.0,
+    "arbitrary_four_carrier_correlation_preserved": true
+  },
+  "overlap_associativity": {
+    "block_sizes": [
+      2,
+      3,
+      5
+    ],
+    "left_pointer_law": {
+      "a": "1/5",
+      "b": "3/10",
+      "c": "1/2"
+    },
+    "right_pointer_law": {
+      "a": "1/5",
+      "b": "3/10",
+      "c": "1/2"
+    },
+    "direct_pointer_law": {
+      "a": "1/5",
+      "b": "3/10",
+      "c": "1/2"
+    },
+    "left_final_mass": 10,
+    "right_final_mass": 10,
+    "pointer_law_left_right_TV": "0",
+    "pointer_law_left_direct_TV": "0",
+    "pointer_law_right_direct_TV": "0",
+    "external_pointer_archive_CQ_residual": 0.0,
+    "active_quantum_read_left_right_residual": 0.0,
+    "active_quantum_read_left_direct_residual": 0.0,
+    "immutable_archive_left_right_residual": 0.0,
+    "durable_selector_transcript_left": {
+      "('a', 'a')": "1/5",
+      "('a', 'c')": "1/5",
+      "('b', 'b')": "3/10",
+      "('b', 'c')": "3/10"
+    },
+    "durable_selector_transcript_right": {
+      "('b', 'a')": "3/40",
+      "('b', 'b')": "3/10",
+      "('c', 'a')": "1/8",
+      "('c', 'c')": "1/2"
+    },
+    "durable_selector_transcript_TV": "7/10",
+    "minimum_transcript_TV_sizes_1_to_5": "2/7",
+    "maximum_transcript_TV_sizes_1_to_5": "10/11",
+    "scope": "external current-pointer cap is associative; the full binary selector transcript is a bracketing-resolved physical history unless declared unread/internal"
+  },
+  "decision": {
+    "arbitrary_correlated_quantum_sink_lift_exists": true,
+    "old_quantum_information_is_deleted": false,
+    "weighted_reservoir_active_read_is_recovered": true,
+    "disjoint_branch_resolved_cap_covariance": true,
+    "overlap_external_pointer_cap_covariance": true,
+    "full_durable_selector_transcript_covariance": false,
+    "required_read_rule": "cap covariance compares current active pointer plus immutable archive; internal selector transcript is hidden/internal or labels a distinct physical history",
+    "retirement_probability_is_derived": false,
+    "fixed_frontier_replacement_is_derived": false,
+    "next_gate": "test whether the pointer/archive read rule is compatible with Bell causality and the existing Z3 incidence/homology decoration under retirement",
+    "continuum_quantum_gravity_is_established": false
+  },
+  "tests": {
+    "instrument_branch_weights_sum_to_one": true,
+    "direct_sum_flag_instrument_is_trace_preserving": true,
+    "direct_sum_flag_instrument_has_positive_Choi_matrix": true,
+    "instrument_output_is_positive_and_normalized": true,
+    "every_branch_preserves_the_arbitrary_correlated_archive": true,
+    "unread_instrument_preserves_the_archive_exactly": true,
+    "survival_appends_one_carrier_without_changing_old_archive": true,
+    "retirement_appends_two_carriers_without_changing_old_archive": true,
+    "active_pointer_read_reproduces_weighted_reservoir_channel": true,
+    "active_pointer_read_is_a_valid_density_matrix": true,
+    "pointer_archive_channel_is_convex_linear": true,
+    "naive_archive_tensor_active_copy_is_rejected_as_nonlinear": true,
+    "all_nine_disjoint_quantum_outcome_branches_have_order_independent_records": true,
+    "all_nine_disjoint_quantum_outcome_branches_refoliate_exactly": true,
+    "disjoint_transactions_preserve_arbitrary_four_carrier_correlations": true,
+    "external_overlapping_current_pointer_channel_is_associative": true,
+    "external_active_quantum_read_is_associative_on_correlated_input": true,
+    "durable_internal_selector_transcript_is_not_associative": true,
+    "cap_covariance_scope_is_explicitly_external_not_full_transcript": true,
+    "constant_growth_selector_DGC_result_is_preserved": true,
+    "rho_and_pointer_archive_are_model_inputs_not_bare_CST_theorems": true,
+    "continuum_quantum_gravity_is_not_established": true
+  },
+  "all_tests_pass": true
+}
