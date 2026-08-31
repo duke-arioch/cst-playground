@@ -1,0 +1,138 @@
+{
+  "gate": "public-holonomy publication uniqueness theorem",
+  "verdict": "Conditional on the existence of a sharp faithful nondemolition public record, its measurement channel is uniquely the H^1-basis dephasing conditional expectation. With minimum pointer capacity, every pure dilation is the controlled copy up to a pointer unitary and sector phases; strict affine covariance removes nonconstant phases. For a rank-r birth the fresh pointer requires exactly r trits. Probability-level Bell locality is insufficient: an outcome-dependent spectator unitary has the same sharp local effects, so channel-level spectator locality must be required. None of these principles forces publication to occur: the identity/no-record channel remains natural, local, and nondemolition.",
+  "scope": "Finite H^1 record sets over F3; theorem is set/Hilbert algebraic. Machine checks ranks one through three, every surjective linear restriction chart between them, random orthonormal minimal pointers, affine translations, sequential/coarse publication, and an explicit entangled-spectator control.",
+  "premortem": {
+    "analytical_first": "nondemolition block form and orthogonal-pointer minimality give the classification directly",
+    "observable": "public means a perfectly distinguishable durable pointer; the traced channel and coherent dilation are reported separately",
+    "smuggled_assumption": "faithfulness and channel-level locality are explicit hypotheses, not consequences of CST",
+    "algorithm_artifact": "the proof is basis-free and the gate exhausts all small restriction charts",
+    "effect_size": "the capacity is exactly 3^r; the spectator counterexample has order-one channel defect",
+    "simplest_alternative": "identity/no-publication and overlapping-pointer partial records are retained as controls",
+    "falsifier": "a faithful minimal pointer not unitarily equivalent to copy, nondephasing after a faithful read, a smaller fiber pointer, or a channel-local counterexample"
+  },
+  "canonical_copy": {
+    "1": {
+      "record_values": 3,
+      "copy_isometry_residual": 0.0,
+      "coherent_input_dephasing_residual": 0.0,
+      "two_reader_order_failures": 0,
+      "repeatability_failures": 0,
+      "affine_translation_covariance_failures": 0
+    },
+    "2": {
+      "record_values": 9,
+      "copy_isometry_residual": 0.0,
+      "coherent_input_dephasing_residual": 0.0,
+      "two_reader_order_failures": 0,
+      "repeatability_failures": 0,
+      "affine_translation_covariance_failures": 0
+    },
+    "3": {
+      "record_values": 27,
+      "copy_isometry_residual": 0.0,
+      "coherent_input_dephasing_residual": 0.0,
+      "two_reader_order_failures": 0,
+      "repeatability_failures": 0,
+      "affine_translation_covariance_failures": 0
+    }
+  },
+  "minimal_pointer": {
+    "three_value_pointer_assignments": 27,
+    "faithful_assignments": 6,
+    "expected_faithful_permutations": 6,
+    "random_orthonormal_pointer_bases_checked": 12,
+    "pointer_unitary_equivalence_residual": 0.0,
+    "pointer_orthogonality_residual": 8.88178423110808e-16
+  },
+  "restriction_fibers": {
+    "surjective_restriction_charts_checked": 661,
+    "chart_census": {
+      "1_to_0": {
+        "surjective_linear_maps": 1,
+        "fiber_cardinality": 3,
+        "minimum_fresh_pointer_dimension": 3,
+        "minimum_fresh_pointer_trits": 1
+      },
+      "2_to_0": {
+        "surjective_linear_maps": 1,
+        "fiber_cardinality": 9,
+        "minimum_fresh_pointer_dimension": 9,
+        "minimum_fresh_pointer_trits": 2
+      },
+      "2_to_1": {
+        "surjective_linear_maps": 8,
+        "fiber_cardinality": 3,
+        "minimum_fresh_pointer_dimension": 3,
+        "minimum_fresh_pointer_trits": 1
+      },
+      "3_to_0": {
+        "surjective_linear_maps": 1,
+        "fiber_cardinality": 27,
+        "minimum_fresh_pointer_dimension": 27,
+        "minimum_fresh_pointer_trits": 3
+      },
+      "3_to_1": {
+        "surjective_linear_maps": 26,
+        "fiber_cardinality": 9,
+        "minimum_fresh_pointer_dimension": 9,
+        "minimum_fresh_pointer_trits": 2
+      },
+      "3_to_2": {
+        "surjective_linear_maps": 624,
+        "fiber_cardinality": 3,
+        "minimum_fresh_pointer_dimension": 3,
+        "minimum_fresh_pointer_trits": 1
+      }
+    },
+    "uniform_fiber_failures": 0,
+    "fresh_pointer_lower_bound_failures": 0,
+    "coarse_public_label_naturality_failures": 0,
+    "full_publication_absorbs_coarse_publication_failures": 0
+  },
+  "phase_and_unfaithful_controls": {
+    "sector_phased_dilation_differs_from_canonical": 1.7320508075688776,
+    "sector_phased_and_canonical_traced_channels_residual": 6.206335383118183e-17,
+    "nonconstant_phase_affine_covariance_residual": 1.7320508075688776,
+    "unfaithful_pointer_overlap": 0.9171208228166051,
+    "unfaithful_binary_Helstrom_error": 0.30069533600778864,
+    "unfaithful_postread_source_coherence_01": 0.30570694093886835,
+    "no_publication_preserves_coherent_state_residual": 0.0,
+    "no_publication_pointer_values": 1,
+    "no_publication_is_faithful": false
+  },
+  "spectator_locality": {
+    "canonical_and_twisted_isometry_residual": 0.0,
+    "sharp_Bell_local_pointer_effect_residual": 0.0,
+    "twisted_vs_channel_local_dilation_frobenius": 2.8284271247461903,
+    "outcome_dependent_spectator_disturbance_frobenius": 1.4142135623730947,
+    "probability_level_Bell_locality_forces_channel_locality": false,
+    "channel_level_spectator_nondisturbance_excludes_the_twist": true
+  },
+  "tests": {
+    "source_ledger_and_append_descent_theorems_pass": true,
+    "canonical_copy_is_nondemolition_isometric_repeatable_and_affine_covariant": true,
+    "tracing_a_faithful_copy_is_exact_dephasing": true,
+    "minimal_faithful_pure_pointer_is_copy_up_to_pointer_unitary": true,
+    "rank_r_extension_fiber_requires_and_admits_exactly_r_fresh_trits": true,
+    "public_labels_are_restriction_natural_and_full_publication_absorbs_coarse_pinching": true,
+    "traced_channel_is_unique_even_though_sector_phases_leave_dilation_freedom": true,
+    "nondemolition_without_faithfulness_does_not_force_dephasing": true,
+    "no_publication_remains_a_natural_local_nondemolition_alternative": true,
+    "Bell_local_outcome_probabilities_do_not_force_a_channel_local_implementation": true,
+    "channel_level_spectator_nondisturbance_restores_local_copy_classification": true
+  },
+  "decision": {
+    "if_a_sharp_faithful_public_record_exists_its_traced_measurement_channel_is_unique": true,
+    "that_channel_is_the_H1_basis_dephasing_conditional_expectation": true,
+    "a_minimal_pure_Stinespring_dilation_is_the_controlled_copy_up_to_pointer_unitary_and_sector_phases": true,
+    "strict_affine_covariance_removes_nonconstant_sector_phases": true,
+    "a_rank_r_birth_requires_exactly_r_fresh_pointer_trits_given_the_old_record": true,
+    "repeatability_nondemolition_and_probability_Bell_locality_alone_force_the_local_copy": false,
+    "channel_level_spectator_locality_is_required_for_local_implementation_uniqueness": true,
+    "these_axioms_force_that_publication_occurs": false,
+    "no_publication_and_unfaithful_partial_records_remain_distinct_alternatives": true,
+    "the_remaining_fundamental_choice_is_the_publication_trigger_not_the_sharp_publication_mechanism": true
+  },
+  "all_tests_pass": true
+}

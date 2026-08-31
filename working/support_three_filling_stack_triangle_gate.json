@@ -1,0 +1,467 @@
+{
+  "gate": "three-filling stack descent and triangle phase",
+  "verdict": "the three pairwise stack comparisons descend to one global F3 coordinate and one common qutrit carrier. Pairwise CP positivity alone permits a gauge-invariant loop phase, but a single global evaluation state forces the triangle holonomy to be trivial. Therefore the present laws derive flat filling descent; a nonzero Bargmann phase would be additional Cech-2/boundary-state data",
+  "scope": "three exact pairwise-nonisomorphic seven-event fillings over F3 with one complete four-cap causal-shadow nerve, equal ten-edge support, H1 dimension four, all automorphism lifts, all 81 cycle labels, and exact finite-field rank tests",
+  "fillings": {
+    "433-distinct filling": {
+      "supports": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "Hasse_edge_count": 10,
+      "cycle_rank": 4,
+      "boundary_rank": 4,
+      "automorphism_group_size": 4,
+      "invisible_automorphism_count": 1,
+      "stack_profile": {
+        "group_order": 1,
+        "cycle_labels": 81,
+        "orbit_count": 81,
+        "orbit_sizes": {
+          "1": 81
+        },
+        "stabilizer_sizes_by_orbit": {
+          "1": 81
+        },
+        "invariant_Hilbert_dimension": 81,
+        "crossed_product_center_dimension": 81
+      }
+    },
+    "442 filling": {
+      "supports": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "Hasse_edge_count": 10,
+      "cycle_rank": 4,
+      "boundary_rank": 4,
+      "automorphism_group_size": 8,
+      "invisible_automorphism_count": 2,
+      "stack_profile": {
+        "group_order": 2,
+        "cycle_labels": 81,
+        "orbit_count": 42,
+        "orbit_sizes": {
+          "1": 3,
+          "2": 39
+        },
+        "stabilizer_sizes_by_orbit": {
+          "1": 39,
+          "2": 3
+        },
+        "invariant_Hilbert_dimension": 42,
+        "crossed_product_center_dimension": 45
+      }
+    },
+    "433-duplicate filling": {
+      "supports": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "Hasse_edge_count": 10,
+      "cycle_rank": 4,
+      "boundary_rank": 4,
+      "automorphism_group_size": 12,
+      "invisible_automorphism_count": 2,
+      "stack_profile": {
+        "group_order": 2,
+        "cycle_labels": 81,
+        "orbit_count": 45,
+        "orbit_sizes": {
+          "1": 9,
+          "2": 36
+        },
+        "stabilizer_sizes_by_orbit": {
+          "1": 36,
+          "2": 9
+        },
+        "invariant_Hilbert_dimension": 45,
+        "crossed_product_center_dimension": 54
+      }
+    }
+  },
+  "pairwise_descent": {
+    "433-distinct filling <-> 442 filling": {
+      "pair": [
+        "433-distinct filling",
+        "442 filling"
+      ],
+      "matched_lift_pairs": 8,
+      "matched_boundary_actions": 4,
+      "system_shape": [
+        128,
+        16
+      ],
+      "intertwiner_nullity": 1,
+      "rank_counts": {
+        "0": 1,
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "maximum_rank": 1,
+      "unique_projective_rank_one": true,
+      "target_projective_covector_count": 1,
+      "intertwiner": [
+        [
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "source_functional": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "target_functional": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "target_image": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "boundary_character": {
+        "(0, 1, 2, 3)": 1,
+        "(1, 0, 2, 3)": 2,
+        "(0, 1, 3, 2)": 1,
+        "(1, 0, 3, 2)": 2
+      },
+      "target_boundary_character": {
+        "(0, 1, 2, 3)": 1,
+        "(0, 1, 3, 2)": 1,
+        "(1, 0, 2, 3)": 2,
+        "(1, 0, 3, 2)": 2
+      }
+    },
+    "442 filling <-> 433-duplicate filling": {
+      "pair": [
+        "442 filling",
+        "433-duplicate filling"
+      ],
+      "matched_lift_pairs": 8,
+      "matched_boundary_actions": 2,
+      "system_shape": [
+        128,
+        16
+      ],
+      "intertwiner_nullity": 1,
+      "rank_counts": {
+        "0": 1,
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "maximum_rank": 1,
+      "unique_projective_rank_one": true,
+      "target_projective_covector_count": 1,
+      "intertwiner": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "source_functional": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "target_functional": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "target_image": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "boundary_character": {
+        "(0, 1, 2, 3)": 1,
+        "(0, 1, 3, 2)": 1,
+        "(1, 0, 2, 3)": 2,
+        "(1, 0, 3, 2)": 2
+      },
+      "target_boundary_character": {
+        "(0, 1, 2, 3)": 1,
+        "(0, 2, 1, 3)": 2,
+        "(1, 0, 2, 3)": 2,
+        "(1, 2, 0, 3)": 1,
+        "(2, 0, 1, 3)": 1,
+        "(2, 1, 0, 3)": 2
+      }
+    },
+    "433-distinct filling <-> 433-duplicate filling": {
+      "pair": [
+        "433-distinct filling",
+        "433-duplicate filling"
+      ],
+      "matched_lift_pairs": 4,
+      "matched_boundary_actions": 2,
+      "system_shape": [
+        64,
+        16
+      ],
+      "intertwiner_nullity": 4,
+      "rank_counts": {
+        "0": 1,
+        "1": 16,
+        "2": 64,
+        "3": 0,
+        "4": 0
+      },
+      "maximum_rank": 2,
+      "unique_projective_rank_one": false
+    }
+  },
+  "direct_433_to_433_support_for_anchored_quotient": {
+    "projective_natural_map_count": 40,
+    "projective_quotient_compatible_map_count": 9,
+    "compatible_map_ranks": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "induced_quotient_scalars": [
+      2
+    ]
+  },
+  "projective_functional_agreement": {
+    "442 filling": true,
+    "433-distinct filling <-> 433-duplicate filling direct support": true
+  },
+  "chosen_global_functionals": {
+    "433-distinct filling": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "442 filling": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "433-duplicate filling": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  "global_coordinate_exists": true,
+  "common_boundary_character": true,
+  "shared_boundary_character_checks": 4,
+  "boundary_character_conflicts": {},
+  "global_qutrit_coisometry_residual": 6.661338147750939e-16,
+  "triangle_phase": {
+    "gauge_invariant": "Theta=theta_AB+theta_BC+theta_CA mod 2pi",
+    "cases": [
+      {
+        "case": "flat",
+        "edge_phases": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "loop_phase": 0.0,
+        "distance_to_flat_loop": 0.0,
+        "global_branch_phase_residual": 0.0
+      },
+      {
+        "case": "nontrivial_loop",
+        "edge_phases": [
+          0.0,
+          0.0,
+          2.0943951023931953
+        ],
+        "loop_phase": 2.0943951023931953,
+        "distance_to_flat_loop": 2.0943951023931953,
+        "global_branch_phase_residual": 1.7320508075688772
+      }
+    ],
+    "pairwise_nonflat_effect_checks": {
+      "AB": {
+        "coisometry_residual": 4.440892098500626e-16,
+        "minimum_effect_eigenvalue": -6.53387751278214e-16,
+        "minimum_complement_eigenvalue": -1.2692681286112034e-15,
+        "rank": 3
+      },
+      "BC": {
+        "coisometry_residual": 4.440892098500626e-16,
+        "minimum_effect_eigenvalue": -9.77504752891634e-16,
+        "minimum_complement_eigenvalue": -2.0816681711721685e-16,
+        "rank": 3
+      },
+      "CA": {
+        "coisometry_residual": 8.881784197001252e-16,
+        "minimum_effect_eigenvalue": -9.839356670294113e-16,
+        "minimum_complement_eigenvalue": -4.490421331765586e-16,
+        "rank": 3
+      }
+    },
+    "classification": "pairwise positivity does not constrain Theta; one global rank-one filling evaluation is equivalent to Theta=0. A nonzero Theta requires an independent 2-cocycle/interchanger"
+  },
+  "classification": {
+    "three_filling_common_observable": "C[F3] qutrit",
+    "pairwise_comparison_is_enough_for_global_descent": false,
+    "every_pairwise_map_is_unique": false,
+    "global_coordinate_selected_by_two_unique_legs": true,
+    "global_evaluation_imposes_flatness": true,
+    "nontrivial_phase_derived": false,
+    "nontrivial_phase_status": "additional Cech-2/boundary-state datum",
+    "positive_filling_weights_remain_state_data": true
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "exact F3 intertwiners and U(1) cocycle equations decide the gate"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the Bargmann loop is evaluated only after pairwise quotient descent"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the third filling is a declared minimal control, not a dynamically selected history"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all relabelings, automorphism lifts, and finite labels are exhausted"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "descent ranks are exact and the nonflat residual is order one"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "pairwise incompatibility is tested before invoking higher phase data"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "disagreeing projective coordinates or a globally realizable nonzero loop would reverse the result"
+    }
+  ],
+  "tests": {
+    "input_two_filling_stack_gate_passes": true,
+    "three_fillings_are_pairwise_nonisomorphic_at_one_plain_shadow_skeleton": true,
+    "strong_every_edge_unique_rank_one_hypothesis_is_rejected": true,
+    "two_unique_legs_through_442_select_one_projective_coordinate": true,
+    "richer_direct_433_comparison_contains_the_selected_quotient_map": true,
+    "the_three_pairwise_comparisons_admit_one_global_coordinate": true,
+    "the_global_coordinate_has_one_shared_boundary_character": true,
+    "all_three_global_qutrit_maps_are_exact_coisometries": true,
+    "a_flat_triangle_is_realizable_by_one_global_branch_state": true,
+    "pairwise_positive_comparisons_allow_a_nonzero_loop_phase": true,
+    "a_nonzero_loop_phase_obstructs_one_global_evaluation_state": true,
+    "current_stack_laws_select_no_nontrivial_Bargmann_phase": true,
+    "nonzero_triangle_phase_is_priced_as_additional_Cech2_evaluation_data": true
+  },
+  "all_tests_pass": true
+}

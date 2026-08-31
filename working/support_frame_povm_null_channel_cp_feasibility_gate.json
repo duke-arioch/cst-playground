@@ -1,0 +1,136 @@
+{
+  "gate": "full-rank null-channel CP feasibility at the 4-to-3 frame square",
+  "scope": "finite real-Choi alternating-projection feasibility scan; a positive row is a numerical construction, while a negative row is not a dual obstruction certificate",
+  "rows": [
+    {
+      "lambda": 0.001,
+      "variable_count": 428,
+      "equation_count": 1228,
+      "affine_rank": 425,
+      "affine_nullity": 3,
+      "iterations": 4000,
+      "feasibility_score": 0.020821699472140937,
+      "cone_distance": 0.020821699472140937,
+      "affine_residual": 2.3314683517128287e-15,
+      "minimum_block_eigenvalue": -0.009751536780161106,
+      "minimum_cap_state_eigenvalue": -2.264627897718842e-15,
+      "null_choi_minimum_eigenvalues": {
+        "target_null_choi": -0.007616640311162294,
+        "source_null_choi": -0.009751536780161106
+      },
+      "optimized_maximum_null_choi_minimum_eigenvalue": -8.555161125085594e-05,
+      "optimized_null_Choi_PSD": false,
+      "numerical_feasible": false
+    },
+    {
+      "lambda": 0.01,
+      "variable_count": 428,
+      "equation_count": 1228,
+      "affine_rank": 425,
+      "affine_nullity": 3,
+      "iterations": 4000,
+      "feasibility_score": 0.02102694890285372,
+      "cone_distance": 0.02102694890285372,
+      "affine_residual": 1.086630785351872e-14,
+      "minimum_block_eigenvalue": -0.009855402508657187,
+      "minimum_cap_state_eigenvalue": -7.869438399485848e-15,
+      "null_choi_minimum_eigenvalues": {
+        "target_null_choi": -0.007693650630480609,
+        "source_null_choi": -0.009855402508657187
+      },
+      "optimized_maximum_null_choi_minimum_eigenvalue": -0.0008555161125041213,
+      "optimized_null_Choi_PSD": false,
+      "numerical_feasible": false
+    },
+    {
+      "lambda": 0.1,
+      "variable_count": 428,
+      "equation_count": 1228,
+      "affine_rank": 425,
+      "affine_nullity": 3,
+      "iterations": 4000,
+      "feasibility_score": 0.0246964262391773,
+      "cone_distance": 0.0246964262391773,
+      "affine_residual": 2.4424906541753444e-15,
+      "minimum_block_eigenvalue": -0.011653829682605945,
+      "minimum_cap_state_eigenvalue": -1.9470589191408768e-15,
+      "null_choi_minimum_eigenvalues": {
+        "target_null_choi": -0.009042813127960757,
+        "source_null_choi": -0.011653829682605945
+      },
+      "optimized_maximum_null_choi_minimum_eigenvalue": -0.008555161125037363,
+      "optimized_null_Choi_PSD": false,
+      "numerical_feasible": false
+    },
+    {
+      "lambda": 0.5,
+      "variable_count": 428,
+      "equation_count": 1228,
+      "affine_rank": 425,
+      "affine_nullity": 3,
+      "iterations": 4000,
+      "feasibility_score": 0.0961906792459868,
+      "cone_distance": 0.0961906792459868,
+      "affine_residual": 2.1094237467877974e-15,
+      "minimum_block_eigenvalue": -0.04408394455602949,
+      "minimum_cap_state_eigenvalue": -7.55443710745581e-16,
+      "null_choi_minimum_eigenvalues": {
+        "target_null_choi": -0.03421188739990964,
+        "source_null_choi": -0.04408394455602949
+      },
+      "optimized_maximum_null_choi_minimum_eigenvalue": -0.042775805625185154,
+      "optimized_null_Choi_PSD": false,
+      "numerical_feasible": false
+    },
+    {
+      "lambda": 0.9,
+      "variable_count": 428,
+      "equation_count": 1228,
+      "affine_rank": 425,
+      "affine_nullity": 3,
+      "iterations": 339,
+      "feasibility_score": 0.23347701601383258,
+      "cone_distance": 0.23347701601383258,
+      "affine_residual": 1.7763568394002505e-15,
+      "minimum_block_eigenvalue": -0.09913385007156608,
+      "minimum_cap_state_eigenvalue": -7.202954195164657e-16,
+      "null_choi_minimum_eigenvalues": {
+        "target_null_choi": -0.07859499382419978,
+        "source_null_choi": -0.09913385007156608
+      },
+      "optimized_maximum_null_choi_minimum_eigenvalue": -0.09606909070472992,
+      "optimized_null_Choi_PSD": false,
+      "numerical_feasible": false
+    },
+    {
+      "lambda": 1.0,
+      "variable_count": 428,
+      "equation_count": 1228,
+      "affine_rank": 425,
+      "affine_nullity": 3,
+      "iterations": 188,
+      "feasibility_score": 0.2961533225321094,
+      "cone_distance": 0.2961533225321094,
+      "affine_residual": 2.220446049250313e-15,
+      "minimum_block_eigenvalue": -0.12347616350888359,
+      "minimum_cap_state_eigenvalue": -1.4894994046548362e-15,
+      "null_choi_minimum_eigenvalues": {
+        "target_null_choi": -0.0991874661111554,
+        "source_null_choi": -0.12347616350888359
+      },
+      "optimized_maximum_null_choi_minimum_eigenvalue": -0.12121987908147164,
+      "optimized_null_Choi_PSD": false,
+      "numerical_feasible": false
+    }
+  ],
+  "feasible_lambdas": [],
+  "unresolved_or_infeasible_lambdas": [
+    0.001,
+    0.01,
+    0.1,
+    0.5,
+    0.9,
+    1.0
+  ],
+  "interpretation": "the scan asks whether the full-rank null operation can absorb the deleted-cap incompatibility while every retained rank-one branch remains natural for all four deletions"
+}

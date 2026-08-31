@@ -1,0 +1,201 @@
+{
+  "gate": "one-event Fourier-dual natural tower",
+  "verdict": "the Fourier dual extends exactly through the full certified E3-to-E6 one-event tower. For every anchor, the dual chart is forced by character pullback and the pairing splits as old plus newborn; primal/dual skew actions are contragredient, chart interchangers are cocycle coherent, and all six named birth orders have one dual endpoint. Fourier naturality turns dual marginalization into primal partial trace. Therefore, conditional on a cosmological state diagonal in these character/holonomy reads and the counting-Hilbert evaluation, every newborn provenance Born distribution is exactly Haar on this finite support. This does not select the newborn density matrix or a unique amplitude ray: dual marginals survive as coherence/eigenvalues, with three orthogonal pure Haar Fourier rays and the maximally mixed state sharing the same label probabilities",
+  "scope": "the named F3 E3-to-E4-to-E5-to-E6 comparison-state tower, every anchor, generated source isotropy, and all six orders of the three named spacelike births; dual diagonality of Omega, the counting-Hilbert evaluation, arbitrary precursors, and all-causet extension remain assumptions/open",
+  "dual_definition": "E_m^*=F3^m/<(1,...,1)>, paired with E_m=A_m by character evaluation",
+  "forced_dual_chart": "[y_0,...,y_m] maps to ([y_0,...,y_(m-1)], y_m-y_anchor)",
+  "transition_audits": {
+    "m3_to_m4": {
+      "m": 3,
+      "primal_source_dimension": 2,
+      "dual_source_dimension": 2,
+      "source_label_count": 9,
+      "target_label_count": 27,
+      "primal_chart_bijection_failures": 0,
+      "dual_chart_bijection_failures": 0,
+      "character_pullback_pairing_failures": 0,
+      "chart_pairing_failures": 0,
+      "dual_chart_cocycle_failures": 0,
+      "skew_primal_dual_pairing_failures": 0,
+      "skew_nonfactorizing_cases": 18
+    },
+    "m4_to_m5": {
+      "m": 4,
+      "primal_source_dimension": 3,
+      "dual_source_dimension": 3,
+      "source_label_count": 27,
+      "target_label_count": 81,
+      "primal_chart_bijection_failures": 0,
+      "dual_chart_bijection_failures": 0,
+      "character_pullback_pairing_failures": 0,
+      "chart_pairing_failures": 0,
+      "dual_chart_cocycle_failures": 0,
+      "skew_primal_dual_pairing_failures": 0,
+      "skew_nonfactorizing_cases": 54
+    },
+    "m5_to_m6": {
+      "m": 5,
+      "primal_source_dimension": 4,
+      "dual_source_dimension": 4,
+      "source_label_count": 81,
+      "target_label_count": 243,
+      "primal_chart_bijection_failures": 0,
+      "dual_chart_bijection_failures": 0,
+      "character_pullback_pairing_failures": 0,
+      "chart_pairing_failures": 0,
+      "dual_chart_cocycle_failures": 0,
+      "skew_primal_dual_pairing_failures": 0,
+      "skew_nonfactorizing_cases": 162
+    }
+  },
+  "Fourier_audits": {
+    "m3": {
+      "m": 3,
+      "dimension": 9,
+      "zero_character_profile": [
+        9,
+        0,
+        0
+      ],
+      "nonzero_character_profiles": [
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "maximum_character_orthogonality_residual": 1.4385904553642084e-16,
+      "every_Fourier_entry_modulus_squared": 0.1111111111111111,
+      "unitary": true
+    },
+    "m4": {
+      "m": 4,
+      "dimension": 27,
+      "zero_character_profile": [
+        27,
+        0,
+        0
+      ],
+      "nonzero_character_profiles": [
+        [
+          9,
+          9,
+          9
+        ]
+      ],
+      "maximum_character_orthogonality_residual": 1.508021758569476e-16,
+      "every_Fourier_entry_modulus_squared": 0.037037037037037035,
+      "unitary": true
+    },
+    "m5": {
+      "m": 5,
+      "dimension": 81,
+      "zero_character_profile": [
+        81,
+        0,
+        0
+      ],
+      "nonzero_character_profiles": [
+        [
+          27,
+          27,
+          27
+        ]
+      ],
+      "maximum_character_orthogonality_residual": 2.0248942032987298e-16,
+      "every_Fourier_entry_modulus_squared": 0.012345679012345678,
+      "unitary": true
+    },
+    "m6": {
+      "m": 6,
+      "dimension": 243,
+      "zero_character_profile": [
+        243,
+        0,
+        0
+      ],
+      "nonzero_character_profiles": [
+        [
+          81,
+          81,
+          81
+        ]
+      ],
+      "maximum_character_orthogonality_residual": 2.1657599798154517e-16,
+      "every_Fourier_entry_modulus_squared": 0.00411522633744856,
+      "unitary": true
+    }
+  },
+  "three_birth_endpoint": {
+    "birth_orders": 6,
+    "primal_endpoint_image_size": 243,
+    "expected_E6_label_count": 243,
+    "dual_decomposition_order_failures": 0,
+    "endpoint_pairing_factorization_failures": 0,
+    "initial_dual_label_count": 9,
+    "three_named_dual_branch_label_count": 27
+  },
+  "state_restriction": {
+    "sample_distribution_is_nonuniform_and_correlated": true,
+    "old_partial_trace_Fourier_marginal_residual": 2.9349655198699905e-17,
+    "newborn_partial_trace_Fourier_marginal_residual": 7.757919228897728e-17,
+    "newborn_Born_diagonal_Haar_residual": 0.0,
+    "pure_dual_character_newborn_purity": 1.0,
+    "uniform_dual_character_newborn_purity": 0.3333333333333333,
+    "three_pure_Haar_Fourier_rays_orthogonality_residual": 2.3551386880256624e-16,
+    "interpretation": "dual marginal probabilities determine newborn coherence/eigenvalues, while every provenance-label Born diagonal is Haar"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the gate is the exact finite character-pairing identity, not a simulation"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "dual characters, primal provenance labels, Born diagonals, density matrices, and amplitudes are separately audited"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the dual chart is derived, while dual diagonality and the counting-Hilbert evaluation are explicitly conditional"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "every anchor, chart cocycle, generated symmetry, and all six named birth orders are checked"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Haar diagonals and pairing squares are exact; purity spans 1/3 to 1"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "flat Fourier modulus explains uniform Born labels without claiming a unique state"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a failed pullback identity, chart/order defect, nonflat diagonal, or failed partial-trace square would reject the bridge"
+    }
+  ],
+  "tests": {
+    "input_one_event_amplitude_and_Fourier_bridge_certificates_pass": true,
+    "E_m_character_duals_have_the_required_3_to_243_label_dimensions": true,
+    "every_primal_and_forced_dual_anchor_chart_is_bijective": true,
+    "character_pullback_forces_exact_pairing_factorization": true,
+    "dual_chart_interchangers_are_pairing_preserving_and_cocycle_coherent": true,
+    "skew_primal_and_dual_symmetry_actions_are_contragredient": true,
+    "Fourier_transforms_are_unitary_through_E6": true,
+    "all_six_dual_birth_orders_give_one_E3dual_times_three_character_endpoint": true,
+    "the_three_birth_endpoint_pairing_factorizes_exactly": true,
+    "Fourier_naturality_turns_dual_marginalization_into_primal_partial_trace": true,
+    "every_dual_diagonal_newborn_state_has_Haar_provenance_Born_probabilities": true,
+    "Haar_probabilities_do_not_select_purity_or_one_amplitude_ray": true,
+    "selection_is_finite_support_and_conditional_on_dual_diagonal_Omega_and_counting_evaluation": true
+  },
+  "all_tests_pass": true
+}

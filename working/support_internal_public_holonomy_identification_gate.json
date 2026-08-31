@@ -1,0 +1,313 @@
+{
+  "gate": "internal public-H / conserved-holonomy identification",
+  "verdict": "The public Weyl outcome H and the conserved incidence holonomy h are the same additive S3 module up to a unique nonzero map and charge conjugation. This makes their identification exceptionally economical, and it transports the certified Fourier pairing exactly. But the current axioms do not force the physical joint law: an S3-invariant additive locked coupling h=B H and an independent coupling have identical certified marginals. Therefore the existing H broadcast becomes a holonomy read only after one discrete locked-identification bridge; with it, internal-observer provenance statistics are exactly Haar.",
+  "scope": "The nine-valued public Weyl ledger, the certified regional F3^2 holonomy row, all six S3 actions, additive two-block composition, and the finite Fourier comparison. It does not construct an event-level coupling from edge decorations to Weyl outcomes on arbitrary causets.",
+  "premortem": {
+    "analytical_first": "81 candidate 2x2 maps and two exact joint controls exhaust the small problem",
+    "observable": "equivariant additive identification plus mutual information between H and h",
+    "smuggled_assumption": "H=h is tested as the locked branch, not inserted into the source certificates",
+    "algorithm_artifact": "exact finite-field actions and rational joint laws; no optimizer or sampling",
+    "effect_size": "locked versus independent mutual information log2(9) versus zero",
+    "simplest_alternative": "two unrelated nine-valued modules with matching symmetry",
+    "falsifier": "no invertible intertwiner, nontransportable Fourier pairing, or uniqueness of the independent/locked joint law from existing axioms"
+  },
+  "summary": {
+    "public_S3_action_matrices": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    ],
+    "holonomy_S3_action_matrices": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    ],
+    "public_fixed_label_character": [
+      9,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "holonomy_fixed_label_character": [
+      9,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "all_linear_intertwiners": [
+      {
+        "matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "rank": 0,
+        "determinant": 0
+      },
+      {
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "rank": 2,
+        "determinant": 1
+      },
+      {
+        "matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "rank": 2,
+        "determinant": 1
+      }
+    ],
+    "linear_intertwiner_count": 3,
+    "invertible_intertwiner_count": 2,
+    "invertible_intertwiners": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "invertible_maps_differ_by_charge_conjugation": true,
+    "addition_residual": 0,
+    "inverse_residual": 0,
+    "maximum_transported_Fourier_unitarity_residual": 3.3306690738754696e-16,
+    "maximum_transported_Fourier_equivariance_residual": 0.0,
+    "joint_coupling": {
+      "locked_holonomy_marginal": {
+        "(0, 0)": "1/9",
+        "(0, 1)": "1/9",
+        "(0, 2)": "1/9",
+        "(1, 0)": "1/9",
+        "(1, 1)": "1/9",
+        "(1, 2)": "1/9",
+        "(2, 0)": "1/9",
+        "(2, 1)": "1/9",
+        "(2, 2)": "1/9"
+      },
+      "locked_public_marginal": {
+        "(0, 0)": "1/9",
+        "(0, 1)": "1/9",
+        "(0, 2)": "1/9",
+        "(1, 0)": "1/9",
+        "(1, 1)": "1/9",
+        "(1, 2)": "1/9",
+        "(2, 0)": "1/9",
+        "(2, 1)": "1/9",
+        "(2, 2)": "1/9"
+      },
+      "independent_holonomy_marginal": {
+        "(0, 0)": "1/9",
+        "(0, 1)": "1/9",
+        "(0, 2)": "1/9",
+        "(1, 0)": "1/9",
+        "(1, 1)": "1/9",
+        "(1, 2)": "1/9",
+        "(2, 0)": "1/9",
+        "(2, 1)": "1/9",
+        "(2, 2)": "1/9"
+      },
+      "independent_public_marginal": {
+        "(0, 0)": "1/9",
+        "(0, 1)": "1/9",
+        "(0, 2)": "1/9",
+        "(1, 0)": "1/9",
+        "(1, 1)": "1/9",
+        "(1, 2)": "1/9",
+        "(2, 0)": "1/9",
+        "(2, 1)": "1/9",
+        "(2, 2)": "1/9"
+      },
+      "both_marginals_uniform": true,
+      "locked_invariance_residual": "0",
+      "independent_invariance_residual": "0",
+      "locked_additive_convolution_residual": "0",
+      "independent_additive_convolution_residual": "0",
+      "locked_probability_public_H_determines_h": "1",
+      "independent_probability_public_H_guesses_h": "1/9",
+      "locked_mutual_information_bits": 3.169925001442312,
+      "independent_mutual_information_bits": 0.0,
+      "same_marginals_and_symmetries_select_joint_coupling": false
+    },
+    "publication_statistics": {
+      "independent_publication_holonomy_offdiagonal": 0.1111111111111111,
+      "locked_publication_holonomy_offdiagonal": 0.0,
+      "independent_publication_Fourier_Haar_defect": 0.8888888888888886,
+      "locked_publication_Fourier_Haar_defect": 0.0
+    }
+  },
+  "tests": {
+    "input_public_archive_observer_holonomy_Fourier_and_cap_certificates_pass": true,
+    "public_H_and_holonomy_have_the_same_S3_permutation_character": true,
+    "all_linear_equivariant_identifications_are_classified": true,
+    "the_nonzero_identification_is_unique_up_to_charge_conjugation": true,
+    "each_identification_preserves_the_additive_public_ledger": true,
+    "the_holonomy_provenance_Fourier_pairing_transports_unitarily_and_equivariantly": true,
+    "locked_and_independent_joint_laws_share_all_certified_uniform_marginals": true,
+    "locked_and_independent_joint_laws_are_both_S3_invariant_and_additively_stable": true,
+    "the_two_allowed_joint_laws_have_order_one_operational_separation": true,
+    "broadcast_H_dephases_h_and_yields_Haar_only_under_the_locked_identification": true
+  },
+  "decision": {
+    "public_H_and_conserved_holonomy_are_equivariantly_additively_compatible": true,
+    "their_nonzero_linear_identification_is_unique_up_to_charge_conjugation": true,
+    "existing_marginal_symmetry_and_composition_axioms_force_H_to_equal_holonomy": false,
+    "the_existing_public_H_broadcast_unconditionally_publishes_holonomy": false,
+    "the_single_locked_identification_bridge_makes_public_H_a_holonomy_read": true,
+    "under_that_bridge_internal_observer_Fourier_provenance_statistics_are_Haar": true,
+    "the_publication_freedom_is_discrete_not_continuous": true
+  },
+  "all_tests_pass": true
+}

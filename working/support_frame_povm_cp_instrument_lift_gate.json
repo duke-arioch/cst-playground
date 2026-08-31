@@ -1,0 +1,339 @@
+{
+  "gate": "same-carrier CP-instrument lift of the frame-POVM tower",
+  "scope": "minimal 4-to-3 carrier square with every possible cap deletion; retained cap operations are classified for every 0<lambda<=1, while the full-instrument obstruction proved here is specifically the rank-one null boundary lambda=1",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "rank-one effects reduce arbitrary CP cap branches to a linear Holevo-state problem"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the tested object is the exact superoperator naturality square, not only POVM marginal descent"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Lueders is only a control; the obstruction optimizes over every same-carrier CP operation by rank-one classification"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all four cap deletions are imposed and a one-deletion control isolates refoliation rather than labeling"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the decisive residual is a deterministic inconsistent linear system, not statistical evidence"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "a distinguished-deletion measure/prepare lift is admitted and separated from the all-deletion theorem"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "an exact relaxed full-branch linear solution for all deletions would falsify the lambda-one obstruction"
+    }
+  ],
+  "effect_descent_rows": [
+    {
+      "lambda": 1.0,
+      "deleted": 0,
+      "residual": 1.4432899320127035e-15
+    },
+    {
+      "lambda": 1.0,
+      "deleted": 1,
+      "residual": 1.4432899320127035e-15
+    },
+    {
+      "lambda": 1.0,
+      "deleted": 2,
+      "residual": 1.4432899320127035e-15
+    },
+    {
+      "lambda": 1.0,
+      "deleted": 3,
+      "residual": 7.216449660063518e-16
+    },
+    {
+      "lambda": 0.9,
+      "deleted": 0,
+      "residual": 1.2212453270876722e-15
+    },
+    {
+      "lambda": 0.9,
+      "deleted": 1,
+      "residual": 1.2212453270876722e-15
+    },
+    {
+      "lambda": 0.9,
+      "deleted": 2,
+      "residual": 1.2212453270876722e-15
+    },
+    {
+      "lambda": 0.9,
+      "deleted": 3,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "lambda": 0.5,
+      "deleted": 0,
+      "residual": 7.216449660063518e-16
+    },
+    {
+      "lambda": 0.5,
+      "deleted": 1,
+      "residual": 7.216449660063518e-16
+    },
+    {
+      "lambda": 0.5,
+      "deleted": 2,
+      "residual": 7.216449660063518e-16
+    },
+    {
+      "lambda": 0.5,
+      "deleted": 3,
+      "residual": 5.551115123125783e-16
+    }
+  ],
+  "maximum_effect_descent_residual": 1.4432899320127035e-15,
+  "Lueders_rows": [
+    {
+      "deleted": 0,
+      "retained_branch_residuals": [
+        0.1328791453805412,
+        0.13287914537452544,
+        0.1328791470684312
+      ],
+      "merged_null_residual": 0.03731849568509021,
+      "maximum_residual": 0.1328791470684312
+    },
+    {
+      "deleted": 1,
+      "retained_branch_residuals": [
+        0.1328791471382474,
+        0.13287914707724247,
+        0.13287914672657689
+      ],
+      "merged_null_residual": 0.037318499113267324,
+      "maximum_residual": 0.1328791471382474
+    },
+    {
+      "deleted": 2,
+      "retained_branch_residuals": [
+        0.1328791469963841,
+        0.13287914710790505,
+        0.13287914715089724
+      ],
+      "merged_null_residual": 0.037318499232056955,
+      "maximum_residual": 0.13287914715089724
+    },
+    {
+      "deleted": 3,
+      "retained_branch_residuals": [
+        0.13287914693901068,
+        0.1328791471506496,
+        0.13287914685249894
+      ],
+      "merged_null_residual": 0.037318495964085346,
+      "maximum_residual": 0.1328791471506496
+    },
+    {
+      "deleted": 0,
+      "retained_branch_residuals": [
+        0.11959123242173678,
+        0.11959123011006158,
+        0.1195912323091605
+      ],
+      "merged_null_residual": 0.03724309817291497,
+      "maximum_residual": 0.11959123242173678
+    },
+    {
+      "deleted": 1,
+      "retained_branch_residuals": [
+        0.11959123236889463,
+        0.11959123243825708,
+        0.11959123242407524
+      ],
+      "merged_null_residual": 0.03724309817291526,
+      "maximum_residual": 0.11959123243825708
+    },
+    {
+      "deleted": 2,
+      "retained_branch_residuals": [
+        0.11959123217923628,
+        0.11959123241275857,
+        0.11959123242321046
+      ],
+      "merged_null_residual": 0.03724309817291526,
+      "maximum_residual": 0.11959123242321046
+    },
+    {
+      "deleted": 3,
+      "retained_branch_residuals": [
+        0.11959123217923626,
+        0.11959123241275857,
+        0.11959123229798096
+      ],
+      "merged_null_residual": 0.03724309817291502,
+      "maximum_residual": 0.11959123241275857
+    },
+    {
+      "deleted": 0,
+      "retained_branch_residuals": [
+        0.06643957269027058,
+        0.06643957268726272,
+        0.06643957353421562
+      ],
+      "merged_null_residual": 0.02496696431949251,
+      "maximum_residual": 0.06643957353421562
+    },
+    {
+      "deleted": 1,
+      "retained_branch_residuals": [
+        0.06643957356912368,
+        0.06643957353862123,
+        0.06643957336328846
+      ],
+      "merged_null_residual": 0.024966964319492635,
+      "maximum_residual": 0.06643957356912368
+    },
+    {
+      "deleted": 2,
+      "retained_branch_residuals": [
+        0.06643957349819202,
+        0.06643957355395252,
+        0.06643957357544863
+      ],
+      "merged_null_residual": 0.024966964319492642,
+      "maximum_residual": 0.06643957357544863
+    },
+    {
+      "deleted": 3,
+      "retained_branch_residuals": [
+        0.06643957346950531,
+        0.0664395735753248,
+        0.06643957342624947
+      ],
+      "merged_null_residual": 0.024966964319492586,
+      "maximum_residual": 0.0664395735753248
+    }
+  ],
+  "minimum_Lueders_failure": 0.06643957353421562,
+  "relaxed_retained_rank_one_solutions": [
+    {
+      "deletions": [
+        0
+      ],
+      "include_merged_null_branch": false,
+      "variable_count": 91,
+      "equation_count": 55,
+      "linear_rank": 52,
+      "nullity": 39,
+      "maximum_relaxed_residual": 2.886579864025407e-15,
+      "l2_relaxed_residual": 5.137484231378003e-15,
+      "least_norm_state_minimum_symmetric_eigenvalue": -1.682681771697503e-16,
+      "least_norm_state_maximum_asymmetry": 8.014422459012849e-16,
+      "smallest_nonzero_singular_value": 0.9559653771703788
+    },
+    {
+      "deletions": [
+        0,
+        1
+      ],
+      "include_merged_null_branch": false,
+      "variable_count": 91,
+      "equation_count": 103,
+      "linear_rank": 77,
+      "nullity": 14,
+      "maximum_relaxed_residual": 2.886579864025407e-15,
+      "l2_relaxed_residual": 7.789035041363665e-15,
+      "least_norm_state_minimum_symmetric_eigenvalue": -2.6781953466429457e-15,
+      "least_norm_state_maximum_asymmetry": 4.996003610813204e-16,
+      "smallest_nonzero_singular_value": 0.5636073877494847
+    },
+    {
+      "deletions": [
+        0,
+        1,
+        2
+      ],
+      "include_merged_null_branch": false,
+      "variable_count": 91,
+      "equation_count": 151,
+      "linear_rank": 88,
+      "nullity": 3,
+      "maximum_relaxed_residual": 6.744604874597826e-15,
+      "l2_relaxed_residual": 1.4849733597955467e-14,
+      "least_norm_state_minimum_symmetric_eigenvalue": -8.949221325667644e-16,
+      "least_norm_state_maximum_asymmetry": 4.6629367034256575e-15,
+      "smallest_nonzero_singular_value": 0.37250800986614724
+    },
+    {
+      "deletions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "include_merged_null_branch": false,
+      "variable_count": 91,
+      "equation_count": 199,
+      "linear_rank": 91,
+      "nullity": 0,
+      "maximum_relaxed_residual": 2.4424906541753444e-15,
+      "l2_relaxed_residual": 6.773481246878986e-15,
+      "least_norm_state_minimum_symmetric_eigenvalue": -8.038720609302877e-16,
+      "least_norm_state_maximum_asymmetry": 6.661338147750939e-16,
+      "smallest_nonzero_singular_value": 0.3919485100361643
+    }
+  ],
+  "relaxed_full_rank_one_single_deletion": {
+    "deletions": [
+      3
+    ],
+    "include_merged_null_branch": true,
+    "variable_count": 116,
+    "equation_count": 201,
+    "linear_rank": 69,
+    "nullity": 47,
+    "maximum_relaxed_residual": 5.773159728050814e-15,
+    "l2_relaxed_residual": 1.0394012832169736e-14,
+    "least_norm_state_minimum_symmetric_eigenvalue": -2.1718737919229625e-15,
+    "least_norm_state_maximum_asymmetry": 8.326672684688674e-16,
+    "smallest_nonzero_singular_value": 0.49475285302586347
+  },
+  "relaxed_full_rank_one_all_deletions": {
+    "deletions": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "include_merged_null_branch": true,
+    "variable_count": 116,
+    "equation_count": 777,
+    "linear_rank": 116,
+    "nullity": 0,
+    "maximum_relaxed_residual": 0.05962521294718792,
+    "l2_relaxed_residual": 0.26748879516089424,
+    "least_norm_state_minimum_symmetric_eigenvalue": -7.179904198637714e-16,
+    "least_norm_state_maximum_asymmetry": 2.7478019859472624e-15,
+    "smallest_nonzero_singular_value": 0.39194851003616465
+  },
+  "interpretation": "the frame POVMs form an all-n projective effect/record tower and their retained rank-one cap operations admit simultaneous all-deletion lifts.  At the maximal lambda=1 boundary, however, the null effect is also rank one and the deleted-cap/null merge has no same-carrier CP realization, already on 4-to-3, even after Hermiticity and positivity are relaxed.  Lambda<1 has a full-rank null effect and is not decided by this obstruction; alternatively an enlarged archive environment may retain deletion provenance",
+  "gates": {
+    "frame_effects_descend_for_every_deleted_cap": true,
+    "lambda_one_frame_effects_are_rank_one": true,
+    "Lueders_instrument_fails_deletion_naturality": true,
+    "one_distinguished_deletion_has_a_relaxed_rank_one_lift": true,
+    "all_deletions_admit_compatible_retained_rank_one_operations": true,
+    "all_deletions_obstruct_full_lambda_one_instrument": true,
+    "lambda_one_obstruction_is_localized_to_null_deleted_merge": true
+  },
+  "all_gates_pass": true
+}

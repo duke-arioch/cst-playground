@@ -1,0 +1,79 @@
+{
+  "gate": "conditional oriented-doublet frame/Weyl bridge",
+  "scope": "one explicitly added identification between the reflection-conjugate orientation doublet and an oriented three-cap frame; the obstruction applies to this commuting cyclic bridge ansatz, not every possible matrix-valued enlargement",
+  "bridge": {
+    "operator": "M(a)=diag(omega^a C^a, omega^-a C^-a)",
+    "exchange_exponent": "a=partial_left*full_right mod 3",
+    "reflection": "antiunitary orientation swap times cap reflection",
+    "status": "conditional bridge data, not derived from bare CST"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the six-dimensional bridge and all 27^3 quasi-hexagon label triples are exhausted exactly"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "cap-effect action, reflection covariance, orientation averaging, pentagon, and mixed hexagon are separate observables"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "identifying orientation charge with cyclic cap order is explicitly priced as a conditional bridge"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "antiunitary reflection and both orientation sectors remove dependence on a chosen handed presentation"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "successes are norm identities and the obstruction is order one"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the trivial external product is the ell=0 control; the tested bridge moves cap effects"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a vanishing type-III mixed-hexagon residual would falsify the obstruction for this bridge"
+    }
+  ],
+  "maximum_residuals": {
+    "unitarity": 6.666318187880683e-16,
+    "antiunitary_reflection": 8.455206652451151e-16,
+    "cap_effect_covariance": 9.992007221626409e-16,
+    "ordinary_bicharacter": 7.021666937153402e-16,
+    "ordinary_first_hexagon": 7.021666937153402e-16,
+    "ordinary_second_hexagon": 7.021666937153402e-16,
+    "associator_first_hexagon": 1.7320508075688779,
+    "associator_second_hexagon": 1.732050807568878,
+    "doublet_pentagon": 0.0
+  },
+  "effect_sizes": {
+    "maximum_bridge_cap_commutator_norm": 0.734846922834954,
+    "orientation_averaged_effect_change_norm": 0.728115294937453,
+    "alternating_obstruction_norm": 1.7320508075688774
+  },
+  "alternating_tricharacter_exponents": [
+    1,
+    2
+  ],
+  "interpretation": "the orientation doublet successfully turns the Weyl exchange into a reflection-covariant, nonfactorizing cap action, and that interaction survives orientation averaging.  It closes the ordinary bicharacter hexagons.  It does not combine with the certified nontrivial support associator: the conjugate type-III sectors have alternating exponents 1 and 2, producing an order-one mixed-hexagon obstruction in both blocks.  Doubling repairs reflection but does not cancel associator coherence",
+  "gates": {
+    "conjugate_sector_bridge_is_unitary": true,
+    "antiunitary_reflection_exchanges_bridge_sectors": true,
+    "bridge_rotates_cap_effects_in_opposite_orientations": true,
+    "bridge_is_genuinely_nonfactorizing_on_cap_observables": true,
+    "interaction_survives_orientation_averaging": true,
+    "ordinary_Weyl_bicharacter_hexagons_close": true,
+    "conjugate_support_associators_each_obey_pentagon": true,
+    "type_III_associator_obstructs_the_mixed_hexagons": true
+  },
+  "all_gates_pass": true
+}

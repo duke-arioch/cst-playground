@@ -1,0 +1,259 @@
+{
+  "gate": "one-event provenance-resolved growth tower",
+  "verdict": "the m=3 to 4 to 5 to 6 F3 support chain has an exact branch-complete one-event Hilbert tower, but it is pseudonatural rather than a strict tensor-product birth law. The resonant 3-to-4 step admits no independent S3-factorized newborn trit. Anchor charts give bijective one-event unitaries, exact skew isotropy, and chart interchangers with a strict cocycle. With one coherent chart policy all six spacelike birth orders give the same E6 state and public W6 read. E4 and E5 must be retained through stages where no full-isotropy public quotient exists",
+  "scope": "the declared duplicate-support causet chain over F3, three named single maximal births with common three-interior precursor, all newborn trit branches, and the comparison-relevant E_m state; growth amplitudes and extension to arbitrary precursor shapes remain open",
+  "stage_public_reads": {
+    "m3": "full-isotropy W3 quotient available",
+    "m4": "singular p|(m-1) comparison stage; retain E4",
+    "m5": "off-divisibility comparison stage; retain E5",
+    "m6": "full-isotropy W6 quotient available"
+  },
+  "causet_append": {
+    "stages": {
+      "3": {
+        "caps": [
+          "a",
+          "b",
+          "c",
+          "e"
+        ],
+        "edge_count": 10,
+        "cycle_rank": 4
+      },
+      "4": {
+        "caps": [
+          "a",
+          "b",
+          "c",
+          "x",
+          "e"
+        ],
+        "edge_count": 13,
+        "cycle_rank": 6
+      },
+      "5": {
+        "caps": [
+          "a",
+          "b",
+          "c",
+          "x",
+          "y",
+          "e"
+        ],
+        "edge_count": 16,
+        "cycle_rank": 8
+      },
+      "6": {
+        "caps": [
+          "a",
+          "b",
+          "c",
+          "x",
+          "y",
+          "z",
+          "e"
+        ],
+        "edge_count": 19,
+        "cycle_rank": 10
+      }
+    },
+    "births": [
+      {
+        "birth": "x",
+        "old_edges_are_immutable": true,
+        "new_Hasse_edges": [
+          [
+            0,
+            "x"
+          ],
+          [
+            1,
+            "x"
+          ],
+          [
+            2,
+            "x"
+          ]
+        ],
+        "new_event_is_maximal_with_three_element_precursor": true,
+        "cycle_rank_increment": 2
+      },
+      {
+        "birth": "y",
+        "old_edges_are_immutable": true,
+        "new_Hasse_edges": [
+          [
+            0,
+            "y"
+          ],
+          [
+            1,
+            "y"
+          ],
+          [
+            2,
+            "y"
+          ]
+        ],
+        "new_event_is_maximal_with_three_element_precursor": true,
+        "cycle_rank_increment": 2
+      },
+      {
+        "birth": "z",
+        "old_edges_are_immutable": true,
+        "new_Hasse_edges": [
+          [
+            0,
+            "z"
+          ],
+          [
+            1,
+            "z"
+          ],
+          [
+            2,
+            "z"
+          ]
+        ],
+        "new_event_is_maximal_with_three_element_precursor": true,
+        "cycle_rank_increment": 2
+      }
+    ],
+    "all_birth_orders_have_the_same_final_Hasse_graph": true
+  },
+  "one_event_transitions": {
+    "m3_to_m4": {
+      "m": 3,
+      "source_labels": 9,
+      "target_labels": 27,
+      "branch_complete_chart_bijections": true,
+      "chart_inverse_exact": true,
+      "chart_interchangers_exact": true,
+      "chart_interchanger_cocycle_exact": true,
+      "skew_covariance_exact": true,
+      "skew_group_law_exact": true,
+      "nonfactorizing_action_cases": 72,
+      "symmetric_factorized_split_exists": false,
+      "symmetric_factorized_split_covariant": null
+    },
+    "m4_to_m5": {
+      "m": 4,
+      "source_labels": 27,
+      "target_labels": 81,
+      "branch_complete_chart_bijections": true,
+      "chart_inverse_exact": true,
+      "chart_interchangers_exact": true,
+      "chart_interchanger_cocycle_exact": true,
+      "skew_covariance_exact": true,
+      "skew_group_law_exact": true,
+      "nonfactorizing_action_cases": 972,
+      "symmetric_factorized_split_exists": true,
+      "symmetric_factorized_split_covariant": true
+    },
+    "m5_to_m6": {
+      "m": 5,
+      "source_labels": 81,
+      "target_labels": 243,
+      "branch_complete_chart_bijections": true,
+      "chart_inverse_exact": true,
+      "chart_interchangers_exact": true,
+      "chart_interchanger_cocycle_exact": true,
+      "skew_covariance_exact": true,
+      "skew_group_law_exact": true,
+      "nonfactorizing_action_cases": 15552,
+      "symmetric_factorized_split_exists": true,
+      "symmetric_factorized_split_covariant": true
+    }
+  },
+  "resonant_factorization_obstruction": {
+    "fixed_point_rows": {
+      "identity": {
+        "A3_fixed": 9,
+        "A4_fixed": 27,
+        "required_branch_character": "3"
+      },
+      "transposition": {
+        "A3_fixed": 3,
+        "A4_fixed": 9,
+        "required_branch_character": "3"
+      },
+      "three_cycle": {
+        "A3_fixed": 3,
+        "A4_fixed": 3,
+        "required_branch_character": "1"
+      }
+    },
+    "required_character": [
+      "3",
+      "3",
+      "1"
+    ],
+    "irreducible_multiplicities": {
+      "trivial": "7/3",
+      "sign": "-2/3",
+      "standard": "2/3"
+    },
+    "is_character_of_a_three_dimensional_S3_representation": false
+  },
+  "three_birth_refoliation": {
+    "birth_orders": 6,
+    "input_branch_states": 243,
+    "all_orders_same_final_state": true,
+    "reverse_deletion_recovers_state_and_named_branches": true,
+    "each_birth_touches_only_anchor_and_newborn_chart_coordinates": true,
+    "disjoint_spectator_register_is_unchanged": true,
+    "endpoint_map_is_bijective": true
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the S3 fixed-point character rejects a factorized newborn before constructing charts"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the tests separate full branch state E_m, public W_m reads, and chart coordinates"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the coherent chart policy is labeled bridge data and no growth amplitudes are selected"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all six birth orders and all chart anchors are connected by exact interchangers"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "factorization is exactly impossible at 3-to-4; every constructive residual is exactly zero"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the obstruction is modular representation theory, while the repair is explicit retained provenance"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a valid S3 branch character, a chart cocycle failure, or differing final E6 states rejects the construction"
+    }
+  ],
+  "tests": {
+    "input_minimality_and_coarse_composition_gates_pass": true,
+    "each_step_is_a_legal_single_maximal_event_causet_append": true,
+    "E_m_exists_branch_completely_through_every_intermediate_stage": true,
+    "resonant_m3_to_m4_rejects_an_independent_factorized_newborn_trit": true,
+    "nonresonant_m4_and_m5_steps_admit_symmetric_factorized_splits": true,
+    "anchor_charts_are_pseudonatural_not_physical_anchor_choices": true,
+    "skew_isotropy_action_is_exact_at_every_one_event_step": true,
+    "all_six_spacelike_birth_orders_give_one_final_E6_state": true,
+    "branch_complete_endpoint_map_is_a_Hilbert_unitary": true,
+    "reverse_deletion_and_register_locality_are_exact": true,
+    "public_read_is_delayed_across_the_two_nonsymmetric_stages": true,
+    "construction_is_conditional_on_a_coherent_chart_policy_not_a_selected_growth_amplitude": true
+  },
+  "all_tests_pass": true
+}

@@ -1,0 +1,168 @@
+{
+  "gate": "minimal provenance-augmented growth state",
+  "verdict": "within the declared F3 divisibility support family, E_m=A_m is the unique minimal linear comparison state sufficient for every later public W_M read. The delayed read W_M o append is injective on A_m, so any sufficient compression must retain all p^(m-1) labels: exactly one provenance trit beyond W_m. E_m append is strictly associative and gives a Hilbert isometry tower. The minimal p-dimensional Stinespring environment exists, but causal isotropy acts on public and provenance coordinates by a nontrivial skew-product cocycle rather than an equivariantly split tensor factor",
+  "scope": "the symmetric-sum comparison channel of the declared F3 support family at m=3,6,9 and its arbitrary later-size injectivity proof; E_m is a quotient of the full D_m archive and is not asserted to retain observables from other contexts",
+  "theorem": {
+    "exact_sequence": "0 -> F3*1 -> E_m=A_m -> W_m -> 0 (nonsplit as an S_m module)",
+    "future_read_kernel": "ker(q_M compose i_mM)=0 for every M>m, because a zero-extended vector cannot be a nonzero global constant",
+    "minimality": "if q_M compose i_mM factors through f:A_m->S, then ker(f) is contained in zero, so f is injective",
+    "extra_memory": "|A_m|/|W_m|=3: exactly one provenance trit",
+    "Hilbert_tower": "ell2(A_m) -> ell2(A_M), |a> maps to |zero_extend(a)>, strictly associative",
+    "minimal_Stinespring": "ell2(A_m) is identified setwise with ell2(W_m) tensor C^3; the S_m action is a nontrivial skew product encoded by a fiber cocycle"
+  },
+  "dimensions": {
+    "3": {
+      "full_duplicate_cycle_dimension": 4,
+      "minimal_comparison_state_dimension": 2,
+      "public_quotient_dimension": 1,
+      "minimal_comparison_label_count": 9,
+      "public_label_count": 3,
+      "fiber_size": 3
+    },
+    "6": {
+      "full_duplicate_cycle_dimension": 10,
+      "minimal_comparison_state_dimension": 5,
+      "public_quotient_dimension": 4,
+      "minimal_comparison_label_count": 243,
+      "public_label_count": 81,
+      "fiber_size": 3
+    },
+    "9": {
+      "full_duplicate_cycle_dimension": 16,
+      "minimal_comparison_state_dimension": 8,
+      "public_quotient_dimension": 7,
+      "minimal_comparison_label_count": 6561,
+      "public_label_count": 2187,
+      "fiber_size": 3
+    }
+  },
+  "future_read_injectivity": {
+    "m3_to_m6": {
+      "old_size": 3,
+      "future_size": 6,
+      "domain_size": 9,
+      "image_size": 9,
+      "injective": true
+    },
+    "m6_to_m9": {
+      "old_size": 6,
+      "future_size": 9,
+      "domain_size": 243,
+      "image_size": 243,
+      "injective": true
+    },
+    "m3_to_m9": {
+      "old_size": 3,
+      "future_size": 9,
+      "domain_size": 9,
+      "image_size": 9,
+      "injective": true
+    }
+  },
+  "provenance_cocycle": {
+    "m3": {
+      "size": 3,
+      "group_order": 6,
+      "public_label_count": 3,
+      "fiber_coordinate_count": 9,
+      "fiber_coordinate_bijection": true,
+      "quotient_action_bijective": true,
+      "cocycle_identity_exact": true,
+      "nonzero_cocycle_values": 8,
+      "nontrivial_stabilizer_holonomy": {
+        "label": [
+          0,
+          1,
+          2
+        ],
+        "permutation": [
+          1,
+          2,
+          0
+        ],
+        "fiber_translation": 2
+      }
+    },
+    "m6": {
+      "size": 6,
+      "group_order": 720,
+      "public_label_count": 81,
+      "fiber_coordinate_count": 243,
+      "fiber_coordinate_bijection": true,
+      "quotient_action_bijective": true,
+      "cocycle_identity_exact": true,
+      "nonzero_cocycle_values": 32400,
+      "nontrivial_stabilizer_holonomy": {
+        "label": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "permutation": [
+          1,
+          2,
+          0,
+          4,
+          5,
+          3
+        ],
+        "fiber_translation": 2
+      }
+    }
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "minimality reduces to the exact kernel of delayed quotient-after-zero-extension"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "sufficiency is defined by equality of every later public W_M read, not by coordinate dimension alone"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "E_m is explicitly only the symmetric comparison quotient of the full D_m archive; the counting metric remains conditional"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "append associativity and causal subgroup covariance are exact on labels, independent of enumeration order"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the memory gap is exactly a factor of three at every certified scale"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the result is information-theoretic future sufficiency, not a claim of emergent particles or dynamics"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "one collision in q_M after zero-extension, a smaller sufficient quotient, or a cocycle-law failure rejects the theorem"
+    }
+  ],
+  "tests": {
+    "input_divisibility_and_composition_gates_pass": true,
+    "A_m_to_W_m_is_an_exact_p_to_one_fiber_extension": true,
+    "every_later_public_read_is_injective_on_the_minimal_archive": true,
+    "future_read_injectivity_forces_every_sufficient_compression_to_be_injective": true,
+    "exactly_one_provenance_trit_is_necessary_and_sufficient_beyond_W_m": true,
+    "minimal_archive_append_is_strictly_associative_and_subgroup_covariant": true,
+    "counting_Hilbert_append_maps_are_strict_isometries": true,
+    "minimal_Stinespring_environment_has_dimension_p_and_is_achieved": true,
+    "provenance_action_is_an_exact_nontrivial_skew_product_cocycle": true,
+    "stabilizer_holonomy_obstructs_an_equivariant_section": true,
+    "public_retract_is_a_read_of_not_a_replacement_for_the_minimal_archive": true,
+    "scope_does_not_replace_the_full_edge_archive_or_derive_the_read_metric": true
+  },
+  "all_tests_pass": true
+}

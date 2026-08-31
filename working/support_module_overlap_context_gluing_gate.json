@@ -1,0 +1,5339 @@
+{
+  "gate": "overlapping oriented-triple module context gluing",
+  "verdict": "forced shared-pair chart maps do not form a strict context 1-cocycle, but their holonomy acts only on hidden/complement archive data, is covariant with the module and type-III associators, and obeys the tetrahedral higher-coherence law",
+  "scope": "all oriented three-subsets and shared-pair context complexes on the symmetric cap tower: n=4,5,6 exhaust every edge, triangle, and tetrahedron union type, while the exact S3 representation extends the local higher descent to every n; arbitrary causet fillings and a selector of context state remain open",
+  "construction": {
+    "edge_map": "unique high-label transposition fixing the shared pair",
+    "history_chart_map": "the induced GL(2,F3) action on partial-support coordinates",
+    "orientation_reversal_lift": "orientation-sector swap times Z^2 reflection on the module orbit times cap-chart reflection",
+    "triangle_interchanger": "forced edge-map holonomy on the hidden/complement archive",
+    "coherence": "nonabelian Cech tetrahedron identity for the triangle interchangers"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "edge maps are forced by literal shared labels and all coherence checks are finite group identities"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "strict cocycle, common public overlap, hidden holonomy, action/associator covariance, and tetrahedron coherence are separate"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the GL(2,F3) chart transformation and doublet reflection lift are named bridge structure"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all triple contexts, shared-pair edges, triangles, and four-cliques through six caps are exhausted"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the strict failure is discrete nonidentity holonomy and the higher pass is a norm identity"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "strict one-cocycle gluing is explicitly tested and rejected rather than renamed"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "visible common-overlap holonomy or one failed tetrahedron identity rejects higher descent"
+    }
+  ],
+  "context_rows": [
+    {
+      "n": 4,
+      "context_count": 4,
+      "directed_edge_count": 12,
+      "triangle_count": 4,
+      "four_clique_count": 1,
+      "nontrivial_triangle_holonomies": 4,
+      "maximum_residuals": {
+        "transition_unitarity": 9.993195152404798e-16,
+        "transition_inverse": 1.286871710911443e-15,
+        "public_effect_covariance": 6.661338147750939e-16,
+        "history_action_intertwining": 1.2658490090568385e-15,
+        "module_associator_intertwining": 1.1102230246251565e-16,
+        "bulk_associator_intertwining": 1.1102230246251565e-16,
+        "triangle_operator_representation": 1.5151595604785607e-15,
+        "common_public_effect_holonomy": 7.800570517606118e-16,
+        "tetrahedron_coherence": 5.553107526240726e-16
+      },
+      "triangles": [
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        }
+      ],
+      "four_cliques": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "context_count": 10,
+      "directed_edge_count": 60,
+      "triangle_count": 30,
+      "four_clique_count": 5,
+      "nontrivial_triangle_holonomies": 20,
+      "maximum_residuals": {
+        "transition_unitarity": 9.993195152404798e-16,
+        "transition_inverse": 1.286871710911443e-15,
+        "public_effect_covariance": 6.661338147750939e-16,
+        "history_action_intertwining": 1.2658490090568385e-15,
+        "module_associator_intertwining": 1.1102230246251565e-16,
+        "bulk_associator_intertwining": 1.1102230246251565e-16,
+        "triangle_operator_representation": 1.5151595604785607e-15,
+        "common_public_effect_holonomy": 8.881784197001252e-16,
+        "tetrahedron_coherence": 5.553107526240726e-16
+      },
+      "triangles": [
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            1,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        }
+      ],
+      "four_cliques": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "context_count": 20,
+      "directed_edge_count": 180,
+      "triangle_count": 120,
+      "four_clique_count": 30,
+      "nontrivial_triangle_holonomies": 60,
+      "maximum_residuals": {
+        "transition_unitarity": 9.993195152404798e-16,
+        "transition_inverse": 1.286871710911443e-15,
+        "public_effect_covariance": 6.661338147750939e-16,
+        "history_action_intertwining": 1.2658490090568385e-15,
+        "module_associator_intertwining": 1.1102230246251565e-16,
+        "bulk_associator_intertwining": 1.1102230246251565e-16,
+        "triangle_operator_representation": 1.5151595604785607e-15,
+        "common_public_effect_holonomy": 8.881784197001252e-16,
+        "tetrahedron_coherence": 9.993195152404798e-16
+      },
+      "triangles": [
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            1,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            0
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            3
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            1
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            4
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4,
+            5
+          ],
+          "holonomy_permutation": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_is_nontrivial": false
+        },
+        {
+          "contexts": [
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            2
+          ],
+          "holonomy_permutation": [
+            0,
+            2,
+            1
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            3
+          ],
+          "holonomy_permutation": [
+            2,
+            1,
+            0
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            4
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        },
+        {
+          "contexts": [
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "common_labels": [
+            5
+          ],
+          "holonomy_permutation": [
+            1,
+            0,
+            2
+          ],
+          "holonomy_is_nontrivial": true
+        }
+      ],
+      "four_cliques": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      ]
+    }
+  ],
+  "universal_chart_audit": {
+    "S3_permutations": 6,
+    "multiplication_pairs": 36,
+    "maximum_operator_representation_residual": 1.3477749858916062e-15,
+    "maximum_coordinate_representation_mod3_residual": 0,
+    "n7_clique_counts": {
+      "2": 210,
+      "3": 350,
+      "4": 140
+    },
+    "maximum_union_size_by_clique_size": {
+      "2": 4,
+      "3": 5,
+      "4": 6
+    }
+  },
+  "totals": {
+    "triangles": 154,
+    "four_cliques": 36,
+    "nontrivial_triangle_holonomies": 84
+  },
+  "maximum_residuals": {
+    "transition_unitarity": 9.993195152404798e-16,
+    "transition_inverse": 1.286871710911443e-15,
+    "public_effect_covariance": 6.661338147750939e-16,
+    "history_action_intertwining": 1.2658490090568385e-15,
+    "module_associator_intertwining": 1.1102230246251565e-16,
+    "bulk_associator_intertwining": 1.1102230246251565e-16,
+    "triangle_operator_representation": 1.5151595604785607e-15,
+    "common_public_effect_holonomy": 8.881784197001252e-16,
+    "tetrahedron_coherence": 9.993195152404798e-16
+  },
+  "gates": {
+    "input_null_complete_module_instrument_passes": true,
+    "forced_shared_pair_transitions_are_unitary_invertible_and_publicly_covariant": true,
+    "chart_transitions_intertwine_history_action": true,
+    "chart_transitions_intertwine_module_and_bulk_associators": true,
+    "strict_context_one_cocycle_is_correctly_rejected": true,
+    "triangle_holonomy_is_the_forced_chart_representation": true,
+    "triangle_holonomy_is_invisible_on_literal_common_public_overlap": true,
+    "higher_context_interchangers_obey_tetrahedron_coherence": true,
+    "complete_context_complexes_through_six_caps_are_included": true,
+    "universal_chart_representation_and_local_pattern_bound_extend_descent_to_all_n": true
+  },
+  "all_gates_pass": true
+}

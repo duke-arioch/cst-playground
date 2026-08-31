@@ -1,0 +1,79 @@
+{
+  "gate": "all-depth h-blind append no-publication theorem",
+  "verdict": "For a durable holonomy sector h, any adaptive append process whose channel at every step factors as I_h tensor Phi remains factorized at every depth. If the non-h degrees initially contain no h record, every future disjoint fragment has zero Holevo information and identical conditional states; the reduced h state, including its coherence, is unchanged. Preexisting correlations may be transported but cannot gain information by data processing. Equal visible transition probabilities alone are insufficient: an h-controlled hidden phase can publish fully while leaving the coarse geometry probability constant. The current bare CSG plus public-leaf architecture satisfies the stronger factorization, so no larger scan of that unchanged dynamics can uncover publication.",
+  "scope": "All finite depths, adaptive classical histories, convex mixtures, and refoliations under the exact I_h tensor Phi hypothesis; arbitrary input states for reduced-h no-signalling and zero-initial-record states for record genesis. The finite certificate checks random adaptive trees, quantum isometries, data-processing controls, and explicit hypothesis violations; the accompanying proof is algebraic.",
+  "premortem": {
+    "analytical_first": "tensor-factor closure and data processing prove the all-depth statement",
+    "observable": "new fragments exclude h itself; record information and reduced-source coherence are distinct diagnostics",
+    "smuggled_assumption": "I_h tensor Phi and no initial record are explicit hypotheses, not inferred from equal probabilities",
+    "algorithm_artifact": "the statement is invariant under depth, adaptive scheduling, mixtures, and refoliation",
+    "effect_size": "the forbidden information increase is exactly zero; the hidden-phase counterexample carries ln(3)",
+    "simplest_alternative": "preexisting records and shared-source access are classified as transport/access, not genesis",
+    "falsifier": "positive new-fragment information or changed reduced h under a genuinely factorized channel would reject the theorem"
+  },
+  "adaptive_classical": {
+    "random_adaptive_trees": 6,
+    "depth": 9,
+    "holonomy_values": 9,
+    "maximum_final_histories": 512,
+    "maximum_normalization_residual": 2.220446049250313e-16,
+    "maximum_h_conditional_fragment_residual": 0.0,
+    "maximum_final_mutual_information_nats": 1.7763568394002505e-15
+  },
+  "quantum_local_channels": {
+    "random_local_isometries_and_entangled_inputs": 32,
+    "maximum_reduced_h_no_signalling_residual": 2.2354479098002395e-16,
+    "maximum_no_record_fragment_conditional_residual": 0.0
+  },
+  "data_processing": {
+    "random_preexisting_record_channels": 200,
+    "maximum_data_processing_information_increase_nats": 0.0,
+    "zero_initial_record_output_information_nats": 0.0
+  },
+  "composition": {
+    "random_factorized_matrix_trials": 64,
+    "composition_factorization_residual": 0.0,
+    "convex_adaptive_mixture_factorization_residual": 0.0,
+    "disjoint_refoliation_order_residual": 0.0
+  },
+  "hidden_phase_counterexample": {
+    "coarse_geometry_outcomes": 1,
+    "coarse_geometry_probability_spread_over_h": 0.0,
+    "environment_Holevo_information_nats": 1.098612288668108,
+    "expected_full_information_nats": 1.0986122886681098,
+    "maximum_distinct_environment_overlap_squared": 2.783456818853826e-17,
+    "source_offdiagonal_before": 0.3333333333333333,
+    "source_offdiagonal_after": 0.0,
+    "channel_factorizes_as_I_h_tensor_Phi": false
+  },
+  "preexisting_and_shared_source_controls": {
+    "preexisting_archive_information_nats": 1.0986122886681096,
+    "future_revealed_information_nats": 1.0986122886681096,
+    "new_information_created_nats": 0.0,
+    "shared_source_direct_access_information_nats": 1.0986122886681098,
+    "shared_source_is_disjoint_fragment": false
+  },
+  "tests": {
+    "finite_trigger_publication_uniqueness_public_functor_and_CSG_sources_pass": true,
+    "arbitrary_depth_adaptive_h_blind_classical_instruments_create_zero_record_information": true,
+    "local_trace_preserving_quantum_channels_preserve_reduced_h_and_no_record_condition": true,
+    "preexisting_information_cannot_increase_under_h_blind_future_processing": true,
+    "factorized_channels_close_under_composition_adaptive_mixture_and_disjoint_refoliation": true,
+    "equal_geometry_probabilities_without_channel_factorization_can_hide_full_publication": true,
+    "revealing_a_preexisting_record_or_including_the_source_is_not_record_genesis": true
+  },
+  "decision": {
+    "I_h_tensor_Phi_append_channels_can_generate_h_information_at_some_later_depth": false,
+    "adaptive_histories_or_refoliation_can_evade_that_no_go": false,
+    "such_channels_can_dephase_or_change_the_reduced_h_source": false,
+    "preexisting_h_information_can_be_transported_or_revealed": true,
+    "that_transport_counts_as_new_publication_genesis": false,
+    "equal_visible_transition_probabilities_are_sufficient_for_the_no_go": false,
+    "channel_level_I_h_tensor_Phi_factorization_is_the_load_bearing_hypothesis": true,
+    "current_bare_CSG_plus_public_leaf_architecture_satisfies_that_hypothesis": true,
+    "a_larger_scan_of_the_unchanged_factorized_dynamics_can_find_publication": false,
+    "publication_requires_an_h_dependent_channel_initial_boundary_correlation_or_shared_source_access": true,
+    "only_the_first_option_is_new_dynamical_record_creation": true
+  },
+  "all_tests_pass": true
+}

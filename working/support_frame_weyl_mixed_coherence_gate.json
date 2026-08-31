@@ -1,0 +1,144 @@
+{
+  "gate": "mixed frame-archive / Weyl / associator coherence typing",
+  "scope": "classification of actions already supplied by the certified frame and decorated-history packages; no cap-decoration bridge is added",
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "finite commutant and outcome-centralizer classifications decide whether a mixed action is already typed"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "tensor-factor commutation is separated from a genuinely shared carrier action"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG RESOLVED BY SCOPE",
+      "note": "no map from Z3 history labels to cap outcomes is declared, so none is invented"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "full S_n naturality, rather than a named three-cap coordinate, defines the invariant question"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "centralizer dimensions and exact commutators replace fit-sized claims"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the boring tensor-product closure is explicitly identified as noninteracting"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a nonscalar cap-effect-preserving natural action would falsify the bridge requirement"
+    }
+  ],
+  "carrier_commutant_rows": [
+    {
+      "n": 3,
+      "S_n_carrier_commutant_dimension": 2,
+      "S_n_and_all_cap_effects_commutant_dimension": 1
+    },
+    {
+      "n": 4,
+      "S_n_carrier_commutant_dimension": 2,
+      "S_n_and_all_cap_effects_commutant_dimension": 1
+    },
+    {
+      "n": 5,
+      "S_n_carrier_commutant_dimension": 2,
+      "S_n_and_all_cap_effects_commutant_dimension": 1
+    },
+    {
+      "n": 6,
+      "S_n_carrier_commutant_dimension": 2,
+      "S_n_and_all_cap_effects_commutant_dimension": 1
+    }
+  ],
+  "outcome_centralizer_rows": [
+    {
+      "n": 3,
+      "centralizer_size": 1,
+      "centralizer_elements": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "centralizer_size": 1,
+      "centralizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "centralizer_size": 1,
+      "centralizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "centralizer_size": 1,
+      "centralizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    }
+  ],
+  "chosen_three_cap_Z3_control": {
+    "rotation_order_three_residual": 3.899247794245445e-17,
+    "rotation_reflection_commutator_norm": 1.7320508075688772,
+    "rotation_moves_cap_effect_residual": 2.220446049250313e-16,
+    "interpretation": "a Z3 rotation becomes available only after choosing an oriented three-cap frame; it is not central under the full S3 symmetry"
+  },
+  "tensor_mixed_control": {
+    "archive_dimension": 15,
+    "Weyl_dimension": 6,
+    "associator_test_dimension": 3,
+    "archive_path_intertwining_residual": 2.942091015256665e-15,
+    "archive_orthogonality_residual": 1.5987211554602254e-14,
+    "archive_Weyl_mixed_square_residual": 0.0,
+    "archive_associator_mixed_square_residual": 0.0,
+    "three_operator_word_residual": 2.2573252085333467e-16,
+    "classification": "external tensor-product coherence: exact but noninteracting"
+  },
+  "interpretation": "the existing archive and Weyl/associator structures form a valid external product, so all mixed equations close trivially.  They do not yet define one interacting growth 2-functor.  Full S_n naturality forces every action preserving the individual frame effects and outcomes to be trivial.  A nontrivial overlap needs new bridge data, minimally an oriented/colored cap structure or a decoration-dependent observer law, and its coherence must then be tested rather than inherited from tensor commutation",
+  "gates": {
+    "frame_carrier_Sn_commutant_is_trivial_plus_standard": true,
+    "preserving_every_cap_effect_reduces_carrier_action_to_scalars": true,
+    "full_Sn_outcome_centralizer_is_trivial": true,
+    "chosen_three_cap_Z3_rotation_exists": true,
+    "chosen_Z3_rotation_breaks_full_reflection_naturality": true,
+    "archive_and_Weyl_tensor_square_closes": true,
+    "archive_and_associator_tensor_square_closes": true,
+    "three_factor_tensor_word_closes_only_separably": true
+  },
+  "all_gates_pass": true
+}

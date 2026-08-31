@@ -1,0 +1,142 @@
+{
+  "gate": "dual diagonality from durable-record/superselection audit",
+  "verdict": "durable memory and conservation do not force the cosmological state to be diagonal in the holonomy-character basis. Identity archive transport and charge-commuting unitaries preserve coherence, and coherent copying to an orthogonal immutable record preserves it globally. Diagonality follows only after tracing or actually reading that record, phase twirling, or restricting the physical observable algebra to record-diagonal operators. The existing Weyl clock/shift algebra is the full qutrit matrix algebra with scalar center, so it supplies no intrinsic superselection. Consequently the Fourier tower's Haar newborn probabilities remain conditional for an unmeasured universe. They become an exact operational prediction for the sequence: publish/dephase the holonomy record, then perform the conjugate provenance Fourier read",
+  "scope": "the certified qutrit holonomy/provenance carrier, coherent orthogonal record copy, retained-record history functional, immutable archive identity transport, and Fourier comparison read; no claim is made that every global comparison operator is physically implementable",
+  "conservation_vs_diagonality": {
+    "coherent_and_mixed_character_diagonals_match": true,
+    "identity_transport_preserves_character_coherence": 0.3333333333333334,
+    "charge_commuting_clock_unitary_commutator": 0.0,
+    "charge_commuting_unitary_preserves_purity": 1.0000000000000004,
+    "charge_commuting_unitary_preserves_nonzero_coherence": 0.3333333333333334,
+    "conservation_forces_diagonality": false
+  },
+  "coherent_record_copy_vs_read": {
+    "copy_isometry_residual": 0.0,
+    "encoded_global_purity": 1.0000000000000007,
+    "encoded_global_offdiagonal": 0.3333333333333334,
+    "coherent_recovery_residual": 0.0,
+    "tracing_record_equals_dephasing_residual": 0.0,
+    "logical_shift_preserves_code_and_detects_coherence": {
+      "coherent_expectation": {
+        "real": 1.0000000000000002,
+        "imag": 0.0
+      },
+      "mixed_expectation": {
+        "real": 0.0,
+        "imag": 0.0
+      }
+    },
+    "durable_orthogonal_copy_forces_global_diagonality": false,
+    "discarding_or_reading_the_copy_forces_reduced_diagonality": true
+  },
+  "observable_algebra": {
+    "Weyl_relation_residual": 6.497413668604471e-16,
+    "Weyl_basis_Hilbert_Schmidt_residual": 7.108895957933346e-16,
+    "generated_algebra_dimension": 9,
+    "full_Weyl_algebra_center_dimension": 1,
+    "record_diagonal_algebra_dimension": 3,
+    "record_diagonal_algebra_is_a_superselection_restriction": true
+  },
+  "Fourier_complementarity": {
+    "same_dual_record_probabilities": [
+      0.3333333333333334,
+      0.3333333333333334,
+      0.3333333333333334
+    ],
+    "coherent_provenance_Born_probabilities": [
+      1.0000000000000007,
+      1.232595164407831e-32,
+      6.162975822039155e-32
+    ],
+    "mixed_provenance_Born_probabilities": [
+      0.33333333333333337,
+      0.33333333333333337,
+      0.33333333333333337
+    ],
+    "after_actual_record_dephasing_provenance_Born_probabilities": [
+      0.33333333333333354,
+      0.3333333333333335,
+      0.3333333333333335
+    ],
+    "maximum_coherent_Haar_defect": 0.6666666666666674,
+    "maximum_dephased_Haar_defect": 2.220446049250313e-16,
+    "record_statistics_alone_determine_provenance_statistics": false
+  },
+  "twirl": {
+    "clock_twirl_equals_dephasing_residual": 1.1140712962147224e-16,
+    "twirl_is_an_additional_phase_symmetry_or_unread_measurement": true,
+    "holonomy_is_gauge_invariant_so_vertex_gauge_does_not_supply_this_twirl": true
+  },
+  "prior_record_gate_decision": {
+    "retained_record_measure_normalized": true,
+    "retained_record_interference_zero": true,
+    "unrecorded_interference_nonzero": true,
+    "unrecorded_measure_canonically_normalized": false,
+    "unrecorded_measure_Kraus_gauge_invariant": false,
+    "derived_cocycle_supplies_normalized_measure": false,
+    "parameter_free_quantum_backreaction_pass": false
+  },
+  "classification": {
+    "derived": "a named unread record/dephasing channel makes the complementary provenance Born distribution Haar",
+    "not_derived": "dual diagonality of the global unmeasured cosmological state",
+    "extra_options": [
+      "actual publication/trace of the holonomy record",
+      "clock-phase twirl as a state principle",
+      "record-diagonal superselection algebra"
+    ],
+    "incompatible_overclaim": "using the full Fourier/Weyl comparison algebra while claiming that archive immutability itself superselects its diagonal subalgebra"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "three-dimensional channel and commutant identities decide the issue exactly"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "global density coherence, record-diagonal statistics, reduced dephasing, and Fourier outcomes are kept separate"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "tracing, phase twirling, and diagonal-algebra restriction are explicitly named extra operations"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "the control uses basis-independent purity and the exact Weyl algebra center, not a numerical fit"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "states with identical record probabilities give delta versus Haar conjugate outcomes, an order-one distinction"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "ordinary unread measurement/dephasing fully explains operational diagonality; no cosmological superselection is inferred"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "coherence loss under identity transport, a nontrivial center of the full Weyl algebra, or Haar Fourier outcomes for the coherent control would overturn the result"
+    }
+  ],
+  "tests": {
+    "input_retained_record_archive_and_Fourier_tower_certificates_pass": true,
+    "conservation_and_identity_archive_transport_do_not_force_diagonality": true,
+    "coherent_orthogonal_record_copy_preserves_global_purity_and_offdiagonals": true,
+    "tracing_or_actually_reading_the_record_dephases_the_reduced_state": true,
+    "the_coherent_record_contains_an_operator_that_detects_the_phase": true,
+    "the_Weyl_clock_shift_algebra_has_no_nontrivial_superselection_center": true,
+    "restricting_to_record_diagonal_observables_would_be_an_extra_algebra_choice": true,
+    "equal_holonomy_record_probabilities_can_give_delta_or_Haar_provenance_probabilities": true,
+    "an_actual_holonomy_read_followed_by_the_Fourier_read_does_give_Haar": true,
+    "phase_twirling_is_exactly_dephasing_but_is_not_vertex_gauge": true,
+    "prior_retained_history_classicality_does_not_select_a_coherent_eraser": true,
+    "dual_diagonality_is_not_derived_by_durable_memory_or_conservation_alone": true,
+    "Haar_selection_becomes_operationally_derived_only_after_a_named_read_trace_or_superselection_rule": true
+  },
+  "all_tests_pass": true
+}

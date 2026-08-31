@@ -1,0 +1,328 @@
+{
+  "gate": "nested S5-covariant resolution profile on one five-cap carrier",
+  "carrier": {
+    "position_count": 8,
+    "cap_count": 5,
+    "ray_overlap": -0.14285714285714285,
+    "reduced_operator_dimension": 5,
+    "full_active_carrier": "1 + R^7 tensor R^5",
+    "full_active_dimension": 36
+  },
+  "complete_commutant": {
+    "dimensions_by_correlation_size": {
+      "3": 5,
+      "4": 4,
+      "5": 2
+    },
+    "total_parameters": 11,
+    "construction": "full symmetric operator space averaged over S_r x S_(5-r)"
+  },
+  "thresholds": {
+    "2": {
+      "exact": 0.8829238853601822,
+      "formula": "7/(1+sqrt(48))"
+    },
+    "3": {
+      "numerical_estimate": 0.867248435,
+      "certified_lower": 0.86724836,
+      "certified_upper": 0.86724851,
+      "interval_width": 1.4999999997655777e-07,
+      "active_parameter_count": 5,
+      "lower_parameters": [
+        1.0117764160427367,
+        -0.8506095527366293,
+        -0.08632160990223056,
+        -0.40256261536973953,
+        0.04980680072804148
+      ],
+      "lower_minimum_effect_eigenvalue": 1.3294537261762913e-08,
+      "lower_completeness_residual": 1.3877787807814457e-17,
+      "lower_pair_marginal_residual": 2.220446049250313e-16,
+      "lower_stabilizer_covariance_residual": 1.5543122344752192e-15,
+      "fixed_eta_certificate_evaluations": 2,
+      "lower_certificate": {
+        "maximum_common_margin": 1.3274538013387743e-08,
+        "minimum_constraint_eigenvalue": 2.0000005348458297e-11,
+        "parameters": [
+          1.0117764160427367,
+          -0.8506095527366293,
+          -0.08632160990223056,
+          -0.40256261536973953,
+          0.04980680072804148
+        ],
+        "central_path_iterations": 791,
+        "primal_dual_gap": 2.999803888804391e-11,
+        "dual": {
+          "success": true,
+          "kind": "balanced_eigenray_LP",
+          "atom_count": 220,
+          "active_atom_count": 3,
+          "parameter_balance_residual": 4.409833517907179e-17,
+          "trace_normalization_residual": 0.0,
+          "minimum_eigenvalue": -4.459024861063496e-17,
+          "objective": 1.3304536052275786e-08,
+          "objective_polynomial_eta_coefficients": [
+            0.125,
+            -0.1144190491529045,
+            -0.03426350001303522
+          ],
+          "central_path_mu": 1e-11
+        }
+      },
+      "upper_certificate": {
+        "maximum_common_margin": -1.2802859141445614e-08,
+        "minimum_constraint_eigenvalue": 1.999998730810297e-11,
+        "parameters": [
+          1.0117765656166307,
+          -0.8506100566662693,
+          -0.08632183898192133,
+          -0.40256270765716773,
+          0.04980681214644805
+        ],
+        "central_path_iterations": 865,
+        "primal_dual_gap": 2.999804614781275e-11,
+        "dual": {
+          "success": true,
+          "kind": "balanced_eigenray_LP",
+          "atom_count": 220,
+          "active_atom_count": 3,
+          "parameter_balance_residual": 2.7328141614620712e-17,
+          "trace_normalization_residual": 0.0,
+          "minimum_eigenvalue": -2.8135518584367725e-17,
+          "objective": -1.2772861095297801e-08,
+          "objective_polynomial_eta_coefficients": [
+            0.125,
+            -0.11441865154578816,
+            -0.03426395848274616
+          ],
+          "central_path_mu": 1e-11
+        }
+      },
+      "upper_dual_maximum_through_pair_ceiling": -1.2772861081311593e-08
+    },
+    "4": {
+      "numerical_estimate": 0.8672300500000001,
+      "certified_lower": 0.86723002,
+      "certified_upper": 0.86723008,
+      "interval_width": 5.999999996841865e-08,
+      "active_parameter_count": 9,
+      "lower_parameters": [
+        1.024063583119532,
+        -0.8312217920029952,
+        -0.06882842371378532,
+        -0.42266695577766594,
+        0.04494055242428115,
+        -0.9392422968510835,
+        0.4600732700533185,
+        0.05952789227446018,
+        0.3118237222744387
+      ],
+      "lower_minimum_effect_eigenvalue": 2.611385410224463e-09,
+      "lower_completeness_residual": 2.220446049250313e-16,
+      "lower_pair_marginal_residual": 2.220446049250313e-16,
+      "lower_stabilizer_covariance_residual": 1.2212453270876722e-15,
+      "fixed_eta_certificate_evaluations": 2,
+      "lower_certificate": {
+        "maximum_common_margin": 2.5813608683526895e-09,
+        "minimum_constraint_eigenvalue": 3.002462657954307e-11,
+        "parameters": [
+          1.024063583119532,
+          -0.8312217920029952,
+          -0.06882842371378532,
+          -0.42266695577766594,
+          0.04494055242428115,
+          -0.9392422968510835,
+          0.4600732700533185,
+          0.05952789227446018,
+          0.3118237222744387
+        ],
+        "central_path_iterations": 944,
+        "primal_dual_gap": 1.7493990764329877e-10,
+        "dual": {
+          "success": true,
+          "kind": "balanced_eigenray_LP",
+          "atom_count": 275,
+          "active_atom_count": 10,
+          "parameter_balance_residual": 1.6606371705585386e-16,
+          "trace_normalization_residual": 6.661338147750939e-16,
+          "minimum_eigenvalue": -3.786170560182886e-17,
+          "objective": 2.7563007759959882e-09,
+          "objective_polynomial_eta_coefficients": [
+            0.06250000000000004,
+            -0.0665501458424366,
+            -0.006363236113050312
+          ],
+          "central_path_mu": 1e-11
+        }
+      },
+      "upper_certificate": {
+        "maximum_common_margin": -2.0738425678210537e-09,
+        "minimum_constraint_eigenvalue": 3.002462810081408e-11,
+        "parameters": [
+          1.0240642124471993,
+          -0.8312215564470099,
+          -0.06882773190745231,
+          -0.42266623454260294,
+          0.044940803392014374,
+          -0.9392427857549872,
+          0.46007374678916535,
+          0.05952699018066339,
+          0.31182404802331015
+        ],
+        "central_path_iterations": 726,
+        "primal_dual_gap": 1.749352595334236e-10,
+        "dual": {
+          "success": true,
+          "kind": "balanced_eigenray_LP",
+          "atom_count": 275,
+          "active_atom_count": 10,
+          "parameter_balance_residual": 1.3341010559391672e-16,
+          "trace_normalization_residual": 3.3306690738754696e-16,
+          "minimum_eigenvalue": -1.3119199099034195e-17,
+          "objective": -1.89890730828763e-09,
+          "objective_polynomial_eta_coefficients": [
+            0.06249999999999998,
+            -0.06655014542302075,
+            -0.00636323659666734
+          ],
+          "central_path_mu": 1e-11
+        }
+      },
+      "upper_dual_maximum_through_pair_ceiling": -1.89890730657033e-09
+    },
+    "5": {
+      "numerical_estimate": 0.86722978,
+      "certified_lower": 0.86722972,
+      "certified_upper": 0.86722984,
+      "interval_width": 1.200000000478596e-07,
+      "active_parameter_count": 11,
+      "lower_parameters": [
+        1.0193567284708194,
+        -0.8354136116729738,
+        -0.07548311596534618,
+        -0.43249058458993905,
+        0.040787530230456434,
+        -0.9219691575252494,
+        0.4704731459761214,
+        0.08947728106511664,
+        0.33897897083295325,
+        0.7688969503388606,
+        -0.12399311641918556
+      ],
+      "lower_minimum_effect_eigenvalue": 2.5057405651281328e-09,
+      "lower_completeness_residual": 4.440892098500626e-16,
+      "lower_pair_marginal_residual": 3.3306690738754696e-16,
+      "lower_stabilizer_covariance_residual": 8.881784197001252e-16,
+      "fixed_eta_certificate_evaluations": 2,
+      "lower_certificate": {
+        "maximum_common_margin": 2.4657407482546895e-09,
+        "minimum_constraint_eigenvalue": 3.999995478475667e-11,
+        "parameters": [
+          1.0193567284708194,
+          -0.8354136116729738,
+          -0.07548311596534618,
+          -0.43249058458993905,
+          0.040787530230456434,
+          -0.9219691575252494,
+          0.4704731459761214,
+          0.08947728106511664,
+          0.33897897083295325,
+          0.7688969503388606,
+          -0.12399311641918556
+        ],
+        "central_path_iterations": 661,
+        "primal_dual_gap": 1.5215938560158827e-10,
+        "dual": {
+          "success": true,
+          "kind": "balanced_eigenray_LP",
+          "atom_count": 330,
+          "active_atom_count": 11,
+          "parameter_balance_residual": 1.4282198394525102e-16,
+          "trace_normalization_residual": 2.4424906541753444e-15,
+          "minimum_eigenvalue": -8.870408931265491e-18,
+          "objective": 2.6179001338562777e-09,
+          "objective_polynomial_eta_coefficients": [
+            0.031250000000000076,
+            -0.03335145620462632,
+            -0.0030935545464642316
+          ],
+          "central_path_mu": 1e-11
+        }
+      },
+      "upper_certificate": {
+        "maximum_common_margin": -2.1806815957122754e-09,
+        "minimum_constraint_eigenvalue": 4.0000337154065024e-11,
+        "parameters": [
+          1.0193571397367374,
+          -0.8354135864080606,
+          -0.07548293143052304,
+          -0.43249054620885535,
+          0.04078755966029163,
+          -0.9219695890888129,
+          0.4704731261872904,
+          0.08947640267218027,
+          0.33897846856364566,
+          0.7688982310241913,
+          -0.12399104590598006
+        ],
+        "central_path_iterations": 727,
+        "primal_dual_gap": 1.521939131626679e-10,
+        "dual": {
+          "success": true,
+          "kind": "balanced_eigenray_LP",
+          "atom_count": 330,
+          "active_atom_count": 11,
+          "parameter_balance_residual": 1.4332753026586383e-16,
+          "trace_normalization_residual": 1.9984014443252818e-15,
+          "minimum_eigenvalue": -2.1014677833844478e-17,
+          "objective": -2.0284876825496075e-09,
+          "objective_polynomial_eta_coefficients": [
+            0.03125000000000006,
+            -0.03335144047474644,
+            -0.0030935726849854964
+          ],
+          "central_path_mu": 1e-11
+        }
+      },
+      "upper_dual_maximum_through_pair_ceiling": -2.0284876877177394e-09
+    }
+  },
+  "scope": "one eight-position five-cap carrier with the declared canonical pair law; finite numerical primal/PSD-dual brackets, not an all-causet scaling theorem",
+  "gates": {
+    "five_ray_Gram_geometry_exact": true,
+    "commutant_dimensions_are_5_4_2": true,
+    "commutant_bases_are_stabilizer_invariant": true,
+    "total_higher_parameter_count_is_11": true,
+    "k3_strictly_positive_lower_parent": true,
+    "k3_lower_parent_complete": true,
+    "k3_all_pair_marginals_exact": true,
+    "k3_stabilizer_covariance_exact": true,
+    "k3_upper_balanced_PSD_dual": true,
+    "k3_upper_dual_balance_exact": true,
+    "k3_upper_dual_PSD": true,
+    "k3_upper_dual_objective_negative": true,
+    "k3_same_dual_excludes_every_larger_eta": true,
+    "k4_strictly_positive_lower_parent": true,
+    "k4_lower_parent_complete": true,
+    "k4_all_pair_marginals_exact": true,
+    "k4_stabilizer_covariance_exact": true,
+    "k4_upper_balanced_PSD_dual": true,
+    "k4_upper_dual_balance_exact": true,
+    "k4_upper_dual_PSD": true,
+    "k4_upper_dual_objective_negative": true,
+    "k4_same_dual_excludes_every_larger_eta": true,
+    "k5_strictly_positive_lower_parent": true,
+    "k5_lower_parent_complete": true,
+    "k5_all_pair_marginals_exact": true,
+    "k5_stabilizer_covariance_exact": true,
+    "k5_upper_balanced_PSD_dual": true,
+    "k5_upper_dual_balance_exact": true,
+    "k5_upper_dual_PSD": true,
+    "k5_upper_dual_objective_negative": true,
+    "k5_same_dual_excludes_every_larger_eta": true,
+    "same_carrier_certifies_strict_eta2_gt_eta3": true,
+    "same_carrier_certifies_strict_eta3_gt_eta4": true,
+    "same_carrier_certifies_strict_eta4_gt_eta5": true
+  },
+  "all_gates_pass": true
+}

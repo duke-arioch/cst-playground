@@ -1,0 +1,144 @@
+{
+  "gate": "smallest three-completed-region contextual cap net",
+  "geometry": {
+    "top_labels": [
+      "AL",
+      "F",
+      "P",
+      "Q",
+      "R",
+      "AR"
+    ],
+    "omitted_full_top_per_cap": [
+      "AL",
+      "F",
+      "AR"
+    ],
+    "natural_order_dimension": 720,
+    "decoration_dimension": 216,
+    "full_decorated_dimension": 155520,
+    "active_natural_order_dimension": 16,
+    "active_reduction_fraction": 0.022222222222222223,
+    "concatenated_basis_singular_values": [
+      1.7320508075688772,
+      1.0954451150103328,
+      1.0954451150103326,
+      1.0954451150103324,
+      1.0954451150103324,
+      1.0954451150103321,
+      1.095445115010332,
+      1.095445115010332,
+      1.0954451150103317,
+      1.0954451150103317,
+      1.0954451150103315,
+      0.7745966692414835,
+      0.7745966692414832,
+      0.7745966692414832,
+      0.7745966692414828,
+      0.7745966692414826,
+      2.4396285851598217e-15,
+      8.804389032955911e-16
+    ],
+    "cap_projector_ranks": [
+      6,
+      6,
+      6
+    ],
+    "pair_overlap_residual": 1.1379786002407855e-15,
+    "projector_residual": 2.3314683517128287e-15
+  },
+  "canonical_pair_law_extension": {
+    "pair_compatibility_threshold_exact": "5/(1+2*sqrt(6))",
+    "pair_compatibility_threshold": 0.8476042359926862,
+    "minimum_pair_effect_at_threshold": -3.1928834327529456e-15,
+    "minimum_operator_Boole_eigenvalue_at_pair_threshold": 0.015343902775171652,
+    "Boole_channel_minima_at_pair_threshold": [
+      0.05166851804796297,
+      0.015343902775171652,
+      0.01534390277517198,
+      0.015343902775171815
+    ],
+    "necessary_Boole_upper_threshold": 0.8476042359926862,
+    "certified_lower_threshold_zero_triple_correlation": 0.4302272584569699,
+    "certified_lower_threshold_natural_symmetrized_cubic": 0.4824051498650906,
+    "constructive_Dykstra_refinement": {
+      "read_strength": 0.8,
+      "minimum_effect_eigenvalue": -1.7658409979265525e-12,
+      "completeness_residual": 2.220446049250313e-16,
+      "pair_marginal_residual": 6.661338147750939e-16,
+      "cycles": 67,
+      "last_step": 2.957811773285357e-11,
+      "triple_correlation_operator_norm": 0.44404082058564187
+    },
+    "maximal_pair_strength_nonextension": {
+      "primal_minimum_after_projection": -0.010968588080038056,
+      "projection_cycles": 30000,
+      "last_projection_step": 0.09953442653841194,
+      "balanced_semidefinite_Farkas_witness": {
+        "normalization": 72327.53680586605,
+        "balance_residual": 7.826025907457133e-06,
+        "objective": -0.037109827726775305,
+        "minimum_eigenvalue": -2.2683183656253307e-17,
+        "balanced_rank_one_ray_count": 41,
+        "balanced_LP_success": true,
+        "balanced_balance_residual": 1.1610114716050442e-13,
+        "balanced_trace_normalization_residual": 5.3179682879545e-14,
+        "balanced_objective": -0.04130348731193541,
+        "balanced_minimum_eigenvalue": -2.174938030099349e-17
+      }
+    },
+    "classification": "the canonical laws extend at eta=0.8 but not at their maximal pairwise strength; pairwise compatibility therefore does not imply cyclic global compatibility"
+  },
+  "singleton_schedule": {
+    "read_strength": 0.3333333333333333,
+    "completeness_residual": 2.220446049250313e-16,
+    "minimum_effect_eigenvalue": -4.996003610813211e-16,
+    "single_marginal_residual": 2.220446049250313e-16,
+    "iterated_coarse_graining_residual": 1.1102230246251565e-16,
+    "construction": "choose one cap uniformly, retain the scheduler branch, read it sharply, and fair-sample the other two output bits"
+  },
+  "pair_schedule": {
+    "internal_pair_strength": 0.8476042339926861,
+    "effective_one_cap_strength": 0.5650694893284575,
+    "completeness_residual": 2.220446049250313e-16,
+    "minimum_effect_eigenvalue": 0.001279217878735585,
+    "single_marginal_residual": 4.440892098500626e-16,
+    "iterated_coarse_graining_residual": 1.1102230246251565e-16,
+    "S3_spectral_covariance_residual": 7.771561172376096e-16,
+    "instrument_total_channel_norm": 1.000000000000002,
+    "instrument_coarse_graining_residual": 2.220446049250313e-16,
+    "canonical_diluted_pair_law_operator_mismatch": 0.05507985867027829,
+    "construction": "choose one cap pair uniformly, retain the scheduler branch, apply its canonical compatible instrument, and fair-sample the unselected output bit"
+  },
+  "interpretation": {
+    "existence_result": "a nonzero, S3-covariant, projectively consistent global cap instrument exists on the smallest cyclic overlap",
+    "obstruction_result": "a balanced PSD dual witness proves that maximal pairwise canonical compatibility cannot be imposed independently around the cycle, although eta=0.8 still extends",
+    "law_selection_result": "the global scheduler changes the pair correlation law while preserving every one-cap marginal, so local cap data do not select a unique observer functor",
+    "scope": "finite three-region support only; no all-causet extension or canonical scheduler law is derived"
+  },
+  "gates": {
+    "active_rank_is_16": true,
+    "all_three_cap_projectors_have_rank_6": true,
+    "pair_overlap_geometry_exact": true,
+    "projectors_exact": true,
+    "canonical_pairs_positive_at_pair_threshold": true,
+    "operator_Boole_gate_does_not_fake_an_obstruction": true,
+    "canonical_three_pair_law_constructively_extends_at_eta_0p8": true,
+    "canonical_eta_0p8_pair_marginals_exact": true,
+    "maximal_canonical_three_pair_law_has_balanced_dual_witness": true,
+    "maximal_canonical_three_pair_law_dual_balance_exact": true,
+    "maximal_canonical_three_pair_law_dual_objective_negative": true,
+    "singleton_global_POVM_positive": true,
+    "singleton_global_POVM_complete": true,
+    "singleton_marginals_exact": true,
+    "pair_scheduled_global_POVM_positive": true,
+    "pair_scheduled_global_POVM_complete": true,
+    "pair_scheduled_marginals_exact": true,
+    "pair_scheduled_effect_coarse_graining_associative": true,
+    "pair_scheduled_instrument_coarse_graining_associative": true,
+    "pair_scheduled_S3_covariant": true,
+    "scheduled_pair_law_not_secretly_canonical": true,
+    "decoration_remains_spectator": true
+  },
+  "all_gates_pass": true
+}

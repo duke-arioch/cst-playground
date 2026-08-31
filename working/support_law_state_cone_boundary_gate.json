@@ -1,0 +1,996 @@
+{
+  "gate": "law/state cone boundary criticality audit",
+  "verdict": "THE GENERIC LAW/STATE CONE FACE IS NOT A CRITICAL LOCUS IN THE MINIMAL CHARGE-RESOLVED ACTIVE-FRONT MODEL. At equality the unique zero-retirement pair 1+2 deterministically fuses to charge 0, so it is self-destroying rather than absorbing. Exact finite-K chains remain irreducible, aperiodic, and have positive stationary retirement for three maximally different two-birth correlation policies. The only inherited gelling point is the closure endpoint q0=1,t=1/3, where every retirement channel vanishes.",
+  "scope": {
+    "geometry_variant": "bounded fixed-width active frontier with uniform pair selection",
+    "charge_update": "survive: (g,h)->(g+h,b); retire: (g,h)->(b1,b2)",
+    "one_birth_state": "p=(t,(1-t)/2,(1-t)/2)",
+    "two_birth_controls": [
+      "independent",
+      "equal_pair",
+      "conjugate_pair"
+    ],
+    "qualification": "the joint newborn law is a model input because the all-causet Omega is open"
+  },
+  "analytic_boundary_identity": {
+    "q0": "1/4",
+    "sqrt_q0": "1/2",
+    "boundary_t": "1/5",
+    "ratio_r": "2",
+    "survival_table": {
+      "(0, 0)": "1/4",
+      "(0, 1)": "1/4",
+      "(0, 2)": "1/4",
+      "(1, 0)": "1/4",
+      "(1, 1)": "1/2",
+      "(1, 2)": "1",
+      "(2, 0)": "1/4",
+      "(2, 1)": "1",
+      "(2, 2)": "1/2"
+    },
+    "zero_retirement_unordered_pairs": [
+      [
+        1,
+        2
+      ]
+    ],
+    "exceptional_fusion_output": 0,
+    "exceptional_pair_is_self_destroying": true,
+    "iid_input_mean_retirement": "43/100"
+  },
+  "boundary_width_scan": [
+    {
+      "width": 2,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 6,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        6
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.7300000000000004,
+      "slem": 0.2699999999999996,
+      "width_times_gap": 1.4600000000000009,
+      "stationary_residual": 5.551115123125783e-17,
+      "stationary_minimum": 0.07401574803149602,
+      "stationary_mean_retirement": 0.49803149606299213,
+      "stationary_opposite_nonzero_pair_fraction": 0.2519685039370079,
+      "stationary_charge_fractions": [
+        0.28503937007874014,
+        0.35748031496062993,
+        0.35748031496062993
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/50"
+    },
+    {
+      "width": 2,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 6,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        6
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.7354248688935412,
+      "slem": 0.26457513110645886,
+      "width_times_gap": 1.4708497377870824,
+      "stationary_residual": 5.551115123125783e-17,
+      "stationary_minimum": 0.09672131147540983,
+      "stationary_mean_retirement": 0.5184426229508197,
+      "stationary_opposite_nonzero_pair_fraction": 0.1278688524590164,
+      "stationary_charge_fractions": [
+        0.23278688524590166,
+        0.38360655737704913,
+        0.38360655737704924
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/20"
+    },
+    {
+      "width": 2,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 6,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        6
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.2941578015096481,
+      "slem": 0.7058421984903519,
+      "width_times_gap": 0.5883156030192962,
+      "stationary_residual": 5.551115123125783e-17,
+      "stationary_minimum": 0.023611111111111124,
+      "stationary_mean_retirement": 0.43923611111111116,
+      "stationary_opposite_nonzero_pair_fraction": 0.39861111111111114,
+      "stationary_charge_fractions": [
+        0.36527777777777776,
+        0.31736111111111115,
+        0.3173611111111112
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/20"
+    },
+    {
+      "width": 3,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 10,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        10
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.7368975589233611,
+      "slem": 0.263102441076639,
+      "width_times_gap": 2.2106926767700834,
+      "stationary_residual": 1.1102230246251565e-16,
+      "stationary_minimum": 0.02152928416485909,
+      "stationary_mean_retirement": 0.496475054229935,
+      "stationary_opposite_nonzero_pair_fraction": 0.25352494577006496,
+      "stationary_charge_fractions": [
+        0.2863882863340565,
+        0.3568058568329717,
+        0.3568058568329718
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/150"
+    },
+    {
+      "width": 3,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 10,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        10
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.7704486584399552,
+      "slem": 0.2295513415600447,
+      "width_times_gap": 2.311345975319866,
+      "stationary_residual": 1.249000902703301e-16,
+      "stationary_minimum": 0.04051798619652161,
+      "stationary_mean_retirement": 0.5037888413413159,
+      "stationary_opposite_nonzero_pair_fraction": 0.2146552688019028,
+      "stationary_charge_fractions": [
+        0.2695310408852657,
+        0.3652344795573671,
+        0.36523447955736726
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/30"
+    },
+    {
+      "width": 3,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 10,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        10
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.5627338283273613,
+      "slem": 0.43726617167263865,
+      "width_times_gap": 1.6882014849820839,
+      "stationary_residual": 6.938893903907228e-17,
+      "stationary_minimum": 0.015353952725284073,
+      "stationary_mean_retirement": 0.4753387616211946,
+      "stationary_opposite_nonzero_pair_fraction": 0.3047991736039375,
+      "stationary_charge_fractions": [
+        0.31475238500334196,
+        0.342623807498329,
+        0.342623807498329
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/30"
+    },
+    {
+      "width": 4,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 15,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        15
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.5526706698680299,
+      "slem": 0.44732933013197,
+      "width_times_gap": 2.2106826794721197,
+      "stationary_residual": 2.498001805406602e-16,
+      "stationary_minimum": 0.006101338874908998,
+      "stationary_mean_retirement": 0.4961952945144318,
+      "stationary_opposite_nonzero_pair_fraction": 0.25380470548556827,
+      "stationary_charge_fractions": [
+        0.2866307447541589,
+        0.3566846276229204,
+        0.3566846276229208
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/300"
+    },
+    {
+      "width": 4,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 15,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        15
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.5691673985594128,
+      "slem": 0.43083260144058716,
+      "width_times_gap": 2.276669594237651,
+      "stationary_residual": 1.1796119636642288e-16,
+      "stationary_minimum": 0.013669185562926985,
+      "stationary_mean_retirement": 0.5005270679556686,
+      "stationary_opposite_nonzero_pair_fraction": 0.23103438197196174,
+      "stationary_charge_fractions": [
+        0.2767303577476306,
+        0.36163482112618467,
+        0.3616348211261848
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/60"
+    },
+    {
+      "width": 4,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 15,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        15
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.5319223085635509,
+      "slem": 0.4680776914364491,
+      "width_times_gap": 2.1276892342542038,
+      "stationary_residual": 1.1102230246251565e-16,
+      "stationary_minimum": 0.005732026593761812,
+      "stationary_mean_retirement": 0.4834751218574855,
+      "stationary_opposite_nonzero_pair_fraction": 0.28464575754527444,
+      "stationary_charge_fractions": [
+        0.30369518752443253,
+        0.34815240623778365,
+        0.34815240623778365
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/60"
+    },
+    {
+      "width": 6,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 28,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        28
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.3686207308163645,
+      "slem": 0.6313792691836355,
+      "width_times_gap": 2.211724384898187,
+      "stationary_residual": 1.0495077029659683e-16,
+      "stationary_minimum": 0.00048486193095474337,
+      "stationary_mean_retirement": 0.496015567849165,
+      "stationary_opposite_nonzero_pair_fraction": 0.25398443215083494,
+      "stationary_charge_fractions": [
+        0.2867865078640567,
+        0.35660674606797155,
+        0.3566067460679718
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/750"
+    },
+    {
+      "width": 6,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 28,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        28
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.37258184826178387,
+      "slem": 0.6274181517382161,
+      "width_times_gap": 2.2354910895707034,
+      "stationary_residual": 1.3530843112619095e-16,
+      "stationary_minimum": 0.0015478877086220178,
+      "stationary_mean_retirement": 0.4984392308805024,
+      "stationary_opposite_nonzero_pair_fraction": 0.24144808695292008,
+      "stationary_charge_fractions": [
+        0.2813151058480393,
+        0.3593424470759804,
+        0.35934244707598045
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/150"
+    },
+    {
+      "width": 6,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 28,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        28
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.3625424154281788,
+      "slem": 0.6374575845718212,
+      "width_times_gap": 2.1752544925690724,
+      "stationary_residual": 2.498001805406602e-16,
+      "stationary_minimum": 0.0005822564246110953,
+      "stationary_mean_retirement": 0.48899460380778803,
+      "stationary_opposite_nonzero_pair_fraction": 0.27103456999324427,
+      "stationary_charge_fractions": [
+        0.29621440130026083,
+        0.3518927993498698,
+        0.35189279934986967
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/150"
+    },
+    {
+      "width": 8,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 45,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        45
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.2765172095952553,
+      "slem": 0.7234827904047447,
+      "width_times_gap": 2.212137676762042,
+      "stationary_residual": 2.1434676950038423e-16,
+      "stationary_minimum": 3.8417734139727507e-05,
+      "stationary_mean_retirement": 0.4959477742004226,
+      "stationary_opposite_nonzero_pair_fraction": 0.25405222579957754,
+      "stationary_charge_fractions": [
+        0.28684526235963353,
+        0.356577368820183,
+        0.3565773688201833
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/1400"
+    },
+    {
+      "width": 8,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 45,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        45
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.27835900867991736,
+      "slem": 0.7216409913200826,
+      "width_times_gap": 2.226872069439339,
+      "stationary_residual": 1.1774435593192578e-16,
+      "stationary_minimum": 0.0001762520314218512,
+      "stationary_mean_retirement": 0.49763066739547346,
+      "stationary_opposite_nonzero_pair_fraction": 0.24540183268828888,
+      "stationary_charge_fractions": [
+        0.2830642549518443,
+        0.35846787252407786,
+        0.35846787252407786
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/280"
+    },
+    {
+      "width": 8,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 45,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        45
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.27365149655427135,
+      "slem": 0.7263485034457287,
+      "width_times_gap": 2.1892119724341708,
+      "stationary_residual": 4.484260185400046e-16,
+      "stationary_minimum": 5.4356080214625645e-05,
+      "stationary_mean_retirement": 0.4911039332937409,
+      "stationary_opposite_nonzero_pair_fraction": 0.2658251935671891,
+      "stationary_charge_fractions": [
+        0.2933529667657343,
+        0.3533235166171327,
+        0.3533235166171332
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/280"
+    },
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.18437367609070365,
+      "slem": 0.8156263239092963,
+      "width_times_gap": 2.212484113088444,
+      "stationary_residual": 5.66868329620468e-17,
+      "stationary_minimum": 2.4070994097718335e-07,
+      "stationary_mean_retirement": 0.4958902344806506,
+      "stationary_opposite_nonzero_pair_fraction": 0.2541097655193494,
+      "stationary_charge_fractions": [
+        0.2868951301167693,
+        0.35655243494161554,
+        0.35655243494161515
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/3300"
+    },
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.18507101128571835,
+      "slem": 0.8149289887142817,
+      "width_times_gap": 2.22085213542862,
+      "stationary_residual": 2.466288891861401e-16,
+      "stationary_minimum": 2.293787894961345e-06,
+      "stationary_mean_retirement": 0.4969346482107147,
+      "stationary_opposite_nonzero_pair_fraction": 0.24876974954953096,
+      "stationary_charge_fractions": [
+        0.2845581041374641,
+        0.3577209479312681,
+        0.3577209479312674
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/660"
+    },
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.18328160573081653,
+      "slem": 0.8167183942691835,
+      "width_times_gap": 2.1993792687697984,
+      "stationary_residual": 1.1615532212287671e-16,
+      "stationary_minimum": 4.5927662463033423e-07,
+      "stationary_mean_retirement": 0.492901269993415,
+      "stationary_opposite_nonzero_pair_fraction": 0.26138005217257926,
+      "stationary_charge_fractions": [
+        0.29091267339437127,
+        0.3545436633028142,
+        0.3545436633028143
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/660"
+    },
+    {
+      "width": 16,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 153,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        153
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.13828976460524967,
+      "slem": 0.8617102353947503,
+      "width_times_gap": 2.2126362336839946,
+      "stationary_residual": 2.0579835417801622e-16,
+      "stationary_minimum": 1.5069745538054781e-09,
+      "stationary_mean_retirement": 0.4958646087164822,
+      "stationary_opposite_nonzero_pair_fraction": 0.25413539128351775,
+      "stationary_charge_fractions": [
+        0.2869173391123825,
+        0.3565413304438088,
+        0.3565413304438084
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/6000"
+    },
+    {
+      "width": 16,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 153,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        153
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.13865497188481335,
+      "slem": 0.8613450281151867,
+      "width_times_gap": 2.2184795501570136,
+      "stationary_residual": 1.2426142742810037e-16,
+      "stationary_minimum": 2.989869655120376e-08,
+      "stationary_mean_retirement": 0.49662175422050014,
+      "stationary_opposite_nonzero_pair_fraction": 0.25027331187377555,
+      "stationary_charge_fractions": [
+        0.2852261683736585,
+        0.35738691581317084,
+        0.35738691581317106
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/1200"
+    },
+    {
+      "width": 16,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 153,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        153
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.13771675462690558,
+      "slem": 0.8622832453730944,
+      "width_times_gap": 2.2034680740304893,
+      "stationary_residual": 5.032730959406151e-17,
+      "stationary_minimum": 3.838699108470618e-09,
+      "stationary_mean_retirement": 0.4937033989505526,
+      "stationary_opposite_nonzero_pair_fraction": 0.2593941317938628,
+      "stationary_charge_fractions": [
+        0.2898228978243257,
+        0.3550885510878369,
+        0.35508855108783677
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/1200"
+    },
+    {
+      "width": 20,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 231,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        231
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.1106360800076095,
+      "slem": 0.8893639199923905,
+      "width_times_gap": 2.21272160015219,
+      "stationary_residual": 2.6242752913585046e-16,
+      "stationary_minimum": 9.431564983708794e-12,
+      "stationary_mean_retirement": 0.49585011015288377,
+      "stationary_opposite_nonzero_pair_fraction": 0.2541498898471162,
+      "stationary_charge_fractions": [
+        0.28692990453416445,
+        0.35653504773291717,
+        0.35653504773291916
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/9500"
+    },
+    {
+      "width": 20,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "equal_pair",
+      "state_count": 231,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        231
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.11086052932470769,
+      "slem": 0.8891394706752923,
+      "width_times_gap": 2.217210586494154,
+      "stationary_residual": 1.5723166212182688e-16,
+      "stationary_minimum": 3.899335915464744e-10,
+      "stationary_mean_retirement": 0.4964439233985823,
+      "stationary_opposite_nonzero_pair_fraction": 0.2511249953254589,
+      "stationary_charge_fractions": [
+        0.28560490596257504,
+        0.35719754701871226,
+        0.35719754701871237
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/1900"
+    },
+    {
+      "width": 20,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "conjugate_pair",
+      "state_count": 231,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        231
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.11028361825618271,
+      "slem": 0.8897163817438173,
+      "width_times_gap": 2.2056723651236543,
+      "stationary_residual": 8.480713567080749e-17,
+      "stationary_minimum": 3.1961686205013616e-11,
+      "stationary_mean_retirement": 0.49415763306544314,
+      "stationary_opposite_nonzero_pair_fraction": 0.258268927761777,
+      "stationary_charge_fractions": [
+        0.28920557161902166,
+        0.3553972141904893,
+        0.35539721419048886
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/1900"
+    }
+  ],
+  "fixed_width_near_face_scan": [
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.18437367609070365,
+      "slem": 0.8156263239092963,
+      "width_times_gap": 2.212484113088444,
+      "stationary_residual": 5.66868329620468e-17,
+      "stationary_minimum": 2.4070994097718335e-07,
+      "stationary_mean_retirement": 0.4958902344806506,
+      "stationary_opposite_nonzero_pair_fraction": 0.2541097655193494,
+      "stationary_charge_fractions": [
+        0.2868951301167693,
+        0.35655243494161554,
+        0.35655243494161515
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/3300"
+    },
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "21/100",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.18284178662862716,
+      "slem": 0.8171582133713728,
+      "width_times_gap": 2.194101439543526,
+      "stationary_residual": 8.424928506570173e-17,
+      "stationary_minimum": 2.2828973615917796e-07,
+      "stationary_mean_retirement": 0.5310656671326245,
+      "stationary_opposite_nonzero_pair_fraction": 0.25614336805043986,
+      "stationary_charge_fractions": [
+        0.2841020810105051,
+        0.35794895949474775,
+        0.35794895949474775
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "623/1760000"
+    },
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/4",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.17700169259520981,
+      "slem": 0.8229983074047902,
+      "width_times_gap": 2.1240203111425178,
+      "stationary_residual": 7.883970914806214e-17,
+      "stationary_minimum": 2.9338866633626264e-07,
+      "stationary_mean_retirement": 0.6386986011665534,
+      "stationary_opposite_nonzero_pair_fraction": 0.25440319733359196,
+      "stationary_charge_fractions": [
+        0.28665203163905273,
+        0.35667398418047347,
+        0.3566739841804738
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "5/8448"
+    },
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/3",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.16666666666666108,
+      "slem": 0.8333333333333389,
+      "width_times_gap": 1.999999999999933,
+      "stationary_residual": 2.7755575615628914e-17,
+      "stationary_minimum": 1.8816764231426783e-06,
+      "stationary_mean_retirement": 0.7500000000000001,
+      "stationary_opposite_nonzero_pair_fraction": 0.22222222222222218,
+      "stationary_charge_fractions": [
+        0.3333333333333335,
+        0.33333333333333337,
+        0.3333333333333331
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/792"
+    }
+  ],
+  "face_endpoint_scan": [
+    {
+      "width": 12,
+      "q0": "1/4",
+      "t": "1/5",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.18437367609070365,
+      "slem": 0.8156263239092963,
+      "width_times_gap": 2.212484113088444,
+      "stationary_residual": 5.66868329620468e-17,
+      "stationary_minimum": 2.4070994097718335e-07,
+      "stationary_mean_retirement": 0.4958902344806506,
+      "stationary_opposite_nonzero_pair_fraction": 0.2541097655193494,
+      "stationary_charge_fractions": [
+        0.2868951301167693,
+        0.35655243494161554,
+        0.35655243494161515
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/3300"
+    },
+    {
+      "width": 12,
+      "q0": "9/16",
+      "t": "3/11",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.17903648773651726,
+      "slem": 0.8209635122634827,
+      "width_times_gap": 2.148437852838207,
+      "stationary_residual": 9.958566360868809e-17,
+      "stationary_minimum": 1.105259663990634e-06,
+      "stationary_mean_retirement": 0.2932892727203511,
+      "stationary_opposite_nonzero_pair_fraction": 0.23073716364743807,
+      "stationary_charge_fractions": [
+        0.3206076902254451,
+        0.3396961548872776,
+        0.33969615488727734
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "3/10648"
+    },
+    {
+      "width": 12,
+      "q0": "81/100",
+      "t": "9/29",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.17211189334636134,
+      "slem": 0.8278881066536387,
+      "width_times_gap": 2.065342720156336,
+      "stationary_residual": 1.7221111553921906e-16,
+      "stationary_minimum": 1.719765380657572e-06,
+      "stationary_mean_retirement": 0.12737713910448803,
+      "stationary_opposite_nonzero_pair_fraction": 0.22365307462682868,
+      "stationary_charge_fractions": [
+        0.33117557732185876,
+        0.3344122113390707,
+        0.33441221133907056
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "27/185020"
+    },
+    {
+      "width": 12,
+      "q0": "9801/10000",
+      "t": "99/299",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.16722207002580602,
+      "slem": 0.832777929974194,
+      "width_times_gap": 2.0066648403096723,
+      "stationary_residual": 2.006159419089184e-16,
+      "stationary_minimum": 1.8799068507710016e-06,
+      "stationary_mean_retirement": 0.013277337836051084,
+      "stationary_opposite_nonzero_pair_fraction": 0.222236985367413,
+      "stationary_charge_fractions": [
+        0.33331101553492154,
+        0.3333444922325393,
+        0.33334449223253937
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "297/17880200"
+    },
+    {
+      "width": 12,
+      "q0": "1",
+      "t": "1/3",
+      "policy": "independent",
+      "state_count": 91,
+      "strong_component_count": 1,
+      "recurrent_class_count": 1,
+      "recurrent_class_sizes": [
+        91
+      ],
+      "irreducible": true,
+      "has_self_loop": true,
+      "spectral_gap": 0.16666666666666585,
+      "slem": 0.8333333333333341,
+      "width_times_gap": 1.9999999999999902,
+      "stationary_residual": 1.4931835607377708e-16,
+      "stationary_minimum": 1.8816764230559159e-06,
+      "stationary_mean_retirement": 0.0,
+      "stationary_opposite_nonzero_pair_fraction": 0.22222222222222238,
+      "stationary_charge_fractions": [
+        0.333333333333333,
+        0.3333333333333338,
+        0.3333333333333331
+      ],
+      "maximum_exact_row_sum_residual": "0",
+      "minimum_transition_probability": "1/198"
+    }
+  ],
+  "summary": {
+    "boundary_width_times_gap_range_independent": [
+      1.4600000000000009,
+      2.21272160015219
+    ],
+    "minimum_policy_gap_ratio": 0.3999834843118827,
+    "interpretation": "loss of a one-step uniform retirement floor is not a phase transition; no extra gap collapse is seen at the generic face",
+    "remaining_scaling_target": "the q0->1,t->1/3 endpoint, where retirement activity genuinely vanishes"
+  },
+  "tests": {
+    "equality_face_has_only_the_opposite_nonzero_zero_retirement_pair": true,
+    "zero_retirement_pair_fuses_to_zero_and_is_not_preserved": true,
+    "representative_boundary_iid_retirement_is_exactly_43_over_100": true,
+    "all_exact_transition_rows_are_normalized": true,
+    "all_boundary_chains_are_irreducible_for_every_width_and_correlation_control": true,
+    "all_boundary_chains_are_aperiodic": true,
+    "all_boundary_chains_have_one_recurrent_class": true,
+    "all_boundary_stationary_retirement_rates_are_strictly_positive": true,
+    "boundary_gap_is_positive_on_every_tested_finite_width": true,
+    "every_correlation_policy_control_has_positive_boundary_gap": true,
+    "fixed_width_gap_is_not_smaller_on_reaching_the_face": true,
+    "retirement_activity_vanishes_at_the_q0_one_endpoint_control": true,
+    "generic_face_points_have_positive_retirement_activity": true
+  },
+  "all_tests_pass": true
+}

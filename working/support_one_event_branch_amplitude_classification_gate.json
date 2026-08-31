@@ -1,0 +1,200 @@
+{
+  "gate": "one-event newborn-branch amplitude classification",
+  "verdict": "the one-event kinematics does not select a nontrivial newborn-trit amplitude law. Strict covariance and exact old-state recovery from E_m alone allow only the zero branch at the resonant 3-to-4 step. Nontrivial growth therefore requires a provenance-resolved joint branch state. Under the additional fresh-product assumption, refoliation forces the three stage amplitude vectors to one common projective ray in CP2 but does not select that ray. Register-aware Bell locality permits shared-past correlations; the full symmetric three-birth space is Sym^3(C^3), dimension 10. Reflection leaves the probability segment (r,(1-r)/2,(1-r)/2), with Haar r=1/3 only a conditional entropy choice. Amplitudes remain cosmological state data",
+  "scope": "decoration amplitudes conditional on the named three-birth geometry path, exact recovery in the anchor-chart one-event tower, standard isotropy versus provenance-resolved skew covariance, and register-aware disjoint-spectator locality; no CSG precursor competition or all-causet amplitude measure is constructed",
+  "strict_preparation": {
+    "allowed_anchor_chart_branches_under_standard_source_covariance": {
+      "m3_to_m4": [
+        0
+      ],
+      "m4_to_m5": [
+        0
+      ],
+      "m5_to_m6": [
+        0
+      ]
+    },
+    "interpretation": "the branch-complete unitary is covariant only on the joint skew-product input; preparing a nonzero branch from E alone is not a strict natural transformation"
+  },
+  "fresh_product_refoliation": {
+    "condition": "all 2x2 minors alpha_m(i)alpha_n(j)-alpha_m(j)alpha_n(i) vanish",
+    "solution": "all nonzero stage vectors are projectively collinear; one shared [alpha] in CP2",
+    "common_ray_control": {
+      "maximum_defect": 0,
+      "failing_branch_assignments": 0
+    },
+    "noncollinear_control": {
+      "maximum_defect": 3,
+      "failing_branch_assignments": 24
+    },
+    "representative_minors": {
+      "stage_3_4": [
+        0,
+        0,
+        0
+      ],
+      "stage_4_5": [
+        0,
+        0,
+        0
+      ],
+      "control_3_4": [
+        1,
+        0,
+        -1
+      ]
+    },
+    "state_freedom": "CP2 before reflection; stage-dependent overall phases are path-global"
+  },
+  "shared_past_correlated_refoliation": {
+    "symmetric_basis_dimension": 10,
+    "projective_state_dimension": 9,
+    "occupation_basis": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ]
+    ],
+    "all_six_order_failures": 0
+  },
+  "isotropy_invariant_joint_states": {
+    "E3_invariant_amplitude_dimension": 4,
+    "E4_joint_invariant_amplitude_dimension": 10,
+    "E3_orbit_sizes": [
+      1,
+      1,
+      1,
+      6
+    ],
+    "E4_orbit_sizes": [
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "covariance_selects_a_unique_joint_state": false
+  },
+  "reflection": {
+    "even_eigenspace_dimension": 2,
+    "odd_eigenspace_dimension": 1,
+    "even_pure_rays": "[a:b:b], a,b complex, not both zero",
+    "odd_pure_ray": "[0:1:-1]",
+    "reflection_symmetric_probability_family": "(r,(1-r)/2,(1-r)/2), 0<=r<=1",
+    "Haar_point": "r=1/3",
+    "Haar_is_selected_by_reflection": false
+  },
+  "Bell_locality": {
+    "product_spectator_failures": 0,
+    "correlated_spectator_failures": 0,
+    "shared_past_correlations_are_excluded_by_spectator_locality": false
+  },
+  "geometry_law_separation": {
+    "statement": "a CSG amplitude/probability for the common geometric precursor multiplies every decoration branch equally and cancels from the conditional branch ray",
+    "selects_alpha": false
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "strict covariance and refoliation reduce to support and 2x2-minor identities before any fit"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "amplitudes are conditional on one geometric birth; public reads, provenance branches, and geometry weights are not conflated"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "fresh branch factorization and reflection are separately labeled assumptions"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all six birth orders are compared and stage-dependent rays are rejected unless projectively equal"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the strict-law obstruction is exact and the noncollinear control has order-one amplitude defect"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "unselected boundary-state freedom explains the amplitudes; no dynamical selector is invented"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a nonzero strict branch, noncollinear refoliating stage rays, or Bell exclusion of shared-past correlations would change the classification"
+    }
+  ],
+  "tests": {
+    "input_one_event_tower_and_prior_state_classification_pass": true,
+    "strict_covariant_exact_recovery_preparation_from_E_alone_is_vacuum_only": true,
+    "nontrivial_branch_creation_requires_the_provenance_resolved_joint_input": true,
+    "fresh_product_refoliation_is_equivalent_to_one_shared_projective_ray": true,
+    "noncollinear_stage_rays_fail_refoliation_with_an_order_one_control": true,
+    "normalized_common_ray_gives_a_normalized_three_birth_isometry": true,
+    "fresh_refoliating_amplitudes_retain_a_CP2_of_state_freedom": true,
+    "shared_past_correlated_refoliating_states_span_Sym3_C3": true,
+    "register_aware_Bell_locality_does_not_force_fresh_independence": true,
+    "isotropy_covariance_leaves_multiple_joint_state_orbits": true,
+    "reflection_reduces_but_does_not_select_the_Haar_branch_state": true,
+    "geometry_CSG_scalar_cannot_select_conditional_decoration_amplitudes": true,
+    "amplitude_freedom_is_classified_as_state_data_not_a_derived_growth_law": true
+  },
+  "all_tests_pass": true
+}

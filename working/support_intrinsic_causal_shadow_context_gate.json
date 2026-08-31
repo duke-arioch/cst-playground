@@ -1,0 +1,1033 @@
+{
+  "gate": "intrinsic causal-shadow context extraction and filling quotient",
+  "verdict": "the nerve of maximal-element causal shadows gives an intrinsic, relabeling-covariant context complex on every finite causet, and the certified module pseudofunctor restricts to it exactly; bare boundary equality does not imply equal nerves, while nonisomorphic fillings with equal shadow nerves receive identical descent data. Thus filling independence is available only after declaring the causal-shadow nerve to be the physical boundary quotient",
+  "scope": "finite causets with future boundary their maximal antichain, trivial internal decoration, and observer contexts defined by nonempty common causal past; selection of this quotient, decorated filling comparison, and the context state remain open",
+  "construction": {
+    "boundary": "the intrinsic maximal antichain Max(P)",
+    "cover": "closed causal shadows J^-(b) for b in Max(P)",
+    "context_nerve": "S is a simplex iff intersection_{b in S} J^-(b) is nonempty",
+    "observer_pullback": "retain the oriented three-simplices and restrict the universal module higher-descent object",
+    "candidate_boundary_functor": "Q_shadow(P)=(Max(P),N({J^-(b)}))"
+  },
+  "examples": {
+    "parallel universal filling": {
+      "vertices": 6,
+      "relation": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "profile": {
+        "relation_count": 8,
+        "predecessor_counts": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "successor_counts": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4
+        ]
+      },
+      "boundary_maxima": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "causal_shadows": {
+        "2": [
+          0,
+          1,
+          2
+        ],
+        "3": [
+          0,
+          1,
+          3
+        ],
+        "4": [
+          0,
+          1,
+          4
+        ],
+        "5": [
+          0,
+          1,
+          5
+        ]
+      },
+      "triple_contexts_local": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "triple_common_past_witnesses": {
+        "(0, 1, 2)": [
+          0,
+          1
+        ],
+        "(0, 1, 3)": [
+          0,
+          1
+        ],
+        "(0, 2, 3)": [
+          0,
+          1
+        ],
+        "(1, 2, 3)": [
+          0,
+          1
+        ]
+      },
+      "context_audit": {
+        "n": 4,
+        "context_count": 4,
+        "directed_edge_count": 12,
+        "triangle_count": 4,
+        "four_clique_count": 1,
+        "nontrivial_triangle_holonomies": 4,
+        "maximum_residuals": {
+          "transition_unitarity": 9.993195152404798e-16,
+          "transition_inverse": 1.286871710911443e-15,
+          "public_effect_covariance": 6.661338147750939e-16,
+          "history_action_intertwining": 1.2658490090568385e-15,
+          "module_associator_intertwining": 1.1102230246251565e-16,
+          "bulk_associator_intertwining": 1.1102230246251565e-16,
+          "triangle_operator_representation": 1.5151595604785607e-15,
+          "common_public_effect_holonomy": 7.800570517606118e-16,
+          "tetrahedron_coherence": 5.553107526240726e-16
+        },
+        "triangles": [
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              0
+            ],
+            "holonomy_permutation": [
+              0,
+              2,
+              1
+            ],
+            "holonomy_is_nontrivial": true
+          },
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              1
+            ],
+            "holonomy_permutation": [
+              2,
+              1,
+              0
+            ],
+            "holonomy_is_nontrivial": true
+          },
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              2
+            ],
+            "holonomy_permutation": [
+              1,
+              0,
+              2
+            ],
+            "holonomy_is_nontrivial": true
+          },
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              3
+            ],
+            "holonomy_permutation": [
+              1,
+              0,
+              2
+            ],
+            "holonomy_is_nontrivial": true
+          }
+        ],
+        "four_cliques": [
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "serial universal filling": {
+      "vertices": 6,
+      "relation": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "profile": {
+        "relation_count": 9,
+        "predecessor_counts": [
+          0,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "successor_counts": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          5
+        ]
+      },
+      "boundary_maxima": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "causal_shadows": {
+        "2": [
+          0,
+          1,
+          2
+        ],
+        "3": [
+          0,
+          1,
+          3
+        ],
+        "4": [
+          0,
+          1,
+          4
+        ],
+        "5": [
+          0,
+          1,
+          5
+        ]
+      },
+      "triple_contexts_local": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "triple_common_past_witnesses": {
+        "(0, 1, 2)": [
+          0,
+          1
+        ],
+        "(0, 1, 3)": [
+          0,
+          1
+        ],
+        "(0, 2, 3)": [
+          0,
+          1
+        ],
+        "(1, 2, 3)": [
+          0,
+          1
+        ]
+      },
+      "context_audit": {
+        "n": 4,
+        "context_count": 4,
+        "directed_edge_count": 12,
+        "triangle_count": 4,
+        "four_clique_count": 1,
+        "nontrivial_triangle_holonomies": 4,
+        "maximum_residuals": {
+          "transition_unitarity": 9.993195152404798e-16,
+          "transition_inverse": 1.286871710911443e-15,
+          "public_effect_covariance": 6.661338147750939e-16,
+          "history_action_intertwining": 1.2658490090568385e-15,
+          "module_associator_intertwining": 1.1102230246251565e-16,
+          "bulk_associator_intertwining": 1.1102230246251565e-16,
+          "triangle_operator_representation": 1.5151595604785607e-15,
+          "common_public_effect_holonomy": 7.800570517606118e-16,
+          "tetrahedron_coherence": 5.553107526240726e-16
+        },
+        "triangles": [
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              0
+            ],
+            "holonomy_permutation": [
+              0,
+              2,
+              1
+            ],
+            "holonomy_is_nontrivial": true
+          },
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              1
+            ],
+            "holonomy_permutation": [
+              2,
+              1,
+              0
+            ],
+            "holonomy_is_nontrivial": true
+          },
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              2
+            ],
+            "holonomy_permutation": [
+              1,
+              0,
+              2
+            ],
+            "holonomy_is_nontrivial": true
+          },
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              3
+            ],
+            "holonomy_permutation": [
+              1,
+              0,
+              2
+            ],
+            "holonomy_is_nontrivial": true
+          }
+        ],
+        "four_cliques": [
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "two-context filling": {
+      "vertices": 6,
+      "relation": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "profile": {
+        "relation_count": 6,
+        "predecessor_counts": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "successor_counts": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "boundary_maxima": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "causal_shadows": {
+        "2": [
+          0,
+          1,
+          2
+        ],
+        "3": [
+          0,
+          1,
+          3
+        ],
+        "4": [
+          0,
+          4
+        ],
+        "5": [
+          1,
+          5
+        ]
+      },
+      "triple_contexts_local": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "triple_common_past_witnesses": {
+        "(0, 1, 2)": [
+          0
+        ],
+        "(0, 1, 3)": [
+          1
+        ]
+      },
+      "context_audit": {
+        "n": 4,
+        "context_count": 2,
+        "directed_edge_count": 2,
+        "triangle_count": 0,
+        "four_clique_count": 0,
+        "nontrivial_triangle_holonomies": 0,
+        "maximum_residuals": {
+          "transition_unitarity": 2.220446049250313e-16,
+          "transition_inverse": 2.220446049250313e-16,
+          "public_effect_covariance": 2.220446049250313e-16,
+          "history_action_intertwining": 1.5700924586837752e-16,
+          "module_associator_intertwining": 0.0,
+          "bulk_associator_intertwining": 0.0,
+          "triangle_operator_representation": 0.0,
+          "common_public_effect_holonomy": 0.0,
+          "tetrahedron_coherence": 0.0
+        },
+        "triangles": [],
+        "four_cliques": []
+      }
+    },
+    "three-context filling": {
+      "vertices": 7,
+      "relation": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "profile": {
+        "relation_count": 9,
+        "predecessor_counts": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          3
+        ],
+        "successor_counts": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "boundary_maxima": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "causal_shadows": {
+        "3": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "4": [
+          0,
+          1,
+          4
+        ],
+        "5": [
+          0,
+          2,
+          5
+        ],
+        "6": [
+          1,
+          2,
+          6
+        ]
+      },
+      "triple_contexts_local": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "triple_common_past_witnesses": {
+        "(0, 1, 2)": [
+          0
+        ],
+        "(0, 1, 3)": [
+          1
+        ],
+        "(0, 2, 3)": [
+          2
+        ]
+      },
+      "context_audit": {
+        "n": 4,
+        "context_count": 3,
+        "directed_edge_count": 6,
+        "triangle_count": 1,
+        "four_clique_count": 0,
+        "nontrivial_triangle_holonomies": 1,
+        "maximum_residuals": {
+          "transition_unitarity": 5.55111769118398e-16,
+          "transition_inverse": 1.2519816037736372e-15,
+          "public_effect_covariance": 5.551488753177606e-16,
+          "history_action_intertwining": 1.2658490090568385e-15,
+          "module_associator_intertwining": 1.1102230246251565e-16,
+          "bulk_associator_intertwining": 1.1102230246251565e-16,
+          "triangle_operator_representation": 1.3877787807814457e-15,
+          "common_public_effect_holonomy": 4.164190417317135e-16,
+          "tetrahedron_coherence": 0.0
+        },
+        "triangles": [
+          {
+            "contexts": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            "common_labels": [
+              0
+            ],
+            "holonomy_permutation": [
+              0,
+              2,
+              1
+            ],
+            "holonomy_is_nontrivial": true
+          }
+        ],
+        "four_cliques": []
+      }
+    }
+  },
+  "comparisons": {
+    "full_parallel_vs_sparse": {
+      "same_bare_boundary": true,
+      "same_vertex_count": true,
+      "isomorphic_fillings": false,
+      "triple_context_counts": [
+        4,
+        2
+      ],
+      "conclusion": "bare maximal-boundary equivalence is too coarse"
+    },
+    "full_parallel_vs_full_chain": {
+      "same_bare_boundary": true,
+      "same_vertex_count": true,
+      "isomorphic_fillings": false,
+      "same_shadow_nerve": true,
+      "same_module_descent_fingerprint": true,
+      "conclusion": "the module context object factors through Q_shadow"
+    }
+  },
+  "census": {
+    "rows": [
+      {
+        "vertices": 1,
+        "naturally_labelled_posets": 1,
+        "with_at_least_three_boundary_maxima": 0,
+        "empty_triple_nerve": 0,
+        "partial_triple_nerve": 0,
+        "complete_triple_nerve": 0,
+        "triple_context_counts_seen": []
+      },
+      {
+        "vertices": 2,
+        "naturally_labelled_posets": 2,
+        "with_at_least_three_boundary_maxima": 0,
+        "empty_triple_nerve": 0,
+        "partial_triple_nerve": 0,
+        "complete_triple_nerve": 0,
+        "triple_context_counts_seen": []
+      },
+      {
+        "vertices": 3,
+        "naturally_labelled_posets": 7,
+        "with_at_least_three_boundary_maxima": 1,
+        "empty_triple_nerve": 1,
+        "partial_triple_nerve": 0,
+        "complete_triple_nerve": 0,
+        "triple_context_counts_seen": [
+          0
+        ]
+      },
+      {
+        "vertices": 4,
+        "naturally_labelled_posets": 40,
+        "with_at_least_three_boundary_maxima": 12,
+        "empty_triple_nerve": 11,
+        "partial_triple_nerve": 0,
+        "complete_triple_nerve": 1,
+        "triple_context_counts_seen": [
+          0,
+          1
+        ]
+      },
+      {
+        "vertices": 5,
+        "naturally_labelled_posets": 357,
+        "with_at_least_three_boundary_maxima": 158,
+        "empty_triple_nerve": 124,
+        "partial_triple_nerve": 5,
+        "complete_triple_nerve": 29,
+        "triple_context_counts_seen": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "vertices": 6,
+        "naturally_labelled_posets": 4824,
+        "with_at_least_three_boundary_maxima": 2715,
+        "empty_triple_nerve": 1687,
+        "partial_triple_nerve": 254,
+        "complete_triple_nerve": 774,
+        "triple_context_counts_seen": [
+          0,
+          1,
+          2,
+          4,
+          10
+        ]
+      }
+    ],
+    "triple_context_counts_by_boundary_cardinality": {
+      "3": [
+        0,
+        1
+      ],
+      "4": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "5": [
+        0,
+        1,
+        4,
+        10
+      ],
+      "6": [
+        0
+      ]
+    },
+    "scope_note": "naturally-labelled posets are an exhaustive counterexample census through six events, not a probability measure"
+  },
+  "maximum_restricted_descent_residual": 1.5151595604785607e-15,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "two exact six-event filling pairs decide both the negative and conditional positive statements"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the nerve is the intersection nerve of order-intrinsic causal shadows"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG PRICED",
+      "note": "Q_shadow is a named boundary-quotient choice, not derived from bare CST"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "all relabelings of the controls are exhausted and no birth order is used"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "equal bare boundaries support two versus four triple contexts, a discrete structural difference"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the positive equality is explicitly identified as factorization through the chosen quotient"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "noncovariant extraction or unequal descent fingerprints at equal Q_shadow would reject the bridge"
+    }
+  ],
+  "tests": {
+    "input_symmetric_tower_higher_descent_certificate_passes": true,
+    "causal_shadow_nerve_is_downward_closed": true,
+    "causal_shadow_nerve_is_exhaustively_relabeling_covariant_on_controls": true,
+    "equal_bare_four_cap_boundaries_do_not_determine_the_context_nerve": true,
+    "different_nerve_control_fillings_are_nonisomorphic_at_equal_size": true,
+    "nonisomorphic_equal_size_fillings_can_have_the_same_complete_shadow_nerve": true,
+    "module_descent_factors_exactly_through_equal_shadow_quotients": true,
+    "every_extracted_context_complex_is_a_restriction_of_the_universal_triple_tower": true,
+    "restricted_module_transition_and_higher_coherence_residuals_pass": true,
+    "partial_intrinsic_nerve_can_contain_a_genuine_context_triangle": true,
+    "complete_intrinsic_nerve_contains_and_closes_a_tetrahedron": true,
+    "finite_poset_census_exhibits_multiple_context_counts_at_fixed_boundary_size": true,
+    "filling_independence_is_conditional_on_the_shadow_quotient_not_bare_boundary_equality": true
+  },
+  "all_tests_pass": true
+}

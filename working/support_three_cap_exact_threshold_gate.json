@@ -1,0 +1,169 @@
+{
+  "gate": "exact algebraic canonical three-cap extension threshold",
+  "verdict": "the maximal cyclic extension strength is the unique physical root eta_c of the declared quartic",
+  "exact_threshold": {
+    "eta_c": 0.8196300421920277,
+    "isolating_interval": [
+      0.8,
+      0.82
+    ],
+    "quartic_over_Q_sqrt6": "(75*eta**4 - 60*eta**3 - 76*sqrt(6)*eta**2 - 153*eta**2 - 20*sqrt(6)*eta + 570*eta - 200)/75",
+    "minimal_polynomial_over_Q": "eta**8 - 8*eta**7/5 - 86*eta**6/25 + 2308*eta**5/125 - 12183*eta**4/625 - 3748*eta**3/125 + 5116*eta**2/75 - 608*eta/15 + 64/9",
+    "minimal_polynomial_degree": 8,
+    "unique_root_count_in_isolating_interval": 1,
+    "root_count_from_0p8_to_0p85": 1,
+    "irreducible_over_Q": true,
+    "z_trivial": "-(15*eta**2 - 15*eta - 6*sqrt(6)*eta + 10)/10",
+    "z_standard": "(15*eta**2 - 2*sqrt(6)*eta + 29*eta - 20)/20",
+    "z_trivial_at_threshold": 0.4263601829282731,
+    "z_standard_at_threshold": 0.4915410776035875,
+    "pairwise_threshold": 0.8476042359926862,
+    "contextuality_gap": 0.027974193800658465
+  },
+  "exact_upper_bound": {
+    "forced_inequality_1": "z_trivial >= z_trivial(eta) from the +++ trivial principal minor",
+    "forced_inequality_2": "z_standard >= z_standard(eta) from the +-- antisymmetric principal minor",
+    "Loewner_argument": "the ++- block decreases when either invariant Z parameter increases",
+    "determinant_at_forced_lower_bounds": "9*(eta**2 + eta*(1/15 - 2*sqrt(6)/15) - 4/3)*(eta**4 - 4*eta**3/5 + eta**2*(-76*sqrt(6)/75 - 51/25) + eta*(38/5 - 4*sqrt(6)/15) - 8/3)/4",
+    "quadratic_factor_at_pair_threshold": -0.8352198276615631,
+    "quartic_factor_at_pair_threshold": 0.0015999651864828331,
+    "determinant_at_pair_threshold": -0.003006725956466548
+  },
+  "exact_primal": {
+    "minimum_effect_eigenvalue": -5.551115123125785e-17,
+    "common_block_minimum_effect": 0.0007335042323389507,
+    "effect_eigenvalues_by_sign": {
+      "(1, 1, 1)": [
+        0.0,
+        0.008191722839859795,
+        0.008191722839859795
+      ],
+      "(1, 1, -1)": [
+        1.231653667943533e-16,
+        0.008192567347819573,
+        0.16398524536631284
+      ],
+      "(1, -1, 1)": [
+        1.231653667943533e-16,
+        0.008192567347819573,
+        0.16398524536631284
+      ],
+      "(1, -1, -1)": [
+        2.635549485807631e-82,
+        0.013188556381587113,
+        0.7162573514144144
+      ],
+      "(-1, 1, 1)": [
+        1.2851167993874484e-16,
+        0.008192567347819573,
+        0.16398524536631282
+      ],
+      "(-1, 1, -1)": [
+        -5.551115123125785e-17,
+        0.013188556381587157,
+        0.7162573514144144
+      ],
+      "(-1, -1, 1)": [
+        -5.551115123125785e-17,
+        0.013188556381587157,
+        0.7162573514144144
+      ],
+      "(-1, -1, -1)": [
+        0.008250959767767073,
+        0.008250959767767073,
+        0.2622434732543442
+      ]
+    },
+    "active_zero_identities": {
+      "all_plus_trivial": "0",
+      "one_plus_antisymmetric": "0",
+      "two_plus_determinant_mod_quartic": "0"
+    }
+  },
+  "numerical_optimum": {
+    "eta": 0.8196300421920297,
+    "z_trivial": 0.42636018292827077,
+    "z_standard": 0.4915410776035917,
+    "minimum_constraint_eigenvalue": -4.2049697057677804e-15,
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully",
+    "eta_residual_from_exact_root": 1.9984014443252818e-15,
+    "Z_residual_from_exact_formula": 4.218847493575595e-15
+  },
+  "symmetry": {
+    "ray_gram_matrix": [
+      [
+        "1",
+        "-1/5",
+        "-1/5"
+      ],
+      [
+        "-1/5",
+        "1",
+        "-1/5"
+      ],
+      [
+        "-1/5",
+        "-1/5",
+        "1"
+      ]
+    ],
+    "standard_block_multiplicity": 5,
+    "active_dimension": 16,
+    "invariant_triple_correlation_parameters": 2,
+    "full_16D_spectrum_crosscheck_residual": 2.1316282072803006e-14
+  },
+  "optimizer_trials": [
+    {
+      "success": true,
+      "eta": 0.8196300421920283,
+      "z_trivial": 0.4263601829282749,
+      "z_standard": 0.4915410776035977,
+      "minimum_eigenvalue": -9.450773497121645e-15,
+      "message": "Optimization terminated successfully"
+    },
+    {
+      "success": true,
+      "eta": 0.8196300421920285,
+      "z_trivial": 0.4263601829282776,
+      "z_standard": 0.4915410776035882,
+      "minimum_eigenvalue": -1.7763568394002544e-15,
+      "message": "Optimization terminated successfully"
+    },
+    {
+      "success": true,
+      "eta": 0.8196300421920297,
+      "z_trivial": 0.42636018292827077,
+      "z_standard": 0.4915410776035917,
+      "minimum_eigenvalue": -4.2049697057677804e-15,
+      "message": "Optimization terminated successfully"
+    },
+    {
+      "success": true,
+      "eta": 0.8196300421920284,
+      "z_trivial": 0.426360182928274,
+      "z_standard": 0.4915410776035924,
+      "minimum_eigenvalue": -3.9968028886505635e-15,
+      "message": "Optimization terminated successfully"
+    }
+  ],
+  "scope": "canonical pair law on the smallest three-cap natural-order carrier; this does not select that law or prove all-causet extension",
+  "gates": {
+    "three_cap_Gram_geometry_is_exact": true,
+    "active_carrier_decomposes_as_one_plus_five_times_three": true,
+    "S3_invariant_triple_correlation_has_two_parameters": true,
+    "sixteen_dimensional_spectra_match_reduced_blocks": true,
+    "threshold_root_is_unique_in_0p8_to_0p82": true,
+    "no_second_algebraic_root_before_pair_boundary": true,
+    "degree_eight_polynomial_is_irreducible_over_Q": true,
+    "threshold_quartic_is_exact": true,
+    "threshold_primal_effects_are_positive": true,
+    "common_scalar_effects_are_strictly_positive": true,
+    "optimizer_independently_finds_exact_root": true,
+    "optimizer_independently_finds_exact_Z": true,
+    "threshold_is_below_pairwise_boundary": true,
+    "upper_bound_determinant_is_negative_at_pair_boundary": true,
+    "upper_bound_factors_have_required_pair_boundary_signs": true
+  },
+  "all_gates_pass": true
+}

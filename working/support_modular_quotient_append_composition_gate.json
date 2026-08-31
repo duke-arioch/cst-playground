@@ -1,0 +1,106 @@
+{
+  "gate": "modular quotient append-composition",
+  "verdict": "the modular public quotients do not form an autonomous append tower. Raw augmentation archives compose strictly, but zero-extension does not descend from W3 to W6 because the discarded constant line becomes a nonzero relative mode. Uniform-fiber completion repairs representative independence and gives an isometry, but fails the 3-to-6-to-9 versus 3-to-9 composition square with overlap squared 1/3. Exactly one F3 bridge register is missing. Retaining the durable archive and treating W_m as a contextual read restores exact append composition",
+  "scope": "the F3 divisibility family at m=3,6,9, canonical archive zero-extension, deterministic quotient descent, and the conditional uniform-new-augmentation Hilbert completion",
+  "dimensions": {
+    "W3": 3,
+    "W6": 81,
+    "W9": 2187,
+    "A3": 9,
+    "A6": 243,
+    "single_3_to_6_balanced_label_support": 27
+  },
+  "deterministic_descent": {
+    "zero_extended_discarded_constant_class": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+    ],
+    "is_zero_in_W6": false,
+    "defect_orbit_size": 3,
+    "invariant_functional_dimension": 0,
+    "interpretation": "one representative/provenance trit discarded by W3 becomes physical relative data in W6"
+  },
+  "uniform_completion": {
+    "representative_independent": true,
+    "old_block_covariant": true,
+    "new_block_covariant": true,
+    "outputs_per_W3_label_3_to_6": 9,
+    "balanced_union_size": 27,
+    "full_W6_size": 81,
+    "balanced_codimension": 1
+  },
+  "composition_square": {
+    "sequential_outputs_per_W3_label": 81,
+    "direct_outputs_per_W3_label": 243,
+    "intersection_per_W3_label": [
+      81
+    ],
+    "sequential_support_is_subset_of_direct": true,
+    "normalized_overlap": 0.5773502691896257,
+    "overlap_squared": 0.3333333333333333,
+    "state_vector_norm_difference": 0.9194016867619662,
+    "missing_label_factor": 3,
+    "missing_register": "one F3-valued cross-block incidence/bridge charge"
+  },
+  "repair_classification": {
+    "rejected": "replace the durable archive by W_m and demand a Markov append channel on W_m alone",
+    "conditional_partial_repair": "uniformly complete new augmentation labels; representative-independent but schedule-dependent",
+    "exact_repair": "retain A_m (equivalently its nonsplit representative/provenance extension) and compute W_m only as a contextual read"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the quotient square is reduced to containment of constant lines before label enumeration"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the gate explicitly tests independence from the discarded W_m representative"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "uniform initialization of the new augmentation block is labeled as a conditional state choice"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "direct and sequential append schedules are compared, exposing rather than hiding schedule dependence"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the mismatch is exact and order one: overlap squared 1/3 and one missing trit"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "representative information loss fully explains the failure; no new dynamics is claimed"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "descent would require the zero-extended constant to vanish, or the two normalized append paths to have overlap one"
+    }
+  ],
+  "tests": {
+    "input_isotropy_divisibility_theorem_passes": true,
+    "public_quotient_label_counts_are_exact": true,
+    "durable_archive_zero_extension_is_strictly_associative": true,
+    "deterministic_public_append_square_fails_representative_descent": true,
+    "no_equivariant_archive_preserving_deterministic_repair_exists": true,
+    "uniform_new_archive_completion_is_representative_independent": true,
+    "uniform_completion_is_isometric_and_block_covariant": true,
+    "one_uniform_append_reaches_only_a_codimension_one_balanced_sector": true,
+    "uniform_public_append_is_not_associative_under_regrouping": true,
+    "composition_defect_is_exactly_one_missing_F3_bridge_register": true,
+    "delayed_public_read_after_full_archive_growth_is_path_independent": true,
+    "autonomous_public_tower_is_rejected_but_durable_archive_architecture_survives": true
+  },
+  "all_tests_pass": true
+}

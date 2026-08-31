@@ -2140,6 +2140,923 @@ detector an experimenter builds.  Ordered sharp instruments and compatible
 finite-resolution joint instruments are allowed operations.  Their selection
 is neither a bulk coupling nor the cosmological state $\tau$.
 
+### Smallest cyclic contextual net
+
+The next overlap is not another independent pair.  Use three completed
+support regions whose omitted full tops are $A_L,F,A_R$.  Their cap projectors
+live in the same 720-dimensional natural-order space.  Although each has rank
+six, the combined active carrier has exact rank sixteen; the other 704
+directions and all 216 incidence-decoration states are spectators.
+
+Every pair separately admits the canonical unsharp law through
+
+\[
+ \eta_\ast={5\over1+2\sqrt6}=0.847604\ldots .
+\]
+
+Global extension introduces one free Hermitian triple-correlation operator
+$Z$.  The eight effects are
+
+\[
+ G_s={1\over8}\left(I+\sum_i s_iX_i+
+ \sum_{i<j}s_is_jC_{ij}+s_1s_2s_3Z\right).
+\]
+
+The exact symmetry reduction is
+
+\[
+ \mathcal H_{\rm active}=\mathbf1\oplus
+ (\mathbb R^5\otimes\mathbb R^3).
+\]
+
+Permutation averaging reduces $Z$ to two real parameters on the standard
+block. Two scalar minors bound those parameters from below, and the most
+favorable remaining mixed-sign determinant vanishes at
+
+\[
+ \eta_c=0.819630042192028\ldots .
+\]
+
+This is the unique root in $(0.8,0.82)$ of the certified quartic over
+$\mathbb Q(\sqrt6)$, equivalently a degree-eight algebraic number over
+$\mathbb Q$. The threshold effects are positive; above it the determinant is
+negative through $\eta_\ast$. Hence the exact contextuality gap is
+$0.027974193801$. The earlier balanced PSD Farkas witness at $\eta_\ast$
+independently cross-checks this theorem. The simpler operator Boole
+inequalities remain positive there, so the obstruction is genuinely
+three-context and was not inferred from a weak necessary test.
+
+Existence of a global observer law nevertheless passes.  Choose one compatible
+cap pair uniformly, retain that scheduler branch, apply its joint instrument,
+and fair-sample the third output.  This produces an $S_3$-covariant global CP
+instrument at effective strength
+
+\[
+ \eta_{\rm global}={2\over3}\eta_\ast=0.565069\ldots .
+\]
+
+All pair and single instruments are then classical coarse-grainings of one
+branch-resolved instrument, not separately postulated Lueders updates.  The
+induced pair law differs from the independently imposed canonical law by
+operator norm $0.05508$ while preserving every one-cap marginal.  Hence the
+finite cyclic observer net exists, but the local data and decoration do not
+select its correlations.  The all-causet problem is now extension and
+coherence among many such cycles, not existence on the first one.
+
+### Two cycles sharing one physical pair
+
+The first higher-descent carrier has four full-support tops $A,B,C,D$ and the
+same partial tops $P,Q,R$. Its four completed regions omit one full top each,
+so the cycles $(A,B,C)$ and $(A,B,D)$ share the literal regions $A,B$. The
+causet has eleven events, 21 cover edges, cycle rank eleven, and $7!=5040$
+top orders. Its active cap carrier is
+
+\[
+ \mathbf1\oplus(\mathbb R^6\otimes\mathbb R^4),
+\]
+
+while the natural spectator decoration is $M_3^4\times M_2^3$ of dimension
+648 and affine dimension eleven.
+
+For this seven-position geometry, pair compatibility reaches
+
+\[
+ \eta_{\rm pair}={6\over1+\sqrt{35}}=0.867543\ldots,
+\]
+
+and an isolated triple reaches $\eta_3=0.847041\ldots$. The two threshold
+triple parents agree on every shared $AB$ effect to $2.3\times10^{-16}$.
+Nevertheless their standalone Lueders $AB$ channels differ by $0.283537$;
+the output-state trace-distance witness is $0.125443$ while the outcome
+probability is unchanged.
+
+The stronger effect-level square also fails. Within the shared $AB=++$
+branch, a four-cap parent would require one binary joint effect $X$. The
+optimal common positivity margin is $-0.000323273$. A balanced PSD Farkas
+witness has balance residual $2.0\times10^{-14}$ and negative objective
+$-0.000323257$, excluding every $X$. Thus the two maximal triple POVMs cannot
+be faces of one four-cap POVM despite exact agreement on their intersection.
+
+This is not a blanket obstruction. Uniformly schedule one of the six cap
+pairs, retain the scheduler branch, apply its compatible instrument, and
+fair-sample the other outputs. The resulting $S_4$-covariant global
+instrument has effective cap strength $0.433771745$, positive effect floor
+$0.000699823$, and exact single marginals. Higher descent therefore demands a
+resolution-versus-context tradeoff: local laws must be restrictions of the
+larger overlap law, not independently maximized and glued afterward.
+
+### Optimal symmetric four-cap resolution
+
+The scheduler is far from the optimal global completion. Requiring one
+$S_4$-covariant parent to reproduce all six canonical pair laws at a common
+strength reduces without loss to the complete six-parameter commutant: four
+parameters for a representative triple correlation and two for the invariant
+quadruple correlation. A strictly positive primal and a balanced PSD upper
+dual give
+
+\[
+ 0.847015537132\leq\eta_4<0.847025537132,
+ \qquad \eta_4^\ast\simeq0.847020537132.
+\]
+
+Thus, on this carrier,
+
+\[
+ 0.867543491135=\eta_2>
+ 0.847041446561=\eta_3>\eta_4
+\]
+
+is a certified finite-support descent. The extra loss from three to four caps
+is only between $1.59\times10^{-5}$ and $2.59\times10^{-5}$. This removes the
+possibility that the scheduler's factor-of-two loss was fundamental, but it
+does not yet establish monotonicity, a positive limiting resolution, or any
+all-causet scaling law.
+
+### Five-cap same-carrier saturation profile
+
+To separate context enlargement from changing cap geometry, all nested
+thresholds were next recomputed on one eight-position, five-ray carrier. The
+full ambient $S_5$ higher-correlation commutant has dimensions $5,4,2$ for
+triple, quadruple, and quintuple correlations, respectively. Strict primal
+parents and balanced PSD upper witnesses give
+
+\[
+\begin{aligned}
+ \eta_2&=0.882923885360\ldots,\\
+ \eta_3&\in[0.867248360,0.867248510),\\
+ \eta_4&\in[0.867230020,0.867230080),\\
+ \eta_5&\in[0.867229720,0.867229840).
+\end{aligned}
+\]
+
+Thus $eta_2>\eta_3>\eta_4>\eta_5$ is certified on one carrier. The last two
+losses shrink from roughly $1.84\times10^{-5}$ to between
+$1.8\times10^{-7}$ and $3.6\times10^{-7}$. The observer law therefore appears
+to pay almost all of its higher-context compatibility cost by the triple
+stage. This motivates an analytic limiting-parent construction; it does not
+yet prove that the limit is positive.
+
+### Re-entrant canonical pair compatibility
+
+The attempted all-$n$ construction exposes a necessary correction to that
+interpretation.  On the complete $S_{10}$ Hamming-orbit carrier, strict global
+parents exist at $eta=0.5$ and $eta=0.9$, but a strictly PSD balanced dual
+excludes $eta=0.8$ with objective $-0.0162585$.  Compatibility is therefore
+re-entrant in the pointwise canonical family.
+
+The cause is exact.  Independently blur the $eta_h=0.9$ parent by
+$r=0.8/0.9$. Singles acquire strength $0.8$, and pair correlations scale as
+$r^2C(0.9)$. The complement of the two-ray span agrees with the canonical
+$C(0.8)$ because both coefficients are $eta^2$. The span component differs
+by
+
+\[
+ 0.0811723018\,P_{\operatorname{span}(r_i,r_j)},
+\]
+
+with operator-identity residual $6.65\times10^{-17}$. The canonical span
+coefficient was chosen linearly in $eta$, whereas classical postprocessing
+scales correlations quadratically. Hence the finite $S_5$ brackets remain
+correct, but they are not samples from one monotone resolution family.
+
+An all-depth observer law must instead specify a high-resolution parent and
+define lower resolutions by stochastic postprocessing. This moves
+postprocessing closure from a desirable property to a required coherence
+axiom for the observer-law layer.
+
+### Constructive postprocessing and native-carrier descent
+
+The required fixed-carrier family has now been built explicitly from the
+positive ten-cap $eta=0.9$ parent. Independent binary channels produce
+positive lower-resolution parents, satisfy the $0.9\to0.8\to0.6$ semigroup
+square to $1.11\times10^{-16}$, and commute with deletion to a retained
+seven-cap context to $3.33\times10^{-16}$. The lower pair law is the inherited
+$r^2C(0.9)$ law, not the forbidden pointwise canonical $C(0.8)$. Hence
+resolution is now an exact stochastic/projective order on each fixed carrier.
+
+Changing native carriers introduces a separate comparison problem. The
+minimal $S_n$-equivariant unital CP compression $A\mapsto Q_n A Q_n^T$ obeys
+
+\[
+ Q_n r_i^{(n+1)}=\alpha_n r_i^{(n)},\qquad
+ \alpha_n^2=1-{1\over(n+3)^2}.
+\]
+
+Its common bias can be removed by a valid asymmetric binary channel. For the
+actual positive ten- and nine-cap parents coarsened to common single strength
+$0.6$, singles then descend to $7.22\times10^{-15}$ but pairs miss by
+$0.0104100$ in maximum matrix entry. Optimizing the native resolution still
+leaves invariant Frobenius residual $0.00723215$.
+
+The failure is finite rather than persistent at fixed scale. A scan through
+$n=220$ is strictly decreasing, and the $n\geq60$ tail fits
+$\|\Delta C_n\|_F\sim n^{-1.942484}$; at $n=220$,
+$n^2\|\Delta C_n\|_F=1.33689$. This is strong numerical evidence for an
+inverse-square asymptotic bridge, but not yet a theorem. It redirects the next
+step from local threshold optimization to an asymptotic projective-limit
+proof or a correlated finite correction whose strength vanishes as
+$O(n^{-2})$.
+
+That dichotomy has now been resolved at one adjacent carrier step. In the
+pair-symmetric/antisymmetric basis the independent defect is exactly
+
+\[
+ \Delta C_n=d_+(n)P_+ + d_-(n)P_-,\qquad d_\perp(n)=0,
+\]
+
+and symbolic calculation gives
+
+\[
+ \lim n^2d_+={e^2(2E-1)\over E},\qquad
+ \lim n^2d_-=-{3e^2\over E}.
+\]
+
+The scaling is therefore a theorem for the minimal independent comparison,
+not only a fit. It measures a two-sector finite-population correlation deficit.
+
+At the positive $10\to9$ transition, the desired native pair operator lies
+strictly inside the classical conditional-correlation bounds. A joint
+270-variable count-polytope solve supplies one strictly positive nine-bit
+kernel with a common count-cell floor $0.00203370$. Enforcing all conditional
+moments through order nine makes every retained marginal spectator-independent
+below $7.9\times10^{-15}$. Applied to the complete compressed parent, it gives
+minimum effect eigenvalue $6.50\times10^{-5}$, exact singles and pairs below
+$4.0\times10^{-15}$, and 84 positive triple-context POVMs.
+
+The hierarchy condition is load-bearing. If only positivity, covariance,
+singles, and pairs are imposed, a strict global kernel exists but its retained
+triple law changes by $0.0305$ under spectator changes and its eight-bit
+residual reaches $0.2633$. Thus a global parent is not automatically a local
+observer functor.
+
+The repaired kernel is an exact finite spectator-local descent, not yet an
+all-depth construction. The next coherence equation is successive-carrier
+composition: choose compatible repairs at $10\to9$ and $9\to8$ and compare
+their composite with the direct retained-carrier map.
+
+That first composition equation now closes. The second correlated kernel acts
+on the inherited nine-cap law rather than reselecting a canonical law at
+single strength $0.6$. It remains strictly interior (Frechet slack $0.114418$,
+count-cell floor $0.00305264$) and produces a positive eight-cap parent at
+single strength $0.4$.
+
+The complete $10\to9\to8$ parent agrees with the direct composite channel to
+$2.05\times10^{-16}$. Swapping the two source caps ultimately deleted and
+performing the removals in the opposite order changes the full parent by only
+$4.51\times10^{-17}$. The direct composite kernel is positive, covariant, and
+spectator-local on all retained sizes; every one of the 255 nonempty contexts
+of the eight-cap output has a positive complete POVM.
+
+This is therefore a genuine finite changing-carrier functor segment, not two
+unrelated compatibility witnesses. It still carries nonunique bridge data:
+the interior sharpness schedule $0.9\to0.6\to0.4$ and the selected higher
+conditional moments. At that stage the O2 problem was to find a uniform
+recursive section for every $n$ and prove all simplicial composition
+identities, ideally by an analytic formula rather than repeated linear
+programs.
+
+The next step separates two notions of recursion which had been conflated.
+The finite correlated construction extends through $8\to7$ and closes both
+the direct $10\to7$ square and a new deletion-order square below
+$1.9\times10^{-16}$. Finite composability is not the problem.
+
+The problem is re-anchoring. Suppose the source single strength is $s$, the
+native canonical reference is $h$, and every target carrier is required to
+recover a blurred copy of its own reference pair law. The active conditional
+constraint is $z_{++}\leq1$. For
+
+\[
+ r_n=1-{k\over n}+o(n^{-1}),
+\]
+
+one obtains
+
+\[
+ n(z_{++}-1)\to-2k+(1+s)(1+s/h),
+\]
+
+and therefore $k\geq(1+s)(h+s)/(2h)>0$. The adjacent-resolution product
+vanishes. At $s=0.4,h=0.8672$, the exact coefficient is $1.02287823$ and the
+maximal-ratio product through $n=10000$ is already $6.41\times10^{-4}$. Full
+projective LPs through $n=15$ reach the pair ceiling, proving that higher
+moments are not responsible for the inverse-linear cost.
+
+Native re-anchoring is not required by CST or functorial descent. Under pure
+inheritance, take
+
+\[
+ r_n=1-{2\over(n+3)^2}.
+\]
+
+Its exact gap below the stochastic single ceiling is nonnegative for every
+$0\leq s\leq1$, and independent bit channels make all higher laws positive,
+local, covariant, and composable by construction. The infinite product is
+
+\[
+ {\Gamma(6)^2\over\Gamma(6-\sqrt2)\Gamma(6+\sqrt2)}
+ =0.6930217034.
+\]
+
+This is a conditional all-depth stochastic observer law. It showed that the
+descent kernels themselves do not force classicalization, but at that stage a
+positive unbounded parent tower was still missing.
+
+That missing parent now has an analytic realization on the equiangular native
+cap carriers. Write `P_i^(n)=|v_i><v_i|`, where the unit rays have mutual
+overlap `-1/(n+2)`. Their frame operator has eigenvalues `(n+3)/(n+2)` on the
+standard sector and `3/(n+2)` on the trivial sector. Hence, for any fixed
+`0<lambda<=1`,
+
+\[
+ F_i^{(n)}=\lambda {n+2\over n+3}P_i^{(n)},\qquad
+ F_0^{(n)}=I-\sum_iF_i^{(n)}
+\]
+
+is a positive `(n+1)`-outcome POVM at every `n>=3`. The null spectrum is
+`1-lambda` with multiplicity `n-1` and `1-3lambda/(n+3)` with multiplicity
+one. The boundary value `lambda=1` is semidefinite; every smaller positive
+`lambda` is strict.
+
+The crucial descent identity is
+
+\[
+ \lambda{n+3\over n+4}\alpha_n^2
+ =\lambda{n+2\over n+3},
+ \qquad \alpha_n^2=1-{1\over(n+3)^2}.
+\]
+
+Thus retained frame outcomes descend literally, while the deleted cap outcome
+merges into the null outcome. The primary durable record is therefore
+projective without solving a new moment polytope at each size. Binary cap
+questions are secondary classical reads of that record, with
+
+\[
+ \eta_n={t_n\over2-t_n},\quad
+ t_n=\lambda{n+2\over n+3},\quad
+ \eta_\infty={\lambda\over2-\lambda}>0.
+\]
+
+For `lambda=1`, `eta_n=(n+2)/(n+4)` and the all-depth adjacent-resolution
+product is exactly `5/7`. Full binary parents through ten caps and frame
+carriers through forty caps pass positivity, covariance, and descent controls;
+the construction itself is analytic for all `n`.
+
+This closes the fine-parent positivity bottleneck on one symmetric carrier
+tower. It does not yet give a CP state-update instrument, cover arbitrary
+causets, or select `lambda`. Those are now the precise remaining observer-law
+questions.
+
+The strict CP lift supplies the next distinction. Effect naturality does not
+imply instrument naturality. On the complete `4 -> 3` deletion family, the
+Lüders instruments fail by at least `0.06644`. Since every cap effect is rank
+one, every possible CP cap branch is nevertheless classified and has Holevo
+form `I_i(A)=tr(sigma_i A)F_i`. All retained branches admit one common
+all-deletion solution; they are not the obstruction.
+
+At `lambda=1`, the null effect becomes rank one too. The full all-deletion
+instrument equations then form a 116-variable, rank-116 system with residual
+`0.0596252`, even before Hermiticity or positivity is imposed. A single chosen
+deletion closes to `5.8e-15`. Thus a preferred foliation would solve the
+dynamics, but refoliation-covariant strict compression does not.
+
+A full-rank-null Choi scan for `lambda<1` leaves only three affine degrees of
+freedom and finds a negative optimal positivity margin at every tested point,
+from `-8.56e-5` at `lambda=0.001` to `-9.61e-2` at `lambda=0.9`. Without a
+dual witness this is evidence rather than theorem. The exact boundary no-go
+already fixes the next architecture: outcome and deletion provenance must
+remain in the immutable archive/history carrier, and alternative deletion
+presentations must be related by higher comparison maps. The desired lift is
+pseudonatural on the enlarged carrier, not strictly natural after provenance
+has been discarded.
+
+The enlarged construction now passes. For a deletion path `p:m->n`, start
+with the canonical frame isometry
+
+\[
+ W_m=\bigoplus_j\sqrt{F_j^{(m)}}
+\]
+
+and apply it after the coarse-input embedding `C_p^*`. The archive retains the
+original high outcome and the full high carrier. Grouping those archive
+sectors by their public `n`-carrier outcome gives blocks `A_(p,k)` satisfying
+
+\[
+ A_{p,k}^{*}A_{p,k}=F_k^{(n)}.
+\]
+
+Polar/Stinespring uniqueness then gives a blockwise isometric interchanger for
+every pair of deletion paths. On the realized Stinespring image these obey the
+exact cocycle; their unconstrained action on the unused complement is archive
+gauge. Every single `4 -> 3` deletion, both `5 -> 3` orders, all six `6 -> 3`
+orders, and three `lambda` values pass below `4.2e-15`.
+
+The full history map is isometric, while its public classical instrument is
+obtained by reading/dephasing the public record. Accordingly, the theorem is a
+coherent no-collapse purification of the public instrument—not a claim that
+classical measurement leaves the compressed cap state untouched. The strict
+no-go and archive pass together identify exactly which information must remain
+in the universe.
+
+Mixing this lift with the decorated-history coherence exposes a final typing
+gap. On their existing factors, the actual archive interchanger commutes with
+the Weyl bicharacter and associator phase with residuals `0`, `0`, and
+`2.26e-16` for the three-operator word. This is the external tensor product,
+not a mixed interaction.
+
+The obstruction to getting more for free is exact. The equiangular carrier is
+the trivial-plus-standard `S_n` representation, whose commutant has dimension
+two. Commuting also with every individual cap effect leaves only scalars. The
+centralizer of the full cap-outcome permutation action is likewise trivial
+for `n>=3`. Hence a nontrivial Weyl action on cap observables cannot be fully
+`S_n`-natural.
+
+Choosing an oriented three-cap frame produces a genuine `Z3` rotation, but
+its reflection commutator has norm `sqrt(3)`. The reflection-conjugate
+orientation doublet can absorb this by exchanging its two sectors. Identifying
+that doublet with a cyclic cap frame is, however, a new conditional bridge.
+That bridge has now been tested explicitly as
+
+\[
+ M(a)=\operatorname{diag}(\omega^a C^a,\omega^{-a}C^{-a}).
+\]
+
+It is unitary and antiunitary-reflection covariant below `8.5e-16`, rotates
+the cap effects in opposite orientation sectors below `1.0e-15`, and is
+genuinely nonfactorizing: its largest cap-effect commutator norm is
+`0.734846923`. The interaction also survives orientation averaging with
+effect change `0.728115295`. Both ordinary bicharacter hexagons close below
+`7.1e-16`.
+
+The type-III associator changes the answer. Although its two conjugate sectors
+separately obey the pentagon, their mixed hexagons each fail by exactly
+`sqrt(3)` over all `27^3` label triples. Their alternating-tricharacter
+exponents are `1` and `2`; reflection doubling conjugates the obstruction but
+does not cancel it. Thus the simplest commuting cyclic bridge gives a real
+observer/history interaction but not a braided growth 2-functor. The narrowed
+append-like alternative is a module action of the decorated history category
+on the completed-cap archive, governed by a module pentagon rather than a
+braided hexagon.
+
+That alternative passes. Let `G=Z3^3` and retain the transitive module orbit
+
+\[
+ X=G/\ker(g\mapsto g_F)\cong Z_3.
+\]
+
+In orientation sector `j`, history shifts the archive label by `j g_F` and
+acts on the cap frame by `omega^(j g_F) C^(j g_F)`. The explicit module
+associator exponent is
+
+\[
+ \mu_j(q;g,h)=-q(g_1h_2-g_2h_1)+j\beta(g,h),
+\]
+
+where
+
+\[
+ \beta=-g_0g_1h_2+g_0g_2h_1-g_1h_0h_2+g_2h_0h_1.
+\]
+
+Its shifted coboundary is exactly the type-III phase. All 118,098 module
+pentagons close identically over `F3`; the identity-module control still fails
+by `sqrt(3)`. Reflection and cap covariance close below `1.4e-15`, the cap
+commutator remains `0.734846923`, and the old oriented bridge is recovered.
+Thus asymmetric append-like coherence succeeds where symmetric braiding fails.
+
+The categorical price is a retained orthogonal three-state module/provenance
+register. The prior effect-commutant theorem excludes hiding this non-scalar
+associator on the same frame carrier. This organization can live in the
+durable archive, but its `Z3` quotient is conditional bridge data: all thirteen
+rank-three quotients are cohomologically admissible and five have pointwise
+trivial stabilizer restriction. The chosen full-charge quotient is the
+simplest one that directly realizes the previous bridge, not a selected law.
+The complete frame instrument also passes, provided provenance is retained.
+Its public effects are `I_X tensor F_k`; the public read forgets `X`, but every
+branch—including null—retains all three orthogonal module labels. Under a path
+deleting `r` caps, original null plus the deleted cap outcomes merge publicly
+to zero while leaving exactly `3(1+r)` orthogonal archive sectors.
+
+Every retained triple and all 432 deletion orders from four, five, and six
+caps were tested at `lambda=1,0.9,0.5`. Full Stinespring isometry, public block
+Grams, history action, module associator, comparison, and coarse-record
+covariance all close below `5.6e-15`.
+
+The strict control identifies what makes this possible. One high operator is
+asked to descend through all four `4 -> 3` contexts and is allowed to be any
+complex linear map. Each target may choose either orientation and any
+cube-root phase, and the strongest control allows joint action on the module
+and carrier. All `6^4` target assignments fail; the best relative residual is
+`0.594088526`. Hence the pass is genuinely pseudonatural on durable context
+blocks. Compressing away which triple survives creates incompatible descent
+demands.
+
+The symmetric all-`n` overlap layer nevertheless closes once strict gluing is
+replaced by coherent higher gluing. Across the complete `n=4,5,6` context
+complexes, 84 of 154 triangle cells carry nonidentity forced holonomy. That
+holonomy is invisible on the literal common public overlap below `8.9e-16`,
+and the triangle interchangers satisfy the nonabelian Cech tetrahedron identity
+below `1.0e-15`. The local chart maps are the exact universal `S3`
+representation; because an edge, triangle, or four-context cell uses at most
+four, five, or six labels, respectively, the certificate applies to every
+finite symmetric cap tower. Thus the architecture is a higher descent object,
+not a strict context sheaf.
+
+The intrinsic arbitrary-causet bridge now has a conditional construction. For
+each finite causet, take the maximal antichain and the intersection nerve of
+the maxima's causal shadows. This extraction is order-intrinsic and relabeling
+covariant, and the universal module higher-descent object restricts to it
+below `1.515e-15`.
+
+Bare-boundary filling independence fails sharply: two equal-size,
+nonisomorphic interiors with the same four maximal caps produce four versus
+two triple contexts. Conversely, two nonisomorphic interiors with the same
+complete shadow nerve have identical module descent fingerprints. Therefore
+the architecture factors exactly through the candidate quotient
+
+```text
+Q_shadow(P) = (Max(P), causal-shadow nerve),
+```
+
+but the laws have not selected that quotient. The next open layer is decorated
+filling comparison at fixed `Q_shadow`, followed by quotient and context-state
+selection.
+
+That fixed-nerve comparison is now negative in an informative way. A matched
+pair of nonisomorphic seven-event fillings has the same complete shadow nerve,
+ten Hasse edges, public boundary-incidence fiber size `729`, and four conserved
+`F3` cycle directions. Nevertheless one filling has a boundary-invisible
+automorphism that moves three of those four directions. Naturality through the
+plain nerve forces every additive comparison to have rank at most one; the
+complete intertwiner classification contains no invertible map.
+
+Therefore the causal boundary cannot be an ordinary context nerve if it must
+also retain decoration faithfully. It must remember its isotropy groupoid and
+the action on the incidence/archive fiber, schematically
+
+```text
+Q_stack = (Q_shadow, isotropy representation).
+```
+
+Alternatively it must average over that action, which is a nonunitary boundary
+evaluation that discards conserved memory. The next open layer is to construct
+the invariant-sector comparison of `Q_stack` and see whether it is canonical
+or still requires one global evaluation state.
+
+The matched-pair stack calculation resolves that fork. The two filling
+groupoids are not Morita equivalent: their invariant Hilbert dimensions are
+`81` and `42`, and their crossed-product centers have dimensions `81` and
+`45`. Thus the stack correctly retains their difference. At the same time the
+unique rank-one all-lifts intertwiner selects one common `F3` cycle coordinate.
+Uniformly lifting its 27-element fibers produces exact qutrit coisometries
+intertwining every cycle translation and shared boundary symmetry.
+
+The common observable is therefore derived on this pair, but its evaluation is
+not. The complete positive family is
+
+```text
+R_w = [sqrt(w) Q_433, sqrt(1-w) Q_442],  0<=w<=1,
+```
+
+up to a removable two-branch phase. Every `w` is positive, complete, and
+covariant. The remaining datum is a positive measure on filling objects—the
+discrete counterpart of a cosmological boundary state. The next open layer is
+global projective consistency of this evaluation over a larger filling
+groupoid, not another local operator fit.
+
+The minimal three-filling triangle gives the first nontrivial check of that
+global consistency. Add a third, pairwise-nonisomorphic seven-event filling
+with duplicated `4-3-3` supports while keeping the complete shadow nerve, ten
+Hasse edges, and `H1(F3)=F3^4`. The two legs through the `4-4-2` filling each
+have a unique projective rank-one intertwiner and select the same coordinate
+on the middle object. The direct `4-3-3` comparison is not unique: its
+intertwiner space has dimension four, reaches rank two, and contains nine
+projective maps inducing the anchored quotient. Hence the qutrit descends on
+the triangle, but the stronger claim of one canonical map on every edge is
+false.
+
+This is exactly where a phase becomes gauge-invariant. If the edge comparison
+phases are `theta_AB`, `theta_BC`, and `theta_CA`, branch rephasings preserve
+
+```text
+Theta = theta_AB + theta_BC + theta_CA  (mod 2 pi).
+```
+
+Each two-branch comparison remains CP, complete, and covariant for arbitrary
+phase. A single global filling-evaluation vector, however, writes every edge
+phase as a difference of branch phases and therefore forces `Theta=0`. The
+`Theta=2pi/3` control has exact obstruction residual `sqrt(3)`. The current
+stack laws consequently derive flat descent on this triangle. A nonzero
+Bargmann phase would be an additional Cech-2 interchanger or boundary-state
+datum; it is not generated by incidence conservation. Positive filling
+weights and arbitrary filling-groupoid extension remain open.
+
+At this fixed size, the object extension is now exhaustive rather than
+sampled. The complete-shadow and ten-edge conditions force one universal
+interior support; the remaining degree partition is only `4+2` or `3+3`.
+Brute-force enumeration gives 16 raw support multisets and exactly three
+relabeling classes of sizes `4,6,6`: precisely the three triangle objects.
+
+All six ordered object pairs contain quotient-compatible maps. Exhausting all
+such maps gives 74 directed two-step paths and 108 three-object loops, with
+zero failures after the common qutrit quotient. Not every lift is coherent:
+only `9/40` and `27/40` natural maps on the two directed `4-3-3` legs preserve
+the anchored qutrit, and only `56/74` arbitrary compatible path composites are
+equal to a normalized direct lift.
+
+The global selection test changes the interpretation. Four directed edges are
+already unique, leaving `9*27=243` possible sections of direct lifts. Exactly
+one closes all six distinct-object triangles. Thus cross-context coherence
+uniquely selects the comparison law at this finite support; higher
+interchangers are not forced merely to close these triangles. The positive
+evaluation weights still fill an unselected two-simplex, and noninvertible
+endomorphism completion plus all-causet extension remain open.
+
+The endomorphism audit reveals that the obvious finite-field completion is
+not natural. The unique coherent maps factor as `L_ij=s_j q_i` and define
+rank-one algebraic idempotents `e_i=s_i q_i`. For the fillings with
+automorphism orders four and eight, the section is equivariant. For the
+duplicate `4-3-3` filling the automorphism group has order twelve, divisible
+by characteristic three; exhaustive search of all 81 vectors finds no
+equivariant section. The bare `F3` archive sequence therefore does not split
+naturally. This is the expected modular-representation failure of Maschke
+averaging, not a numerical defect.
+
+The complex Hilbert carrier does split. With the existing orthonormal counting
+basis, the qutrit coisometry `Q_i` has adjoint section `Q_i^dagger`, giving
+
+```text
+P_i = Q_i^dagger Q_i,
+T_ij = Q_j^dagger Q_i.
+```
+
+The `P_i` are covariant rank-three orthogonal projectors and the `T_ij` are
+strict partial isometries between them; all triangle, return, sandwich, and
+automorphism identities close below `1.4e-17`. Thus the common physical
+retract is supplied by Hilbert linearization, not by the bare conserved
+module. The orthonormal counting metric is now a named bridge whose derivation,
+larger-support stability, and relation to the cosmological state remain open.
+
+The prime-field scan shows that this split obstruction is part of a sharper
+decoration-selection mechanism. Rebuilding the cycle spaces and all natural
+comparisons independently gives
+
+```text
+F2    anchor comparison is degenerate; no unique common coordinate
+F3    full-isotropy quotient exists but is modular and nonsplit
+F5/7  shared-boundary coordinate exists but full duplicate isotropy rejects it
+C     the F3 quotient splits on the counting Hilbert carrier
+```
+
+Over `F5` and `F7`, triangle coherence still uniquely selects a direct-lift
+section—one among 3125 and 16807 choices—but the selected duplicate-filling
+functional is not a character of its full automorphism group. Semisimplicity
+cannot split a quotient that is not equivariant. Only characteristic three
+turns that functional into a global quotient; the same modular resonance then
+prevents an `F3` section. The complex carrier supplies the split.
+
+This is finite selection pressure for the `Z3/F3` decoration and for a
+Hilbert-linearized public sector. It is not yet a derivation: only four prime
+fields and one complete finite filling census have been tested, and the
+orthonormal complex counting metric remains bridge data.
+
+The isotropy-matched generalization shows that the qutrit is the first
+certified member of a higher-rank pattern rather than an isolated coincidence.
+For generalized supports with `m+1` caps, causal overlap selects comparison
+rank `m-2`. At `m=3,F3` this is the familiar one-dimensional quotient and
+three-state Hilbert retract; at `m=5,F5` it is a three-dimensional nonsplit
+quotient and a 125-state uniform-fiber Hilbert retract. In both diagonal cases
+the quotient is covariant under the full `S_m` isotropy and has no equivariant
+finite-field section. Off-diagonal odd fields keep the comparison rank but
+lose full-isotropy descent, while characteristic two loses the anchors.
+
+The exact augmentation-module reduction sharpens this discovery and corrects
+its initial interpretation. In odd characteristic, away from
+`char(F)|(m-1)`, the all-lifts comparison is unique up to scale with rank
+`m-2`; its kernel descends under full `S_m` exactly when `char(F)|m`. The law
+is divisibility, not literal `p=m` and not oddness of `m`. On that locus the
+quotient is nonsplit because `A_m` has no invariant retraction onto its
+constant line. A direct causal reconstruction at the even/composite control
+`m=6,F3` gives quotient dimension four, zero equivariant sections, and Hilbert
+retract dimension `81`.
+
+This is now an exact theorem for the declared generalized support family, not
+a general CST theorem. Characteristic two, the singular
+`char(F)|(m-1)` locus, other causal support families, and derivation of the
+complex counting metric remain open.
+
+The modular quotient does not itself replace the archive. Under the canonical
+`m=3 -> 6` append, the constant representative discarded in
+`W3=A3/<1>` becomes the nonzero relative class represented by
+`(1,1,1,0,0,0)` in `W6`. Hence deterministic append does not descend to the
+public quotients, and the absence of an invariant functional rules out an
+equivariant archive-preserving correction. Uniform completion over the new
+augmentation labels gives a representative-independent block-covariant
+isometry, but it is not associative: `3 -> 6 -> 9` and direct `3 -> 9` have
+overlap squared `1/3`, with exactly one `F3` bridge register missing.
+
+The correct architecture is therefore archive first, read second. Raw
+zero-extension is strictly associative; `W_m` is calculated as a contextual
+completed-interface read and is not sufficient Markov state for subsequent
+growth. The minimal extra datum discarded by premature quotienting is one
+`F3`-valued representative/provenance register. This strengthens rather than
+weakens the durable append-only ledger requirement.
+
+The minimal comparison-relevant state can nevertheless be isolated. Let
+`E_m=A_m` be the symmetric-sum quotient of the full duplicate cycle archive
+`D_m=A_m direct-sum A_m`. For every later certified `M>m`, the delayed public
+read after zero-extension is injective on `E_m`: a vector supported only on
+the old coordinates cannot become a nonzero global constant. Consequently
+any future-sufficient state must retain all `3^(m-1)` `E_m` labels, exactly
+one provenance trit beyond `W_m`; the bound is attained by `E_m`, whose append
+maps and counting-Hilbert isometries compose strictly.
+
+That trit is not a separable spectator. Relative to any section of
+`E_m -> W_m`, isotropy acts as the skew product
+`(w,c)->(g w,c+kappa(g,w))`. The cocycle identity closes exactly and its
+stabilizers have nonzero fiber holonomy at `m=3,6`, obstructing an equivariant
+section. Thus the minimal sufficient comparison state is a nonsplit
+provenance extension. The full edge archive remains larger and fundamental;
+this theorem licenses no deletion of its other context-readable sectors.
+
+The minimal state also admits an actual one-event realization through the
+nonpublic stages. The named `m=3 -> 4 -> 5 -> 6` chain consists of legal
+maximal births, each adding one cap above the same three-interior precursor,
+three immutable Hasse edges, and one comparison trit. The resonant first step
+cannot factor as `H(E3) tensor C^3` with an independent `S3` newborn action:
+its required fixed-point character `(3,3,1)` is not a representation
+character. The subsequent nonresonant steps do admit symmetric splits.
+
+Branch-complete anchor charts repair the first step pseudonaturally. Each
+chart is a Hilbert-label bijection, isotropy pulls back to an exact skew
+action, and all chart changes are interchangers satisfying the strict
+cocycle. With a coherent chart policy all six orders of the three spacelike
+births yield the same `E6` state on every one of 243 branch inputs; reverse
+deletion and spectator locality are exact. Thus `E4,E5` carry provenance from
+public `W3` to public `W6`. The chart is not a physical anchor, but the policy
+and growth amplitudes remain bridge data.
+
+The one-event amplitude classification rules out one tempting overclaim. A
+state-independent preparation from `E3` that exactly recovers the old state
+and is strictly covariant under the standard source action can populate only
+the zero provenance branch. The branch-complete map is covariant on the joint
+skew-product input, but it transports rather than selects the newborn state.
+Assuming fresh product branches reduces all stage choices by refoliation to a
+single common ray `[alpha] in CP2`; it does not pick that ray. Moreover,
+disjoint-spectator Bell locality permits correlations inherited from the
+common precursor, giving the larger refoliating space `Sym^3(C^3)` of
+dimension ten. Reflection leaves the probability segment
+`(r,(1-r)/2,(1-r)/2)`, with Haar `r=1/3` conditional. Thus the append-like
+kinematics is closed, while its nontrivial amplitudes remain boundary-state
+data rather than a hidden CSG law.
+
+The smallest state bridge is Fourier rather than classical. The conserved
+holonomy row `X=F3^2` and `E3=A3` have no equivariant label bijection, but an
+essentially unique perfect equivariant pairing exists up to charge
+conjugation. Its counting-Hilbert Fourier map is unitary and covariant. If
+`Omega` is diagonal in the holonomy basis and the dual pairing extends through
+the one-event tower, the provenance and newborn Born diagonals are Haar. The
+old parameter is not lost; it is stored in off-diagonal provenance coherence
+and purity. Correlations and reflection-even relative phases also remain.
+This is evidence for one global state seen in conjugate registers, not for a
+second decoration-growth law, but the all-causet coherent evaluation map is
+still a conditional bridge.
+
+That conditional Fourier bridge now closes on the complete named one-event
+segment. Character pullback forces the dual of each anchor append, so the
+pairing splits into old and newborn terms without a new choice. The Fourier
+maps are unitary through `E6`; primal and dual skew actions are
+contragredient; dual chart changes obey the same cocycle; and all six named
+birth orders give one dual endpoint. For arbitrary correlated dual-diagonal
+state data, dual marginalization equals the primal partial trace and every
+newborn provenance Born diagonal is Haar. The density matrix is not fixed:
+three orthogonal pure Fourier rays and the maximally mixed state have those
+same probabilities. Thus the finite append architecture derives uniform
+newborn measurement statistics from the dual-state bridge, not a unique
+amplitude or a universal all-causet state.
+
+Archive durability is not itself the missing diagonality theorem. Identity
+transport and charge-commuting unitaries preserve character coherence, and a
+coherent orthogonal record copy preserves global purity even though tracing a
+copy dephases the reduced state. The qutrit clock/shift algebra is full `M3`
+with scalar center, so a diagonal record-sector superselection rule would be
+an extra restriction incompatible with treating the whole Fourier/Weyl
+comparison algebra as physical. Thus the unmeasured cosmological state need
+not be dual diagonal. What is derived is the operational sequence: publish or
+dephase the holonomy record, then perform the conjugate provenance read; the
+resulting newborn probabilities are exactly Haar.
+
+The cap/read separation gate shows that publication is not already hidden in
+the completed-region cap. The earlier functional fixed its kernels pointwise
+in the durable record, so it did not determine coherent cross-record blocks.
+Across all 60 certified cap effects and the full `GL(2,3)` action on `F3^2`, a
+coherent Gram extension and a dephased direct-sum extension are both positive,
+covariant, and identical on every old block and cap effect. In channel terms,
+`sqrt(E_a) tensor I_h` leaves the archive coherent; only the additional
+conditional expectation onto the diagonal record algebra publishes `h`.
+After that named operation the conjugate Fourier read is exactly Haar. The
+architecture therefore permits a coherent global state while assigning Haar
+statistics to records that an intrinsic completed boundary actually makes
+public; deriving that publication predicate remains open.
+
+The existing internal-observer public Weyl ledger `H in F3^2` is algebraically
+the right candidate. Its six `S3` actions have the same fixed-label character
+as the regional incidence holonomy, and exhaustive finite-field classification
+leaves precisely the zero intertwiner and `B,-B`, with
+`B=[[1,1],[0,1]]`. The nonzero map preserves addition and the Fourier pairing,
+so compatibility is unique up to charge conjugation.
+
+The remaining obstruction begins as a joint-law question. Both `h=B H` and an
+independent uniform pair are covariant and stable under the certified additive
+composition while sharing the same marginals. They differ by `log2(9)` bits of
+mutual information. The dynamical square now rules out the tempting strict
+eventwise resolution: before the final top birth the theta Hasse diagram is a
+tree and `h=0`, but the old public Weyl leaf has full support and nonzero
+increment probability `0.7123258661`. An invertible lock would force that leaf
+to be identically zero.
+
+The unique minimal finite alternative is delayed and intrinsic. At the birth
+that first raises cycle rank by two, the controlled copy
+`|h>|0> -> |h>|H=h>` is isometric, exactly covariant under all six theta birth
+orders, compatible with disjoint readers, and insensitive to a connected
+boundary-neutral spectator. Tracing a reader then dephases the published
+holonomy and makes the conjugate Fourier distribution Haar. This is a new
+closure-copy publication law, not a reinterpretation of the existing leaf.
+
+Overlap forces its public memory to grow. On `K(2,4)`, the theta charts
+`(a,b)` and `(b,c)` sew into the 27-element fiber product `(a,b,c)`; a single
+nine-value register agrees with both charts on only 3 of 27 sectors. The
+architecture therefore points to a closure-indexed public homology ledger,
+not a fixed qutrit pair.
+
+The general public-ledger theorem supplies the functorial construction and
+also corrects the phrase “homology cosheaf.” For a birth with `d` new Hasse
+edges meeting `s` old components, `r=d-s` new cycle directions appear and the
+restriction fiber has exactly `3^r` elements. Thus the exact new capacity is
+`r` trits, but it is an affine torsor rather than a canonically named tensor
+factor. Full `H^1` with its restriction maps is the intrinsic, basis-covariant,
+refoliation-safe record.
+
+For a cover `G=U union V`, compatible local records miss a Mayer--Vietoris
+seam space of dimension
+`c(U intersection V)-c(U)-c(V)+c(G)`. The theta overlap has zero seam and its
+27-element fiber product is exact. A four-cycle split into two paths has one
+seam trit despite both local `H^1` records being trivial, so ordinary local
+homology is not a cosheaf on arbitrary covers. The correct global object is
+full `H^1`, or equivalently a derived Cech/chain ledger carrying compatible
+local classes and seam data. Its form and capacity are now a theorem;
+dynamical selection of the closure-copy publication law remains open.
+
+The next theorem classifies that law's sharp implementation conditional on a
+public fact existing. Nondemolition forces a block form
+`V|h>=|h>|phi_h>`, and faithful pointer distinguishability makes the
+`|phi_h>` orthogonal. The reduced channel is therefore uniquely the `H^1`
+diagonal conditional expectation. Minimum pointer capacity makes the pure
+dilation a controlled copy up to pointer coordinates and sector phases;
+strict affine covariance removes nonconstant phases. Relative to a retained
+parent record, a rank-`r` extension requires exactly `r` fresh trits.
+
+Probability Bell locality alone does not fix the implementation. One may
+apply an `h`-dependent spectator unitary while retaining the same sharp effects
+`|h><h| tensor I`; channel-level spectator locality is needed to exclude this.
+Conversely, the identity/no-record channel is natural, nondemolition, and
+local. Thus the architecture now fixes the sharp publication mechanism but
+still leaves one binary physical issue: whether an available closure class is
+published at all.
+
+The direct dynamical trigger gate answers negatively on the first genuine
+Wilson carrier. For four positive bare-CSG kernels and the existing
+public-Weyl leaf, every newly produced fragment has the same conditional state
+for all nine `h` values. One or two disjoint future fragments carry zero
+Holevo information and zero trace distance, and append evolution preserves the
+source off-diagonal `1/9`.
+
+Perfect access by two descendants is possible only if both retain the original
+cycle in their causal past; that is shared access to one source, not redundant
+record production. The free zero/nonzero Wilson cap response leaks a finite
+but incomplete orbit record (`0.0531631` nats for one cap, asymptotic ceiling
+`0.3488321` nats versus `ln 9` for full `h`) and remains a chosen coupling.
+Thus bare append dynamics occupy the coherent/no-publication branch. Moving to
+sharp public facts requires the additional closure-copy law or an equivalent
+state/boundary principle.
+
+This finite result is structural, not a low-depth accident. The complete bare
+append/archive channel factors as `I_h tensor Phi`; products, adaptive public
+histories, mixtures, and disjoint refoliations retain the same identity factor.
+If no `h` record exists outside the source at the initial cut, no future
+disjoint fragment can acquire one and the reduced source cannot dephase.
+Pre-existing correlations can only be transported by data processing, while
+two regions containing the same original cycle share a source rather than
+receive new copies. Thus no larger scan of the unchanged factorized dynamics
+can discover a publication trigger.
+
+Equal visible transition probabilities would not be enough for this no-go: an
+`h`-controlled hidden phase can preserve all coarse geometry probabilities
+while creating an orthogonal environment record of `ln 3` nats. The
+outcome-resolved current architecture passes the stronger channel-level test.
+Accordingly, publication now has exactly three possible origins: a new
+`h`-dependent transition, an `h`-correlated boundary state, or shared access to
+the source. Only the first is dynamical record genesis.
+
 The operational continuation gate now supplies the complementary dynamical
 theorem.  The completed nine-event support causet has 43 legal next-birth
 ideals, grouped into 17 parent-automorphism orbits and 12 CSG precursor
@@ -4808,11 +5725,30 @@ does not select the cosmological state.  Rescaling `q0` separately for every
 state restores the full interior family at the price of a state-dependent law
 timescale.
 
+The equality face is not generically a critical surface.  At the exact control
+`q0=1/4,t=1/5`, the only zero-retirement pair is `(1,2)`, whose forced
+survival fusion produces charge zero and destroys the exceptional pair.
+Exact unordered charge chains through width 20 remain irreducible, aperiodic,
+and positive-retirement for three extreme two-newborn correlation laws.  At
+width 12 the gap is `0.184374` on the face and `0.182842` immediately inside;
+there is no face-specific collapse.  The face should therefore be called the
+loss-of-uniform-ellipticity face.  Only its closure endpoint
+`(q0,t)=(1,1/3)` has zero retirement in every channel and recovers the old
+gelling boundary.  See `support_law_state_cone_boundary_gate_result.md`.
+
 The canonical integrated specification is
 `minimal_cst_quantum_cosmology_model.md`.  Its prediction ledger distinguishes
 derived contracts, finite-support theorems, state-dependent observables,
-conditional bridges, and open claims.  The current accurate label is a
-decorated quantum-causal process toy model with optional semiclassical
-backreaction—not quantum gravity.  The missing decisive object remains a
-normalized gauge-invariant off-diagonal measure between distinct final
-unlabelled geometries.
+conditional bridges, and open claims.  The phase-zero `Q_raw` endpoint gate
+already supplies a normalized, gauge-invariant off-diagonal between
+nonisomorphic **internal** geometries sharing one completed physical boundary,
+with exact complementary-record recovery.  The current accurate label is a
+decorated quantum-causal process toy model with finite completed-region
+quantum geometry and optional semiclassical backreaction—not continuum quantum
+gravity.  What remains open is the all-causet natural comparison functor and
+the projective extension of the contextual observer law on overlapping
+regions.  The exact 216-state decorated union carrier closes under incidence,
+all causal generators, and the inherited associator, but commutes with both
+cap folds; it therefore proves that bulk decoration selects neither cap order
+nor unsharpness.  Inequivalent final boundary conditions have no derived
+common comparison proposition.

@@ -1,0 +1,799 @@
+{
+  "gate": "isotropy-divisibility representation theorem",
+  "verdict": "on the declared generalized duplicate/bridge causal-support family, the earlier p=m pattern sharpens to char(F) divides m. In odd characteristic with char(F) not dividing m-1, the unique nonzero all-lifts comparison has rank m-2; its kernel is full-S_m invariant iff char(F) divides m, and the resulting quotient is nonsplit. The m=6,F3 direct causet reconstruction is the first even/composite control and yields quotient dimension 4 and Hilbert retract 81",
+  "scope": "the declared three-filling generalized support family, m>=3, finite fields of odd characteristic p with p not dividing m-1; the exact module proof is field-size independent",
+  "theorem": {
+    "duplicate_cycle_module": "D_m = A_m direct-sum A_m, A_m={x in F^m: sum x=0}",
+    "bridge_fixed_module": "A_(m-1)",
+    "comparison": "q(u,v)=P(u+v), P(s)_R=s_R-average_R(s_R)",
+    "comparison_rank": "m-2",
+    "comparison_kernel_line_in_A_m": "span((1,...,1,-(m-1)))",
+    "full_isotropy_condition": "char(F) divides m",
+    "nonsplitting_obstruction": "Hom_{S_m}(A_m,F)=0 in odd characteristic, so A_m -> A_m/<1> has no equivariant section",
+    "complex_completion": "normalized uniform-fiber coisometry, retract dimension |F|^(m-2), fiber size |F|^m"
+  },
+  "rows": {
+    "m3_F3": {
+      "m": 3,
+      "prime": 3,
+      "in_scope": true,
+      "char_divides_m": true,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          2,
+          2
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 1,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 4,
+      "duplicate_quotient_dimension": 1,
+      "duplicate_kernel_dimension": 3,
+      "full_Sm_kernel_invariant": true,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0
+      ],
+      "quotient_equivariant": true,
+      "equivariant_section_count": 0,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 81,
+      "Hilbert_retract_dimension": 3,
+      "Hilbert_fiber_size": 27
+    },
+    "m3_F5": {
+      "m": 3,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          2,
+          2
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 1,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 4,
+      "duplicate_quotient_dimension": 1,
+      "duplicate_kernel_dimension": 3,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        2,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 625,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m3_F7": {
+      "m": 3,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          2,
+          2
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 1,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 4,
+      "duplicate_quotient_dimension": 1,
+      "duplicate_kernel_dimension": 3,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        2,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 2401,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m4_F3": {
+      "m": 4,
+      "prime": 3,
+      "in_scope": false,
+      "reason": "requires odd characteristic with char not dividing m-1"
+    },
+    "m4_F5": {
+      "m": 4,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          12,
+          6
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 2,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 6,
+      "duplicate_quotient_dimension": 2,
+      "duplicate_kernel_dimension": 4,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 15625,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m4_F7": {
+      "m": 4,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          12,
+          6
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 2,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 6,
+      "duplicate_quotient_dimension": 2,
+      "duplicate_kernel_dimension": 4,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 117649,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m5_F3": {
+      "m": 5,
+      "prime": 3,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          36,
+          12
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 3,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 8,
+      "duplicate_quotient_dimension": 3,
+      "duplicate_kernel_dimension": 5,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 6561,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m5_F5": {
+      "m": 5,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": true,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          36,
+          12
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 3,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 8,
+      "duplicate_quotient_dimension": 3,
+      "duplicate_kernel_dimension": 5,
+      "full_Sm_kernel_invariant": true,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quotient_equivariant": true,
+      "equivariant_section_count": 0,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 390625,
+      "Hilbert_retract_dimension": 125,
+      "Hilbert_fiber_size": 3125
+    },
+    "m5_F7": {
+      "m": 5,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          36,
+          12
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 3,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 8,
+      "duplicate_quotient_dimension": 3,
+      "duplicate_kernel_dimension": 5,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 5764801,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m6_F3": {
+      "m": 6,
+      "prime": 3,
+      "in_scope": true,
+      "char_divides_m": true,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          80,
+          20
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 4,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 10,
+      "duplicate_quotient_dimension": 4,
+      "duplicate_kernel_dimension": 6,
+      "full_Sm_kernel_invariant": true,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quotient_equivariant": true,
+      "equivariant_section_count": 0,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 59049,
+      "Hilbert_retract_dimension": 81,
+      "Hilbert_fiber_size": 729
+    },
+    "m6_F5": {
+      "m": 6,
+      "prime": 5,
+      "in_scope": false,
+      "reason": "requires odd characteristic with char not dividing m-1"
+    },
+    "m6_F7": {
+      "m": 6,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          80,
+          20
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 4,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 10,
+      "duplicate_quotient_dimension": 4,
+      "duplicate_kernel_dimension": 6,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 282475249,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m7_F3": {
+      "m": 7,
+      "prime": 3,
+      "in_scope": false,
+      "reason": "requires odd characteristic with char not dividing m-1"
+    },
+    "m7_F5": {
+      "m": 7,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          150,
+          30
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 5,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 12,
+      "duplicate_quotient_dimension": 5,
+      "duplicate_kernel_dimension": 7,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 244140625,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m7_F7": {
+      "m": 7,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": true,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          150,
+          30
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 5,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 12,
+      "duplicate_quotient_dimension": 5,
+      "duplicate_kernel_dimension": 7,
+      "full_Sm_kernel_invariant": true,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quotient_equivariant": true,
+      "equivariant_section_count": 0,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 13841287201,
+      "Hilbert_retract_dimension": 16807,
+      "Hilbert_fiber_size": 823543
+    },
+    "m8_F3": {
+      "m": 8,
+      "prime": 3,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          252,
+          42
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 6,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 14,
+      "duplicate_quotient_dimension": 6,
+      "duplicate_kernel_dimension": 8,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 4782969,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m8_F5": {
+      "m": 8,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          252,
+          42
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 6,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 14,
+      "duplicate_quotient_dimension": 6,
+      "duplicate_kernel_dimension": 8,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 6103515625,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m8_F7": {
+      "m": 8,
+      "prime": 7,
+      "in_scope": false,
+      "reason": "requires odd characteristic with char not dividing m-1"
+    },
+    "m9_F3": {
+      "m": 9,
+      "prime": 3,
+      "in_scope": true,
+      "char_divides_m": true,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          392,
+          56
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 7,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 16,
+      "duplicate_quotient_dimension": 7,
+      "duplicate_kernel_dimension": 9,
+      "full_Sm_kernel_invariant": true,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quotient_equivariant": true,
+      "equivariant_section_count": 0,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 43046721,
+      "Hilbert_retract_dimension": 2187,
+      "Hilbert_fiber_size": 19683
+    },
+    "m9_F5": {
+      "m": 9,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          392,
+          56
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 7,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 16,
+      "duplicate_quotient_dimension": 7,
+      "duplicate_kernel_dimension": 9,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 152587890625,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m9_F7": {
+      "m": 9,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          392,
+          56
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 7,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 16,
+      "duplicate_quotient_dimension": 7,
+      "duplicate_kernel_dimension": 9,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 33232930569601,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    },
+    "m10_F3": {
+      "m": 10,
+      "prime": 3,
+      "in_scope": false,
+      "reason": "requires odd characteristic with char not dividing m-1"
+    },
+    "m10_F5": {
+      "m": 10,
+      "prime": 5,
+      "in_scope": true,
+      "char_divides_m": true,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          576,
+          72
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 8,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 18,
+      "duplicate_quotient_dimension": 8,
+      "duplicate_kernel_dimension": 10,
+      "full_Sm_kernel_invariant": true,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quotient_equivariant": true,
+      "equivariant_section_count": 0,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 3814697265625,
+      "Hilbert_retract_dimension": 390625,
+      "Hilbert_fiber_size": 9765625
+    },
+    "m10_F7": {
+      "m": 10,
+      "prime": 7,
+      "in_scope": true,
+      "char_divides_m": false,
+      "char_divides_m_minus_1": false,
+      "hom_space": {
+        "constraint_shape": [
+          576,
+          72
+        ],
+        "dimension": 1,
+        "canonical_map_is_intertwiner": true,
+        "canonical_map_spans": true
+      },
+      "comparison_rank": 8,
+      "comparison_kernel_dimension": 1,
+      "duplicate_cycle_dimension": 18,
+      "duplicate_quotient_dimension": 8,
+      "duplicate_kernel_dimension": 10,
+      "full_Sm_kernel_invariant": false,
+      "kernel_generator_residual_nonzeros": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "quotient_equivariant": false,
+      "equivariant_section_count": null,
+      "invariant_dual_dimension_of_A_m": 0,
+      "Hilbert_label_dimension": 1628413597910449,
+      "Hilbert_retract_dimension": null,
+      "Hilbert_fiber_size": null
+    }
+  },
+  "direct_causal_control_m6_F3": {
+    "cycle_rank": 10,
+    "bridge_duplicate_ranks": [
+      4,
+      4
+    ],
+    "quotient_dimension": 4,
+    "quotient_equivariant": true,
+    "equivariant_section_count": 0,
+    "Hilbert_retract_dimension": 81
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "cycle spaces are reduced exactly to augmentation modules before extending the scan"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "rank, kernel descent, and splitting are basis-independent module properties"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the generalized support family is explicitly declared model architecture, not derived from CST"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "the proof uses causal automorphism modules; the m6 control is rebuilt from the graph rather than inferred from coordinates"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "all claims are exact dimensions or zero/nonzero obstruction statements"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the boring explanation is modular divisibility, and it replaces the narrower p=m story"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "m6/F3 must descend and be nonsplit, while every in-scope p not dividing m control must fail descent"
+    }
+  ],
+  "tests": {
+    "all_lifts_comparison_space_is_one_dimensional_in_scope": true,
+    "canonical_nonzero_comparison_has_rank_m_minus_2": true,
+    "duplicate_kernel_descends_iff_characteristic_divides_m": true,
+    "every_divisibility_locus_quotient_is_equivariant": true,
+    "every_tested_divisibility_locus_quotient_is_nonsplit": true,
+    "augmentation_module_has_no_invariant_retraction_functional": true,
+    "off_locus_controls_fail_full_isotropy_descent": true,
+    "direct_even_composite_m6_F3_causet_reconstruction_passes": true,
+    "uniform_fiber_Hilbert_dimensions_follow_rank_nullity": true,
+    "theorem_is_scoped_to_declared_support_family_and_odd_characteristic": true
+  },
+  "all_tests_pass": true
+}

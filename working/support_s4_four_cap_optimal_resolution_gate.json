@@ -1,0 +1,122 @@
+{
+  "gate": "optimal S4 four-cap resolution with all canonical pair laws",
+  "result": {
+    "eta4_numerical_estimate": 0.84702053713161,
+    "eta4_certified_lower": 0.8470155371316099,
+    "eta4_certified_upper": 0.84702553713161,
+    "certified_interval_width": 1.0000000000065512e-05,
+    "boundary_optimizer_parameters_t00_t01_t11_tstandard_w0_w1": [
+      0.03379519045371489,
+      -0.5600907583214291,
+      -0.07090065837387186,
+      0.5645150638125546,
+      -0.35734137629057655,
+      -0.4119782277338652
+    ],
+    "lower_parameters_t00_t01_t11_tstandard_w0_w1": [
+      0.03360432688400083,
+      -0.5600825742002905,
+      -0.07090543432644933,
+      0.5645089674481225,
+      -0.35718303743406044,
+      -0.4119809534321476
+    ],
+    "minimum_effect_eigenvalue": 4.0794310673919996e-07,
+    "completeness_residual": 4.163336342344337e-17,
+    "pair_marginal_residual": 1.1102230246251565e-16,
+    "S4_covariance_residual": 6.661338147750939e-16,
+    "optimizer_trial_etas": [
+      0.8469901831187684,
+      0.8470191349379482,
+      0.8470192924182708,
+      0.8470201879680875,
+      0.84702053713161
+    ],
+    "leading_four_trial_spread": 1.4021936617369946e-06,
+    "lowest_trial_is_declared_outlier": 0.8469901831187684
+  },
+  "lower_certificate": {
+    "maximum_common_margin": 4.0794367171948505e-07,
+    "minimum_constraint_eigenvalue": -5.649802457472561e-13,
+    "parameters": [
+      0.03360432688400083,
+      -0.5600825742002905,
+      -0.07090543432644933,
+      0.5645089674481225,
+      -0.35718303743406044,
+      -0.4119809534321476
+    ],
+    "optimizer_spread": 1.655286945701093e-06,
+    "dual": {
+      "success": true,
+      "atom_count": 90,
+      "active_atom_count": 7,
+      "parameter_balance_residual": 1.2958502950159365e-16,
+      "trace_normalization_residual": 4.440892098500626e-16,
+      "minimum_eigenvalue": -3.1180071040312274e-17,
+      "objective": 4.1788109475437377e-07
+    }
+  },
+  "upper_certificate": {
+    "maximum_common_margin": -4.0148661859161126e-07,
+    "minimum_constraint_eigenvalue": -5.2988516872552566e-17,
+    "parameters": [
+      0.0248618237695462,
+      -0.5600590078251726,
+      -0.07089585856880129,
+      0.5645212635366645,
+      -0.32182381762320095,
+      -0.41197550468865873
+    ],
+    "optimizer_spread": 1.156278473031189e-07,
+    "dual": {
+      "success": true,
+      "atom_count": 90,
+      "active_atom_count": 7,
+      "parameter_balance_residual": 8.797993580276489e-17,
+      "trace_normalization_residual": 1.1102230246251565e-16,
+      "minimum_eigenvalue": -2.0757340785220782e-17,
+      "objective": -3.8061895139356013e-07
+    }
+  },
+  "resolution_sequence_on_seven_position_carrier": {
+    "eta2_pair": 0.8675434911352263,
+    "eta3_isolated_triple": 0.8470414465614421,
+    "eta4_global_numerical_estimate": 0.84702053713161,
+    "eta4_global_lower": 0.8470155371316099,
+    "eta4_global_upper": 0.84702553713161,
+    "pair_to_triple_loss": 0.02050204457378424,
+    "triple_to_four_loss_lower": 1.590942983209498e-05,
+    "triple_to_four_loss_upper": 2.590942983216049e-05,
+    "scheduler_constructive_lower_bound": 0.43377174456761314
+  },
+  "symmetry": {
+    "active_carrier": "1 + R^6 tensor R^4",
+    "representative_triple_commutant_parameters": 4,
+    "quadruple_commutant_parameters": 2,
+    "total_free_higher_correlations": 6,
+    "why_complete": "S4 averaging preserves the canonical pair data; a triple stabilizer has two trivial copies plus one standard doublet, and the full S4 representation is trivial plus standard",
+    "Gram_residual": 0.0,
+    "basis_residual": 2.220446049250313e-16
+  },
+  "scope": "finite seven-position canonical observer law; strictly positive primal and semidefinite-dual bracket, not an all-causet scaling theorem",
+  "gates": {
+    "four_cap_Gram_geometry_exact": true,
+    "stabilizer_basis_orthonormal": true,
+    "six_parameters_are_complete_S4_commutant_data": true,
+    "lower_parent_strictly_positive": true,
+    "lower_fixed_eta_margin_positive": true,
+    "lower_parent_complete": true,
+    "all_six_canonical_pair_marginals_exact": true,
+    "lower_parent_S4_covariant": true,
+    "four_of_five_optimizer_trials_form_one_cluster": true,
+    "certified_four_cap_upper_below_triple_threshold": true,
+    "certified_four_cap_lower_above_scheduler_lower_bound": true,
+    "upper_point_has_negative_optimal_margin": true,
+    "upper_point_has_balanced_PSD_dual": true,
+    "upper_dual_parameter_balance_exact": true,
+    "upper_dual_objective_negative": true,
+    "certified_interval_width_is_1e_minus_5": true
+  },
+  "all_gates_pass": true
+}

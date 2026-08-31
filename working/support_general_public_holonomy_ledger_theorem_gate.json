@@ -1,0 +1,124 @@
+{
+  "gate": "general public-holonomy ledger theorem",
+  "verdict": "For any one-vertex graph birth, the cycle-rank jump is r=d-s, where d is the number of new Hasse edges and s is the number of parent components they meet. Restriction H^1(child)->H^1(parent) is surjective and each fiber has 3^r points, so r trits of capacity are necessary and sufficient, but they are a torsor rather than a canonical named tensor factor. Copying the full intrinsic cohomology class is basis covariant and refoliation safe. The naive homology-cosheaf claim fails on disconnected overlaps: a Mayer-Vietoris seam space must be retained. Full H1, or equivalently a derived Cech/chain ledger including the seam datum, globalizes. The theorem fixes the form and capacity of a closure ledger; it still does not derive the law that publishes it.",
+  "scope": "Algebraic theorem for finite graphs over a finite field, specialized to F3 records. Machine exhausts all one-vertex births through five parent vertices, all ordered two-subgraph covers on four vertices, all two-birth spacelike squares through four parent vertices, GL(r,3) through r=3, the K(2,4) control, and a connected acyclic spectator.",
+  "premortem": {
+    "analytical_first": "rank jump and overlap behavior are exact graph-cohomology identities",
+    "observable": "the invariant object is the H1 class/restriction fiber, not a chosen cycle coordinate",
+    "smuggled_assumption": "publication remains explicitly conditional; only its possible form is classified",
+    "algorithm_artifact": "all finite orders, basis changes, and labeled covers in the declared census are exhausted",
+    "effect_size": "capacity is exactly 3^r and a missing seam loses exactly a factor 3^s",
+    "simplest_alternative": "the naive homology cosheaf is rejected by the C4 two-path cover",
+    "falsifier": "a birth violating r=d-s, nonsurjective restriction, failed copy covariance, or a cover violating the seam exact sequence"
+  },
+  "births": {
+    "graphs_and_births_checked": 33866,
+    "rank_jump_formula_failures": 0,
+    "cohomology_restriction_surjectivity_or_kernel_failures": 0,
+    "maximum_rank_increment_seen": 4,
+    "increment_histogram": {
+      "0": 8414,
+      "1": 11205,
+      "2": 9421,
+      "3": 4098,
+      "4": 728
+    }
+  },
+  "refoliation": {
+    "two_spacelike_birth_squares_checked": 16932,
+    "final_graph_or_rank_failures": 0,
+    "rank_additivity_failures": 0,
+    "order_dependent_intermediate_increment_splits": 1552,
+    "final_full_H1_ledger_is_order_independent": true
+  },
+  "overlaps": {
+    "all_labeled_subgraphs_on_four_vertices": 113,
+    "ordered_two_subgraph_covers_checked": 12769,
+    "Mayer_Vietoris_exact_sequence_failures": 0,
+    "seam_zero_cases": 9111,
+    "positive_seam_cases": 3658,
+    "disconnected_overlap_C4_witness": {
+      "beta_union": 1,
+      "fiber_dimension": 0,
+      "seam_dimension": 1,
+      "global_to_pair_rank": 0,
+      "compatibility_residual": 0.0
+    },
+    "K24_overlapping_theta_control": {
+      "beta_union": 3,
+      "fiber_dimension": 3,
+      "seam_dimension": 0,
+      "global_to_pair_rank": 3,
+      "compatibility_residual": 0.0,
+      "global_record_cardinality": 27,
+      "compatible_local_pair_cardinality": 27
+    }
+  },
+  "basis_and_quantum": {
+    "GL_matrix_counts": {
+      "1": 2,
+      "2": 48,
+      "3": 11232
+    },
+    "controlled_copy_basis_covariance_failures": 0,
+    "vectors_fixed_by_every_basis_change": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    },
+    "quantum_copy_and_Fourier": {
+      "1": {
+        "copy_isometry_residual": 0.0,
+        "traced_copy_dephasing_residual": 0.0,
+        "unpublished_Fourier_Haar_defect": 0.666666666666667,
+        "published_Fourier_Haar_defect": 5.551115123125783e-17
+      },
+      "2": {
+        "copy_isometry_residual": 0.0,
+        "traced_copy_dephasing_residual": 0.0,
+        "unpublished_Fourier_Haar_defect": 0.8888888888888886,
+        "published_Fourier_Haar_defect": 0.0
+      },
+      "3": {
+        "copy_isometry_residual": 0.0,
+        "traced_copy_dephasing_residual": 0.0,
+        "unpublished_Fourier_Haar_defect": 0.9629629629629619,
+        "published_Fourier_Haar_defect": 2.0816681711721685e-17
+      }
+    }
+  },
+  "spectator": {
+    "entangled_states_checked": 32,
+    "core_probability_reduction_residual": 1.1102230246251565e-16,
+    "wedge_core_beta": 1,
+    "wedge_spectator_beta": 1,
+    "wedge_union_beta": 2,
+    "wedge_rank_additivity": true
+  },
+  "tests": {
+    "source_append_descent_and_theta_closure_certificates_pass": true,
+    "one_vertex_birth_rank_jump_is_d_minus_attached_parent_components": true,
+    "restriction_to_the_parent_is_surjective_with_kernel_dimension_r": true,
+    "two_spacelike_births_have_one_final_graph_and_additive_total_rank": true,
+    "full_final_H1_not_a_named_per_birth_tensor_factor_is_refoliation_safe": true,
+    "Mayer_Vietoris_seam_sequence_holds_on_every_four_vertex_cover": true,
+    "naive_local_H1_fiber_product_fails_on_disconnected_overlap": true,
+    "connected_K24_theta_overlap_has_zero_seam_and_27_records": true,
+    "controlled_copy_is_basis_covariant_but_no_nonzero_coordinate_is_canonical": true,
+    "publication_dephases_and_the_conjugate_read_is_Haar_for_r_one_to_three": true,
+    "connected_acyclic_attachment_splits_and_Bell_effect_is_spectator_local": true
+  },
+  "decision": {
+    "a_birth_with_rank_jump_r_adds_exactly_r_trits_of_extension_information": true,
+    "those_r_trits_form_a_canonical_named_tensor_factor": false,
+    "the_intrinsic_new_record_is_a_restriction_fiber_torsor": true,
+    "copying_the_full_H1_class_is_basis_covariant_and_refoliation_safe": true,
+    "ordinary_local_H1_records_are_a_cosheaf_on_every_cover": false,
+    "the_missing_general_overlap_datum_is_the_Mayer_Vietoris_seam_space": true,
+    "full_H1_or_a_derived_Cech_chain_ledger_globalizes": true,
+    "connected_acyclic_spectators_are_Bell_local_under_factorized_reads": true,
+    "the_universal_closure_copy_publication_law_is_derived_from_CST_dynamics": false,
+    "the_form_and_minimum_capacity_of_any_such_law_are_now_classified": true
+  },
+  "all_tests_pass": true
+}
