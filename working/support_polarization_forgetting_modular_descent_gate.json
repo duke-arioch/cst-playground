@@ -1,0 +1,1100 @@
+{
+  "experiment": "polarization forgetting and modular descent of the pointed-double boundary functor",
+  "premortem": {
+    "analytical_test_first": "CLEAN: the rank-one four-line object and all maps through rank two are finite exact tests.",
+    "observable_well_defined": "CLEAN: coisometry, composition, SL2 intertwining, and nontriviality are separate matrix conditions.",
+    "smuggled_assumption": "CLEAN: coherent contraction of the polarization register is explicitly priced as boundary evaluation/coarse-graining, not causal unitary evolution.",
+    "algorithm_artifact": "CLEAN: all 24 SL2 maps, four temporal lines, and 61 surjections are exhausted.",
+    "effect_size": "CLEAN: exact group actions; floating residuals certify finite complex identities.",
+    "simplest_alternative": "CLEAN: retaining, forgetting, and gauging the polarization register are tested separately.",
+    "falsifier": "failure of double-pushforward form, one noncommuting SL2/Q square, noncomposability, or trivial J after line-only forgetting would reject the construction."
+  },
+  "source_checks": {
+    "prior_fixed_polarization_no_go_passed": true,
+    "prior_J_has_no_invariant_line": true,
+    "prior_pointed_boundary_functor_passed": true
+  },
+  "finite_groups": {
+    "field": "F3",
+    "SL2_size": 24,
+    "temporal_projective_lines": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "line_action_is_transitive": true,
+    "positive_invariant_line_vector_dimension": 1,
+    "maximum_uniform_line_invariance_residual": 0.0
+  },
+  "modular_geometric_dictionary": {
+    "S_implementers": [
+      {
+        "matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "projective_residual": 2.0014830212433607e-16
+      }
+    ],
+    "T_implementers": [
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "projective_residual": 4.609039493833845e-16
+      }
+    ],
+    "S_matrix_J": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "S_and_T_generate_SL2": true,
+    "generated_group_size": 24,
+    "maximum_partial_fourier_unitarity_residual": 4.440892098500626e-16
+  },
+  "unpolarized_boundary_functor": {
+    "surjections_checked": 61,
+    "mapping_class_intertwining_checks": 1464,
+    "composition_squares_checked": 2769,
+    "maximum_Q_to_double_pushforward_residual": 4.440892098500626e-16,
+    "maximum_Q_coisometry_residual": 8.881784197001252e-16,
+    "maximum_SL2_Q_intertwining_residual": 3.330763252012419e-16,
+    "maximum_Q_composition_residual": 4.441099672886014e-16,
+    "map_rows": [
+      {
+        "child_dimension": 0,
+        "parent_dimension": 0,
+        "map": [],
+        "double_pushforward_residual": 0.0,
+        "coisometry_residual": 0.0,
+        "SL2_intertwining_residual": 0.0
+      },
+      {
+        "child_dimension": 1,
+        "parent_dimension": 0,
+        "map": [],
+        "double_pushforward_residual": 5.551115123125783e-17,
+        "coisometry_residual": 2.220446049250313e-16,
+        "SL2_intertwining_residual": 0.0
+      },
+      {
+        "child_dimension": 1,
+        "parent_dimension": 1,
+        "map": [
+          [
+            1
+          ]
+        ],
+        "double_pushforward_residual": 4.440892098500626e-16,
+        "coisometry_residual": 8.881784197001252e-16,
+        "SL2_intertwining_residual": 2.220861168919456e-16
+      },
+      {
+        "child_dimension": 1,
+        "parent_dimension": 1,
+        "map": [
+          [
+            2
+          ]
+        ],
+        "double_pushforward_residual": 4.440892098500626e-16,
+        "coisometry_residual": 8.881784197001252e-16,
+        "SL2_intertwining_residual": 2.220861168919456e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 0,
+        "map": [],
+        "double_pushforward_residual": 0.0,
+        "coisometry_residual": 0.0,
+        "SL2_intertwining_residual": 0.0
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 1,
+        "map": [
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 5.555931709822082e-17,
+        "coisometry_residual": 3.3306690738754696e-16,
+        "SL2_intertwining_residual": 5.570356481073612e-17
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 2.3720736236201565e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 2.374462313615902e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 2.374462313615902e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 2.374462313615902e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 2.374462313615902e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 2.374462313615902e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      },
+      {
+        "child_dimension": 2,
+        "parent_dimension": 2,
+        "map": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "double_pushforward_residual": 3.3306690738754696e-16,
+        "coisometry_residual": 6.661338147750939e-16,
+        "SL2_intertwining_residual": 3.330763252012419e-16
+      }
+    ],
+    "theorem": "After charge Fourier transform, Q_f is the normalized double pushforward (x,l)->(f(x),f(l)) with amplitude 3^(-dim ker f), so scalar SL2 cycle changes commute with every restriction."
+  },
+  "polarization_forgetting": {
+    "forgetful_map": "E_r=<uniform temporal-line| tensor I on the unpolarized two-holonomy boundary",
+    "maximum_forgetful_coisometry_residual": 0.0,
+    "maximum_forgetful_SL2_naturality_residual": 0.0,
+    "forgetful_Q_squares_checked": 61,
+    "maximum_forgetful_Q_square_residual": 0.0,
+    "unpolarized_J_minus_identity_residual": 1.0,
+    "J_remains_nontrivial_after_line_only_forgetting": true,
+    "fixed_temporal_lines_of_J": [],
+    "coherent_contraction_is_reversible": false,
+    "interpretive_price": "E is a covariant cap/coarse-graining or evaluation state on the temporal-line register. It is not an invertible causal operation and does not erase a durable record unitarily."
+  },
+  "controls": {
+    "fixed_polarization_still_forbids_J": true,
+    "full_simultaneous_SL2_gauge_projector_rank_at_rank_one": 3,
+    "J_is_trivial_if_full_mapping_class_is_gauged": true,
+    "full_gauge_projected_J_residual": 6.938893903907228e-18,
+    "distinction": "Forgetting only the temporal-line register leaves a nontrivial SL2 action on two-holonomy data. Gauging the full simultaneous SL2 action makes J trivial and is not the desired construction."
+  },
+  "decision": {
+    "polarization_forgetting_construction_passes_algebraically": true,
+    "Q_f_remains_composable": true,
+    "Q_f_upgrades_from_modular_compression_to_full_SL2_intertwiner": true,
+    "modular_S_is_nontrivial_on_unpolarized_boundary": true,
+    "modular_S_is_causal_evolution_of_fixed_temporal_boundary": false,
+    "uniform_forgetting_contraction_is_selected_by_SL2_covariance_and_positivity": true,
+    "uniform_forgetting_contraction_is_derived_as_physical_dynamics": false,
+    "classification": "CONDITIONAL EMERGENT MODULAR DESCENT PASSES",
+    "verdict": "Once the temporal-line record is contracted, the existing pointed-double functor becomes more coherent, not less: charge Fourier transform turns every Q_f into normalized pushforward of both torus holonomies, so it intertwines all 24 SL(2,3) mapping-class operations and composes on every tested restriction. The unique positive covariant contraction of the four-line register commutes with Q_f, while modular J remains nontrivial on the surviving boundary data. This realizes modular S as a symmetry after causal-polarization forgetting, but the contraction is a noninvertible boundary evaluation/coarse-graining choice rather than a causal unitary law.",
+    "scope": "Exact for all F3 surjections through H1 rank two and the scalar SL(2,3) mapping-class action. The double-pushforward identity is analytic at arbitrary finite rank. Physical emergence still requires a mechanism making the temporal-line record inaccessible or an explicit boundary evaluation state; this gate does not derive such dynamics, continuum scaling, or ribbon T.",
+    "next": "Test whether the polarization contraction can arise from the model's existing retirement/decoherence channel without violating durable-record unitarity. If it cannot, record it as a discrete Hartle-Hawking/topological boundary evaluation; if it can, modular covariance is an emergent infrared symmetry of the causal process."
+  },
+  "all_tests_pass": true
+}

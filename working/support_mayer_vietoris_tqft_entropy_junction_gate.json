@@ -1,0 +1,191 @@
+{
+  "gate": "Mayer-Vietoris seam / TQFT entropy junction",
+  "four_vertex_cover_census": {
+    "covers_checked": 12769,
+    "joint_seam_raw_edge_entanglement_histogram": {
+      "seam_0__edge_entropy_0": 7485,
+      "seam_0__edge_entropy_1": 1356,
+      "seam_0__edge_entropy_2": 258,
+      "seam_0__edge_entropy_3": 12,
+      "seam_1__edge_entropy_1": 2580,
+      "seam_1__edge_entropy_2": 576,
+      "seam_1__edge_entropy_3": 36,
+      "seam_2__edge_entropy_2": 418,
+      "seam_2__edge_entropy_3": 36,
+      "seam_3__edge_entropy_3": 12
+    },
+    "raw_edge_entanglement_values_by_seam": {
+      "0": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "1": [
+        1,
+        2,
+        3
+      ],
+      "2": [
+        2,
+        3
+      ],
+      "3": [
+        3
+      ]
+    },
+    "seam_values_by_raw_edge_entanglement": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "cases_where_raw_edge_entanglement_equals_seam": 10495,
+    "cases_where_they_differ": 2274,
+    "raw_minus_seam_excess_histogram": {
+      "0": 10495,
+      "1": 1968,
+      "2": 294,
+      "3": 12
+    },
+    "minimum_raw_minus_seam_excess": 0,
+    "conclusion": "raw flat-gauge edge entanglement is not determined by the Mayer-Vietoris seam dimension; on this census the seam is a lower contribution and the excess is cut-local data"
+  },
+  "named_cover_controls": {
+    "C4_disconnected_overlap": {
+      "seam_dimension": 1,
+      "CST_uniform_seam_entropy_nats": 1.0986122886681098,
+      "raw_flat_Z3_edge_entanglement_exponent": 1,
+      "raw_flat_Z3_edge_entanglement_nats": 1.0986122886681098,
+      "direct_Schmidt_audit": {
+        "edge_count": 4,
+        "selected_edge_count": 2,
+        "flat_configuration_count": 27,
+        "schmidt_rank": 3,
+        "entropy_nats": 1.0986122886681096,
+        "nonzero_schmidt_probabilities": [
+          0.3333333333333334,
+          0.3333333333333334,
+          0.3333333333333334
+        ],
+        "normalization_residual": 2.220446049250313e-16
+      }
+    },
+    "K24_connected_overlap": {
+      "seam_dimension": 0,
+      "CST_uniform_seam_entropy_nats": 0.0,
+      "raw_flat_Z3_edge_entanglement_exponent": 1,
+      "raw_flat_Z3_edge_entanglement_nats": 1.0986122886681098,
+      "direct_Schmidt_audit": {
+        "edge_count": 8,
+        "selected_edge_count": 6,
+        "flat_configuration_count": 243,
+        "schmidt_rank": 3,
+        "entropy_nats": 1.0986122886681096,
+        "nonzero_schmidt_probabilities": [
+          0.3333333333333334,
+          0.3333333333333333,
+          0.33333333333333315
+        ],
+        "normalization_residual": 1.1102230246251565e-16
+      }
+    }
+  },
+  "categorical_entropy_units": {
+    "pointed_D_Z3": {
+      "simple_sectors": 9,
+      "total_quantum_dimension": 3,
+      "gamma_ln_total_quantum_dimension": 1.0986122886681098,
+      "one_CST_F3_seam_unit": 1.0986122886681098,
+      "residual": 0.0,
+      "physical_dictionary_status": "conditional: CST has a D(Z3)-shaped skeleton but no derived full center functor"
+    },
+    "full_D_Z3_squared_candidate": {
+      "simple_sectors": 81,
+      "total_quantum_dimension": 9,
+      "gamma_ln_total_quantum_dimension": 2.1972245773362196,
+      "one_CST_F3_seam_unit": 1.0986122886681098,
+      "residual": 1.0986122886681098
+    },
+    "doubled_Fibonacci_TV": {
+      "input_category_D_squared": 3.618033988749895,
+      "center_total_quantum_dimension": 3.618033988749895,
+      "gamma_ln_total_quantum_dimension": 1.2859307812766536,
+      "one_CST_F3_seam_unit": 1.0986122886681098,
+      "residual": 0.18731849260854383,
+      "note": "the Fibonacci TV arm is a positive TQFT control, not numerically the F3 pointed seam unit"
+    },
+    "prime_pointed_family": {
+      "2": {
+        "D_Zp_total_quantum_dimension": 2.0,
+        "topological_constant_gamma": 0.6931471805599453,
+        "one_Fp_seam_unit": 0.6931471805599453,
+        "residual": 0.0
+      },
+      "3": {
+        "D_Zp_total_quantum_dimension": 3.0,
+        "topological_constant_gamma": 1.0986122886681098,
+        "one_Fp_seam_unit": 1.0986122886681098,
+        "residual": 0.0
+      },
+      "5": {
+        "D_Zp_total_quantum_dimension": 5.0,
+        "topological_constant_gamma": 1.6094379124341003,
+        "one_Fp_seam_unit": 1.6094379124341003,
+        "residual": 0.0
+      },
+      "7": {
+        "D_Zp_total_quantum_dimension": 7.0,
+        "topological_constant_gamma": 1.9459101490553132,
+        "one_Fp_seam_unit": 1.9459101490553132,
+        "residual": 0.0
+      }
+    }
+  },
+  "tests": {
+    "upstream_seam_and_quantum_double_certificates_pass": true,
+    "C4_one_seam_unit_matches_pointed_D_Z3_gamma": true,
+    "direct_C4_flat_state_has_one_uniform_Z3_Schmidt_unit": true,
+    "K24_falsifier_separates_zero_seam_from_nonzero_raw_edge_entanglement": true,
+    "exhaustive_cover_census_rejects_raw_entanglement_equals_seam_identity": true,
+    "seam_is_a_lower_contribution_to_raw_edge_entanglement_on_the_exhaustive_census": true,
+    "only_the_group_matched_pointed_center_has_the_one_trit_entropy_unit": true,
+    "the_pointed_prime_family_matches_one_seam_unit_algebraically": true
+  },
+  "decision": {
+    "each_Mayer_Vietoris_F3_seam_trit_equals_one_candidate_D_Z3_topological_entropy_unit": true,
+    "this_is_an_exact_group_matched_edge_mode_dictionary": true,
+    "the_CST_seam_entropy_is_identical_to_raw_flat_gauge_edge_entanglement_on_all_covers": false,
+    "the_K24_control_disproves_that_naive_identity": true,
+    "on_the_exhaustive_four_vertex_census_raw_edge_entanglement_splits_as_seam_plus_a_nonnegative_cut_excess": true,
+    "the_match_selects_D_Z3_over_every_other_fusion_category": false,
+    "the_match_by_itself_derives_a_physical_D_Z3_center_functor": false,
+    "the_match_by_itself_is_a_topological_entanglement_entropy_theorem": false,
+    "a_two_dimensional_thickening_physical_ground_state_and_area_law_subtraction_are_still_required": true,
+    "best_current_interpretation": "the Mayer-Vietoris seam counts pointed Z3 topological edge-mode units; it is the algebraic shadow of the candidate TQFT correction, not yet the physical TEE observable"
+  },
+  "premortem": {
+    "1_analytical_test_first": "CLEAN: all quantities reduce to exact ranks and categorical total quantum dimensions",
+    "2_observable_well_defined": "CLEAN: CST conditional seam entropy, categorical gamma, and extended-edge entanglement are computed and named separately",
+    "3_smuggled_assumptions": "CLEAN: the D(Z3) center dictionary and flat gauge state are explicit conditional comparison choices",
+    "4_physical_vs_artifact": "CLEAN: graph ranks and Schmidt spectra are basis/order independent, with an exhaustive cover census",
+    "5_effect_size": "CLEAN: matches and mismatches are integer multiples of ln(3), not numerical noise",
+    "6_simplest_alternative": "CLEAN: the K24 and alternative-category controls expose the group-order coincidence explanation",
+    "7_falsifiability": "CLEAN: K24 already falsifies the naive raw-entanglement identity; a future physical TV subtraction differing from s ln(3) falsifies the stronger junction"
+  },
+  "all_tests_pass": true
+}

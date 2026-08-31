@@ -78,6 +78,26 @@ of quantum theory, made precise in the toy architecture.  Predictivity then
 requires either observational inference of the state or a deliberately added
 cosmological-state proposal.
 
+The fresh-publication comb theorem prices how much can be moved into this
+state. A hidden cosmological `lambda` gives a valid causal realization of one
+sharp closure record and survives every intervention on the visible pointer.
+But if `N` fresh `F3^2` closures are independently and sharply published by a
+deterministic primordial tape, entropy requires tape dimension at least
+`9^N`. Fixed finite memory has zero asymptotic fact entropy rate; the
+nine-state control instead produces maximal cross-cycle mutual information.
+Thus “one free state” remains honest, but an all-history state that replaces
+ongoing publication dynamics is an unbounded information resource, not a
+costless reparameterization. Finite primordial information plus positive
+fresh-fact entropy requires a generative closure transition.
+
+The all-rank joint-birth theorem strengthens the nonselection result. For any
+strictly positive projective `Omega`, its conditional disintegrations define
+normalized births and telescope across every refoliation square. Uniform/Haar
+fiber weights are therefore a valid counting-measure choice, not a consequence
+of functoriality. Flat phase potentials remain compatible data as well. State
+selection must add information beyond composition, locality, and overlap
+descent.
+
 ## Decision rule
 
 Do not run another finite covariance or positivity carrier to select `x/q`.
@@ -92,7 +112,10 @@ kernel and its reflection metric independently of the desired state.
 Machine certificate:
 `support_parallel_top_projective_limit_state_gate.py` and
 `support_canonical_reflection_transfer_selection_gate.py`, with their
-JSON/result artifacts.
+JSON/result artifacts, together with
+`support_fresh_publication_causal_comb_memory_gate.py` for the publication
+memory bound, and `support_all_rank_joint_birth_seam_functor_gate.py` for the
+all-rank projective-disintegration nonselection theorem.
 
 ## Compatibility with the backreaction law
 
@@ -110,3 +133,14 @@ Equivalently, fixed `q0` requires
 `t>sqrt(q0)/(2+sqrt(q0))`.  This is a compatibility restriction, not a unique
 state principle.  Scaling `q0` separately for each state restores every
 interior ratio but makes the law timescale depend on the state.
+
+The generic equality face is only a loss of uniform ellipticity, but its
+closure endpoint is dynamically singular.  Along
+`sqrt(q0)=1-epsilon`, `t=sqrt(q0)/(2+sqrt(q0))`, the bounded-front retirement
+activity is `(4/3)epsilon+O(epsilon^2)` and the active mean mass diverges as
+`K/epsilon`.  The finite-size order parameter `E[Q]/E[M^2]` follows the
+mean-field crossover `1/(1+4K epsilon/3)` to the tested accuracy.  This does
+not select the state: it identifies what happens when the law/state pair is
+tuned to the cone's closure endpoint.  Nor does it yet provide a spacetime
+continuum; its immediate effect is condensation into macroscopic active
+blocks.  See `support_law_state_endpoint_mass_scaling_gate_result.md`.

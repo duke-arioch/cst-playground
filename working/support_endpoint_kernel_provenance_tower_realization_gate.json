@@ -1,0 +1,169 @@
+{
+  "gate": "symmetric endpoint-kernel realization on the one-event provenance tower",
+  "verdict": "THE SYMMETRIC ENDPOINT TYPE IS CHART-SAFE AND ADMITS AN EXACT INCIDENCE-EDGE REFINEMENT ON THE PEER CYLINDER, BUT THE EXISTING A3->A6 PROVENANCE TOWER DOES NOT REALIZE THE NORMALIZED BACKREACTION LAW. THE TOWER OMITS POSITIVE LINKED-CAP OUTCOMES THAT CHANGE HASSE SUPPORT AND CYCLE RANK. LEAVING THE CYLINDER SUBNORMALIZED PRESERVES REFOLIATION; RENORMALIZING IT BREAKS DGC AT THE THIRD PEER FOR EVERY NONCONSTANT EQUALITY/DIFFERENCE KERNEL. THE NEXT OBJECT MUST BE A GEOMETRY-INDEXED PROVENANCE FUNCTOR CLOSED UNDER BOTH LINKED AND UNLINKED BIRTHS.",
+  "anchor_chart_audit": {
+    "cases": 7614,
+    "target_reconstruction_failures": 0,
+    "newborn_type_anchor_failures": 0,
+    "interchanger_cocycle_failures": 0,
+    "interpretation": "the named newborn coordinate t=y_new is invariant even though the old-state/newborn tensor splitting is nonsplit"
+  },
+  "incidence_edge_refinement": {
+    "fiber_sizes": {
+      "0": 9,
+      "1": 9,
+      "2": 9
+    },
+    "edge_permutation_covariance_failures": 0,
+    "three_birth_refinement_cases": 19683,
+    "incidence_addition_order_failures": 0,
+    "branch_marginal_recovery_failures": 0,
+    "candidate_read": "t=g0+g1+g2 mod 3 on the three newborn Hasse edges",
+    "scope_warning": "this is a normalized incidence-edge refinement on the peer cylinder, not a proof that the comparison provenance coordinate equals this flux on arbitrary geometries"
+  },
+  "three_peer_cylinder": {
+    "initial_archive_states": 9,
+    "named_branch_assignments": 27,
+    "birth_orders": 6,
+    "raw_cylinder_refoliation_failures": 0,
+    "final_provenance_archive_refoliation_failures": 0,
+    "raw_three_peer_cylinder_total_probability": "109/576",
+    "missing_linked_geometry_probability": "467/576",
+    "one_previous_peer_allowed_masses": {
+      "0": "7/12",
+      "1": "7/12",
+      "2": "7/12"
+    },
+    "two_previous_peer_allowed_masses": {
+      "equal_00": "19/48",
+      "different_01": "5/16"
+    },
+    "restricted_normalized_refoliation_failures": 162,
+    "maximum_restricted_normalized_DGC_residual": "4/665",
+    "first_restricted_witness": {
+      "initial_A3": [
+        0,
+        0,
+        0
+      ],
+      "named_types": [
+        0,
+        0,
+        1
+      ],
+      "minimum_weight": "3/133",
+      "maximum_weight": "1/35",
+      "residual": "4/665",
+      "weights_by_order": {
+        "(0, 1, 2)": "3/133",
+        "(0, 2, 1)": "1/35",
+        "(1, 0, 2)": "3/133",
+        "(1, 2, 0)": "1/35",
+        "(2, 0, 1)": "1/35",
+        "(2, 1, 0)": "1/35"
+      }
+    }
+  },
+  "constant_kernel_control": {
+    "constant_link_probability": "1/2",
+    "maximum_restricted_refoliation_residual": "0",
+    "interpretation": "conditioning the peer cylinder is DGC only when the endpoint kernel loses its decoration dependence"
+  },
+  "geometry_support_closure": {
+    "peer_two_cap_Hasse_edges": 6,
+    "peer_two_cap_cycle_rank": 2,
+    "linked_cap_Hasse_edges": 4,
+    "linked_cap_cycle_rank": 0,
+    "linked_outcomes_have_positive_probability": true,
+    "linked_probability_by_types": {
+      "(0, 0)": "3/4",
+      "(0, 1)": "1/4",
+      "(0, 2)": "1/4",
+      "(1, 0)": "1/4",
+      "(1, 1)": "3/4",
+      "(1, 2)": "1/4",
+      "(2, 0)": "1/4",
+      "(2, 1)": "1/4",
+      "(2, 2)": "3/4"
+    },
+    "fixed_duplicate_cap_provenance_family_is_closed_under_kernel": false,
+    "reason": "selecting the old cap makes the three interior-to-newborn relations transitive, replacing three newborn Hasse edges by one cap-to-cap Hasse edge and changing cycle rank from two to zero"
+  },
+  "Fourier_state_conditioning": {
+    "input_Fourier_certificate_pass": true,
+    "unconditioned_newborn_provenance_prior": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "peer_conditioned_posterior_after_type_zero": [
+      "1/7",
+      "3/7",
+      "3/7"
+    ],
+    "posterior_is_non_Haar": true,
+    "interpretation": "Fourier dual diagonality supplies the Haar prior; geometry conditioning creates correlations, while linked plus peer outcomes restore the unconditioned marginal"
+  },
+  "classification": {
+    "passes": "newborn type chart invariance, edge refinement, raw cylinder refoliation",
+    "fails": "closure and normalized DGC inside the fixed duplicate-cap support family",
+    "no_go": "for Haar and q_same!=q_different, the two-peer allowed masses differ by (q_same-q_different)^2/3, so restricted normalization is order-dependent",
+    "required_extension": "direct-sum/fibered provenance carriers indexed by the linked and peer causal geometries, with comparison maps across their common completed boundary"
+  },
+  "tests": {
+    "input_endpoint_kernel_and_provenance_tower_certificates_pass": true,
+    "newborn_provenance_type_is_invariant_under_every_anchor_interchanger": true,
+    "anchor_interchangers_reconstruct_one_target_and_satisfy_the_cocycle": true,
+    "three_edge_flux_fibers_have_nine_outcomes_per_provenance_type": true,
+    "edge_refinement_is_interior_permutation_covariant": true,
+    "disjoint_incidence_edge_updates_commute_in_all_orders": true,
+    "marginalizing_edge_refinements_recovers_the_endpoint_cylinder": true,
+    "unnormalized_peer_cylinder_and_provenance_archive_refoliate": true,
+    "nonconstant_kernel_assigns_positive_weight_outside_the_fixed_peer_tower": true,
+    "linked_outcomes_change_Hasse_support_and_cycle_rank": true,
+    "conditioning_the_fixed_tower_breaks_third_peer_DGC": true,
+    "constant_kernel_control_removes_the_conditioned_DGC_defect": true,
+    "Haar_Fourier_prior_becomes_non_Haar_only_after_geometry_conditioning": true,
+    "fixed_tower_does_not_realize_a_normalized_nontrivial_endpoint_kernel": true,
+    "required_successor_is_a_geometry_indexed_provenance_functor_not_a_scalar_renormalization": true,
+    "coherent_quantum_backreaction_and_continuum_behavior_remain_open": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "the obstruction is the exact two-peer normalization identity, not a simulation trend"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "named newborn type, Hasse support, cycle rank, cylinder mass and DGC path products are distinct intrinsic quantities"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the edge-flux refinement is explicitly a candidate on this support; no all-geometry identification is claimed"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "every anchor and all six peer birth orders are exhausted"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the DGC defect and omitted probability are exact nonzero rational numbers"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "support truncation fully explains the failure; the constant-kernel control passes"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a closed carrier including linked outcomes with exact marginalization/refoliation would overturn the present support no-go"
+    }
+  ]
+}

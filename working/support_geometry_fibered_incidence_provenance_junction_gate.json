@@ -1,0 +1,300 @@
+{
+  "gate": "minimal geometry-fibered incidence/provenance endpoint-kernel junction",
+  "verdict": "THE MINIMAL GEOMETRY-INDEXED PROVENANCE JUNCTION EXISTS. PEER AND LINKED BULKS WITH ONE COMMON COMPLETED BOUNDARY CARRY DIFFERENT INCIDENCE FIBERS\u2014AN F3^3 CYCLE TORSOR VERSUS A SINGLE FILLING\u2014BUT CANONICAL UNIFORM-FIBER COISOMETRIES MAP BOTH TO THE SAME A4 BOUNDARY. THE SYMMETRIC ENDPOINT KERNEL THEN GIVES AN EXACT NORMALIZED DIRECT-SUM BIRTH, RESTORING THE LINKED BRANCH OMITTED BY THE PEER RESTRICTION AT ONE DECISION. A COMPLETE TWO-OUTCOME CAP ROTATION COMPARES THE GEOMETRIES COHERENTLY WHILE RETAINING ALL 26 NONTRIVIAL PEER CYCLE MODES, WITH NO POSTSELECTION. THIS IS A FINITE CONDITIONAL JUNCTION, NOT YET AN ALL-CAUSET INCIDENCE-PROVENANCE FUNCTOR.",
+  "declared_boundary_and_bulk_orders": {
+    "boundary_vertices": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "internal_vertices": [
+      3,
+      4
+    ],
+    "boundary_order": "0,1,2 each precede common future cap 5",
+    "peer_Hasse_edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "linked_Hasse_edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "constraint": "oriented F3 divergence vanishes at internal vertices 3,4"
+  },
+  "peer_flow_census": {
+    "edge_count": 8,
+    "conserved_flow_count": 729,
+    "boundary_sum_failures": 0
+  },
+  "linked_flow_census": {
+    "edge_count": 5,
+    "conserved_flow_count": 27,
+    "boundary_sum_failures": 0
+  },
+  "fiber_classification": {
+    "boundary_label_count": 27,
+    "peer_fiber_sizes": [
+      27
+    ],
+    "linked_fiber_sizes": [
+      1
+    ],
+    "peer_parameterization_failures": 0,
+    "linked_parameterization_failures": 0,
+    "peer_cycle_torsor_failures": 0,
+    "peer_cycle_group_size": 27,
+    "scalar_character_dimensions": {
+      "boundary": 3,
+      "peer_cycle_fiber": 3,
+      "linked_cycle_fiber": 0
+    },
+    "full_F3_squared_counts": {
+      "boundary_labels": 729,
+      "peer_fillings_per_boundary": 729,
+      "linked_fillings_per_boundary": 1
+    }
+  },
+  "boundary_coisometry_and_comparison": {
+    "peer_V_dagger_V_residual": 0,
+    "linked_V_dagger_V_residual": 0,
+    "boundary_orthogonality_failures": 0,
+    "peer_cycle_translation_orbit_sizes": [
+      27
+    ],
+    "cycle_invariant_evaluation_dimension": 1,
+    "comparison": "T=V_link Q_peer maps the unique cycle-translation-invariant peer filling to the linked filling at the same boundary and annihilates nontrivial cycle modes"
+  },
+  "peer_cycle_Fourier_completion": {
+    "cycle_character_count": 27,
+    "Fourier_unitarity_residual": 6.661364214749759e-16,
+    "trivial_character_is_uniform_filling_residual": 0.0,
+    "nontrivial_cycle_modes_retained": 26
+  },
+  "endpoint_kernel_direct_sum_birth": {
+    "rows": [
+      {
+        "types": [
+          0,
+          0
+        ],
+        "peer_weight": "1/4",
+        "linked_weight": "3/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          0,
+          1
+        ],
+        "peer_weight": "3/4",
+        "linked_weight": "1/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          0,
+          2
+        ],
+        "peer_weight": "3/4",
+        "linked_weight": "1/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          1,
+          0
+        ],
+        "peer_weight": "3/4",
+        "linked_weight": "1/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          1,
+          1
+        ],
+        "peer_weight": "1/4",
+        "linked_weight": "3/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          1,
+          2
+        ],
+        "peer_weight": "3/4",
+        "linked_weight": "1/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          2,
+          0
+        ],
+        "peer_weight": "3/4",
+        "linked_weight": "1/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          2,
+          1
+        ],
+        "peer_weight": "3/4",
+        "linked_weight": "1/4",
+        "normalized": true
+      },
+      {
+        "types": [
+          2,
+          2
+        ],
+        "peer_weight": "1/4",
+        "linked_weight": "3/4",
+        "normalized": true
+      }
+    ],
+    "maximum_normalization_residual": "0",
+    "distinct_linked_probabilities": [
+      "1/4",
+      "3/4"
+    ],
+    "birth_isometry": "J_ab|q>=sqrt(1-p_ab)V_peer|q,a,b> direct-sum sqrt(p_ab)V_link|q,a,b>",
+    "single_decision_support_defect_repaired": true
+  },
+  "completed_cap_rotation": {
+    "phase_samples": [
+      0.0,
+      0.8975979010256552,
+      2.0943951023931953
+    ],
+    "maximum_two_geometry_rotation_unitarity_residual": 2.220446049250313e-16,
+    "maximum_completed_probability_sum_residual": 4.440892098500626e-16,
+    "maximum_coherent_vs_incoherent_outcome_shift": 0.4330127018922192,
+    "complete_output_basis": "B0=sqrt(q)P0+exp(i phi)sqrt(p)L; B1=sqrt(p)P0-exp(i phi)sqrt(q)L; plus 26 peer cycle modes",
+    "phase_status": "phi is coherent comparison data and is not selected by the diagonal endpoint law"
+  },
+  "locality_and_refoliation": {
+    "disjoint_two_junction_cases": 324,
+    "disjoint_refoliation_failures": 0,
+    "Bell_spectator_cases": 27,
+    "Bell_ratio_cross_product_failures": 0,
+    "peer_internal_birth_order": "x and y are named spacelike events; exchanging their append order leaves every named edge-flow filling and boundary label unchanged",
+    "linked_internal_birth_order": "x<y has one legal causal order and creates no false refoliation square"
+  },
+  "interpretation": {
+    "positive": "the one-decision support-closure repair exists on the smallest common-boundary linked/peer cell",
+    "conservation": "internal Gauss conservation leaves a shared boundary divergence record and geometry-dependent cycle fibers",
+    "quantum": "the common-boundary metric supports a normalized coherent geometry comparison with all complementary outcomes and cycle modes retained",
+    "conditional_inputs": "internal Gauss constraint, counting metric/uniform cycle vacuum, primitive endpoint types, p(a,b), and cap phase",
+    "next_gate": "compose overlapping linked/peer junctions and test whether the boundary coisometries satisfy a genuine associativity/pseudonaturality square and reconstruct the full three-peer normalization without enlarging the interface record"
+  },
+  "tests": {
+    "input_endpoint_and_support_closure_certificates_pass": true,
+    "peer_and_linked_bulk_orders_have_one_common_boundary_order": true,
+    "internal_Gauss_constraint_maps_both_geometries_onto_A4": true,
+    "peer_geometry_has_an_F3_cubed_cycle_torsor_over_each_boundary": true,
+    "linked_geometry_has_one_filling_over_each_boundary": true,
+    "explicit_peer_and_linked_flow_parameterizations_are_exact": true,
+    "uniform_fiber_maps_are_boundary_isometries_and_coisometries": true,
+    "cycle_translation_invariance_uniquely_selects_the_peer_uniform_evaluation_line": true,
+    "cycle_Fourier_basis_is_unitary_and_retains_all_nontrivial_modes": true,
+    "linked_plus_peer_direct_sum_restores_exact_single_decision_normalization": true,
+    "geometry_probability_remains_nontrivially_type_sensitive": true,
+    "complete_two_outcome_cap_rotation_is_unitary_without_postselection": true,
+    "coherent_cap_can_display_a_nonzero_gauge_invariant_geometry_cross_term": true,
+    "disjoint_junctions_refoliate_and_Bell_spectators_cancel": true,
+    "full_F3_squared_incidence_archive_is_the_tensor_square_of_the_scalar_certificate": true,
+    "Gauss_constraint_counting_metric_endpoint_types_and_cap_phase_remain_declared_bridge_data": true,
+    "construction_is_a_smallest_completed_region_junction_not_an_all_causet_functor": true,
+    "continuum_quantum_gravity_is_not_claimed": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "finite-field fiber counts and the two-by-two cap rotation are exact before any scaling study"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "boundary divergence, internal cycle fiber, endpoint type and geometry branch are retained as distinct registers"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Gauss neutrality, counting evaluation, endpoint types, kernel and cap phase are explicitly declared bridge data"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "named peer refoliations, cycle translations and disconnected junction orderings are audited"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "the repair restores the exact missing branch and allows an order-one coherent cross term"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the result is explained by ordinary fiber dimension and a unitary two-branch completion, not an emergent continuum claim"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a failed common-boundary image, nonuniform fiber, nonunitary cap, Bell defect or overlap-composition failure rejects the junction"
+    }
+  ]
+}

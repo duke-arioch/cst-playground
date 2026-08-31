@@ -1,0 +1,374 @@
+{
+  "gate": "three-cell shared-chain Cech total-complex coherence",
+  "verdict": "THE THREE-CELL CECH--CELLULAR TOTAL COMPLEX CLOSES EXACTLY: TRIPLE C0 ENFORCES COHERENCE AMONG PAIRWISE SEAMS, TRIPLE C1 ENFORCES COHERENCE AMONG SHARED-EDGE RELATIONS, AND THE FULL COMPLEX RECONSTRUCTS GLOBAL GRAPH HOMOLOGY",
+  "theorem": {
+    "double_complex": "C_pq=direct_sum over (p+1)-fold cell intersections of C_q, q=0,1",
+    "total_degrees_three_cells": {
+      "T3": "C1(U intersection V intersection W)",
+      "T2": "sum_pairs C1(I_ij) + C0(I_012)",
+      "T1": "sum_cells C1(U_i) + sum_pairs C0(I_ij)",
+      "T0": "sum_cells C0(U_i)"
+    },
+    "differential": "d=cellular_boundary+(-1)^q Cech_boundary",
+    "augmentation": "Tot(Cech-cellular cover) -> C_*(union) is a quasi-isomorphism",
+    "reason": "for every graph vertex or edge, the horizontal augmented Cech row is the exact simplex complex on the cells containing it",
+    "all_finite_extension": "the same proof holds for any finite cover of a graph by subgraphs"
+  },
+  "exhaustive_census": {
+    "overlap_configurations": 515,
+    "private_cycle_branches": 4120,
+    "configuration_counts_by_shared_vertex_count": {
+      "1": 1,
+      "2": 23,
+      "3": 491
+    },
+    "global_cycle_dimensions_observed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pairwise_only_H1_mismatch_configurations": 467,
+    "triple_C1_needed_for_H2_configurations": 98,
+    "configurations_with_triple_vertices": 467,
+    "configurations_with_triple_edges": 98,
+    "failures": {
+      "connectivity": 0,
+      "d1d2": 0,
+      "d2d3": 0,
+      "H0": 0,
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    }
+  },
+  "named_cases": {
+    "one_triple_vertex": {
+      "shared_vertices": 1,
+      "shared_edges": 0,
+      "triple_vertices": 1,
+      "triple_edges": 0,
+      "global_betas": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pairwise_only_H1_excess": 1,
+      "no_triple_C1_H2_excess": 0,
+      "full_total_homologies": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    },
+    "one_triple_shared_edge": {
+      "shared_vertices": 2,
+      "shared_edges": 1,
+      "triple_vertices": 2,
+      "triple_edges": 1,
+      "global_betas": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pairwise_only_H1_excess": 1,
+      "no_triple_C1_H2_excess": 1,
+      "full_total_homologies": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    },
+    "triple_path": {
+      "shared_vertices": 3,
+      "shared_edges": 2,
+      "triple_vertices": 3,
+      "triple_edges": 2,
+      "global_betas": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pairwise_only_H1_excess": 1,
+      "no_triple_C1_H2_excess": 2,
+      "full_total_homologies": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    },
+    "triple_cycle": {
+      "shared_vertices": 3,
+      "shared_edges": 3,
+      "triple_vertices": 3,
+      "triple_edges": 3,
+      "global_betas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pairwise_only_H1_excess": 1,
+      "no_triple_C1_H2_excess": 3,
+      "full_total_homologies": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    },
+    "pair_edges_on_triple_vertices": {
+      "shared_vertices": 3,
+      "shared_edges": 3,
+      "triple_vertices": 3,
+      "triple_edges": 0,
+      "global_betas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pairwise_only_H1_excess": 3,
+      "no_triple_C1_H2_excess": 0,
+      "full_total_homologies": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    },
+    "empty_triple_pairwise_edge_triangle": {
+      "shared_vertices": 6,
+      "shared_edges": 3,
+      "triple_vertices": 0,
+      "triple_edges": 0,
+      "global_betas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pairwise_only_H1_excess": 0,
+      "no_triple_C1_H2_excess": 0,
+      "full_total_homologies": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    },
+    "mixed_triple_and_pair_edges": {
+      "shared_vertices": 3,
+      "shared_edges": 3,
+      "triple_vertices": 3,
+      "triple_edges": 1,
+      "global_betas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pairwise_only_H1_excess": 2,
+      "no_triple_C1_H2_excess": 1,
+      "full_total_homologies": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0
+        ]
+      ],
+      "all_chain_defects": 0
+    }
+  },
+  "interpretation": {
+    "pairwise_insufficiency": "independent pairwise mapping cones overcount H1 whenever triple-overlap vertices relate their seam allocations",
+    "triple_edge_coherence": "triple-overlap edges provide degree-three relations among pairwise shared-edge identifications and remove spurious H2",
+    "no_new_primitive": "every total-complex group is an existing chain group of a cell intersection and every map is a canonical inclusion or cellular boundary",
+    "generalization": "the simplex-row resolution proves the total-complex theorem for any finite graph-subcomplex cover, while the machine gate corroborates the first nontrivial three-cell higher column",
+    "scope": "finite graph-chain kinematics; not quantum comparison phases, publication, selected growth dynamics, or continuum physics"
+  },
+  "tests": {
+    "prior_two_cell_mapping_cone_certificate_passes": true,
+    "exhaustive_membership_labelled_overlap_configurations_are_nonempty": true,
+    "every_configuration_has_all_eight_private_cycle_branches": true,
+    "all_cells_and_unions_are_connected": true,
+    "total_differential_squares_to_zero_in_degrees_two_and_three": true,
+    "total_H0_is_one_everywhere": true,
+    "total_H1_equals_global_graph_H1_everywhere": true,
+    "spurious_total_H2_is_absent_everywhere": true,
+    "spurious_total_H3_is_absent_everywhere": true,
+    "triple_C0_column_is_needed_beyond_pairwise_cones": true,
+    "triple_C1_column_is_needed_to_remove_spurious_H2": true,
+    "census_contains_triple_vertex_and_triple_edge_controls": true,
+    "one_triple_vertex_has_full_homology_and_pairwise_only_excess": true,
+    "one_triple_edge_requires_both_higher_columns": true,
+    "empty_triple_pairwise_edge_triangle_needs_no_triple_column": true,
+    "private_cycles_change_global_H1_but_never_total_complex_correctness": true,
+    "full_three_cell_result_is_not_called_selected_quantum_dynamics": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytical_test_first": "CLEAN: exact Cech resolution by membership simplices",
+    "observable_well_defined": "CLEAN: complete total homology compared with union homology",
+    "smuggled_assumptions": "CLEAN: finite subgraph cover and canonical inclusions",
+    "physical_vs_artifact": "CLEAN: membership configurations and private cycles",
+    "effect_size": "CLEAN: exact homology dimensions",
+    "simplest_alternative": "CLEAN: pairwise-only and no-T3 controls fail",
+    "falsifiability": "CLEAN: any d-squared or homology mismatch rejects"
+  }
+}

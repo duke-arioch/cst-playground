@@ -1,0 +1,728 @@
+{
+  "gate": "triangle-nerve geometry-junction Cech composition",
+  "verdict": "ORIGINAL PAIRWISE SEAMS ARE INSUFFICIENT BY ONE TRIT ON A TRIANGLE NERVE; THE MISSING NERVE-CYCLE COORDINATE IS DERIVED FROM THE LOCAL BOUNDARY ALLOCATION LEDGER, AND RECOMPUTED COMPOSITE INTERSECTIONS RESTORE EXACT ASSOCIATIVE COMPOSITION",
+  "declared_inputs": [
+    "oriented F3 edge flows",
+    "internal Gauss neutrality",
+    "three connected edge-disjoint C34-like cells",
+    "three disconnected two-vertex pairwise overlaps",
+    "empty triple intersection and triangle cover nerve",
+    "counting metric and D41 endpoint kernel"
+  ],
+  "cover": {
+    "U_intersection_V": {
+      "vertices": [
+        0,
+        5
+      ],
+      "components": 2
+    },
+    "V_intersection_W": {
+      "vertices": [
+        3,
+        4
+      ],
+      "components": 2
+    },
+    "W_intersection_U": {
+      "vertices": [
+        1,
+        2
+      ],
+      "components": 2
+    },
+    "triple_intersection": {
+      "vertices": [],
+      "components": 0
+    },
+    "nerve_vertices": 3,
+    "nerve_edges": 3,
+    "nerve_cycle_rank": 1,
+    "pairwise_reduced_H0_dimension": 3,
+    "total_derived_seam_dimension": 4,
+    "iterated_Mayer_Vietoris_dimensions": {
+      "first_pair": 1,
+      "composite_intersection_components": 4,
+      "second_gluing": 3,
+      "total": 4
+    }
+  },
+  "geometry_branch_incidence_census": [
+    {
+      "geometry_branch": "peer/peer/peer",
+      "edge_count": 24,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 3,
+        "V": 3,
+        "W": 3
+      },
+      "local_cycle_rank": 9,
+      "global_cycle_dimension": 13,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "peer/peer/linked",
+      "edge_count": 21,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 3,
+        "V": 3,
+        "W": 0
+      },
+      "local_cycle_rank": 6,
+      "global_cycle_dimension": 10,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "peer/linked/peer",
+      "edge_count": 21,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 3,
+        "V": 0,
+        "W": 3
+      },
+      "local_cycle_rank": 6,
+      "global_cycle_dimension": 10,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "peer/linked/linked",
+      "edge_count": 18,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 3,
+        "V": 0,
+        "W": 0
+      },
+      "local_cycle_rank": 3,
+      "global_cycle_dimension": 7,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/peer/peer",
+      "edge_count": 21,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 3,
+        "W": 3
+      },
+      "local_cycle_rank": 6,
+      "global_cycle_dimension": 10,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/peer/linked",
+      "edge_count": 18,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 3,
+        "W": 0
+      },
+      "local_cycle_rank": 3,
+      "global_cycle_dimension": 7,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/linked/peer",
+      "edge_count": 18,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 0,
+        "W": 3
+      },
+      "local_cycle_rank": 3,
+      "global_cycle_dimension": 7,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/linked/linked",
+      "edge_count": 15,
+      "component_count": 1,
+      "incidence_rank": 11,
+      "internal_rank": 6,
+      "boundary_image_dimension": 5,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 0,
+        "W": 0
+      },
+      "local_cycle_rank": 0,
+      "global_cycle_dimension": 4,
+      "global_minus_local_dimension": 4,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_plus_nerve_rank_mod_local": 4,
+      "pairwise_completion_deficit": 1,
+      "full_completion_deficit": 0,
+      "pairwise_vectors_have_zero_divergence": true,
+      "nerve_vector_has_zero_divergence": true,
+      "nerve_support": [
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            3,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            10
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            3,
+            10
+          ],
+          "coefficient": 2
+        }
+      ]
+    }
+  ],
+  "boundary_allocation_and_chart_census": {
+    "global_boundary_label_count": 243,
+    "allocation_counts": [
+      81
+    ],
+    "total_compatible_allocation_rows": 19683,
+    "original_pairwise_read_image_sizes": [
+      27
+    ],
+    "original_pairwise_read_fiber_sizes": [
+      3
+    ],
+    "pairwise_plus_one_nerve_chart_image_sizes": [
+      81
+    ],
+    "missing_coordinate_chart": "U2 (one gauge choice for the nerve circulation)",
+    "hierarchical_chart_reads": {
+      "(UV)W": [
+        "U0",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "U(VW)": [
+        "V3",
+        "U0",
+        "U1",
+        "U2"
+      ],
+      "(WU)V": [
+        "W1",
+        "V0",
+        "V3",
+        "V4"
+      ]
+    },
+    "hierarchical_chart_bijection_failures": 0,
+    "transition_audits": [
+      {
+        "source": "(UV)W",
+        "target": "U(VW)",
+        "rank": 4,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "(UV)W",
+        "target": "(WU)V",
+        "rank": 4,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "U(VW)",
+        "target": "(UV)W",
+        "rank": 4,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "U(VW)",
+        "target": "(WU)V",
+        "rank": 4,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "(WU)V",
+        "target": "(UV)W",
+        "rank": 4,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "(WU)V",
+        "target": "U(VW)",
+        "rank": 4,
+        "formula_failures_on_zero_fiber": 0
+      }
+    ],
+    "strict_chart_cocycle_failures": 0
+  },
+  "scalar_F3_archive": {
+    "full_seam_dimension": 4,
+    "full_seam_cardinality": 81,
+    "original_pairwise_dimension": 3,
+    "original_pairwise_cardinality": 27,
+    "exact_deficit_factor": 3,
+    "full_nontrivial_Fourier_modes": 80,
+    "pairwise_only_nontrivial_Fourier_modes": 26,
+    "modes_lost_without_nerve_cycle": 54
+  },
+  "full_F3_squared_archive": {
+    "group": "F3^2",
+    "full_seam_dimension_over_F3": 8,
+    "full_seam_cardinality": 6561,
+    "pairwise_only_dimension_over_F3": 6,
+    "pairwise_only_cardinality": 729,
+    "exact_deficit_factor": 9,
+    "modes_lost_without_nerve_cycle_pair": 5832
+  },
+  "endpoint_normalization": {
+    "endpoint_type_sextuples": 729,
+    "weighted_geometry_branches": 5832,
+    "maximum_normalization_residual": "0"
+  },
+  "interpretation": {
+    "negative": "storing only one reduced-H0 seam coordinate for each original pairwise overlap gives 27 labels for an 81-element scalar allocation fiber",
+    "positive": "the fourth coordinate is the H1 class of the triangle nerve; an explicit global cycle outside local plus pairwise spans realizes it in every geometry branch",
+    "no_new_primitive": "the nerve coordinate is a linear read of the already retained local boundary allocations; its named representative is chart dependent",
+    "composition_rule": "after each gluing, recompute the full intersection with the next cell, or equivalently retain the derived Cech/chain ledger rather than only original pairwise seams",
+    "associativity": "the three iterated-gluing charts are affine GL(4,3) coordinates on the same allocation torsor and obey the strict chart cocycle",
+    "scope": "exact finite triangle-cover certificate; arbitrary cover nerves and higher Cech degrees remain open"
+  },
+  "tests": {
+    "prior_all_n_common_interface_certificate_passes": true,
+    "prior_all_rank_seam_functor_certificate_passes": true,
+    "cover_nerve_is_one_triangle": true,
+    "three_pairwise_overlaps_each_have_reduced_H0_rank_one": true,
+    "iterated_Mayer_Vietoris_predicts_four_scalar_seams": true,
+    "all_eight_geometry_unions_are_connected": true,
+    "all_eight_geometry_unions_have_full_incidence_rank_eleven": true,
+    "all_eight_boundary_images_have_dimension_five": true,
+    "global_minus_local_cycle_dimension_is_four_everywhere": true,
+    "three_pairwise_seam_cycles_are_independent_mod_local_cycles": true,
+    "pairwise_seams_leave_exactly_one_missing_cycle": true,
+    "explicit_nerve_cycle_is_closed_in_every_geometry_branch": true,
+    "explicit_nerve_cycle_completes_every_global_cycle_space": true,
+    "there_are_exactly_243_global_boundary_labels": true,
+    "every_global_boundary_has_exactly_81_local_allocations": true,
+    "allocation_census_contains_exactly_19683_rows": true,
+    "original_pairwise_reads_have_only_27_values": true,
+    "every_pairwise_read_value_has_exactly_three_preimages": true,
+    "one_extra_nerve_coordinate_reconstructs_all_81_allocations": true,
+    "all_three_iterated_gluing_charts_are_bijective": true,
+    "all_chart_transitions_are_GL4_on_zero_fiber": true,
+    "all_three_parenthesizations_obey_strict_chart_cocycle": true,
+    "scalar_pairwise_archive_is_short_by_exact_factor_three": true,
+    "full_F3_squared_pairwise_archive_is_short_by_exact_factor_nine": true,
+    "endpoint_geometry_weights_remain_exactly_normalized": true,
+    "nerve_coordinate_is_derived_from_existing_local_boundary_allocations": true,
+    "common_interface_theorem_is_not_overextended_to_this_cover": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytical_test_first": "CLEAN: exact incidence and allocation ranks",
+    "observable_well_defined": "CLEAN: quotient dimensions are invariant; displayed coordinates are charts",
+    "smuggled_assumptions": "CLEAN: triangle cover is declared and no independent register is inserted",
+    "physical_vs_artifact": "CLEAN: all geometry branches and gluing orders agree",
+    "effect_size": "CLEAN: exact factor-three scalar deficit",
+    "simplest_alternative": "CLEAN: direct pairwise rank test rejects sufficiency",
+    "falsifiability": "CLEAN: rank-four pairwise reads or failed composite reconstruction would reject"
+  }
+}

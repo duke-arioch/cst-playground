@@ -1,0 +1,941 @@
+{
+  "experiment": "retirement/sink realization of causal-polarization forgetting",
+  "premortem": {
+    "analytical_test_first": "CLEAN: four-line Kraus completeness and one coherent-phase witness decide deterministic traceout versus coherent cap.",
+    "observable_well_defined": "CLEAN: global sink isometry, accessible channel, recoverability, and conditional evaluation are distinct objects.",
+    "smuggled_assumption": "CLEAN: assigning temporal polarization to a retireable context handle is explicit; an invariant-sector measurement is treated as a new instrument.",
+    "algorithm_artifact": "CLEAN: exact finite channels, all SL2 elements, and all Q restrictions through rank two.",
+    "effect_size": "CLEAN: the coherent-cap branch probability differs by exactly one between uniform and orthogonal line phases.",
+    "simplest_alternative": "CLEAN: ordinary partial trace is the deterministic retirement baseline.",
+    "falsifier": "a trace-preserving single-Kraus E, failed sink recovery/covariance, failed Q-channel square, or an existing line-sensitive retirement effect would change the result."
+  },
+  "source_checks": {
+    "quantum_retirement_preserves_archive": true,
+    "retirement_effect_is_carrier_state_independent": true,
+    "Bell_rule_requires_identity_on_unread_cycle": true,
+    "polarization_descent_gate_passed": true
+  },
+  "global_retirement_sink": {
+    "input_order": "temporal line P tensor unpolarized boundary W",
+    "output_order": "accessible W tensor immutable line sink",
+    "Stinespring_formula": "|L,z> -> |z,L>_sink",
+    "Stinespring_isometry_residual": 0.0,
+    "Stinespring_surjectivity_residual": 0.0,
+    "global_recovery_residual": 0.0,
+    "minimum_sink_dimension_for_four_orthogonal_lines": 4,
+    "actual_sink_dimension": 4,
+    "maximum_SL2_global_intertwining_residual": 0.0,
+    "interpretation": "No information is deleted. The causal line is removed only from the active read and remains exactly recoverable from the append-only sink."
+  },
+  "accessible_retirement_channel": {
+    "Kraus_operators": "K_L=<L| tensor I_W",
+    "Kraus_count": 4,
+    "Kraus_completeness_residual": 0.0,
+    "sink_trace_equals_direct_line_trace_residual": 0.0,
+    "output_trace_residual": 0.0,
+    "maximum_SL2_covariance_residual": 1.1102230246251565e-16,
+    "Q_channel_naturality": {
+      "surjections": 61,
+      "line_resolved_Q_channel_squares": 244,
+      "maximum_line_resolved_Q_channel_square_residual": 0.0,
+      "rows": [
+        {
+          "child_rank": 0,
+          "parent_rank": 0,
+          "restriction": [],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 1,
+          "parent_rank": 0,
+          "restriction": [],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 1,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 1,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 0,
+          "restriction": [],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 1,
+          "restriction": [
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        },
+        {
+          "child_rank": 2,
+          "parent_rank": 2,
+          "restriction": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "maximum_line_Kraus_square_residual": 0.0
+        }
+      ]
+    },
+    "spectator": {
+      "spectator_dimension": 3,
+      "Kraus_vs_direct_partial_trace_residual": 0.0,
+      "spectator_marginal_residual": 1.1102230246251565e-16,
+      "channel_is_identity_on_disjoint_spectator": true
+    },
+    "classification": "deterministic CPTP operational polarization forgetting"
+  },
+  "coherent_cap_comparison": {
+    "E_coisometry_residual": 0.0,
+    "E_single_Kraus_trace_preservation_residual": 0.75,
+    "E_single_Kraus_trace_preservation_operator_norm_defect": 1.0000000000000007,
+    "E_input_support_projector_rank": 9,
+    "input_dimension": 36,
+    "uniform_line_cap_probability": 1.0,
+    "orthogonal_line_cap_probability": 0.0,
+    "order_one_phase_probability_separation": 1.0,
+    "traceout_uniform_orthogonal_residual": 2.220446049250313e-16,
+    "normalized_uniform_cap_equals_traceout_residual": 0.0,
+    "existing_retirement_uniform_probability": 0.25,
+    "existing_retirement_orthogonal_probability": 0.24999999999999994,
+    "existing_retirement_is_phase_blind": true,
+    "invariant_projector_covariance_residual": 0.0,
+    "complement_projector_covariance_residual": 0.0,
+    "covariant_two_outcome_measurement_exists": true,
+    "interpretation": "E is the trivial-SL2-irrep measurement branch. It is deterministic only on the uniform polarization boundary state; on a general state it is trace-decreasing and phase-sensitive."
+  },
+  "Bell_and_read_locality": {
+    "existing_retirement_effect_on_unread_line": "rho times I_P, inherited from K_flag=sqrt(p_flag)|flag> tensor I_archive",
+    "coherent_cap_effect": "E^dagger E=|u><u| tensor I_W",
+    "best_identity_factorization_operator_norm_residual": 0.5,
+    "uniform_vs_orthogonal_retirement_odds_shift_if_E_is_trigger": 1.0,
+    "existing_retirement_odds_shift": 0.0,
+    "E_as_local_unread_retirement_trigger_is_Bell_compatible": false,
+    "E_as_declared_completed_boundary_evaluation_is_allowed": true,
+    "reason": "Register-aware Bell locality requires identity on a boundary-neutral unread archive register. Measuring its invariant line sector is a new cycle/context-supported boundary read."
+  },
+  "decision": {
+    "existing_retirement_architecture_can_hide_polarization_without_deleting_it": true,
+    "accessible_traceout_is_CPTP_SL2_covariant_and_Q_natural": true,
+    "modular_covariance_is_operational_on_the_retired_accessible_boundary": true,
+    "existing_retirement_instrument_realizes_coherent_E_deterministically": false,
+    "coherent_E_is_available_as_covariant_postselected_boundary_outcome": true,
+    "coherent_E_is_deterministic_on_uniform_line_boundary_state": true,
+    "coherent_E_is_selected_by_current_retirement_law": false,
+    "classification": "OPERATIONAL IR MODULARITY PASSES; PURE COHERENT CAP REMAINS BOUNDARY-STATE DATA",
+    "verdict": "Assigning the temporal-line context to a retireable handle gives an exact no-deletion Stinespring realization: the line moves to the immutable sink, the accessible channel is its partial trace, all SL(2,3) covariance and 244 line-resolved Q_f squares pass, and a disjoint spectator is unchanged. Thus modular covariance can be operationally emergent on the active boundary while the full append-only universe retains the causal polarization record. The coherent cap E is not this deterministic channel: E is trace-decreasing off the uniform line sector and its branch probability separates line phases by one, whereas the existing Bell-compatible retirement effect is identity on the unread archive and phase-blind. E can occur only as a new completed-boundary invariant-sector outcome or as a boundary state already supported on the uniform sector.",
+    "scope": "Exact finite-dimensional theorem for the four-line register, scalar SL(2,3), every pointed-double restriction through rank two, and arbitrary disjoint spectators. It is conditional on treating temporal polarization as an independently retireable context handle. It derives an operational reduced channel, not fundamental erasure, a selected Hartle-Hawking state, continuum modular invariance, or ribbon dynamics.",
+    "next": "Promote the result to a law/state split: use sink traceout for the derived operational infrared channel, and classify the uniform-line coherent cap as a completed-boundary state principle. Then test whether the existing completed-region decoherence functional can host the covariant invariant-sector outcome without changing unread classical recovery or cap/refoliation covariance."
+  },
+  "all_tests_pass": true
+}

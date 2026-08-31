@@ -1,0 +1,156 @@
+{
+  "gate": "all-rank joint-birth functor with Mayer-Vietoris seam retention",
+  "uniform_all_rank": {
+    "births_in_inherited_exhaustive_census": 33866,
+    "maximum_rank_checked_in_census": 4,
+    "rows": [
+      {
+        "rank_jump": 0,
+        "births_in_previous_exhaustive_census": 8414,
+        "intrinsic_fiber_cardinality": 1,
+        "uniform_amplitude": 1.0,
+        "isometry_norm_residual": 0.0,
+        "new_record_entropy_nats": 0.0,
+        "r_ln_3_residual": 0.0,
+        "minimum_relative_pointer_trits": 0
+      },
+      {
+        "rank_jump": 1,
+        "births_in_previous_exhaustive_census": 11205,
+        "intrinsic_fiber_cardinality": 3,
+        "uniform_amplitude": 0.5773502691896257,
+        "isometry_norm_residual": 0.0,
+        "new_record_entropy_nats": 1.0986122886681098,
+        "r_ln_3_residual": 0.0,
+        "minimum_relative_pointer_trits": 1
+      },
+      {
+        "rank_jump": 2,
+        "births_in_previous_exhaustive_census": 9421,
+        "intrinsic_fiber_cardinality": 9,
+        "uniform_amplitude": 0.3333333333333333,
+        "isometry_norm_residual": 0.0,
+        "new_record_entropy_nats": 2.1972245773362196,
+        "r_ln_3_residual": 0.0,
+        "minimum_relative_pointer_trits": 2
+      },
+      {
+        "rank_jump": 3,
+        "births_in_previous_exhaustive_census": 4098,
+        "intrinsic_fiber_cardinality": 27,
+        "uniform_amplitude": 0.19245008972987526,
+        "isometry_norm_residual": 2.220446049250313e-16,
+        "new_record_entropy_nats": 3.295836866004329,
+        "r_ln_3_residual": 0.0,
+        "minimum_relative_pointer_trits": 3
+      },
+      {
+        "rank_jump": 4,
+        "births_in_previous_exhaustive_census": 728,
+        "intrinsic_fiber_cardinality": 81,
+        "uniform_amplitude": 0.1111111111111111,
+        "isometry_norm_residual": 0.0,
+        "new_record_entropy_nats": 4.394449154672439,
+        "r_ln_3_residual": 0.0,
+        "minimum_relative_pointer_trits": 4
+      }
+    ],
+    "maximum_uniform_isometry_norm_residual": 2.220446049250313e-16,
+    "maximum_capacity_entropy_residual": 0.0,
+    "intrinsic_pointer_definition": "orthogonal basis indexed by the affine restriction fiber; no section or named tensor coordinate",
+    "uniformity_status": "conditional on affine homogeneity/counting measure, not derived from CST alone"
+  },
+  "two_birth_composition": {
+    "two_spacelike_birth_squares_checked": 16932,
+    "restriction_composition_failures": 0,
+    "surjectivity_failures": 0,
+    "rank_additivity_failures": 0,
+    "uniform_amplitude_composition_failures": 0,
+    "pointer_cardinality_composition_failures": 0,
+    "order_dependent_intermediate_rank_splits": 1552,
+    "maximum_restriction_composition_residual_mod_3": 0.0,
+    "canonical_interchanger": "a final class determines both intermediate restrictions, giving a bijection of the two path-record archives"
+  },
+  "projective_weight_and_phase_square": {
+    "base_H1_dimension": 1,
+    "intermediate_H1_dimensions": [
+      3,
+      3
+    ],
+    "final_H1_dimension": 5,
+    "final_labels": 243,
+    "nonuniform_endpoint_weight_deviation_from_Haar": 0.003758168108049958,
+    "maximum_projective_conditional_composition_residual": 3.469446951953614e-18,
+    "maximum_joint_birth_isometry_norm_residual": 4.440892098500626e-16,
+    "maximum_flat_coboundary_phase_residual": 1.0235750533041806e-15,
+    "nonflat_2pi_over_3_path_obstruction": 1.7320508075688776,
+    "consequence": "projective Omega weights and flat phase potentials compose exactly; coherence does not select Haar amplitudes"
+  },
+  "overlap_seam_entropy": {
+    "ordered_four_vertex_covers_checked": 12769,
+    "exact_sequence_failures": 0,
+    "seam_completion_injectivity_failures": 0,
+    "uniform_entropy_decomposition_failures": 0,
+    "positive_seam_cases": 3658,
+    "maximum_seam_dimension": 3,
+    "maximum_uniform_seam_entropy_nats": 3.295836866004329,
+    "C4_disconnected_overlap_witness": {
+      "beta_union": 1,
+      "fiber_dimension": 0,
+      "seam_dimension": 1,
+      "global_to_pair_rank": 0,
+      "compatibility_residual": 0.0,
+      "uniform_conditional_seam_entropy_nats": 1.0986122886681098,
+      "global_classes_per_local_pair": 3
+    },
+    "K24_connected_overlap_control": {
+      "beta_union": 3,
+      "fiber_dimension": 3,
+      "seam_dimension": 0,
+      "global_to_pair_rank": 3,
+      "compatibility_residual": 0.0,
+      "uniform_conditional_seam_entropy_nats": 0.0,
+      "global_classes_per_local_pair": 1
+    },
+    "interpretation": "s ln(3) is exact conditional seam/edge-mode entropy; no area-law subtraction or topological-entanglement-entropy identity is claimed"
+  },
+  "spectator_locality": {
+    "core_isometry_residual": 2.220446049250313e-16,
+    "neutral_spectator_commutation_residual": 0.0,
+    "spectator_changes_core_fiber_amplitudes": false
+  },
+  "tests": {
+    "general_holonomy_ledger_dependency_passes": true,
+    "every_rank_jump_has_a_normalized_uniform_intrinsic_fiber_isometry": true,
+    "all_two_birth_restriction_and_uniform_amplitude_squares_compose": true,
+    "arbitrary_positive_projective_Omega_weights_give_isometric_refoliation_safe_joint_birth": true,
+    "flat_phase_potentials_compose_while_a_nonflat_control_is_detected": true,
+    "retaining_the_Mayer_Vietoris_seam_makes_every_checked_cover_injective": true,
+    "uniform_seam_entropy_is_exactly_s_ln_3_on_every_checked_cover": true,
+    "joint_birth_is_register_aware_Bell_local_for_a_neutral_spectator": true
+  },
+  "decision": {
+    "an_all_rank_joint_birth_isometry_family_exists_on_every_surjective_H1_restriction": true,
+    "the_intrinsic_new_pointer_is_the_affine_restriction_fiber_not_a_named_tensor_factor": true,
+    "uniform_counting_amplitudes_compose_and_refoliate_at_all_ranks": true,
+    "uniform_amplitudes_are_forced_by_current_CST_axioms": false,
+    "every_positive_projective_Omega_supplies_composable_conditional_birth_amplitudes": true,
+    "coherence_or_refoliation_selects_Haar_amplitudes": false,
+    "flat_phase_potentials_remain_state_or_interchanger_data": true,
+    "disconnected_overlap_gluing_requires_the_Mayer_Vietoris_seam_register": true,
+    "uniform_conditional_seam_entropy_equals_s_ln_3": true,
+    "that_quantity_is_already_certified_as_topological_entanglement_entropy": false,
+    "the_publication_trigger_is_derived": false,
+    "the_candidate_closure_publication_law_is_now_globally_functorial_conditional_on_Omega_and_seam_retention": true
+  },
+  "premortem": {
+    "1_analytical_test_first": "CLEAN: fiber counting, disintegration, and exact-sequence ranks prove the claims",
+    "2_observable_well_defined": "CLEAN: capacity and conditional seam entropy are basis invariant; TEE is not claimed",
+    "3_smuggled_assumptions": "CLEAN: uniform counting amplitudes, Omega weights, and phase potentials are separately labeled",
+    "4_physical_vs_artifact": "CLEAN: 16932 birth squares and 12769 covers audit order and chart independence",
+    "5_effect_size": "CLEAN: capacities are r ln(3), seam loss is s ln(3), and the nonflat control is order one",
+    "6_simplest_alternative": "CLEAN: nonuniform projective Omega is the explicit alternative to Haar selection",
+    "7_falsifiability": "CLEAN: a failed restriction square, noninjective seam completion, or noncomposable projective disintegration would reject the theorem"
+  },
+  "all_tests_pass": true
+}

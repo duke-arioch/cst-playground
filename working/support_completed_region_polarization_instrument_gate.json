@@ -1,0 +1,451 @@
+{
+  "experiment": "completed-region polarization-sector and geometry-outcome instrument",
+  "premortem": {
+    "analytical_test_first": "CLEAN: product-effect completeness fixes unread normalization before the census.",
+    "observable_well_defined": "CLEAN: line outcome, geometry outcome, durable record, and provenance are separate indices.",
+    "smuggled_assumption": "CLEAN: the invariant/complement measurement is declared only at a completed boundary and is not added to bulk retirement.",
+    "algorithm_artifact": "CLEAN: every existing cap, record, coupling family, SL2 action, and spectator control is reused.",
+    "effect_size": "CLEAN: positivity and normalization are exact; coherent line sensitivity has an order-one witness inherited from the retirement gate.",
+    "simplest_alternative": "CLEAN: unread outcomes must reduce to sink traceout and the old classical decorated-CSG kernel.",
+    "falsifier": "negativity, incomplete outcome sum, altered geometry/bulk marginal, failed covariance, or spectator leakage rejects the integration."
+  },
+  "source_checks": {
+    "completed_region_functional_passed": true,
+    "retirement_sink_channel_passed": true,
+    "modular_descent_passed": true,
+    "base_cap_shape_covariance_passed": true,
+    "base_neutral_region_enlargement_passed": true,
+    "base_DGC_passed": true
+  },
+  "construction": {
+    "line_effects": [
+      "Pi_u=|u><u|",
+      "Pi_perp=I-Pi_u"
+    ],
+    "geometry_effects": [
+      "E_geom",
+      "I-E_geom"
+    ],
+    "joint_outcomes": [
+      [
+        "line_invariant",
+        "geometry_yes"
+      ],
+      [
+        "line_invariant",
+        "geometry_no"
+      ],
+      [
+        "line_complement",
+        "geometry_yes"
+      ],
+      [
+        "line_complement",
+        "geometry_no"
+      ]
+    ],
+    "unread_line_identity": "Pi_u+Pi_perp=I_line",
+    "unread_geometry_identity": "E_geom+(I-E_geom)=I_provenance",
+    "scope": "completed-region boundary only; bulk CSG and local retirement effects are unchanged"
+  },
+  "functional_census": {
+    "cap_family_instances": 60,
+    "records": 9,
+    "line_state_controls": 9,
+    "four_outcome_state_instances": 4860,
+    "outcomes": [
+      [
+        "line_invariant",
+        "geometry_yes"
+      ],
+      [
+        "line_invariant",
+        "geometry_no"
+      ],
+      [
+        "line_complement",
+        "geometry_yes"
+      ],
+      [
+        "line_complement",
+        "geometry_no"
+      ]
+    ],
+    "minimum_outcome_eigenvalue": -8.820322073805567e-17,
+    "maximum_full_unread_diagonal_residual": 1.1102230246251565e-16,
+    "maximum_probability_normalization_residual": 6.661338147750939e-16,
+    "maximum_line_unread_geometry_recovery_residual": 3.3306690738754696e-16,
+    "maximum_all_unread_classical_recovery_residual": 4.441434166503682e-16,
+    "maximum_uniform_invariant_geometry_recovery_residual": 0.0,
+    "maximum_uniform_complement_raw_null_kernel_norm": 0.140625,
+    "maximum_uniform_complement_coarse_residual": 1.8041124150158794e-16,
+    "maximum_uniform_complement_probability": 1.6653345369377348e-16,
+    "maximum_geometry_marginal_probability_residual": 4.440892098500626e-16,
+    "maximum_line_probability_state_spread": 1.0,
+    "maximum_line_probability_record_dependence": 0.0,
+    "minimum_uniform_invariant_conditioned_geometry_interference": 0.39460023132349226,
+    "maximum_inherited_DGC_residual": 1.3877787807814457e-17,
+    "sample_rows": [
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "uniform",
+        "line_invariant_probability": 1.0,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.3581085962219625e-17,
+        "full_unread_diagonal_residual": 2.7755575615628914e-17,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "fixed_line_0",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.469446951953614e-18,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "fixed_line_1",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.469446951953614e-18,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "fixed_line_2",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.469446951953614e-18,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "fixed_line_3",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.469446951953614e-18,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "complement_basis_0",
+        "line_invariant_probability": 0.0,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.7618554372342916e-17,
+        "full_unread_diagonal_residual": 6.938893903907228e-18,
+        "line_unread_geometry_recovery_residual": 5.551115123125783e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "complement_basis_1",
+        "line_invariant_probability": 0.0,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.970237012275073e-17,
+        "full_unread_diagonal_residual": 2.7755575615628914e-17,
+        "line_unread_geometry_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "complement_basis_2",
+        "line_invariant_probability": -2.0816681711721685e-17,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -3.3035294758145637e-17,
+        "full_unread_diagonal_residual": 3.469446951953614e-18,
+        "line_unread_geometry_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          0
+        ],
+        "line_state": "generic_coherent",
+        "line_invariant_probability": 0.05669144981412637,
+        "geometry_yes_probability": 0.908492408204779,
+        "maximum_outcome_minimum_eigenvalue": -1.7519410596145188e-17,
+        "full_unread_diagonal_residual": 5.551115123125783e-17,
+        "line_unread_geometry_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "uniform",
+        "line_invariant_probability": 1.0,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -3.602441060099565e-17,
+        "full_unread_diagonal_residual": 2.7755575615628914e-17,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "fixed_line_0",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "fixed_line_1",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "fixed_line_2",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "fixed_line_3",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "complement_basis_0",
+        "line_invariant_probability": 0.0,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -2.4248937260194075e-17,
+        "full_unread_diagonal_residual": 5.551115123125783e-17,
+        "line_unread_geometry_recovery_residual": 5.551115123125783e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "complement_basis_1",
+        "line_invariant_probability": 0.0,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -2.8964094682784845e-17,
+        "full_unread_diagonal_residual": 6.938893903907228e-18,
+        "line_unread_geometry_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "complement_basis_2",
+        "line_invariant_probability": 2.7755575615628914e-17,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -2.0153062764895448e-17,
+        "full_unread_diagonal_residual": 3.469446951953614e-18,
+        "line_unread_geometry_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          1
+        ],
+        "line_state": "generic_coherent",
+        "line_invariant_probability": 0.05669144981412638,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -2.2613915671204544e-17,
+        "full_unread_diagonal_residual": 1.3877787807814457e-17,
+        "line_unread_geometry_recovery_residual": 1.6653345369377348e-16
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          2
+        ],
+        "line_state": "uniform",
+        "line_invariant_probability": 1.0,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -3.602441060099565e-17,
+        "full_unread_diagonal_residual": 2.7755575615628914e-17,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          2
+        ],
+        "line_state": "fixed_line_0",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          2
+        ],
+        "line_state": "fixed_line_1",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          2
+        ],
+        "line_state": "fixed_line_2",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          2
+        ],
+        "line_state": "fixed_line_3",
+        "line_invariant_probability": 0.25,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": 0.0,
+        "full_unread_diagonal_residual": 1.1102230246251565e-16,
+        "line_unread_geometry_recovery_residual": 2.7755575615628914e-17
+      },
+      {
+        "cap_index": 0,
+        "record": [
+          0,
+          2
+        ],
+        "line_state": "complement_basis_0",
+        "line_invariant_probability": 0.0,
+        "geometry_yes_probability": 0.9539469536593244,
+        "maximum_outcome_minimum_eigenvalue": -2.4248937260194075e-17,
+        "full_unread_diagonal_residual": 5.551115123125783e-17,
+        "line_unread_geometry_recovery_residual": 5.551115123125783e-17
+      }
+    ]
+  },
+  "line_channel_instrument": {
+    "fine_line_Kraus_outcomes": 4,
+    "coarse_outcomes": [
+      "invariant",
+      "complement"
+    ],
+    "Kraus_completeness_residual": 4.440892098500626e-16,
+    "unread_channel_equals_sink_trace_residual": 1.3885707509421962e-17,
+    "invariant_output_equals_E_rho_Edagger_residual": 0.0,
+    "maximum_invariant_outcome_SL2_covariance_residual": 6.949262311041124e-18,
+    "maximum_complement_outcome_SL2_covariance_residual": 1.3893557199536643e-17,
+    "maximum_unread_SL2_covariance_residual": 2.775716103416788e-17,
+    "Q_Kraus_squares": 244,
+    "maximum_Q_Kraus_square_residual": 0.0,
+    "complement_fine_basis_is_physical": false,
+    "interpretation": "The three complement Kraus operators are one arbitrary resolution of the canonical rank-three complement effect. Only the aggregated complement outcome is basis independent and SL2 covariant."
+  },
+  "spectator": {
+    "maximum_pullback_residual": 6.938893903907228e-18,
+    "minimum_extended_eigenvalue": -7.491324897519303e-17
+  },
+  "cap_and_bulk_inheritance": {
+    "maximum_base_cap_shape_projective_diameter": 4.677452743560217e-16,
+    "maximum_base_region_enlargement_effect_residual": 2.220446049250313e-16,
+    "maximum_base_region_enlargement_kernel_residual": 2.7755575615628914e-17,
+    "maximum_product_DGC_residual": 1.3877787807814457e-17,
+    "bulk_CSG_transition_probabilities_modified": false,
+    "local_retirement_probabilities_modified": false
+  },
+  "decision": {
+    "four_outcome_completed_boundary_instrument_is_strongly_positive": true,
+    "all_outcomes_normalize": true,
+    "unread_line_outcome_recovers_sink_trace_and_old_geometry_functional": true,
+    "all_unread_outcomes_recover_classical_decorated_CSG": true,
+    "uniform_invariant_outcome_reproduces_coherent_E_and_geometry_cap": true,
+    "complement_outcome_is_required_for_normalization": true,
+    "coarse_line_outcomes_are_SL2_covariant": true,
+    "Q_naturality_survives_outcome_resolution": true,
+    "cap_refoliation_DGC_and_spectator_controls_survive": true,
+    "bulk_or_retirement_law_is_modified": false,
+    "completed_region_hosts_coherent_cap_as_selected_outcome": true,
+    "coherent_cap_trigger_or_uniform_boundary_state_is_derived": false,
+    "classification": "OUTCOME-COMPLETE COMPLETED-BOUNDARY INTEGRATION PASSES; SELECTION REMAINS STATE DATA",
+    "verdict": "The invariant/complement polarization measurement and the existing yes/no geometry cap form one normalized strongly positive four-outcome completed-region instrument. Across every old cap, record, coupling family, and nine line-state controls, summing the line outcome exactly recovers the sink-trace channel and the previous geometry functional; summing all outcomes recovers the classical decorated-CSG diagonal. The invariant outcome on the uniform line state reproduces the coherent E cap, while the complement outcome restores normalization for general states. Both coarse line outcomes are SL(2,3)-covariant, all 244 Q_f Kraus squares close, and cap/refoliation, DGC, and spectator controls remain unchanged. The architecture can therefore host operational retirement and coherent topological evaluation in one instrument without changing the bulk law, but it still does not select the invariant outcome or the uniform-line cosmological state.",
+    "scope": "Exact finite completed-region theorem on 60 cap-family instances, all nine F3^2 records, nine polarization-state controls, scalar SL(2,3), every Q_f through rank two, and disjoint spectators. It is conditional on admitting the completed-boundary line-sector measurement and does not derive its trigger, outcome, cosmological state, continuum limit, or ribbon dynamics.",
+    "next": "The modular/coherent branch is now consistently integrated. Stop adding instruments and update the prediction passport: operational modularity is a derived retirement/read-algebra effect conditional on a retireable line handle, while coherent modular evaluation is a state-dependent completed-boundary outcome. The remaining genuinely new physics target is whether a continuum/critical limit makes polarization retirement inevitable rather than optional."
+  },
+  "all_tests_pass": true
+}

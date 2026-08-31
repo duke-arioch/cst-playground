@@ -1,0 +1,233 @@
+{
+  "gate": "symmetric durable-endpoint kernel decorated CSG backreaction",
+  "verdict": "A NONTRIVIAL DECORATION/STATE-SENSITIVE AMBIENT CSG LAW EXISTS: INDEPENDENT DIRECT SELECTION WITH A SYMMETRIC DURABLE-ENDPOINT KERNEL IS EXACTLY NORMALIZED, BELL-LOCAL, AND DGC. DGC REJECTS THE NAIVE SOURCE-ONLY HAZARD AND FORCES SYMMETRY ON FULL-SUPPORT TYPES. THE RESULTING MAXIMAL FRONTIER IS A TYPE-DEPENDENT POISSON-BINOMIAL PROCESS, SO THE COSMOLOGICAL TYPE STATE CHANGES CAUSAL GEOMETRY. THE OPEN BRIDGE IS TO CONSTRUCT/SELECT THE DURABLE ENDPOINT TYPE FUNCTORIALLY FROM THE CONSERVED INCIDENCE-PROVENANCE ARCHIVE.",
+  "declared_model": {
+    "durable_types": [
+      0,
+      1,
+      2
+    ],
+    "kernel": {
+      "same_type": "3/4",
+      "different_type": "1/4"
+    },
+    "Haar_newborn_type_state": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "biased_reflection_even_newborn_type_state": [
+      "1/2",
+      "1/4",
+      "1/4"
+    ],
+    "joint_birth_rule": "sample b from mu; independently select each old x with p(a_x,b); take transitive closure"
+  },
+  "analytic_classification": {
+    "precursor_probability": "prod_(x in Max(P)) p(a_x,b) prod_(y outside P) [1-p(a_y,b)]",
+    "DGC_condition": "p(a,b)=p(b,a) on every full-support incomparable type pair",
+    "Bell_condition": "a disjoint spectator contributes the same [1-p(a_s,b)] factor to both compared transitions",
+    "final_history_weight": "product mu(type) times product_over_Hasse_links p(a,b) times product_over_incomparable_pairs [1-p(a,b)]",
+    "frontier_recursion": "K_a(n+1)=1[newborn type=a]+Binomial(K_a(n),1-p(a,newborn type))"
+  },
+  "finite_transition_census": {
+    "maximum_parent_size": 4,
+    "parent_mark_cases": 3451,
+    "direct_selection_mask_cases": 160293,
+    "maximum_aggregation_residual": "0",
+    "maximum_conditional_normalization_residual": "0",
+    "maximum_joint_normalization_residual": "0",
+    "old_archive_mutation_failures": 0,
+    "typed_frontier_update_failures": 0
+  },
+  "final_path_weight_audit": {
+    "size": 5,
+    "natural_posets": 357,
+    "marked_final_causets": 86751,
+    "maximum_path_formula_residual": "0",
+    "formula": "product mu(type) times product_over_Hasse_links p(a,b) times product_over_incomparable_pairs [1-p(a,b)]"
+  },
+  "DGC_square_audit": {
+    "maximum_parent_size": 3,
+    "cases": 111573,
+    "failures": 0,
+    "maximum_residual": "0"
+  },
+  "Bell_spectator_audit": {
+    "maximum_parent_size": 3,
+    "cases": 59976,
+    "failures": 0,
+    "maximum_cross_product_residual": "0"
+  },
+  "asymmetric_control_and_symmetry_necessity": {
+    "witness_types": [
+      0,
+      1
+    ],
+    "symmetric_forward_absence_factor": "3/4",
+    "symmetric_reverse_absence_factor": "3/4",
+    "symmetric_residual": "0",
+    "asymmetric_forward_absence_factor": "3/4",
+    "asymmetric_reverse_absence_factor": "1/2",
+    "asymmetric_residual": "1/4",
+    "necessity_statement": "full-support two-birth DGC forces 1-p(a,b)=1-p(b,a), hence p(a,b)=p(b,a)"
+  },
+  "geometry_backreaction_witness": {
+    "bare_parent": [
+      0,
+      0
+    ],
+    "conditional_newborn_type": 0,
+    "equal_parent_marks_full_vs_empty_odds": "9",
+    "mixed_parent_marks_full_vs_empty_odds": "1",
+    "decoration_odds_ratio": "9",
+    "full_precursor_probability_by_newborn_type": [
+      "9/16",
+      "1/16",
+      "1/16"
+    ],
+    "Haar_newborn_state_full_precursor_probability": "11/48",
+    "biased_reflection_state_full_precursor_probability": "5/16",
+    "state_to_geometry_probability_shift": "1/12"
+  },
+  "Haar_frontier_mean_law": {
+    "newborn_type_state": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "rows": [
+      {
+        "type": 0,
+        "birth_probability": "1/3",
+        "per_step_retirement_probability": "5/12",
+        "per_step_survival_probability": "7/12",
+        "stationary_mean_frontier_count": "4/5"
+      },
+      {
+        "type": 1,
+        "birth_probability": "1/3",
+        "per_step_retirement_probability": "5/12",
+        "per_step_survival_probability": "7/12",
+        "stationary_mean_frontier_count": "4/5"
+      },
+      {
+        "type": 2,
+        "birth_probability": "1/3",
+        "per_step_retirement_probability": "5/12",
+        "per_step_survival_probability": "7/12",
+        "stationary_mean_frontier_count": "4/5"
+      }
+    ],
+    "stationary_mean_total_frontier": "12/5",
+    "stationary_mean_retirements_per_append": "1",
+    "conditional_recursion": "K_a(n+1)=1[newborn type=a]+Binomial(K_a(n),1-p(a,newborn type))",
+    "finite_mean_formula": "E[K_a(n)]=mu_a[1-s_a^n]/[1-s_a], s_a=sum_b mu_b[1-p(a,b)]"
+  },
+  "biased_frontier_mean_law": {
+    "newborn_type_state": [
+      "1/2",
+      "1/4",
+      "1/4"
+    ],
+    "rows": [
+      {
+        "type": 0,
+        "birth_probability": "1/2",
+        "per_step_retirement_probability": "1/2",
+        "per_step_survival_probability": "1/2",
+        "stationary_mean_frontier_count": "1"
+      },
+      {
+        "type": 1,
+        "birth_probability": "1/4",
+        "per_step_retirement_probability": "3/8",
+        "per_step_survival_probability": "5/8",
+        "stationary_mean_frontier_count": "2/3"
+      },
+      {
+        "type": 2,
+        "birth_probability": "1/4",
+        "per_step_retirement_probability": "3/8",
+        "per_step_survival_probability": "5/8",
+        "stationary_mean_frontier_count": "2/3"
+      }
+    ],
+    "stationary_mean_total_frontier": "7/3",
+    "stationary_mean_retirements_per_append": "1",
+    "conditional_recursion": "K_a(n+1)=1[newborn type=a]+Binomial(K_a(n),1-p(a,newborn type))",
+    "finite_mean_formula": "E[K_a(n)]=mu_a[1-s_a^n]/[1-s_a], s_a=sum_b mu_b[1-p(a,b)]"
+  },
+  "incidence_provenance_bridge_status": {
+    "incidence_archive_certificate_pass": true,
+    "one_event_provenance_tower_certificate_pass": true,
+    "holonomy_provenance_Fourier_certificate_pass": true,
+    "licensed_statement": "a durable provenance carrier and a conditional Fourier relation to conserved holonomy exist on certified supports",
+    "unlicensed_statement": "the endpoint type used by this kernel has not been constructed functorially on every causet or selected by bare CST"
+  },
+  "interpretation": {
+    "positive": "the first exact ambient-CST law in the program whose causal geometry depends on a durable diagonal state carrier",
+    "correction": "backreaction cannot be a source-tip hazard p(a_old); it must be relational, with a symmetric endpoint interaction for incomparable-order covariance",
+    "S_and_S_escape": "the order-only transition law is enlarged by a growing durable type/provenance fiber, while the causal order remains append-only",
+    "not_yet_derived": "the endpoint type, its all-causet transport, the kernel values, and mu are model/state data",
+    "next_gate": "realize the symmetric endpoint kernel on the smallest certified one-event provenance/Fourier tower and test chart independence plus incidence-edge refinement"
+  },
+  "tests": {
+    "direct_selection_masks_aggregate_to_the_typed_precursor_formula": true,
+    "typed_precursor_probabilities_normalize_for_each_newborn_type": true,
+    "newborn_state_and_precursor_joint_law_normalizes": true,
+    "old_causal_and_type_archive_is_immutable": true,
+    "typed_maximal_frontier_update_is_exact": true,
+    "marked_history_weight_is_a_final_causet_function": true,
+    "symmetric_kernel_closes_every_exhausted_DGC_square": true,
+    "disjoint_spectators_cancel_from_every_exhausted_Bell_ratio": true,
+    "asymmetric_source_only_control_fails_the_two_birth_DGC_square": true,
+    "kernel_symmetry_removes_the_two_birth_DGC_defect": true,
+    "same_bare_geometry_has_decoration_dependent_precursor_odds": true,
+    "newborn_type_state_changes_the_geometry_marginal": true,
+    "Haar_and_biased_states_have_distinct_stationary_frontier_means": true,
+    "stationary_birth_and_retirement_rates_balance_exactly": true,
+    "ordinary_transitive_percolation_is_the_constant_kernel_subfamily": true,
+    "existing_incidence_and_provenance_bridge_certificates_are_inherited": true,
+    "all_causet_endpoint_type_and_state_selection_remain_explicit_bridges": true,
+    "continuum_and_Einstein_dynamics_are_not_claimed": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Aggregation, normalization, Bell cancellation and DGC reduce to exact product identities."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Transition ratios and final marked-causet weights are intrinsic; no birth label enters the kernel."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "The durable endpoint type, kernel and newborn state are explicitly priced as bridge/law/state data."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All finite checks are exact and every disjoint birth order is compared."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The construction has an exact nonunit odds ratio and exact nonzero state-to-geometry shift."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The constant-kernel control is ordinary TP; the nonconstant kernel changes probabilities on the same bare causet."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "Any failed normalization, spectator ratio, DGC square, chart transport or incidence refinement rejects the bridge."
+    }
+  ]
+}

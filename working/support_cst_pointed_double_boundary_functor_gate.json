@@ -1,0 +1,97 @@
+{
+  "gate": "CST pointed-double boundary correspondence",
+  "definition": {
+    "objects": "D(H)=H x H* for every finite F3 holonomy ledger H",
+    "morphism": "Q_f|x,a>=3^(-dim ker f/2)|f(x),b> when a=f*(b), otherwise zero",
+    "variance": "coisometric under restriction; adjoint isometric under growth"
+  },
+  "explicit_functor_census": {
+    "surjective_linear_maps_checked_dimensions_zero_to_two": 61,
+    "map_count_by_dimensions": {
+      "0_to_0": 1,
+      "1_to_0": 1,
+      "1_to_1": 2,
+      "2_to_0": 1,
+      "2_to_1": 8,
+      "2_to_2": 48
+    },
+    "maximum_coisometry_residual": 1.1102230246251565e-16,
+    "maximum_candidate_modular_S_compression_residual": 5.551115123125783e-17,
+    "maximum_character_transport_T_compression_residual": 1.5700924586837752e-16,
+    "basis_sector_composition_checks": 223705,
+    "composition_sector_failures": 0,
+    "maximum_composition_coefficient_residual": 0.0,
+    "functor_variance": "restriction/cap maps are coisometries child-to-parent; adjoints are normalized growth isometries parent-to-child"
+  },
+  "phase_uniqueness_controls": {
+    "canonical_kernel_translation_residual": 0.0,
+    "fiber_phase_kernel_translation_obstruction": 1.0000000000000002,
+    "sector_phase_coisometry_residual": 2.2216911755642883e-16,
+    "sector_phase_T_compression_residual": 3.510833468576701e-16,
+    "sector_phase_S_compression_obstruction": 0.5773502691896257,
+    "uniqueness_statement": "kernel-translation covariance removes within-fiber phases; full nonzero modular S compression removes relative parent-sector phases; vacuum normalization removes the remaining global phase"
+  },
+  "overlap_double_seam_census": {
+    "covers_checked": 12769,
+    "positive_seam_cases": 3658,
+    "dimension_identity_failures": 0,
+    "full_pointed_double_deficit_trits_histogram": {
+      "0": 9111,
+      "2": 3192,
+      "4": 454,
+      "6": 12
+    },
+    "deficit_after_retaining_only_flux_seam_trits_histogram": {
+      "0": 9111,
+      "1": 3192,
+      "2": 454,
+      "3": 12
+    },
+    "C4": {
+      "seam_dimension": 1,
+      "global_double_sector_count": 9,
+      "compatible_local_double_sector_count": 1,
+      "loss_factor_without_seam_pair": 9,
+      "loss_factor_after_flux_seam_only": 3
+    },
+    "K24": {
+      "seam_dimension": 0,
+      "global_double_sector_count": 729,
+      "compatible_local_double_sector_count": 729,
+      "loss_factor_without_seam_pair": 1
+    },
+    "intrinsic_repair": "retain the full global double or an equivalent derived seam pair K and K*; neither factor has a canonical coordinate splitting"
+  },
+  "tests": {
+    "upstream_joint_birth_entropy_dictionary_and_transport_gates_pass": true,
+    "canonical_charge_descent_correspondence_is_a_coisometry": true,
+    "candidate_modular_S_and_character_transport_T_compress_exactly": true,
+    "boundary_correspondences_compose_on_every_checked_basis_sector": true,
+    "kernel_and_modular_covariance_remove_noncanonical_phase_freedoms": true,
+    "every_overlap_requires_two_quantum_double_seam_trits_per_H1_seam": true,
+    "double_seam_dimension_matches_the_annular_two_gamma_signal": true,
+    "physical_ribbon_and_modular_origin_are_not_silently_promoted": true
+  },
+  "decision": {
+    "an_explicit_composable_CST_H1_to_pointed_double_boundary_correspondence_exists": true,
+    "flux_pushforward_and_charge_descent_are_forced_by_the_evaluation_pairing": true,
+    "the_positive_normalized_correspondence_compresses_candidate_S_and_transport_T_exactly": true,
+    "a_lossless_quantum_double_overlap_requires_both_seam_flux_K_and_dual_seam_charge_K_star": true,
+    "retaining_only_the_previous_public_flux_seam_is_quantum_mechanically_complete": false,
+    "the_two_seam_trits_explain_the_two_gamma_annular_signal": true,
+    "the_boundary_correspondence_is_unique_after_kernel_covariance_candidate_S_compression_and_vacuum_normalization": true,
+    "bare_CST_has_now_derived_a_physical_modular_S_cylinder": false,
+    "bare_CST_has_now_derived_ribbon_framing_or_a_Dehn_twist": false,
+    "the_conditional_pointed_double_bridge_has_been_made_explicit_and_functorial_but_not_selected_as_physical": true
+  },
+  "premortem": {
+    "1_analytical_test_first": "CLEAN: flux pushforward, charge descent, normalization, and composition follow from exact finite-vector-space identities",
+    "2_observable_well_defined": "CLEAN: Q_f is an explicit coisometry on named flux/charge sectors; candidate S/T and physical transport status are separated",
+    "3_smuggled_assumptions": "CLEAN: assigning D(H1) and candidate modular S is the declared bridge; it is not attributed to bare CST",
+    "4_physical_vs_artifact": "CLEAN: all surjections through rank two, all basis sectors, and the full cover census are exhausted",
+    "5_effect_size": "CLEAN: failures and matches are exact; the C4 missing-double factor is nine versus three after flux-only retention",
+    "6_simplest_alternative": "CLEAN: a charge-flux Fourier correspondence explains the result without claiming a physical ribbon category",
+    "7_falsifiability": "CLEAN: failed coisometry/composition/S-T compression, a cover violating the 2s deficit, or a CST cylinder with incompatible modular action rejects the construction"
+  },
+  "all_tests_pass": true
+}

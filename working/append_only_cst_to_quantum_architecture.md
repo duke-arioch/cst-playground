@@ -3057,6 +3057,177 @@ Accordingly, publication now has exactly three possible origins: a new
 `h`-dependent transition, an `h`-correlated boundary state, or shared access to
 the source. Only the first is dynamical record genesis.
 
+The fresh-theta discriminator makes the state alternative precise. Before the
+top birth the support is a tree; afterward it has a new rank-two `F3` cycle
+space. For a causally prepared state on the current algebra, resetting the
+complete archive with an `h'`-blind map leaves `I(h':R)=0` under every later
+`h'`-blind channel. Closure-copy instead gives `I(h':R)=ln 9` and source
+dephasing. Thus ongoing publication is operationally distinct from transport
+of any record physically present at the cut.
+
+This does not exclude a state over whole histories. Both an independent
+diagonal tower and a common-latent tower can assign `R_i=h'_i` at every future
+closure while remaining projectively consistent, exchangeable, and
+affine-`F3^2` covariant. Their passive one-closure statistics exactly match the
+copy law, but projectivity alone supplies no causal channel or intervention
+calculus. Under `do(R=0)` the holonomy stays uniform; under boundary
+conditioning on `R=0` it becomes a delta, giving marginal TV `8/9`. The
+architecture must therefore choose between causal process semantics and
+whole-history/final-boundary reconditioning before law and state can be called
+operationally equivalent.
+
+The causal-comb realization then corrects one possible overreading. A uniform
+hidden cosmological `lambda` with deterministic output `h'=R=lambda` is a
+normalized causal process, screens the visible correlation to
+`I(h':R|lambda)=0`, and is exactly indistinguishable from fresh joint birth
+under all visible-pointer interventions. The global diagonal `Omega` did not
+select this comb, but causal normalization does not prohibit it.
+
+Its resource cost is exact. Deterministic primordial memory of dimension `D`
+can carry at most `ln D` sequence entropy, whereas `N` independent sharp
+`F3^2` publications carry `N ln 9`; hence `D>=9^N`. A fixed nine-state latent
+can persist only with maximal cross-closure dependence. The identity tower has
+equality probability one, versus `1/9` for independent closures. Coherent
+primordial transfer can match one entangled pair but inherits the same `9^N`
+dimension for independent factors.
+
+The changing boundary space reveals a second dynamical presentation. Instead
+of first creating `h'` and later copying it, the closure isometry may jointly
+create `h'` and `R`. That mechanism is generative but has no pre-existing `h'`
+input, so it escapes rather than contradicts the durable-source
+`I_h tensor Phi` theorem. The architecture's law/state fork is therefore where
+fresh fact-generating capacity lives: in an unbounded boundary tape, in
+detectable long-range correlations, or in the closure transition.
+
+The co-emergent closure transition now has an all-rank functorial form. For a
+surjective `H^1` restriction, the affine restriction fiber itself is the new
+pointer. Every positive projective `Omega` disintegration gives a normalized
+joint-birth isometry, consecutive disintegrations telescope, and alternative
+spacelike birth orders are related by the canonical final-class archive
+interchanger. The exhaustive certificate passes 33,866 births and all 16,932
+two-birth squares, including 1,552 with different intermediate rank splits.
+
+This globalization constrains but does not select dynamics. Uniform counting
+weights give `r ln 3` fresh entropy, yet an explicit non-Haar `Omega` also
+composes exactly. Flat endpoint-potential phases telescope; a nonflat
+`2 pi/3` path phase fails by `sqrt(3)`. On arbitrary covers the compatible
+local archive must retain the Mayer--Vietoris seam. Its uniform conditional
+entropy is exactly `s ln 3`, verified on all 12,769 covers; this is presently
+a seam/edge-mode entropy rather than a certified TQFT topological entropy.
+The architecture therefore has a coherent all-rank **conditional**
+publication functor, while the trigger, `Omega`, and flat phase sector remain
+law/state inputs.
+
+The entropy junction then supplies a precise cross-arm statement. Each `F3`
+Mayer--Vietoris seam trit equals one `D(Z3)` topological entropy unit:
+`ln 3=gamma[D(Z3)]`. This is a conditional pointed-center edge-mode
+dictionary, not yet a physical-center derivation.
+
+The same-cover controls show why the wording matters. `C4` has seam one and a
+uniform flat-gauge Schmidt spectrum `(1/3,1/3,1/3)`, so both entropies equal
+`ln 3`. Connected-overlap `K(2,4)` has seam zero but the same raw Schmidt
+entropy. Across all 12,769 four-vertex covers there are 2,274 mismatches; raw
+edge entropy is seam plus nonnegative cut excess throughout the census.
+Therefore the next fusion/CST junction is no longer a numerical comparison:
+it is to thicken these covers to two-dimensional TV regions and test whether
+the proper boundary-local subtraction removes the excess and leaves
+`s ln 3`.
+
+That subtraction has now been executed, with a necessary normalization
+correction. On a two-dimensional `D(Zp)` vacuum, the annular combination
+removes all local boundary length and gives `Q_annulus=2s ln p`; it has two
+entangling boundaries. A separate disk Kitaev--Preskill tripartite calculation
+gives `I3=-ln p`, so `gamma_KP=ln p` and
+
+```text
+S_seam=s gamma_KP=Q_annulus/2.
+```
+
+All 120 size/thickness/prime/factorization controls pass exactly. Thus the
+seam-to-TEE normalization is no longer conjectural **within the conditional
+pointed bridge**. What remains conditional is the physical CST-to-`D(Z3)`
+functor and the emergence of this two-dimensional vacuum, not the entropy
+arithmetic once that bridge is adopted.
+
+The boundary map implementing that bridge is now constructed. Assign
+`D(H)=H x H*` to each holonomy ledger. For a restriction `f`, the canonical
+coisometry sends flux to `f(x)`, retains only charges of the form `f*(b)`, and
+normalizes by the square root of the restriction-fiber size. All 223,705
+checked sector compositions close, and candidate pointed `S` plus the
+character-transport cylinder `T` compress exactly.
+
+Quantum overlap descent consequently doubles the seam requirement. The full
+global double exceeds compatible local doubled data by `2s` trits. The old
+holonomy seam `K` repairs only half; lossless gluing also needs its intrinsic
+dual provenance `K*`. This gives a single structural explanation for both
+entropy normalizations: `K` contributes `s gamma_KP`, while `K x K*` carries
+the annular `2s gamma_KP` information. This is an explicit conditional
+boundary functor, not yet a CST-derived physical modular/ribbon category.
+
+The physical modular-`S` question now has a scoped no-go. The topological
+quarter-turn `J=[[0,-1],[1,0]]` acts on the two torus holonomies and, after a
+partial Fourier transform of the longitude, equals the pointed-double
+`D(Z3)` modular `S` matrix to `4.22e-16`. This positive control fixes the
+meaning of the candidate `S`: it exchanges flux with dual provenance. The
+timelike causal boundary, however, has the canonical class `tau` and hence a
+distinguished meridian line `ker(tau)`. Every causal boundary endomorphism
+preserves that line, whereas `J` and all six of its `GL(2,3)` conjugates have
+none. The full line stabilizer has 12 elements; the exact oriented
+`tau`-preserving subgroup is the three crown shears already constructed, and
+none implements `S`. Therefore full modular covariance cannot be fundamental
+at the same boundary scale as durable causal polarization. The remaining
+constructive possibility is emergent modular symmetry after polarization
+forgetting, not another larger search for a causal automorphism with the same
+boundary contract.
+
+That constructive possibility now passes algebraically. Fourier-transforming
+the charge coordinate converts `Q_f` into normalized pushforward on a pair of
+holonomies, `(x,l)->(f(x),f(l))`. Hence every `Q_f` intertwines the complete
+24-element `SL(2,3)` cycle action and remains exactly composable; 1,464 finite
+intertwining squares pass below `3.4e-16`. The four causal temporal lines form
+one transitive orbit. Their unique positive covariant cap is uniform, and the
+corresponding coisometry `E=<u| tensor I` commutes with every boundary map.
+Contracting only this contextual line register leaves modular `S` nontrivial;
+projecting the whole boundary to mapping-class invariants would instead make
+`S` gauge-trivial. The architecture therefore admits a precise
+causal-to-topological passage, conditional on a noninvertible
+polarization-retirement/evaluation operation. The next physical question is
+whether the certified retirement/sink instrument can realize that cap without
+violating durable-record unitarity.
+
+The retirement test now gives a split positive answer. The existing immutable
+archive can move the temporal-line context out of the active read by the exact
+Stinespring reordering `|L,z> -> |z>|L>_sink`. The four-state sink is minimal,
+global recovery is exact, and the accessible partial-trace channel is CPTP,
+`SL(2,3)` covariant, spectator-local, and natural across all 244 line-resolved
+`Q_f` squares. Therefore modular covariance can be a genuine operational
+infrared symmetry even though the global append-only state retains the causal
+polarization record.
+
+This does not dynamically derive the coherent cap. `E=<u| tensor I` is the
+trivial-irrep outcome of a possible covariant boundary measurement; it is
+trace-decreasing on general inputs and distinguishes line coherence with an
+order-one probability shift. The local retirement law must remain identity on
+the unread line by the Bell gate. Consequently the architecture assigns
+deterministic operational forgetting to the law and coherent modular
+evaluation to a completed-boundary state/outcome. The next integration point
+is the existing completed-region decoherence functional, not another local
+retirement modification.
+
+That integration now passes with all outcomes retained. The completed boundary
+uses the four product effects
+`{Pi_u,Pi_perp} x {E_geom,I-E_geom}`. Summing the polarization outcome gives
+the ordinary sink trace and previous geometry functional; summing all four
+gives the classical decorated-growth diagonal; selecting `Pi_u` on the
+uniform-line state gives the coherent modular cap. Strong positivity,
+normalization, `SL(2,3)` covariance, 244 `Q_f` Kraus squares, cap/refoliation,
+DGC, and spectator pullback all pass on 4,860 state instances. For the uniform
+state the complement has zero total probability but remains a nonzero fine
+null kernel, so it is not silently discarded. The architecture now integrates
+causal retirement and coherent topological evaluation without modifying the
+bulk law. Its remaining freedom is genuinely the completed-boundary
+outcome/cosmological state, not missing measurement machinery.
+
 The operational continuation gate now supplies the complementary dynamical
 theorem.  The completed nine-event support causet has 43 legal next-birth
 ideals, grouped into 17 parent-automorphism orbits and 12 CSG precursor
@@ -5735,6 +5906,316 @@ there is no face-specific collapse.  The face should therefore be called the
 loss-of-uniform-ellipticity face.  Only its closure endpoint
 `(q0,t)=(1,1/3)` has zero retirement in every channel and recovers the old
 gelling boundary.  See `support_law_state_cone_boundary_gate_result.md`.
+
+The endpoint itself now has a quantified scaling law.  Put
+`s=sqrt(q0)=1-epsilon` along the equality face.  Its endpoint retirement
+activity is `(4/3)epsilon+O(epsilon^2)`.  The exact constant-hazard moment
+closure gives `E[Q]/E[M^2] -> 1/(1+z)` when `rho=z/K`; retaining the full Z3
+charge/mass process therefore predicts `1/(1+4K epsilon/3)`.  A 57-run scan
+through `K=128` finds activity coefficient `1.325204`, mean-mass exponent
+`-0.931083`, and maximum parameter-free condensation-curve residual
+`0.034379`, with equal and conjugate two-birth controls preserving the effect.
+This is an internally selected mean-field **mass-condensation crossover** of
+the bounded-front extension, not a spacetime continuum: at small
+`K epsilon`, one or a few causal blocks carry macroscopic active mass.  A
+continuum claim now requires an intrinsic geometric observable that scales on
+this partition.  See
+`support_law_state_endpoint_mass_scaling_gate_result.md`.
+
+The causal-geometry audit prevents promoting that mass crossover to a
+dimension estimate.  Fixed-width retirement never specifies the precursor
+down-set of a replacement singleton.  One birth over two opaque inputs has
+three parent-exchange precursor orbits; two exchangeable births have seven;
+and even a common-future requirement leaves three retirement orbits.  All 336
+local disjoint branch combinations commute, while the same mass update spans
+three-event ordering fractions `0,1/3,2/3`.  Hence a geometry simulation would
+currently measure an inserted precursor convention.  If the ambient decorated
+causet is retained, block union is simply its induced order; the load-bearing
+missing construction is then a coupled ambient-CSG precursor law plus
+retirement eligibility/backreaction.  See
+`support_retirement_geometry_precursor_nonselection_gate_result.md`.
+
+The follow-up identifies the cleaner construction.  Ordinary
+transitive-percolation CST already has an intrinsic active frontier:
+`Max(C_n)`.  Its exact recursion is
+`K_(n+1)=1+Binomial(K_n,1-p)`; at fixed `p` it has limiting mean `1/p`,
+variance `(1-p)/[p(2-p)]`, and one causal retirement per append on average.
+An exhaustive finite audit closes all 376,292 disjoint append squares and
+recovers final-causet path weight `p^L(1-p)^I`.  On the prior tuned
+`p(N)~log(N)/N` trajectory the frontier grows as `N/log(N)`, hence diverges
+while occupying a vanishing fraction of the immutable archive.  This demotes
+the filler-restored fixed-width process to an optional effective block model:
+its `q0` law is not identified with `1-p`.  What remains missing is no longer
+causal geometry itself but a decoration/state-sensitive modification of the
+ambient CSG weights that preserves Bell causality and DGC.  See
+`canonical_maximal_frontier_csg_retirement_theorem.md` and
+`support_canonical_maximal_frontier_csg_retirement_gate_result.md`.
+
+The ambient backreaction classification now has a positive answer at the
+abstract marked-causet level.  A newborn type `b` sampled from `mu` selects an
+old typed event `a` with probability `p(a,b)`.  Transitive closure gives an
+exact normalized precursor law.  Bell spectators cancel, and the two-birth
+antichain proves that full-support DGC forces the endpoint kernel to be
+symmetric.  The final history weight is a product of `mu` over events, `p`
+over Hasse links, and `1-p` over incomparable pairs.  A nonconstant symmetric
+kernel produces genuine diagonal state-to-geometry backreaction and a typed
+Poisson-binomial maximal frontier; a source-only old-tip hazard is rejected.
+The finite audit closes 111,573 DGC squares and 59,976 Bell comparisons.
+
+This theorem assumes a primitive immutable endpoint type.  The project's
+provenance tower and holonomy/provenance Fourier pairing supply a candidate on
+certified supports, but their all-causet chart-independent realization inside
+this kernel remains the next bridge.  See
+`symmetric_endpoint_kernel_decorated_csg_theorem.md` and
+`support_symmetric_endpoint_kernel_csg_backreaction_gate_result.md`.
+
+The first realization attempt separates a genuine carrier success from a
+support failure.  The newborn provenance trit is anchor-interchanger
+invariant, and on the peer cylinder it admits a covariant nine-outcome
+three-edge incidence refinement.  Both the raw endpoint weight and final `E6`
+archive refoliate.  But the fixed tower omits every linked-cap outcome.  Those
+outcomes have positive kernel weight and change the Hasse support and cycle
+rank; the peer cylinder therefore carries only `109/576` of the normalized
+law.  Conditioning back onto it yields 162 DGC failures, maximally `4/665`,
+while the constant-kernel control passes.  The exact obstruction is
+`Z_equal-Z_different=(q_same-q_different)^2/3`.
+
+Accordingly the next architecture is not another scalar correction to the
+peer tower.  It is a geometry-indexed provenance functor: linked and unlinked
+causal branches carry different archive fibers and must be compared on their
+common completed boundary.  See
+`endpoint_kernel_provenance_support_closure_no_go.md` and
+`support_endpoint_kernel_provenance_tower_realization_gate_result.md`.
+
+The minimal geometry-fibered repair now passes.  Add a common future cap to
+the linked and peer interiors and impose zero internal divergence on oriented
+`F3` edge flows.  Both bulk spaces cover the same `A4` boundary; the peer has
+an `F3^3` cycle torsor of 27 fillings per boundary, whereas the linked bulk has
+one.  Uniform-fiber coisometries compare their common invariant sectors while
+an exact Fourier basis retains all 26 nontrivial peer cycle modes.
+
+For endpoint types `a,b`, the direct sum with amplitudes
+`sqrt(1-p(a,b))` and `sqrt(p(a,b))` is normalized.  A complete two-outcome cap
+rotation makes the comparison unitary and supports a nonzero gauge-invariant
+geometry cross term without postselection.  Disjoint copies commute and Bell
+spectators cancel.  This closes one local linked/peer decision, not the full
+multi-junction law.  See
+`geometry_fibered_incidence_provenance_junction_theorem.md` and
+`support_geometry_fibered_incidence_provenance_junction_gate_result.md`.
+
+The first overlapping composition square now gives an exact answer.  Glue
+two cells along their common source and cap but no edge.  Their disconnected
+intersection has Mayer--Vietoris dimension one.  In the peer/peer,
+peer/linked, linked/peer, and linked/linked sectors, the local/global cycle
+dimensions are `6/7`, `3/4`, `3/4`, and `0/1`.  Thus a no-seam tensor product
+misses an exact factor three of the scalar conserved-flow archive in every
+geometry branch.  Boundary contraction can hide this failure, so the
+cap-only square is not a sufficient pseudonaturality test.
+
+Every merged boundary label has exactly three compatible pairs of local
+source/cap flow allocations.  Retaining this already-present `F3` allocation
+seam supplies all three missing cosets and is both necessary and sufficient;
+it is not a new primitive datum.  The full `F3^2` decoration therefore retains
+the
+corresponding nine-state doubled seam, exactly in line with the earlier
+Mayer--Vietoris and pointed-double ledgers.  The seam is branch independent,
+so it changes neither normalized endpoint probabilities nor Bell spectator
+odds.  The architecture has therefore passed its first full-archive overlap
+composition gate, conditional on the existing Gauss/counting bridge.
+See `overlapping_geometry_junction_seam_composition_theorem.md` and
+`support_overlapping_geometry_junction_seam_composition_gate_result.md`.
+
+The three-cell associator now passes as well.  The union has a two-dimensional
+scalar seam in every one of its eight peer/linked branches.  Each of its 2,187
+merged boundaries has nine local allocation triples.  The seam trees adapted
+to `((UV)W)` and `(U(VW))` differ by the same determinant-one `GL(2,3)` matrix,
+and all 19,683 allocation comparisons satisfy exact roundtrip and strict
+three-chart cocycle identities.  This affine permutation retains the entire
+Fourier archive: eight nontrivial scalar modes, or 80 on the 81-state full
+`F3^2` seam.  It also leaves all three endpoint probabilities normalized.
+
+Thus parenthesization is chart choice, not a new dynamics, phase, or register.
+The archive is pseudonaturally associative with a strict chart cocycle, not
+literally strict in one fixed coordinate basis.
+See
+`three_geometry_junction_seam_associator_theorem.md` and
+`support_three_geometry_junction_seam_associator_gate_result.md`.
+
+The four-cell pentagon now closes.  Each of the five binary trees constructs
+its own rank-three seam basis and independently completes the global incidence
+archive in all sixteen peer/linked branches.  Every merged scalar boundary
+has 27 allocation states.  The five tree changes are `GL(3,3)` permutations;
+the long and short Stasheff routes agree exactly on all seam coordinates, and
+all five-chart cocycles close.  The full `F3^2` seam preserves all 728
+nontrivial modes of its 729-state archive, while four endpoint decisions stay
+normalized.
+
+This is the canonical phase-free incidence pentagon.  It requires no new
+register but does not forbid or select a separate quantum comparison
+3-cocycle.  The next obligation is arbitrary-cover coherence or, first, an
+all-rank theorem for the common-source/cap carrier—not another local scalar
+normalization.  See `four_geometry_junction_seam_pentagon_theorem.md` and
+`support_four_geometry_junction_seam_pentagon_gate_result.md`.
+
+The entire common-interface family now closes analytically.  For `n`
+edge-disjoint connected cells sharing only source and cap, the seam dimension
+is `n-1`, every merged boundary has `3^(n-1)` allocations, and every ordered
+binary tree is an affine coordinate chart obtained from left-subtree source
+totals.  Recursive decoding proves the strict chart-groupoid law, so every
+associahedron commutes.  Source-to-cap paths realize every chart as an actual
+incidence-cycle complement, not merely a label convention.  The census through
+`n=7` checks 196 trees and all 252 peer/linked branches with zero failures.
+
+No larger-rank test on this same carrier is informative now.  The next useful
+gate must change the nerve: unequal pairwise overlaps, a nontrivial triple
+intersection, or a genuine overlap cycle.  See
+`all_n_common_interface_geometry_junction_functor_theorem.md` and
+`support_all_n_common_interface_geometry_junction_functor_gate_result.md`.
+
+The first genuine overlap cycle now gives the expected correction.  Three
+connected cells arranged on a triangle nerve have three disconnected
+two-vertex pairwise interfaces and empty triple intersection.  In every one
+of the eight peer/linked branches, the global incidence-cycle rank is four
+above the sum of local ranks.  The original pairwise seam cycles supply only
+three of those dimensions.  An explicit path lift of the unique triangle-
+nerve `H1` class supplies the fourth and completes the global archive.
+
+This is also visible before choosing bulk cycles.  Every one of 243 conserved
+global boundary labels admits 81 compatible local allocation triples.  The
+three original pairwise reads distinguish only 27 classes, with a uniform
+threefold ambiguity.  One additional nerve coordinate gives a bijection.
+Each of the three iterated-gluing orders instead sees one seam at its first
+step and three at its second, because the composite intersection with the
+last cell has four components.  Those three complete charts are affine
+`GL(4,3)` transforms and satisfy the strict cocycle on all 19,683 allocations.
+
+So the failure is precise and the repair is conservative: original pairwise
+seams are not a complete descent ledger on cyclic covers, but the full local
+boundary allocation already contains the missing information.  Recompute
+composite intersections or retain an equivalent derived Cech/chain ledger.
+No new primitive register or incidence-sector phase is needed.  The scalar
+archive deficit is a factor three; for `F3^2` it is a factor nine.  Arbitrary
+nerves, higher Cech degrees and nonempty triple intersections remain open.
+See `triangle_nerve_geometry_junction_cech_theorem.md` and
+`support_triangle_nerve_geometry_junction_cech_gate_result.md`.
+
+The nonempty-triple control now confirms that this extra coordinate is truly
+topological rather than an artifact of arranging three cells in a picture.
+Give all three pairwise interfaces one common vertex.  The nerve now contains
+its triangular 2-simplex.  In every peer/linked branch, the seam quotient
+drops from four dimensions to three, and the three pairwise seams already
+complete the global incidence archive.  The lifted edge loop is still a
+closed flow, but it lies in the pairwise-plus-local span: the filled face kills
+its `H1` class.
+
+At the boundary level, 27 global labels each have exactly 27 compatible local
+allocations, and the three pairwise reads are bijective.  All three gluing
+orders are affine `GL(3,3)` charts satisfying the strict cocycle on all 729
+rows.  Iteratively this is `1+2=3`: after the first pair is glued, the
+composite intersection with the last cell has three components because its
+two interfaces meet at the triple point.
+
+The empty/filled pair therefore establishes the first genuine Čech-boundary
+relation in the geometry-junction archive.  Empty triangle: one extra scalar
+nerve trit.  Filled triangle: that trit is redundant.  For `F3^2`, the archive
+shrinks by an exact factor nine.  This supports the derived Čech/chain ledger,
+but does not yet prove arbitrary-cover descent or physical gauge flatness.
+See `filled_triangle_geometry_junction_cech_boundary_theorem.md` and
+`support_filled_triangle_geometry_junction_cech_boundary_gate_result.md`.
+
+These examples now collapse into a general theorem.  For every finite
+connected union of connected edge-disjoint cells with vertex-only overlaps,
+build the bipartite incidence multinerve `K`: cells on one side, shared global
+vertices on the other, and one edge per membership.  Then
+
+```text
+H1(global)/direct_sum H1(local cells) = H1(K).
+```
+
+The proof is the conserved-flow ledger itself.  Once local cycles are
+quotiented, each cell contributes only a zero-sum divergence allocation on
+its shared vertices.  Global merging sets the sum at each shared vertex to
+zero.  Those two constraint families are exactly the incidence equations for
+a cycle flow on `K`.  Thus the seam is not an added register: it is the kernel
+already implicit in compatible local boundary allocations.
+
+For a connected cover the dimension is
+
+```text
+sum_v (number of cells containing v - 1) - number of cells + 1.
+```
+
+This formula recovers the two-cell seam, the `n-1` common-interface family,
+the four-trit empty triangle and the three-trit filled triangle.  It also
+explains why the ordinary nerve is inadequate: it forgets multiplicity and
+disconnected components of overlaps.
+
+The census exhausts 1,167 connected cover patterns through four cells/four
+shared vertices, 18,872 tree/cycle cell branches and 50,126 insertion orders,
+then checks structured families through seven cells.  Every multinerve basis
+lifts and every Mayer–Vietoris order agrees.  This closes finite kinematic
+descent for the declared vertex-overlap category.  Shared edges require a
+full Čech–cellular total complex; quantum phases and dynamics remain separate.
+See `general_vertex_overlap_incidence_multinerve_theorem.md` and
+`support_general_vertex_overlap_incidence_multinerve_gate_result.md`.
+
+The first shared-edge extension now closes the complete two-cell graph-cover
+problem.  For overlap subgraph `I=U intersection V`, local archives do not
+embed as a literal direct sum: a cycle in `I` appears in both cells and must be
+identified.  Simultaneously, disconnected components of `I` still create
+relative allocation seams.  The exact statement is
+
+```text
+0 -> H1(I) -> H1(U) direct_sum H1(V) -> H1(U union V)
+  -> reduced_H0(I) -> 0.
+```
+
+Thus `H1(I)` is the local-record relation space and `reduced_H0(I)` is the new
+seam space.  The associated mapping cone has `C1(I)` in total degree two and
+`C0(I)` in total degree one.  It adds relative overlap allocations, identifies
+the two shared-edge copies, and quotients the boundary directions induced by
+those edges.
+
+This makes C41's boundary exact.  Its vertex multinerve predicts `|V(I)|-1`
+directions; shared edges remove `|V(I)|-c(I)`, leaving the correct `c(I)-1`.
+The test exhausts 1,099 labeled overlap graphs and 4,396 local geometry
+branches with zero failures.  Connected shared trees add no seam, disconnected
+components add seams, and shared cycles impose local relations.
+
+The mapping-cone terms are existing intersection chains, not new decoration.
+The remaining kinematic frontier is three-or-more-cell shared-chain descent,
+where pairwise and higher intersections populate the full Čech–cellular total
+complex.  See `two_cell_shared_edge_cech_mapping_cone_theorem.md` and
+`support_two_cell_shared_edge_cech_mapping_cone_gate_result.md`.
+
+That multi-cell frontier now closes at graph-chain level.  For any finite
+subgraph cover, put the cellular chains of every `(p+1)`-fold intersection in
+Čech degree `p` and use
+
+```text
+d=partial_cellular+(-1)^q partial_Cech.
+```
+
+The augmented total complex is quasi-isomorphic to the union graph.  Each
+individual global vertex or edge proves the statement: the cells containing
+it form a nonempty simplex, whose augmented Čech chain complex is exact.
+
+The first nontrivial three-cell realization makes the higher columns
+operational.  Triple `C0` imposes the relation among three pairwise seam
+ledgers.  Triple `C1` imposes the relation among three pairwise shared-edge
+identifications.  Pairwise mapping cones alone overcount `H1` in 467 of 515
+overlap configurations; omitting triple `C1` leaves spurious `H2` in 98.
+With all columns retained, 4,120 private-cycle branches reproduce global
+`H1` and have zero higher homology defects.
+
+Thus finite graph-chain descent is complete: local cycles, seams, shared-edge
+relations, and all higher-overlap coherences are different degrees of one
+canonical total complex.  There is no residual freedom to invent additional
+seam decorations.  The remaining bridge is physical rather than homological:
+derive which completed-region cover and comparison amplitudes the CST growth
+law actually supplies.  See
+`finite_graph_cover_cech_cellular_total_complex_theorem.md` and
+`support_three_cell_shared_chain_cech_total_complex_gate_result.md`.
 
 The canonical integrated specification is
 `minimal_cst_quantum_cosmology_model.md`.  Its prediction ledger distinguishes

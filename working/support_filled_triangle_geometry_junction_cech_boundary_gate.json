@@ -1,0 +1,822 @@
+{
+  "gate": "filled-triangle geometry-junction Cech-boundary composition",
+  "verdict": "THE NONEMPTY TRIPLE OVERLAP FILLS THE TRIANGLE NERVE AND KILLS THE EXTRA NERVE-CYCLE TRIT: THE THREE ORIGINAL PAIRWISE SEAMS NOW RECONSTRUCT THE FULL ARCHIVE, AND ALL GLUING ORDERS CLOSE EXACTLY",
+  "declared_inputs": [
+    "oriented F3 edge flows",
+    "internal Gauss neutrality",
+    "three connected edge-disjoint C34-like cells",
+    "three two-component pairwise overlaps sharing one triple-overlap vertex",
+    "counting metric and D41 endpoint kernel"
+  ],
+  "cover": {
+    "pairwise_intersections": {
+      "UV": [
+        0,
+        1
+      ],
+      "VW": [
+        0,
+        2
+      ],
+      "WU": [
+        0,
+        3
+      ]
+    },
+    "triple_intersection": [
+      0
+    ],
+    "pairwise_component_counts": [
+      2,
+      2,
+      2
+    ],
+    "triple_component_count": 1,
+    "nerve_vertices": 3,
+    "nerve_edges": 3,
+    "nerve_faces": 1,
+    "nerve_H1_rank": 0,
+    "pairwise_reduced_H0_dimension": 3,
+    "total_derived_seam_dimension": 3,
+    "iterated_Mayer_Vietoris_dimensions": {
+      "first_pair": 1,
+      "composite_intersection_components": 3,
+      "second_gluing": 2,
+      "total": 3
+    }
+  },
+  "geometry_branch_incidence_census": [
+    {
+      "geometry_branch": "peer/peer/peer",
+      "edge_count": 18,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 2,
+        "V": 2,
+        "W": 2
+      },
+      "local_cycle_rank": 6,
+      "global_cycle_dimension": 9,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "peer/peer/linked",
+      "edge_count": 16,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 2,
+        "V": 2,
+        "W": 0
+      },
+      "local_cycle_rank": 4,
+      "global_cycle_dimension": 7,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            9
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            9,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "peer/linked/peer",
+      "edge_count": 16,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 2,
+        "V": 0,
+        "W": 2
+      },
+      "local_cycle_rank": 4,
+      "global_cycle_dimension": 7,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            7
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            7,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "peer/linked/linked",
+      "edge_count": 14,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 2,
+        "V": 0,
+        "W": 0
+      },
+      "local_cycle_rank": 2,
+      "global_cycle_dimension": 5,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            7
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            7,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            9
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            9,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/peer/peer",
+      "edge_count": 16,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 2,
+        "W": 2
+      },
+      "local_cycle_rank": 4,
+      "global_cycle_dimension": 7,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/peer/linked",
+      "edge_count": 14,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 2,
+        "W": 0
+      },
+      "local_cycle_rank": 2,
+      "global_cycle_dimension": 5,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            9
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            9,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/linked/peer",
+      "edge_count": 14,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 0,
+        "W": 2
+      },
+      "local_cycle_rank": 2,
+      "global_cycle_dimension": 5,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            7
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            7,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "geometry_branch": "linked/linked/linked",
+      "edge_count": 12,
+      "component_count": 1,
+      "incidence_rank": 9,
+      "internal_rank": 6,
+      "boundary_image_dimension": 3,
+      "local_cycle_dimensions": {
+        "U": 0,
+        "V": 0,
+        "W": 0
+      },
+      "local_cycle_rank": 0,
+      "global_cycle_dimension": 3,
+      "global_minus_local_dimension": 3,
+      "pairwise_seam_rank_mod_local": 3,
+      "pairwise_completion_deficit": 0,
+      "filled_boundary_extra_rank": 0,
+      "filled_boundary_has_zero_divergence": true,
+      "filled_boundary_pair_coefficients_mod_local": [
+        2,
+        2,
+        2
+      ],
+      "filled_boundary_support": [
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            5,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            6,
+            7
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            7,
+            2
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            2,
+            8
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            8,
+            9
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            9,
+            3
+          ],
+          "coefficient": 2
+        }
+      ]
+    }
+  ],
+  "boundary_allocation_and_chart_census": {
+    "global_boundary_label_count": 27,
+    "allocation_counts": [
+      27
+    ],
+    "total_compatible_allocation_rows": 729,
+    "original_pairwise_read_image_sizes": [
+      27
+    ],
+    "original_pairwise_read_fiber_sizes": [
+      1
+    ],
+    "hierarchical_chart_reads": {
+      "(UV)W": [
+        "U1",
+        "W2",
+        "W3"
+      ],
+      "U(VW)": [
+        "V2",
+        "U1",
+        "U3"
+      ],
+      "(WU)V": [
+        "W3",
+        "V1",
+        "V2"
+      ]
+    },
+    "hierarchical_chart_bijection_failures": 0,
+    "transition_audits": [
+      {
+        "source": "(UV)W",
+        "target": "U(VW)",
+        "rank": 3,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "(UV)W",
+        "target": "(WU)V",
+        "rank": 3,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "U(VW)",
+        "target": "(UV)W",
+        "rank": 3,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "U(VW)",
+        "target": "(WU)V",
+        "rank": 3,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "(WU)V",
+        "target": "(UV)W",
+        "rank": 3,
+        "formula_failures_on_zero_fiber": 0
+      },
+      {
+        "source": "(WU)V",
+        "target": "U(VW)",
+        "rank": 3,
+        "formula_failures_on_zero_fiber": 0
+      }
+    ],
+    "strict_chart_cocycle_failures": 0
+  },
+  "scalar_F3_archive": {
+    "seam_dimension": 3,
+    "seam_cardinality": 27,
+    "nontrivial_Fourier_modes": 26,
+    "empty_triple_control_cardinality": 81,
+    "filled_to_empty_ratio": "1/3"
+  },
+  "full_F3_squared_archive": {
+    "group": "F3^2",
+    "seam_dimension_over_F3": 6,
+    "seam_cardinality": 729,
+    "nontrivial_Fourier_modes": 728,
+    "empty_triple_control_cardinality": 6561,
+    "filled_to_empty_ratio": "1/9"
+  },
+  "endpoint_normalization": {
+    "endpoint_type_sextuples": 729,
+    "weighted_geometry_branches": 5832,
+    "maximum_normalization_residual": "0"
+  },
+  "interpretation": {
+    "control_result": "adding the common triple-overlap vertex reduces the seam quotient from four to three dimensions exactly",
+    "Cech_boundary": "the triangle is now a 2-simplex, so its oriented edge cycle is a simplicial boundary and represents zero in nerve H1",
+    "incidence_realization": "the lifted triangle-boundary flow is a linear combination of the three pairwise seam cycles modulo embedded local cycles in every geometry branch",
+    "allocation_realization": "the three pairwise boundary-allocation reads are bijective on every 27-state fiber; no fourth coordinate survives",
+    "composition": "every first gluing contributes one seam and the composite intersection with the third cell has three components, contributing two more; all parenthesizations give 1+2=3",
+    "scope": "exact finite filled-triangle control; it supports the derived Cech ledger but is not a general higher-descent or quantum-flatness theorem"
+  },
+  "tests": {
+    "prior_empty_triple_triangle_nerve_certificate_passes": true,
+    "prior_all_rank_seam_functor_certificate_passes": true,
+    "three_pairwise_intersections_have_two_components_each": true,
+    "one_nonempty_triple_intersection_fills_the_nerve": true,
+    "filled_nerve_has_zero_H1": true,
+    "iterated_Mayer_Vietoris_predicts_three_scalar_seams": true,
+    "all_eight_geometry_unions_are_connected": true,
+    "all_eight_geometry_unions_have_full_incidence_rank_nine": true,
+    "all_eight_boundary_images_have_dimension_three": true,
+    "global_minus_local_cycle_dimension_is_three_everywhere": true,
+    "three_pairwise_seams_complete_every_global_cycle_space": true,
+    "apparent_triangle_boundary_is_closed_everywhere": true,
+    "filled_triangle_boundary_adds_no_quotient_rank": true,
+    "filled_triangle_boundary_is_pairwise_dependent_mod_local_cycles": true,
+    "there_are_exactly_27_global_boundary_labels": true,
+    "every_global_boundary_has_exactly_27_local_allocations": true,
+    "allocation_census_contains_exactly_729_rows": true,
+    "three_original_pairwise_reads_are_now_bijective": true,
+    "all_three_iterated_gluing_charts_are_bijective": true,
+    "all_chart_transitions_are_GL3_on_zero_fiber": true,
+    "all_three_parenthesizations_obey_strict_chart_cocycle": true,
+    "triple_overlap_removes_exactly_one_scalar_trit_vs_empty_control": true,
+    "triple_overlap_removes_exactly_two_F3_trits_for_full_decoration": true,
+    "endpoint_geometry_weights_remain_exactly_normalized": true,
+    "no_new_phase_or_register_is_required": true,
+    "arbitrary_higher_Cech_descent_is_not_claimed": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytical_test_first": "CLEAN: inclusion-exclusion predicts exact rank three",
+    "observable_well_defined": "CLEAN: incidence quotient and allocation bijectivity",
+    "smuggled_assumptions": "CLEAN: one triple-overlap vertex is declared",
+    "physical_vs_artifact": "CLEAN: every branch and gluing order is checked",
+    "effect_size": "CLEAN: one exact scalar trit removed",
+    "simplest_alternative": "CLEAN: the prior nerve lift is tested for dependence",
+    "falsifiability": "CLEAN: any fourth rank or pair-read ambiguity rejects"
+  }
+}

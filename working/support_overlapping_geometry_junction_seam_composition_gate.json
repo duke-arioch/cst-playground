@@ -1,0 +1,473 @@
+{
+  "gate": "overlapping geometry-junction seam composition",
+  "verdict": "NO-SEAM FULL-ARCHIVE COMPOSITION FAILS BY AN EXACT FACTOR 3 PER F3 CHARACTER; RETAINING THE MAYER-VIETORIS BOUNDARY-ALLOCATION SEAM IS NECESSARY AND SUFFICIENT, WITH NO NEW PRIMITIVE REGISTER",
+  "declared_inputs": [
+    "oriented F3 edge flows",
+    "internal Gauss neutrality",
+    "counting metric and uniform fiber vacuum",
+    "two C34 cells sharing source and cap but no edge",
+    "D41 endpoint geometry weights"
+  ],
+  "cover_components": {
+    "c_intersection": 2,
+    "c_U": 1,
+    "c_V": 1,
+    "c_union": 1,
+    "Mayer_Vietoris_seam_dimension": 1
+  },
+  "scalar_F3_composition": [
+    {
+      "geometry_pair": "peer/peer",
+      "left_cycle_dimension": 3,
+      "right_cycle_dimension": 3,
+      "local_tensor_cycle_dimension": 6,
+      "embedded_local_cycle_rank": 6,
+      "global_cycle_dimension": 7,
+      "seam_quotient_dimension": 1,
+      "boundary_image_dimension": 5,
+      "boundary_label_count": 243,
+      "local_tensor_fillings_per_boundary": 729,
+      "global_fillings_per_boundary": 2187,
+      "global_to_local_fiber_ratio": 3,
+      "no_seam_vacuum_overlap_squared": 0.3333333333333333,
+      "one_seam_completion_fillings": 2187,
+      "one_seam_completion_is_dimension_exact": true
+    },
+    {
+      "geometry_pair": "peer/linked",
+      "left_cycle_dimension": 3,
+      "right_cycle_dimension": 0,
+      "local_tensor_cycle_dimension": 3,
+      "embedded_local_cycle_rank": 3,
+      "global_cycle_dimension": 4,
+      "seam_quotient_dimension": 1,
+      "boundary_image_dimension": 5,
+      "boundary_label_count": 243,
+      "local_tensor_fillings_per_boundary": 27,
+      "global_fillings_per_boundary": 81,
+      "global_to_local_fiber_ratio": 3,
+      "no_seam_vacuum_overlap_squared": 0.3333333333333333,
+      "one_seam_completion_fillings": 81,
+      "one_seam_completion_is_dimension_exact": true
+    },
+    {
+      "geometry_pair": "linked/peer",
+      "left_cycle_dimension": 0,
+      "right_cycle_dimension": 3,
+      "local_tensor_cycle_dimension": 3,
+      "embedded_local_cycle_rank": 3,
+      "global_cycle_dimension": 4,
+      "seam_quotient_dimension": 1,
+      "boundary_image_dimension": 5,
+      "boundary_label_count": 243,
+      "local_tensor_fillings_per_boundary": 27,
+      "global_fillings_per_boundary": 81,
+      "global_to_local_fiber_ratio": 3,
+      "no_seam_vacuum_overlap_squared": 0.3333333333333333,
+      "one_seam_completion_fillings": 81,
+      "one_seam_completion_is_dimension_exact": true
+    },
+    {
+      "geometry_pair": "linked/linked",
+      "left_cycle_dimension": 0,
+      "right_cycle_dimension": 0,
+      "local_tensor_cycle_dimension": 0,
+      "embedded_local_cycle_rank": 0,
+      "global_cycle_dimension": 1,
+      "seam_quotient_dimension": 1,
+      "boundary_image_dimension": 5,
+      "boundary_label_count": 243,
+      "local_tensor_fillings_per_boundary": 1,
+      "global_fillings_per_boundary": 3,
+      "global_to_local_fiber_ratio": 3,
+      "no_seam_vacuum_overlap_squared": 0.3333333333333333,
+      "one_seam_completion_fillings": 3,
+      "one_seam_completion_is_dimension_exact": true
+    }
+  ],
+  "seam_complements": {
+    "peer/peer": {
+      "vector": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "support_edges": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            4,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            8,
+            1
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "peer/linked": {
+      "vector": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "support_edges": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            4,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            8,
+            9
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            9,
+            1
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "linked/peer": {
+      "vector": [
+        2,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "support_edges": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            5,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            8,
+            1
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    "linked/linked": {
+      "vector": [
+        2,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "support_edges": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            5,
+            1
+          ],
+          "coefficient": 2
+        },
+        {
+          "edge": [
+            0,
+            8
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            8,
+            9
+          ],
+          "coefficient": 1
+        },
+        {
+          "edge": [
+            9,
+            1
+          ],
+          "coefficient": 1
+        }
+      ]
+    }
+  },
+  "boundary_allocation_seam": {
+    "global_boundary_label_count": 243,
+    "allocation_counts": [
+      3
+    ],
+    "all_allocation_count": 729,
+    "zero_boundary_example": [
+      {
+        "U_boundary": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "V_boundary": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "seam_coordinate": 0
+      },
+      {
+        "U_boundary": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "V_boundary": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "seam_coordinate": 1
+      },
+      {
+        "U_boundary": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "V_boundary": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "seam_coordinate": 2
+      }
+    ],
+    "interpretation": "the seam trit is the retained relative source/cap flow allocation between the two local boundary ledgers"
+  },
+  "full_decoration": {
+    "group": "F3^2",
+    "seam_dimension_over_F3": 2,
+    "seam_register_cardinality": 9,
+    "global_to_local_fiber_ratio": 9,
+    "no_seam_vacuum_overlap_squared": 0.1111111111111111,
+    "nontrivial_seam_Fourier_modes_lost_without_register": 8
+  },
+  "endpoint_probability_audit": {
+    "rows": [
+      {
+        "p_left": 0.17,
+        "p_right": 0.23,
+        "total_probability": 1.0,
+        "residual": 0.0
+      },
+      {
+        "p_left": 0.17,
+        "p_right": 0.5,
+        "total_probability": 0.9999999999999999,
+        "residual": 1.1102230246251565e-16
+      },
+      {
+        "p_left": 0.17,
+        "p_right": 0.79,
+        "total_probability": 0.9999999999999998,
+        "residual": 2.220446049250313e-16
+      },
+      {
+        "p_left": 0.5,
+        "p_right": 0.23,
+        "total_probability": 1.0,
+        "residual": 0.0
+      },
+      {
+        "p_left": 0.5,
+        "p_right": 0.5,
+        "total_probability": 1.0,
+        "residual": 0.0
+      },
+      {
+        "p_left": 0.5,
+        "p_right": 0.79,
+        "total_probability": 1.0,
+        "residual": 0.0
+      },
+      {
+        "p_left": 0.83,
+        "p_right": 0.23,
+        "total_probability": 1.0,
+        "residual": 0.0
+      },
+      {
+        "p_left": 0.83,
+        "p_right": 0.5,
+        "total_probability": 1.0,
+        "residual": 0.0
+      },
+      {
+        "p_left": 0.83,
+        "p_right": 0.79,
+        "total_probability": 1.0,
+        "residual": 0.0
+      }
+    ],
+    "maximum_residual": 2.220446049250313e-16,
+    "interpretation": "the normalized seam ket is a branch-independent spectator, so it changes no linked/peer probability"
+  },
+  "interpretation": {
+    "boundary_only": "both constructions can evaluate to the same boundary ket, so scalar cap tests alone do not see the missing archive sectors",
+    "full_archive_without_seam": "merging the two local source/cap boundary ledgers and discarding their relative allocation selects one of three scalar seam cosets and cannot reconstruct the glued conserved-flow fiber",
+    "full_archive_with_seam": "retaining the already-present local boundary allocation sigma in F3 indexes all three cosets and makes local-cycle-plus-seam dimension equal global cycle dimension; no new independent physical datum is required",
+    "associativity": "addition of the named local cycle coordinates and seam quotient is associative; no further register is needed for this two-cell square",
+    "scope": "exact finite overlap certificate conditional on the C34 Gauss/counting bridge, not yet a three-cell associator, four-cell pentagon, or arbitrary-cover geometry functor"
+  },
+  "tests": {
+    "prior_C34_one_junction_certificate_passes": true,
+    "prior_D38_Mayer_Vietoris_certificate_passes": true,
+    "overlap_has_two_components_while_cells_and_union_are_connected": true,
+    "Mayer_Vietoris_predicts_one_scalar_seam_trit": true,
+    "all_geometry_pairs_have_common_243_label_boundary_image": true,
+    "peer_peer_global_cycle_dimension_is_seven": true,
+    "mixed_global_cycle_dimensions_are_four": true,
+    "linked_linked_global_cycle_dimension_is_one": true,
+    "embedded_local_cycles_are_independent": true,
+    "global_minus_local_cycle_dimension_is_one_everywhere": true,
+    "no_seam_archive_is_short_by_exact_factor_three": true,
+    "one_scalar_seam_register_completes_every_fiber": true,
+    "no_seam_vacuum_overlap_squared_is_one_third": true,
+    "seam_Fourier_archive_has_two_nontrivial_scalar_modes": true,
+    "full_F3_squared_decoration_requires_nine_state_seam": true,
+    "full_F3_squared_no_seam_overlap_squared_is_one_ninth": true,
+    "endpoint_geometry_probabilities_remain_normalized": true,
+    "seam_is_geometry_branch_independent": true,
+    "named_seam_complement_exists_for_every_geometry_pair": true,
+    "every_merged_boundary_has_exactly_three_local_allocations": true,
+    "allocation_coordinate_takes_all_three_F3_values": true,
+    "retaining_local_boundary_allocation_supplies_the_seam_without_new_primitive_data": true,
+    "full_archive_pseudonaturality_fails_without_seam": true,
+    "full_archive_pseudonaturality_is_dimensionally_restored_with_seam": true,
+    "boundary_only_evaluation_can_hide_the_archive_deficit": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytical_test_first": "CLEAN: exact modular ranks replace simulation",
+    "observable_well_defined": "CLEAN: boundary flow, cycle fiber, and seam quotient are gauge-invariant linear data",
+    "smuggled_assumptions": "CLEAN: Gauss neutrality, counting metric, endpoint weights, and cover are declared",
+    "physical_vs_artifact": "CLEAN: the factor-three defect is a cover invariant",
+    "effect_size": "CLEAN: exact order-one dimension ratio",
+    "simplest_alternative": "CLEAN: Mayer-Vietoris is tested directly",
+    "falsifiability": "CLEAN: equal no-seam ranks or failed seam completion would refute the claim"
+  }
+}

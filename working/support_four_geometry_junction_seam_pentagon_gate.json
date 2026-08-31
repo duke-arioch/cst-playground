@@ -1,0 +1,488 @@
+{
+  "gate": "four geometry-junction seam pentagon",
+  "verdict": "THE FOUR-CELL INCIDENCE-SEAM PENTAGON COMMUTES EXACTLY: ALL FIVE PARENTHESIZATIONS ARE AFFINE GL(3,3) CHARTS ON ONE RETAINED THREE-TRIT SCALAR SEAM ARCHIVE",
+  "declared_inputs": [
+    "four C34 cells sharing source and cap but no edge",
+    "oriented F3 incidence flows with internal Gauss neutrality",
+    "counting metric",
+    "retained C35/C36 boundary-allocation seams and chart maps",
+    "D41 symmetric endpoint kernel"
+  ],
+  "pentagon": {
+    "parenthesizations": [
+      "P0_(((UV)W)X)",
+      "P1_((U(VW))X)",
+      "P2_(U((VW)X))",
+      "P3_(U(V(WX)))",
+      "P4_((UV)(WX))"
+    ],
+    "long_path": [
+      [
+        "P0_(((UV)W)X)",
+        "P1_((U(VW))X)"
+      ],
+      [
+        "P1_((U(VW))X)",
+        "P2_(U((VW)X))"
+      ],
+      [
+        "P2_(U((VW)X))",
+        "P3_(U(V(WX)))"
+      ]
+    ],
+    "short_path": [
+      [
+        "P0_(((UV)W)X)",
+        "P4_((UV)(WX))"
+      ],
+      [
+        "P4_((UV)(WX))",
+        "P3_(U(V(WX)))"
+      ]
+    ],
+    "pentagon_edge_maps": [
+      {
+        "edge": "P0_(((UV)W)X) -> P1_((U(VW))X)",
+        "matrix": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "translation_per_Q": [
+          0,
+          0,
+          0
+        ],
+        "determinant_mod3": 2,
+        "affine_formula_failures": 0,
+        "permutation_failures": 0
+      },
+      {
+        "edge": "P1_((U(VW))X) -> P2_(U((VW)X))",
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "translation_per_Q": [
+          0,
+          0,
+          0
+        ],
+        "determinant_mod3": 2,
+        "affine_formula_failures": 0,
+        "permutation_failures": 0
+      },
+      {
+        "edge": "P2_(U((VW)X)) -> P3_(U(V(WX)))",
+        "matrix": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "translation_per_Q": [
+          0,
+          0,
+          0
+        ],
+        "determinant_mod3": 2,
+        "affine_formula_failures": 0,
+        "permutation_failures": 0
+      },
+      {
+        "edge": "P0_(((UV)W)X) -> P4_((UV)(WX))",
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "translation_per_Q": [
+          0,
+          0,
+          0
+        ],
+        "determinant_mod3": 2,
+        "affine_formula_failures": 0,
+        "permutation_failures": 0
+      },
+      {
+        "edge": "P4_((UV)(WX)) -> P3_(U(V(WX)))",
+        "matrix": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "translation_per_Q": [
+          0,
+          0,
+          0
+        ],
+        "determinant_mod3": 1,
+        "affine_formula_failures": 0,
+        "permutation_failures": 0
+      }
+    ],
+    "pentagon_route_failures": 0,
+    "all_five_chart_cocycle_failures": 0,
+    "scalar_seam_states": 27,
+    "scalar_nontrivial_Fourier_modes_retained": 26,
+    "full_F3_squared_seam_states": 729,
+    "full_F3_squared_nontrivial_Fourier_modes_retained": 728,
+    "uniform_seam_vacuum_invariant": true
+  },
+  "geometry_branches": [
+    {
+      "geometry_branch": "peer/peer/peer/peer",
+      "edge_count": 32,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 12,
+      "global_cycle_dimension": 15,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/peer/peer/linked",
+      "edge_count": 29,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 9,
+      "global_cycle_dimension": 12,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/peer/linked/peer",
+      "edge_count": 29,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 9,
+      "global_cycle_dimension": 12,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/peer/linked/linked",
+      "edge_count": 26,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 6,
+      "global_cycle_dimension": 9,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/linked/peer/peer",
+      "edge_count": 29,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 9,
+      "global_cycle_dimension": 12,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/linked/peer/linked",
+      "edge_count": 26,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 6,
+      "global_cycle_dimension": 9,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/linked/linked/peer",
+      "edge_count": 26,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 6,
+      "global_cycle_dimension": 9,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "peer/linked/linked/linked",
+      "edge_count": 23,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 3,
+      "global_cycle_dimension": 6,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/peer/peer/peer",
+      "edge_count": 29,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 9,
+      "global_cycle_dimension": 12,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/peer/peer/linked",
+      "edge_count": 26,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 6,
+      "global_cycle_dimension": 9,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/peer/linked/peer",
+      "edge_count": 26,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 6,
+      "global_cycle_dimension": 9,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/peer/linked/linked",
+      "edge_count": 23,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 3,
+      "global_cycle_dimension": 6,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/linked/peer/peer",
+      "edge_count": 26,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 6,
+      "global_cycle_dimension": 9,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/linked/peer/linked",
+      "edge_count": 23,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 3,
+      "global_cycle_dimension": 6,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/linked/linked/peer",
+      "edge_count": 23,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 3,
+      "global_cycle_dimension": 6,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    },
+    {
+      "geometry_branch": "linked/linked/linked/linked",
+      "edge_count": 20,
+      "component_count": 1,
+      "incidence_rank": 17,
+      "internal_constraint_rank": 8,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683,
+      "local_cycle_dimension": 0,
+      "global_cycle_dimension": 3,
+      "seam_quotient_dimension": 3,
+      "tree_seam_basis_rank_failures": 0,
+      "tree_global_completion_failures": 0,
+      "pentagon_edge_flow_failures": 0
+    }
+  ],
+  "boundary_allocation_audit": {
+    "global_boundary_label_count": 19683,
+    "allocation_counts": [
+      27
+    ],
+    "total_boundary_allocations": 531441,
+    "cap_conservation_failures": 0
+  },
+  "endpoint_probability_audit": {
+    "endpoint_type_quadruples": 6561,
+    "geometry_probability_branches": 104976,
+    "maximum_normalization_residual": "0"
+  },
+  "interpretation": {
+    "pentagon": "the long and short Stasheff routes are identical permutations of the complete 27-state scalar seam archive",
+    "archive": "all five tree charts independently span the three-dimensional quotient and preserve every seam Fourier mode",
+    "phase_scope": "the incidence seam sector needs no phase; this does not exclude or select a separate quantum comparison 3-cocycle",
+    "scope": "exact finite common-source/cap four-cell carrier; arbitrary cover nerves and the all-causet geometry functor remain open"
+  },
+  "tests": {
+    "prior_three_cell_associator_certificate_passes": true,
+    "all_five_binary_parenthesizations_are_present": true,
+    "all_sixteen_peer_linked_geometry_branches_checked": true,
+    "every_four_cell_union_is_connected": true,
+    "all_branches_have_common_19683_label_scalar_boundary": true,
+    "global_cycle_rank_exceeds_local_sum_by_three_everywhere": true,
+    "every_parenthesization_independently_has_rank_three_seam_basis": true,
+    "every_parenthesization_independently_completes_global_archive": true,
+    "all_five_edge_maps_match_actual_incidence_seam_flows": true,
+    "every_merged_boundary_has_twenty_seven_local_allocations": true,
+    "all_531441_boundary_allocations_are_conserved": true,
+    "every_pentagon_edge_is_affine_GL33": true,
+    "every_pentagon_edge_is_a_27_state_permutation_unitary": true,
+    "long_and_short_pentagon_routes_agree_exactly": true,
+    "all_five_tree_charts_obey_strict_cocycle": true,
+    "all_twenty_six_nontrivial_scalar_Fourier_modes_are_retained": true,
+    "uniform_scalar_seam_vacuum_is_pentagon_invariant": true,
+    "full_F3_squared_archive_retains_all_728_nontrivial_modes": true,
+    "four_endpoint_geometry_decisions_remain_normalized": true,
+    "no_phase_is_required_in_the_incidence_seam_sector": true,
+    "separate_quantum_associator_phase_freedom_is_not_claimed_absent": true,
+    "arbitrary_cover_functoriality_is_not_promoted": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytical_test_first": "CLEAN: exact modular ranks and finite affine maps",
+    "observable_well_defined": "CLEAN: complete incidence-flow archive and seam Fourier modes",
+    "smuggled_assumptions": "CLEAN: Gauss/counting/kernel declared; no phase added",
+    "physical_vs_artifact": "CLEAN: every tree basis independently completes all sixteen geometry branches",
+    "effect_size": "CLEAN: exact pentagon defect",
+    "simplest_alternative": "CLEAN: five charts on one allocation torsor",
+    "falsifiability": "CLEAN: singular edge, incomplete basis, lost mode, or unequal routes would reject"
+  }
+}

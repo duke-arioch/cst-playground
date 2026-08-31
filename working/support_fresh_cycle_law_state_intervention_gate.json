@@ -1,0 +1,75 @@
+{
+  "gate": "fresh-cycle law/state/intervention discriminator",
+  "topology": {
+    "before_cycle_rank": 0,
+    "after_cycle_rank": 2,
+    "fresh_cycle_rank_jump": 2,
+    "fresh_F3_holonomy_cardinality": 9
+  },
+  "causal_copy_and_transport": {
+    "fresh_holonomy_dimension": 9,
+    "closure_copy_information_nats": 2.1972245773362196,
+    "expected_full_record_information_nats": 2.1972245773362196,
+    "source_offdiagonal_before_copy": 0.1111111111111111,
+    "source_offdiagonal_after_reader_trace": 0.0,
+    "maximum_h_blind_information_from_independent_cut_nats": 2.8833837392514493e-16,
+    "maximum_h_blind_information_after_complete_archive_reset_nats": 3.472627419797436e-16,
+    "maximum_data_processing_increase_nats": 0.0,
+    "accessible_latent_information_before_reset_nats": 2.1972245773362196,
+    "accessible_latent_information_after_reset_nats": -2.2204460492503136e-16
+  },
+  "projective_global_Omega": {
+    "maximum_depth": 5,
+    "product_diagonal_support_at_maximum_depth": 59049,
+    "common_latent_support_at_maximum_depth": 9,
+    "product_projective_residual": 2.168404344971009e-19,
+    "common_latent_projective_residual": 0.0,
+    "product_exchange_residual": 0.0,
+    "common_latent_exchange_residual": 0.0,
+    "tested_affine_F3_generators": 5,
+    "product_simultaneous_affine_F3_residual": 0.0,
+    "common_latent_simultaneous_affine_F3_residual": 0.0,
+    "passive_pair_information_nats": 2.1972245773362196,
+    "passive_pair_matches_closure_copy_classical_joint": true,
+    "pair_information_before_current_archive_reset_nats": 2.1972245773362196,
+    "pair_information_after_current_archive_reset_nats": 2.1972245773362196,
+    "current_archive_reset_pair_residual": 0.0,
+    "surgical_do_R_zero_information_nats": -2.2204460492503136e-16,
+    "surgical_do_R_zero_h_marginal_TV_from_uniform": 0.0,
+    "boundary_condition_R_zero_h_marginal_TV_from_uniform": 0.888888888888889
+  },
+  "tests": {
+    "theta_top_birth_is_a_genuinely_fresh_rank_two_cycle_closure": true,
+    "closure_copy_publishes_the_full_fresh_holonomy": true,
+    "closure_copy_dephases_the_coherent_source_when_reader_is_traced": true,
+    "causally_prepared_independent_cut_cannot_publish_through_h_blind_reads": true,
+    "preexisting_accessible_latent_is_transport_and_complete_reset_removes_it": true,
+    "product_and_common_latent_global_Omega_towers_are_projectively_consistent": true,
+    "global_Omega_towers_are_exchangeable_and_simultaneously_label_covariant": true,
+    "passive_global_Omega_can_match_the_closure_copy_record_statistics": true,
+    "resetting_only_the_current_archive_does_not_break_a_direct_future_Omega_correlation": true,
+    "surgical_intervention_and_boundary_conditioning_are_operationally_distinct": true
+  },
+  "decision": {
+    "fresh_closure_distinguishes_copy_law_from_transport_through_the_current_cut": true,
+    "fresh_closure_alone_distinguishes_copy_law_from_every_projective_global_state": false,
+    "a_projective_global_Omega_can_passively_match_full_fresh_publication_at_all_tested_depths": true,
+    "the_static_Omega_assignment_by_itself_defines_a_causal_h_blind_record_generation_channel": false,
+    "complete_reset_of_every_current_archive_record_eliminates_accessible_state_transport": true,
+    "the_same_reset_eliminates_direct_future_correlations_in_a_static_global_Omega": false,
+    "causal_surgical_interventions_distinguish_law_from_boundary_conditioning": true,
+    "projective_consistency_alone_supplies_an_intervention_rule": false,
+    "ongoing_classicalization_is_derived_from_state_alone": false,
+    "next_foundational_choice_is_causal_process_state_versus_whole_history_boundary_semantics": true
+  },
+  "premortem": {
+    "1_analytical_test_first": "CLEAN: finite identities give 0, ln(9), and 8/9 exactly",
+    "2_observable_well_defined": "CLEAN: the new record excludes the holonomy source and uses mutual information",
+    "3_smuggled_assumptions": "CLEAN: causal-cut and global-Omega meanings of state are separate arms",
+    "4_physical_vs_artifact": "CLEAN: the theta rank jump and intervention order are intrinsic",
+    "5_effect_size": "CLEAN: the discriminants are order-one exact values",
+    "6_simplest_alternative": "CLEAN: accessible common-latent transport and direct future correlation are explicit controls",
+    "7_falsifiability": "CLEAN: a causal h-blind channel producing the post-reset record would falsify the no-go"
+  },
+  "all_tests_pass": true
+}

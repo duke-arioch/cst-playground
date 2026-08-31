@@ -1,0 +1,228 @@
+{
+  "gate": "all-n common-interface geometry-junction functor",
+  "verdict": "ALL-N COMMON-INTERFACE COHERENCE IS PROVED: EVERY BINARY TREE IS AN AFFINE CHART ON ONE F3^(N-1) ALLOCATION-SEAM TORSOR, SO THE ENTIRE ASSOCIAHEDRON COMMUTES",
+  "analytic_theorem": {
+    "global_cycle_dimension": "sum_i beta_i + n - 1",
+    "boundary_image_dimension": "2n+1 for the C34 cell family",
+    "allocations_per_merged_boundary": "3^(n-1)",
+    "tree_chart": "left-subtree source totals at every internal node",
+    "chart_inverse": "start from root total Q and recursively recover right total as parent minus left",
+    "coherence": "T_ST=encode_T o decode_S, hence T_TU o T_ST=T_SU for every chart triple",
+    "scalar_Fourier_modes_retained": "3^(n-1)-1",
+    "full_F3_squared_modes_retained": "3^(2(n-1))-1"
+  },
+  "finite_tree_coherence_through_n7": [
+    {
+      "n": 2,
+      "tree_count": 1,
+      "expected_Catalan_counts": 1,
+      "rotation_edge_count": 0,
+      "expected_rotation_edge_count": 0,
+      "seam_dimension": 1,
+      "seam_state_count": 3,
+      "chart_bijection_failures": 0,
+      "rotation_edge_GL_failures": 0,
+      "spanning_path_coherence_failures": 0,
+      "triple_cocycle_checked": true,
+      "triple_cocycle_failures": 0
+    },
+    {
+      "n": 3,
+      "tree_count": 2,
+      "expected_Catalan_counts": 2,
+      "rotation_edge_count": 1,
+      "expected_rotation_edge_count": 1,
+      "seam_dimension": 2,
+      "seam_state_count": 9,
+      "chart_bijection_failures": 0,
+      "rotation_edge_GL_failures": 0,
+      "spanning_path_coherence_failures": 0,
+      "triple_cocycle_checked": true,
+      "triple_cocycle_failures": 0
+    },
+    {
+      "n": 4,
+      "tree_count": 5,
+      "expected_Catalan_counts": 5,
+      "rotation_edge_count": 5,
+      "expected_rotation_edge_count": 5,
+      "seam_dimension": 3,
+      "seam_state_count": 27,
+      "chart_bijection_failures": 0,
+      "rotation_edge_GL_failures": 0,
+      "spanning_path_coherence_failures": 0,
+      "triple_cocycle_checked": true,
+      "triple_cocycle_failures": 0
+    },
+    {
+      "n": 5,
+      "tree_count": 14,
+      "expected_Catalan_counts": 14,
+      "rotation_edge_count": 21,
+      "expected_rotation_edge_count": 21,
+      "seam_dimension": 4,
+      "seam_state_count": 81,
+      "chart_bijection_failures": 0,
+      "rotation_edge_GL_failures": 0,
+      "spanning_path_coherence_failures": 0,
+      "triple_cocycle_checked": true,
+      "triple_cocycle_failures": 0
+    },
+    {
+      "n": 6,
+      "tree_count": 42,
+      "expected_Catalan_counts": 42,
+      "rotation_edge_count": 84,
+      "expected_rotation_edge_count": 84,
+      "seam_dimension": 5,
+      "seam_state_count": 243,
+      "chart_bijection_failures": 0,
+      "rotation_edge_GL_failures": 0,
+      "spanning_path_coherence_failures": 0,
+      "triple_cocycle_checked": false,
+      "triple_cocycle_failures": 0
+    },
+    {
+      "n": 7,
+      "tree_count": 132,
+      "expected_Catalan_counts": 132,
+      "rotation_edge_count": 330,
+      "expected_rotation_edge_count": 330,
+      "seam_dimension": 6,
+      "seam_state_count": 729,
+      "chart_bijection_failures": 0,
+      "rotation_edge_GL_failures": 0,
+      "spanning_path_coherence_failures": 0,
+      "triple_cocycle_checked": false,
+      "triple_cocycle_failures": 0
+    }
+  ],
+  "finite_incidence_census_through_n7": [
+    {
+      "n": 2,
+      "peer_linked_branches": 4,
+      "branch_rank_or_boundary_failures": 0,
+      "canonical_tree_completion_failures": 0,
+      "all_tree_representative_geometry_failures": 0,
+      "boundary_image_dimension": 5,
+      "boundary_label_count": 243
+    },
+    {
+      "n": 3,
+      "peer_linked_branches": 8,
+      "branch_rank_or_boundary_failures": 0,
+      "canonical_tree_completion_failures": 0,
+      "all_tree_representative_geometry_failures": 0,
+      "boundary_image_dimension": 7,
+      "boundary_label_count": 2187
+    },
+    {
+      "n": 4,
+      "peer_linked_branches": 16,
+      "branch_rank_or_boundary_failures": 0,
+      "canonical_tree_completion_failures": 0,
+      "all_tree_representative_geometry_failures": 0,
+      "boundary_image_dimension": 9,
+      "boundary_label_count": 19683
+    },
+    {
+      "n": 5,
+      "peer_linked_branches": 32,
+      "branch_rank_or_boundary_failures": 0,
+      "canonical_tree_completion_failures": 0,
+      "all_tree_representative_geometry_failures": 0,
+      "boundary_image_dimension": 11,
+      "boundary_label_count": 177147
+    },
+    {
+      "n": 6,
+      "peer_linked_branches": 64,
+      "branch_rank_or_boundary_failures": 0,
+      "canonical_tree_completion_failures": 0,
+      "all_tree_representative_geometry_failures": 0,
+      "boundary_image_dimension": 13,
+      "boundary_label_count": 1594323
+    },
+    {
+      "n": 7,
+      "peer_linked_branches": 128,
+      "branch_rank_or_boundary_failures": 0,
+      "canonical_tree_completion_failures": 0,
+      "all_tree_representative_geometry_failures": 0,
+      "boundary_image_dimension": 15,
+      "boundary_label_count": 14348907
+    }
+  ],
+  "boundary_allocation_samples": [
+    {
+      "n": 2,
+      "boundary_samples": 18,
+      "allocation_or_conservation_failures": 0,
+      "allocations_per_boundary": 3
+    },
+    {
+      "n": 3,
+      "boundary_samples": 24,
+      "allocation_or_conservation_failures": 0,
+      "allocations_per_boundary": 9
+    },
+    {
+      "n": 4,
+      "boundary_samples": 30,
+      "allocation_or_conservation_failures": 0,
+      "allocations_per_boundary": 27
+    },
+    {
+      "n": 5,
+      "boundary_samples": 36,
+      "allocation_or_conservation_failures": 0,
+      "allocations_per_boundary": 81
+    },
+    {
+      "n": 6,
+      "boundary_samples": 42,
+      "allocation_or_conservation_failures": 0,
+      "allocations_per_boundary": 243
+    },
+    {
+      "n": 7,
+      "boundary_samples": 48,
+      "allocation_or_conservation_failures": 0,
+      "allocations_per_boundary": 729
+    }
+  ],
+  "endpoint_normalization_residual": "0",
+  "interpretation": {
+    "result": "C35-C37 are the n=2,3,4 instances of one common-interface theorem",
+    "phase_scope": "the incidence sector has a canonical phase-free functor; separate quantum comparison cocycles remain unclassified",
+    "scope": "all finite n for connected edge-disjoint cells sharing exactly source and cap; arbitrary cover nerves remain open"
+  },
+  "tests": {
+    "prior_four_cell_pentagon_certificate_passes": true,
+    "Catalan_parenthesization_counts_match_through_n7": true,
+    "associahedron_rotation_edge_counts_match_through_n7": true,
+    "every_binary_tree_chart_is_bijective": true,
+    "every_rotation_edge_is_affine_GL": true,
+    "all_spanning_path_coherence_checks_pass": true,
+    "all_chart_triple_cocycles_through_n5_pass": true,
+    "all_252_peer_linked_branches_through_n7_have_predicted_rank": true,
+    "canonical_tree_completes_every_checked_geometry_branch": true,
+    "every_tree_completes_representative_geometries_through_n7": true,
+    "boundary_image_dimension_is_2n_plus_1": true,
+    "sampled_boundaries_have_exact_3_to_n_minus_1_allocations": true,
+    "endpoint_geometry_weights_normalize_for_every_checked_n": true,
+    "scalar_seam_dimension_is_n_minus_1": true,
+    "no_new_phase_or_register_is_required_by_tree_coherence": true,
+    "arbitrary_cover_nerves_are_not_in_scope": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytical_test_first": "CLEAN: Euler rank plus recursive tree inverse",
+    "observable_well_defined": "CLEAN: common-interface incidence archive",
+    "smuggled_assumptions": "CLEAN: exact overlap pattern and bridge inputs declared",
+    "physical_vs_artifact": "CLEAN: every tree builds its own incidence complement",
+    "effect_size": "CLEAN: exact coherence defects",
+    "simplest_alternative": "CLEAN: one allocation torsor is the theorem",
+    "falsifiability": "CLEAN: nonbijective chart or incomplete basis would reject"
+  }
+}
