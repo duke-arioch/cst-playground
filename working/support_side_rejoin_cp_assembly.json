@@ -1,0 +1,129 @@
+{
+  "status": "conditional one-shot charge-sensitive CP assembly; post-choice boundary factorization, not all-cut equivalence",
+  "all_checks_pass": true,
+  "checks": {
+    "upstream_scalar_certificate_passes": true,
+    "all_nine_scalar_source_hashes_match": true,
+    "native_full_column_orthogonality_and_norm": true,
+    "independent_vertex_character_matching": true,
+    "filtered_shapes_have_unit_normalized_effect_trace": true,
+    "interaction_has_zero_one_input_marginals": true,
+    "strict_profile_positivity": true,
+    "all_reachable_operator_rows_complete": true,
+    "native_CP_squares_including_legal_zeros": true,
+    "nonvacuous_charged_spectator_squares": true,
+    "charged_grafted_spectator_squares": true,
+    "constant_stopped_sector_harmonics": true,
+    "only_original_pair_has_both_supported_Ki_and_F": true,
+    "direct_sequential_named_Kraus_columns_agree": true,
+    "neutral_preparation_changes_structural_event_selection": true,
+    "eventual_pair_choice_contrast": true,
+    "complete_boundary_filter_identity": true,
+    "neutral_boundary_preparations_match_vertex_gauges": true,
+    "no_immediate_phase_signal_from_equal_populations": true,
+    "phase_twist_same_effect_but_distinct_CP_map": true,
+    "wrong_profile_ratio_rejected": true,
+    "zero_coupling_recovers_uncoupled_baseline": true,
+    "boundary_factorization_all_first_row_inputs": true,
+    "early_boundary_filter_is_not_identity_channel": true,
+    "complete_three_birth_quantum_history_totals": true,
+    "relative_boundary_unmarked_fork_has_only_two_Ki_histories": true,
+    "unmarked_fork_state_response": true
+  },
+  "local_counts": {
+    "native_nonzero_entries": 333,
+    "native_input_columns": 261
+  },
+  "counts": {
+    "interface_rows": 369,
+    "two_supported_signatures_on_same_pair": 20,
+    "protected_charge_rows": 1620,
+    "protected_contexts": 20,
+    "protected_grafted_contexts": 15,
+    "zero_CP_squares": 21121,
+    "native_CP_squares": 24103,
+    "positive_factorized_CP_squares": 2982,
+    "charged_spectator_CP_squares": 136,
+    "charged_grafted_CP_squares": 104,
+    "one_sided_distinct_parent_pair_contexts": 272
+  },
+  "direct_named_column_squares": {
+    "Ki_with_actual_S_C": {
+      "columns": 729,
+      "nonzero_entries": 6561
+    },
+    "F_with_actual_S_C": {
+      "columns": 729,
+      "nonzero_entries": 6561
+    },
+    "Ki_with_grafted_side_transport": {
+      "columns": 729,
+      "nonzero_entries": 729
+    },
+    "Ki_with_outside_Ki": {
+      "columns": 6561,
+      "nonzero_entries": 6561
+    }
+  },
+  "state_controls": {
+    "states": {
+      "trivial_neutral": {
+        "M_mean": "1",
+        "next_Ki": "53487136607430045690883420/212164830381790727960074499",
+        "next_F": "10697427321486009138176684/212164830381790727960074499",
+        "eventual_Ki": "5/6",
+        "eventual_F": "1/6",
+        "next_Ki_over_F": "5"
+      },
+      "uniform_neutral": {
+        "M_mean": "1/8",
+        "next_Ki": "88253775402259575389957643/424329660763581455920148998",
+        "next_F": "40115352455572534268162565/424329660763581455920148998",
+        "eventual_Ki": "11/16",
+        "eventual_F": "5/16",
+        "next_Ki_over_F": "11/5"
+      }
+    },
+    "eventual_Ki_gap": "7/48",
+    "wrong_profile_row_residual": "-2674356830371502284544171/424329660763581455920148998",
+    "phase_twist_offdiagonal_entries_rejected": 1,
+    "boundary_early_cut": {
+      "noncollinearity_witness": "21/128",
+      "offdiagonal_multiplier_approx": 0.9815900901553017,
+      "exact_multiplier": "(sqrt(1285)+sqrt(127))/48",
+      "all_cut_channel_equivalence": false
+    }
+  },
+  "relative_boundary_geometry_control": {
+    "all_supported_three_birth_histories": 82,
+    "fork_histories": 2,
+    "fork_probabilities": {
+      "trivial_neutral": "320922819644580274145300520/76591503767826452793586894139",
+      "uniform_neutral": "264761326206778726169872929/76591503767826452793586894139"
+    },
+    "fork_probability_gap": "56161493437801547975427591/76591503767826452793586894139",
+    "gap_approx": 0.0007332600964206832,
+    "scope": "unmarked new-event fork relative to fixed BASE, not boundary-free geometry or continuum"
+  },
+  "parameters": {
+    "r": "2",
+    "epsilon": "1/4",
+    "M": "g(q)g(r), g(0)=1, g(nonzero)=-1/8"
+  },
+  "source_sha256": {
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a",
+    "support_rejoin_original_boundary.json": "733627642135a7d2dd6c58f05da30721ed3b52afd1bb6a9e60eafb22ac65bf54",
+    "joint_instrument_normal_form.md": "cc43c2e57e16e54f156424509b01893b9068f18b722af19d8324d66c1d954612",
+    "selection_backaction_classification.md": "59bd02caa3a0504c5dbe83d0716d8001a8cf42247ad98d832ddf5ed4d2c3d471",
+    "vertex_intertwiner_signature_classification.md": "b3c72c1af2b9ea89cdc0d1b5daf147ba55415b62edf2005b1ba1a63892148245"
+  },
+  "scope": [
+    "one original protected pair, no recurrent or universal coupling",
+    "full-input CP instruments with orthogonal event records, not coherent geometry alternatives",
+    "unchanged supplied scalar law, support and rates",
+    "charged signature alternative, not independent-Haar edge preparation",
+    "positive-root local columns plus factorized full CP square proof; not dense global superoperators",
+    "boundary-filter factorization for resolved post-choice maps and history probabilities, not pre-choice quantum states or arbitrary interventions",
+    "no selected coupling, state, observer trigger, full-support law or QG"
+  ]
+}

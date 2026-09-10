@@ -1,0 +1,297 @@
+{
+  "title": "Global holonomy-amplitude extension and Doob-boundary classification gate",
+  "status": "derived global-extension classification and minimal-ansatz obstruction",
+  "scope": {
+    "start": "completed four-event diamond with durable F3^2 holonomy",
+    "globalization_attempt": "fixed zero/nonzero-orbit category probabilities over every legal child",
+    "certificate_depth": 3,
+    "reference_kernel": "strictly positive transitive-percolation p=2/5 used only as a DGC reference witness",
+    "reference_independent_theorem": "positive path-consistent deformations are Doob transforms by positive harmonic endpoint data"
+  },
+  "analytic_classification": {
+    "Radon_Nikodym_coboundary": "K'(C,D)/K(C,D)=F(D)/F(C) when positive path ratios depend only on endpoints",
+    "normalization": "F(C)=sum_D K(C,D)F(D)",
+    "finite_horizon_solution": "choose positive terminal F_N and propagate it backward; this is future-boundary conditioning",
+    "minimal_exponential_no_go": "for F(C,h)=r_h^n_full(C), harmonicity gives 1=B0(C)+r_h B1(C), hence r_h=1 whenever B1(C)>0",
+    "phase_scope": "positive amplitudes are square roots of the Doob probabilities; additional U(1) path phases remain cocycle data"
+  },
+  "reference_certificate": {
+    "level_counts": {
+      "0": 1,
+      "1": 6,
+      "2": 56,
+      "3": 794
+    },
+    "normalization_failures": 0,
+    "square_census": {
+      "squares": 576,
+      "endpoint_failures": 0,
+      "path_probability_failures": 0,
+      "maximum_probability_residual": "0",
+      "maximum_positive_amplitude_residual": 0.0,
+      "first_failure": null
+    },
+    "start_category_masses": [
+      "3/5",
+      "2/5"
+    ]
+  },
+  "direct_globalization": {
+    "rows": [
+      {
+        "orbit": "zero",
+        "p_open": "4/5",
+        "normalization": {
+          "states": 857,
+          "failures": 0,
+          "maximum_residual": "0"
+        },
+        "squares": {
+          "squares": 576,
+          "endpoint_failures": 0,
+          "path_probability_failures": 186,
+          "maximum_probability_residual": "48/3125",
+          "maximum_positive_amplitude_residual": 0.044169851734572024,
+          "first_failure": {
+            "parent": [
+              0,
+              1,
+              1,
+              7
+            ],
+            "first": 0,
+            "second": 15,
+            "left": "324/15625",
+            "right": "108/3125"
+          }
+        }
+      },
+      {
+        "orbit": "nonzero",
+        "p_open": "1/5",
+        "normalization": {
+          "states": 857,
+          "failures": 0,
+          "maximum_residual": "0"
+        },
+        "squares": {
+          "squares": 576,
+          "endpoint_failures": 0,
+          "path_probability_failures": 186,
+          "maximum_probability_residual": "48/3125",
+          "maximum_positive_amplitude_residual": 0.044169851734572024,
+          "first_failure": {
+            "parent": [
+              0,
+              1,
+              1,
+              7
+            ],
+            "first": 0,
+            "second": 15,
+            "left": "324/15625",
+            "right": "108/3125"
+          }
+        }
+      }
+    ],
+    "spectator_odds": [
+      {
+        "orbit": "zero",
+        "p_open": "4/5",
+        "base_odds_before": "6/25",
+        "base_odds_after_disjoint_isolated_spectator": "6/25",
+        "candidate_odds_before": "16/25",
+        "candidate_odds_after_disjoint_isolated_spectator": "16/25",
+        "base_odds_residual": "0",
+        "candidate_odds_residual": "0"
+      },
+      {
+        "orbit": "nonzero",
+        "p_open": "1/5",
+        "base_odds_before": "6/25",
+        "base_odds_after_disjoint_isolated_spectator": "6/25",
+        "candidate_odds_before": "1/25",
+        "candidate_odds_after_disjoint_isolated_spectator": "1/25",
+        "base_odds_residual": "0",
+        "candidate_odds_residual": "0"
+      }
+    ]
+  },
+  "finite_horizon_Doob_repair": {
+    "ratios_chosen_to_reproduce_C52_at_H1": {
+      "zero": "3/8",
+      "nonzero": "6"
+    },
+    "rows": {
+      "zero": [
+        {
+          "horizon": 1,
+          "ratio": "3/8",
+          "normalization_failures": 0,
+          "maximum_normalization_residual": "0",
+          "square_count": 0,
+          "square_failures": 0,
+          "maximum_square_residual": "0",
+          "maximum_positive_amplitude_residual": 0.0,
+          "first_distribution": {
+            "0": "108/625",
+            "1": "72/625",
+            "3": "24/125",
+            "5": "24/125",
+            "7": "16/125",
+            "15": "1/5"
+          },
+          "first_open_probability": "4/5",
+          "root_harmonic_value": "3/4"
+        },
+        {
+          "horizon": 2,
+          "ratio": "3/8",
+          "normalization_failures": 0,
+          "maximum_normalization_residual": "0",
+          "square_count": 36,
+          "square_failures": 0,
+          "maximum_square_residual": "0",
+          "maximum_positive_amplitude_residual": 0.0,
+          "first_distribution": {
+            "0": "9/50",
+            "1": "3/25",
+            "3": "1/5",
+            "5": "1/5",
+            "7": "2/15",
+            "15": "1/6"
+          },
+          "first_open_probability": "5/6",
+          "root_harmonic_value": "27/50"
+        },
+        {
+          "horizon": 3,
+          "ratio": "3/8",
+          "normalization_failures": 0,
+          "maximum_normalization_residual": "0",
+          "square_count": 576,
+          "square_failures": 0,
+          "maximum_square_residual": "0",
+          "maximum_positive_amplitude_residual": 0.0,
+          "first_distribution": {
+            "0": "324/1735",
+            "1": "216/1735",
+            "3": "72/347",
+            "5": "72/347",
+            "7": "48/347",
+            "15": "47/347"
+          },
+          "first_open_probability": "300/347",
+          "root_harmonic_value": "9369/25000"
+        }
+      ],
+      "nonzero": [
+        {
+          "horizon": 1,
+          "ratio": "6",
+          "normalization_failures": 0,
+          "maximum_normalization_residual": "0",
+          "square_count": 0,
+          "square_failures": 0,
+          "maximum_square_residual": "0",
+          "maximum_positive_amplitude_residual": 0.0,
+          "first_distribution": {
+            "0": "27/625",
+            "1": "18/625",
+            "3": "6/125",
+            "5": "6/125",
+            "7": "4/125",
+            "15": "4/5"
+          },
+          "first_open_probability": "1/5",
+          "root_harmonic_value": "3"
+        },
+        {
+          "horizon": 2,
+          "ratio": "6",
+          "normalization_failures": 0,
+          "maximum_normalization_residual": "0",
+          "square_count": 36,
+          "square_failures": 0,
+          "maximum_square_residual": "0",
+          "maximum_positive_amplitude_residual": 0.0,
+          "first_distribution": {
+            "0": "9/275",
+            "1": "6/275",
+            "3": "2/55",
+            "5": "2/55",
+            "7": "4/165",
+            "15": "28/33"
+          },
+          "first_open_probability": "5/33",
+          "root_harmonic_value": "297/25"
+        },
+        {
+          "horizon": 3,
+          "ratio": "6",
+          "normalization_failures": 0,
+          "maximum_normalization_residual": "0",
+          "square_count": 576,
+          "square_failures": 0,
+          "maximum_square_residual": "0",
+          "maximum_positive_amplitude_residual": 0.0,
+          "first_distribution": {
+            "0": "891/32465",
+            "1": "594/32465",
+            "3": "198/6493",
+            "5": "198/6493",
+            "7": "132/6493",
+            "15": "5668/6493"
+          },
+          "first_open_probability": "825/6493",
+          "root_harmonic_value": "175311/3125"
+        }
+      ]
+    },
+    "first_kernel_horizon_TVs": {
+      "zero": {
+        "H1_vs_H2": "1/30",
+        "H2_vs_H3": "65/2082"
+      },
+      "nonzero": {
+        "H1_vs_H2": "8/165",
+        "H2_vs_H3": "5240/214269"
+      }
+    }
+  },
+  "horizon_independent_exponential_test": [
+    {
+      "orbit": "zero",
+      "ratio": "3/8",
+      "ratio_is_nontrivial": true,
+      "minimum_positive_full_category_mass": "2/5",
+      "root_horizon_independent_harmonic_residual": "1/4",
+      "only_horizon_independent_exponential_solution": "ratio=1"
+    },
+    {
+      "orbit": "nonzero",
+      "ratio": "6",
+      "ratio_is_nontrivial": true,
+      "minimum_positive_full_category_mass": "2/5",
+      "root_horizon_independent_harmonic_residual": "2",
+      "only_horizon_independent_exponential_solution": "ratio=1"
+    }
+  ],
+  "decisions": {
+    "reference_kernel_is_normalized_and_DGC_on_certificate": true,
+    "direct_all_child_orbit_rule_is_normalized": true,
+    "direct_all_child_orbit_rule_breaks_refoliation": true,
+    "direct_all_child_orbit_rule_preserves_disjoint_spectator_odds": true,
+    "finite_horizon_Doob_repair_is_normalized": true,
+    "finite_horizon_Doob_repair_is_refoliation_covariant": true,
+    "finite_horizon_Doob_repair_reproduces_C52_at_one_step": true,
+    "finite_horizon_repair_depends_on_future_cap": true,
+    "minimal_horizon_independent_exponential_Doob_factor_is_fibre_blind": true,
+    "C52_local_parameters_define_autonomous_global_law": false,
+    "finite_horizon_Doob_repair_is_law_selection": false,
+    "csg_adopted_as_target_dynamics": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "The obvious all-child normalization of C52 preserves the tested Bell spectator odds but is not a refoliation-consistent law. The unique structural repair is Doob/harmonic endpoint data. Finite caps provide exact repairs but make early amplitudes horizon dependent; the minimal autonomous exponential holonomy tilt is harmonic only when fibre blind. Thus C52 is locally admissible but does not yet globalize without boundary data or a more structured evolving conserved control."
+}

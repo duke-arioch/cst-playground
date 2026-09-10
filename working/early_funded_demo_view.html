@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source to contact — exact replay</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.5 system-ui,sans-serif;background:light-dark(#f8fafb,#12181d);color:light-dark(#18242d,#e5edf2)}
+body{max-width:1100px;margin:auto;padding:24px}h1{font-size:1.8rem;margin-bottom:4px}h2{font-size:1.2rem}p{max-width:85ch}button,select{font:inherit;padding:8px 12px;min-height:44px}button:disabled{opacity:.4}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:24px 0}nav label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}select{max-width:100%}.columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}.wrap{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid light-dark(#d7e0e7,#36434d);overflow-wrap:anywhere}th{font-weight:600}code,pre{font:14px/1.5 ui-monospace,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;padding:12px 0}section{min-width:0}.status{border-left:4px solid light-dark(#167b75,#6dd7c8);padding:8px 16px}#label{overflow-wrap:anywhere}.note{color:light-dark(#465c6c,#b4c5d1)}.history{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.history button[aria-current=true]{background:light-dark(#134f59,#a4e4e1);color:light-dark(#fff,#123132)}.history button{min-width:44px}.mono{font-family:ui-monospace,monospace;font-variant-numeric:tabular-nums}@media(max-width:700px){body{padding:16px}.columns{grid-template-columns:1fr}h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<header><p class="note">Bounded demonstrator · r = c = 1/4 · verified replay</p><h1>From event log to local state</h1>
+<p>A chosen legal eight-event trace, not a random sample. Quantum split alternatives remain coherent. The two sites and complementary permissions are supplied model structure—not emergent space or renewable locks.</p></header>
+<nav aria-label="Replay controls"><button id="previous" type="button">Previous</button><label for="step">Cut <select id="step"></select></label><button id="next" type="button">Next</button></nav>
+<div class="status" aria-live="polite"><h2 id="label"></h2><p id="status"></p></div>
+<div class="columns">
+<section><h2>Materialized carriers</h2><p class="note">Owner IDs identify causal events. S always places one child at each site; the route says which child holds the permission.</p><div class="wrap"><table><thead><tr><th>Carrier / owner</th><th>Site</th><th>Permission</th><th>Raw activity</th><th>Recovery</th></tr></thead><tbody id="carriers"></tbody></table></div></section>
+<section><h2>Permissions and preparation</h2><div id="permissions"></div><h2>Exact quantum state</h2><p id="quantum"></p><p class="note">One pure state with positive-root amplitudes; terms are not classical samples. Native charge records remain in the state.</p></section>
+</div>
+<section><h2>Append-only event prefix</h2><ol id="history" class="history"></ol><p id="dependencies"></p><p class="note">The cut number is replay order, not physical time. Intrinsic records retain the full causal past; independent events may exchange replay positions.</p></section>
+<details open><summary>Intrinsic record of the selected event</summary><pre id="intrinsic"></pre></details>
+<details><summary>Occupancy and custody versions</summary><pre id="resources"></pre></details>
+<details><summary>Scheduler diagnostics — not intrinsic records</summary><p id="selected-probability"></p><div class="wrap"><table><thead><tr><th>Legal alternative before this event</th><th>Scalar coefficient</th><th>Born probability</th></tr></thead><tbody id="alternatives"></tbody></table></div><pre id="hashes"></pre></details>
+<footer><p class="note">Read-only viewer of Python-reconstructed, verified cuts. It does not run the physics in JavaScript. Re-run the replay command to verify the log against the saved source hashes.</p></footer>
+<script id="trace-data" type="application/json">__TRACE_DATA__</script>
+<script>
+'use strict';
+const trace=JSON.parse(document.getElementById('trace-data').textContent);
+const byId=id=>document.getElementById(id);
+let cut=0;
+const put=(id,value)=>{byId(id).textContent=value;};
+function tableRow(values){const row=document.createElement('tr');for(const value of values){const cell=document.createElement('td');cell.textContent=value;row.appendChild(cell);}return row;}
+trace.frames.forEach((f,i)=>{const option=document.createElement('option');option.value=i;option.textContent=i===0?'0 · supplied boundary':`${i} · ${f.intrinsic.kind}`;byId('step').appendChild(option);});
+function draw(){
+ const f=trace.frames[cut],s=f.diagnostics.after;
+ byId('step').value=cut;byId('previous').disabled=cut===0;byId('next').disabled=cut===trace.frames.length-1;
+ put('label',`${cut} · ${f.label}`);
+ put('status',s.permissions_consumed?'Both permissions consumed. Contact complete.':s.pending.length?`Awaiting source preparation: ${s.pending.join(', ')}`:s.contact_ready?'Prepared and contact-ready: holder owners are incomparable.':'Prepared; contact not ready. Routing and custody dependencies still matter.');
+ byId('carriers').replaceChildren(...s.carriers.map(c=>tableRow([`${c.name} / e${c.owner}`,c.site,c.permission||'—',c.raw_activity,c.recovery_allowance])));
+ byId('permissions').replaceChildren(...Object.entries(s.holders).map(([lab,holder])=>{const p=document.createElement('p');p.textContent=`${lab}: ${holder===null?'consumed':holder}. Preparation certificate: ${s.certificates[lab]===null?'absent':'e'+s.certificates[lab]}.`;return p;}));
+ put('quantum',`${s.coherent_terms.toLocaleString()} coherent terms · conditional norm ${s.conditional_norm}`);
+ const hist=trace.frames.slice(1,cut+1).map((entry,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=`e${entry.intrinsic.event_id} ${entry.intrinsic.kind}`;b.setAttribute('aria-label',`Inspect cut ${i+1}: ${entry.label}`);b.setAttribute('aria-current',String(i+1===cut));b.onclick=()=>{cut=i+1;draw();};li.appendChild(b);return li;});byId('history').replaceChildren(...hist);
+ put('dependencies',f.intrinsic?`Event e${f.intrinsic.event_id} retains causal past: ${f.intrinsic.full_causal_past.map(n=>'e'+n).join(', ')}.`:'Boundary owners e0–e4 are supplied.');
+ put('intrinsic',f.intrinsic?JSON.stringify(f.intrinsic,null,2):'No event yet. The boundary is supplied by the trace header.');
+ put('resources',JSON.stringify({sites:s.sites,custody:s.custody,certificates:s.certificates},null,2));
+ put('selected-probability',f.intrinsic?`Selected scalar coefficient ${f.diagnostics.normalized_coefficient}; conditional Born probability ${f.diagnostics.born_probability}. Entire selected prefix probability ${s.trace_born_probability}.`:'No selection yet.');
+ byId('alternatives').replaceChildren(...(f.diagnostics.alternatives||[]).map(a=>tableRow([a.label,a.coefficient,a.born_probability])));
+ put('hashes',JSON.stringify({state_sha256:s.state_sha256,quantum_sha256:s.quantum_sha256},null,2));
+}
+byId('previous').onclick=()=>{if(cut>0){cut--;draw();}};
+byId('next').onclick=()=>{if(cut<trace.frames.length-1){cut++;draw();}};
+byId('step').onchange=e=>{cut=Number(e.target.value);draw();};
+draw();
+</script>
+</body>
+</html>

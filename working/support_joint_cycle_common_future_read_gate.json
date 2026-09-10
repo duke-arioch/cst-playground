@@ -1,0 +1,323 @@
+{
+  "status": "conditional native append/read protocol; not adopted; no new prediction identifier",
+  "sources": {
+    "support_all_causet_edge_haar_state_gate": {
+      "stored_pass": true,
+      "sha256": "4d5a6fe03d30d2a987cbe5036511cb3234a318d553124075870c8cdd6d66517e"
+    },
+    "support_rank_one_closure_publication_process_gate": {
+      "stored_pass": true,
+      "sha256": "16936ed8a7d1d98d0f640738c2a122b1c8e2467600f46e5ef9731f2d56a2de96"
+    }
+  },
+  "geometry": [
+    {
+      "order": [
+        "x",
+        "y"
+      ],
+      "final_relations": [
+        [
+          "a",
+          "r"
+        ],
+        [
+          "a",
+          "x"
+        ],
+        [
+          "a",
+          "y"
+        ],
+        [
+          "b",
+          "r"
+        ],
+        [
+          "b",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ],
+        [
+          "x",
+          "r"
+        ],
+        [
+          "y",
+          "r"
+        ]
+      ],
+      "new_edges": [
+        [
+          "x",
+          "r"
+        ],
+        [
+          "y",
+          "r"
+        ]
+      ],
+      "old_cycle_rank": 1,
+      "final_cycle_rank": 2,
+      "full_old_support_in_reader_past": true,
+      "neither_arm_can_read_full_support": true
+    },
+    {
+      "order": [
+        "y",
+        "x"
+      ],
+      "final_relations": [
+        [
+          "a",
+          "r"
+        ],
+        [
+          "a",
+          "x"
+        ],
+        [
+          "a",
+          "y"
+        ],
+        [
+          "b",
+          "r"
+        ],
+        [
+          "b",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ],
+        [
+          "x",
+          "r"
+        ],
+        [
+          "y",
+          "r"
+        ]
+      ],
+      "new_edges": [
+        [
+          "x",
+          "r"
+        ],
+        [
+          "y",
+          "r"
+        ]
+      ],
+      "old_cycle_rank": 1,
+      "final_cycle_rank": 2,
+      "full_old_support_in_reader_past": true,
+      "neither_arm_can_read_full_support": true
+    }
+  ],
+  "dimensions": {
+    "old_archive": 6561,
+    "new_edges": 81,
+    "child_archive": 531441,
+    "pointer": 9
+  },
+  "all_native_old_assignments": 6561,
+  "all_native_child_assignments": 531441,
+  "scalar_gauge_potentials": 243,
+  "old_record_Haar_probabilities": [
+    "1/9",
+    "1/9",
+    "1/9",
+    "1/9",
+    "1/9",
+    "1/9",
+    "1/9",
+    "1/9",
+    "1/9"
+  ],
+  "non_Haar_branch_probabilities": [
+    0.10703205396958491,
+    0.11322178602736586,
+    0.11055379807142579,
+    0.11562297518771195,
+    0.11039371879406935,
+    0.10623165758280287,
+    0.10921980409345572,
+    0.11071387734878217,
+    0.11701032892480079
+  ],
+  "conditional_new_state_residual": 6.938893903907228e-18,
+  "old_unread_Haar_purity": "1/9",
+  "old_unread_Haar_trace_distance": 0.8888888888888888,
+  "new_edge_purity_old_only_read": 0.9999999999999972,
+  "new_edge_purity_overpublication": 0.1111111111111107,
+  "shift_coherence_controls": [
+    {
+      "shift": [
+        0,
+        1
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        0,
+        2
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        1,
+        0
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        1,
+        1
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        1,
+        2
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        2,
+        0
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        2,
+        1
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    },
+    {
+      "shift": [
+        2,
+        2
+      ],
+      "old_only_read_expectation": 0.9999999999999997,
+      "both_cycles_read_expectation": 0.0
+    }
+  ],
+  "covariance": {
+    "graph_charts": [
+      {
+        "swap_roots": false,
+        "swap_arms": false,
+        "cycle_chart_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "old_read_stays_old_with_pointer_relabeling": true
+      },
+      {
+        "swap_roots": false,
+        "swap_arms": true,
+        "cycle_chart_matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "old_read_stays_old_with_pointer_relabeling": true
+      },
+      {
+        "swap_roots": true,
+        "swap_arms": false,
+        "cycle_chart_matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "old_read_stays_old_with_pointer_relabeling": true
+      },
+      {
+        "swap_roots": true,
+        "swap_arms": true,
+        "cycle_chart_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "old_read_stays_old_with_pointer_relabeling": true
+      }
+    ],
+    "scalar_assignments_per_chart": 729,
+    "internal_GL2_maps": 48,
+    "internal_covariance_failures": 0
+  },
+  "premature_read_witness": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "checks": {
+    "actual_reader_appends_agree_after_both_arm_orders": true,
+    "reader_adds_two_edges_and_one_extra_cycle": true,
+    "old_question_is_available_at_reader_not_either_arm": true,
+    "old_and_extra_holonomies_are_independent_gauge_cycles": true,
+    "all_old_basis_states_belong_to_one_record_branch": true,
+    "retained_dilation_columns_are_orthogonal_and_normalized": true,
+    "append_and_old_read_factorize_on_all_output_labels": true,
+    "non_Haar_witness_preserves_all_probability": true,
+    "new_edge_state_unchanged_in_every_conditioned_branch": true,
+    "Haar_old_record_and_joint_cycle_histograms_are_uniform": true,
+    "old_unread_backaction_is_not_false_bare_projectivity": true,
+    "named_pointer_is_independent_of_arm_birth_order": true,
+    "graph_and_internal_chart_covariance_pass": true,
+    "extra_cycle_shift_coherence_survives_old_only_publication": true,
+    "overpublication_control_dephases_new_memory": true,
+    "all_new_edge_assignments_have_distinct_supported_incidence_increments": true,
+    "premature_one_arm_read_has_explicit_counterexample": true,
+    "stored_input_certificates_pass": true
+  },
+  "all_checks_pass": true
+}

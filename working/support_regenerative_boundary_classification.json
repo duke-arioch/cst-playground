@@ -1,0 +1,262 @@
+{
+  "status": "interior recurrence classified; exact zero-exchange nonnegative stratum; global operational region open",
+  "all_checks_pass": true,
+  "checks": {
+    "operational_coordinate_certificate_passes": true,
+    "operational_sources_unchanged": true,
+    "positive_interior_certificate_reruns": true,
+    "all_64_rows_normalize_as_polynomials_for_every_a": true,
+    "all_135_positive_parent_support_squares_hold_polynomially": true,
+    "all_16_charged_balances_hold_polynomially": true,
+    "nonnegativity_is_exactly_a_between_zero_and_one": true,
+    "component_probability_is_state_independent_at_every_interface": true,
+    "all_25_exchange_branches_vanish_identically": true,
+    "zero_exchange_does_not_kill_regeneration_in_open_stratum": true,
+    "a_zero_freezes_core_but_spectator_renews": true,
+    "a_one_keeps_core_renewal_but_freezes_spectator": true,
+    "zeta_readout_prefix_is_unreachable_at_a_zero": true,
+    "exact_birth_count_waiting_controls": true,
+    "all_strictly_positive_laws_have_same_recurrent_support": true,
+    "at_most_one_exchange_option_per_interface": true,
+    "exchange_waiting_lower_bound_controls": true
+  },
+  "boundary_samples": {
+    "0": {
+      "reachable_interfaces": 5,
+      "core_classes": [
+        {
+          "size": 5,
+          "active_internal_edges": 0,
+          "vertices": [
+            0,
+            3,
+            11,
+            12,
+            27
+          ]
+        }
+      ],
+      "spectator_classes": [
+        {
+          "size": 5,
+          "active_internal_edges": 6,
+          "vertices": [
+            0,
+            3,
+            11,
+            12,
+            27
+          ]
+        }
+      ],
+      "charged_decisions_recur": false,
+      "spectator_events_recur": true,
+      "exchange_occurs": false,
+      "mean_births_to_next_core_birth": "infinity",
+      "mean_births_to_next_spectator_birth": "1"
+    },
+    "1/3": {
+      "reachable_interfaces": 25,
+      "core_classes": [
+        {
+          "size": 25,
+          "active_internal_edges": 10,
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            27,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            54,
+            55
+          ]
+        }
+      ],
+      "spectator_classes": [
+        {
+          "size": 25,
+          "active_internal_edges": 30,
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            27,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            54,
+            55
+          ]
+        }
+      ],
+      "charged_decisions_recur": true,
+      "spectator_events_recur": true,
+      "exchange_occurs": false,
+      "mean_births_to_next_core_birth": "3",
+      "mean_births_to_next_spectator_birth": "3/2"
+    },
+    "1/2": {
+      "reachable_interfaces": 25,
+      "core_classes": [
+        {
+          "size": 25,
+          "active_internal_edges": 10,
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            27,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            54,
+            55
+          ]
+        }
+      ],
+      "spectator_classes": [
+        {
+          "size": 25,
+          "active_internal_edges": 30,
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            27,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            54,
+            55
+          ]
+        }
+      ],
+      "charged_decisions_recur": true,
+      "spectator_events_recur": true,
+      "exchange_occurs": false,
+      "mean_births_to_next_core_birth": "2",
+      "mean_births_to_next_spectator_birth": "2"
+    },
+    "1": {
+      "reachable_interfaces": 5,
+      "core_classes": [
+        {
+          "size": 5,
+          "active_internal_edges": 2,
+          "vertices": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ]
+        }
+      ],
+      "spectator_classes": [
+        {
+          "size": 5,
+          "active_internal_edges": 0,
+          "vertices": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ]
+        }
+      ],
+      "charged_decisions_recur": true,
+      "spectator_events_recur": false,
+      "exchange_occurs": false,
+      "mean_births_to_next_core_birth": "1",
+      "mean_births_to_next_spectator_birth": "infinity"
+    }
+  },
+  "stratum_formula": "core intrinsic weights times a; spectator intrinsic weights times (1-a); all X zero",
+  "stratum_parameter_domain": "0 <= a <= 1, exact for this explicit construction",
+  "stratum_operational_coordinates": "alpha=a, chi=0, zeta=0 where its prefix is reachable (a>0)",
+  "closure_of_certified_positive_component_proved": false,
+  "global_positive_operational_domain_classified": false,
+  "source_sha256": {
+    "support_regenerative_boundary_classification.py": "4d5b30a836aeddc34b9e045847f96817701df6aab312400235c29f63f3cdb9d3",
+    "support_regenerative_operational_coordinates.json": "7ccc4cd8ff4582e9e8d2cbed9b4414191480c653349f5af42e56b30c7c5dce36",
+    "support_joint_regenerative_exchange_interval.py": "a1bb99583070390ea8e84a37a9a0f2079eda8a9fa927959e5b05d00a02afd8a0",
+    "support_joint_regenerative_exchange_interval.json": "4cd2df53951dc2f702bc04dd27571bdc25f071a1a087974ef2d44c67b4431f8b",
+    "support_joint_regenerative_exchange_feasibility.py": "b003b33753474c2cc2d03c72168739b0fb4de50b15a71d7ed29ec91a395d5590",
+    "support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75"
+  },
+  "scope": [
+    "nonnegative solution stratum, not a proved limiting face of the particular positive component",
+    "support pattern for 0<a<1 is constant, so recurrence controls extend across that whole interval",
+    "waiting measured in appended event count, not metric proper time",
+    "no interior loss of eventual recurrence; no assertion excluding other spectral or observable changes",
+    "unreachable-context coordinates lose operational meaning",
+    "no continuum criticality, selected rates or QG derived"
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "status": "conditional regenerative charged core with autonomous branching/rejoining spectator; not interacting bulk",
+  "all_checks_pass": true,
+  "checks": {
+    "renewal_criterion_certificate_passes": true,
+    "renewal_source_hashes_match": true,
+    "native_representative_column_and_gauge_checks_pass": true,
+    "finite_25_state_native_interface_closes": true,
+    "all_native_CP_squares_including_zeros": true,
+    "same_charged_rule_has_real_spectator_squares": true,
+    "unique_recurrent_class_contains_active_actions": true,
+    "actual_sequential_Kraus_columns_agree": true,
+    "both_outcomes_return_fresh_native_pair_without_reset": true,
+    "full_return_map_keeps_old_and_input_charge_records": true,
+    "embedded_live_channel_formula_exact": true,
+    "all_nine_conserved_sectors_have_exact_stationary_return_law": true,
+    "neutral_sector_stationary_law": true,
+    "return_state_changes_not_only_pair_identity": true,
+    "nonzero_charge_profile_persists_at_every_return": true,
+    "state_dependent_component_normalizer_rejected": true,
+    "sum_only_unrecorded_F_is_not_isometric": true,
+    "upper_arm_repeat_transport_remains_explicit_legal_zero": true,
+    "uniform_return_probability_block_bound": true,
+    "two_complete_return_choices_normalize": true,
+    "actual_fusion_return_changes_next_choice": true,
+    "return_is_not_restart_at_original_trivial_pair": true
+  },
+  "native_interface": {
+    "counts": {
+      "interface_rows": 25,
+      "positive_action_edges": 65,
+      "charged_input_rows": 405,
+      "zero_squares": 1253,
+      "native_squares": 1305,
+      "positive_CP_squares": 52,
+      "charged_spectator_squares": 12
+    },
+    "recurrent_classes": [
+      {
+        "size": 25,
+        "active_internal_edges": 10,
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      }
+    ],
+    "states": [
+      [
+        "C",
+        "C"
+      ],
+      [
+        "C",
+        "I"
+      ],
+      [
+        "C",
+        "L"
+      ],
+      [
+        "C",
+        "R"
+      ],
+      [
+        "C",
+        "U"
+      ],
+      [
+        "I",
+        "C"
+      ],
+      [
+        "I",
+        "I"
+      ],
+      [
+        "I",
+        "L"
+      ],
+      [
+        "I",
+        "R"
+      ],
+      [
+        "I",
+        "U"
+      ],
+      [
+        "L",
+        "C"
+      ],
+      [
+        "L",
+        "I"
+      ],
+      [
+        "L",
+        "L"
+      ],
+      [
+        "L",
+        "R"
+      ],
+      [
+        "L",
+        "U"
+      ],
+      [
+        "R",
+        "C"
+      ],
+      [
+        "R",
+        "I"
+      ],
+      [
+        "R",
+        "L"
+      ],
+      [
+        "R",
+        "R"
+      ],
+      [
+        "R",
+        "U"
+      ],
+      [
+        "U",
+        "C"
+      ],
+      [
+        "U",
+        "I"
+      ],
+      [
+        "U",
+        "L"
+      ],
+      [
+        "U",
+        "R"
+      ],
+      [
+        "U",
+        "U"
+      ]
+    ]
+  },
+  "direct_Kraus_square_counts": {
+    "columns": 1458,
+    "nonzero_entries": 13122
+  },
+  "return_map_input_columns": 81,
+  "return_record_entries": 1620,
+  "stationary_sectors": [
+    {
+      "total": [
+        0,
+        0
+      ],
+      "stationary": [
+        "127/639",
+        "64/639",
+        "64/639",
+        "64/639",
+        "64/639",
+        "64/639",
+        "64/639",
+        "64/639",
+        "64/639"
+      ],
+      "fusion_frequency_at_decisions": "127/426",
+      "uniform_minorization": "1/6",
+      "TV_contraction_upper_bound": "5/6"
+    },
+    {
+      "total": [
+        0,
+        1
+      ],
+      "stationary": [
+        "127/1206",
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        0,
+        2
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        1,
+        0
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "68/603",
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        1,
+        1
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        1,
+        2
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        2,
+        0
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "127/1206",
+        "68/603",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        2,
+        1
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "127/1206",
+        "68/603"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    },
+    {
+      "total": [
+        2,
+        2
+      ],
+      "stationary": [
+        "127/1206",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "68/603",
+        "127/1206"
+      ],
+      "fusion_frequency_at_decisions": "2159/6432",
+      "uniform_minorization": "127/384",
+      "TV_contraction_upper_bound": "257/384"
+    }
+  ],
+  "controls": {
+    "bad_clock_square": [
+      "1/6",
+      "1/9"
+    ],
+    "four_global_birth_block_success_lower_bound": "1/16"
+  },
+  "two_choice_control": {
+    "joint_choice_probabilities": {
+      "Ki,Ki": "25/36",
+      "Ki,F": "5/36",
+      "F,Ki": "11/96",
+      "F,F": "5/96"
+    },
+    "next_Ki_given_first_Ki": "5/6",
+    "next_Ki_given_first_F": "11/16",
+    "scope": "conditional statistics of complete outcomes from initial neutral trivial pair, not postselection"
+  },
+  "parameters": {
+    "r": "2",
+    "epsilon": "1/4",
+    "core_component_share": "1/2"
+  },
+  "source_sha256": {
+    "support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75",
+    "support_pair_renewal_criterion.json": "a84e968db62079f9707f361bd3c54603e134035a948f8fddb1b7abf1bf5661c1",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad"
+  },
+  "scope": [
+    "new restricted supplied support, not an extension of old side-rejoin law",
+    "same charge-sensitive rule on fresh descendants of one distinguished core",
+    "autonomous spectator splits and rejoins but never exchanges carriers with core",
+    "all event and charge provenance retained; no preparation reset at return",
+    "stationarity only of reduced live state at core decision returns, separately in conserved total sectors",
+    "no selected rates, universal pairing, full support, observer trigger, coherent geometry interference or QG"
+  ]
+}

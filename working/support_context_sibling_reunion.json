@@ -1,0 +1,360 @@
+{
+  "status": "Conditional sibling reunion plus fission passes; developed-clade reconnection still excluded",
+  "all_checks_pass": true,
+  "checks": {
+    "fission_candidate_certificate_and_sources_preserved": true,
+    "native_columns_charge_and_character_checks_rerun": true,
+    "three_outcome_menu_classified_with_fixed_restoration": true,
+    "symbolic_row_normalization_for_all_p": true,
+    "symbolic_two_sided_release_square_for_all_p": true,
+    "asymmetric_release_countercontrol_rejected": true,
+    "zero_reunion_recovers_old_row_on_all_fixtures": true,
+    "local_normalization_successors_and_all_native_squares": true,
+    "nonvacuous_reunion_shared_owner_and_zero_squares": true,
+    "positive_root_record_columns_agree_for_new_square_classes": true,
+    "native_fission_then_actual_intercontext_reunion": true,
+    "independently_evolved_branch_reconnection_is_still_legal_zero": true,
+    "p_one_blocks_both_release_orders_without_one_sided_zero": true,
+    "uniform_conditional_fission_lower_bound_unchanged": true,
+    "uniform_permanent_split_time_bound_algebra": true,
+    "triangle_partner_local_contact_obstruction_symbolic": true,
+    "normalized_positive_pair_contact_recipe_fails_native_square": true,
+    "three_incomparable_singletons_reachable_from_one_seed": true,
+    "contact_square_failure_also_at_reachable_dyadic_budgets": true
+  },
+  "counts": {
+    "positive_edges": 12190,
+    "fixtures": 3606,
+    "positive_squares": 13792,
+    "positive_shared_owner_squares": 1226,
+    "native_squares": 156526,
+    "zero_squares": 142734,
+    "filtered_effect_columns": 103518,
+    "positive_reunion_squares": 720
+  },
+  "direct_positive_root_columns": {
+    "release_release": {
+      "columns": 81,
+      "entries": 6561
+    },
+    "reunion_remote_split": {
+      "columns": 729,
+      "entries": 6561
+    }
+  },
+  "native_reunion_witness": [
+    {
+      "kind": "T",
+      "scalar": "1/2",
+      "contexts": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          "1"
+        ]
+      ]
+    },
+    {
+      "kind": "T",
+      "scalar": "1",
+      "contexts": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          "1"
+        ]
+      ]
+    },
+    {
+      "kind": "Ki",
+      "scalar": "2/3",
+      "contexts": [
+        [
+          [
+            "A"
+          ],
+          "1/2"
+        ],
+        [
+          [
+            "B"
+          ],
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "kind": "Kc",
+      "scalar": "1/3",
+      "contexts": [
+        [
+          [
+            "A",
+            "B"
+          ],
+          "1"
+        ]
+      ]
+    }
+  ],
+  "parameter_classification": {
+    "range": "0 <= p <= 1, supplied and unselected",
+    "S_a": "(1-p)*a",
+    "S_b": "(1-p)*b",
+    "Kc": "p*(a+b)",
+    "uniqueness_scope": "only these three outcomes; original singleton weights restored after release; remote shares unchanged"
+  },
+  "all_length_results": {
+    "0<p<1": "Reunion and escape positive; context count tends to infinity almost surely from one seed context",
+    "p=0": "Original fission candidate",
+    "p=1": "No permanent split; at most two contexts from one seed context",
+    "bound": "E[global events until next permanent split of intact clade of mass M] <= 223/[31*M*(1-p)]",
+    "scope": "Analytic retry/locality proof; not a physical-time bound, critical exponent or simulation estimate"
+  },
+  "missing_legal_actions": [
+    [
+      "Ki",
+      [
+        "S0(A)",
+        "S0(B)"
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      "F",
+      [
+        "S0(A)",
+        "S0(B)"
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  ],
+  "triangle_contact_obstruction": {
+    "hypotheses": [
+      "three mutually incomparable singleton contexts, all three pairs positive",
+      "cross Ki joins two singletons to one paired context; cross F joins to one singleton",
+      "positive cross Ki coefficient is unchanged by the third singleton S",
+      "after cross Ki the isolated third singleton resumes its old budget",
+      "only singleton S and balanced cross Ki/F, with normalized total budget one"
+    ],
+    "forced": "S_i = m_i for every i, hence normalization forces sum(pair_contact_coefficients)=0",
+    "scope": "No-go for this endpoint-local/restoration ansatz, not reconnection in general",
+    "normalized_countercontrol_path_weights": [
+      "1/81",
+      "5/486"
+    ],
+    "reachable_countercontrol_path_weights": [
+      "1/96",
+      "7/768"
+    ],
+    "reachable_owner_phase_witness": {
+      "word": [
+        [
+          "T",
+          [
+            "A"
+          ]
+        ],
+        [
+          "T",
+          [
+            "B"
+          ]
+        ],
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ]
+        ],
+        [
+          "S",
+          [
+            "A"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(A)"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(A)"
+          ]
+        ],
+        [
+          "Ki",
+          [
+            "S0(A)",
+            "S1(A)"
+          ]
+        ],
+        [
+          "S",
+          [
+            "S0(A)"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(S0(A))"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(S0(A))"
+          ]
+        ],
+        [
+          "F",
+          [
+            "S0(S0(A))",
+            "S1(S0(A))"
+          ]
+        ],
+        [
+          "S",
+          [
+            "S1(A)"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(S1(A))"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(S1(A))"
+          ]
+        ],
+        [
+          "F",
+          [
+            "S0(S1(A))",
+            "S1(S1(A))"
+          ]
+        ],
+        [
+          "S",
+          [
+            "B"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(B)"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(B)"
+          ]
+        ],
+        [
+          "F",
+          [
+            "S0(B)",
+            "S1(B)"
+          ]
+        ]
+      ],
+      "contexts": [
+        [
+          [
+            "F(S0(B),S1(B))"
+          ],
+          "1/2"
+        ],
+        [
+          [
+            "F(S0(S0(A)),S1(S0(A)))"
+          ],
+          "1/4"
+        ],
+        [
+          [
+            "F(S0(S1(A)),S1(S1(A)))"
+          ],
+          "1/4"
+        ]
+      ],
+      "state": [
+        [
+          0,
+          1,
+          1,
+          7,
+          15,
+          31,
+          31,
+          127,
+          255,
+          511,
+          511,
+          2047,
+          255,
+          4351,
+          4351,
+          28927,
+          15,
+          65551,
+          65551,
+          458767
+        ],
+        [
+          [
+            "F(S0(B),S1(B))",
+            19
+          ],
+          [
+            "F(S0(S0(A)),S1(S0(A)))",
+            11
+          ],
+          [
+            "F(S0(S1(A)),S1(S1(A)))",
+            15
+          ]
+        ]
+      ]
+    },
+    "escape_routes": [
+      "joint context-dependent weights beyond partner-local contact",
+      "restricted dynamically consistent contact eligibility",
+      "different post-contact routing or restored budgets/instruments"
+    ]
+  },
+  "source_sha256": {
+    "support_context_sibling_reunion.py": "dc52f2d6aba1e1207db2c167058bfedbf0379f385ebb0aba930b90232f9b99f3",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07",
+    "support_generative_context_fission.json": "222213c30e0be4e934472955d6985208e662d2ef9c6283f0ffd05d17a5be3866",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  },
+  "scope": [
+    "Supplied scalar reunion rule; no new native charge map or fitted parameter",
+    "Native factor-disjoint marked-history covariance, not an additional Bell-causality theorem",
+    "Positive-root fixed native maps; no arbitrary phase choices introduced",
+    "Contexts can reunite only before separate development; no interacting clade network or emergent geometry",
+    "All-length and parameter claims rest on analytic proof; finite fixtures are implementation checks"
+  ]
+}

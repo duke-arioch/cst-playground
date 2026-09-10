@@ -1,0 +1,400 @@
+{
+  "experiment": "Z3 flux-tilt Doob versus boundary-state classification",
+  "scope": "selected scalar cycle marginal only; full charge-resolved growth and a global all-causet bridge are not classified",
+  "base_flux_ablation": {
+    "uniform_counting": {
+      "unnormalized_flux_weight": [
+        27.0,
+        27.0,
+        27.0
+      ],
+      "normalized_flux_weight": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "flat_to_each_curved_ratio": 1.0,
+      "uniform_total_variation": 0.0,
+      "generator_harmonic_residual": 1.27675647831893e-15
+    },
+    "edge_only": {
+      "unnormalized_flux_weight": [
+        2.6983672789763364,
+        2.500287993296543,
+        2.500287993296544
+      ],
+      "normalized_flux_weight": [
+        0.35048540895784375,
+        0.32475729552107807,
+        0.3247572955210782
+      ],
+      "flat_to_each_curved_ratio": 1.079222588042201,
+      "uniform_total_variation": 0.017152075624510404,
+      "generator_harmonic_residual": 0.132052857119862
+    },
+    "terminal_charge_only": {
+      "unnormalized_flux_weight": [
+        1.8718725483653338,
+        1.8718725483653347,
+        1.8718725483653347
+      ],
+      "normalized_flux_weight": [
+        0.3333333333333332,
+        0.33333333333333337,
+        0.33333333333333337
+      ],
+      "flat_to_each_curved_ratio": 0.9999999999999996,
+      "uniform_total_variation": 1.1102230246251565e-16,
+      "generator_harmonic_residual": 5.574823464274342e-16
+    },
+    "full_factorized": {
+      "unnormalized_flux_weight": [
+        1.0359514829502294,
+        0.12897281754120496,
+        0.12897281754120493
+      ],
+      "normalized_flux_weight": [
+        0.8006444009438599,
+        0.09967779952806999,
+        0.09967779952806997
+      ],
+      "flat_to_each_curved_ratio": 8.032324195904753,
+      "uniform_total_variation": 0.46731106761052665,
+      "generator_harmonic_residual": 0.6046524436060163
+    },
+    "direct_history_amplitude": {
+      "unnormalized_flux_weight": [
+        1.0359514829502294,
+        0.12897281754120493,
+        0.1289728175412049
+      ],
+      "normalized_flux_weight": [
+        0.80064440094386,
+        0.09967779952806999,
+        0.09967779952806997
+      ],
+      "flat_to_each_curved_ratio": 8.032324195904755,
+      "uniform_total_variation": 0.46731106761052665,
+      "generator_harmonic_residual": 0.6046524436060163
+    }
+  },
+  "charge_coboundary_amplification": {
+    "full_vs_edge_only_flux_TV": 0.4501589919860163,
+    "edge_only_log_flat_curved_ratio": 0.07624095605023085,
+    "full_log_flat_curved_ratio": 2.0834739251707584,
+    "excess_log_bias_from_edge_charge_correlation": 2.0072329691205275
+  },
+  "edge_flux_heat_identity": {
+    "normalized_one_edge_law": [
+      0.6003330044548081,
+      0.19983349777259599,
+      0.19983349777259599
+    ],
+    "one_edge_Fourier_retention": 0.4004995066822121,
+    "one_edge_effective_area": 0.915042744229258,
+    "four_edge_diamond_effective_area": 3.660170976917032,
+    "predicted_fourfold_convolution": [
+      0.35048540895784397,
+      0.32475729552107824,
+      0.32475729552107824
+    ],
+    "measured_edge_only_flux_marginal": [
+      0.35048540895784375,
+      0.32475729552107807,
+      0.3247572955210782
+    ],
+    "edge_flux_is_exact_heat_kernel_residual": 2.220446049250313e-16,
+    "convolving_additional_heat_increment_residual": 1.1102230246251565e-16,
+    "maximum_pointwise_product_vs_convolution_TV": 0.5920871323339697,
+    "interpretation": "after the charge coboundary is removed, the isolated-diamond flux marginal of four independent edge marks lies exactly on the same Z3 heat semigroup.  Multiplication by a second heat weight is Bayesian/end-point fusion, whereas an independent additive heat increment composes by convolution.  Marginal equality does not turn an edge-factorized law into a non-coboundary face interaction."
+  },
+  "direct_factorization_residual": 6.938893903907228e-18,
+  "bare_heat_generator": [
+    [
+      -0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.3333333333333333,
+      -0.6666666666666666,
+      0.3333333333333333
+    ],
+    [
+      0.3333333333333333,
+      0.3333333333333333,
+      -0.6666666666666666
+    ]
+  ],
+  "generator_eigenvalues": [
+    -1.0,
+    -0.9999999999999999,
+    -2.7755575615628914e-17
+  ],
+  "homogeneous_Doob_test": {
+    "base_b": [
+      1.0359514829502294,
+      0.12897281754120496,
+      0.12897281754120493
+    ],
+    "normalized_b": [
+      0.8006444009438599,
+      0.09967779952806999,
+      0.09967779952806997
+    ],
+    "flat_to_curved_ratio": 8.032324195904753,
+    "best_eigenvalue": -0.4956393870594957,
+    "eigen_residual": 0.3662502300364672,
+    "relative_eigen_residual": 0.6057202512111421,
+    "strict_positive_eigenfunction_theorem": "Q_t is strictly positive for t>0; Perron-Frobenius makes the constant vector the unique strictly positive eigenfunction. The measured b is positive and nonconstant.",
+    "rows": [
+      {
+        "first_time": 0.1,
+        "second_time": 0.2,
+        "Chapman_Kolmogorov_residual": 0.042790827134805864,
+        "row_stochastic_residual": 1.1102230246251565e-16
+      },
+      {
+        "first_time": 0.3,
+        "second_time": 0.7,
+        "Chapman_Kolmogorov_residual": 0.07555061820307385,
+        "row_stochastic_residual": 0.0
+      },
+      {
+        "first_time": 0.5,
+        "second_time": 1.0,
+        "Chapman_Kolmogorov_residual": 0.07337521884488252,
+        "row_stochastic_residual": 2.220446049250313e-16
+      },
+      {
+        "first_time": 1.0,
+        "second_time": 2.0,
+        "Chapman_Kolmogorov_residual": 0.03811193960871173,
+        "row_stochastic_residual": 2.220446049250313e-16
+      }
+    ],
+    "maximum_Chapman_Kolmogorov_residual": 0.07555061820307385,
+    "endpoint_row_formula_residual": 0.0
+  },
+  "fixed_horizon_bridge": {
+    "formula": "h_s=Q_(T-s)b; K_(s,t)(x,y)=Q_(t-s)(x,y)h_t(y)/h_s(x)",
+    "rows": [
+      {
+        "horizon": 1.0,
+        "first_cut": 0.25,
+        "second_cut": 0.65,
+        "composition_residual": 2.220446049250313e-16,
+        "row_stochastic_residual": 2.220446049250313e-16,
+        "endpoint_tilt_residual": 0.0,
+        "reflection_residual": 1.6653345369377348e-16
+      },
+      {
+        "horizon": 2.0,
+        "first_cut": 0.4,
+        "second_cut": 1.3,
+        "composition_residual": 5.551115123125783e-17,
+        "row_stochastic_residual": 2.220446049250313e-16,
+        "endpoint_tilt_residual": 0.0,
+        "reflection_residual": 5.551115123125783e-17
+      },
+      {
+        "horizon": 5.0,
+        "first_cut": 1.0,
+        "second_cut": 3.0,
+        "composition_residual": 1.1102230246251565e-16,
+        "row_stochastic_residual": 2.220446049250313e-16,
+        "endpoint_tilt_residual": 1.1102230246251565e-16,
+        "reflection_residual": 1.1102230246251565e-16
+      },
+      {
+        "horizon": 10.0,
+        "first_cut": 2.0,
+        "second_cut": 7.0,
+        "composition_residual": 5.551115123125783e-17,
+        "row_stochastic_residual": 2.220446049250313e-16,
+        "endpoint_tilt_residual": 0.0,
+        "reflection_residual": 4.163336342344337e-17
+      }
+    ],
+    "maximum_composition_residual": 2.220446049250313e-16,
+    "maximum_stochastic_residual": 2.220446049250313e-16,
+    "maximum_endpoint_residual": 1.1102230246251565e-16,
+    "maximum_reflection_residual": 1.6653345369377348e-16,
+    "local_horizon_dependence_rows": [
+      {
+        "terminal_horizon": 0.5,
+        "early_transition_from_flat": [
+          0.981823513004779,
+          0.009088243497610489,
+          0.009088243497610489
+        ],
+        "TV_from_bare_heat_step": 0.04526523431413933
+      },
+      {
+        "terminal_horizon": 1.0,
+        "early_transition_from_flat": [
+          0.9700731774294649,
+          0.014963411285267637,
+          0.014963411285267637
+        ],
+        "TV_from_bare_heat_step": 0.033514898738825114
+      },
+      {
+        "terminal_horizon": 2.0,
+        "early_transition_from_flat": [
+          0.952266247932305,
+          0.023866876033847493,
+          0.023866876033847493
+        ],
+        "TV_from_bare_heat_step": 0.01570796924166531
+      },
+      {
+        "terminal_horizon": 5.0,
+        "early_transition_from_flat": [
+          0.9374800055168957,
+          0.03125999724155224,
+          0.03125999724155224
+        ],
+        "TV_from_bare_heat_step": 0.0009217268262559294
+      },
+      {
+        "terminal_horizon": 10.0,
+        "early_transition_from_flat": [
+          0.936564547503911,
+          0.03171772624804441,
+          0.03171772624804441
+        ],
+        "TV_from_bare_heat_step": 6.2688132714330824e-06
+      }
+    ],
+    "same_early_step_horizon_TV_diameter": 0.04525896550086789
+  },
+  "initial_state_control": {
+    "rows": [
+      {
+        "time": 0.1,
+        "heat_evolved_initial_b": [
+          0.75617387316967,
+          0.12191306341516499,
+          0.12191306341516497
+        ],
+        "endpoint_conditioned_b": [
+          0.9916371995875991,
+          0.004181400206200453,
+          0.004181400206200452
+        ],
+        "total_variation": 0.2354633264179291
+      },
+      {
+        "time": 0.5,
+        "heat_evolved_initial_b": [
+          0.616771823462161,
+          0.19161408826891946,
+          0.1916140882689194
+        ],
+        "endpoint_conditioned_b": [
+          0.9576070582024437,
+          0.02119647089877814,
+          0.021196470898778137
+        ],
+        "total_variation": 0.34083523474028266
+      },
+      {
+        "time": 1.0,
+        "heat_evolved_initial_b": [
+          0.5052474677391239,
+          0.24737626613043798,
+          0.24737626613043795
+        ],
+        "endpoint_conditioned_b": [
+          0.916861352949234,
+          0.04156932352538306,
+          0.041569323525383055
+        ],
+        "total_variation": 0.41161388521011
+      },
+      {
+        "time": 2.0,
+        "heat_evolved_initial_b": [
+          0.3965770090280078,
+          0.3017114954859961,
+          0.301711495485996
+        ],
+        "endpoint_conditioned_b": [
+          0.8551136780759951,
+          0.0724431609620024,
+          0.07244316096200237
+        ],
+        "total_variation": 0.45853666904798734
+      },
+      {
+        "time": 5.0,
+        "heat_evolved_initial_b": [
+          0.33648205053897906,
+          0.3317589747305104,
+          0.3317589747305104
+        ],
+        "endpoint_conditioned_b": [
+          0.8038405998392769,
+          0.09807970008036156,
+          0.09807970008036154
+        ],
+        "total_variation": 0.46735854930029774
+      }
+    ],
+    "minimum_TV_separation": 0.2354633264179291,
+    "maximum_TV_separation": 0.46735854930029774
+  },
+  "new_bulk_potential_control": {
+    "potential_V_equals_minus_Lb_over_b": [
+      0.583668688695787,
+      -2.3441080653015836,
+      -2.3441080653015844
+    ],
+    "potential_spread": 2.9277767539973714,
+    "Schrodinger_harmonic_residual": 9.475803812828412e-17,
+    "Doob_generator": [
+      [
+        -0.08299797797087968,
+        0.04149898898543985,
+        0.04149898898543984
+      ],
+      [
+        2.6774413986349175,
+        -3.010774731968251,
+        0.33333333333333326
+      ],
+      [
+        2.677441398634918,
+        0.33333333333333337,
+        -3.0107747319682514
+      ]
+    ],
+    "Doob_generator_rowsum_residual": 2.220446049250313e-16,
+    "Doob_generator_offdiagonal_floor": 0.04149898898543984,
+    "unit_time_endpoint_TV_from_conditioned_family": 0.054973856542754496,
+    "interpretation": "a genuine homogeneous repair exists only after adding a new flatness-dependent Feynman-Kac potential; it is a different bulk law and does not reproduce the endpoint-conditioned family"
+  },
+  "decision": {
+    "base_flux_tilt_is_positive_nonconstant": true,
+    "base_flux_tilt_is_heat_generator_eigenfunction": false,
+    "time_homogeneous_bare_heat_Doob_transform_exists": false,
+    "fixed_horizon_boundary_bridge_exists": true,
+    "tilt_is_merely_an_initial_distribution": false,
+    "edge_only_bulk_factor_already_biases_flux": true,
+    "charge_terminal_factor_already_biases_flux": false,
+    "minimal_new_Feynman_Kac_potential_can_make_b_harmonic": true,
+    "Doob_gauged_edge_flux_marginal_is_exact_heat_kernel": true,
+    "additional_independent_heat_increment_composes_by_convolution": true,
+    "programme_adoption": false
+  },
+  "premortem": {
+    "analytic_first": "CLEAN: eigenfunction necessity and bridge composition are exact",
+    "observable": "CLEAN: supported reflection-invariant scalar cycle flux",
+    "smuggled_assumption": "FLAG: charge and edge data are aggregated into one flux marginal; no conclusion about the full event kernel is promoted",
+    "physical_vs_algorithmic": "CLEAN: no simulation or birth-order clock",
+    "effect_size": "CLEAN: eigen, Chapman-Kolmogorov and horizon-TV defects reported",
+    "simplest_alternative": "CLEAN: exact terminal bridge and initial-state controls are built",
+    "falsifier": "CLEAN: a positive eigenfunction, homogeneous CK pass, or failed bridge identity would overturn the classification"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "Joint cross-only matching terminal laws pass; positive two-decision graft excluded under ordinary release restoration",
+  "all_checks_pass": true,
+  "checks": {
+    "support_activation_preparation_gate.json_and_direct_sources_preserved": true,
+    "support_joint_pending_contact.json_and_direct_sources_preserved": true,
+    "native_charge_record_positive_root_audit": true,
+    "all_four_outcomes_have_native_order_independent_endpoints": true,
+    "terminal_one_edge_continuations_normalized_and_covariant": true,
+    "two_edge_prior_has_same_single_endpoint_marginals": true,
+    "single_release_checks_pass_but_double_release_fails": true,
+    "terminal_double_release_order_is_not_itself_defective": true,
+    "double_release_separates_joint_occupancy": true,
+    "general_asymmetric_one_edge_midrow_forced_response": true,
+    "joint_graft_nonnegative_gap_certificate": true,
+    "balanced_source_and_successor_force_equal_response": true,
+    "zero_contact_is_consistent_boundary_of_obstruction": true,
+    "two_edge_control_gap_equals_occupancy_certificate": true,
+    "four_native_birth_order_map_controls": true
+  },
+  "terminal_counts": {
+    "positive_edges": 252,
+    "balanced_active_pairs": 76,
+    "zero_squares": 715,
+    "native_squares": 1041,
+    "positive_squares": 326,
+    "fixtures": 33,
+    "positive_contact_or_internal_join_squares": 216,
+    "positive_two_cross_contact_squares": 8
+  },
+  "four_outcomes": [
+    {
+      "A": "F",
+      "C": "F",
+      "A_descendants": 1,
+      "C_descendants": 1,
+      "cross_edges": 1,
+      "expected_pending_edges": "1/2"
+    },
+    {
+      "A": "F",
+      "C": "Ki",
+      "A_descendants": 1,
+      "C_descendants": 2,
+      "cross_edges": 2,
+      "expected_pending_edges": "1/2"
+    },
+    {
+      "A": "Ki",
+      "C": "F",
+      "A_descendants": 2,
+      "C_descendants": 1,
+      "cross_edges": 2,
+      "expected_pending_edges": "1/2"
+    },
+    {
+      "A": "Ki",
+      "C": "Ki",
+      "A_descendants": 2,
+      "C_descendants": 2,
+      "cross_edges": 4,
+      "expected_pending_edges": "1/2"
+    }
+  ],
+  "native_map_controls": {
+    "Ki/Ki": {
+      "columns": 6561,
+      "entries": 6561
+    },
+    "Ki/F": {
+      "columns": 6561,
+      "entries": 6561
+    },
+    "F/Ki": {
+      "columns": 6561,
+      "entries": 6561
+    },
+    "F/F": {
+      "columns": 6561,
+      "entries": 6561
+    }
+  },
+  "correlated_control": {
+    "each_single_release": "3/16",
+    "KK_double_release": "5/128",
+    "KF_double_release": "1/32",
+    "defect": "1/128",
+    "KK_both_A_matched": "1/2",
+    "KF_both_A_matched": "0"
+  },
+  "analytic_certificate": {
+    "one_release": "Same waiting-endpoint matched marginals across the other decision outcomes.",
+    "two_releases": "m0*m1*p^2*t=0; cross-only KF has t=0, so KK two-edge probability vanishes.",
+    "remaining_prior": "Empty or one cross-edge; common total edge probability R across FF,FK,KF,KK.",
+    "forced_C_response_after_F_A": "H(a,b,p*R)",
+    "forced_C_response_after_Ki_A": "H(a/2,b,p*R)",
+    "positive_gap": "a*b^2*p*R/[(a+b-a*p*R)(a+2*b-a*p*R)]"
+  },
+  "scope": [
+    "Prepared two-pair boundary, positive a,b and a common supplied 0<p<1.",
+    "Only native balanced Ki/F on undecided contexts and S on waiting singletons; no sibling pending contacts before completion.",
+    "After both decisions, existing pending-matching continuation with arbitrary priors on cross-family matchings.",
+    "Released and untouched remote contexts immediately retain their ordinary instruments and nominal budgets.",
+    "No prior symmetry or selection of only one child is assumed in the obstruction.",
+    "All endpoint continuations must agree after native independent-order swaps, including subsequent release histories.",
+    "Joint continuations with different early menus, release restoration, routing or instruments are not excluded.",
+    "No recurrent law, seed-generated geometry, or simulator modification is claimed."
+  ],
+  "source_sha256": {
+    "support_joint_descendant_activation_gate.py": "6ca517ee59194dddd560ee6e4cc1047899c76de11ab3d17bc6829dad8d2a0bb8",
+    "support_activation_preparation_gate.json": "97ba17446a52f1d0c2e5d85dc2b34469868dd53ce43e5619080256b70ef019e6",
+    "support_joint_pending_contact.py": "ecf79afb4894b9eb669cd0f9dbadfeb8c9c8154a1bceb03f7743eae56d96b49a",
+    "support_joint_pending_contact.json": "d29024c554cf4daffecf1d909535eddddf928a73b203351a508a5610c4b125ae",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

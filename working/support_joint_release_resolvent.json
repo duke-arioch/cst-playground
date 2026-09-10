@@ -1,0 +1,224 @@
+{
+  "status": "joint original-boundary central law passes; fixed-coefficient split partner fails C_r",
+  "checks": {
+    "positive_potentials_solve_joint_rows": true,
+    "all_native_raw_and_normalized_disjoint_squares_pass": true,
+    "zero_support_squares_checked": true,
+    "original_boundary_release_cross_and_rejoin_positive": true,
+    "all_full_endpoint_presentations_equal_from_original_BASE": true,
+    "earlier_join_transport_activation_defect_removed": true,
+    "strict_transient_resolvent_bound": true,
+    "inserted_split_resolvent_identity": true,
+    "constant_Ki_F_matching_rejected_for_this_family": true,
+    "eigenvector_matching_positive_control": true,
+    "cross_contact_total_is_state_dependent": true,
+    "common_eigenvector_obstruction_and_zero_synchronization_control": true
+  },
+  "all_checks_pass": true,
+  "counts": {
+    "normalized_rows": 1208,
+    "native_disjoint_squares": 59125,
+    "zero_squares": 53609
+  },
+  "lambda": "5",
+  "spectator_raw_matrix": [
+    [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "3/2",
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "3/2",
+      "2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "1"
+    ]
+  ],
+  "potentials": {
+    "D": {
+      "U": "3589/16224",
+      "C": "3167/6084",
+      "I": "9277/12168",
+      "L": "36845/97344",
+      "R": "41915/97344"
+    },
+    "F": {
+      "U": "133/936",
+      "C": "9/26",
+      "I": "79/156",
+      "L": "157/624",
+      "R": "61/208"
+    },
+    "K": {
+      "U": "2/9",
+      "C": "2/3",
+      "I": "1",
+      "L": "1/2",
+      "R": "2/3"
+    },
+    "X": {
+      "U": "0",
+      "C": "2/3",
+      "I": "1",
+      "L": "1/2",
+      "R": "2/3"
+    }
+  },
+  "release_cross_fixture": {
+    "births": 9,
+    "presentations": 86,
+    "each_history_mass": "36504/7009765625"
+  },
+  "original_boundary_Ki_transport_square": [
+    "8112/448625",
+    "8112/448625"
+  ],
+  "protected_context_ratios": [
+    {
+      "outside_prefix": [],
+      "Ki_over_F": "208/133"
+    },
+    {
+      "outside_prefix": [
+        [
+          "S",
+          [
+            "C"
+          ]
+        ]
+      ],
+      "Ki_over_F": "52/27"
+    },
+    {
+      "outside_prefix": [
+        [
+          "S",
+          [
+            "C"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(C)"
+          ]
+        ]
+      ],
+      "Ki_over_F": "312/157"
+    },
+    {
+      "outside_prefix": [
+        [
+          "S",
+          [
+            "C"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(C)"
+          ]
+        ]
+      ],
+      "Ki_over_F": "416/183"
+    },
+    {
+      "outside_prefix": [
+        [
+          "S",
+          [
+            "C"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(C)"
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(C)"
+          ]
+        ]
+      ],
+      "Ki_over_F": "156/79"
+    }
+  ],
+  "spectator_eigenvector_test_Mv_over_v": {
+    "U": "4",
+    "C": "13/4",
+    "I": "3",
+    "L": "3",
+    "R": "5/2"
+  },
+  "cross_rates_after_split": {
+    "C": "3/20",
+    "I": "1/5",
+    "L": "1/5",
+    "R": "3/10"
+  },
+  "family_common_eigenvector_controls": [
+    {
+      "u": "1",
+      "v": "1",
+      "kappa": "3/2",
+      "forced_spectator_eigenvalue": "2",
+      "incomparable_row_residual_at_unit_h": "3/2"
+    },
+    {
+      "u": "2",
+      "v": "3",
+      "kappa": "2/7",
+      "forced_spectator_eigenvalue": "5",
+      "incomparable_row_residual_at_unit_h": "2/7"
+    },
+    {
+      "u": "2",
+      "v": "3",
+      "kappa": "0",
+      "forced_spectator_eigenvalue": "5",
+      "incomparable_row_residual_at_unit_h": "0"
+    }
+  ],
+  "scope": [
+    "normalized nonnegative central scalar law from unchanged original BASE",
+    "finite logical relation quotient used only for a supplied supporting example",
+    "cross target, raw weights, restricted menu and harmonic boundary data are choices",
+    "does not belong to any C_r with constant core coefficients; no full-support or CP/QG claim",
+    "family no-go: one-way left-channel conversion, fixed raw coefficients, F then obligatory S into the identical K continuation",
+    "zero-synchronization common-eigenvector control concerns the split block, not the original-boundary full model",
+    "all-depth proof is harmonic telescoping and positive resolvents, not depth extrapolation"
+  ],
+  "source_sha256": {
+    "support_joint_release_resolvent.py": "3b0964b73d991b9f075df1b4ef86c0a1886cd8d721cc15877af64a8ba849f774",
+    "support_pair_contact_sectors.py": "e98caf410b28f9577ee78f4db418a1432dad5b50ac0b6e288b9d4c5efff7e27d",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad"
+  }
+}

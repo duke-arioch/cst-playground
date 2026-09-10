@@ -1,0 +1,783 @@
+{
+  "title": "K_(2,6) four-support carrier falsification gate",
+  "scope": {
+    "field": "F3",
+    "global_graph": "K_(2,6)",
+    "group": "GL(2,3) x S6",
+    "pre_registered_formula": "C_n = direct sum over four-branch subsets T of C_T; dim C_n = 24 binom(n,4)"
+  },
+  "analytic_classification": {
+    "branch_charge_types": [
+      {
+        "charge_type": [
+          0,
+          0,
+          6
+        ],
+        "projective_causal_lines": 1,
+        "rank_one_carrier_size": 8
+      },
+      {
+        "charge_type": [
+          0,
+          3,
+          3
+        ],
+        "projective_causal_lines": 10,
+        "rank_one_carrier_size": 80
+      },
+      {
+        "charge_type": [
+          1,
+          1,
+          4
+        ],
+        "projective_causal_lines": 30,
+        "rank_one_carrier_size": 240
+      },
+      {
+        "charge_type": [
+          2,
+          2,
+          2
+        ],
+        "projective_causal_lines": 45,
+        "rank_one_carrier_size": 360
+      },
+      {
+        "charge_type": [
+          3,
+          0,
+          3
+        ],
+        "projective_causal_lines": 20,
+        "rank_one_carrier_size": 160
+      },
+      {
+        "charge_type": [
+          4,
+          1,
+          1
+        ],
+        "projective_causal_lines": 15,
+        "rank_one_carrier_size": 120
+      }
+    ],
+    "predicted_carrier_dimension": 360,
+    "naive_independent_face_sum": 720,
+    "face_membership_multiplicity": 2,
+    "correction": "six 120-state faces overlap pairwise in fifteen 24-state D55 cells"
+  },
+  "full_character_orbit_census": {
+    "character_count": 59049,
+    "orbit_count": 23,
+    "orbit_rows": [
+      {
+        "size": 1,
+        "matrix_rank": 0,
+        "affine_rank": 0,
+        "linear_rank": 0,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 8,
+        "matrix_rank": 1,
+        "affine_rank": 2,
+        "linear_rank": 2,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "size": 80,
+        "matrix_rank": 1,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "size": 120,
+        "matrix_rank": 1,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "size": 160,
+        "matrix_rank": 1,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "size": 240,
+        "matrix_rank": 1,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "size": 360,
+        "matrix_rank": 1,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "size": 480,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 720,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "size": 720,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "size": 960,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "size": 1920,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "size": 2160,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 2160,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 2880,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 2880,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "size": 2880,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "size": 4320,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "size": 4320,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 5760,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "size": 8640,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "size": 8640,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "size": 8640,
+        "matrix_rank": 2,
+        "affine_rank": 10,
+        "linear_rank": 10,
+        "representative": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "rank_one_orbit_sizes_from_charge_types": [
+      8,
+      80,
+      120,
+      160,
+      240,
+      360
+    ],
+    "full_span_orbit_sizes": [
+      80,
+      120,
+      160,
+      240,
+      360,
+      480,
+      720,
+      720,
+      960,
+      1920,
+      2160,
+      2160,
+      2880,
+      2880,
+      2880,
+      4320,
+      4320,
+      5760,
+      8640,
+      8640,
+      8640
+    ],
+    "proper_invariant_span_dimensions": [
+      2
+    ]
+  },
+  "four_support_carrier": {
+    "dimension": 360,
+    "cell_count": 15,
+    "cell_size_histogram": {
+      "24": 15
+    },
+    "face_rows": [
+      {
+        "omitted_branch": 0,
+        "sector_size": 120,
+        "literal_K25_carrier_match": true,
+        "four_support_cell_count": 5
+      },
+      {
+        "omitted_branch": 1,
+        "sector_size": 120,
+        "literal_K25_carrier_match": true,
+        "four_support_cell_count": 5
+      },
+      {
+        "omitted_branch": 2,
+        "sector_size": 120,
+        "literal_K25_carrier_match": true,
+        "four_support_cell_count": 5
+      },
+      {
+        "omitted_branch": 3,
+        "sector_size": 120,
+        "literal_K25_carrier_match": true,
+        "four_support_cell_count": 5
+      },
+      {
+        "omitted_branch": 4,
+        "sector_size": 120,
+        "literal_K25_carrier_match": true,
+        "four_support_cell_count": 5
+      },
+      {
+        "omitted_branch": 5,
+        "sector_size": 120,
+        "literal_K25_carrier_match": true,
+        "four_support_cell_count": 5
+      }
+    ],
+    "face_membership_histogram": {
+      "2": 360
+    },
+    "face_pair_rows": [
+      {
+        "omitted_pair": [
+          0,
+          1
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          0,
+          2
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          0,
+          3
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          0,
+          4
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          0,
+          5
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          1,
+          2
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          1,
+          3
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          1,
+          4
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          1,
+          5
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          2,
+          3
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          2,
+          4
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          2,
+          5
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          3,
+          4
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          3,
+          5
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      },
+      {
+        "omitted_pair": [
+          4,
+          5
+        ],
+        "intersection_size": 24,
+        "literal_D55_carrier_match": true
+      }
+    ],
+    "triple_face_intersection_histogram": {
+      "0": 20
+    },
+    "subset_dimension_failures": 0,
+    "subset_intersection_failures": 0,
+    "S6_cell_covariance_failures": 0,
+    "S6_face_covariance_failures": 0
+  },
+  "invariant_algebra": {
+    "commutant_dimension": 21,
+    "center_dimension": 15,
+    "maximum_orbital_commutator": 2782.344335268372,
+    "abelian": false,
+    "Wedderburn_multiplicities": "C^13 direct-sum M2 direct-sum M2"
+  },
+  "uniform_phase_frame": {
+    "holonomy_orbit_count": 23,
+    "holonomy_orbit_sizes": [
+      1,
+      48,
+      80,
+      120,
+      120,
+      120,
+      480,
+      720,
+      720,
+      960,
+      960,
+      2160,
+      2160,
+      2880,
+      2880,
+      2880,
+      4320,
+      4320,
+      4320,
+      5760,
+      5760,
+      8640,
+      8640
+    ],
+    "normalization_residual": 2.220446049250313e-16,
+    "effect_span": 13,
+    "generated_algebra_dimension": 21,
+    "maximum_effect_commutator": 0.04452350210883841,
+    "maximum_effect_commutator_pair": [
+      14,
+      15
+    ]
+  },
+  "decisions": {
+    "analytic_type_222_predicts_360_not_720": true,
+    "candidate_is_one_exact_joint_orbit": true,
+    "candidate_partitions_into_fifteen_literal_D55_cells": true,
+    "six_K25_faces_glue_with_predicted_overlaps": true,
+    "support_sectors_obey_exact_intersection_cosheaf_law": true,
+    "full_S6_covariance_preserves_cells_and_faces": true,
+    "invariant_carrier_algebra_is_exactly_C13_plus_M2_plus_M2": true,
+    "uniform_phase_orbits_are_normalized_and_noncommuting": true,
+    "rank_one_type_classification_matches_full_orbit_census": true
+  },
+  "all_tests_pass": true,
+  "hypotheses": {
+    "literal_four_support_formula": "PASS",
+    "n6_abelian_refoliation_extension": "FAIL"
+  },
+  "verdict": "SUPPORT PASS; PHASE/REFOLIATION FAIL",
+  "status": {
+    "D58": "derived_contract: the literal support-natural K_(2,n) carrier is the four-support family C_n with dimension 24 binom(n,4), exact support intersections, and an exhaustive K_(2,6) certificate",
+    "D59": "derived_contract / negative theorem: the n=6 commutant is C^13 direct-sum M2 direct-sum M2, and the uniform phase effects generate it and do not commute",
+    "rejected_C58_C60_extension": "the uniform global phase read does not remain strictly refoliating at n=6",
+    "not_claimed": "absolute projective minimality, arbitrary-n multiplicity-freeness, a phase fiducial, growth law, or continuum limit"
+  },
+  "premortem": {
+    "analytic_test_first": "CLEAN: branch-charge counting fixes 360 before enumeration; enumeration is only a falsifier",
+    "observable": "CLEAN: branch support is the intrinsic vanishing locus of the character and subset sectors are Haar-support sectors",
+    "smuggled_assumption": "CLEAN: overlapping parent faces are retained and measured rather than assumed independent",
+    "physical_vs_algorithmic": "CLEAN: all 720 branch permutations are checked, so the support cells are not chart artifacts",
+    "scale": "CLEAN WITH LIMIT: the dimension formula is exact, but arbitrary-n invariant-algebra behavior is not extrapolated",
+    "simplest_alternative": "CLEAN: the complete orbit census retains smaller carriers; only the named four-support requirement selects 360",
+    "falsifier": "wrong orbit size, nonliteral face restriction, incorrect overlaps, or failed S6 covariance falsifies D58; a non-Abelian commutant or noncommuting phase effects falsifies C61\u2014and both phase falsifiers fire"
+  },
+  "limitations": [
+    "support-natural minimality means literal containment of D55 on every four-branch subset; it is not absolute projective minimality",
+    "because 3 divides 6, the causal standard module has proper invariant structure; no irreducibility shortcut is used",
+    "the phase-frame normalization and information content are not tested here",
+    "no append amplitudes, publication trigger, geometry map, or cosmological state is selected"
+  ]
+}

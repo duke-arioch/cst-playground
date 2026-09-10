@@ -1,0 +1,342 @@
+{
+  "status": "Roles reconstruct from seed and native log; unknown seed is identified almost surely under the positive recurrent law; no context-birth rule derived",
+  "all_checks_pass": true,
+  "checks": {
+    "previous_composition_sources_unchanged": true,
+    "frozen_positive_law_certificate_rerun": true,
+    "routing_has_unique_local_inverse_on_every_audited_assignment": true,
+    "every_existing_transition_preserves_two_nonempty_contexts": true,
+    "all_twenty_core_decisions_have_two_identifying_words": true,
+    "native_marker_needs_no_recorded_role_or_filter_bit": true,
+    "decoder_respects_all_2074_disjoint_comparisons": true,
+    "every_interface_has_a_finite_path_to_an_identifying_word": true,
+    "uniform_identification_bound_is_strictly_positive": true,
+    "initial_untyped_boundary_has_multiple_admissible_role_assignments": true,
+    "neutral_F_return_keeps_both_role_orientations_possible": true,
+    "ambiguous_return_word_repeats_at_arbitrary_length_by_interface_identity": true,
+    "Ki_alone_does_not_identify_the_grouping": true,
+    "same_bare_causal_order_supports_different_native_logs": true,
+    "identification_is_not_a_reset": true
+  },
+  "counts": {
+    "inverse_transition_checks": 1288,
+    "two_event_marker_checks": 40,
+    "decoder_disjoint_order_checks": 2074
+  },
+  "marker": {
+    "initial_roles": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "word": [
+      [
+        "Ki",
+        [
+          "A",
+          "B"
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "T",
+        [
+          "A"
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    "candidates_before": 6,
+    "candidates_after": 1,
+    "roles_after": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ]
+  },
+  "initial_candidate_roles": [
+    [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    [
+      [
+        "C"
+      ],
+      [
+        "A",
+        "B"
+      ]
+    ],
+    [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B"
+      ]
+    ],
+    [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A"
+      ]
+    ]
+  ],
+  "Ki_only_survivors": 5,
+  "ambiguous_return": {
+    "word": [
+      [
+        "F",
+        [
+          "A",
+          "B"
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(A,B)"
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        "T",
+        [
+          "S0(F(A,B))"
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        "T",
+        [
+          "S1(F(A,B))"
+        ],
+        [
+          5
+        ]
+      ]
+    ],
+    "surviving_initial_roles": [
+      [
+        [
+          "C"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ]
+    ],
+    "repeatable_orientations": [
+      [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ],
+      [
+        [
+          "C"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    ]
+  },
+  "bare_poset_counterexample": {
+    "native_logs": [
+      [
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "T",
+          [
+            "A"
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      [
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "S",
+          [
+            "A"
+          ],
+          [
+            4
+          ]
+        ]
+      ]
+    ],
+    "initial_roles": [
+      [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ],
+      [
+        [
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ]
+    ],
+    "same_past": [
+      0,
+      1,
+      1,
+      0,
+      7,
+      23
+    ],
+    "different_live_ports": [
+      [
+        [
+          "A",
+          5
+        ],
+        [
+          "B",
+          4
+        ],
+        [
+          "C",
+          3
+        ]
+      ],
+      [
+        [
+          "B",
+          4
+        ],
+        [
+          "C",
+          3
+        ],
+        [
+          "S0(A)",
+          5
+        ],
+        [
+          "S1(A)",
+          5
+        ]
+      ]
+    ]
+  },
+  "identification_bound": {
+    "max_distance_to_core_decision": 3,
+    "block_length": 5,
+    "epsilon": "406563568259/35184372088832",
+    "block_success_lower_bound": "11108164353416775326723598708400536131788280983727632125299/53919893334301279589334030174039261347274288845081144962207220498432",
+    "formula": "P(no identification by k*L events) <= (1-epsilon**L)**k",
+    "meaning": "conservative existence bound in event count, not a predicted physical timescale"
+  },
+  "scope": [
+    "observation is the native signature and consumed carrier versions; not bare causal order or guaranteed internal-observer access",
+    "decoder uses existing typed menus and routing; identification does not select those laws or the initial grouping",
+    "almost-sure statement holds for each fixed strictly positive law on the certified finite component, with a law-dependent uniform bound",
+    "local inverse and context-count inheritance follow from the update definitions at all lengths",
+    "no new group/type, observer trigger, quantum comparison, geometry or QG derived"
+  ],
+  "source_sha256": {
+    "support_context_log_reconstruction.py": "dc9cf97d9c5651f93d9cdb694090c8f4db5a068eeff56e4785e3c8fe91e1c877",
+    "support_guarded_composition_audit.py": "e398d399c3cf6e84cb467c598824f33fd78ca0fbbd5dc7bcdcb06fffbef23888",
+    "support_guarded_composition_audit.json": "aba3d9f84056fa25ba6935dc07c6004b70076ff4f7ac7c56768f20be118ad5fd",
+    "support_guarded_exchange_interval.json": "3d35cf8689a46fc412607d78d0abf580589f48f69a54c63e6542c798c9b29795",
+    "support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75",
+    "support_unordered_exchange_support_gate.py": "e17cfb0ceec66f4cf556ffdb75bdc249a145d14e4333761440e805bb1507db4e"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "status": "finite transport-invariant classical tags remain obstructed; unbounded merge-depth is a priced candidate, not a selected repair",
+  "checks": {
+    "finite_fusion_flag_saturates_after_first_return": true,
+    "saturated_depth_tag_eventually_repeats": true,
+    "cyclic_stamp_repeats_after_three_returns": true,
+    "exact_merge_depth_increases_on_every_two_child_return": true,
+    "transport_and_retention_preserve_all_candidate_tags": true,
+    "candidate_tags_do_not_remove_enabled_operations": true,
+    "disjoint_tag_updates_have_matching_complete_marked_endpoints": true,
+    "exact_depth_cannot_compress_arbitrary_merge_tree_to_bounded_stamp": true,
+    "merge_depth_is_not_total_fusion_count": true,
+    "max_update_fibers_have_sizes_two_m_minus_one": true,
+    "bare_max_update_is_not_a_full_input_isometry": true,
+    "explicit_fiber_environment_restores_isometry_and_reference": true,
+    "minimal_environment_dimension_matches_largest_fiber": true,
+    "basis_stamp_copy_is_isometric_not_arbitrary_state_cloning": true,
+    "upstream_access_and_obstruction_certificates_pass": true
+  },
+  "all_checks_pass": true,
+  "repeated_return_tag_sequences": {
+    "fusion_flag": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "saturated_depth_3": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "cyclic_stamp_3": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1
+    ],
+    "exact_merge_depth": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "tag_update_census": {
+    "fusion_flag": {
+      "contexts": 44,
+      "disjoint_squares": 598
+    },
+    "saturated_depth_3": {
+      "contexts": 44,
+      "disjoint_squares": 598
+    },
+    "cyclic_stamp_3": {
+      "contexts": 44,
+      "disjoint_squares": 598
+    },
+    "exact_merge_depth": {
+      "contexts": 44,
+      "disjoint_squares": 598
+    }
+  },
+  "merge_tree_controls": [
+    {
+      "leaves": 2,
+      "balanced_depth": 1,
+      "comb_depth": 1
+    },
+    {
+      "leaves": 3,
+      "balanced_depth": 2,
+      "comb_depth": 2
+    },
+    {
+      "leaves": 4,
+      "balanced_depth": 2,
+      "comb_depth": 3
+    },
+    {
+      "leaves": 5,
+      "balanced_depth": 3,
+      "comb_depth": 4
+    },
+    {
+      "leaves": 6,
+      "balanced_depth": 3,
+      "comb_depth": 5
+    },
+    {
+      "leaves": 7,
+      "balanced_depth": 3,
+      "comb_depth": 6
+    },
+    {
+      "leaves": 8,
+      "balanced_depth": 3,
+      "comb_depth": 7
+    },
+    {
+      "leaves": 9,
+      "balanced_depth": 4,
+      "comb_depth": 8
+    },
+    {
+      "leaves": 10,
+      "balanced_depth": 4,
+      "comb_depth": 9
+    },
+    {
+      "leaves": 11,
+      "balanced_depth": 4,
+      "comb_depth": 10
+    },
+    {
+      "leaves": 12,
+      "balanced_depth": 4,
+      "comb_depth": 11
+    },
+    {
+      "leaves": 13,
+      "balanced_depth": 4,
+      "comb_depth": 12
+    },
+    {
+      "leaves": 14,
+      "balanced_depth": 4,
+      "comb_depth": 13
+    },
+    {
+      "leaves": 15,
+      "balanced_depth": 4,
+      "comb_depth": 14
+    },
+    {
+      "leaves": 16,
+      "balanced_depth": 4,
+      "comb_depth": 15
+    }
+  ],
+  "neutral_register_quantum_controls": [
+    {
+      "input_alphabet_size": 2,
+      "fiber_sizes_by_output_m": {
+        "1": 1,
+        "2": 3
+      },
+      "max_fiber_and_min_environment_dimension": 3,
+      "naive_map_gram_error": 1.0,
+      "naive_map_destroys_antisymmetric_input_norm": 0.0,
+      "lifted_isometry_error": 0.0,
+      "full_reference_recovery_error": 0.0,
+      "injective_lifted_output_count": 4,
+      "copy_isometry_error": 0.0,
+      "copied_superposition_child_purity": 0.4999999999999998,
+      "split_input_live_dimension": 18,
+      "split_output_live_dimension": 324
+    },
+    {
+      "input_alphabet_size": 3,
+      "fiber_sizes_by_output_m": {
+        "1": 1,
+        "2": 3,
+        "3": 5
+      },
+      "max_fiber_and_min_environment_dimension": 5,
+      "naive_map_gram_error": 1.0,
+      "naive_map_destroys_antisymmetric_input_norm": 0.0,
+      "lifted_isometry_error": 0.0,
+      "full_reference_recovery_error": 0.0,
+      "injective_lifted_output_count": 9,
+      "copy_isometry_error": 0.0,
+      "copied_superposition_child_purity": 0.33333333333333354,
+      "split_input_live_dimension": 27,
+      "split_output_live_dimension": 729
+    },
+    {
+      "input_alphabet_size": 4,
+      "fiber_sizes_by_output_m": {
+        "1": 1,
+        "2": 3,
+        "3": 5,
+        "4": 7
+      },
+      "max_fiber_and_min_environment_dimension": 7,
+      "naive_map_gram_error": 1.0,
+      "naive_map_destroys_antisymmetric_input_norm": 0.0,
+      "lifted_isometry_error": 0.0,
+      "full_reference_recovery_error": 0.0,
+      "injective_lifted_output_count": 16,
+      "copy_isometry_error": 0.0,
+      "copied_superposition_child_purity": 0.25,
+      "split_input_live_dimension": 36,
+      "split_output_live_dimension": 1296
+    },
+    {
+      "input_alphabet_size": 8,
+      "fiber_sizes_by_output_m": {
+        "1": 1,
+        "2": 3,
+        "3": 5,
+        "4": 7,
+        "5": 9,
+        "6": 11,
+        "7": 13,
+        "8": 15
+      },
+      "max_fiber_and_min_environment_dimension": 15,
+      "naive_map_gram_error": 1.0,
+      "naive_map_destroys_antisymmetric_input_norm": 0.0,
+      "lifted_isometry_error": 0.0,
+      "full_reference_recovery_error": 0.0,
+      "injective_lifted_output_count": 64,
+      "copy_isometry_error": 0.0,
+      "copied_superposition_child_purity": 0.12499999999999994,
+      "split_input_live_dimension": 72,
+      "split_output_live_dimension": 5184
+    }
+  ],
+  "source_sha256": {
+    "support_return_memory_access_gate.json": "b490c8fe02fd4f7cb247fd7b20931c4617da7dca7151a5d732184dcc2053d5f0",
+    "support_grade_active_continuation_gate.json": "14b06d9a3fbbb6b3c506b090701d80816d896d3d5cd790a7e40669a9421bbbc8",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "support_grade_active_continuation_gate.py": "634a8fcee06bb9d22865b677d4a9ea9411cee7eafe0bc22813bf53edbe42847b"
+  },
+  "scope": [
+    "finite-tag obstruction is analytic and assumes finite classical alphabets preserved by T/K, unchanged uncapped enabling and fixed positive weights",
+    "no claim excludes all finite-dimensional coherent quantum memory or all state-dependent occurrence laws",
+    "max-depth update is chosen, not derived; no provenance register has been installed in the programme",
+    "finite alphabet sizes in quantum checks price full-input maps, not a fundamental carrier cap",
+    "a fresh neutral fiber environment is explicit in the isometric lift; it is not an existing native charge edge",
+    "removing the finite-return obstruction does not establish an all-depth normalized occurrence law"
+  ]
+}

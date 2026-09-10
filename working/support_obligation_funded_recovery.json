@@ -1,0 +1,68 @@
+{
+  "status": "Obligation-funded recovery is normalized and has an analytical uniform finite-mean contact bound; finite order gate passes",
+  "all_checks_pass": true,
+  "checks": {
+    "prior_liveness_certificate_and_sources_preserved": true,
+    "recovery_topup_survives_readiness_change": true,
+    "independent_stays_have_equal_funded_weights": true,
+    "ready_only_topup_removal_is_normalized_but_noncommuting": true,
+    "full_reserve_release_preserves_nonparticipant_activity": true,
+    "partial_release_negative_control_fails": true,
+    "permission_recovery_allowance_is_transferred_not_split": true,
+    "finite_normalization_support_weights_and_states_pass": true,
+    "uniform_three_event_contact_path_on_all_active_fixtures": true,
+    "native_quantum_maps_and_records_unchanged": true,
+    "contact_bundle_is_scalar_for_all_charge_inputs": true,
+    "example_uniform_tail_and_mean_constants": true
+  },
+  "counts": {
+    "rows": 2241,
+    "edges": 22914,
+    "independent_squares": 83901,
+    "uniform_recovery_probes": 2217,
+    "max_recovery_length": 3,
+    "contact_edges": 408
+  },
+  "bounds": {
+    "r=1/4,c=1/4": {
+      "b": "1/2",
+      "epsilon": "1/1024",
+      "mean_event_count_upper": "3072"
+    },
+    "r=1/2,c=1/4": {
+      "b": "1/4",
+      "epsilon": "1/256",
+      "mean_event_count_upper": "768"
+    },
+    "r=1/8,c=1/2": {
+      "b": "3/8",
+      "epsilon": "1/2048",
+      "mean_event_count_upper": "6144"
+    }
+  },
+  "negative_controls": {
+    "readiness_guarded_topup": [
+      "1/256",
+      "3/256"
+    ],
+    "partial_reserve_release": [
+      "1/32",
+      "1/48"
+    ]
+  },
+  "scope": [
+    "New supplied r/2 recovery allowance on each unique permission, available at ALL active cuts; no new native operation.",
+    "Existing custody/site access records unchanged; native full causal order includes all reader-frontier edges.",
+    "Contact coefficient c; full r+c reserve released into postcontact carrier budgets.",
+    "Finite exact order regression through three successor levels at three parameter choices.",
+    "Analytical bound: P(T>3n) <= (1-c*r^2/16)^n and E[T] <= 48/(c*r^2), for native event count T.",
+    "No all-depth quantum covariance certificate, preparation graft, physical time, geometry, distributed implementation, or permission renewal."
+  ],
+  "source_sha256": {
+    "support_obligation_funded_recovery.py": "16e503a7441b15286c0b2457ed96da5d82eba079a4fb61de293aeaa31383edc3",
+    "support_custody_readiness_completion.py": "9db41e9eb1dd8faf3348e4a2fad29850da6f434bccffc78c0036335baff98b66",
+    "support_custody_readiness_liveness.py": "7028fb5d9089d26c40c8330ea56b891a752c326f42dc6ed410412634e68b99dd",
+    "support_custody_readiness_liveness.json": "d739b44b6e717c04317694e2ef024539fc0d0bf8024870cf7551859adfb53152",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

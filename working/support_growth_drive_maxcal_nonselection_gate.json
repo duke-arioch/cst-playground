@@ -1,0 +1,161 @@
+{
+  "title": "Growth-drive and maximum-caliber nonselection gate",
+  "scope": {
+    "primary_substrate": "finite append DAG of naturally labelled causal sets",
+    "csg_role": "comparison family only; no CSG axiom is adopted",
+    "maximum_events": 5,
+    "level_counts": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "3": 7,
+      "4": 40,
+      "5": 357
+    }
+  },
+  "analytic_results": {
+    "hard_constraint_maxcal": "For positive R on a finite legal set A, maximizing -D(P||R) over distributions supported on A uniquely returns R conditioned on A.",
+    "expectation_constraint_extension": "Adding moment constraints yields P_lambda proportional to R exp(sum lambda_i F_i); R, observables, and target moments are new inputs.",
+    "identity_counterexample": "On any fixed causet carrier, the identity CPTP channel preserves the Haar state, covariance, conservation, and locality while producing no append.",
+    "holding_rate_freedom": "Any conditional child kernel K(D|C) admits rates q(C,D)=gamma(C)K(D|C) for arbitrary positive gamma; branch law does not select event timing.",
+    "drive_decomposition": [
+      "update existence / append ontology",
+      "clock or holding rate gamma(C)",
+      "conditional branching kernel K(D|C)",
+      "publication instrument and trigger"
+    ]
+  },
+  "maxcal_reference_dependence": {
+    "theorem": "argmax_{supp(P) subset A} -D(P||R) = R(.|A)",
+    "fixed_horizon": 5,
+    "reference_checks": [
+      {
+        "reference": "uniform",
+        "reference_objective": -0.0,
+        "trial_objective": -0.19175818159124905,
+        "reference_beats_trial": true,
+        "normalization": "1",
+        "dgc_failures": 0
+      },
+      {
+        "reference": "link_tilt_2",
+        "reference_objective": -0.0,
+        "trial_objective": -0.2672193213916259,
+        "reference_beats_trial": true,
+        "normalization": "1",
+        "dgc_failures": 0
+      }
+    ],
+    "reference_tv": "158707/617967",
+    "uniform_expected_relations": "1586/357",
+    "tilted_expected_relations": "27596/5193",
+    "uniform_expected_links": "1255/357",
+    "tilted_expected_links": "21740/5193"
+  },
+  "fixed_horizon_uniform": [
+    {
+      "child_horizon": 2,
+      "dgc_failures_at_child": 0,
+      "projective_tv": "0"
+    },
+    {
+      "child_horizon": 3,
+      "dgc_failures_at_child": 0,
+      "projective_tv": "1/14"
+    },
+    {
+      "child_horizon": 4,
+      "dgc_failures_at_child": 0,
+      "projective_tv": "11/140"
+    },
+    {
+      "child_horizon": 5,
+      "dgc_failures_at_child": 0,
+      "projective_tv": "23/238"
+    }
+  ],
+  "local_uniform": {
+    "rows": [
+      {
+        "horizon": 2,
+        "dgc_failure_classes": 0,
+        "projective_tv": "0"
+      },
+      {
+        "horizon": 3,
+        "dgc_failure_classes": 1,
+        "projective_tv": "0"
+      },
+      {
+        "horizon": 4,
+        "dgc_failure_classes": 8,
+        "projective_tv": "0"
+      },
+      {
+        "horizon": 5,
+        "dgc_failure_classes": 47,
+        "projective_tv": "0"
+      }
+    ],
+    "first_dgc_witness": {
+      "horizon": 3,
+      "canonical_key": [
+        [
+          0,
+          1
+        ]
+      ],
+      "multiplicity": 3,
+      "minimum": "1/8",
+      "maximum": "1/6",
+      "witness_min": [
+        0,
+        0,
+        1
+      ],
+      "witness_max": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "csg_comparator": {
+    "scope": "CSG transitive percolation used only as a nonuniqueness witness",
+    "rows": [
+      {
+        "p": "1/3",
+        "outgoing_normalization_failures": 0,
+        "maximum_projective_tv": "0",
+        "dgc_failure_classes": 0,
+        "expected_relations_at_horizon": "241186/59049",
+        "expected_links_at_horizon": "174652/59049"
+      },
+      {
+        "p": "2/3",
+        "outgoing_normalization_failures": 0,
+        "maximum_projective_tv": "0",
+        "dgc_failure_classes": 0,
+        "expected_relations_at_horizon": "465628/59049",
+        "expected_links_at_horizon": "249724/59049"
+      }
+    ],
+    "horizon_distribution_tv": "13133/19683"
+  },
+  "decisions": {
+    "hard_constraint_maxcal_returns_reference": true,
+    "covariant_references_give_distinct_maximizers": true,
+    "fixed_horizon_uniform_is_covariant": true,
+    "fixed_horizon_uniform_is_not_projective": true,
+    "local_uniform_is_projective": true,
+    "local_uniform_is_not_covariant": true,
+    "two_csg_witnesses_are_covariant_projective": true,
+    "two_csg_witnesses_are_distinct": true,
+    "fixed_carrier_identity_channel_is_counterexample_to_forced_growth": true,
+    "conditional_jump_kernel_leaves_holding_rate_free": true,
+    "existing_constraints_select_unique_growth_law": false,
+    "csg_adopted_as_target_dynamics": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "Covariance and projectivity constrain growth measures but do not select one. Maximum caliber with hard constraints returns its declared reference measure, and current carrier/state contracts do not force an append. Growth drive, event rate, branch selection, and publication are distinct pieces of dynamics."
+}

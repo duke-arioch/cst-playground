@@ -1,0 +1,225 @@
+{
+  "frozen_benchmark_modified": false,
+  "all_checks_pass": true,
+  "checks": {
+    "owner_guard_sources_unchanged": true,
+    "frozen_component_has_58_interfaces": true,
+    "original_outside_failure_reproduced": true,
+    "necessary_support_constraints_have_no_unit_conflict": true,
+    "one_optional_exchange_in_syntactic_envelope": true,
+    "complete_boolean_support_model_False": true,
+    "complete_boolean_support_model_True": true,
+    "extension_closes_with_exactly_two_new_interfaces": true,
+    "candidate_complete_native_support_routing_shape_audit": true,
+    "benchmark_support_and_within_role_covariance_preserved": true,
+    "both_boundary_matching_equalities_follow_from_old_positive_squares": true,
+    "all_new_rows_normalize_symbolically": true,
+    "all_162_new_core_effect_columns_normalize": true,
+    "all_new_scalar_squares_hold_for_every_old_positive_law_and_theta": true,
+    "old_component_reached_within_two_events": true,
+    "original_positive_law_certificate_rerun": true,
+    "native_CP_charge_and_column_contract_rerun": true,
+    "outside_owner_diagram_has_an_explicit_native_genealogy": true,
+    "extension_replays_on_realized_genealogy_not_only_compressed_owner_fixture": true,
+    "outside_exchange_classification_is_two_forced_zeros_one_optional": true,
+    "role_swapped_same_owner_boundary_is_also_in_frozen_component": true,
+    "same_fusion_changes_from_core_filter_to_spectator_TP_under_role_erasure": true,
+    "no_positive_scalar_can_identify_the_two_role_effects_even_on_neutral_inputs": true,
+    "independent_module_scheduler_normalization": true,
+    "independent_module_cross_square": true,
+    "independent_module_internal_square_factorization": true
+  },
+  "interfaces": 64,
+  "variables": 204,
+  "clauses": 1172,
+  "unit_assigned": 203,
+  "unresolved": 1,
+  "unit_propagation_conflict": false,
+  "proof": [],
+  "boundary_coefficients": [
+    {
+      "interface": 1,
+      "post_core_spectator": [
+        95,
+        103
+      ],
+      "post_spectator_core_F": 114,
+      "equality_in_log_span": true
+    },
+    {
+      "interface": 10,
+      "post_core_spectator": [
+        110,
+        112
+      ],
+      "post_spectator_core_F": 123,
+      "equality_in_log_span": true
+    }
+  ],
+  "extension": {
+    "interfaces": 60,
+    "square_counts": {
+      "native_squares": 2214,
+      "zero": 2036,
+      "positive": 178
+    },
+    "new_core_effect_columns": 162,
+    "new_positive_scalar_squares": 4,
+    "formulas": [
+      {
+        "interface": 1,
+        "b": "p114*(1 - theta)/(3*p114 + p95)",
+        "s": "p95*(1 - theta)/(3*p114 + p95)"
+      },
+      {
+        "interface": 10,
+        "b": "p123/(p110 + 3*p123)",
+        "s": "p110/(p110 + 3*p123)"
+      }
+    ],
+    "parameter_domain": "0<theta<1; every old scalar law satisfying the frozen positive-law equations",
+    "old_law_restriction": "exactly unchanged",
+    "entry_bound_events": 2
+  },
+  "native_genealogy": {
+    "word": [
+      [
+        "S",
+        [
+          "A"
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        "S",
+        [
+          "B"
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        "T",
+        [
+          "S0(A)"
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        "T",
+        [
+          "S1(A)"
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        "T",
+        [
+          "S1(B)"
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "state_after_renaming": [
+      [
+        0,
+        1,
+        1,
+        3,
+        3,
+        5
+      ],
+      [
+        [
+          "A",
+          3
+        ],
+        [
+          "B",
+          2
+        ],
+        [
+          "C",
+          5
+        ],
+        [
+          "D",
+          4
+        ]
+      ]
+    ],
+    "supplied_roles": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ]
+  },
+  "role_erasure": {
+    "core_F_effect_zero_pair": "1/2",
+    "core_F_effect_nonzero_neutral_pair": "127/128",
+    "spectator_F_effect_both_inputs": "1",
+    "scope": "no descent to role-blind CURRENT interface for all input states; does not exclude reconstructing roles from history or hidden-label mixtures"
+  },
+  "outside": {
+    "state": [
+      [
+        0,
+        1,
+        1,
+        5,
+        1
+      ],
+      [
+        [
+          "A",
+          1
+        ],
+        [
+          "B",
+          2
+        ],
+        [
+          "C",
+          3
+        ],
+        [
+          "D",
+          4
+        ]
+      ]
+    ],
+    "roles": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "interface": 1
+  },
+  "scope": "conditional 60-interface boundary extension, independent-module composition, and role-blind current-interface obstruction; not universal interacting composition",
+  "source_sha256": {
+    "support_guarded_composition_audit.py": "e398d399c3cf6e84cb467c598824f33fd78ca0fbbd5dc7bcdcb06fffbef23888",
+    "support_exchange_owner_guard.py": "aa6b420a5497f163ad2d7f0cce1ccc497ab423f7ab4c686f5b722dbe197f61dd",
+    "support_unordered_exchange_support_gate.py": "e17cfb0ceec66f4cf556ffdb75bdc249a145d14e4333761440e805bb1507db4e",
+    "support_guarded_exchange_law.py": "da5cb3c58002c0ffe8507737f249b5cd8dac29db9aca3917f08b683caff48019",
+    "support_guarded_exchange_interval.json": "3d35cf8689a46fc412607d78d0abf580589f48f69a54c63e6542c798c9b29795"
+  }
+}

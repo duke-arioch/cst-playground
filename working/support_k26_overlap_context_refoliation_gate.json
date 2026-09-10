@@ -1,0 +1,91 @@
+{
+  "title": "K_(2,6) overlap-context conditional-refoliation gate",
+  "scope": {
+    "carrier": "D58 360-state four-support K_(2,6) carrier",
+    "raw_instrument": "D59 uniform global holonomy-orbit phase read",
+    "candidate_context": "intrinsic minimal four-branch support, equivalently the unordered pair of containing K_(2,5) faces"
+  },
+  "analytic_context": {
+    "support_cell_count": 15,
+    "parent_incidence_signature_count": 15,
+    "equivariant_deterministic_single_parent_selections": 0,
+    "theorem": "a transposition in the stabilizer of an unordered parent pair exchanges its two members, so no S6-equivariant distinguished parent exists"
+  },
+  "raw_global_phase": {
+    "orbit_effect_count": 23,
+    "maximum_commutator": 0.00033870175616860555,
+    "maximum_commutator_pair": [
+      18,
+      21
+    ],
+    "off_support_block_fraction_range": [
+      0.4076880482753071,
+      0.9660917830792941
+    ],
+    "selected_root_off_support_fractions": [
+      0.3574979996762387,
+      0.24498830939377766
+    ],
+    "commutator_after_simply_compressing_old_roots": 7.460112497366389e-12,
+    "compressed_old_root_completeness_residual": 0.20835679601517743,
+    "compressed_old_root_survival_fraction": 0.7916432049425361,
+    "all_root_negative_eigenvalue_residual": 4.2759743508648534e-16
+  },
+  "support_conditioned_global_phase": {
+    "effect_span": 4,
+    "generated_algebra_dimension": 5,
+    "normalization_residual": 4.440892098500626e-16,
+    "maximum_effect_commutator": 1.734723475976807e-18,
+    "maximum_effect_commutator_pair": [
+      21,
+      22
+    ],
+    "context_first_root_commutator_for_raw_worst_pair": 1.3877787807814457e-17,
+    "multiplicity_resolution": "LOCAL-ALGEBRA COLLAPSE: support conditioning removes coherent inter-support recoupling and leaves one symmetry-diagonal copy of D55's five-dimensional Abelian algebra",
+    "maximum_cross_context_block_residual": 1.5612511283791264e-17,
+    "representative_blocks_plus_D55_effect_span": 4
+  },
+  "context_first_local_instrument": {
+    "context_outcomes": 15,
+    "phase_orbits_per_context": 7,
+    "total_outcomes": 105,
+    "local_effect_span": 4,
+    "local_generated_algebra_dimension": 5,
+    "global_direct_sum_algebra_dimension": 75,
+    "normalization_residual": 1.1102230246251565e-16,
+    "maximum_effect_commutator": 6.938893903907228e-18,
+    "cell_projection_failures": 0,
+    "S6_covariance_failures": 0,
+    "GL2_generator_covariance_failures": 0
+  },
+  "decisions": {
+    "unordered_parent_pair_is_the_unique_intrinsic_context_type": true,
+    "raw_phase_instrument_crosses_support_contexts": true,
+    "support_conditional_expectation_selects_a_commuting_algebra": true,
+    "context_first_roots_refoliate_but_are_not_the_old_roots": true,
+    "context_first_instrument_is_fifteen_literal_C58_blocks": true,
+    "context_first_instrument_is_fully_covariant": true
+  },
+  "all_tests_pass": true,
+  "verdict": "PASS: intrinsic support context restores conditional refoliation, but only through a new context-first instrument; the old global phase branches do not secretly refoliate conditionally",
+  "status": {
+    "D60": "derived_contract: the unordered two-parent incidence record is equivalent to minimal four-support and no covariant single-parent pointer exists",
+    "D61": "derived_contract: support conditional expectation classifies how the two D59 multiplicity qubits are resolved",
+    "C61": "conditional_extension: publishing support first and applying the literal C58 phase instrument in that cell gives a normalized 105-outcome covariant commuting instrument"
+  },
+  "limitations": [
+    "C61 is a new context-first instrument, not a proof that D59's old branches conditionally commute",
+    "publishing or otherwise superselecting minimal support is not selected by the kinematics",
+    "the test establishes local phase refoliation, not append/growth refoliation on arbitrary causets",
+    "no geometry response, publication trigger, cosmological state, or continuum limit is selected"
+  ],
+  "premortem": {
+    "analytic_test_first": "CLEAN: the no-parent-pointer theorem and support PVM precede numerical algebra closure",
+    "observable": "CLEAN: context is the intrinsic character-support vanishing locus and its complete parent-incidence signature",
+    "smuggled_assumption": "CLEAN WITH STATUS: support publication is explicitly C61 conditional, not a derived law",
+    "physical_vs_algorithmic": "CLEAN: all 720 S6 permutations and GL2 generators are tested",
+    "scale": "CLEAN WITH LIMIT: exact finite algebra result only",
+    "simplest_alternative": "CLEAN: old-root compression is tested separately from rebuilding context-first roots",
+    "falsifier": "noncommuting conditioned effects, a nonliteral C58 cell, failed covariance, or an equivariant single-parent selector rejects the construction"
+  }
+}

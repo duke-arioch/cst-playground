@@ -1,0 +1,1093 @@
+{
+  "status": "Exact compressed-backend regression gate passed; bounded same-seed extension completed",
+  "tests_passed": true,
+  "regression_output": "Seed 0: event_limit, 0 events, 2 terms.\nSeed 1: event_limit, 0 events, 2 terms.\nSeed 2: event_limit, 0 events, 2 terms.\ntest_archived_scripted_example_replays_in_unchanged_cli (test_early_funded_born.SamplerTests.test_archived_scripted_example_replays_in_unchanged_cli) ... ok\ntest_batch_retains_every_censored_run (test_early_funded_born.SamplerTests.test_batch_retains_every_censored_run) ... ok\ntest_canonical_menu_order_does_not_depend_on_input_list_order (test_early_funded_born.SamplerTests.test_canonical_menu_order_does_not_depend_on_input_list_order) ... ok\ntest_completed_contact_stops_before_sampling_or_event_cap (test_early_funded_born.SamplerTests.test_completed_contact_stops_before_sampling_or_event_cap) ... ok\ntest_different_seeds_have_different_draw_streams (test_early_funded_born.SamplerTests.test_different_seeds_have_different_draw_streams) ... ok\ntest_draw_tampering_detected_after_resealing (test_early_funded_born.SamplerTests.test_draw_tampering_detected_after_resealing) ... ok\ntest_existing_outputs_not_overwritten (test_early_funded_born.SamplerTests.test_existing_outputs_not_overwritten) ... ok\ntest_initial_ticket_intervals_exhaust_exact_born_distribution (test_early_funded_born.SamplerTests.test_initial_ticket_intervals_exhaust_exact_born_distribution) ... ok\ntest_invalid_rows_and_tickets_rejected (test_early_funded_born.SamplerTests.test_invalid_rows_and_tickets_rejected) ... ok\ntest_invalid_settings_fail_before_output_creation (test_early_funded_born.SamplerTests.test_invalid_settings_fail_before_output_creation) ... ok\ntest_limit_selected_outcome_not_redrawn_or_committed (test_early_funded_born.SamplerTests.test_limit_selected_outcome_not_redrawn_or_committed) ... ok\ntest_manifest_and_hash_corruption_rejected (test_early_funded_born.SamplerTests.test_manifest_and_hash_corruption_rejected) ... ok\ntest_native_coherence_growth_forecast_is_exact (test_early_funded_born.SamplerTests.test_native_coherence_growth_forecast_is_exact) ... ok\ntest_prefix_truncation_and_extra_data (test_early_funded_born.SamplerTests.test_prefix_truncation_and_extra_data) ... ok\ntest_rejection_does_not_fold_tickets_modulo_denominator (test_early_funded_born.SamplerTests.test_rejection_does_not_fold_tickets_modulo_denominator) ... ok\ntest_same_seed_produces_byte_identical_trace (test_early_funded_born.SamplerTests.test_same_seed_produces_byte_identical_trace) ... ok\ntest_seed_tampering_detected_after_resealing (test_early_funded_born.SamplerTests.test_seed_tampering_detected_after_resealing) ... ok\ntest_seed_zero_replays_exact_censored_state (test_early_funded_born.SamplerTests.test_seed_zero_replays_exact_censored_state) ... ok\ntest_stop_tampering_detected_after_resealing (test_early_funded_born.SamplerTests.test_stop_tampering_detected_after_resealing) ... ok\ntest_stream_definition_and_multiblock_bit_order (test_early_funded_born.SamplerTests.test_stream_definition_and_multiblock_bit_order) ... ok\ntest_tiny_probability_not_lost_to_float_rounding (test_early_funded_born.SamplerTests.test_tiny_probability_not_lost_to_float_rounding) ... ok\ntest_zero_event_limit_consumes_no_randomness (test_early_funded_born.SamplerTests.test_zero_event_limit_consumes_no_randomness) ... ok\ntest_all_eight_archived_seed_prefixes_and_overflow_draws_match (test_early_funded_compressed.CompressionTests.test_all_eight_archived_seed_prefixes_and_overflow_draws_match) ... ok\ntest_all_source_routes_and_both_contacts (test_early_funded_compressed.CompressionTests.test_all_source_routes_and_both_contacts) ... ok\ntest_contact_and_zero_event_stops (test_early_funded_compressed.CompressionTests.test_contact_and_zero_event_stops) ... ok\ntest_correlated_uniform_siblings_not_independent_marginals (test_early_funded_compressed.CompressionTests.test_correlated_uniform_siblings_not_independent_marginals) ... ok\ntest_decoder_cap_does_not_mutate_state (test_early_funded_compressed.CompressionTests.test_decoder_cap_does_not_mutate_state) ... ok\ntest_excess_joint_rank_rejected_not_factorized (test_early_funded_compressed.CompressionTests.test_excess_joint_rank_rejected_not_factorized) ... ok\ntest_fourth_split_matches_explicit_13122_term_state (test_early_funded_compressed.CompressionTests.test_fourth_split_matches_explicit_13122_term_state) ... ok\ntest_group_expressions (test_early_funded_compressed.CompressionTests.test_group_expressions) ... ok\ntest_independent_swaps_compare_decoded_states_not_descriptor_hashes (test_early_funded_compressed.CompressionTests.test_independent_swaps_compare_decoded_states_not_descriptor_hashes) ... ok\ntest_initial_full_coherent_state (test_early_funded_compressed.CompressionTests.test_initial_full_coherent_state) ... ok\ntest_joint_integrals_equal_direct_enumeration (test_early_funded_compressed.CompressionTests.test_joint_integrals_equal_direct_enumeration) ... ok\ntest_same_seed_and_old_sources_preserved (test_early_funded_compressed.CompressionTests.test_same_seed_and_old_sources_preserved) ... ok\ntest_sample_replay_and_tampering (test_early_funded_compressed.CompressionTests.test_sample_replay_and_tampering) ... ok\ntest_scripted_every_cut_full_state_and_all_born_probabilities (test_early_funded_compressed.CompressionTests.test_scripted_every_cut_full_state_and_all_born_probabilities) ... ok\ntest_unsupported_operation_and_stale_event_rejected (test_early_funded_compressed.CompressionTests.test_unsupported_operation_and_stale_event_rejected) ... ok\ntest_unused_latents_do_not_force_exponential_contraction (test_early_funded_compressed.CompressionTests.test_unused_latents_do_not_force_exponential_contraction) ... ok\ntest_born_weights_are_not_scalar_coefficients (test_early_funded_demo.DemoTests.test_born_weights_are_not_scalar_coefficients) ... ok\ntest_certified_sources_unchanged (test_early_funded_demo.DemoTests.test_certified_sources_unchanged) ... ok\ntest_corrupt_hash_rejected (test_early_funded_demo.DemoTests.test_corrupt_hash_rejected) ... ok\ntest_end_to_end_exact_replay_and_contact (test_early_funded_demo.DemoTests.test_end_to_end_exact_replay_and_contact) ... ok\ntest_every_cut_complete_normalized_charge_conserving (test_early_funded_demo.DemoTests.test_every_cut_complete_normalized_charge_conserving) ... ok\ntest_existing_output_not_overwritten (test_early_funded_demo.DemoTests.test_existing_output_not_overwritten) ... ok\ntest_export_keeps_pure_state_and_all_records (test_early_funded_demo.DemoTests.test_export_keeps_pure_state_and_all_records) ... ok\ntest_limit_leaves_replayable_unfinished_prefix (test_early_funded_demo.DemoTests.test_limit_leaves_replayable_unfinished_prefix) ... ok\ntest_missing_certificate_prevents_wait (test_early_funded_demo.DemoTests.test_missing_certificate_prevents_wait) ... ok\ntest_prefix_not_misreported_as_complete (test_early_funded_demo.DemoTests.test_prefix_not_misreported_as_complete) ... ok\ntest_resealed_false_materialization_rejected (test_early_funded_demo.DemoTests.test_resealed_false_materialization_rejected) ... ok\ntest_stale_source_version_rejected_before_mutation (test_early_funded_demo.DemoTests.test_stale_source_version_rejected_before_mutation) ... ok\ntest_state_limit_is_atomic_not_branch_truncation (test_early_funded_demo.DemoTests.test_state_limit_is_atomic_not_branch_truncation) ... ok\ntest_swaps_keep_full_entangled_state_and_intrinsic_records (test_early_funded_demo.DemoTests.test_swaps_keep_full_entangled_state_and_intrinsic_records) ... ok\ntest_truncated_line_and_post_footer_data_rejected (test_early_funded_demo.DemoTests.test_truncated_line_and_post_footer_data_rejected) ... ok\ntest_wrong_source_manifest_rejected (test_early_funded_demo.DemoTests.test_wrong_source_manifest_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 54 tests in 16.150s\n\nOK\n",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "max_events": 24,
+  "results": [
+    {
+      "seed": 0,
+      "reason": "event_limit",
+      "censored": true,
+      "events": 24,
+      "represented_terms": "5083731656658",
+      "circuit_json_bytes": 1596,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/8",
+            "name": "S0(A1)",
+            "owner": 7,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(A0))",
+            "owner": 22,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(S0(F(C0,C1))))",
+            "owner": 13,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S1(A1)))",
+            "owner": 27,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(S1(F(C0,C1))))",
+            "owner": 16,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(A0))",
+            "owner": 24,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(S0(F(C0,C1))))",
+            "owner": 26,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(S1(F(C0,C1))))",
+            "owner": 28,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(A0))",
+            "owner": 22,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(S0(F(C0,C1))))",
+            "owner": 13,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S1(A1)))",
+            "owner": 27,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(S1(F(C0,C1))))",
+            "owner": 16,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(A0))",
+            "owner": 20,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(A1))",
+            "owner": 9,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(S0(F(C0,C1))))",
+            "owner": 25,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(S1(F(C0,C1))))",
+            "owner": 28,
+            "site": 0
+          }
+        ],
+        "certificates": {
+          "A": 6,
+          "C": 5
+        },
+        "circuit_descriptor_sha256": "b20f930c33fb842cf644498f4568cc4b6f0fe24446e85dd8ac52c40bc62a7a35",
+        "conditional_norm": "1",
+        "contraction_rank": 0,
+        "filter_factors": 2,
+        "holders": {
+          "A": "S0(S1(A0))",
+          "C": "S0(S1(S0(F(C0,C1))))"
+        },
+        "pending": [],
+        "permissions_consumed": false,
+        "represented_coherent_terms": "5083731656658",
+        "retained_record_blocks": 24,
+        "split_variables": 13,
+        "state_sha256": "844b8f81e8d99c2297023694525fda084c76a24662efb3db5dc6a3fb76f92373",
+        "step": 24,
+        "trace_born_probability": "12705/4951760157141521099596496896"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 1,
+      "reason": "contact",
+      "censored": false,
+      "events": 13,
+      "represented_terms": "6973568802",
+      "circuit_json_bytes": 1182,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/16",
+            "name": "S0(A0)",
+            "owner": 6,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(C0)",
+            "owner": 14,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(A1))",
+            "owner": 15,
+            "site": 0
+          },
+          {
+            "budget": "9/32",
+            "name": "S0(S0(C1))",
+            "owner": 17,
+            "site": 1
+          },
+          {
+            "budget": "1/128",
+            "name": "S0(S0(S1(S1(A0))))",
+            "owner": 16,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(A0))",
+            "owner": 9,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(C1))",
+            "owner": 10,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(A1)",
+            "owner": 12,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(C0)",
+            "owner": 14,
+            "site": 0
+          },
+          {
+            "budget": "9/32",
+            "name": "S1(S0(A1))",
+            "owner": 17,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(C1))",
+            "owner": 13,
+            "site": 0
+          },
+          {
+            "budget": "1/128",
+            "name": "S1(S0(S1(S1(A0))))",
+            "owner": 16,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(C1))",
+            "owner": 10,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S1(S1(A0)))",
+            "owner": 11,
+            "site": 1
+          }
+        ],
+        "certificates": {
+          "A": 5,
+          "C": 7
+        },
+        "circuit_descriptor_sha256": "8e5e96d0f9984e572a5b1ebbf8a315008f7046d161bc842e9e9812c39fdd1ff7",
+        "conditional_norm": "1",
+        "contraction_rank": 2,
+        "filter_factors": 3,
+        "holders": {
+          "A": null,
+          "C": null
+        },
+        "pending": [],
+        "permissions_consumed": true,
+        "represented_coherent_terms": "6973568802",
+        "retained_record_blocks": 13,
+        "split_variables": 10,
+        "state_sha256": "cef50c8e2b4403f12612419cff8875514acabe0aaf62f4f02d5b06172353567d",
+        "step": 13,
+        "trace_born_probability": "12805/432345564227567616"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 2,
+      "reason": "contact",
+      "censored": false,
+      "events": 9,
+      "represented_terms": "1062882",
+      "circuit_json_bytes": 858,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/8",
+            "name": "A1",
+            "owner": 7,
+            "site": 0
+          },
+          {
+            "budget": "1/8",
+            "name": "C1",
+            "owner": 5,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(A0)",
+            "owner": 8,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(C0))",
+            "owner": 12,
+            "site": 1
+          },
+          {
+            "budget": "35/128",
+            "name": "S0(S0(S1(C0)))",
+            "owner": 13,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(A0))",
+            "owner": 9,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(C0))",
+            "owner": 12,
+            "site": 0
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S0(S1(C0)))",
+            "owner": 11,
+            "site": 1
+          },
+          {
+            "budget": "35/128",
+            "name": "S1(S1(A0))",
+            "owner": 13,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(C0))",
+            "owner": 10,
+            "site": 1
+          }
+        ],
+        "certificates": {
+          "A": 7,
+          "C": 5
+        },
+        "circuit_descriptor_sha256": "9c4b95bab6c07388402dff7c2650dd1ab0308b9be941163d2c5fb259f6272bbc",
+        "conditional_norm": "1",
+        "contraction_rank": 2,
+        "filter_factors": 3,
+        "holders": {
+          "A": null,
+          "C": null
+        },
+        "pending": [],
+        "permissions_consumed": true,
+        "represented_coherent_terms": "1062882",
+        "retained_record_blocks": 9,
+        "split_variables": 6,
+        "state_sha256": "870984383759de0b0ae085e657c113ecf2e9cc6cdf2a0d5566d4335d8788e802",
+        "step": 9,
+        "trace_born_probability": "64025/13194139533312"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 3,
+      "reason": "contact",
+      "censored": false,
+      "events": 19,
+      "represented_terms": "5083731656658",
+      "circuit_json_bytes": 1612,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/8",
+            "name": "S0(F(A0,A1))",
+            "owner": 15,
+            "site": 0
+          },
+          {
+            "budget": "9/32",
+            "name": "S0(S0(S0(F(C0,C1))))",
+            "owner": 23,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S1(F(C0,C1))))",
+            "owner": 12,
+            "site": 0
+          },
+          {
+            "budget": "1/64",
+            "name": "S0(S0(S1(S1(F(A0,A1)))))",
+            "owner": 22,
+            "site": 0
+          },
+          {
+            "budget": "1/64",
+            "name": "S0(S0(S1(S1(F(C0,C1)))))",
+            "owner": 21,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(F(A0,A1)))",
+            "owner": 16,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(S0(F(C0,C1))))",
+            "owner": 17,
+            "site": 0
+          },
+          {
+            "budget": "1/64",
+            "name": "S0(S1(S1(S1(F(C0,C1)))))",
+            "owner": 19,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S0(F(C0,C1))))",
+            "owner": 20,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S1(F(C0,C1))))",
+            "owner": 12,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S0(S1(S1(F(A0,A1)))))",
+            "owner": 22,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S0(S1(S1(F(C0,C1)))))",
+            "owner": 21,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(S0(F(C0,C1))))",
+            "owner": 17,
+            "site": 1
+          },
+          {
+            "budget": "9/32",
+            "name": "S1(S1(S1(F(A0,A1))))",
+            "owner": 23,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S1(S1(S1(F(C0,C1)))))",
+            "owner": 19,
+            "site": 1
+          }
+        ],
+        "certificates": {
+          "A": 5,
+          "C": 6
+        },
+        "circuit_descriptor_sha256": "7ec912958782ebd96ace8840b5ed21ba43ccce954a6600ff040a693cd7a84cf4",
+        "conditional_norm": "1",
+        "contraction_rank": 2,
+        "filter_factors": 3,
+        "holders": {
+          "A": null,
+          "C": null
+        },
+        "pending": [],
+        "permissions_consumed": true,
+        "represented_coherent_terms": "5083731656658",
+        "retained_record_blocks": 19,
+        "split_variables": 13,
+        "state_sha256": "642675c049475bf54694ae96ba808af3efb17de1056d5bdc047761c66d3627bb",
+        "step": 19,
+        "trace_born_probability": "5295/151115727451828646838272"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 4,
+      "reason": "event_limit",
+      "censored": true,
+      "events": 24,
+      "represented_terms": "45753584909922",
+      "circuit_json_bytes": 1693,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/8",
+            "name": "S0(C0)",
+            "owner": 8,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(C1))",
+            "owner": 27,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(S0(F(A0,A1))))",
+            "owner": 20,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(S1(F(A0,A1))))",
+            "owner": 22,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S1(S0(F(A0,A1)))))",
+            "owner": 18,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(C0))",
+            "owner": 16,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(C1))",
+            "owner": 28,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(S1(F(A0,A1))))",
+            "owner": 25,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(S1(S1(F(A0,A1)))))",
+            "owner": 26,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(C1))",
+            "owner": 27,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(S0(F(A0,A1))))",
+            "owner": 20,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(S1(F(A0,A1))))",
+            "owner": 22,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S1(S0(F(A0,A1)))))",
+            "owner": 18,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(C0))",
+            "owner": 16,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(C1))",
+            "owner": 28,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(S0(F(A0,A1))))",
+            "owner": 12,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(S1(S1(F(A0,A1)))))",
+            "owner": 26,
+            "site": 0
+          }
+        ],
+        "certificates": {
+          "A": 6,
+          "C": 5
+        },
+        "circuit_descriptor_sha256": "f4619ab973ce92aa74ef388b35b70f0a5ab4df0609dd6b8921bff9dfc0a4151f",
+        "conditional_norm": "1",
+        "contraction_rank": 0,
+        "filter_factors": 2,
+        "holders": {
+          "A": "S0(S1(S1(F(A0,A1))))",
+          "C": "S0(S1(C1))"
+        },
+        "pending": [],
+        "permissions_consumed": false,
+        "represented_coherent_terms": "45753584909922",
+        "retained_record_blocks": 24,
+        "split_variables": 14,
+        "state_sha256": "72b620246794a592b0e1ffd4a73478d452e88f5b62044faae5ac84c40c4e8e12",
+        "step": 24,
+        "trace_born_probability": "12705/19807040628566084398385987584"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 5,
+      "reason": "contact",
+      "censored": false,
+      "events": 16,
+      "represented_terms": "5083731656658",
+      "circuit_json_bytes": 1439,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/32",
+            "name": "S0(S0(A0))",
+            "owner": 17,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(A1))",
+            "owner": 13,
+            "site": 0
+          },
+          {
+            "budget": "9/32",
+            "name": "S0(S0(C0))",
+            "owner": 20,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(C1))",
+            "owner": 15,
+            "site": 1
+          },
+          {
+            "budget": "1/128",
+            "name": "S0(S0(S1(S1(C1))))",
+            "owner": 16,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(A0))",
+            "owner": 19,
+            "site": 1
+          },
+          {
+            "budget": "9/32",
+            "name": "S0(S1(A1))",
+            "owner": 20,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(C1))",
+            "owner": 12,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(C0)",
+            "owner": 11,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(A0))",
+            "owner": 17,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(A1))",
+            "owner": 13,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(C0))",
+            "owner": 18,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(C1))",
+            "owner": 15,
+            "site": 0
+          },
+          {
+            "budget": "1/128",
+            "name": "S1(S0(S1(S1(C1))))",
+            "owner": 16,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(A0))",
+            "owner": 19,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(A1))",
+            "owner": 9,
+            "site": 0
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S1(S1(C1)))",
+            "owner": 14,
+            "site": 0
+          }
+        ],
+        "certificates": {
+          "A": 5,
+          "C": 7
+        },
+        "circuit_descriptor_sha256": "c76b8bb41fb2148f49b35375c670ef87f5b197543ec02bf8f802d7a2ac776ada",
+        "conditional_norm": "1",
+        "contraction_rank": 2,
+        "filter_factors": 3,
+        "holders": {
+          "A": null,
+          "C": null
+        },
+        "pending": [],
+        "permissions_consumed": true,
+        "represented_coherent_terms": "5083731656658",
+        "retained_record_blocks": 16,
+        "split_variables": 13,
+        "state_sha256": "a3e0d55dc62254e70281951d7baa4eec376da881322f86ff3021ab5d59068f24",
+        "step": 16,
+        "trace_born_probability": "12805/1770887431076116955136"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 6,
+      "reason": "event_limit",
+      "censored": true,
+      "events": 24,
+      "represented_terms": "411782264189298",
+      "circuit_json_bytes": 1783,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/8",
+            "name": "S0(C0)",
+            "owner": 17,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(C1))",
+            "owner": 21,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S0(S0(F(A0,A1)))))",
+            "owner": 28,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S1(C1)))",
+            "owner": 27,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(S1(F(A0,A1))))",
+            "owner": 16,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S1(S1(F(A0,A1)))))",
+            "owner": 26,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(S0(F(A0,A1))))",
+            "owner": 25,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(S1(C1)))",
+            "owner": 20,
+            "site": 1
+          },
+          {
+            "budget": "1/8",
+            "name": "S1(C0)",
+            "owner": 17,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(C1))",
+            "owner": 21,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(S0(F(A0,A1))))",
+            "owner": 23,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S0(S0(F(A0,A1)))))",
+            "owner": 28,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S1(C1)))",
+            "owner": 18,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(S1(F(A0,A1))))",
+            "owner": 16,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S1(S1(F(A0,A1)))))",
+            "owner": 26,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(S0(F(A0,A1))))",
+            "owner": 25,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S1(S1(C1)))",
+            "owner": 20,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(S1(F(A0,A1))))",
+            "owner": 19,
+            "site": 1
+          }
+        ],
+        "certificates": {
+          "A": 6,
+          "C": 5
+        },
+        "circuit_descriptor_sha256": "478124ebb12cfe2abac2b66f00ee2c87a38dfdf7b1becf5e130aabf222766bd9",
+        "conditional_norm": "1",
+        "contraction_rank": 0,
+        "filter_factors": 2,
+        "holders": {
+          "A": "S1(S1(S1(F(A0,A1))))",
+          "C": "S0(S0(S1(C1)))"
+        },
+        "pending": [],
+        "permissions_consumed": false,
+        "represented_coherent_terms": "411782264189298",
+        "retained_record_blocks": 24,
+        "split_variables": 15,
+        "state_sha256": "c684d25a83d48c534f87c69c50c2564e32e921a6a7ea8d989b0e916dd02478ea",
+        "step": 24,
+        "trace_born_probability": "63525/316912650057057350374175801344"
+      },
+      "replay_verified": true
+    },
+    {
+      "seed": 7,
+      "reason": "event_limit",
+      "censored": true,
+      "events": 24,
+      "represented_terms": "3706040377703682",
+      "circuit_json_bytes": 1780,
+      "final": {
+        "carriers": [
+          {
+            "budget": "1/8",
+            "name": "S0(C1)",
+            "owner": 9,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(A0))",
+            "owner": 23,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(A1))",
+            "owner": 10,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S0(C0))",
+            "owner": 21,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S0(S1(C1)))",
+            "owner": 25,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(A0))",
+            "owner": 28,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(A1))",
+            "owner": 12,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S0(S1(C0))",
+            "owner": 22,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(S0(A1)))",
+            "owner": 13,
+            "site": 1
+          },
+          {
+            "budget": "1/32",
+            "name": "S0(S1(S1(C0)))",
+            "owner": 26,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S0(S1(S1(S0(A1))))",
+            "owner": 24,
+            "site": 0
+          },
+          {
+            "budget": "1/64",
+            "name": "S0(S1(S1(S1(C0))))",
+            "owner": 27,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(A0))",
+            "owner": 23,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S0(C0))",
+            "owner": 21,
+            "site": 0
+          },
+          {
+            "budget": "1/32",
+            "name": "S1(S0(S1(C1)))",
+            "owner": 25,
+            "site": 1
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(A0))",
+            "owner": 28,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(A1))",
+            "owner": 12,
+            "site": 0
+          },
+          {
+            "budget": "1/16",
+            "name": "S1(S1(C1))",
+            "owner": 17,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S1(S1(S0(A1))))",
+            "owner": 24,
+            "site": 1
+          },
+          {
+            "budget": "1/64",
+            "name": "S1(S1(S1(S1(C0))))",
+            "owner": 27,
+            "site": 1
+          }
+        ],
+        "certificates": {
+          "A": 5,
+          "C": 6
+        },
+        "circuit_descriptor_sha256": "4a670b45c8ab43efe04fa93814c419d6e63f41815a60ae0b85dc8b30de7b33d1",
+        "conditional_norm": "1",
+        "contraction_rank": 0,
+        "filter_factors": 2,
+        "holders": {
+          "A": "S1(S1(S1(S0(A1))))",
+          "C": "S0(S0(S1(C1)))"
+        },
+        "pending": [],
+        "permissions_consumed": false,
+        "represented_coherent_terms": "3706040377703682",
+        "retained_record_blocks": 24,
+        "split_variables": 16,
+        "state_sha256": "716c02fb0f274178e3f921667315bc541bc5efaa8628864b472af4b3375e15f3",
+        "step": 24,
+        "trace_born_probability": "2881125/40564819207303340847894502572032"
+      },
+      "replay_verified": true
+    }
+  ],
+  "counts": {
+    "contact": 4,
+    "event_limit": 4
+  },
+  "all_runs_retained": true,
+  "source_sha256": {
+    "early_funded_born.py": "4763953fe79e35d4863d45b8c1b695174ea09b2eb3bbeada6af08671379b872b",
+    "early_funded_demo.py": "0e521676af1525f15d2bb28b9798d984fd40054e8cc03b37aed8ec1fc90f0837",
+    "early_funded_demo_run/events.jsonl": "e0a76d194a7d2e2932ced4cbd185368ab3f368cc04b366e5ca4e64dad89474cf",
+    "early_funded_demo_view.html": "3852732868fc004c5aaf6f2871b957067f439b10af2571521e1167824ff9c5be",
+    "support_asymmetric_boundary_matching.py": "15991223c62edbea09469ec1086a4702818e94f1036d1725c0fd8221aa03543f",
+    "support_causal_obligation_token.py": "44ced92f11e7735ebc126cb7cd9cf5031c84288a0d5f07c1a63bca9e3a36fcfa",
+    "support_custody_readiness_completion.py": "9db41e9eb1dd8faf3348e4a2fad29850da6f434bccffc78c0036335baff98b66",
+    "support_decoration_extension_fiber_gate.py": "661f10b75022e26faa0adeac95f098aa546863f6e98a1f3b5f58a7b56506147e",
+    "support_descendant_contact_obligation.py": "cff3f6efeb5e7e7bd4c3a97bf653126e36734a55e7d13fe589016c3e7477bff3",
+    "support_early_funded_order_certificate.json": "0a3dc4997ffc9ddeb678d83dbf8effbdb548117b055402a26078271e8a2a860e",
+    "support_early_funded_order_certificate.py": "fefdb3d62756105aca3fc3f2befd2171d45731718112dfc1d91aeb7f6ec0876a",
+    "support_early_funded_preparation.py": "1a48b663946ed1b651c91bafbc81fe0856ceec784c7f53a6484ea51384939332",
+    "support_factored_permission_custody.py": "15b78cce540afff400d2a600d85d5df3a1ffb1cc44c30eb6e8e1076da192fc5a",
+    "support_family_contact_obligation.py": "8ecddb981690bc08193aa029b744dad17539d6896430f6c7480a64e316532dcd",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07",
+    "support_joint_pending_contact.py": "ecf79afb4894b9eb669cd0f9dbadfeb8c9c8154a1bceb03f7743eae56d96b49a",
+    "support_joint_rejoin_interface.py": "584019e131ef851daf69d80a9f801b15a24d8f269f3f3ac670f684429e681a87",
+    "support_joint_release_resolvent.py": "3b0964b73d991b9f075df1b4ef86c0a1886cd8d721cc15877af64a8ba849f774",
+    "support_live_spectator_branch.py": "ecda35b1d44240efb9de73a014bae5c2b93ed70e256b7ae7aa7b04ef12a4ef1c",
+    "support_obligation_funded_recovery.py": "16e503a7441b15286c0b2457ed96da5d82eba079a4fb61de293aeaa31383edc3",
+    "support_obligation_order_certificate.py": "24b076bed6a752f37d24ef98a1f7d8452f9df4125684595c10a698bcc61c0da7",
+    "support_pair_contact_sectors.py": "e98caf410b28f9577ee78f4db418a1432dad5b50ac0b6e288b9d4c5efff7e27d",
+    "support_pair_renewal_criterion.py": "734d4d2be94dc9dcc3c35ea922502b01ec90ba3b5957f5d0ca50f10a1b1f58b3",
+    "support_preparation_encounter_interface.py": "60bf9ed8e6101fe682e67029bee17703567f211b92197302c37d4f8c172f2598",
+    "support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75",
+    "support_rejoin_original_boundary.py": "038a68d555ebbb310cebd167cd36a33e5229b4386ac18fe462fbd1190ba3b6a8",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a",
+    "support_side_rejoin_transfer.py": "4b545064b42d82a9525e5cd15fcad636c8905a7e0504d0bd65aeb070ec612fa1",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "support_stable_occupancy_readiness_gate.py": "fb7f03824527aca886646839d857e09c8c144c07a6f5c214afedd09f102ac7be",
+    "support_three_carrier_rejoin.py": "0b2e0454d6e6df11d71424f9daa9f2f17d624c82d82de7ef87911fa32b44941b",
+    "support_two_site_rendezvous_gate.py": "1861fc3993b1dc2e2b9e522fd809c193373e6e1bd42ffb72fa4437ed8954950c",
+    "support_versioned_site_registry_gate.py": "27acc98faf36cb4a08b953690345e2df23b0e50c119617f0c140b572b7f47683",
+    "early_funded_compressed.py": "312ae68e194868443295eac735b0d201728e7b74c4d9596a2a22a23d982a4779",
+    "test_early_funded_compressed.py": "a32b9353565c4a96b893682b8b783d4d7d34c5a07e6479d6f3d336f4a723c7d3",
+    "support_early_funded_compression_gate.py": "56fa479b59d51d9361e3951c28730697f7e0635449aace650c106cb05fae3ae0"
+  },
+  "limitations": [
+    "Specialized to the fixed two-component input, linear native charge maps, positive roots and one-shot law.",
+    "Full decoded-state equality is checked on bounded fixtures; the companion report gives the structural argument.",
+    "Circuit descriptor hashes are representation-specific, not canonical quantum-state invariants.",
+    "Event-limit stops remain censored. Eight seeds do not establish an asymptotic contact rate or mean."
+  ]
+}

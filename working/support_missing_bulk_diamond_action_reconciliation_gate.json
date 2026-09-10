@@ -1,0 +1,158 @@
+{
+  "experiment": "factorized-growth versus diamond-curvature action reconciliation",
+  "scope": {
+    "group": "Z3 selected cycle character",
+    "diamond_edge_order": [
+      "01",
+      "02",
+      "13",
+      "23"
+    ],
+    "cycle_read": "Phi=e01-e02-e13+e23 mod 3",
+    "current_kernel": "local_kernel_group_scan.event_weight",
+    "candidate_face_family": "previously certified reflection-invariant Z3 heat kernel; sample area=rate=1 only for nontriviality diagnostics",
+    "normalization_level": "unnormalized complete-history amplitude/weight",
+    "programme_adoption": false
+  },
+  "current_factorized_kernel": {
+    "diamond_configurations": 81,
+    "two_middle_birth_order_residual": 0.0,
+    "edge_times_vertex_potential_factorization_residual": 1.6573622976764015e-17,
+    "reflection_weight_residual": 0.0,
+    "reflection_flux_failures": 0,
+    "complete_history_formula": "A=product_edges af(phi_e) product_vertices cf(q_v)"
+  },
+  "conditional_flux_audit": {
+    "charge_fibres": 27,
+    "all_fibres_contain_flux_0_1_2_once": true,
+    "distinct_conditional_flux_profiles": 5,
+    "conditional_profile_TV_diameter": 0.9235404385763696,
+    "fixed_boundary_reflection_asymmetric_contexts": 8,
+    "joint_boundary_reflection_covariance_residual": 1.1102230246251565e-16,
+    "profile_classes": [
+      {
+        "charge_context_count": 1,
+        "profile": [
+          0.9760338024996548,
+          0.011983098750172628,
+          0.011983098750172628
+        ]
+      },
+      {
+        "charge_context_count": 4,
+        "profile": [
+          0.09654481008877992,
+          0.8713182143515427,
+          0.03213697555967749
+        ]
+      },
+      {
+        "charge_context_count": 4,
+        "profile": [
+          0.09654481008877992,
+          0.03213697555967743,
+          0.8713182143515426
+        ]
+      },
+      {
+        "charge_context_count": 12,
+        "profile": [
+          0.6003330044548079,
+          0.19983349777259612,
+          0.19983349777259612
+        ]
+      },
+      {
+        "charge_context_count": 6,
+        "profile": [
+          0.052493363923285255,
+          0.4737533180383574,
+          0.4737533180383574
+        ]
+      }
+    ],
+    "one_context_independent_face_law_exists": false,
+    "interpretation": "The independent edge penalty induces boundary-conditioned flux statistics; it is not a universal curvature law."
+  },
+  "bulk_interaction_quotient": {
+    "configuration_count": 81,
+    "charge_boundary_classes": 27,
+    "trivial_edge_plus_boundary_span_rank": 35,
+    "rank_after_adjoining_flat_flux_indicator": 36,
+    "flat_flux_indicator_is_in_trivial_span": false,
+    "flat_flux_indicator_max_fit_residual": 0.6666666666666673,
+    "flat_flux_indicator_L2_fit_residual": 4.242640687119285,
+    "sample_heat_log_weight_is_in_trivial_span": false,
+    "sample_heat_log_weight_max_fit_residual": 0.6734132395460892,
+    "conclusion": "Every nonconstant reflection-invariant heat-kernel face action contains the unique nontrivial Phi=0 versus Phi=+-1 direction and cannot be rewritten as arbitrary vertex-charge boundary data plus independent one-edge terms."
+  },
+  "certified_face_action_control": {
+    "sample_heat_probabilities": [
+      0.5785862941142949,
+      0.21070685294285255,
+      0.21070685294285255
+    ],
+    "reflection_invariant_action_space_dimension": 2,
+    "dimension_after_quotienting_constants": 1,
+    "unique_nontrivial_direction": "Phi=0 versus Phi=+-1",
+    "face_inserted_birth_order_residual": 0.0,
+    "disjoint_spectator_ratio_residual": 5.551115123125783e-17,
+    "fixed_charge_witness": {
+      "flat_edges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "curved_edges": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "common_vertex_charges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flat_flux": 0,
+      "curved_flux": 1,
+      "current_factorized_weight_curved_over_flat": 0.012277339903068436,
+      "with_sample_face_action_curved_over_flat": 0.004471104275716272
+    },
+    "status": "admissible unnormalized face-action insertion; kappa/area remain unselected and sequential stochastic normalization is open"
+  },
+  "architectural_reconciliation": {
+    "missing_piece_identified": true,
+    "inherited_certificates": [
+      "cst_fibonacci_cycle_holonomy_result.md",
+      "curvature_weight_consistency_result.md",
+      "combined_charge_cycle_bell_census_result.md"
+    ],
+    "statement": "The recent normalization branch tested only the old edge-factorized kernel.  The project already contains a separately certified, genuinely non-coboundary diamond face action.  The two were never composed.",
+    "correct_fundamental_level": "complete-history amplitude/decoherence functional before eventwise Born normalization",
+    "Bell_scope": "a completed Phi may affect the closing event only because it belongs to that event's register-aware causal read; unread ancestral cycles remain spectators"
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: all 81 diamonds and a finite function-space quotient",
+    "observable_well_defined": "CLEAN: Phi is the existing incidence-kernel coordinate and reflection sends Phi to -Phi",
+    "smuggled_assumptions": "CLEAN: heat-kernel form is inherited; area and rate remain free",
+    "algorithm_artifact": "CLEAN: both middle-birth orders are compared exactly",
+    "effect_size": "CLEAN: rank jump, conditional TV diameter, and fixed-charge ratio",
+    "simplest_alternative": "CLEAN: arbitrary boundary and one-edge functions are included in the null explanation and fail to span the face term",
+    "falsifiability": "CLEAN: no rank jump, a universal current flux profile, or a birth-order defect would reject the missing-action diagnosis"
+  },
+  "decision": {
+    "current_kernel_is_edge_plus_boundary_factorized": true,
+    "current_kernel_supplies_universal_curvature_law": false,
+    "nonconstant_diamond_face_action_is_genuine_bulk_interaction": true,
+    "face_action_preserves_diamond_birth_order": true,
+    "face_action_preserves_disjoint_spectator_ratios": true,
+    "existing_programme_already_contains_the_missing_action_form": true,
+    "action_scale_is_selected": false,
+    "normalized_quantum_growth_is_constructed": false,
+    "programme_status_changed": false
+  },
+  "interpretation": "The recent state-cone results were correct for the factorized kernel but were not a verdict on the full decorated programme.  A unique nontrivial scalar diamond interaction direction had already been derived and is algebraically independent of every edge-plus-charge-boundary reweighting.  It can be inserted once at cycle closure without spoiling path covariance or disjoint Bell ratios.  The missing task is composition at amplitude level, not further normalization of the factorized baseline."
+}

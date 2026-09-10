@@ -1,0 +1,294 @@
+{
+  "experiment": "joint Doob-normalization/backreaction trilemma gate",
+  "scope": {
+    "group": "Z3xZ3",
+    "geometry_control": "single-type symmetric D41 member, i.e. transitive percolation with p=0.25",
+    "mark_transfer": "existing positive |event_weight|^2",
+    "archive_read": "full current vertex-charge context",
+    "programme_adoption": false,
+    "numerical_tolerance": 1e-10
+  },
+  "analytic_factorization": {
+    "edge_weight_r": [
+      1.0,
+      0.33287108369807955,
+      0.33287108369807955,
+      0.33287108369807955,
+      0.33287108369807955,
+      0.33287108369807955,
+      0.33287108369807955,
+      0.33287108369807955,
+      0.33287108369807955
+    ],
+    "edge_weight_sum_S": 3.662968669584636,
+    "reduced_one_register_edge_weight_rho_equals_r_times_H": [
+      1.0,
+      0.0820849986238988,
+      0.0820849986238988,
+      0.0820849986238988,
+      0.0820849986238988,
+      0.0820849986238988,
+      0.0820849986238988,
+      0.0820849986238988,
+      0.0820849986238988
+    ],
+    "reduced_one_register_edge_sum": 1.6566799889911903,
+    "charge_potential_H": [
+      1.0,
+      0.2465969639416065,
+      0.2465969639416065,
+      0.2465969639416065,
+      0.2465969639416065,
+      0.2465969639416065,
+      0.2465969639416065,
+      0.2465969639416065,
+      0.2465969639416065
+    ],
+    "state_potential": "V(C)=product_v H(q_v)",
+    "identity": "|event_weight|^2 = [product_Hasse_birth_edges r(phi)] V(child)/V(parent)",
+    "doob_gauge": "h(C)=1/V(C)",
+    "read_boundary_note": "The reduced active-register Perron problem assigns the discarded newborn H(phi) to rho(phi)=r(phi)H(phi).  The full archive retains it in V(child), so full h=1/V cancellation leaves r(phi).  Both laws are q-independent, but the chosen read boundary fixes which context-free law results."
+  },
+  "one_edge_perron_certificate": {
+    "transfer_is_strictly_positive": true,
+    "perron_eigenvalue_numeric": 1.65667998899119,
+    "perron_eigenvalue_expected_sum_r": 1.6566799889911903,
+    "perron_value_residual": 2.220446049250313e-16,
+    "positive_harmonic_vector_numeric_normalized": [
+      1.0,
+      4.055199966844673,
+      4.055199966844673,
+      4.055199966844673,
+      4.055199966844673,
+      4.055199966844673,
+      4.055199966844673,
+      4.055199966844673,
+      4.055199966844673
+    ],
+    "positive_harmonic_vector_expected_1_over_H": [
+      1.0,
+      4.0551999668446745,
+      4.0551999668446745,
+      4.0551999668446745,
+      4.0551999668446745,
+      4.0551999668446745,
+      4.0551999668446745,
+      4.0551999668446745,
+      4.0551999668446745
+    ],
+    "harmonic_eigen_residual": 2.220446049250313e-16,
+    "harmonic_vector_residual": 1.7763568394002505e-15,
+    "perron_modulus_gap": 0.7387649876150886,
+    "doob_mark_rows": [
+      [
+        0.603616876309911,
+        0.04954789046126112,
+        0.04954789046126112,
+        0.04954789046126112,
+        0.04954789046126112,
+        0.04954789046126112,
+        0.04954789046126112,
+        0.04954789046126112,
+        0.04954789046126112
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.049547890461261124,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.049547890461261124,
+        0.049547890461261124,
+        0.04954789046126111
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.049547890461261124
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.049547890461261124,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.049547890461261124,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111
+      ],
+      [
+        0.603616876309911,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111,
+        0.04954789046126115,
+        0.049547890461261124,
+        0.04954789046126111
+      ]
+    ],
+    "context_free_kappa": [
+      0.603616876309911,
+      0.04954789046126114,
+      0.04954789046126114,
+      0.04954789046126114,
+      0.04954789046126114,
+      0.04954789046126114,
+      0.04954789046126114,
+      0.04954789046126114,
+      0.04954789046126114
+    ],
+    "doob_to_kappa_residual": 2.7755575615628914e-17,
+    "doob_row_sum_residual": 1.1102230246251565e-16,
+    "doob_context_TV_diameter": 5.551115123125783e-17,
+    "unique_positive_perron_ray": true
+  },
+  "full_finite_event_census": {
+    "parent_stages": [
+      1,
+      2,
+      3
+    ],
+    "states_by_stage": {
+      "1": 1,
+      "2": 10,
+      "3": 181,
+      "4": 4912
+    },
+    "source_event_counts_by_parent_stage": {
+      "1": 10,
+      "2": 271,
+      "3": 14788
+    },
+    "parents_tested": 192,
+    "precursor_ideals_tested": 869,
+    "decorated_events_tested": 15069,
+    "raw_event_potential_factorization_residual": 6.661338147750939e-16,
+    "doob_cancellation_to_edge_product_residual": 1.6653345369377348e-16,
+    "factorized_joint_row_sum_residual": 1.7763568394002505e-14,
+    "unmarked_geometry_marginal_to_vanilla_TP_residual": 1.7520707107365752e-16,
+    "all_checks_pass": true
+  },
+  "factorized_completion_history_measure": {
+    "formula": "Pr(final decorated causet)=p^(number of Hasse links) (1-p)^(number of incomparable pairs) product_edges kappa(phi_e)",
+    "depends_only_on_final_decorated_causet": true,
+    "DGC_analytic": true,
+    "unmarked_marginal": "ordinary transitive percolation"
+  },
+  "strict_raw_parent_row_normalization": {
+    "partition_ranges_by_parent_stage": {
+      "1": {
+        "unlabeled_geometry_representatives": 1,
+        "minimum_partition": 1.665742167396159,
+        "maximum_partition": 1.665742167396159,
+        "maximum_over_minimum": 1.0,
+        "distinct_partitions_tolerance_1e_10": 1
+      },
+      "2": {
+        "unlabeled_geometry_representatives": 2,
+        "minimum_partition": 2.1650487929432782,
+        "maximum_partition": 2.7746969682416536,
+        "maximum_over_minimum": 1.2815863445135518,
+        "distinct_partitions_tolerance_1e_10": 2
+      },
+      "3": {
+        "unlabeled_geometry_representatives": 5,
+        "minimum_partition": 2.5395287621036178,
+        "maximum_partition": 4.621929741746403,
+        "maximum_over_minimum": 1.8199950363695936,
+        "distinct_partitions_tolerance_1e_10": 5
+      }
+    },
+    "minimal_2_plus_1_DGC_witness": {
+      "final_geometry": "three-event disjoint union of a two-chain and one isolated event",
+      "intermediate_geometries": [
+        "two-antichain",
+        "two-chain"
+      ],
+      "two_antichain_outgoing_partition": 2.7746969682416536,
+      "two_chain_outgoing_partition": 2.1650487929432782,
+      "normalized_path_ratio": 1.2815863445135518,
+      "absolute_log_path_ratio": 0.24809864224519232,
+      "DGC_pass": false
+    },
+    "stage_only_normalizer_exists_through_stage_3": false
+  },
+  "trilemma": {
+    "naive_contextual_row_normalization": "retains charge response but fails DGC, as certified by the preceding curvature gate",
+    "intrinsic_positive_doob_normalization": "is unique after specifying the reduced one-register read and restores flatness, but maps every charge context to the same kappa",
+    "factorized_joint_stochastic_completion": "combining kappa on each newborn Hasse edge with symmetric TP is normalized and DGC, but its unmarked geometry is exactly TP",
+    "remaining_live_branch": "contextual covariant backreaction requires a nonfactorizing geometry-archive h/state or a new joint law"
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: potential factorization and Perron vector are derived before the finite census",
+    "observable_well_defined": "CLEAN: row stochasticity, DGC path ratios, and the unmarked geometry marginal are explicit",
+    "smuggled_assumptions": "CLEAN: TP p and local Doob normalization are declared controls, not derived programme dynamics",
+    "algorithm_artifact": "CLEAN: deterministic exhaustive census; no sampling or fit",
+    "effect_size": "CLEAN: exact-zero residuals and the minimal order-one path ratio are reported",
+    "simplest_alternative": "CLEAN: the pure-potential/gauge explanation is tested directly",
+    "falsifiability": "CLEAN: a nonconstant Doob row, a nonzero geometry marginal shift, or equal strict partitions would overturn the classification"
+  },
+  "decision": {
+    "positive_doob_normalization_exists_after_read_boundary_fixed": true,
+    "normalization_is_unique_before_read_boundary_choice": false,
+    "intrinsic_normalization_retains_charge_context": false,
+    "intrinsic_factorized_completion_backreacts_on_geometry": false,
+    "strict_parent_row_normalization_preserves_DGC": false,
+    "existing_factorized_data_select_contextual_covariant_backreaction": false,
+    "programme_status_changed": false
+  },
+  "interpretation": "The existing incidence weight carries charge dependence as a multiplicative state potential.  The unique intrinsic positive Doob gauge on a specified reduced read removes that potential and leaves context-free edge marks; the full-archive gauge does the same with a boundary-dependent mark distribution.  With symmetric TP this is a valid normalized covariant joint law, but decorations are causally inert after marginalization.  Keeping the contextual normalized law breaks DGC, while normalizing the strict raw joint rows also breaks DGC because their partitions depend on intermediate geometry.  Thus the present factorized ingredients do not derive backreaction; the only live route is a nonfactorizing geometry-archive evaluation state or joint law."
+}

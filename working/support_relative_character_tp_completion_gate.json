@@ -1,0 +1,465 @@
+{
+  "experiment": "relative-character TP completion of coherent F3^2 blocking",
+  "scope": {
+    "group": "F3^2",
+    "block": "two labels -> sum label, relative coordinate discarded",
+    "programme_adoption": false
+  },
+  "instrument": {
+    "kraus_formula": "K_r|x,y> = 9^(-1/2) chi_r(x-y)|x+y>",
+    "outcome_count": 9,
+    "completeness_residual": 4.442554417965461e-16,
+    "probability_sum_residual": 2.220446049250313e-16,
+    "zero_outcome_probability": 0.7472552844219021,
+    "zero_fold_state_residual": 5.551115123125783e-17,
+    "nonzero_total_probability": 0.25274471557809786,
+    "coordinate_vs_Kraus_channel_residual": 1.1102230246251565e-16
+  },
+  "natural_correction_search": {
+    "family": "chi_c(s)|A s+b>, A in GL(2,3), b,c in F3^2",
+    "family_size_per_outcome": 3888,
+    "GL_matrix_count": 48,
+    "exactly_correctable_nonzero_outcomes": 0,
+    "outcomes": [
+      {
+        "outcome": [
+          0,
+          0
+        ],
+        "probability": 0.7472552844219021,
+        "best_affine_character_fidelity": 1.0,
+        "best_arbitrary_monomial_fidelity_bound": 1.0,
+        "exactly_correctable": true,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "outcome": [
+          0,
+          1
+        ],
+        "probability": 0.058592002304977395,
+        "best_affine_character_fidelity": 0.53527093727421,
+        "best_arbitrary_monomial_fidelity_bound": 0.8312404339833208,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "outcome": [
+          0,
+          2
+        ],
+        "probability": 0.058592002304977395,
+        "best_affine_character_fidelity": 0.53527093727421,
+        "best_arbitrary_monomial_fidelity_bound": 0.8312404339833208,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "outcome": [
+          1,
+          0
+        ],
+        "probability": 0.058592002304977395,
+        "best_affine_character_fidelity": 0.53527093727421,
+        "best_arbitrary_monomial_fidelity_bound": 0.8312404339833208,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "outcome": [
+          1,
+          1
+        ],
+        "probability": 0.004594176589547119,
+        "best_affine_character_fidelity": 0.2865149762904113,
+        "best_arbitrary_monomial_fidelity_bound": 0.6909606590887796,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "outcome": [
+          1,
+          2
+        ],
+        "probability": 0.00459417658954712,
+        "best_affine_character_fidelity": 0.28651497629041145,
+        "best_arbitrary_monomial_fidelity_bound": 0.6909606590887796,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "outcome": [
+          2,
+          0
+        ],
+        "probability": 0.058592002304977395,
+        "best_affine_character_fidelity": 0.53527093727421,
+        "best_arbitrary_monomial_fidelity_bound": 0.8312404339833208,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "outcome": [
+          2,
+          1
+        ],
+        "probability": 0.004594176589547118,
+        "best_affine_character_fidelity": 0.28651497629041145,
+        "best_arbitrary_monomial_fidelity_bound": 0.6909606590887799,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            2,
+            2
+          ]
+        }
+      },
+      {
+        "outcome": [
+          2,
+          2
+        ],
+        "probability": 0.004594176589547117,
+        "best_affine_character_fidelity": 0.2865149762904113,
+        "best_arbitrary_monomial_fidelity_bound": 0.6909606590887799,
+        "exactly_correctable": false,
+        "best_parameters": {
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "phase_label": [
+            1,
+            2
+          ]
+        }
+      }
+    ],
+    "optimistically_corrected_mixture_fidelity_to_zero_outcome": 0.877970869970646,
+    "optimistically_corrected_mixture_purity": 0.7923577408754823,
+    "scope_warning": "arbitrary state-dependent U(d) corrections are excluded because they trivially prepare the target and encode the heat state"
+  },
+  "unconditioned_iteration": {
+    "layers": [
+      {
+        "layer": 0,
+        "microscopic_labels_per_block": 1,
+        "trace_residual": 2.220446049250313e-16,
+        "purity": 1.0000000000000002,
+        "trace_distance_to_coherent_Haar": 0.3716530894434398,
+        "trace_distance_to_maximally_mixed": 0.8888888888888888,
+        "computational_diagonal_TV_to_Haar": 0.28471073711632405,
+        "Fourier_diagonal_TV_to_Haar": 0.7507628699960354,
+        "closer_DGC_trace_distance": 0.40126610337631935,
+        "Hesse_interference": -0.037032101433475594,
+        "Hesse_probability": 4.9356035614453525e-06,
+        "Hesse_fold_success": 0.7472552844219021
+      },
+      {
+        "layer": 1,
+        "microscopic_labels_per_block": 2,
+        "trace_residual": 4.440892098500626e-16,
+        "purity": 0.5994016853147178,
+        "trace_distance_to_coherent_Haar": 0.26916462822496334,
+        "trace_distance_to_maximally_mixed": 0.6498386535524509,
+        "computational_diagonal_TV_to_Haar": 0.13114293167494445,
+        "Fourier_diagonal_TV_to_Haar": 0.6361441733107908,
+        "closer_DGC_trace_distance": 0.24290236823540456,
+        "Hesse_interference": -0.03697371766142923,
+        "Hesse_probability": 6.331937560783431e-05,
+        "Hesse_fold_success": 0.5722069768670275
+      },
+      {
+        "layer": 2,
+        "microscopic_labels_per_block": 4,
+        "trace_residual": 8.881784197001252e-16,
+        "purity": 0.36277541062847174,
+        "trace_distance_to_coherent_Haar": 0.42810107925170643,
+        "trace_distance_to_maximally_mixed": 0.46143878387494885,
+        "computational_diagonal_TV_to_Haar": 0.022575240467785133,
+        "Fourier_diagonal_TV_to_Haar": 0.461095865755916,
+        "closer_DGC_trace_distance": 0.2810199809603285,
+        "Hesse_interference": -0.028155381795662817,
+        "Hesse_probability": 0.008881655241374287,
+        "Hesse_fold_success": 0.36224367828511395
+      },
+      {
+        "layer": 3,
+        "microscopic_labels_per_block": 8,
+        "trace_residual": 1.7763568394002505e-15,
+        "purity": 0.1949213509606416,
+        "trace_distance_to_coherent_Haar": 0.6377564147556694,
+        "trace_distance_to_maximally_mixed": 0.2859346140211838,
+        "computational_diagonal_TV_to_Haar": 0.0005881926591107464,
+        "Fourier_diagonal_TV_to_Haar": 0.2859344215584208,
+        "closer_DGC_trace_distance": 0.2697275824533665,
+        "Hesse_interference": -0.019541560910328853,
+        "Hesse_probability": 0.017495476126708313,
+        "Hesse_fold_success": 0.19492109303165217
+      },
+      {
+        "layer": 4,
+        "microscopic_labels_per_block": 16,
+        "trace_residual": 3.774758283725532e-15,
+        "purity": 0.12311884447402054,
+        "trace_distance_to_coherent_Haar": 0.8050789069683675,
+        "trace_distance_to_maximally_mixed": 0.13252073086933802,
+        "computational_diagonal_TV_to_Haar": 3.894746092372725e-07,
+        "Fourier_diagonal_TV_to_Haar": 0.1325207308690442,
+        "closer_DGC_trace_distance": 0.14475517097548718,
+        "Hesse_interference": -0.009674858852553786,
+        "Hesse_probability": 0.027362178184483527,
+        "Hesse_fold_success": 0.12311884447393072
+      },
+      {
+        "layer": 5,
+        "microscopic_labels_per_block": 32,
+        "trace_residual": 7.327471962526033e-15,
+        "purity": 0.11141931357872717,
+        "trace_distance_to_coherent_Haar": 0.8768811555260729,
+        "trace_distance_to_maximally_mixed": 0.023091499609218986,
+        "computational_diagonal_TV_to_Haar": 1.71057612519121e-13,
+        "Fourier_diagonal_TV_to_Haar": 0.023091499609219003,
+        "closer_DGC_trace_distance": 0.026683354202194254,
+        "Hesse_interference": -0.001875627100922296,
+        "Hesse_probability": 0.03516140993611529,
+        "Hesse_fold_success": 0.11141931357872717
+      },
+      {
+        "layer": 6,
+        "microscopic_labels_per_block": 64,
+        "trace_residual": 1.4876988529977098e-14,
+        "purity": 0.11111132454002497,
+        "trace_distance_to_coherent_Haar": 0.8885806864212805,
+        "trace_distance_to_maximally_mixed": 0.0006157646488054499,
+        "computational_diagonal_TV_to_Haar": 7.45931094670027e-15,
+        "Fourier_diagonal_TV_to_Haar": 0.00061576464880541,
+        "closer_DGC_trace_distance": 0.0007182142328978735,
+        "Hesse_interference": -5.127819854893606e-05,
+        "Hesse_probability": 0.036985758838489195,
+        "Hesse_fold_success": 0.11111132454002492
+      },
+      {
+        "layer": 8,
+        "microscopic_labels_per_block": 256,
+        "trace_residual": 5.950795411990839e-14,
+        "purity": 0.11111111111112434,
+        "trace_distance_to_coherent_Haar": 0.8888888888888099,
+        "trace_distance_to_maximally_mixed": 2.0829320487890418e-13,
+        "computational_diagonal_TV_to_Haar": 2.978867152947373e-14,
+        "Fourier_diagonal_TV_to_Haar": 2.0827783941967937e-13,
+        "closer_DGC_trace_distance": 2.3914724456785854e-13,
+        "Hesse_interference": -1.707661789751569e-14,
+        "Hesse_probability": 0.03703703703702436,
+        "Hesse_fold_success": 0.11111111111112433
+      },
+      {
+        "layer": 10,
+        "microscopic_labels_per_block": 1024,
+        "trace_residual": 2.382538610845586e-13,
+        "purity": 0.11111111111116406,
+        "trace_distance_to_coherent_Haar": 0.8888888888889817,
+        "trace_distance_to_maximally_mixed": 1.1915468611789493e-13,
+        "computational_diagonal_TV_to_Haar": 1.1915468611789493e-13,
+        "Fourier_diagonal_TV_to_Haar": 1.1906448049714413e-13,
+        "closer_DGC_trace_distance": 2.932774853060626e-51,
+        "Hesse_interference": 0.0,
+        "Hesse_probability": 0.03703703703705468,
+        "Hesse_fold_success": 0.11111111111116406
+      }
+    ],
+    "initial_Fourier_population": [
+      0.8618739811071464,
+      0.03324885076085826,
+      0.03324885076085827,
+      0.03324885076085827,
+      0.0012826539623550883,
+      0.0012826539623550818,
+      0.03324885076085826,
+      0.0012826539623550868,
+      0.0012826539623550827
+    ],
+    "Haar_fixed_residual": 0.0,
+    "maximally_mixed_fixed_residual": 0.0,
+    "minimum_positivity_eigenvalue": -1.8793217309618096e-17,
+    "analytic_diagonal_mechanism": "both computational and Fourier populations undergo full-support finite-group mixing under the sum/relative-coordinate transform"
+  },
+  "decisions": {
+    "relative_character_Kraus_family_is_trace_preserving": true,
+    "zero_outcome_is_previous_coherent_fold": true,
+    "all_nonzero_outcomes_have_natural_byproduct_corrections": false,
+    "any_nonzero_outcome_is_correctable_by_arbitrary_monomial_unitary": false,
+    "outcome_ignored_channel_retains_some_finite_scale_coherence": true,
+    "outcome_ignored_channel_flows_to_coherent_Haar": false,
+    "outcome_ignored_channel_flows_to_maximally_mixed": true,
+    "DGC_is_restored_by_decoherence_rather_than_coherent_Haar": true,
+    "natural_TP_completion_derives_coherent_Haar_state": false,
+    "programme_adoption": false
+  },
+  "premortem": {
+    "analytic_first": "Kraus completeness and the (x,y)<->(s,q) bijection are exact",
+    "observable": "density trace distance distinguishes coherent Haar from I/9",
+    "smuggled_assumption": "corrections are limited to declared affine/character symmetries",
+    "algorithm_artifact": "Kraus summation and coordinate partial trace must agree",
+    "effect_size": "branch probabilities, correction fidelities, purity, DGC and Hesse interference are all reported",
+    "simplest_alternative": "complementary-basis mixing explains restored covariance",
+    "falsifier": "exact natural correction of every branch or unconditioned pure-Haar flow"
+  }
+}

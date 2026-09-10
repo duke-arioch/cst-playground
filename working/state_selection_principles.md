@@ -98,6 +98,27 @@ of functoriality. Flat phase potentials remain compatible data as well. State
 selection must add information beyond composition, locality, and overlap
 descent.
 
+The all-causet edge-state theorem closes a different question: existence after
+a ray is chosen.  The coherent trivial-character/Haar ray tensors naturally
+over the immutable Hasse-edge archive of every finite causet and is exactly
+projective and refoliation covariant.  Deterministic materialized views remain
+projective only under their view-aware recovery channels; forgetting a copied
+full incidence view by bare partial trace causes trace distance
+`1-9^(-rank B_+)`.  Pure monoidality plus strict independent-translation and
+reflection invariance would select the trivial character, but this is an
+explicit cosmological-state symmetry principle, not a consequence of law
+covariance.  Stochastic payloads and actual outcome records remain outside the
+constructed state section.
+
+The rank-one closure-publication theorem now shows that one actual record can
+be added consistently once a trigger is declared.  Cylinder probabilities,
+spectators and edge-disjoint refoliations close without a final-boundary cap,
+and causal `do`-reset differs from boundary conditioning by TV `8/9`.  This
+does not select the state: the edge-Haar ray remains supplied data.  Nor does
+it select the trigger: closure-copy is a new generative law, while bare CSG
+remains on the no-publication branch and whole-history boundary semantics
+remains a separate option.
+
 ## Decision rule
 
 Do not run another finite covariance or positivity carrier to select `x/q`.
@@ -144,3 +165,76 @@ not select the state: it identifies what happens when the law/state pair is
 tuned to the cone's closure endpoint.  Nor does it yet provide a spacetime
 continuum; its immediate effect is condensation into macroscopic active
 blocks.  See `support_law_state_endpoint_mass_scaling_gate_result.md`.
+
+## Observer induction is also law/state coupled
+
+D65 finds the same separation in a different guise. Two overlapping support
+records admit a nontrivial projective conditional-expectation induction only
+relative to a chosen reference state. For uniform `Omega`, centered membership
+has overlap eigenvalue `-1/5` and the additive response coefficient runs as
+`beta_2=(5/4)beta_1`. A biased-state control changes the induced one-record
+marginal by `1/48`. Thus the renormalization belongs to the pair
+`(Omega,response law)`, not to the causal carrier alone.
+
+Demanding the same two-sided projectivity for every state forces the classical
+geometry response to be scalar. Conversely, retaining a nontrivial
+`Omega`-martingale changes conditional realized branches but exactly preserves
+the unread geometry marginal for every observer hazard. State selection cannot
+therefore be disguised as informational updating: unconditional geometry drive
+still requires active publication backreaction or coherent joint dynamics.
+See `two_observer_geometry_induction_trilemma_theorem.md`.
+
+D66/C66 keeps that distinction honest. The D65 state-relative martingale can
+be supplemented by an active affine drift without violating positivity, but
+the exact allowed interval `[-1/24,7/48]` contains both signs and does not
+select a value. Duplicate publication rules out observer-event count as the
+source. Log atom count of the future event's accessible record algebra is an
+idempotent finite candidate, not a state-selection principle and not a
+derived geometry law. `Omega` still fixes the martingale component; the new
+`delta` remains law data. See `two_observer_geometry_drift_theorem.md`.
+
+D67 then proves that the valuation is additional data too. The first
+non-Boolean three-record algebra has seven atoms: Hartley capacity gives
+`log2(7)`, minimum binary-generator count gives `3`, and all lower contexts
+see both as the same `0,1,2` sequence. Composition and covariance select
+neither. A state-weighted entropy could provide a third value but would make
+the drift explicitly `Omega`-dependent. The programme should therefore not
+describe accessible-context growth as a unique derived source until a
+capacity, modularity, or state-relative principle is separately justified.
+See `three_observer_record_valuation_nonselection_theorem.md`.
+
+D68/C68 also blocks a hidden state assumption. Commuting local record algebras
+may live on a correlated supported carrier, so their number of realized joint
+atoms need not multiply even though every local outcome survives. Full
+Cartesian support is therefore a factorization condition on the admissible
+carrier/state, not Bell locality. If it and tensor extensivity are imposed,
+Hartley capacity is uniquely selected; if correlations are allowed, supported
+capacity acquires a joint defect. A separate common-future synergy remains
+possible in either case. See
+`disjoint_record_capacity_additivity_and_synergy_theorem.md`.
+
+D69 shows that this is not merely one more scalar state parameter. The
+intrinsic event ledger has separate hidden-cycle, public-access, seam and
+common-future interaction coordinates. A cosmological state can change which
+joint atoms are supported and hence the signed Hartley interaction, while a
+law covector independently chooses which coordinates affect geometry. State
+selection and typed-response selection therefore remain distinct even under
+the C69 universal-`delta` candidate. See
+`intrinsic_typed_event_capacity_potential_theorem.md`.
+
+D70 adds a separate warning: state or record-space multiplicity must not be
+used as proposal multiplicity. The nine publication outcomes and nine seam
+values are conditional refinements whose probabilities sum back to one fixed
+geometry cylinder. Treating them as independent geometry moves manufactures a
+factor-nine response. A cosmological state may set their conditional
+distribution, but it does not thereby select the causal closure-to-transport
+odds or the scheduler. See
+`stratified_typed_growth_normalization_theorem.md`.
+
+D71 further separates causal access from invariant topology. Ambient cycle
+rank can change through a connection outside the newborn's precursor, so a
+positive scalar rank-only growth weight is not Bell local unless constant on
+the full precursor domain. Precursor-local capacity is already C53, while its
+normalization still requires the data classified in D48. Neither a topology
+count nor an independent holding-time choice supplies a selected state or
+law. See `overlap_capacity_locality_and_clock_obstruction.md`.

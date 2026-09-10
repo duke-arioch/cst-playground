@@ -1,0 +1,197 @@
+{
+  "gate": "causal-shadow append naturality and refoliation homotopy",
+  "verdict": "THE INTRINSIC CAUSAL-SHADOW COVER IS NOT A STRICT APPEND FUNCTOR, BUT ITS COMPLETE CECH--CELLULAR ARCHIVE IS A REFOLIATION-COVARIANT HOMOTOPY FUNCTOR. A SINGLE BIRTH CANONICALLY SENDS EACH OLD MAXIMAL SHADOW TO ITSELF OR TO THE NEWBORN SHADOW. FOR DISJOINT BIRTHS, RAW MAPS DIFFER EXACTLY WHEN AN OLD MAXIMUM IS RETIRED BY BOTH PRECURSORS; THE TWO MAPS ARE THEN CONTIGUOUS AND EXPLICITLY CHAIN-HOMOTOPIC. THE INDUCED H1 MAP IS ORDER-INDEPENDENT AND INJECTIVE, SO APPEND GROWTH NEVER ERASES THE DURABLE CONSERVED-FLOW ARCHIVE.",
+  "scope": "finite causets; Hasse-graph chains over F3; intrinsic cover by closed pasts of maximal events; disjoint append squares with no relation between the newborns; the machine homotopy is checked through the degrees controlling H0 and H1, while the all-degree statement follows from the standard contiguity prism; no quantum amplitudes, state, publication trigger, metric, or continuum law is selected",
+  "construction": {
+    "cover": "U_b is the induced Hasse subgraph on J^-(b), b in Max(P)",
+    "single_append_cell_map": "b maps to b if b stays maximal, otherwise to the newborn e; U_b is contained in U_image",
+    "total_complex": "C_pq is the direct sum of cellular chains on all (p+1)-fold shadow intersections",
+    "path_obstruction": "an old maximum in both disjoint precursors maps to e along one order and f along the other",
+    "repair": "the two cell maps are contiguous because U_b is contained in U_e intersection U_f; the prism is a chain homotopy",
+    "physical_archive": "H1(Tot) is identified with H1 of the global Hasse graph by augmentation"
+  },
+  "census": {
+    "maximum_old_size": 4,
+    "size_rows": [
+      {
+        "old_events": 0,
+        "naturally_labelled_posets": 1,
+        "append_squares": 1,
+        "raw_path_differences": 0
+      },
+      {
+        "old_events": 1,
+        "naturally_labelled_posets": 1,
+        "append_squares": 4,
+        "raw_path_differences": 1
+      },
+      {
+        "old_events": 2,
+        "naturally_labelled_posets": 2,
+        "append_squares": 25,
+        "raw_path_differences": 8
+      },
+      {
+        "old_events": 3,
+        "naturally_labelled_posets": 7,
+        "append_squares": 238,
+        "raw_path_differences": 82
+      },
+      {
+        "old_events": 4,
+        "naturally_labelled_posets": 40,
+        "append_squares": 3377,
+        "raw_path_differences": 1184
+      }
+    ],
+    "unique_causet_complexes": 4510,
+    "counts": {
+      "append_squares": 3645,
+      "raw_path_differences": 1275,
+      "nontrivial_homotopies": 1275,
+      "homotopy_nonzero_entries": 2859
+    },
+    "failures": {
+      "path_contiguity": 0,
+      "single_append_chain_map": 0,
+      "normalized_functor_composition": 0,
+      "old_total_vs_graph_h1": 0,
+      "final_total_vs_graph_h1": 0,
+      "archive_injectivity": 0,
+      "difference_classification": 0
+    },
+    "complex_failures": {
+      "d_squared": 0,
+      "total_vs_graph_h1": 0
+    },
+    "complex_dimension_profile": {
+      "(0, 0)": 1,
+      "(1, 0)": 78,
+      "(1, 1)": 31,
+      "(1, 2)": 4,
+      "(2, 0)": 888,
+      "(2, 1)": 513,
+      "(2, 2)": 137,
+      "(2, 3)": 14,
+      "(2, 4)": 1,
+      "(3, 0)": 1449,
+      "(3, 1)": 526,
+      "(3, 2)": 104,
+      "(3, 3)": 11,
+      "(3, 4)": 1,
+      "(4, 0)": 588,
+      "(4, 1)": 88,
+      "(4, 2)": 15,
+      "(4, 3)": 1,
+      "(5, 0)": 59,
+      "(6, 0)": 1
+    },
+    "named_nontrivial_witness": {
+      "old_events": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "old_relation": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "precursor_e": [
+        0,
+        1,
+        2
+      ],
+      "precursor_f": [
+        0,
+        1,
+        2
+      ],
+      "common_retired_maxima": [
+        2
+      ],
+      "old_maxima": [
+        2,
+        3
+      ],
+      "final_maxima": [
+        3,
+        "e",
+        "f"
+      ],
+      "raw_map_difference_entries": 14,
+      "old_H1": 1,
+      "final_H1": 1,
+      "transported_H1_rank": 1
+    }
+  },
+  "tests": {
+    "every_intrinsic_shadow_family_covers_the_Hasse_graph": true,
+    "every_single_append_shadow_assignment_is_subordinate": true,
+    "every_single_append_induces_a_chain_map": true,
+    "all_disjoint_append_squares_reach_the_same_named_final_causet": true,
+    "the_two_composite_cover_maps_are_contiguous": true,
+    "normalized_Cech_maps_compose_exactly_along_each_path": true,
+    "raw_cover_maps_are_not_falsely_claimed_to_commute_strictly": true,
+    "raw_order_dependence_occurs_exactly_on_doubly_retired_old_maxima": true,
+    "every_pair_of_disjoint_path_maps_is_chain_homotopic_through_H1": true,
+    "nontrivial_raw_differences_have_nontrivial_exact_homotopies": true,
+    "all_path_differences_vanish_on_total_H1": true,
+    "old_durable_H1_is_injected_by_both_append_orders": true,
+    "every_cached_total_differential_squares_to_zero": true,
+    "every_cached_shadow_total_H1_equals_global_Hasse_graph_H1": true,
+    "source_and_final_per_case_H1_augmentations_agree_with_global_graphs": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "subordination, contiguity and augmentation give the theorem before the census"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the induced H1 map is basis independent; raw cover coordinates are explicitly treated as gauge"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the cover is the previously declared intrinsic maximal-shadow cover and no lift is called uniquely physical"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "both disjoint orders are compared on the same named final causet and noncommuting raw maps are retained"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "all claims are exact ranks, chain identities and zero/nonzero classifications over F3"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "endpoint equality alone does not pass; an explicit chain homotopy and equal induced H1 maps are required"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "a nonsubordinate append, failed chain square, unsolved homotopy or lost old H1 class rejects the claim"
+    }
+  ]
+}

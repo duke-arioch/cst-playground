@@ -1,0 +1,79 @@
+{
+  "status": "all-finite-depth conditional derivation; finite checks are not the induction proof",
+  "checks": {
+    "all_record_transition_matrices_are_doubly_stochastic": true,
+    "history_probabilities_normalize_through_five_cycles": true,
+    "endpoint_character_marginals_equal_matrix_powers": true,
+    "character_cylinders_are_projectively_consistent": true,
+    "skipped_read_statistics_equal_marginalized_markov_paths": true,
+    "complete_history_maps_preserve_all_input_columns": true,
+    "fresh_cycle_maps_are_isometries": true,
+    "live_reduced_channel_equals_dephase_after_U": true,
+    "phase_family_transition_formula_holds": true,
+    "phase_family_power_formula_including_identity_holds": true,
+    "identity_does_not_have_unique_stationary_distribution": true,
+    "fourier_record_chain_forgets_in_one_transition": true,
+    "opposite_phase_mixers_have_identical_record_kernels": true,
+    "same_record_kernel_does_not_determine_complete_quantum_history": true,
+    "same_record_kernel_does_not_determine_coherently_probed_live_channel": true,
+    "complete_pure_history_is_not_its_diagonal_record_mixture": true,
+    "upstream_reuse_certificate_passes": true
+  },
+  "all_checks_pass": true,
+  "depth_path_counts": {
+    "1": 9,
+    "2": 81,
+    "3": 729,
+    "4": 6561,
+    "5": 59049
+  },
+  "probability_normalization_residual": 6.661338147750939e-16,
+  "matrix_power_marginal_residual": 2.5174307083375425e-14,
+  "cylinder_consistency_residual": 3.3306690738754696e-16,
+  "history_isometry_residual": 1.2079226507921703e-13,
+  "live_channel_residual": 2.787728152484798e-17,
+  "phase_family_transition_residual": 2.220446049250313e-16,
+  "phase_family_power_residual": 3.552713678800501e-15,
+  "same_P_quantum_overlap_squared": 0.6049382716049377,
+  "same_P_complete_pure_state_trace_distance": 0.6285393610547093,
+  "same_P_coherent_probe_total_variation": 0.22222222222222227,
+  "same_P_coherent_probe_probabilities": {
+    "plus": [
+      0.3024691358024691,
+      0.5246913580246914,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346
+    ],
+    "minus": [
+      0.5246913580246914,
+      0.3024691358024691,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346,
+      0.024691358024691346
+    ]
+  },
+  "complete_history_purity": 0.9999999999999994,
+  "diagonal_record_mixture_purity": 0.6488340192043895,
+  "source_sha256": {
+    "support_retained_pair_reuse_gate.json": "93eb6721df9fee416dfd92f832786ef8cee1f771935a530cd34c87a3bf0b91d1",
+    "support_retained_pair_reuse_gate.py": "213a71a369b4ed244f96651fa752bebdd2c9bf316d0a885b30aeee94d317bd97",
+    "support_charged_delivery_protocol_gate.py": "d6f4f40b500bd547745b2ef0f967c88457f3a20b5e7c4cc0782fd8de8bc8b8d6"
+  },
+  "scope": [
+    "fixed supplied U, prescribed retained cycles, no feedback or joint old-archive controls",
+    "Markov refers to character statistics; live CPTP channel is also time-homogeneous",
+    "no claim that the complete quantum history must be non-Markovian",
+    "potential diagonal reads need not all have been physically published",
+    "iteration count is not derived proper time; no continuum or geometry law",
+    "same-P coherent probe is a diagnostic intervention outside passive record-only observation"
+  ]
+}

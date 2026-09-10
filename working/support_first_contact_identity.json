@@ -1,0 +1,155 @@
+{
+  "status": "finite identities verified; infinite-mean outside-kernel candidate rejected analytically",
+  "checks": {
+    "stored_finite_pair_certificate_passes": true,
+    "every_initial_candidate_has_exact_stopped_insertion_identity": true,
+    "positive_normalized_abstract_kernel_has_declared_survival": true,
+    "simple_insertion_survival_bound_does_not_reject_bad_kernel": true,
+    "strong_stopped_identity_rejects_it_at_lag_ten": true,
+    "dyadic_blocks_support_analytic_infinite_mean_proof": true,
+    "constant_sector_reweighting_cannot_equalize_reference_ratios": true
+  },
+  "all_checks_pass": true,
+  "native_first_contact_controls": 24,
+  "abstract_countercontrol": {
+    "initial_join_probability": "1/2",
+    "survival_formula": "S_n = 1/(n+1)",
+    "lag_mass_formula": "P(tau=t) = 1/[t(t+1)]",
+    "almost_sure_contact": "S_n tends to zero",
+    "infinite_mean": "each dyadic block in sum 1/(t+1) contributes at least 1/2",
+    "first_failed_contact_lag_cut": 10,
+    "required_disjoint_cylinder_mass_at_cut": "55991/55440",
+    "rows": [
+      {
+        "outside_births": 0,
+        "survival": "1",
+        "conditional_exit": "1/2",
+        "conditional_continue": "1/2"
+      },
+      {
+        "outside_births": 1,
+        "survival": "1/2",
+        "conditional_exit": "1/3",
+        "conditional_continue": "2/3"
+      },
+      {
+        "outside_births": 2,
+        "survival": "1/3",
+        "conditional_exit": "1/4",
+        "conditional_continue": "3/4"
+      },
+      {
+        "outside_births": 3,
+        "survival": "1/4",
+        "conditional_exit": "1/5",
+        "conditional_continue": "4/5"
+      },
+      {
+        "outside_births": 4,
+        "survival": "1/5",
+        "conditional_exit": "1/6",
+        "conditional_continue": "5/6"
+      },
+      {
+        "outside_births": 5,
+        "survival": "1/6",
+        "conditional_exit": "1/7",
+        "conditional_continue": "6/7"
+      },
+      {
+        "outside_births": 6,
+        "survival": "1/7",
+        "conditional_exit": "1/8",
+        "conditional_continue": "7/8"
+      },
+      {
+        "outside_births": 7,
+        "survival": "1/8",
+        "conditional_exit": "1/9",
+        "conditional_continue": "8/9"
+      },
+      {
+        "outside_births": 8,
+        "survival": "1/9",
+        "conditional_exit": "1/10",
+        "conditional_continue": "9/10"
+      },
+      {
+        "outside_births": 9,
+        "survival": "1/10",
+        "conditional_exit": "1/11",
+        "conditional_continue": "10/11"
+      },
+      {
+        "outside_births": 10,
+        "survival": "1/11",
+        "conditional_exit": "1/12",
+        "conditional_continue": "11/12"
+      },
+      {
+        "outside_births": 11,
+        "survival": "1/12",
+        "conditional_exit": "1/13",
+        "conditional_continue": "12/13"
+      },
+      {
+        "outside_births": 12,
+        "survival": "1/13",
+        "conditional_exit": "1/14",
+        "conditional_continue": "13/14"
+      },
+      {
+        "outside_births": 13,
+        "survival": "1/14",
+        "conditional_exit": "1/15",
+        "conditional_continue": "14/15"
+      },
+      {
+        "outside_births": 14,
+        "survival": "1/15",
+        "conditional_exit": "1/16",
+        "conditional_continue": "15/16"
+      },
+      {
+        "outside_births": 15,
+        "survival": "1/16",
+        "conditional_exit": "1/17",
+        "conditional_continue": "16/17"
+      },
+      {
+        "outside_births": 16,
+        "survival": "1/17",
+        "conditional_exit": "1/18",
+        "conditional_continue": "17/18"
+      },
+      {
+        "outside_births": 17,
+        "survival": "1/18",
+        "conditional_exit": "1/19",
+        "conditional_continue": "18/19"
+      },
+      {
+        "outside_births": 18,
+        "survival": "1/19",
+        "conditional_exit": "1/20",
+        "conditional_continue": "19/20"
+      },
+      {
+        "outside_births": 19,
+        "survival": "1/20",
+        "conditional_exit": "1/21",
+        "conditional_continue": "20/21"
+      }
+    ]
+  },
+  "scope": [
+    "no all-depth compatible native pair family constructed",
+    "finite mean is necessary, not sufficient",
+    "first contact with any output is not contact with every output",
+    "birth lag is not proper time; auxiliary scalar kernel is not a quantum no-steering claim"
+  ],
+  "source_sha256": {
+    "support_first_contact_identity.py": "cc7a7a4d2081aa2d92c7b5e48c9bc83a8aa804a7cb2153344867087ef1f8d8da",
+    "support_pair_outside_process.json": "3246d07fbc8f84e3f7e0da8bcf70347791db3e3d28ba4726a9b718a1b5eaa346"
+  }
+}

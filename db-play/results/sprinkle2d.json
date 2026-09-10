@@ -1,0 +1,152 @@
+{
+ "db": "sprinkle2d.db",
+ "schema": "events(700 rows) ts=ts fks: -\nlinks(3476 rows) [junction] fks: effect_id->events.id, cause_id->events.id",
+ "tau": 0.0,
+ "max_hops": 3,
+ "nodes": 700,
+ "edges": 3476,
+ "collapsed_junctions": [
+  "links"
+ ],
+ "events": 700,
+ "reference_graph": {
+  "n": 700,
+  "edges": 3476,
+  "components": 1,
+  "giant": 700,
+  "diameter": 6,
+  "mean_distance": 3.4294624974453303,
+  "deg_mean": 9.93142857142857,
+  "deg_cv": 0.2930842958027676,
+  "d_growth": 2.9425499425265444,
+  "d_growth_iqr": 0.20873411917071794,
+  "growth_radii": 3,
+  "d_spectral_peak": 5.435868560860946,
+  "d_spectral": 3.95710690136331,
+  "spectral_plateau_decades": 0.394051977460703,
+  "orc_mean": -0.7263789282612811,
+  "orc_std": 0.22684376926420144,
+  "orc_hist": [
+   16,
+   107,
+   26,
+   1,
+   0,
+   0,
+   0
+  ],
+  "forman_mean": -17.56904487917146,
+  "link_profile": {
+   "1": {
+    "other": 1.0
+   },
+   "2": {
+    "too_big": 0.963,
+    "other": 0.013,
+    "ball": 0.013,
+    "S2": 0.007,
+    "S1": 0.003
+   }
+  },
+  "verdict": "no growth regime (diameter 6, small-world); no spectral plateau (peak 5.4, expander-like); Ollivier-Ricci=-0.73; vertex links do not look like spheres -> not locally manifold"
+ },
+ "influence_causet": {
+  "n": 700,
+  "relations": 129173,
+  "ordering_fraction": 0.527991007561823,
+  "d_mm_global": 1.927073755314357,
+  "links": 3476,
+  "link_fraction": 0.026909648301115557,
+  "height": 53,
+  "width_proxy": 13.20754716981132,
+  "d_mm": 1.9162158617773808,
+  "d_mm_iqr": 0.15294994178994026,
+  "d_midpoint": 1.9184281744748748,
+  "interval_min_size": 16,
+  "intervals_sampled": 300,
+  "interval_size_median": 86.0,
+  "d_chain": 1.9171096776164853,
+  "chain_slope": 0.521618565528961,
+  "chain_intervals": 290,
+  "dimension_flow": [
+   {
+    "size": "6-12",
+    "d_mm": 1.4714384469632709,
+    "count": 11551
+   },
+   {
+    "size": "12-24",
+    "d_mm": 1.680929908310293,
+    "count": 16443
+   },
+   {
+    "size": "24-48",
+    "d_mm": 1.8568347341716098,
+    "count": 21902
+   },
+   {
+    "size": "48-96",
+    "d_mm": 1.8998004762141687,
+    "count": 26852
+   },
+   {
+    "size": "96-192",
+    "d_mm": 1.9599365744374295,
+    "count": 24974
+   },
+   {
+    "size": "192-400",
+    "d_mm": 1.9676592035013643,
+    "count": 14660
+   },
+   {
+    "size": "400-1000",
+    "d_mm": 1.9529552534885237,
+    "count": 1317
+   }
+  ],
+  "d_mm_plateau": 1.960307228494944,
+  "N_k": [
+   3476,
+   2900,
+   2668,
+   2430
+  ],
+  "S_BD_2d": 24,
+  "S_BD_4d": 124.10748030101438,
+  "S_BD_2d_per_N": 0.03428571428571429,
+  "S_BD_4d_per_N": 0.17729640043002054,
+  "verdict": "d_MM=1.92 (iqr 0.15); d_midpoint=1.92; d_chain=1.92; height=53, links/relations=0.027; d_MM plateaus at 1.96 [6-12:1.47 12-24:1.68 24-48:1.86 48-96:1.90 96-192:1.96 192-400:1.97 400-1000:1.95] and midpoint/chain agree -> consistent with a 2.0-dim manifold-like order"
+ },
+ "hasse_graph": {
+  "n": 700,
+  "edges": 3476,
+  "components": 1,
+  "giant": 700,
+  "diameter": 6,
+  "mean_distance": 3.4294624974453303,
+  "deg_mean": 9.93142857142857,
+  "deg_cv": 0.2930842958027676,
+  "d_growth": 2.9425499425265444,
+  "d_growth_iqr": 0.20873411917071794,
+  "growth_radii": 3,
+  "d_spectral_peak": 5.435868560860946,
+  "d_spectral": 3.95710690136331,
+  "spectral_plateau_decades": 0.394051977460703,
+  "forman_mean": -17.56904487917146,
+  "link_profile": {
+   "1": {
+    "other": 1.0
+   },
+   "2": {
+    "too_big": 0.963,
+    "other": 0.013,
+    "ball": 0.013,
+    "S2": 0.007,
+    "S1": 0.003
+   }
+  },
+  "verdict": "no growth regime (diameter 6, small-world); no spectral plateau (peak 5.4, expander-like); vertex links do not look like spheres -> not locally manifold"
+ },
+ "clouds": {}
+}

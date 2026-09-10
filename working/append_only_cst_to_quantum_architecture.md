@@ -6217,19 +6217,724 @@ law actually supplies.  See
 `finite_graph_cover_cech_cellular_total_complex_theorem.md` and
 `support_three_cell_shared_chain_cech_total_complex_gate_result.md`.
 
+The intrinsic maximal-shadow cover now supplies the classical dynamical half
+of that bridge.  A single append sends every old maximal cell either to its
+surviving cell or to the newborn shadow containing it, and this subordinate
+map induces a chain map on the full total complex.  Disjoint births do not
+always commute on raw cover coordinates: an old maximum selected by both
+precursors maps to the first newborn along one path and the other newborn
+along the other path.  The discrepancy is exactly a Čech chart change.  Both
+newborn shadows contain the complete old cell, so the two maps are contiguous
+and the standard signed prism is an explicit chain homotopy.
+
+Consequently the shadow archive is functorial under append/refoliation in the
+homotopy category, while its global `H1` conserved-flow ledger transports
+strictly and injectively.  The exhaustive certificate checks 3,645 disjoint
+append squares and 4,510 distinct shadow complexes; all 1,275 noncommuting raw
+path pairs have nonzero prism homotopies and no old cycle is erased.  This is
+the event-sourced architecture in its correct mathematical form: active
+maximal-event indexes may be retired and rechosen, but immutable causal
+incidence history remains the source of truth.
+
+What remains is specifically quantum: lift the prism-natural chain transport
+to the quotient Hilbert/instrument layer, determine whether coherent `Q` maps
+respect it without an extra phase cocycle, and only then ask about amplitudes
+between inequivalent final causets.  See
+`causal_shadow_append_homotopy_naturality_theorem.md` and
+`support_causal_shadow_append_naturality_gate_result.md`.
+
+That quantum lift now exists in the declared counting/Haar branch.  Dualizing
+the injective append map on `H1` gives a surjective restriction on the finite
+holonomy group.  Its normalized pushforward
+
+```text
+Q_r|x>=|r(x)>/sqrt(|ker r|)
+```
+
+is a coisometry, and its adjoint creates the coherent uniform superposition
+over every compatible extension record.  Kernel cardinalities multiply for
+composable surjections, so direct and sequential `Q` maps agree.  The two C44
+birth orders therefore produce literally the same quantum operator.  Keeping
+the orthogonal complement of `Q^*Q` as a second outcome gives an
+outcome-complete instrument; all non-diagonal descended effects are also
+order independent.
+
+The census passes all 3,645 squares through final cycle rank four and Hilbert
+dimension 81.  This closes existence of the finite classical-and-quantum
+transport on the intrinsic shadow/Haar branch.
+
+It does not make phase selection disappear by rhetoric.  Translation
+covariance forces label-dependent phases to be constant, but a scalar
+projective swap phase can survive the three-birth braid.  The current branch
+is strictly phase free because its positive counting-cone `Q` has
+nonnegative entries and the cross-context comparison theorem fixes the
+remaining scalar to one.  Thus an extra phase is unnecessary in the adopted
+model, while bare chain homotopy does not forbid projective alternatives.
+
+The remaining fork is now selection versus observability: either derive the
+positive counting branch from the causal dynamics, or construct a coherent
+superposition of refoliations that could operationally detect the optional
+square cocycle.  Inequivalent-final-causet amplitudes remain beyond this
+transport theorem.  See `causal_shadow_quantum_prism_lift_theorem.md` and
+`support_causal_shadow_quantum_prism_lift_gate_result.md`.
+
+The observability test resolves that fork for the frozen schedule algebra.
+Before order is recorded, a coherent two-path control measures a scalar square
+phase by `X` and `Y` fringes.  Once which order occurred is copied into durable
+orthogonal schedule records, the phase becomes GHZ-like global information:
+every proper subsystem and every classical schedule observable is exactly
+blind to it.  A joint `X`/`YX` parity measurement on every copy recovers the
+full oriented phase, but that measurement belongs to a larger nonclassical
+completed-region recovery algebra.
+
+The result holds through five redundant copies and on the nontrivial
+`3 x 27` C45 coisometry.  The geometry/archive marginal is phase independent,
+all local order-record marginals are phase independent, and disjoint
+spectators cannot signal through the phase.  Both complementary eraser
+outcomes are retained, so the positive result is not postselection.
+
+Thus optional projective phases are operationally superselected by the
+existing append-only database-log architecture.  They are not destroyed—the
+complete dilation retains them—but no current observer can read them.  Making
+them physical requires both coherent alternative birth orders and a new
+global instrument with access to every schedule copy.  The existing cap and
+classical record algebra do not provide that bridge.  See
+`refoliation_phase_superselection_quantum_eraser_theorem.md` and
+`support_refoliation_phase_observability_gate_result.md`.
+
+There is now a precise positive answer for inequivalent boundaries that
+actually reconverge.  For stems `P,P'` inside a specified common future `R`,
+the positive-Haar transport defines
+
+```text
+K_R(P,P')=Q_r Q_s^*.
+```
+
+This normalized common-extension operator is a partial isometry.  Its rank
+is `3^c`, with `c` the dimension of the cycle information shared by the two
+embeddings; its nonzero singular values are all one, and its initial
+projector plus complement form a complete positive instrument.  Subsequent
+common growth cannot change it because the added coisometry cancels as
+`Q_t Q_t^*=I`.  Hence comparison is local to causal reconvergence rather than
+to a preferred final cap.
+
+The census checks 8,852 nonisomorphic incomparable stem cospans through five
+events, with zero failures.  A larger shared-diamond example has rank three,
+whereas independent diamond/theta cycles have rank one.  This contrast is
+also the limitation: the abstract endpoints alone do not choose how their
+cycles meet.  The causal cospan is physical comparison data.  An amplitude
+between unrelated universes would still require a law or state selecting or
+summing cospans.  See `common_future_causal_boundary_comparison_theorem.md`
+and `support_common_future_cross_comparison_gate_result.md`.
+
+Common refinability now has a complete finite answer.  Strip any cospan down
+to the union `D` of its two endpoint images.  Two cospans over fixed endpoints
+have a common stem refinement iff these colored boundary spans agree up to an
+endpoint-compatible isomorphism.  When they agree, their free amalgam over
+`D` is a common future; when they do not, an injective common refinement would
+have to change an endpoint equality or order relation and is impossible.
+
+The quantum comparison sees the derived subdirect relation
+
+```text
+L_D=im[H^1(D)->H^1(P)+H^1(P')]
+```
+
+exactly: `support(K_D)=L_D`.  It therefore distinguishes every cohomological
+relation, including equal-rank relations with different cycle matching.  It
+does not see every classical span distinction.  Identified and distinct
+singleton endpoints both give `K=(1)` although they lie in incompatible
+causal refinement sectors.
+
+This separates the architecture cleanly.  Boundary-span sectors are the full
+causal gluing data; positive-Haar `K` is their rigid, future-stable quantum
+cycle comparison.  The remaining freedom is a law/state measure over spans,
+not per-cospan normalization.  The 17,406-leg causet census and all 107 small
+subdirect relations pass.  See
+`common_refinement_boundary_span_sector_theorem.md` and
+`support_common_refinement_comparison_sector_gate_result.md`.
+
+The growth law does not by itself close the remaining measure question.
+CSG supplies a normalized DGC measure on complete causet histories.  A span
+measure additionally needs a comparison query: a conditional rule selecting
+which two embedded stems are being compared.  Once such a relabeling-
+covariant selector is declared, its pushforward to boundary spans is
+automatically normalized and becomes exactly cut consistent when the selected
+span is stored durably.
+
+But covariance does not select the selector.  Uniform occurrence weighting
+and size-biased weighting are both fully covariant and normalized yet differ
+by total variation as much as `0.360084` in the five-event census.  The gate
+checks four positive CSG coupling families, 1,628 transitions and 352
+coupling-resolved unlabeled classes with exact zero normalization, DGC and
+durable-cut defects.
+
+This also settles what kind of sum the current architecture supports.  With
+orthogonal span records the result is a classical block-diagonal mixture of
+complete C47 instruments.  A coherent sum would require relative phases and
+a global complementary measurement erasing every span record; those data are
+not present in CSG probabilities.  See
+`csg_history_vs_boundary_span_measure_theorem.md` and
+`support_csg_boundary_span_measure_gate_result.md`.
+
 The canonical integrated specification is
 `minimal_cst_quantum_cosmology_model.md`.  Its prediction ledger distinguishes
 derived contracts, finite-support theorems, state-dependent observables,
 conditional bridges, and open claims.  The phase-zero `Q_raw` endpoint gate
 already supplies a normalized, gauge-invariant off-diagonal between
 nonisomorphic **internal** geometries sharing one completed physical boundary,
-with exact complementary-record recovery.  The current accurate label is a
-decorated quantum-causal process toy model with finite completed-region
-quantum geometry and optional semiclassical backreaction—not continuum quantum
-gravity.  What remains open is the all-causet natural comparison functor and
-the projective extension of the contextual observer law on overlapping
-regions.  The exact 216-state decorated union carrier closes under incidence,
-all causal generators, and the inherited associator, but commutes with both
-cap folds; it therefore proves that bulk decoration selects neither cap order
-nor unsharpness.  Inequivalent final boundary conditions have no derived
-common comparison proposition.
+with exact complementary-record recovery.  C44--C49 now extend the finite
+comparison architecture to the intrinsic maximal-shadow functor, specified
+common-future cospans, boundary-span refinement sectors, and
+selector-conditional classical span measures.  Unrelated endpoints, the
+selector, and coherent span phases/eraser remain open.
+
+C50 adds the first held-out geometry response: a declared biased strong D41
+endpoint kernel roughly halves the large-`N` interval-abundance error at
+matched ordering density.  Its frozen-kernel midpoint-scaling cross-check
+fails on the largest local intervals, so this is a genuine partial locality
+repair rather than manifoldlike spacetime.  The current accurate label remains
+a decorated quantum-causal process toy model with finite completed-region
+quantum geometry and conditional semiclassical backreaction—not continuum
+quantum gravity.  The next geometry law must satisfy ordering fraction,
+interval abundance and midpoint scaling jointly, while the all-causet
+incidence/provenance realization and selection of its state and running remain
+explicit bridges.
+
+## Exact-sum coarse-graining stop theorem
+
+The finite-heat blocking question now has an analytic endpoint.  Every
+deterministic exact-sum CPTP channel has a provenance-record Gram dilation,
+minimum environment dimension `|G|`, the classical-convolution output
+diagonal, and a pure output exactly when its conditional environment vectors
+are collinear.  Translation covariance leaves a full positive-definite
+difference-kernel cone rather than selecting one record identification.
+
+On the `F3^2` finite-heat cell, finite Bochner theory classifies that entire
+cone.  All nine relative Fourier sectors are nonzero and cannot be character
+aligned; every covariant output has purity at most `0.922460661278`.  Coherent
+Haar is the exceptional permitted ray because its eight nontrivial relative
+sectors vanish, but it is not selected by exact sum, trace preservation, or
+translation covariance.  The conditional zero-character fold remains a
+valid completed-boundary outcome, not deterministic RG.
+
+This result is recorded as D43--D44 in the prediction passport.  It strengthens
+the existing law/state separation and closes further sum-channel scans on this
+cell without changing the accurate programme label.  See
+`covariant_exact_sum_channel_purity_theorem.md` and
+`exact_sum_coarse_graining_programme_regroup.md`.
+
+## All-causet carrier state and materialized views
+
+D45 constructs the first state section on every finite causet rather than a
+named support family.  After choosing the coherent trivial-character/Haar ray,
+place one copy on every immutable Hasse edge.  Maximal append preserves every
+old edge, so the child carrier factors as the parent times the new edges;
+automorphisms and independent-birth refoliations merely permute equal factors.
+The resulting cycle reads are Haar and sit in the law/state cone at `t=1/3`,
+`r=1`, `0<q0<1`.
+
+Derived registers force an important refinement.  Copying a recomputed full
+incidence view and then forgetting it by bare partial trace dephases the old
+coherent archive by exact distance `1-9^(-rank B_+)`.  A deterministic view is
+nevertheless projective under the explicit channel that uncomputes the child
+view, traces new archive factors, and recomputes the parent view; those channels
+compose on all nested appends.  The architecture is therefore a quantum
+process with named restriction maps, not a collection of pure materialized
+snapshots connected by ordinary partial trace.
+
+This closes the immutable edge carrier and deterministic incidence/holonomy/
+seam views once the state ray is supplied.  It does not derive that ray or yet
+assemble stochastic payload instruments, completed-boundary outcomes, and
+durable measurement records.  See
+`all_causet_edge_haar_state_process_theorem.md` and
+`support_all_causet_edge_haar_state_gate_result.md`.
+
+## First stochastic all-causet process layer
+
+C51 attaches a genuine sharp record to the minimal rank-one diamond closure.
+Conditional on the new rule “publish the fresh holonomy at closure,” the
+gauge-invariant `F3^2` read has nine equiprobable branches on the D45 state.
+The branch instrument is complete, repeatable and affine covariant; it leaves
+prior geometry cylinders and disjoint durable spectators unchanged, and two
+edge-disjoint closures commute branch by branch.
+
+The distinction among maps is load-bearing.  Unread physical publication
+dephases the old relative edge mode by distance `8/9`.  D45 joint uncomputation
+recovers the counterfactual unmeasured parent only by erasing the fact.  A
+pointer-local `do(R=0)` cannot restore coherence and leaves holonomy Haar;
+conditioning on `R=0` selects zero, at TV `8/9`.  A zero-Fourier eraser branch
+does recover coherence, but only conditionally with probability `1/9`.
+
+Thus ongoing fact creation is compatible with a causal process and does not
+mathematically require a distinguished final boundary.  The trigger remains
+new dynamics not selected by CST, conservation, or `Omega`; overlapping
+closure reads and the full contextual payload/cap net remain open.  See
+`rank_one_closure_publication_process_theorem.md` and
+`support_rank_one_closure_publication_process_gate_result.md`.
+
+## Dynamics is constrained but not selected
+
+D46 makes the remaining gap more precise without adopting CSG. A complete
+growth law must distinguish (i) whether an update occurs, (ii) its holding
+rate or clock, (iii) its conditional child kernel, and (iv) any publication
+instrument. These are independent interfaces in the present architecture.
+
+Hard-constraint maximum caliber cannot close the gap: it returns its chosen
+reference measure conditioned on the legal append paths. The exact append-DAG
+census also shows that fixed-horizon uniformity is covariant but fails
+projectivity, while locally uniform append choice is projective but fails
+covariance. Two familiar covariant/projective CSG laws remain inequivalent;
+they are witnesses of nonuniqueness, not adopted dynamics. The fixed-carrier
+identity CPTP channel further proves that the current quantum contracts do not
+force growth.
+
+Accordingly the architecture's growth layer is an admissible-law interface,
+not yet a first-principles law selector. This is O4. See
+`growth_drive_maxcal_nonselection_theorem.md`.
+
+D47 closes the amplitude-level version of the question. If `a_f` is any base
+append amplitude and `V_f` is the D45 edge-Haar isometry, then
+`W_f=a_f V_f` has exactly the base normalization and refoliation residual.
+The same tensor statement holds for operator-valued append functors. The
+current fibre therefore transports but does not select “which event”
+amplitudes.
+
+Retained publication is nevertheless physically nontrivial: it multiplies
+the history decoherence functional by a positive record Gram matrix, retaining
+the diagonal weights and suppressing only off-diagonals whose records are
+distinguishable. Future-cap conditioning can produce a “will-have-been” route
+selection only when a path-sensitive record and boundary effect are supplied;
+a common fibre-blind cap cannot do so. See
+`amplitude_fiber_blind_lift_theorem.md`.
+
+The first non-spectator cell also exists. C52 lets the gauge-invariant
+rank-one `F3^2` holonomy of a completed diamond control amplitudes for two
+legal nonisomorphic fifth-event targets. `GL(2,3)` covariance leaves exactly
+two control orbits, zero and nonzero; a positive nondemolition instrument has
+one geometry-amplitude vector on each orbit. A nonconstant pair passes
+completeness, gauge, spectator, and refoliation tests, giving genuine
+state-to-geometry correlation without CSG.
+
+This is conditional local dynamics, not a selected or global law. The orbit
+vectors remain free, and the binary cell is not normalized against every
+other possible child. See
+`minimal_holonomy_controlled_geometry_amplitude_classification.md`.
+
+D48 shows that this local cell cannot simply be row-normalized into a global
+law. The resulting all-child kernel passes normalization and the tested
+disjoint-spectator odds but fails refoliation. The general positive path-
+consistent repair is a Doob transform by a harmonic endpoint function.
+Finite-cap functions work exactly but move the early amplitudes when the cap
+moves, so they are boundary-conditioned processes rather than autonomous
+growth. The minimal fixed inherited-holonomy exponential is harmonic only at
+the fibre-blind point. See
+`global_holonomy_amplitude_doob_boundary_theorem.md`.
+
+D49 then closes the minimal autonomous-martingale loophole. Independent Haar
+newborn cycle increments make accumulated holonomy a fully mixing finite
+chain, whose positive harmonic functions are constant. Durable increment
+records permit nonconstant product martingales, but these are precisely
+likelihood ratios for alternative increment laws and remain parametrically
+unselected. If their conditional mean is one in each geometry branch, they
+leave the geometry distribution exactly fixed; geometry changes only when a
+branch-dependent mean is inserted. Thus durable memory enlarges the measure
+class without deriving a growth law. See
+`newborn_increment_martingale_nonselection_theorem.md`.
+
+D50 closes bare support selection. For any legal maximal append, old Hasse
+edges persist and the new edges form a star, so restriction of the decorated
+archive has a nonempty `G^k` fibre of size `9^k`. The zero assignment extends
+every parent, while normalized Haar gives the entire fibre mass one. Even
+fixing old incidence or the naive total charge leaves every geometry child
+available. Raw fibre counting and selected nonzero newborn charges can bias
+weights or support, but each is extra physical input. See
+`decoration_extension_support_nonselection_theorem.md`.
+
+D51 reorganizes the remaining possibilities in finite-instrument normal
+form. A classical geometry outcome `D` is controlled by
+`E_D=Phi_D^dagger(I)` and has probability `Tr(rho E_D)`. Scalar effects are
+exactly state blind; non-scalar effects are primitive law data; effect kernels
+permit state/resource-dependent access; terminal effects are boundary data;
+and coherent geometry comparison must occur before classical publication.
+
+C53 supplies a deliberately minimal access model. An append consumes
+`ell=k-c` units, its number of independent causal-cone cycle closures, from a
+finite durable resource satisfying `R+L=B`. The support is intrinsic,
+projective, spectator local, and refoliation invariant. It changes the set of
+allowed geometries without a fibre weight, but the resource and initial `B`
+are explicit new cosmological-state/model inputs and no probabilities are
+selected. See
+`backreaction_origin_normal_form_and_cycle_capacity_theorem.md`.
+
+D52 supplies the decisive geometry check. Both the chain and antichain have
+`L=0` at every size, so finite cycle capacity retains the full possible
+ordering, height, and width extremes even at `B=0`. It removes a substantial
+finite subset but cannot alone select extended or manifoldlike geometry.
+Natural-label counting averages cannot repair that conclusion without adding
+a measure. C53 therefore remains a consistent conditional access example but
+is not promoted into the core model. See
+`cycle_capacity_geometry_insufficiency_theorem.md`.
+
+D53 fixes the observer interpretation operationally. Observers are causal
+subsystems possessing durable records and future-supported read algebras, not
+external agents or privileged events. The completed-diamond public holonomy
+observer sees the diagonal `F3^2` algebra; its `GL(2,3)`-invariant part is
+generated by zero/nonzero projectors. The exact all-child geometry-effect cone
+has dimension eight and 20 non-scalar extreme points. Controlling two valid
+base growth laws by those projectors gives a global non-scalar effect family
+that inherits normalization, DGC and spectator locality sectorwise. The
+observer algebra therefore permits backreaction but selects neither the base
+laws nor a cone point, and the publication trigger remains separate. See
+`observer_location_and_geometry_effect_cone_theorem.md`.
+
+C54 asks whether two such observers can use those effects consistently when
+their causal records overlap. On theta charts `(a,b)` and `(b,c)`, literal
+common-operator equality is scalar-only, but the correct fiber-product test is
+weaker: both local reads must be conditional marginals of one positive effect
+on `(a,b,c)`. With the canonical Haar conditional expectation, the compatible
+binary effects form an exact hexagon inside the D53 square. It removes the
+sharp `(1,0)` and `(0,1)` responses but retains a two-dimensional non-scalar
+family with maximum contrast `2/3`. Thus observer overlap supplies a real
+positivity constraint without selecting a unique backreaction law. This is an
+effect-level result; multioutcome completeness and channel-level overlap
+composition remain open. See
+`overlapping_observer_effect_compatibility_theorem.md`.
+
+C55 solves multioutcome completeness on the same carrier. Writing `A,B` for
+the two five-orbit geometry distributions, globalization is possible exactly
+when `sum_i(A_i-2B_i)_+<=1/3`; this is precisely the simultaneous family of all
+C54 binary-subset conditions. The compatible polytope is still
+eight-dimensional, with 105 vertices. Every sharp non-scalar D53 vertex is
+removed, while 100 unsharp non-scalar vertices survive. Overlapping observers
+therefore force record-sensitive geometry response to be intrinsically
+probabilistic in at least one sector, but they do not determine which response
+occurs. The remaining overlap question is sequential CP/refoliation
+composition, not another static effect-cone calculation. See
+`overlapping_observer_multioutcome_effect_theorem.md`.
+
+C56 moves from transported effects to an actual local growth 2-cell. The
+`K_(2,4)` overlap carrier has seven append orbits, producing a twelve-
+dimensional 301-vertex compatibility body with 294 non-scalar unsharp
+vertices. Core `G=F3^2` makes the glued record 729-dimensional and changes the
+maximum geometry TV from the scalar control's `2/3` to `8/9`, without changing
+the vertex classification. All 324 pairs of spacelike maximal appends reach
+the same endpoint after newborn exchange. For the canonical strongly
+nondemolition completion, diagonal Kraus operators commute outcome by outcome,
+its nonselective channels commute, and the full public diagonal algebra is
+preserved. Thus post-publication CP refoliation cannot choose among the
+remaining effects. Identical effects with a record-disturbing CP completion do
+fail, so this conclusion depends essentially on durability. The construction
+uses one remembered two-slot base and is not yet an autonomous law on every
+intermediate causet. See
+`actual_carrier_observer_cp_refoliation_theorem.md`.
+
+C57 moves the test before publication and corrects one further carrier
+assumption. The old four-dimensional phase memory is a scalar-`F3` control;
+the direct coherent lift of the actual `G=F3^2` core is `M4 tensor M4`, with
+729 phase outcomes. Its diagonal-`S4` invariant commutant is
+`M2+M3+C+C`, dimension 15, rather than an Abelian polarization pair. The 55
+phase-orbit effects span a ten-dimensional noncommutative operator system and
+generate that commutant. Consequently the raw positive-square-root orbit
+instrument fails strict outcome-resolved refoliation for every positive
+sharpness. The trace conditional expectation onto the four-dimensional
+isotypic center restores CP refoliation and retains sector contrast
+`(197/486)lambda`, but arbitrary classical postprocessings and `lambda` remain
+free. Calling this center physical requires a new multiplicity-basis-blindness
+principle, while collective multi-birth instruments or quantum interchangers
+remain outside the gate. See
+`prepublication_coherent_actual_core_refoliation_theorem.md`.
+
+D54 applies the omitted internal chart gate and rejects the intrinsic reading
+of that candidate. The 16 characters `C x C` span all six `F3^2` holonomy-dual
+directions, but only identity and exchange of the two selected components
+preserve them projectively. The other 46 elements of `GL(2,3)`, including an
+elementary shear and a one-component sign change, admit no unitary
+intertwiner. C57 therefore remains valid only after a decoration-component
+frame is supplied; its four-sector center is not `GL(2,3)` canonical. This is
+not a no-go for coherent carriers—the 729-character regular carrier is an
+existence upper bound—but it stops adoption until the minimum jointly
+`GL(2,3)`/`S4`-closed character carrier is classified. See
+`full_core_coherent_gl2_covariance_obstruction_theorem.md`.
+
+D55/C58 solve that minimum-carrier problem while separating intrinsic
+minimality from continuity with the rejected frame. The joint
+`GL(2,3) x S4` action has seven character orbits of sizes
+`1,24,32,48,144,192,288`; every nonzero orbit spans the six-dimensional dual
+holonomy module. Exact group cohomology gives `H^1=0`, so projective covariance
+can be translated to literal covariance, and the unique 24-character orbit is
+the exact minimum faithful proper carrier. Its rank-one weights pair a nonzero
+decoration covector with one of three branch-pairing directions. The carrier is
+multiplicity-free: its invariant algebra is Abelian with five sectors of ranks
+`1,2,3,6,12`. A canonical 729-outcome holonomy phase frame reduces to seven
+invariant effects, refoliates automatically, and distinguishes sectors by TV
+up to `64/81`, but selects no geometry postprocessing. The 24-state carrier is
+not an extension of C57; preserving all 16 old tensor weights has exact minimum
+dimension 241. Neither continuity branch is adopted. See
+`minimal_joint_covariant_coherent_carrier_theorem.md`.
+
+D56/C59 resolve the operational part of that continuity fork.  On every
+theta subgraph, only three of nine linear sections project the 24 global
+weights to 24 distinct local weights, and no section is causal-`S3`
+equivariant.  Section choice is therefore not an intrinsic restriction rule.
+Canonical Haar marginalization is: it decomposes the 24-state carrier into
+eight rank-three blocks, each exactly the old theta `M3` phase observer after
+merging identical effects.  The local algebra is `M3^8`, dimension 72, with
+`GL(2,3)` permuting the decoration-covector sectors.  Two overlapping theta
+charts sew into four `M6` sectors indexed by projective decoration axes, and
+their further marginals to the shared cycle agree exactly.  No scalar read
+contains the old global `M4` simplex (maximum overlap `3/4`).  Thus the
+24-state intrinsic carrier preserves the earlier local observer phenomenology
+while replacing its frame-relative global scaffold; 241 is needed only if
+literal old-frame inclusion is imposed.  Arbitrary-cover Haar descent remains
+open. See `intrinsic_carrier_theta_descent_theorem.md`.
+
+D57/C60 perform the first genuine rank extension. The absolute intrinsic
+`K_(2,5)` carrier has dimension 40 but fails support locality: every character
+reads the omitted branch, so no `K_(2,4)` face contains D55. Exhaustive
+projective classification instead selects a unique minimum support-natural
+carrier of dimension 120. It partitions into five disjoint literal 24-state
+D55 sectors, one per four-branch face, permuted by `S5`. Its invariant algebra
+is still Abelian, now with eleven sectors, and its conditional 6,561-outcome
+phase frame reaches sector TV `502/729`. All twenty
+`K_(2,5)->K_(2,4)->K_(2,3)` Haar squares commute exactly after retaining the
+intrinsic parent-face sector. Independent rankwise minimality is therefore
+replaced by minimum support-natural induction; the capacity increase is
+durable causal provenance, not unexplained degeneracy. Arbitrary-rank closure
+remains open. See `k25_intrinsic_carrier_tower_theorem.md`.
+
+D58/D59 settle that arbitrary-rank question in two different directions. In
+zero-sum branch-charge coordinates, D55 is the four-support type `(0,2,2)`;
+therefore the literal support-natural family is exactly one 24-state atom per
+four-branch subset, with `dim C_n=24 binom(n,4)` and
+`C(R) intersect C(S)=C(R intersect S)`. At `n=6` the carrier has 360 states,
+not the naive 720: each atom belongs to two five-branch faces, face pairs
+intersect in D55, and unique parent-face provenance is replaced by minimal
+four-support plus an overlapping parent cover. Exhaustive enumeration confirms
+the carrier and all `S6` covariance. But its commutant is
+`C^13 direct-sum M2 direct-sum M2`; the uniform phase effects generate the
+whole non-Abelian algebra. Thus support-natural kinematics generalize while
+C58/C60 strict phase refoliation does not. No center quotient or alternative
+composition rule is adopted. See `four_support_carrier_gluing_theorem.md`.
+
+D60/D61/C61 resolve the first interpretation of that obstruction. A
+four-support cell is equivalently an unordered pair of five-branch parents;
+no covariant rule selects one parent. The D59 effects and roots have large
+off-cell blocks, so the two `M2` factors are coherent inter-support recoupling
+channels, not two classical parent bits. Support expectation collapses them
+to one common D55 `C^5` algebra. Compressing the old roots retains only
+`0.791643` completeness weight, so it is not a channel repair. Conditional on
+publishing support first, however, fifteen literal C58 instruments give a
+normalized 105-outcome covariant commuting algebra `direct-sum_15 C^5`.
+This construction is valid but its publication trigger remains unselected.
+See `overlap_context_conditional_refoliation_theorem.md`.
+
+D62 proves that this support-first choice is a natural tower on all thirty
+rank-six-to-five-to-four chains, but it is already inequivalent to C60 at rank
+five; descent validates both families and selects neither. D63/C63 then place
+occasional observer-events inside the architecture. An eligible event reads
+support with hazard `p`, giving reduced channel
+`(1-p)rho+p Delta(rho)` while the record-included state remains pure.
+Inter-support coherence survives by `product(1-p_k)`. Crucially, every
+support-diagonal record-blind geometry law is unchanged: observation affects
+classical topology only through later coherent recombination or a chosen
+record-conditioned append kernel. Event eligibility, hazard and feedback are
+therefore the next law variables, not consequences already hidden in CST.
+See `context_first_phase_tower_theorem.md` and
+`occasional_observer_event_theorem.md`.
+
+## Occasional observers on an actual future append square
+
+D64 puts the D63 observer channel on the first causally honest **serial
+record-feedback** geometry cell. A durable record produced by `o` cannot be
+used by a spacelike event merely because one linear extension generates `o`
+first. Append a full-past observer `o` and an anchored spacelike event `x` in
+either order, then let a descendant `g` of `o` choose whether `x<g`. Both
+`o/x` orders reach the same endpoint; the link/no-link children differ by one
+intrinsic causal relation. Allowing `x` to read `o` gives a conditional square
+defect `0.4` and is rejected. This does not exclude a single same-update joint
+birth/read instrument supported on a completed parent region; C52 already
+licenses that separate mechanism.
+
+On this cell, support-diagonal geometry remains exactly insensitive to the
+observer hazard. Two nontrivial conditional responses nevertheless exist. A
+positive `S6`-covariant coherent effect comparing the sectors `j in T` and
+`j not in T` loses its interference by exactly `1-p`. A published-record
+kernel may instead use that same relational membership in the causal future.
+Both possess pure retained-record dilations and close the append square under
+all 720 top permutations. For the registered witness, increasing `p` from
+zero to one shifts `Pr(x<g)` by `-0.377123617` in the coherent law and by
+`+0.2` in the record law. Thus observation is neither automatically attractive
+nor repulsive geometrically: the response law selects the sign. The derived
+content is future-directed serial-record use and passive nonresponse; the two
+response kernels are C64 conditional extensions, not adopted dynamics. See
+`occasional_observer_future_append_square_theorem.md`.
+
+## Two-observer induction trilemma
+
+D65 tests whether the D64 serial response can be promoted to a repeated
+projective induction. Two spacelike observers read the overlapping membership
+questions `j in T` and `k in T` of one four-support `T`; a common descendant
+uses both records to decide an intrinsic later relation. The joint fibers have
+sizes `1,4,4,6`, so centered membership has conditional-expectation eigenvalue
+`-1/5`. A one-record additive response with coefficient `beta_1` therefore
+extends martingalely to two records only after the exact renormalization
+`beta_2=(5/4)beta_1`. Reusing the same coefficient fails by `1/30`.
+
+The sharper theorem is a trilemma. If both one-record marginals must be
+recovered for every input state by one state-independent classical response,
+the mixed record patterns force the response to be scalar. A nontrivial
+response survives relative to a chosen `Omega`; for uniform support its
+positive two-record lifts form a nontrivial interval, so even overlap does not
+select the law. But this `Omega`-relative induction is a martingale: all
+sixteen observer-hazard pairs leave the unread geometry probability exactly
+fixed while retaining `0.107553884` bits of record/geometry correlation.
+Consequently conditional information can guide the realized branch, but it
+cannot change the ensemble growth law. Unconditional geometry drive requires
+active publication backreaction, coherent joint dynamics, or another explicit
+nonmartingale input. See
+`two_observer_geometry_induction_trilemma_theorem.md`.
+
+## Predictable drift and durable-context rank
+
+D66 asks for the smallest active term after the D65 martingale decomposition
+`Q=M_Omega+A`. In the homogeneous affine two-record cell, positivity permits
+exactly `-1/24<=delta<=7/48`. With two distinct optional records the choice
+`A=delta R` changes the unread relation law to
+`Pr(y<g)=1/2+delta(p0+p1)`, so genuine ensemble geometry drift is compatible
+with the established finite causal and quantum contracts.
+
+The decisive control is duplicate publication. A kick per observer event
+counts two copies of the same fact twice, producing the exact excess
+`delta p0 p1`. It is therefore not a well-defined append-only fact law. C66
+conditionally replaces event count by `log2` of the number of nonempty atoms
+in the durable commutative record algebra accessible to the common descendant.
+This valuation is `0,1,1,2` for no record, one record, a duplicate
+join, and two distinct records; it is order independent, spectator local,
+`S6` covariant, and compatible with a pure retained-record dilation on the
+finite cell. The coupling itself and `delta`—including its sign—remain new
+dynamics, not consequences of CST, conservation, or observation. See
+`two_observer_geometry_drift_theorem.md`.
+
+D67 supplies the first non-Boolean correction. Three distinct membership
+records on the same four-of-six carrier have seven joint atoms, because `000`
+is impossible. Thus log algebra dimension is `log2(7)`, while the minimum
+number of binary generators is `3`; their exact separation is
+`3-log2(7)=0.192645077942...`. Both agree on every lower context, are
+duplicate-idempotent endpoint coboundaries, close all six observer orders and
+all 30,240 `S6` transports. In fact every symmetric triple value in `[2,3]`
+is monotone, subadditive, lower-face compatible, and composable. Composition
+therefore preserves the mechanism but does not select its constitutive
+valuation. The literal C66 formula is retained under the narrower name
+**accessible Hartley capacity**; its identification with integer new-generator
+count is withdrawn beyond Boolean cells. See
+`three_observer_record_valuation_nonselection_theorem.md`.
+
+## Disjoint products do not force additive response
+
+D68 separates algebra extensivity from causal locality. Sharp three- and
+five-outcome record instruments are complete, commuting and spectator fixing
+on both a full fifteen-atom Cartesian carrier and a correlated five-atom
+carrier retaining every local outcome. Bell/refoliation locality therefore
+does not itself prove carrier factorization.
+
+Even on the full product, the common-future response
+
+```text
+q_xy=1/2+(x+y)/12+gamma x y
+```
+
+passes every zero- and one-region restriction, both causal orders, region
+swap, positivity and pure completion for exactly
+`-2/3<=gamma<=1/3`. Its mixed second difference is `gamma`, so strict
+additivity is the special point `gamma=0`, not a consequence of locality.
+
+C68 proves a conditional uniqueness theorem. If a state-independent capacity
+depends only on `C^n`, is normalized and monotone, and is additive on full
+tensor products, it must be `log2(n)`. Minimum binary-generator count fails
+because `R(3)+R(5)=5` while `R(15)=4`. This selects Hartley capacity only after
+full-product extensivity is adopted; additive geometry still requires the
+separate no-synergy axiom. See
+`disjoint_record_capacity_additivity_and_synergy_theorem.md`.
+
+## Intrinsic typed-event normal form
+
+D69 confirms that decorations can carry different geometry-building meanings,
+but as composable operational features rather than hand-labelled species.
+Transport, cycle closure, publication, seam join and common-future join have
+five linearly independent signatures built from causal append status,
+`beta_1` jump, public write, seam quotient and read arity. Closure-copy is the
+sum of the closure and publication signatures.
+
+For `F3^2`, hidden cycle creation, public access to a copied holonomy and seam
+allocation each have scalar size `log2(9)`, although publication adds no new
+physical state-space atoms. Scalar capacity therefore loses their different
+meanings. Conditional Hartley--Möbius inversion does retain interaction type:
+it gives zero for a full product, `-log2(3)` for the correlated three-by-five
+support, `-(3-log2(7))` for the fixed-cardinality triple, and `+log2(9)` for
+the Mayer--Vietoris seam.
+
+The algebra derives this vector ledger but not the covector mapping it to
+geometry. Cycle-only, publication-only, seam-only, balanced and opposite-sign
+couplings all remain positive, while the existing C51 and C35 processes give
+explicit nonzero-feature/zero-immediate-response controls. C69 conditionally
+sets geometry interaction to `delta` times the signed Hartley/seam increment;
+that fixes relative signs and ratios only after the constitutive rule is
+adopted. See `intrinsic_typed_event_capacity_potential_theorem.md`.
+
+## Stratified typed growth
+
+D70 tests that candidate potential as an actual finite growth kernel. On a
+V-shaped bounded active front, covariance permits a locally normalized family
+
+```text
+P(T_left)=P(T_right)=1/(2+rho),  P(C)=rho/(2+rho),
+```
+
+for every positive closure-to-transport ratio `rho`; the D69 ledger does not
+select it. More importantly, publication outcomes and Mayer--Vietoris seam
+values cannot be flattened into the same competition. They are conditional
+nine-state fibers of already selected closure and gluing cylinders. Flat
+counting overweights either cylinder by nine and, at the Hartley witness
+`rho=9^(1/12)`, spuriously changes the closure probability from `0.375183` to
+`0.843853`.
+
+Disjoint local kernels tensor and commute, but one global softmax over all
+available moves fails a refoliation square whenever the two local partition
+functions differ. A separate symmetric scheduler repairs the finite square,
+but is not selected. C70 is therefore a consistent stratified finite process
+after supplying proposal domain, response map, publication trigger and
+scheduler; it is not an all-causet growth law. See
+`stratified_typed_growth_normalization_theorem.md`.
+
+## Overlap/locality audit: pause the scalar-capacity extension
+
+D71 distinguishes ambient cycle increment from the precursor-local cost:
+`Delta beta_global=ell(I)+c(I)-c_C(I)`. The second term can depend on a
+spacelike top outside the newborn's precursor. Raw overlap squares select
+`f(k)=f(0)rho^k` within the ambient-rank-only ansatz, but precursor-deletion
+Bell locality then forces `rho=1` (indeed it forces any positive rank-only
+response to be constant). The local alternative is exactly the old C53
+`ell(I)`, not a new geometry selector; D52's chain/antichain insufficiency and
+D48's normalization obstruction remain in force.
+
+The literal nonempty current-maxima-only proposal rule is also an additional
+support restriction: it removes shared-parent incomparable births, and from
+a singleton seed gives only chains. Changing a continuous-time clock leaves
+the embedded jump probabilities unchanged. Accordingly C70 stays a fixed-cell
+example. No overlapping-front extension or replacement law is adopted, and
+the scalar-capacity/clock scan is paused. See
+`overlap_capacity_locality_and_clock_obstruction.md`.
+
+## Geometry-effect assembly audit
+
+`geometry_effect_assembly_audit.md` now separates formal normalized existence,
+causal/current-parent assembly, and law selection. D53's all-depth example
+uses a formally central controller and checks sector-conditioned spectator
+odds; it does not establish access to that control at every newborn. C56 is
+a complete remembered-base two-slot instrument, whereas C64 locates serial
+feedback in a prescribed observer/descendant experiment. Their different
+carriers and proposal-context updates are not already one process family.
+The next bounded task is one actual C64 successor interface, with explicit
+read support, retained context and complete declared outcomes. Restricted
+support and regional instruments remain allowed; no new law is adopted.

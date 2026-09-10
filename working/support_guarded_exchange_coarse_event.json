@@ -1,0 +1,139 @@
+{
+  "status": "PASS: actual two-history coarse core-charge output varies within the certified positive family",
+  "all_checks_pass": true,
+  "checks": {
+    "base_positive_law_certificate_rerun": true,
+    "exactly_five_initial_native_actions_and_two_accepted": true,
+    "rates_have_existing_orbit_indices_and_exchange_multiplicity": true,
+    "coarse_event_is_within_role_permutation_invariant": true,
+    "both_histories_keep_identical_core_factors": true,
+    "fixed_preparation_is_neutral_and_exchange_symmetric": true,
+    "all_native_columns_keep_old_records_and_live_total": true,
+    "actual_native_branch_traces": true,
+    "actual_native_branch_conditional_states_differ": true,
+    "accepted_and_rejected_outputs_complete_the_instrument": true,
+    "operator_normalization_on_all_81_core_columns": true,
+    "coarse_normalized_native_formula": true,
+    "unconditioned_core_charge_read_equals_exchange_weight": true,
+    "rate_eliminated_identity_for_arbitrary_neutral_input_population": true,
+    "general_identity_specializes_to_native_mixture": true,
+    "population_endpoint_controls_have_fixed_conditional_output": true,
+    "exact_chain_rule_for_constrained_family": true,
+    "derivative_strictly_negative_throughout_certified_box": true,
+    "unconditioned_charge_read_has_certified_nonzero_derivative": true,
+    "two_laws_are_inside_certified_parameter_neighborhood": true,
+    "both_changed_laws_exactly_recertified_without_optimization": true,
+    "strictly_positive_finite_normalized_output_gap": true,
+    "commuting_order_control_has_identical_full_columns": true,
+    "commuting_order_control_has_scalar_square": true,
+    "identical_reduced_output_control_removes_rate_dependence": true,
+    "all_zero_preparation_control_has_no_unconditioned_core_charge_signal": true,
+    "coherent_addition_control_has_spurious_cross_term": true
+  },
+  "coarse_event": [
+    "initial core Ki(A,B)",
+    "initial spectator S(C)"
+  ],
+  "observable": "projector onto q_A=q_B=0 on the unchanged A,B core factors",
+  "preparation": "weight 1/2 on (0,0,0); weight 1/16 on each (q,-q,0), q nonzero; matching old arm records retained",
+  "accepted_probability": "577*b/256+s",
+  "rejected_probability": "-577*b/256 - s + 1",
+  "conditional_zero_probability": "(320*b + 128*s)/(577*b + 256*s)",
+  "conditional_derivative": "8064*(-b + db_ds*s)/(577*b + 256*s)**2",
+  "b_definition": "p1 = core F scalar; core Ki scalar is 2b",
+  "s_definition": "p2 = spectator split probability",
+  "db_ds_enclosure": [
+    "-9055276584172176662289147074215495/83076374231737256100049177859325952",
+    "-8144244298719417867674151780601987/83076374231737256100049177859325952"
+  ],
+  "output_derivative_enclosure": [
+    "-2587137042881519329766918095097269242289931468854656/54917553456720345177476313428851798976096223677155027",
+    "-2542172552478221077970747710998289370896133147884416/54917554335863070728691493131885647121447276891109075"
+  ],
+  "derivative_readable": [
+    -0.0471094737481414,
+    -0.04629070946843119
+  ],
+  "base_output_approx": 0.5295095100152851,
+  "parameter_shift_each_direction": "1/10000000000000",
+  "two_law_output_gap_lower_bound": "19860723066236102171646466492174135710126040217847/2145216966244651200339511450464283090681534253558948242187500000",
+  "two_law_output_gap_lower_bound_approx": 9.258141893686238e-15,
+  "recertified_laws": {
+    "minus": {
+      "pins": {
+        "2": "914999999999737/2630000000000000",
+        "20": "327/907",
+        "39": "134/629",
+        "75": "131/637",
+        "132": "107/540"
+      },
+      "all_checks_pass": true,
+      "exact_bounds": {
+        "center_correction": "512297965049/5647881994240000000000000",
+        "inverse_defect": "1102595788681893/1208925819614629174706176",
+        "inverse_norm": "41680997562333/34359738368",
+        "contraction": "5464314308278792869/1208925819614629174706176",
+        "self_mapping": "39555208163166224736551529986111/416740134825030415742041178767360000000000000",
+        "radius": "1/1073741824",
+        "scalar_lower_bound": "406563568259/17592186044416",
+        "physical_branch_lower_bound": "406563568259/35184372088832",
+        "pin_neighborhood_radius": "388079940102685799775903448470013889/1011075483621588123497588089757368320000000000000"
+      }
+    },
+    "plus": {
+      "pins": {
+        "2": "915000000000263/2630000000000000",
+        "20": "327/907",
+        "39": "134/629",
+        "75": "131/637",
+        "132": "107/540"
+      },
+      "all_checks_pass": true,
+      "exact_bounds": {
+        "center_correction": "617278433799/5647881994240000000000000",
+        "inverse_defect": "1102595788681893/1208925819614629174706176",
+        "inverse_norm": "41680997562333/34359738368",
+        "contraction": "5464314308278792869/1208925819614629174706176",
+        "self_mapping": "47301399522243477856551529986111/416740134825030415742041178767360000000000000",
+        "radius": "1/1073741824",
+        "scalar_lower_bound": "406563568259/17592186044416",
+        "physical_branch_lower_bound": "406563568259/35184372088832",
+        "pin_neighborhood_radius": "388072193911326722522783448470013889/1011075483621588123497588089757368320000000000000"
+      }
+    }
+  },
+  "unconditioned_core_charge_probability": "-3*b/2 - s/2 + 1/2",
+  "unconditioned_core_charge_probability_in_orbit_weights": "p3",
+  "unconditioned_core_charge_derivative_enclosure": [
+    "-29094062595821851372209451987399965/83076374231737256100049177859325952",
+    "-28183030310369092577594456693786457/83076374231737256100049177859325952"
+  ],
+  "unconditioned_derivative_readable": [
+    -0.3502086226664812,
+    -0.3392424208566684
+  ],
+  "unconditioned_two_law_gap_lower_bound": "28183030310369092577594456693786457/415381871158686280500245889296629760000000000000",
+  "unconditioned_base_probability_approx": 0.05365031817416366,
+  "rate_free_identity_fixed_preparation": "382*Z*(Y-1/2)=63*(1-Z-2*L)",
+  "rate_free_identity_neutral_input_family": "(127-63*u)*Z*(Y-u)=63*u*((1-u)*(1-Z)-L)",
+  "identity_observables": {
+    "u": "initial probability both core charges are zero, with neutral core total and C=0",
+    "Z": "probability next action is core Ki or spectator S",
+    "Y": "probability A=B=0 conditional on that coarse event",
+    "L": "unconditional probability current core total is nonzero after the first event"
+  },
+  "scope": [
+    "fixed neutral mixture and prepared boundary; state and all map shapes held fixed",
+    "normalized diagonal charge response, not only acceptance frequency",
+    "ordinary coarse mixture of orthogonal event records; no coherent geometry interference",
+    "comparison is on identical A,B factors; other records traced diagnostically, never deleted",
+    "one-birth cylinder relative to supplied boundary; no physical time or observer access derived",
+    "local rate sensitivity, not a macroscopic effect-size or global-family claim"
+  ],
+  "source_sha256": {
+    "support_guarded_exchange_coarse_event.py": "46bd51ececb3f4ec845f3ccfe9fbf343cdbeff0461521aba142877d7d8d98870",
+    "support_guarded_exchange_interval.py": "9c4dc2691d3d27aa05d071ccf1bba21db4c17d1e6c431f4cd3fe9ab90e2764fb",
+    "support_guarded_exchange_interval.json": "3d35cf8689a46fc412607d78d0abf580589f48f69a54c63e6542c798c9b29795",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

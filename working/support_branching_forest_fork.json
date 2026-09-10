@@ -1,0 +1,160 @@
+{
+  "status": "all-depth arbitrary unary-forest spectator extension with forks and cross contact; not full native support",
+  "checks": {
+    "all_censused_rows_positive_on_declared_support_and_normalized": true,
+    "all_native_disjoint_squares_including_zero_edges_match": true,
+    "probability_budgets_positive_and_conserved_in_every_transition": true,
+    "protected_pair_ratios_match_on_all_censused_forest_prefixes": true,
+    "contact_hazard_equals_p_on_both_sectors": true,
+    "all_fixture_endpoint_presentations_equal_in_mass_and_replay": true,
+    "post_cross_branching_and_post_core_continuation_supported": true,
+    "previous_spectator_split_fork_zero_is_now_positive": true,
+    "spectator_remerger_fork_is_native_but_still_zero": true,
+    "indistinguishable_final_transport_mechanisms_are_merged": true,
+    "uniform_current_port_countercontrol_fails_a_disjoint_square": true
+  },
+  "all_checks_pass": true,
+  "cases": {
+    "early_cross_Ki_(Fraction(1, 3), Fraction(1, 2), Fraction(1, 2))": {
+      "normalized_rows": 76,
+      "native_disjoint_squares": 7485,
+      "zero_squares": 6503,
+      "legal_zero_edges": 926,
+      "depth": 4
+    },
+    "early_cross_Ki_(Fraction(2, 5), Fraction(3, 5), Fraction(1, 3))": {
+      "normalized_rows": 76,
+      "native_disjoint_squares": 7485,
+      "zero_squares": 6503,
+      "legal_zero_edges": 926,
+      "depth": 4
+    },
+    "early_cross_F_(Fraction(1, 3), Fraction(1, 2), Fraction(1, 2))": {
+      "normalized_rows": 67,
+      "native_disjoint_squares": 6185,
+      "zero_squares": 5381,
+      "legal_zero_edges": 795,
+      "depth": 4
+    },
+    "early_cross_F_(Fraction(2, 5), Fraction(3, 5), Fraction(1, 3))": {
+      "normalized_rows": 67,
+      "native_disjoint_squares": 6185,
+      "zero_squares": 5381,
+      "legal_zero_edges": 795,
+      "depth": 4
+    },
+    "late_cross_Ki_(Fraction(1, 3), Fraction(1, 2), Fraction(1, 2))": {
+      "normalized_rows": 74,
+      "native_disjoint_squares": 7715,
+      "zero_squares": 6784,
+      "legal_zero_edges": 1010,
+      "depth": 4
+    },
+    "late_cross_Ki_(Fraction(2, 5), Fraction(3, 5), Fraction(1, 3))": {
+      "normalized_rows": 74,
+      "native_disjoint_squares": 7715,
+      "zero_squares": 6784,
+      "legal_zero_edges": 1010,
+      "depth": 4
+    },
+    "late_cross_F_(Fraction(1, 3), Fraction(1, 2), Fraction(1, 2))": {
+      "normalized_rows": 67,
+      "native_disjoint_squares": 6201,
+      "zero_squares": 5390,
+      "legal_zero_edges": 804,
+      "depth": 4
+    },
+    "late_cross_F_(Fraction(2, 5), Fraction(3, 5), Fraction(1, 3))": {
+      "normalized_rows": 67,
+      "native_disjoint_squares": 6201,
+      "zero_squares": 5390,
+      "legal_zero_edges": 804,
+      "depth": 4
+    }
+  },
+  "forest_prefixes": 185,
+  "ratio_comparisons": 2220,
+  "contact_hazard_comparisons": 1480,
+  "fixtures": {
+    "early_cross_Ki": {
+      "births": 9,
+      "presentations": 51,
+      "each_history_mass": "3968/18310546875",
+      "native_squares_on_fixture": 395,
+      "final_live_forest_ports": 4
+    },
+    "late_cross_Ki": {
+      "births": 9,
+      "presentations": 60,
+      "each_history_mass": "4224/1220703125",
+      "native_squares_on_fixture": 393,
+      "final_live_forest_ports": 3
+    },
+    "early_cross_F": {
+      "births": 10,
+      "presentations": 78,
+      "each_history_mass": "7936/91552734375",
+      "native_squares_on_fixture": 417,
+      "final_live_forest_ports": 4
+    },
+    "late_cross_F": {
+      "births": 10,
+      "presentations": 78,
+      "each_history_mass": "8448/6103515625",
+      "native_squares_on_fixture": 415,
+      "final_live_forest_ports": 3
+    }
+  },
+  "previous_missing_cylinder_Ki_sector_mass": "24/3125",
+  "uniform_current_port_failed_square": [
+    "27/1250",
+    "9/625"
+  ],
+  "new_missing_cylinder": [
+    [
+      "S",
+      [
+        "C"
+      ]
+    ],
+    [
+      "Kc",
+      [
+        "S0(C)",
+        "S1(C)"
+      ]
+    ],
+    [
+      "Ki",
+      [
+        "A",
+        "B"
+      ]
+    ],
+    [
+      "T",
+      [
+        "A"
+      ]
+    ],
+    [
+      "T",
+      [
+        "B"
+      ]
+    ]
+  ],
+  "scope": [
+    "all-depth and unbounded forest width are analytic, not finite-census extrapolations",
+    "p, beta, alpha in (0,1) and r>0 supplied, not tuned or derived",
+    "auxiliary forest budgets and distinguished lineage reconstructed from the full archive",
+    "no new physical charge, event mark, clock, full-support law, or CP lift",
+    "spectator-only binary joins remain zero"
+  ],
+  "source_sha256": {
+    "support_branching_forest_fork.py": "d90d3c5513971e3d016edd2dce6803b0464d4c19beb60b80f696691175013d19",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "support_pair_contact_sectors.py": "e98caf410b28f9577ee78f4db418a1432dad5b50ac0b6e288b9d4c5efff7e27d",
+    "support_geometric_fork_mixture.py": "5a56c60c3b5091cef2125e9e190810e83d6d97f4d18cce2292d9214890e08004"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "status": "Complete finite T preparation; one-selected-child hereditary activation excluded in the stated family",
+  "all_checks_pass": true,
+  "checks": {
+    "previous_certificate_and_direct_source_hashes": true,
+    "native_charge_and_positive_root_audit": true,
+    "preparation_recursion_symbolic": true,
+    "preparation_r_zero_equals_one_shot": true,
+    "complete_preparation_phase_and_successor_squares": true,
+    "preparation_positive_root_full_columns": true,
+    "native_preparation_then_birth_then_contact": true,
+    "fixed_strength_inheritance_gap_symbolic": true,
+    "balanced_diamond_requires_equal_C_successor_coefficient": true,
+    "actual_native_successors_exhibit_inheritance_obstruction": true,
+    "scalar_normalized_forced_repair_fails_operator_row": true,
+    "one_generation_strength_adjustment_matches_C_rate_only": true,
+    "iterated_required_strength_formula": true,
+    "activity_excess_bounded_by_waiter_budget": true,
+    "second_halving_requires_negative_release_in_control": true
+  },
+  "counts": {
+    "edges": 1914,
+    "zero_squares": 34768,
+    "native_squares": 36954,
+    "positive_squares": 2186,
+    "fixtures": 531,
+    "balanced_pairs": 264
+  },
+  "direct_columns": {
+    "T_T": {
+      "columns": 729,
+      "entries": 729
+    },
+    "S_T_at_coowned": {
+      "columns": 729,
+      "entries": 6561
+    },
+    "S_T_at_comparable": {
+      "columns": 729,
+      "entries": 6561
+    }
+  },
+  "preparation": {
+    "formula": "x_r=a/[1+(p/(1-p))*(b/(a+b))**(r+1)], r=2,1,0",
+    "witness": [
+      {
+        "kind": "T",
+        "inputs": [
+          "C0"
+        ],
+        "scalar": "13/35"
+      },
+      {
+        "kind": "T",
+        "inputs": [
+          "C1"
+        ],
+        "scalar": "10/13"
+      },
+      {
+        "kind": "Ki",
+        "inputs": [
+          "C0",
+          "C1"
+        ],
+        "scalar": "8/15"
+      },
+      {
+        "kind": "Ki",
+        "inputs": [
+          "A",
+          "C0"
+        ],
+        "scalar": "1/9"
+      }
+    ],
+    "neutral_history_probability": "5/189"
+  },
+  "inheritance": {
+    "successor_C_F": {
+      "Ki": "1/5",
+      "F": "2/9"
+    },
+    "fixed_p_gap": "a*b^2*p/[(a+b-a*p)(a+2*b-a*p)]",
+    "forced_operator_defect": "-G_A/90",
+    "necessary_p_child": "p*(a+2*b)/(a+b)",
+    "halving_control": [
+      {
+        "halvings": 0,
+        "waiter_budget": "1/2",
+        "required_p": "1/2",
+        "C_activity": "2/3",
+        "waiter_release": "1/3",
+        "admissible": true
+      },
+      {
+        "halvings": 1,
+        "waiter_budget": "1/4",
+        "required_p": "3/4",
+        "C_activity": "2/3",
+        "waiter_release": "1/12",
+        "admissible": true
+      },
+      {
+        "halvings": 2,
+        "waiter_budget": "1/8",
+        "required_p": "5/4",
+        "C_activity": "2/3",
+        "waiter_release": "-1/24",
+        "admissible": false
+      }
+    ],
+    "all_generation_argument": "H(a,b)=H(a/2,b); 0<=H(a,b)-b<a. Iteration forces H=b and p=0."
+  },
+  "scope": [
+    "Finite preparation protocol and p are supplied; the last native T creates the earlier ready configuration.",
+    "No autonomous origin of the preparation instruction, seed law, rearming cycle, or geometry is proved.",
+    "Inheritance theorem assumes unchanged scalar native profiles, whole-context routing, one selected half-budget child, ordinary unselected child, and a budget-only one-shot continuation family at every generation.",
+    "A one-generation rate match is only necessary; it does not establish equal endpoint continuations.",
+    "Joint descendant activation, history-dependent mechanisms outside that family, other routing and other instruments are not excluded.",
+    "All-length T-preparation proof uses finite phase closure plus the prior complete law, not a time-depth extrapolation."
+  ],
+  "source_sha256": {
+    "support_activation_preparation_gate.py": "aa844c356e2aaf90bb6da2e5ef508f1a2baccfd124969f7f0a37c4721dc20369",
+    "support_one_shot_contact_birth.py": "14a51c237f7bd792a4f10a5727a3779d4f11dfde1018c3c4584409c2857cca46",
+    "support_one_shot_contact_birth.json": "d19bf48fdcd74ede16ae207cdb5075e2d2e49603c5b90bcd2399ee7e30e21257",
+    "support_joint_pending_contact.py": "ecf79afb4894b9eb669cd0f9dbadfeb8c9c8154a1bceb03f7743eae56d96b49a",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

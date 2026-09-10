@@ -1,0 +1,138 @@
+{
+  "status": "Kc-free spectator-cylinder extension with native reconvergence; full native support open",
+  "checks": {
+    "native_rows_normalize_after_summing_role_assignments": true,
+    "all_native_disjoint_squares_and_posteriors_match": true,
+    "spectator_F_and_Ki_reconvergence_supported": true,
+    "nested_spectator_branching_and_capping_supported": true,
+    "protected_Ki_F_ratios_match": true,
+    "cross_insertion_and_continued_transport_replay_in_every_presentation": true,
+    "indistinguishable_roles_really_have_multiple_posterior_states": true,
+    "unchanged_Kc_template_fails_native_wire_insertion": true,
+    "all_censused_Kc_free_templates_survive_every_port_cut_insertion": true,
+    "reconvergence_then_fork_cylinder_has_positive_mass": true,
+    "coowned_Kc_then_fork_remains_native_but_zero": true
+  },
+  "all_checks_pass": true,
+  "counts": {
+    "rows": 290,
+    "native_squares": 16742,
+    "zero_squares": 15923,
+    "ratio_comparisons": 888
+  },
+  "fixtures": {
+    "fuse_early_cross_Ki": {
+      "births": 11,
+      "presentations": 31,
+      "each_physical_history_mass": "432/1953125",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 227
+    },
+    "fuse_early_cross_F": {
+      "births": 12,
+      "presentations": 47,
+      "each_physical_history_mass": "864/9765625",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 249
+    },
+    "fuse_late_cross_Ki": {
+      "births": 12,
+      "presentations": 60,
+      "each_physical_history_mass": "864/9765625",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 359
+    },
+    "fuse_late_cross_F": {
+      "births": 13,
+      "presentations": 78,
+      "each_physical_history_mass": "1728/48828125",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 381
+    },
+    "retain_early_cross_Ki": {
+      "births": 14,
+      "presentations": 62,
+      "each_physical_history_mass": "5832/244140625",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 239
+    },
+    "retain_early_cross_F": {
+      "births": 15,
+      "presentations": 94,
+      "each_physical_history_mass": "11664/1220703125",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 261
+    },
+    "retain_late_cross_Ki": {
+      "births": 15,
+      "presentations": 120,
+      "each_physical_history_mass": "11664/1220703125",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 371
+    },
+    "retain_late_cross_F": {
+      "births": 16,
+      "presentations": 156,
+      "each_physical_history_mass": "23328/6103515625",
+      "max_hidden_posterior_states": 2,
+      "native_squares_on_fixture": 393
+    }
+  },
+  "spectator_template_sizes": {
+    "fuse": 4,
+    "retain": 7,
+    "nested": 7
+  },
+  "wire_insertion_census": {
+    "source_histories": 221,
+    "cross_insertions_and_completed_replays": 8908
+  },
+  "reconvergence_then_fork_Ki_sector_mass": "162/78125",
+  "remaining_missing_cylinder": [
+    [
+      "S",
+      [
+        "C"
+      ]
+    ],
+    [
+      "Kc",
+      [
+        "S0(C)",
+        "S1(C)"
+      ]
+    ],
+    [
+      "Ki",
+      [
+        "A",
+        "B"
+      ]
+    ],
+    [
+      "T",
+      [
+        "A"
+      ]
+    ],
+    [
+      "T",
+      [
+        "B"
+      ]
+    ]
+  ],
+  "scope": [
+    "arbitrary finite Kc-free spectator templates and all-depth extension are analytic",
+    "core templates remain the two previously supplied ones",
+    "role assignments are marginalized, not physical event records",
+    "p and alpha are supplied probability parameters, not derived charges or laws",
+    "failure with Kc is a wire-insertion-template failure, not a general no-go"
+  ],
+  "source_sha256": {
+    "support_reconvergence_spectator_extension.py": "1901ecb7b284fc916c4bc7680663676effdce7016cb425bd0f55cdb995df4978",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "support_pair_contact_sectors.py": "e98caf410b28f9577ee78f4db418a1432dad5b50ac0b6e288b9d4c5efff7e27d",
+    "support_geometric_fork_mixture.py": "5a56c60c3b5091cef2125e9e190810e83d6d97f4d18cce2292d9214890e08004"
+  }
+}

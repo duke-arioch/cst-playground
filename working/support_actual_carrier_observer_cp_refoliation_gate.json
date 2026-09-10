@@ -1,0 +1,189 @@
+{
+  "title": "Actual-carrier overlapping-observer CP/refoliation gate",
+  "status": "conditional local 2-cell theorem and dynamic nonselection result",
+  "actual_carrier": {
+    "causet": "K_(2,4): bottom, four middle alternatives, common top",
+    "legal_maximal_appends": 18,
+    "automorphisms": 24,
+    "append_orbit_keys": [
+      [
+        "empty",
+        0
+      ],
+      [
+        "middle",
+        0
+      ],
+      [
+        "middle",
+        1
+      ],
+      [
+        "middle",
+        2
+      ],
+      [
+        "middle",
+        3
+      ],
+      [
+        "middle",
+        4
+      ],
+      [
+        "full",
+        6
+      ]
+    ],
+    "append_orbit_sizes": [
+      1,
+      1,
+      4,
+      6,
+      4,
+      1,
+      1
+    ],
+    "carrier_correction": "The transported D53/C55 test has five geometry outcomes, but the actual overlapping-theta K2,4 parent has seven append orbits.  Its core G=F3^2 overlap coordinate has nine values, so the full public record has 9^3=729 states; the 27-state F3 calculation is retained only as a scalar-component control."
+  },
+  "seven_outcome_overlap_body": {
+    "general_alphabet_q": "sum_i max(A_i-(q-1)B_i,0)<=1/q; A=(X+(q-1)Y)/q, B=(Y+(q-1)U)/q",
+    "scalar_F3_component": {
+      "alphabet_size": 3,
+      "record_states": 27,
+      "criterion": "sum_i max(A_i-2B_i,0)<=1/3",
+      "normal_form": "A=(X+2Y)/3, B=(Y+2U)/3",
+      "affine_dimension": 12,
+      "candidate_images": 343,
+      "nonvertices": 42,
+      "exact_vertices": 301,
+      "scalar_vertices": 7,
+      "non_scalar_vertices": 294,
+      "maximum_TV": "2/3",
+      "TV_histogram": {
+        "0": 7,
+        "1/3": 42,
+        "2/3": 252
+      },
+      "nonvertex_weights": [
+        "2/7",
+        "1/7",
+        "4/7"
+      ],
+      "exposure_failures": 0,
+      "decomposition_failures": 0,
+      "sharp_compatible": 7,
+      "sharp_non_scalar_compatible": 0
+    },
+    "core_F3_squared": {
+      "alphabet_size": 9,
+      "record_states": 729,
+      "criterion": "sum_i max(A_i-8B_i,0)<=1/9",
+      "normal_form": "A=(X+8Y)/9, B=(Y+8U)/9",
+      "affine_dimension": 12,
+      "candidate_images": 343,
+      "nonvertices": 42,
+      "exact_vertices": 301,
+      "scalar_vertices": 7,
+      "non_scalar_vertices": 294,
+      "maximum_TV": "8/9",
+      "TV_histogram": {
+        "0": 7,
+        "1/9": 42,
+        "8/9": 252
+      },
+      "nonvertex_weights": [
+        "8/73",
+        "1/73",
+        "64/73"
+      ],
+      "exposure_failures": 0,
+      "decomposition_failures": 0,
+      "sharp_compatible": 7,
+      "sharp_non_scalar_compatible": 0
+    },
+    "joint_instrument_failures": 0,
+    "labeled_precursor_normalization_failures": 0
+  },
+  "refoliation": {
+    "actual_two_birth_endpoint_squares": 324,
+    "endpoint_failures_after_newborn_swap": 0,
+    "compatible_vertex_pairs": 90601,
+    "analytically_certified_vertex_pair_CP_squares": 29354724,
+    "scalar_component_record_branch_identities": 792577548,
+    "full_core_record_branch_identities": 21399593796,
+    "proof": "The canonical strongly nondemolition square-root Kraus operators are diagonal.  Any two such branch operators commute, their channels are commuting Schur multipliers, and completeness fixes every public diagonal observable.  Tensoring with the exact K2,4 two-birth endpoint square therefore refoliates outcome by outcome."
+  },
+  "sharp_control": {
+    "sharp_seven_outcome_extremes": 49,
+    "scalar_component_compatible": 7,
+    "scalar_component_compatible_non_scalar": 0,
+    "full_core_compatible": 7,
+    "full_core_compatible_non_scalar": 0
+  },
+  "disturbing_completion_control": {
+    "same_effect_residual": 0.0,
+    "trace_preservation_residual": 0.0,
+    "maximum_outcome_resolved_order_defect": 1.7320508075688772,
+    "nonselective_channel_order_defect": 5.1105527104307855,
+    "moved_public_record_states": 27,
+    "interpretation": "Effects alone do not imply refoliation.  A post-read translation has exactly the same effects and is CPTP, but disturbs the durable public record and fails both branch and channel order tests."
+  },
+  "scope_boundary": {
+    "certified": "one remembered two-slot family of spacelike maximal appends over K2,4 with durable published records",
+    "not_certified": "an autonomous normalized Markov law on every intermediate causet, sequential coherent prepublication instruments, arbitrary covers, or selection of an effect vertex"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "Diagonal nondemolition Kraus maps commute algebraically; enumeration is used only for the actual K2,4 carrier and its endpoint squares."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The test compares outcome-resolved CP branch maps after the canonical newborn swap and checks the common public diagonal algebra in the Heisenberg picture."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Both corrections are explicit: seven actual K2,4 append orbits, and alphabet size nine for the core G=F3^2 decoration; the scalar F3 sector, remembered square, and Haar restriction are separately labelled."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All 324 base squares and all 24 parent automorphisms are audited; equality is independent of which newborn is generated first."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The canonical order defect is exactly zero, while the same-effect disturbing control has a finite reported defect; no statistical scale claim is made."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The pass is attributed to the ordinary commutativity of the published diagonal record algebra, not to new quantum-gravity dynamics."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A failed endpoint square, noncommuting diagonal branch map, altered public marginal, or absence of the disturbing-control defect would falsify the claimed classification."
+    }
+  ],
+  "decisions": {
+    "actual_K24_parent_has_seven_append_orbits": true,
+    "seven_outcome_overlap_body_has_dimension_twelve_and_301_vertices": true,
+    "all_candidate_joint_instruments_are_positive_complete_and_covariant": true,
+    "all_two_birth_K24_endpoint_squares_refoliate": true,
+    "durable_diagonal_CP_instruments_add_no_vertex_constraint": true,
+    "all_vertex_pair_CP_squares_are_certified_analytically": true,
+    "all_sharp_non_scalar_actual_carrier_extremes_are_excluded": true,
+    "non_scalar_unsharp_actual_carrier_extremes_survive": true,
+    "same_effect_disturbing_completion_fails_refoliation_control": true,
+    "this_two_slot_square_is_an_autonomous_all_causet_growth_law": false,
+    "CP_refoliation_selects_one_overlap_effect_vertex": false,
+    "prepublication_coherent_instruments_are_classified": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "On the actual overlapping-theta carrier, public-record durability makes CP refoliation automatic for every compatible diagonal effect. Dynamic composition therefore adds no selection beyond positivity and marginal compatibility.  Effects alone are insufficient: a same-effect record-disturbing completion fails.  Any further contraction must come before publication, from noncommutative coherent instruments, or from a genuinely global growth-extension condition."
+}

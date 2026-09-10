@@ -1,0 +1,203 @@
+{
+  "title": "Backreaction-origin classification and causal-cycle-capacity gate",
+  "status": {
+    "normal_form": "derived finite-instrument classification",
+    "capacity_model": "conditional candidate with one new state axiom"
+  },
+  "scope": {
+    "classification": "finite-dimensional quantum instruments with classical geometry outcomes",
+    "candidate": "all naturally labelled causets through six events, with an all-depth additive definition",
+    "probability_law": "not selected; no CSG kernel is used",
+    "new_input": "finite initial causal-cycle capacity B"
+  },
+  "instrument_normal_form": {
+    "normal_form": "p(D|rho)=Tr[rho E_D], E_D=Phi_D^dagger(I), sum_D E_D=I",
+    "state_blind_iff": "E_D=k_D I for every geometry branch D",
+    "support_exclusion": "a branch is absent for every state iff E_D=0; it is absent for rho iff supp(rho) lies in ker(E_D)",
+    "conditional_fiber_channel": "sum_x E_(D,x)=k_D I preserves the supplied geometry marginal k_D",
+    "scalar_witness_probabilities": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "nonscalar_witness_probabilities": [
+      1,
+      0
+    ],
+    "scalar_is_state_blind": true,
+    "nonscalar_is_state_sensitive": true,
+    "proof_note": "If Tr(rho E) is constant on all pure states, polarization gives E=cI."
+  },
+  "origin_classes": {
+    "kinematic_fiber": "D50: a zero-section-compatible homogeneous fiber cannot remove geometry support",
+    "normalized_fiber_state": "D49-D50: conditionally trace-preserving/mean-one fibers preserve geometry marginals",
+    "law_effect": "a primitive non-scalar geometry-indexed effect E_D",
+    "boundary_state": "a terminal effect or infinite-tail harmonic state, as in D48",
+    "access_resource": "an evolving state with effect kernels or hard feasibility support",
+    "global_obstruction": "failure of local data to extend or compose; absent for the present incidence carrier on its certified covers",
+    "coherent_geometry": "off-diagonal geometry comparison before publication, requiring a comparison functor and eraser algebra"
+  },
+  "minimal_candidate": {
+    "name": "finite causal-cycle capacity",
+    "local_cost": "ell(C,I)=number of precursor maxima minus number of connected components of the induced precursor Hasse graph",
+    "durable_total": "L(C)=sum over events of ell(past(event)); L is append additive and intrinsic",
+    "conservation": "R(C)+L(C)=B",
+    "support_rule": "C is accessible iff L(C)<=B",
+    "interpretation": "each independent cycle closed within an event's causal cone consumes one unit of a finite state resource",
+    "honest_price": "B and the existence of this resource are new cosmological-state/model data",
+    "does_not_supply": [
+      "update existence",
+      "holding time",
+      "probabilities among accessible children",
+      "continuum limit"
+    ]
+  },
+  "finite_census": {
+    "state_counts_by_events": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "3": 7,
+      "4": 40,
+      "5": 357,
+      "6": 4824
+    },
+    "transition_count": 5231,
+    "local_cost_histogram": {
+      "0": 4550,
+      "1": 618,
+      "2": 62,
+      "3": 1
+    },
+    "cumulative_cost_histograms": {
+      "0": {
+        "0": 1
+      },
+      "1": {
+        "0": 1
+      },
+      "2": {
+        "0": 2
+      },
+      "3": {
+        "0": 7
+      },
+      "4": {
+        "0": 39,
+        "1": 1
+      },
+      "5": {
+        "0": 326,
+        "1": 29,
+        "2": 2
+      },
+      "6": {
+        "0": 3941,
+        "1": 741,
+        "2": 131,
+        "3": 10,
+        "4": 1
+      }
+    },
+    "accessible_state_counts_by_budget": {
+      "0": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 7,
+        "4": 39,
+        "5": 326,
+        "6": 3941
+      },
+      "1": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 7,
+        "4": 40,
+        "5": 355,
+        "6": 4682
+      },
+      "2": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 7,
+        "4": 40,
+        "5": 357,
+        "6": 4813
+      },
+      "3": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 7,
+        "4": 40,
+        "5": 357,
+        "6": 4823
+      }
+    },
+    "intrinsic_cost_failures": 0,
+    "negative_costs": 0,
+    "parent_closure_failures": 0
+  },
+  "refoliation_and_locality": {
+    "independent_birth_squares": 3645,
+    "endpoint_failures": 0,
+    "cost_commutation_failures": 0,
+    "budget_support_failures": 0,
+    "isolated_spectator_cost_cases": 407,
+    "isolated_spectator_cost_failures": 0
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The instrument normal form and additive cost identities are analytic; enumeration only supplies finite counts."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The cost uses the induced Hasse graph of the candidate event's causal past and is an isomorphism invariant."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Finite capacity is explicitly classified as a new cosmological-state datum, not a CST consequence."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "The accumulated cost is endpoint-intrinsic and independent-birth squares commute exactly."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Support removal is exact and horizon counts are reported, not inferred from sampling."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The support change is openly the hard capacity constraint; no emergent-gravity interpretation is assigned."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A negative/locality-dependent cost, a refoliation mismatch, or trivial support at all tested budgets rejects the candidate."
+    }
+  ],
+  "decisions": {
+    "finite_instrument_geometry_probabilities_have_effect_operator_normal_form": true,
+    "scalar_branch_effects_are_exactly_state_blind": true,
+    "non_scalar_branch_effects_can_produce_state_to_geometry_backreaction": true,
+    "causal_cycle_cost_is_nonnegative_on_every_append": true,
+    "cumulative_cost_is_intrinsic_to_the_final_causet": true,
+    "finite_capacity_support_is_parent_closed_and_projective": true,
+    "independent_birth_costs_and_support_refoliate": true,
+    "causal_cycle_cost_is_invariant_under_an_isolated_spectator": true,
+    "finite_capacity_nontrivially_restricts_geometry_support": true,
+    "capacity_model_selects_probabilities_among_allowed_children": false,
+    "finite_initial_capacity_is_derived_from_existing_CST_contracts": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "Within finite quantum-instrument dynamics, backreaction is exhausted by geometry-indexed effects, boundary conditioning, state/resource-dependent access, coherent cross-geometry comparison, or a global extension obstruction. D46-D50 close the scalar normalized-fiber shortcuts. A finite causal-cycle budget is the smallest tested access mechanism: it is local, additive, covariant and support-changing, but it is conditional on one explicitly new cosmological-state axiom and does not select probabilities or a clock."
+}

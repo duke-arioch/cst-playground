@@ -1,0 +1,154 @@
+{
+  "title": "Disjoint-record capacity additivity and common-future synergy gate",
+  "verdict": "PASS WITH A SHARP NONIMPLICATION AND A CONDITIONAL SELECTION THEOREM: BELL-SPECTATOR LOCALITY AND REFOLIATION DO NOT FORCE EITHER CARTESIAN RECORD SUPPORT OR ADDITIVE COMMON-FUTURE GEOMETRY DRIFT. A POSITIVE SYNERGY GAMMA IN [-2/3,1/3] PRESERVES EVERY ONE-REGION RESTRICTION, COMMUTES UNDER BOTH OBSERVER ORDERS, IS SWAP COVARIANT, AND HAS A PURE COMPLETION; GAMMA=0 IS ONLY ONE ALLOWED LAW. IF ONE ADDS THE NEW AXIOMS THAT CAPACITY DEPENDS ONLY ON FINITE ALGEBRA ISOMORPHISM CLASS, IS MONOTONE, NORMALIZED AT C^2, AND ADDITIVE ON FULL TENSOR PRODUCTS, THEN HARTLEY LOG2 DIMENSION IS UNIQUE. THOSE AXIOMS, FULL SUPPORT FACTORIZATION, AND NO COMMON-FUTURE SYNERGY ARE NOT DERIVED BY THE CURRENT PROGRAMME.",
+  "record_algebras": {
+    "D67_source_atoms": 7,
+    "coarse_A_atoms": 3,
+    "coarse_B_atoms": 5,
+    "full_product_atoms": 15,
+    "correlated_joint_atoms": 5,
+    "full_product_diagnostics": {
+      "completeness_residual": 0.0,
+      "commutator_residual": 0.0,
+      "A_operation_on_B_spectator_residual": 0.0,
+      "B_operation_on_A_spectator_residual": 0.0
+    },
+    "correlated_support_diagnostics": {
+      "completeness_residual": 0.0,
+      "commutator_residual": 0.0,
+      "A_operation_on_B_spectator_residual": 0.0,
+      "B_operation_on_A_spectator_residual": 0.0
+    }
+  },
+  "capacity_comparison": {
+    "Hartley_product_residual_through_64x64": 1.7763568394002505e-15,
+    "Hartley_3_plus_5": 3.9068905956085183,
+    "Hartley_15": 3.9068905956085187,
+    "binary_generator_counts": {
+      "R(3)": 2,
+      "R(5)": 3,
+      "R(15)": 4
+    },
+    "binary_generator_product_defect": 1,
+    "correlated_support_Hartley_defect": 1.584962500721156
+  },
+  "common_future_synergy": {
+    "law": "q_xy=q0+delta(x+y)+gamma*x*y",
+    "q0": 0.5,
+    "delta": 0.08333333333333333,
+    "exact_gamma_interval": [
+      "-2/3",
+      "1/3"
+    ],
+    "rows": [
+      {
+        "gamma": -0.6666666666666666,
+        "q00": 0.5,
+        "q10": 0.5833333333333334,
+        "q01": 0.5833333333333334,
+        "q11": 0.0,
+        "mixed_second_difference": -0.6666666666666667
+      },
+      {
+        "gamma": -0.16666666666666666,
+        "q00": 0.5,
+        "q10": 0.5833333333333334,
+        "q01": 0.5833333333333334,
+        "q11": 0.5,
+        "mixed_second_difference": -0.16666666666666674
+      },
+      {
+        "gamma": 0.0,
+        "q00": 0.5,
+        "q10": 0.5833333333333334,
+        "q01": 0.5833333333333334,
+        "q11": 0.6666666666666666,
+        "mixed_second_difference": -1.1102230246251565e-16
+      },
+      {
+        "gamma": 0.16666666666666666,
+        "q00": 0.5,
+        "q10": 0.5833333333333334,
+        "q01": 0.5833333333333334,
+        "q11": 0.8333333333333333,
+        "mixed_second_difference": 0.16666666666666652
+      },
+      {
+        "gamma": 0.33333333333333337,
+        "q00": 0.5,
+        "q10": 0.5833333333333334,
+        "q01": 0.5833333333333334,
+        "q11": 1.0,
+        "mixed_second_difference": 0.33333333333333326
+      }
+    ],
+    "maximum_local_restriction_residual": 0.0,
+    "maximum_swap_residual": 0.0,
+    "maximum_pure_completion_residual": 2.220446049250313e-16,
+    "unlinked_causal_square": {
+      "same_named_endpoint": true,
+      "observers_spacelike": true,
+      "common_future_descends_both": true,
+      "geometry_link_present": false,
+      "relation_count": 6
+    },
+    "linked_causal_square": {
+      "same_named_endpoint": true,
+      "observers_spacelike": true,
+      "common_future_descends_both": true,
+      "geometry_link_present": true,
+      "relation_count": 7
+    }
+  },
+  "conditional_uniqueness_theorem": {
+    "premises": [
+      "v(C^n) depends only on n",
+      "v(C)=0 and v(C^2)=1",
+      "v is monotone in n",
+      "v(C^(mn))=v(C^m)+v(C^n) for full tensor-product carriers"
+    ],
+    "conclusion": "v(C^n)=log2(n)",
+    "proof_certificate": "if 2^r<=n^s<2^(r+1), monotonicity and complete additivity give r/s<=v(n)<(r+1)/s; take s to infinity",
+    "scope": "the premises are an added extensivity principle, not consequences of Bell/refoliation locality"
+  },
+  "classification": {
+    "D68": "derived_contract: Bell/refoliation locality implies neither full carrier factorization nor zero common-future synergy; the explicit nonzero-gamma family is a counterexample",
+    "C68": "conditional_extension: isomorphism invariance, normalization, monotonicity, full-tensor additivity and no common-future synergy uniquely select Hartley-capacity additive drift",
+    "not_selected": [
+      "full Cartesian support for causally disjoint record carriers",
+      "zero common-future interaction gamma",
+      "the extensivity axioms used in the Hartley uniqueness theorem",
+      "whether accessible capacity sources geometry",
+      "delta, gamma, their signs, the state, hazards, metric or continuum dynamics"
+    ]
+  },
+  "tests": {
+    "three_and_five_outcome_records_are_actual_coarse_grainings_of_D67": true,
+    "full_disjoint_record_carrier_has_fifteen_atoms": true,
+    "full_product_sharp_instruments_are_complete_commuting_and_spectator_local": true,
+    "correlated_support_keeps_both_local_outcome_sets": true,
+    "correlated_support_local_instruments_still_commute_and_fix_spectators": true,
+    "Bell_local_commutation_does_not_force_Cartesian_support": true,
+    "Hartley_capacity_is_tensor_additive_on_all_tested_abstract_algebras": true,
+    "minimum_binary_generator_count_fails_three_by_five_tensor_additivity": true,
+    "support_factorization_has_the_exact_log2_three_defect": true,
+    "common_future_synergy_has_the_exact_positive_interval": true,
+    "nonzero_synergy_preserves_all_one_region_restrictions": true,
+    "nonzero_synergy_is_detected_only_at_the_common_future": true,
+    "additive_Hartley_drift_is_the_gamma_zero_special_case": true,
+    "all_synergy_witnesses_are_swap_covariant_and_have_pure_completions": true,
+    "disjoint_observer_orders_reach_the_same_common_future_geometry": true,
+    "existing_Bell_and_refoliation_contracts_do_not_select_gamma_zero": true,
+    "conditional_monotone_tensor_additivity_theorem_selects_log2_dimension": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytic_test_first": "CLEAN: the gamma counterexample and tensor identities are finite algebra",
+    "observable": "CLEAN: abstract dimension and supported joint atom count are separated",
+    "smuggled_assumption": "CLEAN: full support, tensor additivity and gamma=0 are labeled C68 inputs",
+    "physical_vs_algorithmic": "CLEAN: both causal orders and factor swap are checked",
+    "scale": "CLEAN: generator defect is one bit and the exact gamma interval is reported",
+    "simplest_alternative": "CLEAN: gamma is identified as an ordinary allowed common-future interaction",
+    "falsifier": "failure of the nonzero-gamma locality/purity witness or a derivation forcing gamma=0 would overturn D68"
+  }
+}

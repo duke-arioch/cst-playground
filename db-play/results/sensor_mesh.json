@@ -1,0 +1,189 @@
+{
+ "db": "sensor_mesh.db",
+ "schema": "sensors(350 rows) fks: -\nneighbors(1030 rows) [junction] fks: b->sensors.id, a->sensors.id\nreadings(1050 rows) ts=ts fks: sensor_id->sensors.id",
+ "tau": 0.05,
+ "max_hops": 3,
+ "nodes": 1400,
+ "edges": 2080,
+ "collapsed_junctions": [
+  "neighbors"
+ ],
+ "events": 1050,
+ "reference_graph": {
+  "n": 1400,
+  "edges": 2080,
+  "components": 1,
+  "giant": 1400,
+  "diameter": 16,
+  "mean_distance": 8.560749514959666,
+  "deg_mean": 2.9714285714285715,
+  "deg_cv": 1.1711641088346607,
+  "d_growth": 2.837070998281444,
+  "d_growth_iqr": 0.39628975547500245,
+  "growth_radii": 6,
+  "d_spectral_peak": 3.0613265392466786,
+  "d_spectral": 2.8788595202722465,
+  "spectral_plateau_decades": 0.4808291672917673,
+  "orc_mean": -0.2855493210493211,
+  "orc_std": 0.3449742463749335,
+  "orc_hist": [
+   1,
+   54,
+   8,
+   30,
+   57,
+   0,
+   0
+  ],
+  "forman_mean": -10.09423076923077,
+  "link_profile": {
+   "1": {
+    "ball": 0.723,
+    "other": 0.277
+   },
+   "2": {
+    "ball": 0.883,
+    "too_big": 0.117
+   }
+  },
+  "verdict": "d_growth=2.84 (iqr 0.40, 6 radii); no spectral plateau (peak 3.1, expander-like); Ollivier-Ricci=-0.29; vertex links do not look like spheres -> not locally manifold"
+ },
+ "static_skeleton": {
+  "n": 350,
+  "edges": 1030,
+  "components": 1,
+  "giant": 350,
+  "diameter": 14,
+  "mean_distance": 7.07592304543594,
+  "deg_mean": 5.885714285714286,
+  "deg_cv": 0.22820697618530406,
+  "d_growth": 1.6635448103683133,
+  "d_growth_iqr": 0.18708659624976254,
+  "growth_radii": 4,
+  "d_spectral_peak": 2.5393864136072573,
+  "d_spectral": 1.8216204146955284,
+  "spectral_plateau_decades": 0.7347568670822195,
+  "orc_mean": -0.06516931216931211,
+  "orc_std": 0.22977873277130242,
+  "orc_hist": [
+   1,
+   1,
+   31,
+   49,
+   54,
+   14,
+   0
+  ],
+  "forman_mean": -8.384466019417475,
+  "link_profile": {
+   "1": {
+    "S1": 0.933,
+    "ball": 0.067
+   },
+   "2": {
+    "ball": 1.0
+   }
+  },
+  "verdict": "d_growth=1.66 (iqr 0.19, 4 radii); d_spectral=1.82 (plateau 0.7 decades); Ollivier-Ricci=-0.07; vertex links 93% S1 at scale 1 -> locally a 2-manifold"
+ },
+ "influence_causet": {
+  "n": 1050,
+  "relations": 22215,
+  "ordering_fraction": 0.040337736619910115,
+  "d_mm_global": 5.063884638749238,
+  "links": 3200,
+  "link_fraction": 0.14404681521494486,
+  "height": 8,
+  "width_proxy": 131.25,
+  "d_mm": 2.006799754410358,
+  "d_mm_iqr": 0.2894595463995162,
+  "d_midpoint": 2.0874628412503395,
+  "interval_min_size": 16,
+  "intervals_sampled": 300,
+  "interval_size_median": 18.0,
+  "d_chain": 3.3943994624487566,
+  "chain_slope": 0.2946029219786021,
+  "chain_intervals": 127,
+  "dimension_flow": [
+   {
+    "size": "6-12",
+    "d_mm": 1.4933645235012942,
+    "count": 7543
+   },
+   {
+    "size": "12-24",
+    "d_mm": 1.8738708792232535,
+    "count": 2424
+   },
+   {
+    "size": "24-48",
+    "d_mm": 2.225021318749912,
+    "count": 136
+   }
+  ],
+  "d_mm_plateau": null,
+  "N_k": [
+   3200,
+   3042,
+   3177,
+   2693
+  ],
+  "S_BD_2d": 928,
+  "S_BD_4d": -6629.952237133136,
+  "S_BD_2d_per_N": 0.8838095238095238,
+  "S_BD_4d_per_N": -6.314240225841082,
+  "verdict": "d_MM=2.01 (iqr 0.29); d_midpoint=2.09; d_chain=3.39; height=8, links/relations=0.144; d_MM by interval size [6-12:1.49 12-24:1.87 24-48:2.23] never plateaus (still 2.23 at the largest, height 8) -> too shallow or too random to have a dimension"
+ },
+ "hasse_graph": {
+  "n": 1050,
+  "edges": 3200,
+  "components": 1,
+  "giant": 1050,
+  "diameter": 16,
+  "mean_distance": 7.938114303872169,
+  "deg_mean": 6.095238095238095,
+  "deg_cv": 0.42416623178595914,
+  "d_growth": 2.2011191537971095,
+  "d_growth_iqr": 0.30558727574186006,
+  "growth_radii": 5,
+  "d_spectral_peak": 3.4085851130246354,
+  "d_spectral": 1.7556080754190324,
+  "spectral_plateau_decades": 0.5266992862478621,
+  "forman_mean": -10.38375,
+  "link_profile": {
+   "1": {
+    "other": 0.953,
+    "S0": 0.03,
+    "ball": 0.017
+   },
+   "2": {
+    "ball": 0.773,
+    "too_big": 0.093,
+    "S2": 0.077,
+    "S1": 0.03,
+    "other": 0.027
+   }
+  },
+  "verdict": "d_growth=2.20 (iqr 0.31, 5 radii); no spectral plateau (peak 3.4, expander-like); vertex links do not look like spheres -> not locally manifold"
+ },
+ "clouds": {
+  "sensors": {
+   "table": "sensors",
+   "n": 350,
+   "columns": [
+    "x",
+    "y",
+    "kind"
+   ],
+   "d_correlation": 3.1423520222889847,
+   "d_local_pca": 2.0,
+   "knn_giant": 117,
+   "d_growth": 1.03974273063563,
+   "d_growth_iqr": 0.11136239386405222,
+   "growth_radii": 3,
+   "d_spectral_peak": 2.763048065892388,
+   "d_spectral": 1.1802863581327547,
+   "spectral_plateau_decades": 0.8362585488016993
+  }
+ }
+}

@@ -1,0 +1,254 @@
+{
+  "experiment": "full-archive projective evaluation cone at first cycle",
+  "scope": {
+    "probability_scope": "positive/Born-weight sequential process; not a quantum decoherence functional",
+    "archive": "every Hasse-edge Z3xZ3 mark retained explicitly",
+    "internal_covariance": "GL(2,3)",
+    "projective_test": "strictly positive Omega_4 solving Q_3^T Omega_4 = named Omega_3 ray",
+    "programme_adoption": false,
+    "numerical_tolerance": 1e-09
+  },
+  "full_archive_census": {
+    "states_by_stage": {
+      "1": 1,
+      "2": 10,
+      "3": 181,
+      "4": 9304
+    },
+    "GL23_orbits_by_stage": {
+      "1": 1,
+      "2": 3,
+      "3": 19,
+      "4": 354
+    },
+    "events_by_parent_stage": {
+      "1": 10,
+      "2": 271,
+      "3": 14788
+    },
+    "charge_coarse_states_stage4": 4912,
+    "archive_states_stage4": 9304,
+    "charge_states_with_nontrivial_archive_fibers": 630,
+    "maximum_archive_fiber_size_over_one_charge_state": 9,
+    "archive_to_charge_transfer_aggregation_residuals": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+    },
+    "maximum_aggregation_residual": 0.0
+  },
+  "projective_maps": {
+    "stage3_invariant_dimension": 19,
+    "stage4_full_archive_invariant_dimension": 354,
+    "stage4_charge_coarse_invariant_dimension": 226,
+    "full_archive_map_rank": 19,
+    "charge_coarse_map_rank": 19,
+    "full_archive_map_nullity": 335,
+    "charge_coarse_map_nullity": 207,
+    "full_archive_map_relabeling_residual": 5.551115123125783e-17,
+    "charge_coarse_map_relabeling_residual": 6.938893903907228e-17
+  },
+  "named_ray_extensions": {
+    "constant_stage3_ray": {
+      "full_archive_extension": {
+        "feasible": true,
+        "strictly_positive": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "maximum_common_lower_bound": 0.5365726030488807,
+        "equality_residual": 4.440892098500626e-16,
+        "cap_minimum": 0.5365726030488805,
+        "cap_maximum": 89.1430513698147,
+        "cap_max_over_min": 166.13418363757563
+      },
+      "charge_coarse_extension": {
+        "feasible": true,
+        "strictly_positive": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "maximum_common_lower_bound": 0.5365726030488807,
+        "equality_residual": 2.220446049250313e-16,
+        "cap_minimum": 0.5365726030488805,
+        "cap_maximum": 50.58184120623659,
+        "cap_max_over_min": 94.26840080694299
+      },
+      "full_archive_minimum_range_extension": {
+        "feasible": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "equality_residual": 3.3306690738754696e-16,
+        "cap_minimum": 0.53657260304888,
+        "cap_maximum": 0.9143953661227632,
+        "minimum_range": 0.3778227630738832,
+        "cap_max_over_min": 1.7041409884273662
+      },
+      "charge_coarse_minimum_range_extension": {
+        "feasible": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "equality_residual": 4.440892098500626e-16,
+        "cap_minimum": 0.5365726030488803,
+        "cap_maximum": 0.914931512179318,
+        "minimum_range": 0.3783589091304377,
+        "cap_max_over_min": 1.7051401934809
+      },
+      "literal_constant_full_cap_projective_ratio_spread": 1.704140988427363,
+      "literal_constant_coarse_cap_projective_ratio_spread": 1.7041409884273624,
+      "cycle_memory_necessary_for_positive_extension": false
+    },
+    "inverse_potential_stage3_ray": {
+      "full_archive_extension": {
+        "feasible": true,
+        "strictly_positive": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "maximum_common_lower_bound": 0.8692171824785796,
+        "equality_residual": 1.5631940186722204e-13,
+        "cap_minimum": 0.8692171824785796,
+        "cap_maximum": 50859.77860253689,
+        "cap_max_over_min": 58512.164310316366
+      },
+      "charge_coarse_extension": {
+        "feasible": true,
+        "strictly_positive": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "maximum_common_lower_bound": 0.8692171824785796,
+        "equality_residual": 1.4210854715202004e-14,
+        "cap_minimum": 0.8692171824785796,
+        "cap_maximum": 5934.661993720752,
+        "cap_max_over_min": 6827.593970011059
+      },
+      "full_archive_minimum_range_extension": {
+        "feasible": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "equality_residual": 2.842170943040401e-14,
+        "cap_minimum": 0.6793279857692872,
+        "cap_maximum": 43.73938757300135,
+        "minimum_range": 43.06005958723207,
+        "cap_max_over_min": 64.38625890477606
+      },
+      "charge_coarse_minimum_range_extension": {
+        "feasible": true,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "equality_residual": 2.842170943040401e-14,
+        "cap_minimum": 0.6377826921715977,
+        "cap_maximum": 43.73938757300135,
+        "minimum_range": 43.101604880829754,
+        "cap_max_over_min": 68.58039283579855
+      },
+      "literal_constant_full_cap_projective_ratio_spread": 50.3204359677729,
+      "literal_constant_coarse_cap_projective_ratio_spread": 50.3204359677729,
+      "cycle_memory_necessary_for_positive_extension": false
+    }
+  },
+  "named_rule_responses": {
+    "constant_rule_N3": {
+      "row_residual": 3.3306690738754696e-16,
+      "neutral_chain_geometry_profile": [
+        0.0,
+        0.20344916708519253,
+        0.5252852768012173,
+        0.0,
+        0.27126555611359016
+      ],
+      "nonneutral_chain_geometry_profile": [
+        0.0,
+        0.2560097984475078,
+        0.40264380362248176,
+        0.0,
+        0.3413463979300105
+      ],
+      "geometry_response_TV": 0.12264147317873557,
+      "nonneutral_internal_TV_diameter": 2.7755575615628914e-16,
+      "h_times_V_max_over_min": 12.605217426736253
+    },
+    "constant_rule_N4": {
+      "row_residual": 2.9976021664879227e-15,
+      "neutral_chain_geometry_profile": [
+        0.0,
+        0.20744339843200627,
+        0.5208149049279799,
+        0.0,
+        0.2717416966400137
+      ],
+      "nonneutral_chain_geometry_profile": [
+        0.0,
+        0.27678180940026675,
+        0.4066760170593976,
+        0.0,
+        0.3165421735403356
+      ],
+      "geometry_response_TV": 0.11413888786858234,
+      "nonneutral_internal_TV_diameter": 6.38378239159465e-16,
+      "h_times_V_max_over_min": 9.476934546314334
+    },
+    "inverse_potential_rule_N3": {
+      "row_residual": 8.881784197001252e-16,
+      "neutral_chain_geometry_profile": [
+        0.0,
+        0.3172245483730827,
+        0.25980938712947377,
+        0.0,
+        0.4229660644974435
+      ],
+      "nonneutral_chain_geometry_profile": [
+        0.0,
+        0.3172245483730827,
+        0.25980938712947377,
+        0.0,
+        0.42296606449744356
+      ],
+      "geometry_response_TV": 2.7755575615628914e-17,
+      "nonneutral_internal_TV_diameter": 1.3877787807814457e-16,
+      "h_times_V_max_over_min": 1.0000000000000002
+    },
+    "inverse_potential_rule_N4": {
+      "row_residual": 2.886579864025407e-15,
+      "neutral_chain_geometry_profile": [
+        0.0,
+        0.3318802315173734,
+        0.3112775796545893,
+        0.0,
+        0.35684218882803753
+      ],
+      "nonneutral_chain_geometry_profile": [
+        0.0,
+        0.3318802315173732,
+        0.3112775796545892,
+        0.0,
+        0.3568421888280375
+      ],
+      "geometry_response_TV": 1.6653345369377348e-16,
+      "nonneutral_internal_TV_diameter": 3.885780586188048e-16,
+      "h_times_V_max_over_min": 1.0000000000000007
+    }
+  },
+  "normalization_and_DGC": {
+    "maximum_completed_row_normalization_residual": 2.9976021664879227e-15,
+    "history_identity": "product P = product Q times Omega(final)/h_1(root)",
+    "DGC_status": "analytic for each covariant cap because raw history weights and the explicit archive cap are final-state functions"
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: named-ray extension is a finite nonnegative linear feasibility problem",
+    "observable_well_defined": "CLEAN: the entire Hasse-edge archive is retained through the diamond",
+    "smuggled_assumptions": "CLEAN: both named rays and all extension caps remain boundary choices",
+    "algorithm_artifact": "CLEAN: exhaustive state/event census and deterministic HiGHS LP",
+    "effect_size": "CLEAN: positivity margin, extension residual, ranks, and geometry TV",
+    "simplest_alternative": "CLEAN: any successful nonuniform extension is classified as boundary tuning, not a derived mechanism",
+    "falsifiability": "CLEAN: infeasibility would kill the named ray; forced coarse factorization would kill cycle-memory necessity"
+  },
+  "decision": {
+    "constant_stage3_ray_has_strict_positive_full_archive_extension": true,
+    "constant_stage3_ray_has_strict_positive_charge_coarse_extension": true,
+    "inverse_potential_stage3_ray_has_strict_positive_full_archive_extension": true,
+    "cycle_memory_is_necessary_to_extend_constant_ray": false,
+    "constant_terminal_rule_is_horizon_independent_N3_to_N4": false,
+    "existing_law_selects_an_extension": false,
+    "projective_nonfactorizing_state_status": "extendable_but_boundary-selected",
+    "programme_status_changed": false
+  },
+  "interpretation": "The first cycle-bearing full archive decides whether the exact stage-3 responsive state is merely finite-horizon or lies on a positive projective ray.  A successful extension establishes state-level consistency for one more horizon, but does not select the extension or turn it into a law.  Comparing the full and charge-coarse extension cones determines whether hidden cycle memory is already load-bearing for that consistency."
+}

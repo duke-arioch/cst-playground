@@ -1,0 +1,295 @@
+{
+  "title": "Full-core coherent GL(2,3) covariance obstruction gate",
+  "status": "exact finite representation obstruction; C57 premise flagged",
+  "candidate": {
+    "scalar_character_set": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "tensor_character_count": 16,
+    "ambient_dual_dimension": 6,
+    "character_span_rank": 6,
+    "interpretation": "C x C is faithful as an Abelian holonomy representation but chooses two coordinate axes and scalar branch simplices inside the F3^2 decoration."
+  },
+  "covariance_audit": {
+    "group": "GL(2,3) acting contragrediently on the two decoration components",
+    "group_order": 48,
+    "projective_stabilizer_order": 2,
+    "passing_matrices": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "passing_shifts": [
+      [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "failing_matrices": 46,
+    "best_overlap_histogram": {
+      "3": 4,
+      "4": 18,
+      "5": 8,
+      "7": 12,
+      "8": 4,
+      "16": 2
+    },
+    "elementary_shear_control": {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "dual_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "passes": false,
+      "exact_shifts": [],
+      "best_overlap": 7,
+      "best_overlap_fraction": "7/16",
+      "best_shifts": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      ]
+    },
+    "single_component_negation_control": {
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "dual_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "passes": false,
+      "exact_shifts": [],
+      "best_overlap": 8,
+      "best_overlap_fraction": "8/16",
+      "best_shifts": [
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "proof": "Distinct Abelian characters have one-dimensional weight spaces. Any projective unitary intertwiner must therefore permute the transformed weights into one common translate of the original weight set. Because transformed zero forces the translate to be the negative of an original weight, the 16 tested shifts are exhaustive for each GL2 matrix."
+  },
+  "consequence_for_C57": {
+    "retained": "the S4 and strict-refoliation classification is valid for a supplied decoration-component frame",
+    "withdrawn": "the description of M4 tensor M4 or its four-sector center as an intrinsic full-F3^2 coherent carrier/interface",
+    "not_implied": "no-go for all GL2-covariant coherent carriers; the regular 729-character carrier is an immediate existence upper bound",
+    "next_design_problem": "resolved subsequently by D55/C58: intrinsic minimum 24, frame-preserving minimum 241"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "For an Abelian holonomy representation with distinct one-dimensional weights, covariance is exactly projective closure of the character set; all 48 finite cases are checked symbolically."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Projective character-set closure is invariant under carrier basis changes and common character translations, so the obstruction is not a coordinate residual."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "FLAG",
+      "note": "C57 promoted the coordinate tensor split of F3^2 to a candidate full-core carrier. Full decoration-basis covariance rejects that promotion; C57 survives only relative to a chosen internal frame."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "The result is an exact weight-multiplicity obstruction, independent of outcome ordering, numerical diagonalization, Kraus choice, or tolerance."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "This is not a small defect: 46 of 48 internal chart changes have no projective intertwiner at all."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The failure is attributed to a preferred component frame in C x C, not to deep quantum-gravity dynamics or failure of coherent archives generally."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "One projective translate closing the character set for the displayed shear, or any stabilizer larger than {identity,exchange}, would falsify the obstruction."
+    }
+  ],
+  "decisions": {
+    "GL2_has_48_elements": true,
+    "tensor_candidate_has_16_distinct_one_dimensional_weights": true,
+    "tensor_candidate_character_span_is_faithful_rank_six": true,
+    "only_identity_and_component_exchange_close_projectively": true,
+    "all_other_46_internal_basis_changes_fail": true,
+    "elementary_shear_fails": true,
+    "single_component_negation_fails": true,
+    "C57_tensor_square_is_an_intrinsic_full_core_carrier": false,
+    "C57_center_quotient_is_GL2_canonical": false,
+    "the_failure_proves_no_GL2_covariant_coherent_carrier_exists": false
+  },
+  "all_tests_pass": true
+}

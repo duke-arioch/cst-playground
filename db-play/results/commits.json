@@ -1,0 +1,151 @@
+{
+ "db": "commits.db",
+ "schema": "authors(12 rows) fks: -\ncommits(900 rows) ts=ts fks: author_id->authors.id\ncommit_parents(982 rows) [junction] fks: parent_id->commits.id, child_id->commits.id",
+ "tau": 0.0,
+ "max_hops": 3,
+ "nodes": 912,
+ "edges": 1882,
+ "collapsed_junctions": [
+  "commit_parents"
+ ],
+ "events": 900,
+ "reference_graph": {
+  "n": 912,
+  "edges": 1882,
+  "components": 1,
+  "giant": 912,
+  "diameter": 5,
+  "mean_distance": 3.7883976543994455,
+  "deg_mean": 4.12719298245614,
+  "deg_cv": 2.0098924613089233,
+  "d_growth": 3.674304901547754,
+  "d_growth_iqr": 0.22327394923433808,
+  "growth_radii": 3,
+  "d_spectral_peak": 5.978585908272166,
+  "d_spectral": 3.618959811344978,
+  "spectral_plateau_decades": 0.4042327064252489,
+  "orc_mean": -0.8215441445845628,
+  "orc_std": 0.4612248995722166,
+  "orc_hist": [
+   56,
+   59,
+   18,
+   4,
+   8,
+   5,
+   0
+  ],
+  "forman_mean": -37.59936238044634,
+  "link_profile": {
+   "1": {
+    "other": 0.823,
+    "S0": 0.163,
+    "ball": 0.007,
+    "too_big": 0.007
+   },
+   "2": {
+    "too_big": 1.0
+   }
+  },
+  "verdict": "no growth regime (diameter 5, small-world); no spectral plateau (peak 6.0, expander-like); Ollivier-Ricci=-0.82; vertex links do not look like spheres -> not locally manifold"
+ },
+ "influence_causet": {
+  "n": 900,
+  "relations": 393152,
+  "ordering_fraction": 0.9718254851069089,
+  "d_mm_global": 1.0461851146921088,
+  "links": 1509,
+  "link_fraction": 0.0038382101579033045,
+  "height": 269,
+  "width_proxy": 3.345724907063197,
+  "d_mm": 1.144696428452912,
+  "d_mm_iqr": 0.20483463027716375,
+  "d_midpoint": 1.0957211654303693,
+  "interval_min_size": 16,
+  "intervals_sampled": 300,
+  "interval_size_median": 266.5,
+  "d_chain": 1.354552063745852,
+  "chain_slope": 0.7382514314249534,
+  "chain_intervals": 290,
+  "dimension_flow": [
+   {
+    "size": "6-12",
+    "d_mm": 1.0756884925054788,
+    "count": 9353
+   },
+   {
+    "size": "12-24",
+    "d_mm": 1.5333143931725424,
+    "count": 12571
+   },
+   {
+    "size": "24-48",
+    "d_mm": 1.5971154264480718,
+    "count": 20374
+   },
+   {
+    "size": "48-96",
+    "d_mm": 1.449886536085062,
+    "count": 38461
+   },
+   {
+    "size": "96-192",
+    "d_mm": 1.2474545405321948,
+    "count": 70404
+   },
+   {
+    "size": "192-400",
+    "d_mm": 1.1434167880863844,
+    "count": 120877
+   },
+   {
+    "size": "400-1000",
+    "d_mm": 1.0723859094639123,
+    "count": 113169
+   }
+  ],
+  "d_mm_plateau": 1.1079013487751483,
+  "N_k": [
+   1509,
+   2030,
+   2261,
+   2143
+  ],
+  "S_BD_2d": 2960,
+  "S_BD_4d": -2238.8336249038252,
+  "S_BD_2d_per_N": 3.2888888888888888,
+  "S_BD_4d_per_N": -2.4875929165598056,
+  "verdict": "d_MM=1.14 (iqr 0.20); d_midpoint=1.10; d_chain=1.35; height=269, links/relations=0.004; d_MM plateaus at 1.11 [6-12:1.08 12-24:1.53 24-48:1.60 48-96:1.45 96-192:1.25 192-400:1.14 400-1000:1.07] and midpoint/chain agree -> consistent with a 1.1-dim manifold-like order"
+ },
+ "hasse_graph": {
+  "n": 900,
+  "edges": 1509,
+  "components": 1,
+  "giant": 900,
+  "diameter": 68,
+  "mean_distance": 23.719401804474106,
+  "deg_mean": 3.3533333333333335,
+  "deg_cv": 0.22833415264337936,
+  "d_growth": 1.7438652506484895,
+  "d_growth_iqr": 0.16631354225246864,
+  "growth_radii": 10,
+  "d_spectral_peak": 2.6294725212226275,
+  "d_spectral": 0.8431391560116639,
+  "spectral_plateau_decades": 1.3841931647900623,
+  "forman_mean": -3.0563286944996686,
+  "link_profile": {
+   "1": {
+    "other": 0.86,
+    "S0": 0.133,
+    "ball": 0.007
+   },
+   "2": {
+    "other": 0.353,
+    "S1": 0.327,
+    "ball": 0.32
+   }
+  },
+  "verdict": "d_growth=1.74 (iqr 0.17, 10 radii); d_spectral=0.84 (plateau 1.4 decades); vertex links do not look like spheres -> not locally manifold"
+ },
+ "clouds": {}
+}

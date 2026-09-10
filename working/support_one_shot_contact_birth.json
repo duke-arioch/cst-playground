@@ -1,0 +1,99 @@
+{
+  "status": "Positive complete one-shot contact generation from a marked pre-birth boundary; not recurrent",
+  "all_checks_pass": true,
+  "checks": {
+    "pending_certificate_and_direct_sources_preserved": true,
+    "native_charge_record_and_positive_root_audit": true,
+    "unique_prebirth_scalar_row_symbolic": true,
+    "matching_suppression_must_agree_across_balanced_outcomes": true,
+    "source_shift_is_exact_transfer_not_extra_activity": true,
+    "eventual_contact_probability_symbolic": true,
+    "full_source_and_successor_square_audits": true,
+    "p_zero_recovers_old_source_row": true,
+    "exact_positive_prebirth_row": true,
+    "Ki_release_joins_identical_complete_continuation": true,
+    "F_release_joins_identical_complete_continuation": true,
+    "new_contact_inputs_descend_from_trigger": true,
+    "old_cross_contacts_zero_at_prebirth_boundary": true,
+    "genuine_context_birth_on_Ki_branch": true,
+    "positive_full_record_birth_then_cross_contact": true,
+    "full_positive_root_columns_for_both_activation_squares": true,
+    "F_only_activation_normalized_scalar_row_fails_operator_identity": true,
+    "unchanged_prebirth_source_countercontrol_rejected": true,
+    "resolved_rule_is_exactly_inherited_continuation": true
+  },
+  "counts": {
+    "positive_edges": 489,
+    "balanced_active_pairs": 105,
+    "zero_squares": 7160,
+    "native_squares": 7722,
+    "positive_squares": 562,
+    "fixtures": 117
+  },
+  "direct_columns": {
+    "Ki": {
+      "columns": 729,
+      "entries": 6561
+    },
+    "F": {
+      "columns": 729,
+      "entries": 6561
+    }
+  },
+  "diagnostic": {
+    "a": "1/3",
+    "b": "2/3",
+    "p": "1/2",
+    "theta": "1/2",
+    "source": {
+      "S_A": "1/5",
+      "Ki_C": "8/15",
+      "F_C": "4/15"
+    },
+    "square_products": {
+      "Ki": "4/45",
+      "F": "2/45"
+    },
+    "eventual_cross_contact_probability": "2/5",
+    "neutral_birth_contact_history_probability": "5/54"
+  },
+  "formulas": {
+    "M": "a+b",
+    "denominator": "M-a*p",
+    "S_A": "M*a*(1-p)/(M-a*p)",
+    "Ki_C": "2*M*b/[3*(M-a*p)]",
+    "F_C": "M*b/[3*(M-a*p)]",
+    "transferred_activity": "a*b*p/(M-a*p)",
+    "eventual_contact": "b*p/(M-a*p)"
+  },
+  "negative_controls": {
+    "frozen_source_products": [
+      "1/27",
+      "2/27"
+    ],
+    "F_only_operator_defect": "M_C/18"
+  },
+  "proof_obligations": {
+    "armed": "One marked singleton plus an incomparable paired context; local aggregate M*I.",
+    "resolved": "Exactly the certified pending-matching continuation, including ordinary remote contexts.",
+    "joins": "Every armed local release/birth square reaches identical empty posterior and ordinary contexts.",
+    "remote": "Disjoint ordinary events preserve the mark, budgets and local rows; after activation they preserve the new pending edges.",
+    "lifetime": "The mark resolves almost surely with local selection probability M; at most one pending cross-contact follows."
+  },
+  "scope": [
+    "Initial marked motif, p, and child-choice prior theta are supplied, not derived.",
+    "New contact uses a newly created input version; untouched-input contact is not switched on.",
+    "No physical matching register, measurement, arbitrary phase, or old-record deletion.",
+    "Full finite-history completion rests on local joins and the inherited all-length continuation, not depth extrapolation.",
+    "No seed-to-marked-boundary preparation law or autonomous rearming rule.",
+    "May be described as a prearranged contingent opportunity; not unbounded contact supply or emergent geometry.",
+    "No modification of the atomic runnable baseline."
+  ],
+  "source_sha256": {
+    "support_one_shot_contact_birth.py": "14a51c237f7bd792a4f10a5727a3779d4f11dfde1018c3c4584409c2857cca46",
+    "support_joint_pending_contact.py": "ecf79afb4894b9eb669cd0f9dbadfeb8c9c8154a1bceb03f7743eae56d96b49a",
+    "support_joint_pending_contact.json": "d29024c554cf4daffecf1d909535eddddf928a73b203351a508a5610c4b125ae",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

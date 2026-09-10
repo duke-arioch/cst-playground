@@ -1,0 +1,950 @@
+{
+  "experiment": "theta incidence modular nonsplitting classification",
+  "scope": {
+    "prime_fields": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "valences": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "case_count": 32,
+    "programme_adoption": false
+  },
+  "theorem_formulas": {
+    "incidence_kernel": "K_m={(x,-x): sum x=0}=augmentation A_m",
+    "radical_odd": "dim(K intersect Im B^T)=1 iff p divides m, else 0",
+    "radical_characteristic_two": "K is contained in Im B^T",
+    "path_rank_odd": "m-2 if p divides m, else m-1",
+    "path_rank_characteristic_two": "0",
+    "equivariant_retraction": "exists iff p does not divide m; count p"
+  },
+  "classification_rows": [
+    {
+      "prime": 2,
+      "valence": 2,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 3,
+      "kernel_dimension": 1,
+      "self_duality_radical_dimension": 1,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 1,
+      "path_difference_fibre_size": 2,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 0,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 3,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 4,
+      "kernel_dimension": 2,
+      "self_duality_radical_dimension": 2,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 2,
+      "path_difference_fibre_size": 4,
+      "equivariant_retraction_count": 2,
+      "automorphic_top_modular_quotient_dimension": 2,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 4,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 5,
+      "kernel_dimension": 3,
+      "self_duality_radical_dimension": 3,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 3,
+      "path_difference_fibre_size": 8,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 2,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 5,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 6,
+      "kernel_dimension": 4,
+      "self_duality_radical_dimension": 4,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 4,
+      "path_difference_fibre_size": 16,
+      "equivariant_retraction_count": 2,
+      "automorphic_top_modular_quotient_dimension": 4,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 6,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 7,
+      "kernel_dimension": 5,
+      "self_duality_radical_dimension": 5,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 5,
+      "path_difference_fibre_size": 32,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 4,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 7,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 8,
+      "kernel_dimension": 6,
+      "self_duality_radical_dimension": 6,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 6,
+      "path_difference_fibre_size": 64,
+      "equivariant_retraction_count": 2,
+      "automorphic_top_modular_quotient_dimension": 6,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 8,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 9,
+      "kernel_dimension": 7,
+      "self_duality_radical_dimension": 7,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 7,
+      "path_difference_fibre_size": 128,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 6,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 2,
+      "valence": 9,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 10,
+      "kernel_dimension": 8,
+      "self_duality_radical_dimension": 8,
+      "path_difference_rank_on_kernel": 0,
+      "path_difference_hidden_dimension": 8,
+      "path_difference_fibre_size": 256,
+      "equivariant_retraction_count": 2,
+      "automorphic_top_modular_quotient_dimension": 8,
+      "path_read_realizes_modular_quotient": false,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 2,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 3,
+      "kernel_dimension": 1,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 1,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 3,
+      "automorphic_top_modular_quotient_dimension": 1,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 3,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 4,
+      "kernel_dimension": 2,
+      "self_duality_radical_dimension": 1,
+      "path_difference_rank_on_kernel": 1,
+      "path_difference_hidden_dimension": 1,
+      "path_difference_fibre_size": 3,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 1,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 4,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 5,
+      "kernel_dimension": 3,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 3,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 3,
+      "automorphic_top_modular_quotient_dimension": 3,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 5,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 6,
+      "kernel_dimension": 4,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 4,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 3,
+      "automorphic_top_modular_quotient_dimension": 4,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 6,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 7,
+      "kernel_dimension": 5,
+      "self_duality_radical_dimension": 1,
+      "path_difference_rank_on_kernel": 4,
+      "path_difference_hidden_dimension": 1,
+      "path_difference_fibre_size": 3,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 4,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 7,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 8,
+      "kernel_dimension": 6,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 6,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 3,
+      "automorphic_top_modular_quotient_dimension": 6,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 8,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 9,
+      "kernel_dimension": 7,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 7,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 3,
+      "automorphic_top_modular_quotient_dimension": 7,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 3,
+      "valence": 9,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 10,
+      "kernel_dimension": 8,
+      "self_duality_radical_dimension": 1,
+      "path_difference_rank_on_kernel": 7,
+      "path_difference_hidden_dimension": 1,
+      "path_difference_fibre_size": 3,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 7,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 2,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 3,
+      "kernel_dimension": 1,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 1,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 1,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 3,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 4,
+      "kernel_dimension": 2,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 2,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 2,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 4,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 5,
+      "kernel_dimension": 3,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 3,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 3,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 5,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 6,
+      "kernel_dimension": 4,
+      "self_duality_radical_dimension": 1,
+      "path_difference_rank_on_kernel": 3,
+      "path_difference_hidden_dimension": 1,
+      "path_difference_fibre_size": 5,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 3,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 6,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 7,
+      "kernel_dimension": 5,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 5,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 5,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 7,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 8,
+      "kernel_dimension": 6,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 6,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 6,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 8,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 9,
+      "kernel_dimension": 7,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 7,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 7,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 5,
+      "valence": 9,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 10,
+      "kernel_dimension": 8,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 8,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 5,
+      "automorphic_top_modular_quotient_dimension": 8,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 2,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 3,
+      "kernel_dimension": 1,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 1,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 1,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 3,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 4,
+      "kernel_dimension": 2,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 2,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 2,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 4,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 5,
+      "kernel_dimension": 3,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 3,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 3,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 5,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 6,
+      "kernel_dimension": 4,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 4,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 4,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 6,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 7,
+      "kernel_dimension": 5,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 5,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 5,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 7,
+      "characteristic_divides_valence": true,
+      "incidence_rank": 8,
+      "kernel_dimension": 6,
+      "self_duality_radical_dimension": 1,
+      "path_difference_rank_on_kernel": 5,
+      "path_difference_hidden_dimension": 1,
+      "path_difference_fibre_size": 7,
+      "equivariant_retraction_count": 0,
+      "automorphic_top_modular_quotient_dimension": 5,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 8,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 9,
+      "kernel_dimension": 7,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 7,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 7,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    },
+    {
+      "prime": 7,
+      "valence": 9,
+      "characteristic_divides_valence": false,
+      "incidence_rank": 10,
+      "kernel_dimension": 8,
+      "self_duality_radical_dimension": 0,
+      "path_difference_rank_on_kernel": 8,
+      "path_difference_hidden_dimension": 0,
+      "path_difference_fibre_size": 1,
+      "equivariant_retraction_count": 7,
+      "automorphic_top_modular_quotient_dimension": 8,
+      "path_read_realizes_modular_quotient": true,
+      "checks": {
+        "kernel_dimension": true,
+        "radical_dimension": true,
+        "path_rank": true,
+        "equivariant_retractions": true,
+        "splitting_iff_characteristic_not_divide_valence": true
+      }
+    }
+  ],
+  "classification_failures": [],
+  "old_automorphic_top_cross_certificate": {
+    "rows": [
+      {
+        "prime": 2,
+        "valence": 3,
+        "theta_kernel_dimension": 2,
+        "theta_radical_dimension": 2,
+        "theta_path_image_dimension": 0,
+        "old_augmentation_quotient_dimension": 2,
+        "old_Weyl_label_count": 16,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 3,
+        "valence": 3,
+        "theta_kernel_dimension": 2,
+        "theta_radical_dimension": 1,
+        "theta_path_image_dimension": 1,
+        "old_augmentation_quotient_dimension": 1,
+        "old_Weyl_label_count": 9,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 5,
+        "valence": 3,
+        "theta_kernel_dimension": 2,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 2,
+        "old_augmentation_quotient_dimension": 2,
+        "old_Weyl_label_count": 625,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 7,
+        "valence": 3,
+        "theta_kernel_dimension": 2,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 2,
+        "old_augmentation_quotient_dimension": 2,
+        "old_Weyl_label_count": 2401,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 2,
+        "valence": 4,
+        "theta_kernel_dimension": 3,
+        "theta_radical_dimension": 3,
+        "theta_path_image_dimension": 0,
+        "old_augmentation_quotient_dimension": 2,
+        "old_Weyl_label_count": 16,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 3,
+        "valence": 4,
+        "theta_kernel_dimension": 3,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 3,
+        "old_augmentation_quotient_dimension": 3,
+        "old_Weyl_label_count": 729,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 5,
+        "valence": 4,
+        "theta_kernel_dimension": 3,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 3,
+        "old_augmentation_quotient_dimension": 3,
+        "old_Weyl_label_count": 15625,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 7,
+        "valence": 4,
+        "theta_kernel_dimension": 3,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 3,
+        "old_augmentation_quotient_dimension": 3,
+        "old_Weyl_label_count": 117649,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 2,
+        "valence": 5,
+        "theta_kernel_dimension": 4,
+        "theta_radical_dimension": 4,
+        "theta_path_image_dimension": 0,
+        "old_augmentation_quotient_dimension": 4,
+        "old_Weyl_label_count": 256,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 3,
+        "valence": 5,
+        "theta_kernel_dimension": 4,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 4,
+        "old_augmentation_quotient_dimension": 4,
+        "old_Weyl_label_count": 6561,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 5,
+        "valence": 5,
+        "theta_kernel_dimension": 4,
+        "theta_radical_dimension": 1,
+        "theta_path_image_dimension": 3,
+        "old_augmentation_quotient_dimension": 3,
+        "old_Weyl_label_count": 15625,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      },
+      {
+        "prime": 7,
+        "valence": 5,
+        "theta_kernel_dimension": 4,
+        "theta_radical_dimension": 0,
+        "theta_path_image_dimension": 4,
+        "old_augmentation_quotient_dimension": 4,
+        "old_Weyl_label_count": 5764801,
+        "checks": {
+          "diagonal_mode_match": true,
+          "quotient_dimension_match": true,
+          "Weyl_count_match": true,
+          "odd_characteristic_path_image_match": true
+        }
+      }
+    ],
+    "failures": []
+  },
+  "previous_theta_gate_cross_certificate": {
+    "rows": [
+      {
+        "valence": 2,
+        "checks": {
+          "radical_dimension": true,
+          "retraction_count": true,
+          "coordinate_fibre_size": true
+        }
+      },
+      {
+        "valence": 3,
+        "checks": {
+          "radical_dimension": true,
+          "retraction_count": true,
+          "coordinate_fibre_size": true
+        }
+      },
+      {
+        "valence": 4,
+        "checks": {
+          "radical_dimension": true,
+          "retraction_count": true,
+          "coordinate_fibre_size": true
+        }
+      }
+    ],
+    "failures": []
+  },
+  "m3_p3_identification": {
+    "scalar_module": "theta ker(B) is automorphic-top A3",
+    "scalar_diagonal_mode": "uniform alternating theta flow is <1>",
+    "scalar_path_image": "A3/<1>, dimension 1",
+    "full_F3_squared_closed_state_count": 81,
+    "full_F3_squared_quotient_label_count": 9,
+    "full_F3_squared_provenance_fibre_size": 9,
+    "counts_match_Hesse_descent": true
+  },
+  "decision": {
+    "all_32_modular_linear_algebra_cases_match_theorem": true,
+    "equivariant_incidence_extension_splits_iff_p_not_divide_m": true,
+    "odd_characteristic_path_read_loses_exactly_diagonal_mode_on_modular_locus": true,
+    "characteristic_two_has_separate_orientation_collapse": true,
+    "theta_obstruction_matches_earlier_automorphic_top_module": true,
+    "theta_classification_reproduces_previous_finite_gate": true,
+    "m3_p3_full_F3_squared_archive_is_81_to_9_with_9_state_provenance_fibres": true,
+    "passive_heat_preparation_derives_Hesse_fibre_coherence": false,
+    "new_independent_primitive_mode_discovered": false,
+    "programme_adoption": false
+  },
+  "premortem": {
+    "analytic_first": "CLEAN: theorem solved before 32-case exact census",
+    "observable": "CLEAN: full kernel, radical, quotient image and provenance fibre are kept distinct",
+    "smuggled_assumption": "CLEAN: no complement is chosen on a nonsplit modular locus",
+    "physical_vs_algorithmic": "CLEAN: invariant dimensions and retractions are basis-independent",
+    "effect_size": "CLEAN: exact dimensions and finite fibre cardinalities",
+    "simplest_alternative": "CLEAN: this is the known augmentation-module resonance in a new edge-incidence presentation, not a new particle or force",
+    "falsifier": "CLEAN: any rank, radical, splitting or cross-certificate mismatch would reject the classification"
+  }
+}

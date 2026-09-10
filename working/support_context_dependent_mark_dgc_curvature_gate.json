@@ -1,0 +1,212 @@
+{
+  "experiment": "actual conditional mark-law two-birth DGC curvature gate",
+  "scope": {
+    "tested_configuration": "two spacelike births with marks phi,psi from one shared charged predecessor q",
+    "source_mark_law": "chain_cp_archive_bridge_gate.json",
+    "group": "Z3xZ3",
+    "group_elements": [
+      {
+        "index": 0,
+        "element": [
+          0,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "element": [
+          0,
+          1
+        ]
+      },
+      {
+        "index": 2,
+        "element": [
+          0,
+          2
+        ]
+      },
+      {
+        "index": 3,
+        "element": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 4,
+        "element": [
+          1,
+          1
+        ]
+      },
+      {
+        "index": 5,
+        "element": [
+          1,
+          2
+        ]
+      },
+      {
+        "index": 6,
+        "element": [
+          2,
+          0
+        ]
+      },
+      {
+        "index": 7,
+        "element": [
+          2,
+          1
+        ]
+      },
+      {
+        "index": 8,
+        "element": [
+          2,
+          2
+        ]
+      }
+    ],
+    "conditional_law_shape": [
+      9,
+      9
+    ],
+    "full_support": true,
+    "row_sum_residual": 2.220446049250313e-16,
+    "numerical_tolerance": 1e-10,
+    "certificate_kind": "deterministic exhaustive finite evaluation of the fixed floating-point analytic kernel; not a symbolic exact proof"
+  },
+  "direct_symmetric_D41_join": {
+    "condition": "A(q;phi,psi)=B(q;phi,psi) for every triple",
+    "triples_tested": 729,
+    "offdiagonal_triples_tested": 648,
+    "nonflat_triples": 144,
+    "nonflat_offdiagonal_triples": 144,
+    "maximum_absolute_log_curvature": 0.49568872871033043,
+    "maximum_symmetric_relative_residual": 0.48578253130833304,
+    "worst_witness": {
+      "q": {
+        "index": 1,
+        "element": [
+          0,
+          1
+        ]
+      },
+      "phi": {
+        "index": 8,
+        "element": [
+          2,
+          2
+        ]
+      },
+      "psi": {
+        "index": 2,
+        "element": [
+          0,
+          2
+        ]
+      },
+      "forward_weight_A": 0.0018518847088463098,
+      "reverse_weight_B": 0.0030401066916924736,
+      "log_curvature_log_A_over_B": -0.49568872871033043,
+      "ratio_B_over_A": 1.6416284864657715,
+      "symmetric_relative_residual": 0.48578253130833304
+    },
+    "pass": false
+  },
+  "raw_source_transfer_control": {
+    "source_profile_reconstruction_residual": 1.1102230246251565e-16,
+    "row_partition_values_Z_q": [
+      1.161935291566435,
+      1.9074660740653708,
+      1.907466074065371,
+      1.907466074065371,
+      1.907466074065371,
+      1.907466074065371,
+      1.9074660740653708,
+      1.907466074065371,
+      1.907466074065371
+    ],
+    "row_partition_max_over_min": 1.641628486465771,
+    "raw_complex_amplitude_two_birth_residual": 5.551115123125783e-17,
+    "raw_positive_weight_two_birth_residual": 1.3877787807814457e-17,
+    "normalization_identity": "log(A/B)=log[Z(q+psi)/Z(q+phi)] because the raw two-step products commute",
+    "normalization_identity_residual": 1.4988010832439613e-15,
+    "all_depth_mark_sequence_factorization": "For marks phi_1,...,phi_n, product_i W(q+s_{i-1},phi_i) = [product_i af(phi_i)cf(phi_i)] cf(q+sum_i phi_i)/cf(q).",
+    "all_depth_mark_permutation_flatness_is_analytic": true,
+    "all_depth_scope_caveat": "This proves permutation-flatness of the raw mark-transfer factor only, not normalization or full DGC of the combined geometry-growth law.",
+    "raw_transfer_is_two_birth_flat": true,
+    "interpretation": "The curvature is introduced entirely by separately normalizing the conditional mark distribution in each charge context.  The existing unnormalized decorated event amplitude is a flat multiplicative coboundary on this square."
+  },
+  "fixed_endpoint_only_compensation": {
+    "condition": "B/A is independent of q for every ordered pair (phi,psi); the endpoint kernel may be asymmetric",
+    "ordered_pairs_tested": 81,
+    "offdiagonal_ordered_pairs_tested": 72,
+    "context_dependent_pairs": 72,
+    "context_dependent_offdiagonal_pairs": 72,
+    "maximum_log_ratio_spread_across_q": 0.9913774574206606,
+    "maximum_ratio_range_factor_across_q": 2.6949440875759,
+    "worst_pair": {
+      "phi": {
+        "index": 2,
+        "element": [
+          0,
+          2
+        ]
+      },
+      "psi": {
+        "index": 5,
+        "element": [
+          1,
+          2
+        ]
+      },
+      "log_B_over_A_by_q": [
+        -0.0,
+        -0.4956887287103302,
+        -0.0,
+        -0.0,
+        -2.2204460492503128e-16,
+        -0.0,
+        -0.0,
+        0.49568872871033043,
+        -0.0
+      ],
+      "log_ratio_spread": 0.9913774574206606,
+      "ratio_range_factor": 2.6949440875759
+    },
+    "pass": false
+  },
+  "context_dependent_control_not_adopted": {
+    "construction": "n_q(phi,psi)=B/(A+B), with reversed endpoint order n_q(psi,phi)=A/(A+B)",
+    "minimum_n": 0.37855436717291674,
+    "maximum_n": 0.6214456328270832,
+    "maximum_deviation_from_one_half": 0.12144563282708326,
+    "equalized_path_weight_residual": 6.938893903907228e-18,
+    "local_two_birth_identity_pass": true,
+    "nonuniqueness": "For any common path mass 0<W<=min(A,B), choosing n_forward=W/A and n_reverse=W/B also works.  The data do not select a compensator.",
+    "status": "algebraic witness only: it has not passed normalization, Bell causality, covariance on general causets, or all-depth DGC"
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN: the finite curvature identity is specified before evaluation",
+    "observable_matches_claim": "CLEAN: complete normalized two-path weights are compared",
+    "assumptions_explicit": "CLEAN: symmetric, fixed asymmetric, and q-dependent endpoint rules are tested and reported separately",
+    "algorithm_dependence": "CLEAN: no optimization, sampling, or initialization",
+    "effect_size": "CLEAN: log curvature, relative residual, and ratio spread are reported",
+    "simplest_alternative": "CLEAN: the raw source transfer is tested and found flat, and a local q-dependent control prevents a false impossibility claim",
+    "falsifiability": "CLEAN: A=B would pass the direct join; q-independent B/A would pass fixed endpoint compensation"
+  },
+  "decision": {
+    "actual_mark_law_is_two_birth_flat": false,
+    "existing_symmetric_D41_kernel_can_be_reused_unchanged": false,
+    "any_fixed_endpoint_only_kernel_can_compensate": false,
+    "raw_existing_event_amplitude_is_two_birth_flat": true,
+    "conditional_curvature_is_entirely_row_normalization": true,
+    "a_local_q_dependent_compensator_exists": true,
+    "context_dependent_compensator_is_derived_or_selected": false,
+    "programme_status_changed": false
+  },
+  "interpretation": "The normalized conditional incidence-mark law has nonzero two-birth curvature.  A symmetric D41 endpoint factor cancels, and no fixed endpoint-only kernel repairs the charge-dependent ratio.  However, the underlying existing event amplitude is two-birth flat: its charge-potential ratios telescope.  Thus the obstruction belongs to the attempted split into a separately normalized type state, not to the raw decorated dynamics.  A valid join would need joint normalization on geometry plus archive context; that construction remains open."
+}

@@ -1,0 +1,109 @@
+{
+  "status": "fixed local normalized weights rejected; finite-horizon continuation control passes but is not projectively consistent",
+  "checks": {
+    "root_and_successor_menu_counts_match_analytic_witness": true,
+    "split_transport_denominator_difference_is_T_plus_S_plus_Kc": true,
+    "uniform_split_transport_paths_are_1_over_35_and_1_over_20": true,
+    "comparable_transport_denominator_difference_is_Ki_plus_F": true,
+    "all_censused_births_preserve_old_hasse_edges_and_exact_parents": true,
+    "live_count_changes_only_by_priced_split_and_fusion": true,
+    "disjoint_squares_have_same_marked_endpoint_after_newborn_swap": true,
+    "finite_horizon_rows_normalize_exactly": true,
+    "finite_horizon_every_enabled_operation_has_positive_probability": true,
+    "finite_horizon_independent_probability_squares_match_exactly": true,
+    "locally_normalized_control_fails_in_both_weight_families": true,
+    "full_path_probabilities_telescope_and_sum_to_one": true,
+    "two_birth_corrected_witness_has_equal_paths_1_over_27": true,
+    "flat_terminal_horizon_family_is_not_projectively_consistent": true,
+    "transport_only_control_has_no_normalization_square_obstruction": true,
+    "upstream_composition_and_menu_certificates_pass": true
+  },
+  "all_checks_pass": true,
+  "weight_kind_order": [
+    "T",
+    "S",
+    "Kc",
+    "Ki",
+    "F"
+  ],
+  "history_counts_by_birth_depth": [
+    1,
+    5,
+    27,
+    215,
+    2345
+  ],
+  "local_split_transport_path_probabilities": [
+    "1/35",
+    "1/20"
+  ],
+  "finite_two_birth_path_probabilities": [
+    "1/27",
+    "1/27"
+  ],
+  "finite_horizon_tests": {
+    "(1, 1, 1, 1, 1)": {
+      "row_normalization": true,
+      "strict_positivity": true,
+      "all_independent_squares_equal": true,
+      "square_count": 550,
+      "locally_normalized_failed_squares": 470,
+      "partition": 2345,
+      "complete_path_count": 2345,
+      "path_mass": "1",
+      "telescoping": true
+    },
+    "(2, 3, 5, 7, 11)": {
+      "row_normalization": true,
+      "strict_positivity": true,
+      "all_independent_squares_equal": true,
+      "square_count": 550,
+      "locally_normalized_failed_squares": 470,
+      "partition": 296583,
+      "complete_path_count": 2345,
+      "path_mass": "1",
+      "telescoping": true
+    }
+  },
+  "uniform_horizon_dependence": [
+    {
+      "remaining_births": 1,
+      "partition": 5,
+      "split_A_probability": "1/5",
+      "transport_B_probability": "1/5"
+    },
+    {
+      "remaining_births": 2,
+      "partition": 27,
+      "split_A_probability": "7/27",
+      "transport_B_probability": "4/27"
+    },
+    {
+      "remaining_births": 3,
+      "partition": 215,
+      "split_A_probability": "66/215",
+      "transport_B_probability": "28/215"
+    },
+    {
+      "remaining_births": 4,
+      "partition": 2345,
+      "split_A_probability": "818/2345",
+      "transport_B_probability": "247/2345"
+    }
+  ],
+  "first_split_marginal_gap_H2_minus_H1": "8/135",
+  "source_sha256": {
+    "support_split_composition_gate.json": "5abfe240eb6eb96e7fb11eb59089ad3e1c6b888083c047dd3a950d70b6d1463d",
+    "support_enabled_operation_menu_gate.json": "842d1f2937d190ed6185cfe43de7dda03ae33401d8328742c46491010fc4c566",
+    "support_split_composition_gate.py": "12dcaefbaf38b269709ec7016519144307feab76e2c7d9d14a0e3ebf1f8c45f9",
+    "support_enabled_operation_menu_gate.py": "9783fa00a6439284a295fedc461b5d275d42cf907978c0e9e4d0a3a36b96b6af",
+    "support_decoration_extension_fiber_gate.py": "661f10b75022e26faa0adeac95f098aa546863f6e98a1f3b5f58a7b56506147e"
+  },
+  "scope": [
+    "positive fixed type weights, not all state-dependent or history-dependent selectors, are ruled out by the analytic witness",
+    "finite-horizon correction uses a declared future boundary and counts ordered continuations",
+    "independent-order squares are not a complete Bell-causality, locality, or unlabeled-causet measure certificate",
+    "no infinite-horizon limit, harmonic boundary law, continuum, or occurrence mechanism is derived",
+    "split coefficients remain fixed supplied isometries and do not enter scalar row normalization"
+  ]
+}

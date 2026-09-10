@@ -1,0 +1,103 @@
+{
+  "status": "one-to-two signature and resource audit; no split adopted into growth menu",
+  "checks": {
+    "all_three_regular_split_maps_are_isometric": true,
+    "all_allowed_split_columns_match_parent_and_newborn_charge": true,
+    "naive_same_charge_double_copy_fails_nonzero_newborn_charge": true,
+    "uniform_and_equal_half_splits_are_swap_and_GL2_covariant": true,
+    "directed_route_has_explicit_output_asymmetry": true,
+    "strong_symmetries_leave_two_neutral_and_three_nonzero_coefficient_orbits": true,
+    "full_split_preserves_arbitrary_reference": true,
+    "full_split_preserves_mixed_input_purity_not_resetting_it": true,
+    "tracing_native_edge_removes_cross_total_live_coherence": true,
+    "uniform_split_children_each_have_input_independent_marginal": true,
+    "uniform_zero_input_prepares_entangled_pair_not_two_clones": true,
+    "equally_symmetric_equal_half_map_has_no_neutral_pair_entanglement": true,
+    "explicit_new_neutral_multiplicity_ancilla_dilates_uniform_split": true,
+    "splitting_after_fusion_restores_arity_not_archived_relative_information": true,
+    "complementary_three_level_outputs_preserve_full_input_without_live_dimension_growth": true,
+    "fixed_complementary_line_types_do_not_preserve_full_GL2": true,
+    "split_is_one_event_and_later_routes_can_exceed_old_width_bound": true,
+    "three_output_routing_witness_matches_all_boundary_charges": true,
+    "upstream_menu_and_signature_certificates_pass": true
+  },
+  "all_checks_pass": true,
+  "symmetry_residuals": {
+    "uniform": {
+      "output_swap_residual": 0.0,
+      "GL2_residual": 0.0
+    },
+    "equal_half": {
+      "output_swap_residual": 0.0,
+      "GL2_residual": 0.0
+    },
+    "directed_route": {
+      "output_swap_residual": 1.0,
+      "GL2_residual": 0.0
+    }
+  },
+  "coefficient_orbits": [
+    {
+      "total_zero": true,
+      "global_size": 1,
+      "size_per_total": 1
+    },
+    {
+      "total_zero": true,
+      "global_size": 8,
+      "size_per_total": 8
+    },
+    {
+      "total_zero": false,
+      "global_size": 16,
+      "size_per_total": 2
+    },
+    {
+      "total_zero": false,
+      "global_size": 8,
+      "size_per_total": 1
+    },
+    {
+      "total_zero": false,
+      "global_size": 48,
+      "size_per_total": 6
+    }
+  ],
+  "isometry_residual": 3.3306690738754696e-16,
+  "reference_recovery_residual": 6.206335383118183e-17,
+  "live_pair_partial_trace_residual": 3.469446951953614e-18,
+  "uniform_child_maximally_mixed_residual": 2.7755575615628914e-17,
+  "zero_input_child_purity_by_split": {
+    "uniform": 0.1111111111111111,
+    "equal_half": 1.0,
+    "directed_route": 1.0
+  },
+  "resource_comparison": {
+    "regular_to_regular_pair": {
+      "input_live_dimension": 9,
+      "output_live_dimension": 81,
+      "fresh_native_edge_dimension": 9,
+      "extra_live_dimension_factor": 9
+    },
+    "regular_to_two_fixed_character_lines": {
+      "input_live_dimension": 9,
+      "output_live_dimension": 9,
+      "fresh_native_edge_dimension": 9,
+      "extra_live_dimension_factor": 1
+    }
+  },
+  "geometry_witness_width": 3,
+  "source_sha256": {
+    "support_enabled_operation_menu_gate.json": "842d1f2937d190ed6185cfe43de7dda03ae33401d8328742c46491010fc4c566",
+    "support_vertex_intertwiner_signature_gate.json": "0bb377523b42605b79f174c19845db636bc6a4723fe979c73ade28c9c2a61568",
+    "support_vertex_intertwiner_signature_gate.py": "c1914667cace7545772f38e8b68e54a6396aab65e89d4dc76387d7293f4f8c13",
+    "support_decoration_extension_fiber_gate.py": "661f10b75022e26faa0adeac95f098aa546863f6e98a1f3b5f58a7b56506147e"
+  },
+  "scope": [
+    "coefficients for each conserved input charge remain chosen normalized vectors",
+    "neutral input state does not imply singlet representation or absent output capacity",
+    "no energy, rate, preferred split, or physical source-creation law is derived",
+    "fixed-line factorization changes child types; it is not recurrent regular-carrier splitting",
+    "one width-three witness is not an autonomous branching dynamics or a geometry prediction"
+  ]
+}

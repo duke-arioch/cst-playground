@@ -1,0 +1,867 @@
+{
+  "status": "Support-first cross-unit diagnostic; no probabilities assigned",
+  "results": {
+    "developed_unrestricted": {
+      "candidate_passes": false,
+      "counts": {
+        "fixtures": 56,
+        "cross_edges": 175,
+        "cross_disjoint_squares": 2168,
+        "native_endpoint_matches": 2168,
+        "zero_squares": 1316,
+        "positive_squares": 852
+      },
+      "witness": {
+        "baseline_history": [
+          [
+            "S",
+            [
+              "R"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S0(R)"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S1(R)"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S0(S0(R))",
+              "S0(S1(R))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S1(S0(R))",
+              "S1(S1(R))"
+            ]
+          ],
+          [
+            "F",
+            [
+              "S0(S1(R))",
+              "S1(S1(R))"
+            ]
+          ],
+          [
+            "F",
+            [
+              "S0(S0(R))",
+              "S1(S0(R))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "F(S0(S0(R)),S1(S0(R)))",
+              "F(S0(S1(R)),S1(S1(R)))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "F(S0(S0(R)),S1(S0(R)))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S0(F(S0(S0(R)),S1(S0(R))))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S1(F(S0(S0(R)),S1(S0(R))))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+              "S0(S1(F(S0(S0(R)),S1(S0(R)))))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "F(S0(S1(R)),S1(S1(R)))"
+            ]
+          ]
+        ],
+        "state": [
+          [
+            0,
+            1,
+            3,
+            3,
+            15,
+            15,
+            63,
+            63,
+            255,
+            511,
+            1023,
+            1023,
+            4095,
+            511
+          ],
+          [
+            [
+              "S0(F(S0(S1(R)),S1(S1(R))))",
+              13
+            ],
+            [
+              "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+              12
+            ],
+            [
+              "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+              12
+            ],
+            [
+              "S1(F(S0(S1(R)),S1(S1(R))))",
+              13
+            ],
+            [
+              "S1(S0(F(S0(S0(R)),S1(S0(R)))))",
+              10
+            ],
+            [
+              "S1(S1(F(S0(S0(R)),S1(S0(R)))))",
+              11
+            ]
+          ]
+        ],
+        "units": [
+          [
+            "exchange",
+            [
+              [
+                "S0(F(S0(S1(R)),S1(S1(R))))"
+              ],
+              [
+                "S1(F(S0(S1(R)),S1(S1(R))))"
+              ]
+            ],
+            "1/2"
+          ],
+          [
+            "exchange",
+            [
+              [
+                "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+                "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+              ],
+              [
+                "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+                "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+              ]
+            ],
+            "1/2"
+          ]
+        ],
+        "failure": "outside_certified_unit_domain",
+        "action": [
+          "Ki",
+          [
+            "S0(F(S0(S1(R)),S1(S1(R))))",
+            "S0(S0(F(S0(S0(R)),S1(S0(R)))))"
+          ],
+          [
+            13,
+            12
+          ]
+        ],
+        "next_units": [
+          [
+            "exchange",
+            [
+              [
+                "S0(S0(F(S0(S0(R)),S1(S0(R)))))"
+              ],
+              [
+                "S1(F(S0(S1(R)),S1(S1(R))))"
+              ]
+            ],
+            "1/2"
+          ],
+          [
+            "exchange",
+            [
+              [
+                "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+                "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+              ],
+              [
+                "S0(F(S0(S1(R)),S1(S1(R))))",
+                "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+              ]
+            ],
+            "1/2"
+          ]
+        ]
+      },
+      "actual_single_seed_history_replayed": true
+    },
+    "certified_successors": {
+      "candidate_passes": false,
+      "counts": {
+        "fixtures": 125,
+        "cross_edges": 585,
+        "cross_disjoint_squares": 10345,
+        "native_endpoint_matches": 10345,
+        "zero_squares": 6762,
+        "positive_squares": 3582
+      },
+      "witness": {
+        "baseline_history": [
+          [
+            "S",
+            [
+              "R"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S0(R)"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S1(R)"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S0(S0(R))",
+              "S0(S1(R))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S1(S0(R))",
+              "S1(S1(R))"
+            ]
+          ],
+          [
+            "F",
+            [
+              "S0(S1(R))",
+              "S1(S1(R))"
+            ]
+          ],
+          [
+            "F",
+            [
+              "S0(S0(R))",
+              "S1(S0(R))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "F(S0(S0(R)),S1(S0(R)))",
+              "F(S0(S1(R)),S1(S1(R)))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "F(S0(S0(R)),S1(S0(R)))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S0(F(S0(S0(R)),S1(S0(R))))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "S1(F(S0(S0(R)),S1(S0(R))))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+              "S0(S1(F(S0(S0(R)),S1(S0(R)))))"
+            ]
+          ],
+          [
+            "Ki",
+            [
+              "S1(S0(F(S0(S0(R)),S1(S0(R)))))",
+              "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+            ]
+          ],
+          [
+            "S",
+            [
+              "F(S0(S1(R)),S1(S1(R)))"
+            ]
+          ]
+        ],
+        "state": [
+          [
+            0,
+            1,
+            3,
+            3,
+            15,
+            15,
+            63,
+            63,
+            255,
+            511,
+            1023,
+            1023,
+            4095,
+            4095,
+            511
+          ],
+          [
+            [
+              "S0(F(S0(S1(R)),S1(S1(R))))",
+              14
+            ],
+            [
+              "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+              12
+            ],
+            [
+              "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+              12
+            ],
+            [
+              "S1(F(S0(S1(R)),S1(S1(R))))",
+              14
+            ],
+            [
+              "S1(S0(F(S0(S0(R)),S1(S0(R)))))",
+              13
+            ],
+            [
+              "S1(S1(F(S0(S0(R)),S1(S0(R)))))",
+              13
+            ]
+          ]
+        ],
+        "units": [
+          [
+            "exchange",
+            [
+              [
+                "S0(F(S0(S1(R)),S1(S1(R))))"
+              ],
+              [
+                "S1(F(S0(S1(R)),S1(S1(R))))"
+              ]
+            ],
+            "1/2"
+          ],
+          [
+            "exchange",
+            [
+              [
+                "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+                "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+              ],
+              [
+                "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+                "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+              ]
+            ],
+            "1/2"
+          ]
+        ],
+        "failure": "one_sided_positive_square",
+        "a": [
+          "Ki",
+          [
+            "S0(F(S0(S1(R)),S1(S1(R))))",
+            "S0(S0(F(S0(S0(R)),S1(S0(R)))))"
+          ],
+          [
+            14,
+            12
+          ]
+        ],
+        "b": [
+          "Ki",
+          [
+            "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+            "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "paths": [
+          {
+            "first_supported": false,
+            "second_supported": false,
+            "positive": false,
+            "after_first": null,
+            "endpoint_units": null
+          },
+          {
+            "first_supported": true,
+            "second_supported": true,
+            "positive": true,
+            "after_first": [
+              [
+                "exchange",
+                [
+                  [
+                    "S0(F(S0(S1(R)),S1(S1(R))))"
+                  ],
+                  [
+                    "S1(F(S0(S1(R)),S1(S1(R))))"
+                  ]
+                ],
+                "1/2"
+              ],
+              [
+                "exchange",
+                [
+                  [
+                    "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+                    "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+                  ],
+                  [
+                    "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+                    "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+                  ]
+                ],
+                "1/2"
+              ]
+            ],
+            "endpoint_units": [
+              [
+                "exchange",
+                [
+                  [
+                    "S0(S0(F(S0(S0(R)),S1(S0(R)))))"
+                  ],
+                  [
+                    "S1(F(S0(S1(R)),S1(S1(R))))"
+                  ]
+                ],
+                "1/2"
+              ],
+              [
+                "exchange",
+                [
+                  [
+                    "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+                    "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+                  ],
+                  [
+                    "S0(F(S0(S1(R)),S1(S1(R))))",
+                    "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+                  ]
+                ],
+                "1/2"
+              ]
+            ]
+          }
+        ]
+      },
+      "actual_single_seed_history_replayed": true
+    }
+  },
+  "prior_sources_preserved": true,
+  "seed_whole_front_control": {
+    "support_control_passes": true,
+    "counts": {
+      "fixtures": 6,
+      "cross_edges": 13,
+      "cross_disjoint_squares": 251,
+      "native_endpoint_matches": 251,
+      "zero_squares": 215,
+      "positive_squares": 36
+    },
+    "single_seed_history": [
+      [
+        "S",
+        [
+          "R"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(R)"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(R)"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(R))",
+          "S0(S1(R))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(R))",
+          "S1(S1(R))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(R))",
+          "S1(S1(R))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(R))",
+          "S1(S0(R))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(R)),S1(S0(R)))",
+          "F(S0(S1(R)),S1(S1(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S0(R)),S1(S0(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S0(R)),S1(S0(R))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S0(R)),S1(S0(R))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S0(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(R)),S1(S1(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S1(R)),S1(S1(R))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S1(R)),S1(S1(R))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S0(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S0(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))",
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ]
+    ],
+    "state": [
+      [
+        0,
+        1,
+        3,
+        3,
+        15,
+        15,
+        63,
+        63,
+        255,
+        511,
+        1023,
+        1023,
+        4095,
+        4095,
+        16383,
+        16383,
+        65535,
+        511,
+        131583,
+        131583,
+        918015,
+        918015,
+        4063743,
+        4063743,
+        16646655
+      ],
+      [
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          16
+        ],
+        [
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))",
+          24
+        ],
+        [
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))",
+          16
+        ],
+        [
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))",
+          24
+        ]
+      ]
+    ],
+    "units": [
+      [
+        "seed",
+        [
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+          ]
+        ],
+        "1/4"
+      ]
+    ],
+    "two_disjoint_cross_contacts": [
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))"
+        ],
+        [
+          16,
+          24
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+        ],
+        [
+          16,
+          24
+        ]
+      ]
+    ],
+    "unit_coefficient_native_map_checks": {
+      "two_disjoint_contacts": {
+        "columns": 6561,
+        "entries": 6561
+      },
+      "contact_and_remote_preparation": {
+        "columns": 6561,
+        "entries": 59049
+      }
+    },
+    "uniform_contact_pool_obstruction": {
+      "a": [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))"
+        ],
+        [
+          16,
+          24
+        ]
+      ],
+      "c": [
+        "S",
+        [
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+        ],
+        [
+          16
+        ]
+      ],
+      "contacts_before": 4,
+      "contacts_after_a": 1,
+      "contacts_after_c": 2,
+      "seed_preparation_budget": "1/4",
+      "common_factor": "lambda*(1-lambda)",
+      "a_then_c_coefficient": "1/16",
+      "c_then_a_coefficient": "1/8",
+      "reverse_over_forward": "2",
+      "conclusion": "Fails for every 0 < lambda < 1; only this uniform contact-pool mixture is excluded"
+    },
+    "scope": "Whole-front seed swaps only; no rates or normalized extension certified"
+  },
+  "compact_obstruction": {
+    "names": {
+      "S0(F(S0(S1(R)),S1(S1(R))))": "U1C1",
+      "S1(F(S0(S1(R)),S1(S1(R))))": "U1S1",
+      "S0(S1(F(S0(S0(R)),S1(S0(R)))))": "U2C1",
+      "S1(S1(F(S0(S0(R)),S1(S0(R)))))": "U2C2",
+      "S0(S0(F(S0(S0(R)),S1(S0(R)))))": "U2S1",
+      "S1(S0(F(S0(S0(R)),S1(S0(R)))))": "U2S2"
+    },
+    "owners": {
+      "U1C1": 14,
+      "U2S1": 12,
+      "U2C1": 12,
+      "U1S1": 14,
+      "U2S2": 13,
+      "U2C2": 13
+    },
+    "a": [
+      "U1C1",
+      "U2S1"
+    ],
+    "b": [
+      "U2C1",
+      "U2C2"
+    ],
+    "source_unit_interfaces": [
+      9,
+      26
+    ],
+    "after_forbidden_a_unit_interfaces": [
+      13,
+      "outside"
+    ],
+    "after_permitted_b_unit_interfaces": [
+      9,
+      40
+    ],
+    "after_b_then_a_unit_interfaces": [
+      13,
+      36
+    ]
+  },
+  "scope": [
+    "Finite counterexamples reject these declared support extensions only",
+    "Old local support, native maps and unit routing retained except cross-unit carrier swap",
+    "Seed-only swaps keep seed types and budgets, not a merger into an exchange unit",
+    "No fit; no claim that every possible inter-unit law is excluded"
+  ],
+  "source_sha256": {
+    "support_cross_unit_exchange_gate.py": "dc9ed8e5e6cbbeedeb9f6f4d7af7c750fde1e52f48175f8eca1dcd3e85b4356a",
+    "support_atomic_exchange_branching.py": "51be74b4734e454b3cb8f759cb54f490b212ac6dedb2df365fa595c36d0eb570",
+    "support_atomic_exchange_branching.json": "4dfba3d179794bd186dd37d18d20f767314d4df0382356952c07011e0156641c"
+  }
+}

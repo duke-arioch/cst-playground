@@ -1,0 +1,280 @@
+{
+  "gate": "common-refinement and comparison-sector classification",
+  "verdict": "COMMON-REFINEMENT INVARIANCE IS EXACT, BUT K IS NOT THE COMPLETE CAUSAL SECTOR LABEL. TWO FINITE COMMON-FUTURE COSPANS OVER FIXED ENDPOINTS ADMIT A COMMON STEM REFINEMENT EXACTLY WHEN THEIR INDUCED BOUNDARY SPANS AGREE (UP TO AN ENDPOINT-COMPATIBLE ISOMORPHISM); FREE AMALGAMATION THEN SUPPLIES THE REFINEMENT. THE POSITIVE-HAAR OPERATOR FACTORS THROUGH THE SPAN'S SUBDIRECT H^1 RELATION AND IS FAITHFUL ON THAT LINEAR RELATION, BUT IT FORGETS CYCLE-BLIND CLASSICAL OVERLAP DATA. THUS K CLASSIFIES COHOMOLOGICAL COMPARISON SECTORS, WHILE THE FULL CAUSAL SECTORS ARE BOUNDARY-SPAN SECTORS.",
+  "scope": "finite causet stem cospans over fixed endpoints, their endpoint-union boundary spans, F3 H^1 subdirect relations and the C45 positive-Haar operators; refinement equivalence is classified, but no dynamical law or cosmological state selecting or summing boundary spans is supplied",
+  "theorem": {
+    "boundary_span": "D=im(P) union im(P') with its two endpoint maps",
+    "refinement_classification": "two cospans have a common stem refinement iff their boundary spans are endpoint-compatibly isomorphic",
+    "sufficiency": "take disjoint copies of both apices outside D and freely amalgamate them along the common downset D",
+    "cohomology_relation": "L_D=im[H^1(D)->H^1(P) plus H^1(P')]",
+    "operator_factorization": "D -> L_D -> K_D, with support(K_D)=L_D and constant positive Haar amplitude",
+    "faithfulness": "for fixed endpoint charts, K_D=K_D' iff L_D=L_D'",
+    "lossiness": "different causal boundary spans can have the same L and K",
+    "future_invariance": "every compatible refinement preserves D, L_D and K_D"
+  },
+  "linear_relation_census": {
+    "maximum_endpoint_dimension": 2,
+    "total_subdirect_relations": 107,
+    "relation_counts": {
+      "(0, 0)": 1,
+      "(0, 1)": 1,
+      "(0, 2)": 1,
+      "(1, 0)": 1,
+      "(1, 1)": 3,
+      "(1, 2)": 9,
+      "(2, 0)": 1,
+      "(2, 1)": 9,
+      "(2, 2)": 81
+    },
+    "profile": {
+      "(0, 0, 0)": 1,
+      "(0, 1, 0)": 1,
+      "(0, 2, 0)": 1,
+      "(1, 0, 0)": 1,
+      "(1, 1, 0)": 1,
+      "(1, 1, 1)": 2,
+      "(1, 2, 0)": 1,
+      "(1, 2, 1)": 8,
+      "(2, 0, 0)": 1,
+      "(2, 1, 0)": 1,
+      "(2, 1, 1)": 8,
+      "(2, 2, 0)": 1,
+      "(2, 2, 1)": 32,
+      "(2, 2, 2)": 48
+    },
+    "failures": {
+      "operator_support_not_relation": 0,
+      "rank_law": 0,
+      "distinct_relations_same_operator": 0
+    },
+    "same_shared_dimension_distinct_operator_example_count": 5,
+    "one_cycle_same_rank_distinct_operator_control": {
+      "endpoint_dimensions": [
+        1,
+        1
+      ],
+      "shared_dimension": 1,
+      "first_basis": [
+        [
+          1,
+          1
+        ]
+      ],
+      "second_basis": [
+        [
+          1,
+          2
+        ]
+      ],
+      "first_operator": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "second_operator": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    }
+  },
+  "causet_refinement_census": {
+    "maximum_final_size": 5,
+    "size_rows": [
+      {
+        "final_events": 2,
+        "naturally_labelled_posets": 2,
+        "boundary_spans": 0,
+        "refinement_legs": 0
+      },
+      {
+        "final_events": 3,
+        "naturally_labelled_posets": 7,
+        "boundary_spans": 9,
+        "refinement_legs": 9
+      },
+      {
+        "final_events": 4,
+        "naturally_labelled_posets": 40,
+        "boundary_spans": 274,
+        "refinement_legs": 395
+      },
+      {
+        "final_events": 5,
+        "naturally_labelled_posets": 357,
+        "boundary_spans": 8569,
+        "refinement_legs": 17002
+      }
+    ],
+    "unique_complexes": 652,
+    "counts": {
+      "boundary_spans": 8852,
+      "compatible_apex_pairs": 12583,
+      "branching_apex_pairs": 1111,
+      "refinement_legs": 17406,
+      "proper_refinement_legs": 8554
+    },
+    "failures": {
+      "K_changed_under_refinement": 0,
+      "shared_dimension_changed": 0
+    }
+  },
+  "free_amalgam_control": {
+    "amalgam_is_poset": true,
+    "span_is_downset": true,
+    "first_apex_is_downset": true,
+    "second_apex_is_downset": true,
+    "maximum_operator_difference": 3.9968028886505635e-15,
+    "comparison_rank": 3,
+    "interpretation": "equal boundary spans admit a free common stem refinement and have one comparison operator"
+  },
+  "K_incompleteness_control": {
+    "abstract_endpoints": "two fixed singleton causets P and P'",
+    "identified_span_events": 1,
+    "distinct_span_events": 2,
+    "identified_span_maps_force": "image(P)=image(P')",
+    "distinct_span_maps_force": "image(P)!=image(P')",
+    "operators_equal": true,
+    "common_injective_refinement_exists": false,
+    "obstruction": "a commuting refinement would have to preserve both equality and inequality of the two endpoint images",
+    "conclusion": "K is not a complete invariant of causal common-refinement sectors"
+  },
+  "interpretation": {
+    "positive": "comparison operators are exact invariants of compatible common-future refinement and therefore do not depend on where a shared future is capped",
+    "correction": "operator equality is necessary but not sufficient for common causal refinability",
+    "complete_classical_label": "the colored endpoint-union boundary span",
+    "complete_quantum_cycle_label": "the subdirect H^1 relation, equivalently the support of positive-Haar K",
+    "remaining_choice": "a law or state over inequivalent boundary spans rather than arbitrary normalization freedom inside one span"
+  },
+  "tests": {
+    "C47_common_future_comparison_certificate_passes": true,
+    "every_compatible_causet_refinement_preserves_the_full_K_operator": true,
+    "every_compatible_causet_refinement_preserves_shared_cycle_dimension": true,
+    "the_census_contains_genuinely_branching_common_apices": true,
+    "the_free_amalgam_is_a_poset_and_both_apices_are_stems": true,
+    "free_amalgamation_over_one_boundary_span_preserves_K": true,
+    "the_positive_Haar_operator_support_recovers_the_full_linear_relation": true,
+    "distinct_subdirect_linear_relations_never_give_the_same_positive_Haar_K": true,
+    "all_subdirect_relations_obey_the_shared_dimension_rank_law": true,
+    "shared_dimension_alone_does_not_classify_fixed_chart_operators": true,
+    "equal_K_does_not_imply_a_common_causal_refinement": true,
+    "full_refinement_sectors_are_boundary_spans_not_bare_K_operators": true,
+    "no_cospan_selection_or_sum_is_claimed": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "coisometry proves refinement invariance before enumeration"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "the full covariant K and its support relation are used, not rank alone"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "commuting injective stem embeddings define compatible refinement explicitly"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "free amalgamation and subdirect relations are enumeration-order independent"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "all equalities and obstructions are exact"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the cycle-blind singleton control exposes rather than hides K's information loss"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "one changed K under refinement or one relation collision falsifies the respective theorem"
+    }
+  ]
+}

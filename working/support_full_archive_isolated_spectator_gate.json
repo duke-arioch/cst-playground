@@ -1,0 +1,91 @@
+{
+  "status": "isolated-sector full-support extension exists analytically; unrestricted connected Bell locality remains open",
+  "checks": {
+    "shuffle_harmonic_identity_exact": true,
+    "both_schedules_strictly_positive": true,
+    "schedule_not_selected_by_odds_contract": true,
+    "native_product_rows_normalize_exactly": true,
+    "every_tested_native_move_has_positive_probability": true,
+    "local_choice_odds_equal_component_odds": true,
+    "cross_sector_probability_squares_commute": true,
+    "internal_disjoint_probability_squares_commute": true,
+    "compared_squares_retain_matching_native_endpoints": true,
+    "fixed_component_boundaries_give_equal_earlier_marginals_at_four_global_cuts": true,
+    "complete_native_path_probabilities_telescope": true,
+    "split_cap_phase_has_two_equivalent_transport_orders": true,
+    "correlated_boundary_states_violate_spectator_odds": true,
+    "unread_spectator_outcomes_restore_local_marginal": true,
+    "native_disconnected_components_admit_cross_Ki_and_F": true,
+    "stored_upstream_extension_certificate_passes": true
+  },
+  "all_checks_pass": true,
+  "native_finite_controls": {
+    "fixed_2_over_5": {
+      "ordered_histories_by_total_grade": [
+        1,
+        4,
+        22,
+        152,
+        1336
+      ],
+      "local_odds_comparisons": 3700,
+      "cross_sector_squares": 266,
+      "internal_squares": 128
+    },
+    "beta_2_3": {
+      "ordered_histories_by_total_grade": [
+        1,
+        4,
+        22,
+        152,
+        1336
+      ],
+      "local_odds_comparisons": 3700,
+      "cross_sector_squares": 266,
+      "internal_squares": 128
+    }
+  },
+  "correlated_full_support_boundary_counterexample": [
+    {
+      "base_split_q": "1/5",
+      "before": "7/20",
+      "after_spectator_split": "37/70",
+      "odds_before": "7/13",
+      "odds_after_split": "37/33",
+      "exact_positive_gap": "5/28"
+    },
+    {
+      "base_split_q": "1/2",
+      "before": "1/2",
+      "after_spectator_split": "5/8",
+      "odds_before": "1",
+      "odds_after_split": "5/3",
+      "exact_positive_gap": "1/8"
+    },
+    {
+      "base_split_q": "4/5",
+      "before": "13/20",
+      "after_spectator_split": "97/130",
+      "odds_before": "13/7",
+      "odds_after_split": "97/33",
+      "exact_positive_gap": "5/52"
+    }
+  ],
+  "disconnected_native_cross_actions": [
+    "Ki",
+    "F"
+  ],
+  "source_sha256": {
+    "support_full_archive_cylinder_extension_gate.json": "d0800700f5b9e568f1f8ef356db7c92b5bb00ae7f0b8b51825f47ef034b0cf67",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "full_archive_cylinder_extension_theorem.md": "9039dc8626ecf0e803d8ed20c5e44758a82b7761276cccd320512aafcfa99833"
+  },
+  "scope": [
+    "full-support all-depth extension is an analytic transfer from the preceding theorem",
+    "computations use finite component grade-four boundaries and do not prove a horizon limit",
+    "sector isolation excludes cross operations and is an explicit diagnostic restriction",
+    "scheduling weights are supplied and no physical time is introduced",
+    "correlated-state counterexample is conditioning, not an operational signalling result",
+    "no unrestricted Bell-local occurrence law or geometry is derived or adopted"
+  ]
+}

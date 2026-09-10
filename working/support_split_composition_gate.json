@@ -1,0 +1,324 @@
+{
+  "status": "prescribed split composition passes; no split coefficients or event probabilities selected",
+  "checks": {
+    "three_disjoint_operation_squares_match_complete_complex_maps": true,
+    "all_square_maps_are_isometries_on_full_source_spaces": true,
+    "all_square_output_hasse_edges_and_boundary_charges_match": true,
+    "all_twelve_loop_settings_are_isometries": true,
+    "every_loop_stage_matches_boundary_charge_and_hasse_edges": true,
+    "no_loop_stage_overwrites_old_edges": true,
+    "both_arm_orders_match_exact_analytic_archive_and_live_schema": true,
+    "complete_composed_map_recovers_complex_reference": true,
+    "compact_final_live_channel_is_charge_dephasing_not_identity": true,
+    "compact_uniform_loop_archive_is_pure": true,
+    "compact_uniform_loop_has_sharp_zero_holonomy": true,
+    "equal_half_neutral_loop_has_uniform_holonomy": true,
+    "retained_pair_keeps_explicit_archive_entanglement": true,
+    "optional_early_pointer_prevents_pure_archive_after_compact_fusion": true,
+    "stale_split_and_colocated_full_input_fusion_are_rejected": true,
+    "nested_splits_are_not_equated_with_fixed_carrier_identity_contract": true,
+    "regular_split_capacity_and_fusion_reduction_are_explicit": true,
+    "upstream_split_and_delivery_certificates_pass": true
+  },
+  "all_checks_pass": true,
+  "disjoint_squares": {
+    "split_transport": {
+      "uniform": {
+        "input_columns": 81,
+        "order_residual": 0.0,
+        "isometry_residual": 2.220446049250313e-16
+      },
+      "equal_half": {
+        "input_columns": 81,
+        "order_residual": 0.0,
+        "isometry_residual": 0.0
+      },
+      "generic_complex": {
+        "input_columns": 81,
+        "order_residual": 0.0,
+        "isometry_residual": 4.440892098500626e-16
+      }
+    },
+    "split_split": {
+      "uniform": {
+        "input_columns": 81,
+        "order_residual": 0.0,
+        "isometry_residual": 2.220446049250313e-15
+      },
+      "equal_half": {
+        "input_columns": 81,
+        "order_residual": 0.0,
+        "isometry_residual": 0.0
+      },
+      "generic_complex": {
+        "input_columns": 81,
+        "order_residual": 0.0,
+        "isometry_residual": 1.1102230246251565e-15
+      }
+    },
+    "split_fusion": {
+      "uniform": {
+        "input_columns": 729,
+        "order_residual": 0.0,
+        "isometry_residual": 2.220446049250313e-16
+      },
+      "equal_half": {
+        "input_columns": 729,
+        "order_residual": 0.0,
+        "isometry_residual": 0.0
+      },
+      "generic_complex": {
+        "input_columns": 729,
+        "order_residual": 0.0,
+        "isometry_residual": 4.440892098500626e-16
+      }
+    }
+  },
+  "loop_settings": {
+    "uniform_keep0_read0": {
+      "isometry_residual": 2.220446049250313e-16,
+      "neutral_archive_purity": 1.0,
+      "neutral_archive_holonomy_probabilities": [
+        0.9999999999999997,
+        4.850936040226078e-33,
+        6.475763671330683e-32,
+        3.695378073593737e-33,
+        5.558171385890937e-33,
+        3.1783587847442066e-32,
+        6.528072879696756e-32,
+        3.049653606534719e-32,
+        4.462839465276879e-32
+      ],
+      "live_dimension": 9,
+      "native_edges": 6,
+      "pointer_support_dimension": 1,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "uniform_keep0_read1": {
+      "isometry_residual": 2.220446049250313e-16,
+      "neutral_archive_purity": 0.1111111111111111,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.11111111111111109,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.11111111111111109,
+        0.1111111111111111
+      ],
+      "live_dimension": 9,
+      "native_edges": 6,
+      "pointer_support_dimension": 9,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "uniform_keep1_read0": {
+      "isometry_residual": 2.220446049250313e-16,
+      "neutral_archive_purity": 0.1111111111111111,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.11111111111111109,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.11111111111111109,
+        0.1111111111111111
+      ],
+      "live_dimension": 81,
+      "native_edges": 6,
+      "pointer_support_dimension": 1,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "uniform_keep1_read1": {
+      "isometry_residual": 2.220446049250313e-16,
+      "neutral_archive_purity": 0.1111111111111111,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.11111111111111109,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.11111111111111109,
+        0.1111111111111111
+      ],
+      "live_dimension": 81,
+      "native_edges": 6,
+      "pointer_support_dimension": 9,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "equal_half_keep0_read0": {
+      "isometry_residual": 0.0,
+      "neutral_archive_purity": 1.0,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "live_dimension": 9,
+      "native_edges": 6,
+      "pointer_support_dimension": 1,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "equal_half_keep0_read1": {
+      "isometry_residual": 0.0,
+      "neutral_archive_purity": 1.0,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "live_dimension": 9,
+      "native_edges": 6,
+      "pointer_support_dimension": 9,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "equal_half_keep1_read0": {
+      "isometry_residual": 0.0,
+      "neutral_archive_purity": 1.0,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "live_dimension": 81,
+      "native_edges": 6,
+      "pointer_support_dimension": 1,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "equal_half_keep1_read1": {
+      "isometry_residual": 0.0,
+      "neutral_archive_purity": 1.0,
+      "neutral_archive_holonomy_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "live_dimension": 81,
+      "native_edges": 6,
+      "pointer_support_dimension": 9,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "generic_complex_keep0_read0": {
+      "isometry_residual": 4.440892098500626e-16,
+      "neutral_archive_purity": 1.0,
+      "neutral_archive_holonomy_probabilities": [
+        0.13232498173173363,
+        0.022225139060760863,
+        0.17227086207693942,
+        0.01430763378085586,
+        0.033905448636847586,
+        0.2594068939974801,
+        0.09267508253597728,
+        0.09629042993487175,
+        0.17659352824453342
+      ],
+      "live_dimension": 9,
+      "native_edges": 6,
+      "pointer_support_dimension": 1,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "generic_complex_keep0_read1": {
+      "isometry_residual": 4.440892098500626e-16,
+      "neutral_archive_purity": 0.18874914662048342,
+      "neutral_archive_holonomy_probabilities": [
+        0.11111111111111108,
+        0.11111111111111109,
+        0.11111111111111108,
+        0.11111111111111109,
+        0.11111111111111106,
+        0.11111111111111108,
+        0.11111111111111108,
+        0.11111111111111108,
+        0.11111111111111112
+      ],
+      "live_dimension": 9,
+      "native_edges": 6,
+      "pointer_support_dimension": 9,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "generic_complex_keep1_read0": {
+      "isometry_residual": 4.440892098500626e-16,
+      "neutral_archive_purity": 0.18874914662048342,
+      "neutral_archive_holonomy_probabilities": [
+        0.11111111111111108,
+        0.11111111111111109,
+        0.11111111111111108,
+        0.11111111111111109,
+        0.11111111111111106,
+        0.11111111111111108,
+        0.11111111111111108,
+        0.11111111111111108,
+        0.11111111111111112
+      ],
+      "live_dimension": 81,
+      "native_edges": 6,
+      "pointer_support_dimension": 1,
+      "pointer_register_dimension_including_blank": 10
+    },
+    "generic_complex_keep1_read1": {
+      "isometry_residual": 4.440892098500626e-16,
+      "neutral_archive_purity": 0.18874914662048342,
+      "neutral_archive_holonomy_probabilities": [
+        0.11111111111111108,
+        0.11111111111111109,
+        0.11111111111111108,
+        0.11111111111111109,
+        0.11111111111111106,
+        0.11111111111111108,
+        0.11111111111111108,
+        0.11111111111111108,
+        0.11111111111111112
+      ],
+      "live_dimension": 81,
+      "native_edges": 6,
+      "pointer_support_dimension": 9,
+      "pointer_register_dimension_including_blank": 10
+    }
+  },
+  "reference_recovery_residual": 1.6653345369377348e-16,
+  "compact_live_dephasing_residual": 2.831686583614756e-17,
+  "source_sha256": {
+    "support_one_to_two_split_gate.json": "d9823d48888d76447290469b8af19989569c73b33b087a9be691f27e7fa2cb07",
+    "support_charged_delivery_protocol_gate.json": "59422cb815df62a708ebacce9635e5f67606a2c7431b52045f9bff3e50ed61d5",
+    "support_charged_delivery_protocol_gate.py": "d6f4f40b500bd547745b2ef0f967c88457f3a20b5e7c4cc0782fd8de8bc8b8d6",
+    "support_vertex_intertwiner_signature_gate.py": "c1914667cace7545772f38e8b68e54a6396aab65e89d4dc76387d7293f4f8c13",
+    "support_decoration_extension_fiber_gate.py": "661f10b75022e26faa0adeac95f098aa546863f6e98a1f3b5f58a7b56506147e"
+  },
+  "scope": [
+    "coefficient arrays fixed across compared schedules; no dependence on spectators or birth index",
+    "generic complex control need not respect GL2 or swap symmetry",
+    "global archived holonomy diagnostic is not automatically readable at the final live interface",
+    "fixed marked endpoint comparison; no claim about arbitrary identifications of nested splits",
+    "complete coherent pointers retained, no postselection or physical erasure",
+    "unweighted composition is not a normalized refoliation-covariant occurrence law"
+  ]
+}

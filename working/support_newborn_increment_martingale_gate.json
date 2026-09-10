@@ -1,0 +1,215 @@
+{
+  "title": "Newborn conserved-increment martingale classification gate",
+  "status": "derived nonselection and marginal-preservation theorem",
+  "scope": {
+    "increment": "independent Haar F3^2 newborn cycle coordinate on the D45 archive",
+    "symmetry": "GL(2,3) invariance and vertex-gauge invariance inherited from holonomy",
+    "filtrations": [
+      "compressed accumulated holonomy",
+      "full retained increment archive"
+    ],
+    "excluded_claims": [
+      "selection of epsilon",
+      "geometry backreaction from normalized increment-only weighting",
+      "continuum limit"
+    ]
+  },
+  "analytic_results": {
+    "compressed_maximum_principle": "positive harmonic functions of a finite irreducible holonomy Markov state are constant",
+    "GL_invariant_likelihood_family": "w_epsilon(x)=1+epsilon*S(x), S(0)=8, S(x!=0)=-1, with -1/8<epsilon<1",
+    "archive_martingale": "M_n=product_i w_epsilon(X_i), E[M_(n+1)|F_n]=M_n",
+    "Radon_Nikodym_identity": "Q_epsilon(x)=Haar(x)w_epsilon(x); M_n=dQ_epsilon^n/dHaar^n on the retained archive",
+    "geometry_marginal_theorem": "if E[w(X)|geometry child]=1 for every child, integrating increments leaves every child probability unchanged"
+  },
+  "group_classification": {
+    "GL23_order": 48,
+    "orbit_sizes": [
+      1,
+      8
+    ],
+    "invariant_function_dimension": 2,
+    "normalized_positive_family_dimension": 1,
+    "GL_invariance_cases": 864,
+    "GL_invariance_failures": 0
+  },
+  "compressed_harmonic_certificate": {
+    "state_count": 9,
+    "rank_I_minus_P": 8,
+    "harmonic_dimension": 1,
+    "transition_rows_identical": true,
+    "maximum_principle_extension": "every harmonic function on a finite irreducible Markov chain is constant"
+  },
+  "archive_martingale_certificates": [
+    {
+      "epsilon": "1/10",
+      "w_zero": "9/5",
+      "w_nonzero": "9/10",
+      "strictly_positive": true,
+      "one_step_mean": "1",
+      "expectations": [
+        {
+          "depth": 0,
+          "expectation": "1"
+        },
+        {
+          "depth": 1,
+          "expectation": "1"
+        },
+        {
+          "depth": 2,
+          "expectation": "1"
+        },
+        {
+          "depth": 3,
+          "expectation": "1"
+        },
+        {
+          "depth": 4,
+          "expectation": "1"
+        }
+      ],
+      "conditional_cases": 820,
+      "conditional_failures": 0,
+      "alternative_increment_measure": {
+        "(0, 0)": "1/5",
+        "(0, 1)": "1/10",
+        "(0, 2)": "1/10",
+        "(1, 0)": "1/10",
+        "(1, 1)": "1/10",
+        "(1, 2)": "1/10",
+        "(2, 0)": "1/10",
+        "(2, 1)": "1/10",
+        "(2, 2)": "1/10"
+      },
+      "alternative_measure_normalization": "1",
+      "alternative_measure_TV_from_Haar": "4/45"
+    },
+    {
+      "epsilon": "-1/20",
+      "w_zero": "3/5",
+      "w_nonzero": "21/20",
+      "strictly_positive": true,
+      "one_step_mean": "1",
+      "expectations": [
+        {
+          "depth": 0,
+          "expectation": "1"
+        },
+        {
+          "depth": 1,
+          "expectation": "1"
+        },
+        {
+          "depth": 2,
+          "expectation": "1"
+        },
+        {
+          "depth": 3,
+          "expectation": "1"
+        },
+        {
+          "depth": 4,
+          "expectation": "1"
+        }
+      ],
+      "conditional_cases": 820,
+      "conditional_failures": 0,
+      "alternative_increment_measure": {
+        "(0, 0)": "1/15",
+        "(0, 1)": "7/60",
+        "(0, 2)": "7/60",
+        "(1, 0)": "7/60",
+        "(1, 1)": "7/60",
+        "(1, 2)": "7/60",
+        "(2, 0)": "7/60",
+        "(2, 1)": "7/60",
+        "(2, 2)": "7/60"
+      },
+      "alternative_measure_normalization": "1",
+      "alternative_measure_TV_from_Haar": "2/45"
+    }
+  ],
+  "archive_noncompression_witness": {
+    "history_one": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "history_two": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "same_accumulated_holonomy": true,
+    "accumulated_holonomy": [
+      0,
+      0
+    ],
+    "martingale_one": "81/25",
+    "martingale_two": "81/100",
+    "values_differ": true
+  },
+  "geometry_marginal_certificate": {
+    "base_geometry_probabilities": [
+      "1/2",
+      "1/3",
+      "1/6"
+    ],
+    "newborn_cycle_ranks": [
+      0,
+      1,
+      2
+    ],
+    "increment_only_conditional_means": [
+      "1",
+      "1",
+      "1"
+    ],
+    "increment_only_tilted_geometry": [
+      "1/2",
+      "1/3",
+      "1/6"
+    ],
+    "increment_only_geometry_TV": "0",
+    "inserted_branch_means": [
+      "6/5",
+      "4/5",
+      "4/5"
+    ],
+    "inserted_branch_mean_normalization": "1",
+    "inserted_geometry_distribution": [
+      "3/5",
+      "4/15",
+      "2/15"
+    ],
+    "inserted_geometry_TV": "1/10"
+  },
+  "refoliation_certificate": {
+    "independent_increment_pairs": 81,
+    "failures": 0
+  },
+  "decisions": {
+    "compressed_Haar_holonomy_has_only_constant_harmonic_functions": true,
+    "GL23_invariant_positive_archive_martingales_exist": true,
+    "archive_martingales_have_exact_conditional_mean_property": true,
+    "nonconstant_martingale_requires_retained_increment_archive": true,
+    "martingale_is_Radon_Nikodym_derivative_of_new_increment_law": true,
+    "increment_only_normalized_martingale_preserves_geometry_marginal": true,
+    "branch_dependent_mean_can_change_geometry_but_is_new_coupling": true,
+    "independent_increment_weights_refoliate": true,
+    "current_symmetries_select_martingale_parameter_epsilon": false,
+    "increment_only_martingale_supplies_geometry_backreaction": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "Newborn conserved increments do not provide a parameter-free autonomous geometry drive. Compression to the finite holonomy state leaves only constant positive harmonic functions. Retaining the full archive permits nonconstant positive martingales, but each is exactly the likelihood ratio for a freely chosen alternative increment law and, when normalized inside every geometry branch, it leaves geometry probabilities unchanged. Geometry response requires explicit branch-dependent mean data or another coupling."
+}

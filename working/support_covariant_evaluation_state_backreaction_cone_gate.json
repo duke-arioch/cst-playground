@@ -1,0 +1,308 @@
+{
+  "experiment": "smallest covariant evaluation-state backreaction cone gate",
+  "scope": {
+    "raw_joint_kernel": "symmetric single-type TP geometry times existing positive decorated event weight",
+    "probability_scope": "positive/Born-weight sequential process; not a quantum decoherence-functional or operator construction",
+    "TP_probability": 0.25,
+    "primary_horizon": 3,
+    "primary_archive_is_exact": true,
+    "primary_reason": "all three-event Hasse graphs are forests, so odd-group vertex incidence charges determine their edge marks",
+    "horizon_4_status": "charge-coarse crosscheck only; cycle-memory fibers are not retained",
+    "programme_adoption": false,
+    "numerical_tolerance": 1e-10
+  },
+  "state_spaces": {
+    "canonical_states_by_stage": {
+      "1": 1,
+      "2": 10,
+      "3": 181,
+      "4": 4912
+    },
+    "GL23_invariant_orbits_by_stage": {
+      "1": 1,
+      "2": 3,
+      "3": 19,
+      "4": 226
+    },
+    "positive_events_by_parent_stage": {
+      "1": 10,
+      "2": 271,
+      "3": 14788
+    },
+    "maximum_stage_three_Hasse_edges": 2
+  },
+  "covariant_cone_ranks": {
+    "exact_archive_horizon_N3": {
+      "terminal_invariant_cone_dimension": 19,
+      "stage_two_invariant_sector_dimension": 3,
+      "backward_linear_span_rank_at_stage_two": 3,
+      "full_invariant_stage_two_span_reached": true
+    },
+    "charge_coarse_horizon_N4": {
+      "terminal_invariant_cone_dimension": 226,
+      "stage_two_invariant_sector_dimension": 3,
+      "backward_linear_span_rank_at_stage_two": 3,
+      "full_invariant_stage_two_span_reached": true
+    }
+  },
+  "completed_cap_diagnostics": {
+    "constant_cap_N2": {
+      "name": "constant canonical-state cap",
+      "horizon": 2,
+      "terminal_minimum": 1.0,
+      "terminal_maximum": 1.0,
+      "full_support": true,
+      "row_normalization_residual": 4.440892098500626e-16,
+      "GL23_invariance_residual": 0.0,
+      "root_first_birth_relation_probability": 0.2791814889387948,
+      "stage_two_chain_geometry_response": null
+    },
+    "inverse_potential_cap_N2": {
+      "name": "inverse-potential factorized cap",
+      "horizon": 2,
+      "terminal_minimum": 1.0,
+      "terminal_maximum": 16.444646771097048,
+      "full_support": true,
+      "row_normalization_residual": 0.0,
+      "GL23_invariance_residual": 0.0,
+      "root_first_birth_relation_probability": 0.5497502466588939,
+      "stage_two_chain_geometry_response": null
+    },
+    "constant_cap_N3": {
+      "name": "constant canonical-state cap",
+      "horizon": 3,
+      "terminal_minimum": 1.0,
+      "terminal_maximum": 1.0,
+      "full_support": true,
+      "row_normalization_residual": 5.551115123125783e-16,
+      "GL23_invariance_residual": 2.220446049250313e-16,
+      "root_first_birth_relation_probability": 0.28397693901814725,
+      "stage_two_chain_geometry_response": {
+        "child_geometry_masks": [
+          0,
+          6,
+          32,
+          36,
+          38
+        ],
+        "neutral_chain_profile": [
+          0.0,
+          0.20344916708519248,
+          0.5252852768012171,
+          0.0,
+          0.27126555611359
+        ],
+        "nonneutral_chain_mean_profile": [
+          0.0,
+          0.25600979844750776,
+          0.40264380362248164,
+          0.0,
+          0.34134639793001037
+        ],
+        "neutral_vs_nonneutral_geometry_TV": 0.12264147317873554,
+        "nonneutral_internal_TV_diameter": 8.326672684688674e-17,
+        "h_times_V_chain_values": [
+          1.0708466900603157,
+          0.08495265522266997,
+          0.08495265522266997,
+          0.08495265522266997,
+          0.08495265522266997,
+          0.08495265522266997,
+          0.08495265522266995,
+          0.08495265522266997,
+          0.08495265522266997
+        ],
+        "h_times_V_max_over_min": 12.605217426736251,
+        "factorizes_as_geometry_over_V_on_chain": false
+      }
+    },
+    "inverse_potential_cap_N3": {
+      "name": "inverse-potential factorized cap",
+      "horizon": 3,
+      "terminal_minimum": 1.0,
+      "terminal_maximum": 66.68633104092513,
+      "full_support": true,
+      "row_normalization_residual": 5.551115123125783e-16,
+      "GL23_invariance_residual": 0.0,
+      "root_first_birth_relation_probability": 0.487893116856093,
+      "stage_two_chain_geometry_response": {
+        "child_geometry_masks": [
+          0,
+          6,
+          32,
+          36,
+          38
+        ],
+        "neutral_chain_profile": [
+          0.0,
+          0.3172245483730827,
+          0.25980938712947377,
+          0.0,
+          0.4229660644974435
+        ],
+        "nonneutral_chain_mean_profile": [
+          0.0,
+          0.3172245483730827,
+          0.25980938712947377,
+          0.0,
+          0.4229660644974437
+        ],
+        "neutral_vs_nonneutral_geometry_TV": 8.326672684688674e-17,
+        "nonneutral_internal_TV_diameter": 5.551115123125783e-17,
+        "h_times_V_chain_values": [
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278,
+          2.165048792943278
+        ],
+        "h_times_V_max_over_min": 1.0,
+        "factorizes_as_geometry_over_V_on_chain": true
+      }
+    },
+    "constant_cap_N4": {
+      "name": "constant canonical-state cap",
+      "horizon": 4,
+      "terminal_minimum": 1.0,
+      "terminal_maximum": 1.0,
+      "full_support": true,
+      "row_normalization_residual": 3.1086244689504383e-15,
+      "GL23_invariance_residual": 1.3322676295501878e-15,
+      "root_first_birth_relation_probability": 0.28927298174263444,
+      "stage_two_chain_geometry_response": {
+        "child_geometry_masks": [
+          0,
+          6,
+          32,
+          36,
+          38
+        ],
+        "neutral_chain_profile": [
+          0.0,
+          0.20744339843200604,
+          0.5208149049279798,
+          0.0,
+          0.27174169664001363
+        ],
+        "nonneutral_chain_mean_profile": [
+          0.0,
+          0.27678180940026675,
+          0.40667601705939715,
+          0.0,
+          0.3165421735403361
+        ],
+        "neutral_vs_nonneutral_geometry_TV": 0.1141388878685829,
+        "nonneutral_internal_TV_diameter": 1.1102230246251565e-16,
+        "h_times_V_chain_values": [
+          1.2176385984085765,
+          0.12848443686699584,
+          0.12848443686699584,
+          0.12848443686699584,
+          0.12848443686699584,
+          0.12848443686699587,
+          0.12848443686699584,
+          0.12848443686699584,
+          0.12848443686699584
+        ],
+        "h_times_V_max_over_min": 9.476934546314338,
+        "factorizes_as_geometry_over_V_on_chain": false
+      }
+    },
+    "inverse_potential_cap_N4": {
+      "name": "inverse-potential factorized cap",
+      "horizon": 4,
+      "terminal_minimum": 1.0,
+      "terminal_maximum": 270.4264074261526,
+      "full_support": true,
+      "row_normalization_residual": 4.3298697960381105e-15,
+      "GL23_invariance_residual": 1.1368683772161603e-13,
+      "root_first_birth_relation_probability": 0.44148174993409256,
+      "stage_two_chain_geometry_response": {
+        "child_geometry_masks": [
+          0,
+          6,
+          32,
+          36,
+          38
+        ],
+        "neutral_chain_profile": [
+          0.0,
+          0.331880231517373,
+          0.3112775796545904,
+          0.0,
+          0.356842188828037
+        ],
+        "nonneutral_chain_mean_profile": [
+          0.0,
+          0.3318802315173734,
+          0.31127757965458913,
+          0.0,
+          0.3568421888280375
+        ],
+        "neutral_vs_nonneutral_geometry_TV": 1.0824674490095276e-15,
+        "nonneutral_internal_TV_diameter": 3.885780586188048e-16,
+        "h_times_V_chain_values": [
+          6.517036509644153,
+          6.517036509644149,
+          6.517036509644149,
+          6.517036509644149,
+          6.517036509644149,
+          6.517036509644148,
+          6.517036509644149,
+          6.517036509644149,
+          6.517036509644144
+        ],
+        "h_times_V_max_over_min": 1.0000000000000013,
+        "factorizes_as_geometry_over_V_on_chain": true
+      }
+    }
+  },
+  "comparison": {
+    "constant_cap_exact_N3_geometry_response_TV": 0.12264147317873554,
+    "inverse_potential_exact_N3_geometry_response_TV": 8.326672684688674e-17,
+    "constant_cap_charge_coarse_N4_geometry_response_TV": 0.1141388878685829,
+    "inverse_potential_charge_coarse_N4_geometry_response_TV": 1.0824674490095276e-15,
+    "constant_cap_response_horizon_N3_to_N4_change": 0.008502585310152647,
+    "constant_cap_root_relation_probabilities_N2_N3_N4": [
+      0.2791814889387948,
+      0.28397693901814725,
+      0.28927298174263444
+    ],
+    "inverse_potential_root_relation_probabilities_N2_N3_N4": [
+      0.5497502466588939,
+      0.487893116856093,
+      0.44148174993409256
+    ]
+  },
+  "DGC_and_normalization": {
+    "maximum_completed_row_sum_residual": 4.3298697960381105e-15,
+    "maximum_cap_and_h_invariance_residual": 1.1368683772161603e-13,
+    "history_identity": "product_path P = product_path Q times Omega(final)/h_1(root)",
+    "DGC_reason": "h telescopes, raw TP-plus-decoration history weights depend only on the final decorated causet, and both tested caps are covariant"
+  },
+  "premortem": {
+    "analytical_test_first": "CLEAN_AFTER_REDESIGN: arbitrary-cap existence was rejected as tautological; two predeclared invariant full-support caps are tested",
+    "observable_well_defined": "CLEAN: charge-conditioned next-geometry marginals on canonical states are compared",
+    "smuggled_assumptions": "CLEAN: the constant and inverse-potential caps are named state choices, not consequences of CST",
+    "algorithm_artifact": "CLEAN: deterministic exact-state sums; horizon dependence is reported rather than interpreted as dynamics",
+    "effect_size": "CLEAN: TV response, zero-response control, and horizon drift are explicit",
+    "simplest_alternative": "CLEAN: entropic terminal-state reweighting is the accepted explanation for the constant-cap response",
+    "falsifiability": "CLEAN: rank-one cone image or zero response for every invariant cap would close state-selected backreaction"
+  },
+  "decision": {
+    "exact_covariant_positive_cone_contains_nonfactorizing_state": true,
+    "nonfactorizing_state_produces_geometry_response": true,
+    "factorized_control_produces_geometry_response": false,
+    "response_is_independent_of_cap_choice": false,
+    "charge_coarse_N4_response_matches_exact_N3_response": false,
+    "full_archive_projective_horizon_consistency_certified": false,
+    "existing_law_selects_one_evaluation_state": false,
+    "backreaction_classification": "state-available_but_not_law-derived",
+    "programme_status_changed": false
+  },
+  "interpretation": "The smallest exact covariant archive cone already contains a full-support nonfactorizing evaluation state whose Doob-completed law is normalized, DGC, and charge-sensitive in its next-geometry marginal.  The inverse-potential cap gives zero charge response.  Therefore contextual covariant backreaction is mathematically available, but its presence and magnitude are selected by the evaluation/boundary state, not by the existing growth law.  The constant-cap response changes in the charge-coarse next-horizon check.  Because stage 4 omits cycle-memory fibers, this does not prove full-archive horizon dependence; it means projective horizon consistency is not certified."
+}

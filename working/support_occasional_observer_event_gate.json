@@ -1,0 +1,591 @@
+{
+  "title": "Minimal occasional observer-event law gate",
+  "model": {
+    "eligible_event_instrument": "K_no=sqrt(1-p) I; K_T=sqrt(p) P_T for fifteen intrinsic support contexts",
+    "reduced_channel": "Phi_p(rho)=(1-p)rho+p Delta_support(rho)",
+    "coherence_after_schedule": "product_k(1-p_k)",
+    "global_interpretation": "pure Stinespring state when all event records are retained; mixed reduced state when records are ignored"
+  },
+  "event_roles": [
+    {
+      "role": "nonobserver append",
+      "condition": "p=0 or no read coupling",
+      "state": "coherence retained"
+    },
+    {
+      "role": "private/premeasurement event",
+      "condition": "support is entangled with a retained local memory",
+      "state": "global pure, locally decohered"
+    },
+    {
+      "role": "public observer event",
+      "condition": "orthogonal support record is durably copied into the causal future",
+      "state": "effective support superselection for observers without all copies"
+    },
+    {
+      "role": "erased observer",
+      "condition": "every record copy is coherently uncomputed",
+      "state": "coherence can in principle return"
+    },
+    {
+      "role": "fundamentally discarded record",
+      "condition": "nonunitary trace/discard is part of the law",
+      "state": "objective mixedness; additional law"
+    }
+  ],
+  "hazard_law_ledger": [
+    {
+      "law": "constant p on symmetry-equivalent eligible events",
+      "status": "covariant conditional family; p unselected"
+    },
+    {
+      "law": "p=f(isomorphism-invariant causal past and available records)",
+      "status": "locally admissible if Bell/spectator and cylinder consistency pass"
+    },
+    {
+      "law": "p depends on an unread support label",
+      "status": "invalid as a classical rule; must be implemented by a linear quantum instrument"
+    },
+    {
+      "law": "p differs among the fifteen bare K(2,6) supports",
+      "status": "breaks S6 unless additional physical context distinguishes their orbits"
+    },
+    {
+      "law": "p fires at fresh cycle/support closure",
+      "status": "ongoing-publication law, not derivable from a primordial boundary state"
+    },
+    {
+      "law": "p supplied by an initial correlated state",
+      "status": "state option; cannot publish genuinely fresh independent support without a read channel"
+    }
+  ],
+  "single_event_rows": [
+    {
+      "observation_hazard": 0.0,
+      "trace_preservation_residual": 0.0,
+      "channel_formula_residual": 0.0,
+      "reduced_uniform_purity": 0.9999999999999998,
+      "predicted_uniform_purity": 1.0,
+      "uniform_eigenvalues": [
+        1.0,
+        1.0081286234504726e-16,
+        5.87344139478585e-33,
+        1.681602877460656e-33,
+        5.1901784383441035e-49,
+        1.350938117399602e-49,
+        1.8945177746458963e-65,
+        2.8543892503136553e-69,
+        -4.778864640080918e-66,
+        -2.274802561902408e-52,
+        -3.173098428484289e-49,
+        -6.252329211597654e-49,
+        -3.703184383472019e-33,
+        -1.276754665871683e-18,
+        -1.5504725891043358e-16
+      ],
+      "predicted_eigenvalues": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "global_record_included_purity": 0.9999999999999998,
+      "conditional_branch_purities": [
+        1.0
+      ]
+    },
+    {
+      "observation_hazard": 0.05,
+      "trace_preservation_residual": 1.1102230246251565e-16,
+      "channel_formula_residual": 2.7755575615628914e-17,
+      "reduced_uniform_purity": 0.9089999999999996,
+      "predicted_uniform_purity": 0.909,
+      "uniform_eigenvalues": [
+        0.953333333333333,
+        0.0033333333333335187,
+        0.003333333333333331,
+        0.003333333333333328,
+        0.0033333333333333275,
+        0.003333333333333327,
+        0.003333333333333327,
+        0.003333333333333327,
+        0.003333333333333327,
+        0.0033333333333333266,
+        0.003333333333333326,
+        0.003333333333333326,
+        0.0033333333333333244,
+        0.003333333333333324,
+        0.003333333333333321
+      ],
+      "predicted_eigenvalues": [
+        0.9533333333333334,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335
+      ],
+      "global_record_included_purity": 0.9999999999999998,
+      "conditional_branch_purities": [
+        0.9999999999999998,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "observation_hazard": 0.2,
+      "trace_preservation_residual": 1.1102230246251565e-16,
+      "channel_formula_residual": 5.551115123125783e-17,
+      "reduced_uniform_purity": 0.6639999999999995,
+      "predicted_uniform_purity": 0.664,
+      "uniform_eigenvalues": [
+        0.8133333333333332,
+        0.013333333333333383,
+        0.01333333333333335,
+        0.013333333333333345,
+        0.01333333333333334,
+        0.013333333333333338,
+        0.013333333333333338,
+        0.013333333333333334,
+        0.013333333333333332,
+        0.013333333333333332,
+        0.01333333333333333,
+        0.01333333333333333,
+        0.013333333333333329,
+        0.013333333333333326,
+        0.01333333333333309
+      ],
+      "predicted_eigenvalues": [
+        0.8133333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334,
+        0.013333333333333334
+      ],
+      "global_record_included_purity": 0.9999999999999994,
+      "conditional_branch_purities": [
+        0.9999999999999998,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "observation_hazard": 0.5,
+      "trace_preservation_residual": 2.220446049250313e-16,
+      "channel_formula_residual": 5.551115123125783e-17,
+      "reduced_uniform_purity": 0.30000000000000004,
+      "predicted_uniform_purity": 0.3,
+      "uniform_eigenvalues": [
+        0.5333333333333332,
+        0.03333333333333336,
+        0.03333333333333335,
+        0.03333333333333334,
+        0.03333333333333334,
+        0.03333333333333334,
+        0.03333333333333334,
+        0.033333333333333326,
+        0.033333333333333326,
+        0.03333333333333332,
+        0.03333333333333332,
+        0.03333333333333331,
+        0.033333333333333305,
+        0.03333333333333329,
+        0.03333333333333319
+      ],
+      "predicted_eigenvalues": [
+        0.5333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.03333333333333333
+      ],
+      "global_record_included_purity": 0.9999999999999998,
+      "conditional_branch_purities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "observation_hazard": 1.0,
+      "trace_preservation_residual": 0.0,
+      "channel_formula_residual": 0.0,
+      "reduced_uniform_purity": 0.06666666666666665,
+      "predicted_uniform_purity": 0.06666666666666667,
+      "uniform_eigenvalues": [
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665,
+        0.06666666666666665
+      ],
+      "predicted_eigenvalues": [
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666667,
+        0.06666666666666665
+      ],
+      "global_record_included_purity": 0.9999999999999996,
+      "conditional_branch_purities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "repetition_rows": [
+    {
+      "observation_hazard": 0.05,
+      "eligible_event_count": 1,
+      "remaining_inter_context_coherence": 0.95,
+      "probability_at_least_one_publication": 0.050000000000000044,
+      "residual": 2.7755575615628914e-17
+    },
+    {
+      "observation_hazard": 0.05,
+      "eligible_event_count": 2,
+      "remaining_inter_context_coherence": 0.9025,
+      "probability_at_least_one_publication": 0.09750000000000003,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "observation_hazard": 0.05,
+      "eligible_event_count": 5,
+      "remaining_inter_context_coherence": 0.7737809374999998,
+      "probability_at_least_one_publication": 0.22621906250000023,
+      "residual": 1.3877787807814457e-16
+    },
+    {
+      "observation_hazard": 0.05,
+      "eligible_event_count": 10,
+      "remaining_inter_context_coherence": 0.5987369392383787,
+      "probability_at_least_one_publication": 0.4012630607616213,
+      "residual": 1.6653345369377348e-16
+    },
+    {
+      "observation_hazard": 0.05,
+      "eligible_event_count": 25,
+      "remaining_inter_context_coherence": 0.27738957312183377,
+      "probability_at_least_one_publication": 0.7226104268781662,
+      "residual": 1.734723475976807e-16
+    },
+    {
+      "observation_hazard": 0.2,
+      "eligible_event_count": 1,
+      "remaining_inter_context_coherence": 0.8,
+      "probability_at_least_one_publication": 0.19999999999999996,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "observation_hazard": 0.2,
+      "eligible_event_count": 2,
+      "remaining_inter_context_coherence": 0.6400000000000001,
+      "probability_at_least_one_publication": 0.3599999999999999,
+      "residual": 5.594315114139762e-17
+    },
+    {
+      "observation_hazard": 0.2,
+      "eligible_event_count": 5,
+      "remaining_inter_context_coherence": 0.3276800000000001,
+      "probability_at_least_one_publication": 0.6723199999999999,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "observation_hazard": 0.2,
+      "eligible_event_count": 10,
+      "remaining_inter_context_coherence": 0.10737418240000006,
+      "probability_at_least_one_publication": 0.8926258175999999,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "observation_hazard": 0.2,
+      "eligible_event_count": 25,
+      "remaining_inter_context_coherence": 0.0037778931862957215,
+      "probability_at_least_one_publication": 0.9962221068137043,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "observation_hazard": 0.5,
+      "eligible_event_count": 1,
+      "remaining_inter_context_coherence": 0.5,
+      "probability_at_least_one_publication": 0.5,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "observation_hazard": 0.5,
+      "eligible_event_count": 2,
+      "remaining_inter_context_coherence": 0.25,
+      "probability_at_least_one_publication": 0.75,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "observation_hazard": 0.5,
+      "eligible_event_count": 5,
+      "remaining_inter_context_coherence": 0.03125,
+      "probability_at_least_one_publication": 0.96875,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "observation_hazard": 0.5,
+      "eligible_event_count": 10,
+      "remaining_inter_context_coherence": 0.0009765625,
+      "probability_at_least_one_publication": 0.9990234375,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "observation_hazard": 0.5,
+      "eligible_event_count": 25,
+      "remaining_inter_context_coherence": 2.9802322387695312e-08,
+      "probability_at_least_one_publication": 0.9999999701976776,
+      "residual": 2.220446049250313e-16
+    }
+  ],
+  "varying_hazard_control": {
+    "hazards": [
+      0.05,
+      0.0,
+      0.2,
+      0.1,
+      0.5
+    ],
+    "remaining_coherence": 0.342,
+    "residual": 5.551115123125783e-17
+  },
+  "geometry_controls": {
+    "record_blind_diagonal": [
+      {
+        "observation_hazard": 0.0,
+        "before": 0.4937038405488876,
+        "after": 0.4937038405488876,
+        "change": 0.0
+      },
+      {
+        "observation_hazard": 0.05,
+        "before": 0.4937038405488876,
+        "after": 0.4937038405488876,
+        "change": 0.0
+      },
+      {
+        "observation_hazard": 0.2,
+        "before": 0.4937038405488876,
+        "after": 0.4937038405488876,
+        "change": 0.0
+      },
+      {
+        "observation_hazard": 0.5,
+        "before": 0.4937038405488876,
+        "after": 0.4937038405488877,
+        "change": 1.1102230246251565e-16
+      },
+      {
+        "observation_hazard": 1.0,
+        "before": 0.4937038405488876,
+        "after": 0.4937038405488876,
+        "change": 0.0
+      }
+    ],
+    "maximum_diagonal_change": 1.1102230246251565e-16,
+    "coherence_sensitive": [
+      {
+        "observation_hazard": 0.0,
+        "coherent_geometry_probability": 0.5533333333333332,
+        "predicted_probability": 0.5533333333333332,
+        "interference_contribution_multiplier": 1.0
+      },
+      {
+        "observation_hazard": 0.05,
+        "coherent_geometry_probability": 0.5506666666666664,
+        "predicted_probability": 0.5506666666666665,
+        "interference_contribution_multiplier": 0.95
+      },
+      {
+        "observation_hazard": 0.2,
+        "coherent_geometry_probability": 0.5426666666666665,
+        "predicted_probability": 0.5426666666666665,
+        "interference_contribution_multiplier": 0.8
+      },
+      {
+        "observation_hazard": 0.5,
+        "coherent_geometry_probability": 0.5266666666666667,
+        "predicted_probability": 0.5266666666666665,
+        "interference_contribution_multiplier": 0.5
+      },
+      {
+        "observation_hazard": 1.0,
+        "coherent_geometry_probability": 0.4999999999999999,
+        "predicted_probability": 0.4999999999999999,
+        "interference_contribution_multiplier": 0.0
+      }
+    ],
+    "maximum_coherent_scaling_residual": 2.220446049250313e-16,
+    "record_conditioned_feedback": [
+      {
+        "observation_hazard": 0.0,
+        "geometry_probability": 0.25,
+        "record_blind_control": 0.25
+      },
+      {
+        "observation_hazard": 0.05,
+        "geometry_probability": 0.2635774472976767,
+        "record_blind_control": 0.25
+      },
+      {
+        "observation_hazard": 0.2,
+        "geometry_probability": 0.3043097891907069,
+        "record_blind_control": 0.25
+      },
+      {
+        "observation_hazard": 0.5,
+        "geometry_probability": 0.38577447297676715,
+        "record_blind_control": 0.25
+      },
+      {
+        "observation_hazard": 1.0,
+        "geometry_probability": 0.5215489459535343,
+        "record_blind_control": 0.25
+      }
+    ]
+  },
+  "decisions": {
+    "occasional_observation_is_a_CPTP_support_dephasing_channel": true,
+    "global_purity_and_reduced_decoherence_are_compatible": true,
+    "repeated_observer_opportunities_multiply_coherence_survival": true,
+    "record_blind_diagonal_geometry_is_unchanged": true,
+    "coherence_sensitive_geometry_changes_with_observation_hazard": true,
+    "classical_geometry_change_requires_explicit_record_feedback": true
+  },
+  "all_tests_pass": true,
+  "verdict": "PASS: occasional observer-events give a consistent pure-global/decohered-relative process. Observation frequency controls coherence, but changes classical topology/geometry only through a coherence-sensitive future comparison or an explicitly chosen record-feedback law.",
+  "status": {
+    "D63": "derived_contract: exact observer-event channel classification, purity ledger, coherence product law, and record-blind geometry nonresponse theorem",
+    "C63": "conditional_extension: a Bernoulli support-publication hazard p at eligible events produces controlled partial classicalization"
+  },
+  "limitations": [
+    "no value or functional form of p is selected",
+    "eligibility of an event to observe is not selected",
+    "the geometry effects are controls proving dependence/nondependence, not an adopted topology observable",
+    "record-conditioned feedback can change geometry but its kernel is a new law input",
+    "no continuum, dimension, metric, or phenomenological prediction follows from this gate"
+  ],
+  "premortem": {
+    "analytic_test_first": "CLEAN: channel, purity and repeated-coherence laws are closed-form identities",
+    "observable": "CLEAN: the measured variable is D60 intrinsic support; geometry controls are explicitly labeled",
+    "smuggled_assumption": "CLEAN: p, event eligibility and feedback kernel are conditional inputs, not derived",
+    "physical_vs_algorithmic": "CLEAN: hazards are attached to invariant eligible events, not simulation step number",
+    "scale": "CLEAN WITH LIMIT: exponential coherence law is exact; no large-causet geometry claim is made",
+    "simplest_alternative": "CLEAN: record-blind diagonal geometry control proves decoherence alone need not alter geometry",
+    "falsifier": "failure of CPTP normalization, global isometry, coherence product, diagonal nonresponse, or explicit-feedback dependence rejects the classification"
+  }
+}

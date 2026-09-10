@@ -1,0 +1,108 @@
+{
+  "title": "Amplitude-level fibre-blind lift and record-Gram gate",
+  "scope": {
+    "append_subcategory": "all finite independent-birth squares, certified through parent size four",
+    "amplitude_objects": "normalized scalar append amplitudes and their D45 operator-valued tensor lifts",
+    "publication_scope": "C51-type sharp records and edge-disjoint commuting repetitions",
+    "csg_role": "positive comparison witnesses only; not adopted"
+  },
+  "analytic_theorem": {
+    "scalar_lift": "W_f=a_f V_f preserves normalization because V_f^*V_f=I and child sectors are orthogonal",
+    "composition": "if V_g V_f=V_gprime V_fprime on a refoliation square, the lifted residual equals the base amplitude residual",
+    "operator_extension": "A_f maps to A_f tensor V_f, preserving adjoints, sums, composition equalities and projective cocycles",
+    "record_gram": "D_lift(gamma,gamma')=D_base(gamma,gamma') K(gamma,gamma'), where K is the positive record Gram matrix and K(gamma,gamma)=1",
+    "future_cap": "a common fibre effect multiplies all routes by one factor; path-dependent retrodiction requires a path-sensitive retained record and a chosen boundary effect"
+  },
+  "finite_append_certificate": {
+    "level_counts": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "3": 7,
+      "4": 40
+    },
+    "covariant_family_rows": [
+      {
+        "p": "1/3",
+        "theta": 0.0,
+        "normalization_residual": 0.0,
+        "diamonds": 3645,
+        "relation_factor_failures": 0,
+        "edge_Haar_factor_failures": 0,
+        "maximum_base_residual": 5.551115123125783e-17,
+        "nonzero_base_defects": 0,
+        "maximum_lift_minus_base_residual": 0.0
+      },
+      {
+        "p": "1/3",
+        "theta": 0.371,
+        "normalization_residual": 1.1102230246251565e-16,
+        "diamonds": 3645,
+        "relation_factor_failures": 0,
+        "edge_Haar_factor_failures": 0,
+        "maximum_base_residual": 5.721958498152797e-17,
+        "nonzero_base_defects": 0,
+        "maximum_lift_minus_base_residual": 0.0
+      },
+      {
+        "p": "2/3",
+        "theta": -0.227,
+        "normalization_residual": 2.220446049250313e-16,
+        "diamonds": 3645,
+        "relation_factor_failures": 0,
+        "edge_Haar_factor_failures": 0,
+        "maximum_base_residual": 4.220764384040162e-17,
+        "nonzero_base_defects": 0,
+        "maximum_lift_minus_base_residual": 0.0
+      }
+    ],
+    "generic_defect_preservation_control": {
+      "normalization_residual": 4.440892098500626e-16,
+      "diamonds": 3645,
+      "relation_factor_failures": 0,
+      "edge_Haar_factor_failures": 0,
+      "maximum_base_residual": 0.11386340999064858,
+      "nonzero_base_defects": 3238,
+      "maximum_lift_minus_base_residual": 0.0
+    },
+    "p_one_third_vs_two_thirds_born_TV_at_five_events": 0.6672255245643449
+  },
+  "record_gram_certificate": {
+    "history_count": 18,
+    "trace_unrecorded": 1.0,
+    "trace_recorded": 1.0,
+    "diagonal_residual": 0.0,
+    "same_record_coherence_residual": 0.0,
+    "cross_record_coherence_maximum": 0.0,
+    "unrecorded_purity": 0.9999999999999999,
+    "recorded_purity": 0.15804711994983428,
+    "minimum_recorded_eigenvalue": -5.234701648087282e-17,
+    "interpretation": "D_recorded = D_base Hadamard K_record; diagonals survive and only distinguishable-record off-diagonals vanish"
+  },
+  "future_cap_certificate": {
+    "Haar_cap_amplitude_residual": 0.0,
+    "common_cap_route_probability_tv": 0.0,
+    "path_sensitive_cap_success_probability": 0.3333333333333333,
+    "path_sensitive_conditional_route_probabilities": [
+      1.0,
+      0.0
+    ],
+    "boundary_choice_required_for_retrodictive_selection": true
+  },
+  "decisions": {
+    "D45_fibre_is_strict_on_independent_birth_squares": true,
+    "normalized_base_amplitudes_remain_normalized_after_lift": true,
+    "covariant_base_amplitudes_remain_covariant_after_lift": true,
+    "lift_does_not_repair_non_covariant_base_family": true,
+    "inequivalent_amplitude_laws_both_lift": true,
+    "retained_record_preserves_all_history_diagonals": true,
+    "retained_record_changes_only_distinguishable_off_diagonals": true,
+    "recorded_decoherence_functional_is_strongly_positive": true,
+    "fibre_blind_future_cap_preserves_relative_route_weights": true,
+    "path_sensitive_future_selection_requires_added_boundary_effect": true,
+    "existing_decorated_fibre_selects_unique_amplitude_functor": false,
+    "csg_adopted_as_target_dynamics": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "The present decorated carrier is a faithful spectator lift for append amplitudes: it preserves base consistency and inconsistency and therefore selects no amplitude law. Declared publication changes the off-diagonal decoherence functional through a positive record Gram kernel without changing diagonal history weights. A will-have-been reading is available through a future effect, but path selection then comes from that boundary effect and its retained records, not from bare categorical kinematics."
+}

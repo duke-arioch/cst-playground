@@ -1,0 +1,146 @@
+{
+  "title": "Decorated-append support and fiber-factorization gate",
+  "status": "derived support-nonselection theorem",
+  "scope": {
+    "carrier": "D45 immutable Hasse-edge archive with G=F3^2",
+    "growth": "all naturally labelled maximal appends through five parent events, backed by an all-finite factorization proof",
+    "probability_law": "none; CSG is not used",
+    "excluded_claims": [
+      "selection of a geometry measure from raw cardinality",
+      "derivation of a nonzero newborn charge constraint",
+      "continuum geometry"
+    ]
+  },
+  "analytic_results": {
+    "edge_factorization": "E(D)=E(C) disjoint_union E_new for every maximal append",
+    "archive_fiber": "res^(-1)(a)=G^E_new, so |fiber|=9^k and is never empty",
+    "incidence_increment": "the old-source rows of the new-star incidence matrix contain I_k, so b -> delta q is injective",
+    "Haar_mass": "sum_(b in G^k) 9^(-k)=1 independently of k",
+    "fresh_cycle_rank": "Delta beta_1=k-c, where c is the number of parent graph components touched by the new star",
+    "fixed_old_incidence_control": "requiring old q to remain fixed forces b=0 but still leaves every geometry child",
+    "fixed_total_charge_control": "requiring sum(delta q)=0 leaves 9^(k-1) extensions for k>0 and one for k=0",
+    "raw_counting_control": "raw multiplicity is the chosen coboundary 9^(Delta |E|), not normalized conditional Haar"
+  },
+  "census": {
+    "parent_event_cutoff": 5,
+    "state_counts_by_events": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "3": 7,
+      "4": 40,
+      "5": 357,
+      "6": 4824
+    },
+    "transition_count": 5231,
+    "new_edge_count_histogram": {
+      "0": 408,
+      "1": 1971,
+      "2": 2126,
+      "3": 667,
+      "4": 58,
+      "5": 1
+    },
+    "fresh_cycle_rank_histogram": {
+      "0": 3717,
+      "1": 1360,
+      "2": 152,
+      "3": 2
+    },
+    "empty_core_fibers": 0,
+    "empty_fixed_old_incidence_fibers": 0,
+    "empty_fixed_total_charge_fibers": 0,
+    "empty_supplied_nonzero_newborn_charge_fibers": 408
+  },
+  "raw_counting_control": {
+    "parent": [
+      0,
+      1,
+      1,
+      7
+    ],
+    "child_count": 6,
+    "new_edge_count_histogram": {
+      "0": 1,
+      "1": 4,
+      "2": 1
+    },
+    "uniform_base": [
+      "1/6",
+      "1/6",
+      "1/6",
+      "1/6",
+      "1/6",
+      "1/6"
+    ],
+    "raw_fiber_tilt": [
+      "1/118",
+      "9/118",
+      "9/118",
+      "9/118",
+      "81/118",
+      "9/118"
+    ],
+    "TV_from_uniform_base": "92/177",
+    "interpretation": "Weighting by raw fiber cardinality inserts the endpoint coboundary F(D)/F(C)=9^(|E(D)|-|E(C)|); normalized Haar assigns unit mass to every nonempty conditional fiber instead."
+  },
+  "refoliation_control": {
+    "independent_birth_squares": 3645,
+    "raw_fiber_product_failures": 0
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The edge-set factorization proves surjectivity; the finite census only corroborates it."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "Fiber emptiness and cardinality belong to the canonical archive-restriction map."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Fixed-charge and raw-counting variants are reported only as optional controls, not core laws."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All quantities are Hasse-graph invariants and independent of birth proposal order."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Support is exact zero/nonzero; the raw-counting control reports an exact TV distance."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The universal zero-label extension explains nonemptiness; multiplicity is kept separate from support."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "One legal append with an empty core fiber or a noninjective new-star incidence map falsifies the theorem."
+    }
+  ],
+  "decisions": {
+    "maximal_append_preserves_every_old_Hasse_edge": true,
+    "new_Hasse_edges_are_exactly_the_precursor_maximal_star": true,
+    "core_archive_restriction_is_surjective_for_every_geometry_child": true,
+    "core_fiber_cardinality_is_9_to_the_new_edge_count": true,
+    "normalized_Haar_gives_unit_conditional_mass_to_every_geometry_child": true,
+    "new_star_incidence_map_is_injective": true,
+    "fresh_cycle_rank_is_k_minus_touched_components": true,
+    "even_fixed_old_incidence_leaves_one_zero_extension_per_child": true,
+    "fixed_total_unsigned_charge_never_empties_a_geometry_child": true,
+    "a_supplied_nonzero_newborn_charge_can_empty_the_isolated_birth_fiber": true,
+    "raw_fiber_multiplicity_can_bias_geometry_if_adopted_as_a_measure": true,
+    "raw_fiber_multiplicity_is_refoliation_path_independent_before_row_normalization": true,
+    "core_conservation_law_selects_geometry_support": false,
+    "normalized_edge_Haar_multiplicity_selects_geometry_probabilities": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "The established edge-first conservation law cannot remove an undecorated causal-set append from support. Every legal child has a canonical zero-label extension and exactly 9^k total extensions. Normalized Haar makes that conditional fiber mass one, so neither support nor geometry probability is selected. Geometry support changes only after an additional target-charge, nonzero-flux, bounded-incidence, or similar constraint is supplied."
+}

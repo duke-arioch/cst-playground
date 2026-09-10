@@ -1,0 +1,2299 @@
+{
+  "title": "Intrinsic 24-carrier theta restriction and Haar-descent gate",
+  "scope": {
+    "field": "F3",
+    "global_graph": "K_(2,4)",
+    "local_graph": "K_(2,3)",
+    "global_carrier_dimension": 24,
+    "distinction": "chosen section versus canonical Haar marginal versus literal old M4 retention"
+  },
+  "local_intrinsic_classification": {
+    "joint_group_order": 288,
+    "orbit_rows": [
+      {
+        "size": 1,
+        "affine_rank": 0,
+        "linear_rank": 0,
+        "matrix_rank": 0
+      },
+      {
+        "size": 8,
+        "affine_rank": 2,
+        "linear_rank": 2,
+        "matrix_rank": 1
+      },
+      {
+        "size": 24,
+        "affine_rank": 4,
+        "linear_rank": 4,
+        "matrix_rank": 1
+      },
+      {
+        "size": 48,
+        "affine_rank": 4,
+        "linear_rank": 4,
+        "matrix_rank": 2
+      }
+    ],
+    "cocycles": {
+      "generated_group_order": 288,
+      "Z1_dimension": 4,
+      "B1_dimension": 4,
+      "H1_dimension": 0
+    },
+    "minimum_dimension": 24,
+    "translation_stabilizer_argument": "the unique proper nonzero invariant subspace is the dimension-2 span of the size-8 orbit; a carrier stabilized by it is a union of 9-point cosets and needs at least three quotient points to affinely span dimension 4, hence has size at least 27; the zero-stabilizer branch translates to an invariant orbit union and has minimum 24"
+  },
+  "charts": [
+    {
+      "omitted_branch": 0,
+      "map": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "kernel": [
+        1,
+        0,
+        0
+      ],
+      "section_count": 9,
+      "equivariant_section_count": 0,
+      "section_unique_count_histogram": {
+        "16": 3,
+        "17": 3,
+        "24": 3
+      },
+      "faithful_section_count": 3,
+      "section_rows": [
+        {
+          "section": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            0,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            2,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            2,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            2,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        }
+      ],
+      "block_size_histogram": {
+        "3": 8
+      },
+      "block_rows": [
+        {
+          "kernel_character": [
+            0,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              0,
+              0,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            0,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            3,
+            4,
+            5
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              0,
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            6,
+            9,
+            12
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            7,
+            10,
+            13
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              2,
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            8,
+            11,
+            14
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              2,
+              1,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            15,
+            18,
+            21
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              1,
+              2,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            16,
+            19,
+            22
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              1,
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            17,
+            20,
+            23
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              1,
+              2,
+              1,
+              2
+            ]
+          }
+        }
+      ],
+      "marginal_outcome_count": 81,
+      "marginal_normalization_residual": 1.7763568394002505e-15,
+      "marginal_effect_span": 25
+    },
+    {
+      "omitted_branch": 1,
+      "map": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "section_count": 9,
+      "equivariant_section_count": 0,
+      "section_unique_count_histogram": {
+        "16": 3,
+        "17": 3,
+        "24": 3
+      },
+      "faithful_section_count": 3,
+      "section_rows": [
+        {
+          "section": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            0,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            0,
+            2,
+            1,
+            1,
+            0,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            2,
+            1,
+            2,
+            2,
+            0,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            2,
+            2,
+            2,
+            1,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        }
+      ],
+      "block_size_histogram": {
+        "3": 8
+      },
+      "block_rows": [
+        {
+          "kernel_character": [
+            0,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              0,
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            0,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            2,
+            3,
+            4
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              0,
+              0,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            6,
+            9,
+            21
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              1,
+              2,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            7,
+            10,
+            23
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              1,
+              2,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            8,
+            11,
+            22
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              1,
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            12,
+            15,
+            18
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            14,
+            16,
+            19
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              2,
+              1,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            13,
+            17,
+            20
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              2,
+              1,
+              2,
+              1
+            ]
+          }
+        }
+      ],
+      "marginal_outcome_count": 81,
+      "marginal_normalization_residual": 1.7763568394002505e-15,
+      "marginal_effect_span": 25
+    },
+    {
+      "omitted_branch": 2,
+      "map": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "kernel": [
+        0,
+        1,
+        2
+      ],
+      "section_count": 9,
+      "equivariant_section_count": 0,
+      "section_unique_count_histogram": {
+        "16": 3,
+        "17": 3,
+        "24": 3
+      },
+      "faithful_section_count": 3,
+      "section_rows": [
+        {
+          "section": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            2,
+            0,
+            1,
+            1
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            2,
+            2,
+            1,
+            2
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        }
+      ],
+      "block_size_histogram": {
+        "3": 8
+      },
+      "block_rows": [
+        {
+          "kernel_character": [
+            0,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            1,
+            2,
+            4
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            0,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            9,
+            12,
+            18
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              2,
+              2,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            10,
+            13,
+            20
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            11,
+            14,
+            19
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              2,
+              2,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            6,
+            15,
+            21
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            8,
+            16,
+            22
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              1,
+              1,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            7,
+            17,
+            23
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "marginal_outcome_count": 81,
+      "marginal_normalization_residual": 1.887379141862766e-15,
+      "marginal_effect_span": 25
+    },
+    {
+      "omitted_branch": 3,
+      "map": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "kernel": [
+        0,
+        0,
+        1
+      ],
+      "section_count": 9,
+      "equivariant_section_count": 0,
+      "section_unique_count_histogram": {
+        "16": 3,
+        "17": 3,
+        "24": 3
+      },
+      "faithful_section_count": 3,
+      "section_rows": [
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          "unique_projected_characters": 24,
+          "multiplicity_histogram": {
+            "1": 24
+          },
+          "projective_local_minimum_matches": 12,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          "unique_projected_characters": 17,
+          "multiplicity_histogram": {
+            "1": 16,
+            "8": 1
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        },
+        {
+          "section": [
+            1,
+            0,
+            0,
+            1,
+            2,
+            2
+          ],
+          "unique_projected_characters": 16,
+          "multiplicity_histogram": {
+            "1": 8,
+            "2": 8
+          },
+          "projective_local_minimum_matches": 0,
+          "equivariant": false
+        }
+      ],
+      "block_size_histogram": {
+        "3": 8
+      },
+      "block_rows": [
+        {
+          "kernel_character": [
+            0,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              0,
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            0,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            1,
+            4,
+            5
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              0,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            6,
+            12,
+            15
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            7,
+            13,
+            17
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              2,
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            1,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            8,
+            14,
+            16
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "translation": [
+              2,
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            0
+          ],
+          "size": 3,
+          "indices": [
+            9,
+            18,
+            21
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              0
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            1
+          ],
+          "size": 3,
+          "indices": [
+            11,
+            19,
+            22
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              2
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              1,
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "kernel_character": [
+            2,
+            2
+          ],
+          "size": 3,
+          "indices": [
+            10,
+            20,
+            23
+          ],
+          "affine_difference_rank": 2,
+          "distinct_phase_effects": 9,
+          "phase_effect_repetition_histogram": {
+            "9": 9
+          },
+          "old_M3_witness": {
+            "internal_direction": [
+              1,
+              1
+            ],
+            "causal_basis": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              1,
+              0,
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "marginal_outcome_count": 81,
+      "marginal_normalization_residual": 2.3314683517128287e-15,
+      "marginal_effect_span": 25
+    }
+  ],
+  "representative_local_algebra": {
+    "effect_span": 25,
+    "generated_algebra_dimension": 72,
+    "identified_as": "direct sum of eight M3 blocks",
+    "internal_GL2_block_covariance_failures": 0
+  },
+  "overlap_sewing": {
+    "chart_A_omits": 3,
+    "chart_B_omits": 0,
+    "intersection_matrix": [
+      [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "entry_histogram": {
+      "0": 48,
+      "1": 8,
+      "2": 8
+    },
+    "component_vertex_sizes": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "component_state_sizes": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "projective_line_mismatches": 0,
+    "joint_generated_algebra_dimension": 144,
+    "identified_as": "direct sum of four M6 blocks indexed by P1(F3)",
+    "shared_cycle_Fubini_residual": 5.887846720064157e-17,
+    "all_six_chart_pairs": [
+      {
+        "omitted_branches": [
+          0,
+          1
+        ],
+        "entry_histogram": {
+          "0": 48,
+          "1": 8,
+          "2": 8
+        },
+        "projective_line_mismatches": 0,
+        "component_state_sizes": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "generated_algebra_dimension": 144
+      },
+      {
+        "omitted_branches": [
+          0,
+          2
+        ],
+        "entry_histogram": {
+          "0": 48,
+          "1": 8,
+          "2": 8
+        },
+        "projective_line_mismatches": 0,
+        "component_state_sizes": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "generated_algebra_dimension": 144
+      },
+      {
+        "omitted_branches": [
+          0,
+          3
+        ],
+        "entry_histogram": {
+          "0": 48,
+          "1": 8,
+          "2": 8
+        },
+        "projective_line_mismatches": 0,
+        "component_state_sizes": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "generated_algebra_dimension": 144
+      },
+      {
+        "omitted_branches": [
+          1,
+          2
+        ],
+        "entry_histogram": {
+          "0": 48,
+          "1": 8,
+          "2": 8
+        },
+        "projective_line_mismatches": 0,
+        "component_state_sizes": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "generated_algebra_dimension": 144
+      },
+      {
+        "omitted_branches": [
+          1,
+          3
+        ],
+        "entry_histogram": {
+          "0": 48,
+          "1": 8,
+          "2": 8
+        },
+        "projective_line_mismatches": 0,
+        "component_state_sizes": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "generated_algebra_dimension": 144
+      },
+      {
+        "omitted_branches": [
+          2,
+          3
+        ],
+        "entry_histogram": {
+          "0": 48,
+          "1": 8,
+          "2": 8
+        },
+        "projective_line_mismatches": 0,
+        "component_state_sizes": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "generated_algebra_dimension": 144
+      }
+    ],
+    "complete_four_chart_cover_component_sizes": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "complete_four_chart_cover_algebra_dimension": 144
+  },
+  "old_M4_test": {
+    "rows": [
+      {
+        "internal_read": [
+          0,
+          1
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          0,
+          2
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          1,
+          0
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          1,
+          1
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          1,
+          2
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          2,
+          0
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          2,
+          1
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      },
+      {
+        "internal_read": [
+          2,
+          2
+        ],
+        "distinct_scalar_characters": 7,
+        "multiplicity_histogram": {
+          "3": 6,
+          "6": 1
+        },
+        "maximum_M4_translate_overlap": 3,
+        "containing_M4_translates": 0
+      }
+    ],
+    "maximum_translate_overlap": 3,
+    "exact_containment_count": 0
+  },
+  "decisions": {
+    "local_projective_minimum_is_24": true,
+    "section_descent_exists_but_is_not_natural": true,
+    "canonical_Haar_theta_marginal_is_eight_qutrit_blocks": true,
+    "representative_theta_marginal_generates_direct_sum_M3_power_8": true,
+    "two_theta_charts_sew_to_four_projective_axis_M6_sectors": true,
+    "every_theta_pair_and_the_complete_cover_stabilize_at_M6_power_4": true,
+    "theta_overlap_Haar_descent_is_Fubini_natural": true,
+    "old_global_M4_character_simplex_is_not_retained": true
+  },
+  "all_tests_pass": true,
+  "verdict": "PASS local observer recovery, FAIL literal M4 continuity: the section-free Haar marginal of the intrinsic 24-state phase frame is an internally covariant bundle of eight exact old-M3 qutrit observers.  Two overlapping theta charts sew into four six-state projective-decoration-axis sectors. No causal-equivariant linear section exists, and no scalar internal read contains the old four-path M4 character simplex.",
+  "status": {
+    "D56": "derived_contract: the restriction sequence is nonsplit and literal M4 continuity fails",
+    "C59": "conditional_extension: conditional on C58's phase frame, canonical Haar descent recovers eight covariant M3 sectors and exact overlap sewing",
+    "adoption": "24 is sufficient for local qutrit phenomenology; 241 remains necessary only if literal old global-frame continuity is imposed"
+  },
+  "limitations": [
+    "finite K_(2,4) with its four K_(2,3) theta subcharts only",
+    "C59 inherits the conditional status of the chosen uniform phase fiducial in C58",
+    "direct-sum recovery is operational, not a unitary identification with the irreducible local 24-character orbit",
+    "the result selects neither publication nor geometry postprocessing"
+  ],
+  "premortem": {
+    "analytic_test_first": "CLEAN: exact orbit, cocycle, section, kernel, and character calculations precede effect algebra numerics",
+    "observable": "CLEAN: character multiplicities, normalized marginal effects, generated observable algebras, and overlap sectors are explicit",
+    "smuggled_assumption": "CLEAN: every chosen section is enumerated and kept separate from section-free Haar descent",
+    "physical_vs_algorithmic": "CLEAN: repeated effect labels are coarsened only when the effect operators are exactly identical",
+    "scale": "CLEAN WITH LIMIT: theorem is finite-support K_(2,4), not an arbitrary-cover claim",
+    "simplest_alternative": "CLEAN: direct-sum M3 recovery is reported instead of forcing a local irreducible-24 identification",
+    "falsifier": "any equivariant section, a failed M3 block, non-Fubini overlap, or a contained M4 translate falsifies the verdict"
+  }
+}

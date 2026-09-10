@@ -1,0 +1,2465 @@
+{
+  "experiment": "D41 midpoint-scaling cross-observable validation",
+  "configuration": {
+    "sizes": [
+      2048,
+      4096
+    ],
+    "interval_bins": [
+      [
+        16,
+        31
+      ],
+      [
+        32,
+        63
+      ],
+      [
+        64,
+        127
+      ]
+    ],
+    "samples_per_bin_per_causet": 24,
+    "trials": {
+      "2048": 24,
+      "4096": 20
+    },
+    "reference_trials_per_exact_size": 100,
+    "bootstrap_replicates": 5000,
+    "seed": 20280831
+  },
+  "kernel_source": "support_typed_endpoint_geometry_heldout_gate.json",
+  "exact_size_Minkowski_midpoint_reference": {
+    "16": {
+      "mean": 2.746014999711538,
+      "standard_deviation": 0.30544564318030043
+    },
+    "17": {
+      "mean": 2.9019740910339924,
+      "standard_deviation": 0.28113813010718397
+    },
+    "18": {
+      "mean": 2.8349926261033693,
+      "standard_deviation": 0.33127460268046527
+    },
+    "19": {
+      "mean": 2.954694388119066,
+      "standard_deviation": 0.31461992699046576
+    },
+    "20": {
+      "mean": 2.9611298135346407,
+      "standard_deviation": 0.3161015217200906
+    },
+    "21": {
+      "mean": 2.9779414223172207,
+      "standard_deviation": 0.29693459416780815
+    },
+    "22": {
+      "mean": 3.0169340872701538,
+      "standard_deviation": 0.33353922038469047
+    },
+    "23": {
+      "mean": 3.1001333306459538,
+      "standard_deviation": 0.3268327371851404
+    },
+    "24": {
+      "mean": 3.107188000230769,
+      "standard_deviation": 0.29200576514844084
+    },
+    "25": {
+      "mean": 3.205329814320396,
+      "standard_deviation": 0.30693783827348026
+    },
+    "26": {
+      "mean": 3.156405874832931,
+      "standard_deviation": 0.3263633647878558
+    },
+    "27": {
+      "mean": 3.2405115017019295,
+      "standard_deviation": 0.3088153506500742
+    },
+    "28": {
+      "mean": 3.205378766923812,
+      "standard_deviation": 0.36206089639021194
+    },
+    "29": {
+      "mean": 3.2792591195867042,
+      "standard_deviation": 0.24968027273667656
+    },
+    "30": {
+      "mean": 3.2381174404170334,
+      "standard_deviation": 0.3052891661068947
+    },
+    "31": {
+      "mean": 3.3399995290053086,
+      "standard_deviation": 0.31066225931816116
+    },
+    "32": {
+      "mean": 3.333515031713475,
+      "standard_deviation": 0.2963636370505176
+    },
+    "33": {
+      "mean": 3.365458026093562,
+      "standard_deviation": 0.32040835958522823
+    },
+    "34": {
+      "mean": 3.379457842029362,
+      "standard_deviation": 0.28518209967922303
+    },
+    "35": {
+      "mean": 3.376650364263455,
+      "standard_deviation": 0.35528511334140506
+    },
+    "36": {
+      "mean": 3.447948846308519,
+      "standard_deviation": 0.30302004223447443
+    },
+    "37": {
+      "mean": 3.413096336771779,
+      "standard_deviation": 0.3262100682151857
+    },
+    "38": {
+      "mean": 3.4555416404992307,
+      "standard_deviation": 0.28354340119014193
+    },
+    "39": {
+      "mean": 3.4656466899762304,
+      "standard_deviation": 0.3063647457999131
+    },
+    "40": {
+      "mean": 3.4898843790963863,
+      "standard_deviation": 0.32207359265409946
+    },
+    "41": {
+      "mean": 3.4805384782131927,
+      "standard_deviation": 0.33537038751782056
+    },
+    "42": {
+      "mean": 3.4909743023011077,
+      "standard_deviation": 0.2858133237228701
+    },
+    "43": {
+      "mean": 3.5424705092460806,
+      "standard_deviation": 0.3208796025999594
+    },
+    "44": {
+      "mean": 3.549966967254042,
+      "standard_deviation": 0.3066763888768355
+    },
+    "45": {
+      "mean": 3.563120740938205,
+      "standard_deviation": 0.315048413410828
+    },
+    "46": {
+      "mean": 3.5357289940309955,
+      "standard_deviation": 0.3313842243013752
+    },
+    "47": {
+      "mean": 3.5896809951321433,
+      "standard_deviation": 0.30034597843048
+    },
+    "48": {
+      "mean": 3.5968516442333542,
+      "standard_deviation": 0.31513103966759415
+    },
+    "49": {
+      "mean": 3.6301441447230935,
+      "standard_deviation": 0.345980894521779
+    },
+    "50": {
+      "mean": 3.598128897608104,
+      "standard_deviation": 0.30573062404521034
+    },
+    "51": {
+      "mean": 3.6651137561788305,
+      "standard_deviation": 0.2859848118034996
+    },
+    "52": {
+      "mean": 3.7128786405995133,
+      "standard_deviation": 0.3477176818065079
+    },
+    "53": {
+      "mean": 3.591683321915699,
+      "standard_deviation": 0.3173393106948201
+    },
+    "54": {
+      "mean": 3.613176049629103,
+      "standard_deviation": 0.3180413389057523
+    },
+    "55": {
+      "mean": 3.6165243574576413,
+      "standard_deviation": 0.3161571867440241
+    },
+    "56": {
+      "mean": 3.6568017643321538,
+      "standard_deviation": 0.3603837786613633
+    },
+    "57": {
+      "mean": 3.691111000973192,
+      "standard_deviation": 0.32196891606238204
+    },
+    "58": {
+      "mean": 3.6788263160170143,
+      "standard_deviation": 0.34396068291915555
+    },
+    "59": {
+      "mean": 3.6698593714918473,
+      "standard_deviation": 0.31699037521686196
+    },
+    "60": {
+      "mean": 3.7257647819990978,
+      "standard_deviation": 0.3214102005291047
+    },
+    "61": {
+      "mean": 3.701924815605709,
+      "standard_deviation": 0.301798852267943
+    },
+    "62": {
+      "mean": 3.7715401948137846,
+      "standard_deviation": 0.29083662612588446
+    },
+    "63": {
+      "mean": 3.725363076982242,
+      "standard_deviation": 0.27514222241629605
+    },
+    "64": {
+      "mean": 3.712979393461713,
+      "standard_deviation": 0.33894989392721786
+    },
+    "65": {
+      "mean": 3.7366264676648053,
+      "standard_deviation": 0.30111011448570246
+    },
+    "66": {
+      "mean": 3.7241575298368814,
+      "standard_deviation": 0.3008273001467001
+    },
+    "67": {
+      "mean": 3.76748758825903,
+      "standard_deviation": 0.3532865056297722
+    },
+    "68": {
+      "mean": 3.762195476388848,
+      "standard_deviation": 0.30253166538595455
+    },
+    "69": {
+      "mean": 3.7779255451772285,
+      "standard_deviation": 0.2711782105344958
+    },
+    "70": {
+      "mean": 3.7554714203263306,
+      "standard_deviation": 0.29070499618228585
+    },
+    "71": {
+      "mean": 3.778559856967039,
+      "standard_deviation": 0.30743346731796867
+    },
+    "72": {
+      "mean": 3.827237286942374,
+      "standard_deviation": 0.29787422550666287
+    },
+    "73": {
+      "mean": 3.8492736289641045,
+      "standard_deviation": 0.2667356169849158
+    },
+    "74": {
+      "mean": 3.746727079138535,
+      "standard_deviation": 0.27598251953551667
+    },
+    "75": {
+      "mean": 3.854591366089337,
+      "standard_deviation": 0.30382882588881616
+    },
+    "76": {
+      "mean": 3.816807811563127,
+      "standard_deviation": 0.31240172114278475
+    },
+    "77": {
+      "mean": 3.8172222455253975,
+      "standard_deviation": 0.286128852944517
+    },
+    "78": {
+      "mean": 3.82726257721097,
+      "standard_deviation": 0.32177842065531953
+    },
+    "79": {
+      "mean": 3.8645335054136947,
+      "standard_deviation": 0.33207586995066607
+    },
+    "80": {
+      "mean": 3.792355077728756,
+      "standard_deviation": 0.27917098899136705
+    },
+    "81": {
+      "mean": 3.8154734111510997,
+      "standard_deviation": 0.29049473630034983
+    },
+    "82": {
+      "mean": 3.823943568855068,
+      "standard_deviation": 0.2972821702875997
+    },
+    "83": {
+      "mean": 3.8537502972134963,
+      "standard_deviation": 0.2914373581665648
+    },
+    "84": {
+      "mean": 3.8439696751324197,
+      "standard_deviation": 0.2815433900693326
+    },
+    "85": {
+      "mean": 3.8952502671582794,
+      "standard_deviation": 0.2897051203579091
+    },
+    "86": {
+      "mean": 3.8182750680832505,
+      "standard_deviation": 0.2998328064826549
+    },
+    "87": {
+      "mean": 3.8604993648719725,
+      "standard_deviation": 0.296293807733471
+    },
+    "88": {
+      "mean": 3.7924285667648587,
+      "standard_deviation": 0.24076391180573747
+    },
+    "89": {
+      "mean": 3.8736783634119947,
+      "standard_deviation": 0.2971410594035472
+    },
+    "90": {
+      "mean": 3.8661303562737412,
+      "standard_deviation": 0.30431336239993956
+    },
+    "91": {
+      "mean": 3.8855945769473412,
+      "standard_deviation": 0.3021208480619709
+    },
+    "92": {
+      "mean": 3.9041071932523757,
+      "standard_deviation": 0.29038647686462604
+    },
+    "93": {
+      "mean": 3.9116920497626557,
+      "standard_deviation": 0.3000535323118586
+    },
+    "94": {
+      "mean": 3.893035978031069,
+      "standard_deviation": 0.2887285649347171
+    },
+    "95": {
+      "mean": 3.8739638326686823,
+      "standard_deviation": 0.26973751184689904
+    },
+    "96": {
+      "mean": 3.8468572611819436,
+      "standard_deviation": 0.29523092401348044
+    },
+    "97": {
+      "mean": 3.890970733626739,
+      "standard_deviation": 0.30179073061413597
+    },
+    "98": {
+      "mean": 3.88123982763215,
+      "standard_deviation": 0.2978685097382222
+    },
+    "99": {
+      "mean": 3.896812254102769,
+      "standard_deviation": 0.30045655145807704
+    },
+    "100": {
+      "mean": 3.8990197724876863,
+      "standard_deviation": 0.31272726283690555
+    },
+    "101": {
+      "mean": 3.8902560964933963,
+      "standard_deviation": 0.26902872422545243
+    },
+    "102": {
+      "mean": 3.898648544111561,
+      "standard_deviation": 0.2741288789438005
+    },
+    "103": {
+      "mean": 3.959902233785863,
+      "standard_deviation": 0.28880527754339275
+    },
+    "104": {
+      "mean": 3.867547858542941,
+      "standard_deviation": 0.2830169042121862
+    },
+    "105": {
+      "mean": 3.8950545908662377,
+      "standard_deviation": 0.30739149163323926
+    },
+    "106": {
+      "mean": 3.931794505072302,
+      "standard_deviation": 0.2747063948696217
+    },
+    "107": {
+      "mean": 3.918733880801954,
+      "standard_deviation": 0.30387757389844744
+    },
+    "108": {
+      "mean": 3.898378234434469,
+      "standard_deviation": 0.2795723377324721
+    },
+    "109": {
+      "mean": 3.9489028480523416,
+      "standard_deviation": 0.2835664295161962
+    },
+    "110": {
+      "mean": 3.9068447990027897,
+      "standard_deviation": 0.267427244881266
+    },
+    "111": {
+      "mean": 3.9459837875777946,
+      "standard_deviation": 0.27229657185591
+    },
+    "112": {
+      "mean": 3.9364314849465605,
+      "standard_deviation": 0.2554011936523376
+    },
+    "113": {
+      "mean": 3.942553713355478,
+      "standard_deviation": 0.2842615448500547
+    },
+    "114": {
+      "mean": 3.9979586334378046,
+      "standard_deviation": 0.30886808758078843
+    },
+    "115": {
+      "mean": 3.8924517235865808,
+      "standard_deviation": 0.25162191556549623
+    },
+    "116": {
+      "mean": 3.9573725524060976,
+      "standard_deviation": 0.2969663859730553
+    },
+    "117": {
+      "mean": 3.8879018370987612,
+      "standard_deviation": 0.2141545312035747
+    },
+    "118": {
+      "mean": 3.9787380799589225,
+      "standard_deviation": 0.2840914298399038
+    },
+    "119": {
+      "mean": 3.979297031714148,
+      "standard_deviation": 0.27214938135031724
+    },
+    "120": {
+      "mean": 3.9733788737024,
+      "standard_deviation": 0.2467045408879954
+    },
+    "121": {
+      "mean": 3.975946142567147,
+      "standard_deviation": 0.27595961185173884
+    },
+    "122": {
+      "mean": 3.9841165210679903,
+      "standard_deviation": 0.2762229450736014
+    },
+    "123": {
+      "mean": 3.931601616120194,
+      "standard_deviation": 0.2581036711583527
+    },
+    "124": {
+      "mean": 3.9464802143810913,
+      "standard_deviation": 0.2879739334192487
+    },
+    "125": {
+      "mean": 3.9722422913337665,
+      "standard_deviation": 0.29183453942506116
+    },
+    "126": {
+      "mean": 3.976347455308714,
+      "standard_deviation": 0.29309293501341244
+    },
+    "127": {
+      "mean": 3.908959203946253,
+      "standard_deviation": 0.21516372067432635
+    }
+  },
+  "cells": [
+    {
+      "N": 2048,
+      "model": "scalar_TP",
+      "base_probability": 0.0036743164062499997,
+      "mu": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "contrast": 0.0,
+      "trials": [
+        {
+          "16-31": {
+            "candidate_pair_count": 27051,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0990161439205919,
+            "mean_absolute_residual": 1.0990161439205919
+          },
+          "32-63": {
+            "candidate_pair_count": 7678,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9398610065733782,
+            "mean_absolute_residual": 0.9398610065733782
+          },
+          "64-127": {
+            "candidate_pair_count": 993,
+            "sample_count": 24,
+            "mean_signed_residual": -0.622206134138002,
+            "mean_absolute_residual": 0.622206134138002
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 18990,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0456266757919501,
+            "mean_absolute_residual": 1.0456266757919501
+          },
+          "32-63": {
+            "candidate_pair_count": 4226,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8994385423963113,
+            "mean_absolute_residual": 0.8994385423963113
+          },
+          "64-127": {
+            "candidate_pair_count": 299,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5574100669921772,
+            "mean_absolute_residual": 0.5574100669921772
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 17064,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0656819288525998,
+            "mean_absolute_residual": 1.0656819288525998
+          },
+          "32-63": {
+            "candidate_pair_count": 3556,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9431416565784122,
+            "mean_absolute_residual": 0.9431416565784122
+          },
+          "64-127": {
+            "candidate_pair_count": 282,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5703445175696161,
+            "mean_absolute_residual": 0.5703445175696161
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 31713,
+            "sample_count": 24,
+            "mean_signed_residual": -1.115019862033923,
+            "mean_absolute_residual": 1.115019862033923
+          },
+          "32-63": {
+            "candidate_pair_count": 10674,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9487608742935599,
+            "mean_absolute_residual": 0.9487608742935599
+          },
+          "64-127": {
+            "candidate_pair_count": 1711,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7770743153942572,
+            "mean_absolute_residual": 0.7770743153942572
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 22526,
+            "sample_count": 24,
+            "mean_signed_residual": -1.105033171804334,
+            "mean_absolute_residual": 1.105033171804334
+          },
+          "32-63": {
+            "candidate_pair_count": 5484,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0122238863316033,
+            "mean_absolute_residual": 1.0122238863316033
+          },
+          "64-127": {
+            "candidate_pair_count": 495,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7402348301501344,
+            "mean_absolute_residual": 0.7402348301501344
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 20660,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2289960109823275,
+            "mean_absolute_residual": 1.2289960109823275
+          },
+          "32-63": {
+            "candidate_pair_count": 4834,
+            "sample_count": 24,
+            "mean_signed_residual": -0.99319215492606,
+            "mean_absolute_residual": 0.99319215492606
+          },
+          "64-127": {
+            "candidate_pair_count": 408,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6504421484532347,
+            "mean_absolute_residual": 0.6504421484532347
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 21773,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1824426800688297,
+            "mean_absolute_residual": 1.1824426800688297
+          },
+          "32-63": {
+            "candidate_pair_count": 5593,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9209832898815299,
+            "mean_absolute_residual": 0.9209832898815299
+          },
+          "64-127": {
+            "candidate_pair_count": 672,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5527413960593964,
+            "mean_absolute_residual": 0.5548694741877754
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 25953,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0906374378628754,
+            "mean_absolute_residual": 1.0906374378628754
+          },
+          "32-63": {
+            "candidate_pair_count": 7534,
+            "sample_count": 24,
+            "mean_signed_residual": -0.911690620633545,
+            "mean_absolute_residual": 0.911690620633545
+          },
+          "64-127": {
+            "candidate_pair_count": 1105,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7070849658317334,
+            "mean_absolute_residual": 0.7070849658317334
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 16945,
+            "sample_count": 24,
+            "mean_signed_residual": -1.083538925811154,
+            "mean_absolute_residual": 1.083538925811154
+          },
+          "32-63": {
+            "candidate_pair_count": 3286,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0033582849627223,
+            "mean_absolute_residual": 1.0033582849627223
+          },
+          "64-127": {
+            "candidate_pair_count": 270,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5741122323311346,
+            "mean_absolute_residual": 0.5741122323311346
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 24602,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2560388969939216,
+            "mean_absolute_residual": 1.2560388969939216
+          },
+          "32-63": {
+            "candidate_pair_count": 7000,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9872747335112636,
+            "mean_absolute_residual": 0.9872747335112636
+          },
+          "64-127": {
+            "candidate_pair_count": 1005,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6885085791601101,
+            "mean_absolute_residual": 0.690636657288489
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 21681,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0401614806181605,
+            "mean_absolute_residual": 1.0401614806181605
+          },
+          "32-63": {
+            "candidate_pair_count": 4484,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8827719468337092,
+            "mean_absolute_residual": 0.8827719468337092
+          },
+          "64-127": {
+            "candidate_pair_count": 305,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6098399983240931,
+            "mean_absolute_residual": 0.6098399983240931
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 19308,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0196238066096068,
+            "mean_absolute_residual": 1.0196238066096068
+          },
+          "32-63": {
+            "candidate_pair_count": 4512,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9353414942337132,
+            "mean_absolute_residual": 0.9353414942337132
+          },
+          "64-127": {
+            "candidate_pair_count": 355,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5818978539783268,
+            "mean_absolute_residual": 0.5818978539783268
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 27070,
+            "sample_count": 24,
+            "mean_signed_residual": -1.125812021940081,
+            "mean_absolute_residual": 1.125812021940081
+          },
+          "32-63": {
+            "candidate_pair_count": 8243,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8979778285739926,
+            "mean_absolute_residual": 0.8979778285739926
+          },
+          "64-127": {
+            "candidate_pair_count": 1458,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5643725274207603,
+            "mean_absolute_residual": 0.5643725274207603
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 31360,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0611560642999498,
+            "mean_absolute_residual": 1.0611560642999498
+          },
+          "32-63": {
+            "candidate_pair_count": 10354,
+            "sample_count": 24,
+            "mean_signed_residual": -1.061438352740881,
+            "mean_absolute_residual": 1.061438352740881
+          },
+          "64-127": {
+            "candidate_pair_count": 2094,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8382683262434624,
+            "mean_absolute_residual": 0.8382683262434624
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 29032,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9822586229196109,
+            "mean_absolute_residual": 0.9822586229196109
+          },
+          "32-63": {
+            "candidate_pair_count": 8650,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9529979809314497,
+            "mean_absolute_residual": 0.9529979809314497
+          },
+          "64-127": {
+            "candidate_pair_count": 1416,
+            "sample_count": 24,
+            "mean_signed_residual": -0.615384564137503,
+            "mean_absolute_residual": 0.615384564137503
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 27200,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0540533880176761,
+            "mean_absolute_residual": 1.0540533880176761
+          },
+          "32-63": {
+            "candidate_pair_count": 7662,
+            "sample_count": 24,
+            "mean_signed_residual": -0.994262970394499,
+            "mean_absolute_residual": 0.994262970394499
+          },
+          "64-127": {
+            "candidate_pair_count": 1131,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6403471505124204,
+            "mean_absolute_residual": 0.6404248561950207
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 26381,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0906697415118247,
+            "mean_absolute_residual": 1.0906697415118247
+          },
+          "32-63": {
+            "candidate_pair_count": 6960,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9726871533769638,
+            "mean_absolute_residual": 0.9726871533769638
+          },
+          "64-127": {
+            "candidate_pair_count": 819,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6452903224075732,
+            "mean_absolute_residual": 0.6452903224075732
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 30142,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2261674263612676,
+            "mean_absolute_residual": 1.2261674263612676
+          },
+          "32-63": {
+            "candidate_pair_count": 8790,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9649350501927113,
+            "mean_absolute_residual": 0.9649350501927113
+          },
+          "64-127": {
+            "candidate_pair_count": 1303,
+            "sample_count": 24,
+            "mean_signed_residual": -0.665947133297336,
+            "mean_absolute_residual": 0.665947133297336
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 26203,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1590278520709225,
+            "mean_absolute_residual": 1.1590278520709225
+          },
+          "32-63": {
+            "candidate_pair_count": 8015,
+            "sample_count": 24,
+            "mean_signed_residual": -1.082670334548119,
+            "mean_absolute_residual": 1.082670334548119
+          },
+          "64-127": {
+            "candidate_pair_count": 1173,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7284268044028267,
+            "mean_absolute_residual": 0.7284268044028267
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 23646,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0390544413484586,
+            "mean_absolute_residual": 1.0390544413484586
+          },
+          "32-63": {
+            "candidate_pair_count": 6587,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8826702393168354,
+            "mean_absolute_residual": 0.8826702393168354
+          },
+          "64-127": {
+            "candidate_pair_count": 1042,
+            "sample_count": 24,
+            "mean_signed_residual": -0.534634095026833,
+            "mean_absolute_residual": 0.534634095026833
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 23872,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0314929346943054,
+            "mean_absolute_residual": 1.0314929346943054
+          },
+          "32-63": {
+            "candidate_pair_count": 6107,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9445334768401953,
+            "mean_absolute_residual": 0.9445334768401953
+          },
+          "64-127": {
+            "candidate_pair_count": 717,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6990298181456276,
+            "mean_absolute_residual": 0.6990298181456276
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 28434,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1048381744410796,
+            "mean_absolute_residual": 1.1048381744410796
+          },
+          "32-63": {
+            "candidate_pair_count": 8955,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9724613152561873,
+            "mean_absolute_residual": 0.9724613152561873
+          },
+          "64-127": {
+            "candidate_pair_count": 1361,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6667522022726704,
+            "mean_absolute_residual": 0.6667522022726704
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 27263,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0722974497036817,
+            "mean_absolute_residual": 1.0722974497036817
+          },
+          "32-63": {
+            "candidate_pair_count": 9118,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8962367482012565,
+            "mean_absolute_residual": 0.8962367482012565
+          },
+          "64-127": {
+            "candidate_pair_count": 1923,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5294469985494107,
+            "mean_absolute_residual": 0.5294469985494107
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 18545,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1299716403193862,
+            "mean_absolute_residual": 1.1299716403193862
+          },
+          "32-63": {
+            "candidate_pair_count": 3899,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9749960079889615,
+            "mean_absolute_residual": 0.9749960079889615
+          },
+          "64-127": {
+            "candidate_pair_count": 377,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6950801508066858,
+            "mean_absolute_residual": 0.6950801508066858
+          }
+        }
+      ],
+      "summary": {
+        "16-31": {
+          "trial_count": 24,
+          "mean_signed_residual": -1.1003590324574382,
+          "mean_absolute_residual": 1.1003590324574382,
+          "mean_available_pair_count": 24475.583333333332
+        },
+        "32-63": {
+          "trial_count": 24,
+          "mean_signed_residual": -0.9573294145632442,
+          "mean_absolute_residual": 0.9573294145632442,
+          "mean_available_pair_count": 6758.375
+        },
+        "64-127": {
+          "trial_count": 24,
+          "mean_signed_residual": -0.6439532138168885,
+          "mean_absolute_residual": 0.6441337913976951,
+          "mean_available_pair_count": 946.4166666666666
+        }
+      }
+    },
+    {
+      "N": 2048,
+      "model": "biased_strong_assortative",
+      "base_probability": 0.00375244140625,
+      "mu": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "contrast": 1.5,
+      "trials": [
+        {
+          "16-31": {
+            "candidate_pair_count": 34444,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0304871026940372,
+            "mean_absolute_residual": 1.0304871026940372
+          },
+          "32-63": {
+            "candidate_pair_count": 17454,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9205622962529022,
+            "mean_absolute_residual": 0.9205622962529022
+          },
+          "64-127": {
+            "candidate_pair_count": 6493,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6675828418058432,
+            "mean_absolute_residual": 0.6675828418058432
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 33699,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2190625812027645,
+            "mean_absolute_residual": 1.2190625812027645
+          },
+          "32-63": {
+            "candidate_pair_count": 18566,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0434463085467856,
+            "mean_absolute_residual": 1.0434463085467856
+          },
+          "64-127": {
+            "candidate_pair_count": 9287,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8098517832484783,
+            "mean_absolute_residual": 0.8098517832484783
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 31673,
+            "sample_count": 24,
+            "mean_signed_residual": -1.008827937521234,
+            "mean_absolute_residual": 1.008827937521234
+          },
+          "32-63": {
+            "candidate_pair_count": 16312,
+            "sample_count": 24,
+            "mean_signed_residual": -1.036947360735997,
+            "mean_absolute_residual": 1.036947360735997
+          },
+          "64-127": {
+            "candidate_pair_count": 6666,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6615924102523615,
+            "mean_absolute_residual": 0.6615924102523615
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 30857,
+            "sample_count": 24,
+            "mean_signed_residual": -1.060439925791923,
+            "mean_absolute_residual": 1.060439925791923
+          },
+          "32-63": {
+            "candidate_pair_count": 16141,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7594541462561312,
+            "mean_absolute_residual": 0.7594541462561312
+          },
+          "64-127": {
+            "candidate_pair_count": 6403,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6650265786839026,
+            "mean_absolute_residual": 0.6650265786839026
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 33708,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0857732725004812,
+            "mean_absolute_residual": 1.0857732725004812
+          },
+          "32-63": {
+            "candidate_pair_count": 16840,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8313749356569708,
+            "mean_absolute_residual": 0.8313749356569708
+          },
+          "64-127": {
+            "candidate_pair_count": 6676,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6197234524543614,
+            "mean_absolute_residual": 0.6197234524543614
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 32736,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2010818604892668,
+            "mean_absolute_residual": 1.2010818604892668
+          },
+          "32-63": {
+            "candidate_pair_count": 18253,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9819647858057788,
+            "mean_absolute_residual": 0.9819647858057788
+          },
+          "64-127": {
+            "candidate_pair_count": 7763,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9321473599812844,
+            "mean_absolute_residual": 0.9321473599812844
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 33241,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1234288936805303,
+            "mean_absolute_residual": 1.1234288936805303
+          },
+          "32-63": {
+            "candidate_pair_count": 17378,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0317859107217282,
+            "mean_absolute_residual": 1.0317859107217282
+          },
+          "64-127": {
+            "candidate_pair_count": 6814,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7023287541221365,
+            "mean_absolute_residual": 0.7023287541221365
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 39243,
+            "sample_count": 24,
+            "mean_signed_residual": -1.040457814450466,
+            "mean_absolute_residual": 1.040457814450466
+          },
+          "32-63": {
+            "candidate_pair_count": 21698,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9377650999368682,
+            "mean_absolute_residual": 0.9377650999368682
+          },
+          "64-127": {
+            "candidate_pair_count": 10454,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6706320599083059,
+            "mean_absolute_residual": 0.6706320599083059
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 35813,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1516802970354718,
+            "mean_absolute_residual": 1.1516802970354718
+          },
+          "32-63": {
+            "candidate_pair_count": 21676,
+            "sample_count": 24,
+            "mean_signed_residual": -0.848522424417351,
+            "mean_absolute_residual": 0.848522424417351
+          },
+          "64-127": {
+            "candidate_pair_count": 10859,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7082395457084063,
+            "mean_absolute_residual": 0.7082395457084063
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 34449,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1078493338773485,
+            "mean_absolute_residual": 1.1078493338773485
+          },
+          "32-63": {
+            "candidate_pair_count": 19392,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9622073014575836,
+            "mean_absolute_residual": 0.9622073014575836
+          },
+          "64-127": {
+            "candidate_pair_count": 9125,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7981576368380437,
+            "mean_absolute_residual": 0.7981576368380437
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 37475,
+            "sample_count": 24,
+            "mean_signed_residual": -1.088224836506361,
+            "mean_absolute_residual": 1.088224836506361
+          },
+          "32-63": {
+            "candidate_pair_count": 20207,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9838863006078183,
+            "mean_absolute_residual": 0.9838863006078183
+          },
+          "64-127": {
+            "candidate_pair_count": 8455,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7357640034863078,
+            "mean_absolute_residual": 0.7357640034863078
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 33484,
+            "sample_count": 24,
+            "mean_signed_residual": -1.057773117211399,
+            "mean_absolute_residual": 1.057773117211399
+          },
+          "32-63": {
+            "candidate_pair_count": 18671,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8857099613429193,
+            "mean_absolute_residual": 0.8857099613429193
+          },
+          "64-127": {
+            "candidate_pair_count": 8733,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8610448343542764,
+            "mean_absolute_residual": 0.8610448343542764
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 33790,
+            "sample_count": 24,
+            "mean_signed_residual": -1.089624070906851,
+            "mean_absolute_residual": 1.089624070906851
+          },
+          "32-63": {
+            "candidate_pair_count": 17745,
+            "sample_count": 24,
+            "mean_signed_residual": -1.030281848559943,
+            "mean_absolute_residual": 1.030281848559943
+          },
+          "64-127": {
+            "candidate_pair_count": 6582,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7983300378234907,
+            "mean_absolute_residual": 0.7983300378234907
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 35486,
+            "sample_count": 24,
+            "mean_signed_residual": -1.07207910471312,
+            "mean_absolute_residual": 1.07207910471312
+          },
+          "32-63": {
+            "candidate_pair_count": 20852,
+            "sample_count": 24,
+            "mean_signed_residual": -0.983731674933325,
+            "mean_absolute_residual": 0.983731674933325
+          },
+          "64-127": {
+            "candidate_pair_count": 9034,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7046863158248632,
+            "mean_absolute_residual": 0.7046863158248632
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 33984,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1680987062802901,
+            "mean_absolute_residual": 1.1680987062802901
+          },
+          "32-63": {
+            "candidate_pair_count": 18821,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8073944192325954,
+            "mean_absolute_residual": 0.8073944192325954
+          },
+          "64-127": {
+            "candidate_pair_count": 7884,
+            "sample_count": 24,
+            "mean_signed_residual": -0.870497431254963,
+            "mean_absolute_residual": 0.870497431254963
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 31894,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2358686365748108,
+            "mean_absolute_residual": 1.2358686365748108
+          },
+          "32-63": {
+            "candidate_pair_count": 17935,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0415954356721413,
+            "mean_absolute_residual": 1.0415954356721413
+          },
+          "64-127": {
+            "candidate_pair_count": 8245,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8018689697464705,
+            "mean_absolute_residual": 0.8018689697464705
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 31647,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1689379060347591,
+            "mean_absolute_residual": 1.1689379060347591
+          },
+          "32-63": {
+            "candidate_pair_count": 17855,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0382182016774812,
+            "mean_absolute_residual": 1.0382182016774812
+          },
+          "64-127": {
+            "candidate_pair_count": 7203,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8139086191405377,
+            "mean_absolute_residual": 0.8139086191405377
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 40501,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0530440233735405,
+            "mean_absolute_residual": 1.0530440233735405
+          },
+          "32-63": {
+            "candidate_pair_count": 24523,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9309336234947679,
+            "mean_absolute_residual": 0.9309336234947679
+          },
+          "64-127": {
+            "candidate_pair_count": 11190,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7525741775869892,
+            "mean_absolute_residual": 0.7525741775869892
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 34029,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0538695233029853,
+            "mean_absolute_residual": 1.0538695233029853
+          },
+          "32-63": {
+            "candidate_pair_count": 18871,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9112314111246117,
+            "mean_absolute_residual": 0.9112314111246117
+          },
+          "64-127": {
+            "candidate_pair_count": 8825,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6567190816896342,
+            "mean_absolute_residual": 0.6567190816896342
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 35218,
+            "sample_count": 24,
+            "mean_signed_residual": -1.044990233070356,
+            "mean_absolute_residual": 1.044990233070356
+          },
+          "32-63": {
+            "candidate_pair_count": 21227,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9914986271202046,
+            "mean_absolute_residual": 0.9914986271202046
+          },
+          "64-127": {
+            "candidate_pair_count": 11003,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8765435198143899,
+            "mean_absolute_residual": 0.8765435198143899
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 32345,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0494492090023904,
+            "mean_absolute_residual": 1.0494492090023904
+          },
+          "32-63": {
+            "candidate_pair_count": 17338,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8657619754135473,
+            "mean_absolute_residual": 0.8657619754135473
+          },
+          "64-127": {
+            "candidate_pair_count": 7388,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6570907248198788,
+            "mean_absolute_residual": 0.6570907248198788
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 41549,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1514687596032276,
+            "mean_absolute_residual": 1.1514687596032276
+          },
+          "32-63": {
+            "candidate_pair_count": 23953,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9987983674580723,
+            "mean_absolute_residual": 0.9987983674580723
+          },
+          "64-127": {
+            "candidate_pair_count": 10774,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7903956308502046,
+            "mean_absolute_residual": 0.7903956308502046
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 36027,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1391872160891492,
+            "mean_absolute_residual": 1.1391872160891492
+          },
+          "32-63": {
+            "candidate_pair_count": 21475,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8933912870555462,
+            "mean_absolute_residual": 0.8933912870555462
+          },
+          "64-127": {
+            "candidate_pair_count": 11335,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6693399465789905,
+            "mean_absolute_residual": 0.6693399465789905
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 38041,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0831957745413983,
+            "mean_absolute_residual": 1.0831957745413983
+          },
+          "32-63": {
+            "candidate_pair_count": 23473,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9770352171188015,
+            "mean_absolute_residual": 0.9770352171188015
+          },
+          "64-127": {
+            "candidate_pair_count": 11769,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7048998434975399,
+            "mean_absolute_residual": 0.7048998434975399
+          }
+        }
+      ],
+      "summary": {
+        "16-31": {
+          "trial_count": 24,
+          "mean_signed_residual": -1.1035375056855898,
+          "mean_absolute_residual": 1.1035375056855898,
+          "mean_available_pair_count": 34805.541666666664
+        },
+        "32-63": {
+          "trial_count": 24,
+          "mean_signed_residual": -0.9455624550249947,
+          "mean_absolute_residual": 0.9455624550249947,
+          "mean_available_pair_count": 19444.0
+        },
+        "64-127": {
+          "trial_count": 24,
+          "mean_signed_residual": -0.7470393983113192,
+          "mean_absolute_residual": 0.7470393983113192,
+          "mean_available_pair_count": 8706.666666666666
+        }
+      }
+    },
+    {
+      "N": 4096,
+      "model": "scalar_TP",
+      "base_probability": 0.00207763671875,
+      "mu": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "contrast": 0.0,
+      "trials": [
+        {
+          "16-31": {
+            "candidate_pair_count": 124691,
+            "sample_count": 24,
+            "mean_signed_residual": -1.125842091040999,
+            "mean_absolute_residual": 1.125842091040999
+          },
+          "32-63": {
+            "candidate_pair_count": 45716,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8964820323966668,
+            "mean_absolute_residual": 0.8964820323966668
+          },
+          "64-127": {
+            "candidate_pair_count": 10762,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5708805832136084,
+            "mean_absolute_residual": 0.5708805832136084
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 137328,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0900284270451661,
+            "mean_absolute_residual": 1.0900284270451661
+          },
+          "32-63": {
+            "candidate_pair_count": 52203,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9318207187034973,
+            "mean_absolute_residual": 0.9318207187034973
+          },
+          "64-127": {
+            "candidate_pair_count": 12110,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6469004027434112,
+            "mean_absolute_residual": 0.6469004027434112
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 149494,
+            "sample_count": 24,
+            "mean_signed_residual": -1.144436848223347,
+            "mean_absolute_residual": 1.144436848223347
+          },
+          "32-63": {
+            "candidate_pair_count": 58897,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9845707282796673,
+            "mean_absolute_residual": 0.9845707282796673
+          },
+          "64-127": {
+            "candidate_pair_count": 14787,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6212851143512016,
+            "mean_absolute_residual": 0.6212851143512016
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 134742,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1447374011028855,
+            "mean_absolute_residual": 1.1447374011028855
+          },
+          "32-63": {
+            "candidate_pair_count": 53738,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0232403931764125,
+            "mean_absolute_residual": 1.0232403931764125
+          },
+          "64-127": {
+            "candidate_pair_count": 14424,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6121794628206741,
+            "mean_absolute_residual": 0.6121794628206741
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 120874,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0787014645789719,
+            "mean_absolute_residual": 1.0787014645789719
+          },
+          "32-63": {
+            "candidate_pair_count": 42487,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8509523825127664,
+            "mean_absolute_residual": 0.8509523825127664
+          },
+          "64-127": {
+            "candidate_pair_count": 9523,
+            "sample_count": 24,
+            "mean_signed_residual": -0.4718563130330744,
+            "mean_absolute_residual": 0.47249932103355635
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 128806,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1482379392870206,
+            "mean_absolute_residual": 1.1482379392870206
+          },
+          "32-63": {
+            "candidate_pair_count": 47469,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9265607717719376,
+            "mean_absolute_residual": 0.9265607717719376
+          },
+          "64-127": {
+            "candidate_pair_count": 10731,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6504225153677259,
+            "mean_absolute_residual": 0.6504225153677259
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 126037,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1901655727486156,
+            "mean_absolute_residual": 1.1901655727486156
+          },
+          "32-63": {
+            "candidate_pair_count": 48170,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9436115197465543,
+            "mean_absolute_residual": 0.9436115197465543
+          },
+          "64-127": {
+            "candidate_pair_count": 12302,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5465105229803606,
+            "mean_absolute_residual": 0.5465105229803606
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 109921,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1033112434551642,
+            "mean_absolute_residual": 1.1033112434551642
+          },
+          "32-63": {
+            "candidate_pair_count": 36506,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8613785176458048,
+            "mean_absolute_residual": 0.8613785176458048
+          },
+          "64-127": {
+            "candidate_pair_count": 6489,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5494601300474474,
+            "mean_absolute_residual": 0.5494601300474474
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 125612,
+            "sample_count": 24,
+            "mean_signed_residual": -1.192559169048848,
+            "mean_absolute_residual": 1.192559169048848
+          },
+          "32-63": {
+            "candidate_pair_count": 46087,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0231093865356906,
+            "mean_absolute_residual": 1.0231093865356906
+          },
+          "64-127": {
+            "candidate_pair_count": 10010,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6473826975158281,
+            "mean_absolute_residual": 0.6473826975158281
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 122679,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1016932169096705,
+            "mean_absolute_residual": 1.1016932169096705
+          },
+          "32-63": {
+            "candidate_pair_count": 46283,
+            "sample_count": 24,
+            "mean_signed_residual": -0.815921652612963,
+            "mean_absolute_residual": 0.815921652612963
+          },
+          "64-127": {
+            "candidate_pair_count": 10560,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5071586391757757,
+            "mean_absolute_residual": 0.5071586391757757
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 127755,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2767143889798742,
+            "mean_absolute_residual": 1.2767143889798742
+          },
+          "32-63": {
+            "candidate_pair_count": 50107,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0206520292778907,
+            "mean_absolute_residual": 1.0206520292778907
+          },
+          "64-127": {
+            "candidate_pair_count": 13040,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6137993181038119,
+            "mean_absolute_residual": 0.6137993181038119
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 116765,
+            "sample_count": 24,
+            "mean_signed_residual": -1.250177017299943,
+            "mean_absolute_residual": 1.250177017299943
+          },
+          "32-63": {
+            "candidate_pair_count": 43645,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9248181642410964,
+            "mean_absolute_residual": 0.9248181642410964
+          },
+          "64-127": {
+            "candidate_pair_count": 10739,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5751408944704709,
+            "mean_absolute_residual": 0.5751408944704709
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 124743,
+            "sample_count": 24,
+            "mean_signed_residual": -1.17401377914773,
+            "mean_absolute_residual": 1.17401377914773
+          },
+          "32-63": {
+            "candidate_pair_count": 47110,
+            "sample_count": 24,
+            "mean_signed_residual": -0.962268519429955,
+            "mean_absolute_residual": 0.962268519429955
+          },
+          "64-127": {
+            "candidate_pair_count": 11525,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6911312942033468,
+            "mean_absolute_residual": 0.6911312942033468
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 123443,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1397859112227067,
+            "mean_absolute_residual": 1.1397859112227067
+          },
+          "32-63": {
+            "candidate_pair_count": 42733,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9500214248841908,
+            "mean_absolute_residual": 0.9500214248841908
+          },
+          "64-127": {
+            "candidate_pair_count": 8227,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6390024867185989,
+            "mean_absolute_residual": 0.6390024867185989
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 127551,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1484140551872126,
+            "mean_absolute_residual": 1.1484140551872126
+          },
+          "32-63": {
+            "candidate_pair_count": 45459,
+            "sample_count": 24,
+            "mean_signed_residual": -1.024925756397696,
+            "mean_absolute_residual": 1.024925756397696
+          },
+          "64-127": {
+            "candidate_pair_count": 10415,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5681636215911183,
+            "mean_absolute_residual": 0.5681636215911183
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 118247,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1089295338005212,
+            "mean_absolute_residual": 1.1089295338005212
+          },
+          "32-63": {
+            "candidate_pair_count": 43187,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9219101539595359,
+            "mean_absolute_residual": 0.9219101539595359
+          },
+          "64-127": {
+            "candidate_pair_count": 9954,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6239560172026155,
+            "mean_absolute_residual": 0.6239560172026155
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 141645,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2415661435161562,
+            "mean_absolute_residual": 1.2415661435161562
+          },
+          "32-63": {
+            "candidate_pair_count": 58187,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8840529513484068,
+            "mean_absolute_residual": 0.8840529513484068
+          },
+          "64-127": {
+            "candidate_pair_count": 16687,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6714641717021733,
+            "mean_absolute_residual": 0.6714641717021733
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 143221,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1305087843072537,
+            "mean_absolute_residual": 1.1305087843072537
+          },
+          "32-63": {
+            "candidate_pair_count": 57213,
+            "sample_count": 24,
+            "mean_signed_residual": -0.946778695364701,
+            "mean_absolute_residual": 0.946778695364701
+          },
+          "64-127": {
+            "candidate_pair_count": 15139,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6361357372354474,
+            "mean_absolute_residual": 0.6361357372354474
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 124968,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2180368689244756,
+            "mean_absolute_residual": 1.2180368689244756
+          },
+          "32-63": {
+            "candidate_pair_count": 43719,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9535373608731935,
+            "mean_absolute_residual": 0.9535373608731935
+          },
+          "64-127": {
+            "candidate_pair_count": 8864,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6117493278122601,
+            "mean_absolute_residual": 0.6117493278122601
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 126324,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1770259118758748,
+            "mean_absolute_residual": 1.1770259118758748
+          },
+          "32-63": {
+            "candidate_pair_count": 49875,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0270035739773293,
+            "mean_absolute_residual": 1.0270035739773293
+          },
+          "64-127": {
+            "candidate_pair_count": 12722,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6628770704613548,
+            "mean_absolute_residual": 0.6628770704613548
+          }
+        }
+      ],
+      "summary": {
+        "16-31": {
+          "trial_count": 20,
+          "mean_signed_residual": -1.1592442883851217,
+          "mean_absolute_residual": 1.1592442883851217,
+          "mean_available_pair_count": 127742.3
+        },
+        "32-63": {
+          "trial_count": 20,
+          "mean_signed_residual": -0.9436808366567979,
+          "mean_absolute_residual": 0.9436808366567979,
+          "mean_available_pair_count": 47939.55
+        },
+        "64-127": {
+          "trial_count": 20,
+          "mean_signed_residual": -0.6058728160375152,
+          "mean_absolute_residual": 0.6059049664375393,
+          "mean_available_pair_count": 11450.5
+        }
+      }
+    },
+    {
+      "N": 4096,
+      "model": "biased_strong_assortative",
+      "base_probability": 0.00207763671875,
+      "mu": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "contrast": 1.5,
+      "trials": [
+        {
+          "16-31": {
+            "candidate_pair_count": 130129,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0441047708486084,
+            "mean_absolute_residual": 1.0441047708486084
+          },
+          "32-63": {
+            "candidate_pair_count": 77375,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9688422660131374,
+            "mean_absolute_residual": 0.9688422660131374
+          },
+          "64-127": {
+            "candidate_pair_count": 38481,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5616555293541959,
+            "mean_absolute_residual": 0.5616555293541959
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 150780,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0190039927563084,
+            "mean_absolute_residual": 1.0190039927563084
+          },
+          "32-63": {
+            "candidate_pair_count": 91913,
+            "sample_count": 24,
+            "mean_signed_residual": -0.991153738370595,
+            "mean_absolute_residual": 0.991153738370595
+          },
+          "64-127": {
+            "candidate_pair_count": 50680,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6189470628057462,
+            "mean_absolute_residual": 0.6189470628057462
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 134454,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1005780037534647,
+            "mean_absolute_residual": 1.1005780037534647
+          },
+          "32-63": {
+            "candidate_pair_count": 78428,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8608140667294196,
+            "mean_absolute_residual": 0.8608140667294196
+          },
+          "64-127": {
+            "candidate_pair_count": 39182,
+            "sample_count": 24,
+            "mean_signed_residual": -0.5403238814836882,
+            "mean_absolute_residual": 0.5471605940796284
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 137159,
+            "sample_count": 24,
+            "mean_signed_residual": -1.209641149311264,
+            "mean_absolute_residual": 1.209641149311264
+          },
+          "32-63": {
+            "candidate_pair_count": 80248,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8996243508337803,
+            "mean_absolute_residual": 0.8996243508337803
+          },
+          "64-127": {
+            "candidate_pair_count": 39796,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6743732103414867,
+            "mean_absolute_residual": 0.6743732103414867
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 140294,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0582919100990595,
+            "mean_absolute_residual": 1.0582919100990595
+          },
+          "32-63": {
+            "candidate_pair_count": 85032,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9877138864839555,
+            "mean_absolute_residual": 0.9877138864839555
+          },
+          "64-127": {
+            "candidate_pair_count": 43753,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6050742574901834,
+            "mean_absolute_residual": 0.6079486126638068
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 118377,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1882400156502475,
+            "mean_absolute_residual": 1.1882400156502475
+          },
+          "32-63": {
+            "candidate_pair_count": 64882,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8323783663954908,
+            "mean_absolute_residual": 0.8323783663954908
+          },
+          "64-127": {
+            "candidate_pair_count": 30600,
+            "sample_count": 24,
+            "mean_signed_residual": -0.624373703089029,
+            "mean_absolute_residual": 0.624373703089029
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 141907,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2482870544240823,
+            "mean_absolute_residual": 1.2482870544240823
+          },
+          "32-63": {
+            "candidate_pair_count": 88960,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0985059292850896,
+            "mean_absolute_residual": 1.0985059292850896
+          },
+          "64-127": {
+            "candidate_pair_count": 49374,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8411937201802901,
+            "mean_absolute_residual": 0.8411937201802901
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 136926,
+            "sample_count": 24,
+            "mean_signed_residual": -1.094864615041715,
+            "mean_absolute_residual": 1.094864615041715
+          },
+          "32-63": {
+            "candidate_pair_count": 85695,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8959297741290019,
+            "mean_absolute_residual": 0.8959297741290019
+          },
+          "64-127": {
+            "candidate_pair_count": 46213,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6805648103227432,
+            "mean_absolute_residual": 0.6805648103227432
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 154752,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2195399971498135,
+            "mean_absolute_residual": 1.2195399971498135
+          },
+          "32-63": {
+            "candidate_pair_count": 100752,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9951998078143477,
+            "mean_absolute_residual": 0.9951998078143477
+          },
+          "64-127": {
+            "candidate_pair_count": 58518,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7759391720019496,
+            "mean_absolute_residual": 0.7759391720019496
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 139269,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1360271203937147,
+            "mean_absolute_residual": 1.1360271203937147
+          },
+          "32-63": {
+            "candidate_pair_count": 83406,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9623971613078789,
+            "mean_absolute_residual": 0.9623971613078789
+          },
+          "64-127": {
+            "candidate_pair_count": 45586,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7298010495153521,
+            "mean_absolute_residual": 0.7298010495153521
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 151158,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1230506593512397,
+            "mean_absolute_residual": 1.1230506593512397
+          },
+          "32-63": {
+            "candidate_pair_count": 95484,
+            "sample_count": 24,
+            "mean_signed_residual": -1.022990240314672,
+            "mean_absolute_residual": 1.022990240314672
+          },
+          "64-127": {
+            "candidate_pair_count": 56222,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6530275194255254,
+            "mean_absolute_residual": 0.6530275194255254
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 149552,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0491340344495024,
+            "mean_absolute_residual": 1.0491340344495024
+          },
+          "32-63": {
+            "candidate_pair_count": 87699,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8784853464908308,
+            "mean_absolute_residual": 0.8784853464908308
+          },
+          "64-127": {
+            "candidate_pair_count": 43042,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6998526487911385,
+            "mean_absolute_residual": 0.6998526487911385
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 132631,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1088688637064457,
+            "mean_absolute_residual": 1.1088688637064457
+          },
+          "32-63": {
+            "candidate_pair_count": 76207,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9273452554070915,
+            "mean_absolute_residual": 0.9273452554070915
+          },
+          "64-127": {
+            "candidate_pair_count": 36115,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6851018250141339,
+            "mean_absolute_residual": 0.6851018250141339
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 151819,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1042817445743836,
+            "mean_absolute_residual": 1.1042817445743836
+          },
+          "32-63": {
+            "candidate_pair_count": 96121,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9402731397595424,
+            "mean_absolute_residual": 0.9402731397595424
+          },
+          "64-127": {
+            "candidate_pair_count": 53465,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7345716530734744,
+            "mean_absolute_residual": 0.7345716530734744
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 133292,
+            "sample_count": 24,
+            "mean_signed_residual": -1.2542101802085213,
+            "mean_absolute_residual": 1.2542101802085213
+          },
+          "32-63": {
+            "candidate_pair_count": 75101,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9449537690635944,
+            "mean_absolute_residual": 0.9449537690635944
+          },
+          "64-127": {
+            "candidate_pair_count": 37757,
+            "sample_count": 24,
+            "mean_signed_residual": -0.661457003795118,
+            "mean_absolute_residual": 0.661457003795118
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 140084,
+            "sample_count": 24,
+            "mean_signed_residual": -1.0673734804913337,
+            "mean_absolute_residual": 1.0673734804913337
+          },
+          "32-63": {
+            "candidate_pair_count": 85326,
+            "sample_count": 24,
+            "mean_signed_residual": -0.8607405321671884,
+            "mean_absolute_residual": 0.8607405321671884
+          },
+          "64-127": {
+            "candidate_pair_count": 46557,
+            "sample_count": 24,
+            "mean_signed_residual": -0.575738976189432,
+            "mean_absolute_residual": 0.575738976189432
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 160696,
+            "sample_count": 24,
+            "mean_signed_residual": -1.154058478404997,
+            "mean_absolute_residual": 1.154058478404997
+          },
+          "32-63": {
+            "candidate_pair_count": 101538,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9310395318048007,
+            "mean_absolute_residual": 0.9310395318048007
+          },
+          "64-127": {
+            "candidate_pair_count": 57586,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6119335516172807,
+            "mean_absolute_residual": 0.6119335516172807
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 140914,
+            "sample_count": 24,
+            "mean_signed_residual": -1.154352370818211,
+            "mean_absolute_residual": 1.154352370818211
+          },
+          "32-63": {
+            "candidate_pair_count": 82838,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9779102370368179,
+            "mean_absolute_residual": 0.9779102370368179
+          },
+          "64-127": {
+            "candidate_pair_count": 44495,
+            "sample_count": 24,
+            "mean_signed_residual": -0.6540131053871568,
+            "mean_absolute_residual": 0.6540131053871568
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 133740,
+            "sample_count": 24,
+            "mean_signed_residual": -1.145639030518933,
+            "mean_absolute_residual": 1.145639030518933
+          },
+          "32-63": {
+            "candidate_pair_count": 81660,
+            "sample_count": 24,
+            "mean_signed_residual": -0.9202368294156384,
+            "mean_absolute_residual": 0.9202368294156384
+          },
+          "64-127": {
+            "candidate_pair_count": 44841,
+            "sample_count": 24,
+            "mean_signed_residual": -0.4945246829913333,
+            "mean_absolute_residual": 0.4945246829913333
+          }
+        },
+        {
+          "16-31": {
+            "candidate_pair_count": 158354,
+            "sample_count": 24,
+            "mean_signed_residual": -1.1396421745772845,
+            "mean_absolute_residual": 1.1396421745772845
+          },
+          "32-63": {
+            "candidate_pair_count": 98775,
+            "sample_count": 24,
+            "mean_signed_residual": -1.028813604107057,
+            "mean_absolute_residual": 1.028813604107057
+          },
+          "64-127": {
+            "candidate_pair_count": 56015,
+            "sample_count": 24,
+            "mean_signed_residual": -0.7543541090367109,
+            "mean_absolute_residual": 0.7543541090367109
+          }
+        }
+      ],
+      "summary": {
+        "16-31": {
+          "trial_count": 20,
+          "mean_signed_residual": -1.1309594823264564,
+          "mean_absolute_residual": 1.1309594823264564,
+          "mean_available_pair_count": 141814.35
+        },
+        "32-63": {
+          "trial_count": 20,
+          "mean_signed_residual": -0.9462673916464965,
+          "mean_absolute_residual": 0.9462673916464965,
+          "mean_available_pair_count": 85872.0
+        },
+        "64-127": {
+          "trial_count": 20,
+          "mean_signed_residual": -0.6588410735952984,
+          "mean_absolute_residual": 0.6593266269837766,
+          "mean_available_pair_count": 45913.9
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "N": 2048,
+      "bins": {
+        "16-31": {
+          "TP_mean_absolute_residual": 1.1003590324574382,
+          "candidate_mean_absolute_residual": 1.1035375056855898,
+          "delta": 0.003178473228151679,
+          "bootstrap_95": {
+            "lower_95": -0.03364667651794395,
+            "median": 0.0038739361219096713,
+            "upper_95": 0.04005662206809933
+          },
+          "TP_mean_signed_residual": -1.1003590324574382,
+          "candidate_mean_signed_residual": -1.1035375056855898
+        },
+        "32-63": {
+          "TP_mean_absolute_residual": 0.9573294145632442,
+          "candidate_mean_absolute_residual": 0.9455624550249947,
+          "delta": -0.011766959538249466,
+          "bootstrap_95": {
+            "lower_95": -0.049999898790234,
+            "median": -0.011624705095872323,
+            "upper_95": 0.026056142200583273
+          },
+          "TP_mean_signed_residual": -0.9573294145632442,
+          "candidate_mean_signed_residual": -0.9455624550249947
+        },
+        "64-127": {
+          "TP_mean_absolute_residual": 0.6441337913976951,
+          "candidate_mean_absolute_residual": 0.7470393983113192,
+          "delta": 0.10290560691362405,
+          "bootstrap_95": {
+            "lower_95": 0.05543608560627017,
+            "median": 0.10203416167416224,
+            "upper_95": 0.14941876394002115
+          },
+          "TP_mean_signed_residual": -0.6439532138168885,
+          "candidate_mean_signed_residual": -0.7470393983113192
+        }
+      }
+    },
+    {
+      "N": 4096,
+      "bins": {
+        "16-31": {
+          "TP_mean_absolute_residual": 1.1592442883851217,
+          "candidate_mean_absolute_residual": 1.1309594823264564,
+          "delta": -0.028284806058665346,
+          "bootstrap_95": {
+            "lower_95": -0.06459261181740487,
+            "median": -0.02831166307474786,
+            "upper_95": 0.009153008928556167
+          },
+          "TP_mean_signed_residual": -1.1592442883851217,
+          "candidate_mean_signed_residual": -1.1309594823264564
+        },
+        "32-63": {
+          "TP_mean_absolute_residual": 0.9436808366567979,
+          "candidate_mean_absolute_residual": 0.9462673916464965,
+          "delta": 0.0025865549896986195,
+          "bootstrap_95": {
+            "lower_95": -0.03652144996412676,
+            "median": 0.001945137354644022,
+            "upper_95": 0.04220066424927175
+          },
+          "TP_mean_signed_residual": -0.9436808366567979,
+          "candidate_mean_signed_residual": -0.9462673916464965
+        },
+        "64-127": {
+          "TP_mean_absolute_residual": 0.6059049664375393,
+          "candidate_mean_absolute_residual": 0.6593266269837766,
+          "delta": 0.053421660546237315,
+          "bootstrap_95": {
+            "lower_95": 0.008980516081575827,
+            "median": 0.05314738919675438,
+            "upper_95": 0.09748562860467004
+          },
+          "TP_mean_signed_residual": -0.6058728160375152,
+          "candidate_mean_signed_residual": -0.6588410735952984
+        }
+      }
+    }
+  ],
+  "large_N_all_bins_improve": false,
+  "N2048_no_robust_worsening": false,
+  "pass": false,
+  "decision_rule": "PASS iff at N=4096 the upper 95% bootstrap bound on candidate-minus-TP mean absolute midpoint residual is below zero in all three interval-size bins, and at N=2048 no bin has a lower bound above zero.",
+  "verdict": "CROSS-OBSERVABLE FAIL: the interval-profile repair does not generalize to the preregistered midpoint-scaling criterion."
+}

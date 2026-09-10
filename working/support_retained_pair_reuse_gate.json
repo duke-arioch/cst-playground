@@ -1,0 +1,392 @@
+{
+  "status": "two-cycle resource-reuse benchmark; all mixers and support supplied",
+  "checks": {
+    "all_full_pair_mixers_are_unitary_without_ancilla_reset": true,
+    "all_mixers_preserve_co_located_total_gauge_charge": true,
+    "symmetric_reflection_respects_all_48_character_automorphisms": true,
+    "fourier_is_not_promoted_to_same_action_gl2_covariant_law": true,
+    "second_arm_orders_agree_for_all_basis_branches_and_read_settings": true,
+    "both_original_live_tokens_are_reused_at_every_stage": true,
+    "all_stage_gauge_coefficients_are_neutral": true,
+    "first_pointer_is_retained_unchanged": true,
+    "no_old_edge_is_overwritten": true,
+    "same_nine_event_ten_edge_hasse_support_is_used": true,
+    "complete_two_cycle_maps_are_isometric": true,
+    "arbitrary_complex_reference_is_preserved_with_all_outputs": true,
+    "identity_only_replays_the_old_charge": true,
+    "fourier_produces_nine_possible_new_labels_for_fixed_old_label": true,
+    "symmetric_mixer_is_nontrivial_without_preferred_charge_direction": true,
+    "old_archive_marginal_unchanged_under_mixing_and_later_reads": true,
+    "all_second_record_effects_normalize": true,
+    "first_read_changes_no_future_local_charge_statistics": true,
+    "coherent_joint_witness_survives_without_first_pointer": true,
+    "first_pointer_removes_that_reduced_joint_interference": true,
+    "incoherent_control_has_no_same_joint_interference": true,
+    "unitary_mixing_does_not_purify_the_mixed_live_pair": true,
+    "upstream_protocol_certificate_passes": true
+  },
+  "all_checks_pass": true,
+  "mixers": {
+    "identity": {
+      "coherent": {
+        "conditional_new_charge_entropy_bits": 0.0,
+        "charge_change_probability": 0.0,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          }
+        }
+      },
+      "mixture": {
+        "conditional_new_charge_entropy_bits": 0.0,
+        "charge_change_probability": 0.0,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          }
+        }
+      },
+      "trivial": {
+        "conditional_new_charge_entropy_bits": 0.0,
+        "charge_change_probability": 0.0,
+        "late_charge_probabilities": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -4.440892098500626e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 1.0
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -4.440892098500626e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 1.0
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -4.440892098500626e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 1.0
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -4.440892098500626e-16,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 1.0
+          }
+        }
+      }
+    },
+    "fourier": {
+      "coherent": {
+        "conditional_new_charge_entropy_bits": 3.169925001442314,
+        "charge_change_probability": 0.8888888888888888,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": 3.169925001442312,
+            "P_old_h_equals_minus_new_character": 1.0,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": 3.169925001442312,
+            "P_old_h_equals_minus_new_character": 1.0,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.012345679012345675
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.012345679012345675
+          }
+        }
+      },
+      "mixture": {
+        "conditional_new_charge_entropy_bits": 3.169925001442314,
+        "charge_change_probability": 0.8888888888888888,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.012345679012345675
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.012345679012345675
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.012345679012345675
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.012345679012345675
+          }
+        }
+      },
+      "trivial": {
+        "conditional_new_charge_entropy_bits": 3.169925001442312,
+        "charge_change_probability": 0.8888888888888888,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.1111111111111111,
+            "joint_archive_purity": 0.1111111111111111
+          }
+        }
+      }
+    },
+    "symmetric_reflection": {
+      "coherent": {
+        "conditional_new_charge_entropy_bits": 2.153173677432215,
+        "charge_change_probability": 0.3950617283950617,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": 8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111113,
+            "joint_archive_purity": 0.11111111111111109
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": 8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111113,
+            "joint_archive_purity": 0.11111111111111109
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.0428288370675202
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.0428288370675202
+          }
+        }
+      },
+      "mixture": {
+        "conditional_new_charge_entropy_bits": 2.153173677432215,
+        "charge_change_probability": 0.3950617283950617,
+        "late_charge_probabilities": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.0428288370675202
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.0428288370675202
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.0428288370675202
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -1.7763568394002505e-15,
+            "P_old_h_equals_minus_new_character": 0.11111111111111109,
+            "joint_archive_purity": 0.0428288370675202
+          }
+        }
+      },
+      "trivial": {
+        "conditional_new_charge_entropy_bits": 2.153173677432215,
+        "charge_change_probability": 0.3950617283950617,
+        "late_charge_probabilities": [
+          0.6049382716049383,
+          0.04938271604938271,
+          0.04938271604938271,
+          0.04938271604938271,
+          0.04938271604938271,
+          0.04938271604938271,
+          0.04938271604938271,
+          0.04938271604938271,
+          0.04938271604938271
+        ],
+        "read_settings_first_then_second": {
+          "00": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111105,
+            "joint_archive_purity": 0.38545953360768176
+          },
+          "01": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111105,
+            "joint_archive_purity": 0.38545953360768176
+          },
+          "10": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111105,
+            "joint_archive_purity": 0.38545953360768176
+          },
+          "11": {
+            "old_holonomy_new_character_MI_bits": -8.881784197001252e-16,
+            "P_old_h_equals_minus_new_character": 0.11111111111111105,
+            "joint_archive_purity": 0.38545953360768176
+          }
+        }
+      }
+    }
+  },
+  "same_action_GL2_commutator_residuals": {
+    "identity": 0.0,
+    "fourier": 0.5773502691896258,
+    "symmetric_reflection": 0.0
+  },
+  "unitarity_residual": 3.3306690738754696e-16,
+  "complete_isometry_residual": 3.330892613463004e-16,
+  "old_archive_marginal_residual": 2.220446049250313e-16,
+  "reference_recovery_residual": 1.3877787807814457e-16,
+  "source_sha256": {
+    "support_charged_delivery_protocol_gate.json": "59422cb815df62a708ebacce9635e5f67606a2c7431b52045f9bff3e50ed61d5",
+    "support_charged_delivery_protocol_gate.py": "d6f4f40b500bd547745b2ef0f967c88457f3a20b5e7c4cc0782fd8de8bc8b8d6",
+    "support_vertex_intertwiner_signature_gate.py": "c1914667cace7545772f38e8b68e54a6396aab65e89d4dc76387d7293f4f8c13"
+  },
+  "scope": [
+    "no new charged source or live carrier; retained two regular carriers reused",
+    "fresh native archive edges and optional blank pointer factors are explicit outputs",
+    "neutral-sector mixing is an added supplied operation, not derived from covariance",
+    "mixing is incorporated at the first read/continuation event z by a specified order",
+    "old holonomy is a global archive diagnostic, not available to the late local reader",
+    "no Markov claim for the complete quantum state or autonomous growth law"
+  ]
+}

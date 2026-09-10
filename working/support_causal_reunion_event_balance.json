@@ -1,0 +1,1687 @@
+{
+  "status": "SCOPED POSITIVE REUNION OBSERVABLE; COUNTS DO NOT DETERMINE CAUSAL HEIGHT",
+  "all_checks_pass": true,
+  "checks": {
+    "old_exact_certificate_and_baseline_provenance_reverified": true,
+    "native_charge_record_columns_and_profiles_pass": true,
+    "counts_formula_0_0": true,
+    "heights_formula_0_0": true,
+    "common_past_unchanged_0_0": true,
+    "counts_formula_1_0": true,
+    "heights_formula_1_0": true,
+    "common_past_unchanged_1_0": true,
+    "counts_formula_1_1": true,
+    "heights_formula_1_1": true,
+    "common_past_unchanged_1_1": true,
+    "counts_formula_3_2": true,
+    "heights_formula_3_2": true,
+    "common_past_unchanged_3_2": true,
+    "counts_formula_4_3": true,
+    "heights_formula_4_3": true,
+    "common_past_unchanged_4_3": true,
+    "all_five_histories_have_same_current_structural_menu_and_effect_flags": true,
+    "reunion_is_unfiltered_with_identical_scalar_weight_on_every_history": true,
+    "different_event_counts_can_have_equal_causal_heights": true,
+    "equal_event_counts_can_have_different_causal_heights": true,
+    "all_504_schedules_preserve_intrinsic_reunion_features": true,
+    "arbitrary_event_relabelling_invariance": true,
+    "unrelated_appends_do_not_change_reunion_features": true,
+    "unlabelled_parent_swap_only_reverses_signed_comparison": true,
+    "repeated_core_word_preserves_live_basis_charges_but_records_each_step": true
+  },
+  "cases": {
+    "0,0": {
+      "features": {
+        "exclusive_counts": [
+          1,
+          1
+        ],
+        "exclusive_heights_vertices": [
+          1,
+          1
+        ],
+        "exclusive_types": [
+          {
+            "S": 1
+          },
+          {
+            "S": 1
+          }
+        ],
+        "common_past_count": 2,
+        "union_past_count": 4,
+        "exclusive_ordered_pairs": 0,
+        "signed_count_imbalance": "0"
+      },
+      "signature": {
+        "interface": 6,
+        "row": [
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ]
+        ]
+      },
+      "past_masks": [
+        0,
+        1,
+        3,
+        3,
+        15
+      ],
+      "events": [
+        {
+          "tag": "root",
+          "kind": "root",
+          "inputs": [],
+          "owners": []
+        },
+        {
+          "tag": "birth",
+          "kind": "S",
+          "inputs": [
+            "R"
+          ],
+          "owners": [
+            0
+          ],
+          "mode": "prepare",
+          "weight_id": null,
+          "active": false,
+          "state_uniform_probability_lower": "1"
+        },
+        {
+          "tag": "left-split",
+          "kind": "S",
+          "inputs": [
+            "S0(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 29,
+          "active": false,
+          "state_uniform_probability_lower": "8917587085155/17592186044416"
+        },
+        {
+          "tag": "right-split",
+          "kind": "S",
+          "inputs": [
+            "S1(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 41,
+          "active": false,
+          "state_uniform_probability_lower": "40758955091/68719476736"
+        },
+        {
+          "tag": "reunion",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S0(S1(R))"
+          ],
+          "owners": [
+            2,
+            3
+          ],
+          "mode": "exchange",
+          "weight_id": 23,
+          "active": false,
+          "state_uniform_probability_lower": "304783948387/8796093022208"
+        }
+      ]
+    },
+    "1,0": {
+      "features": {
+        "exclusive_counts": [
+          4,
+          1
+        ],
+        "exclusive_heights_vertices": [
+          3,
+          1
+        ],
+        "exclusive_types": [
+          {
+            "Ki": 1,
+            "S": 1,
+            "T": 2
+          },
+          {
+            "S": 1
+          }
+        ],
+        "common_past_count": 2,
+        "union_past_count": 7,
+        "exclusive_ordered_pairs": 5,
+        "signed_count_imbalance": "3/5"
+      },
+      "signature": {
+        "interface": 6,
+        "row": [
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ]
+        ]
+      },
+      "past_masks": [
+        0,
+        1,
+        3,
+        3,
+        7,
+        7,
+        55,
+        127
+      ],
+      "events": [
+        {
+          "tag": "root",
+          "kind": "root",
+          "inputs": [],
+          "owners": []
+        },
+        {
+          "tag": "birth",
+          "kind": "S",
+          "inputs": [
+            "R"
+          ],
+          "owners": [
+            0
+          ],
+          "mode": "prepare",
+          "weight_id": null,
+          "active": false,
+          "state_uniform_probability_lower": "1"
+        },
+        {
+          "tag": "left-split",
+          "kind": "S",
+          "inputs": [
+            "S0(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 29,
+          "active": false,
+          "state_uniform_probability_lower": "8917587085155/17592186044416"
+        },
+        {
+          "tag": "right-split",
+          "kind": "S",
+          "inputs": [
+            "S1(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 41,
+          "active": false,
+          "state_uniform_probability_lower": "40758955091/68719476736"
+        },
+        {
+          "tag": "L0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L0-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            4,
+            5
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "reunion",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S0(S1(R))"
+          ],
+          "owners": [
+            6,
+            3
+          ],
+          "mode": "exchange",
+          "weight_id": 23,
+          "active": false,
+          "state_uniform_probability_lower": "304783948387/8796093022208"
+        }
+      ]
+    },
+    "1,1": {
+      "features": {
+        "exclusive_counts": [
+          4,
+          5
+        ],
+        "exclusive_heights_vertices": [
+          3,
+          4
+        ],
+        "exclusive_types": [
+          {
+            "Ki": 1,
+            "S": 1,
+            "T": 2
+          },
+          {
+            "F": 1,
+            "S": 2,
+            "T": 2
+          }
+        ],
+        "common_past_count": 2,
+        "union_past_count": 11,
+        "exclusive_ordered_pairs": 14,
+        "signed_count_imbalance": "-1/9"
+      },
+      "signature": {
+        "interface": 6,
+        "row": [
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ]
+        ]
+      },
+      "past_masks": [
+        0,
+        1,
+        3,
+        3,
+        7,
+        7,
+        55,
+        11,
+        11,
+        395,
+        907,
+        2047
+      ],
+      "events": [
+        {
+          "tag": "root",
+          "kind": "root",
+          "inputs": [],
+          "owners": []
+        },
+        {
+          "tag": "birth",
+          "kind": "S",
+          "inputs": [
+            "R"
+          ],
+          "owners": [
+            0
+          ],
+          "mode": "prepare",
+          "weight_id": null,
+          "active": false,
+          "state_uniform_probability_lower": "1"
+        },
+        {
+          "tag": "left-split",
+          "kind": "S",
+          "inputs": [
+            "S0(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 29,
+          "active": false,
+          "state_uniform_probability_lower": "8917587085155/17592186044416"
+        },
+        {
+          "tag": "right-split",
+          "kind": "S",
+          "inputs": [
+            "S1(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 41,
+          "active": false,
+          "state_uniform_probability_lower": "40758955091/68719476736"
+        },
+        {
+          "tag": "L0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L0-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            4,
+            5
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "R0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S1(R))"
+          ],
+          "owners": [
+            3
+          ],
+          "mode": "ordinary",
+          "weight_id": 22,
+          "active": false,
+          "state_uniform_probability_lower": "2002144101885/8796093022208"
+        },
+        {
+          "tag": "R0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S1(R))"
+          ],
+          "owners": [
+            3
+          ],
+          "mode": "ordinary",
+          "weight_id": 52,
+          "active": false,
+          "state_uniform_probability_lower": "1382808635527/4398046511104"
+        },
+        {
+          "tag": "R0-fusion",
+          "kind": "F",
+          "inputs": [
+            "S0(S1(R))",
+            "S1(S1(R))"
+          ],
+          "owners": [
+            7,
+            8
+          ],
+          "mode": "ordinary",
+          "weight_id": 95,
+          "active": false,
+          "state_uniform_probability_lower": "854493497039/4398046511104"
+        },
+        {
+          "tag": "R0-split",
+          "kind": "S",
+          "inputs": [
+            "F(S0(S1(R)),S1(S1(R)))"
+          ],
+          "owners": [
+            9
+          ],
+          "mode": "ordinary",
+          "weight_id": 5,
+          "active": false,
+          "state_uniform_probability_lower": "1338487874639/4398046511104"
+        },
+        {
+          "tag": "reunion",
+          "kind": "Ki",
+          "inputs": [
+            "S0(F(S0(S1(R)),S1(S1(R))))",
+            "S0(S0(R))"
+          ],
+          "owners": [
+            10,
+            6
+          ],
+          "mode": "exchange",
+          "weight_id": 23,
+          "active": false,
+          "state_uniform_probability_lower": "304783948387/8796093022208"
+        }
+      ]
+    },
+    "3,2": {
+      "features": {
+        "exclusive_counts": [
+          10,
+          9
+        ],
+        "exclusive_heights_vertices": [
+          7,
+          7
+        ],
+        "exclusive_types": [
+          {
+            "Ki": 3,
+            "S": 1,
+            "T": 6
+          },
+          {
+            "F": 2,
+            "S": 3,
+            "T": 4
+          }
+        ],
+        "common_past_count": 2,
+        "union_past_count": 21,
+        "exclusive_ordered_pairs": 76,
+        "signed_count_imbalance": "1/19"
+      },
+      "signature": {
+        "interface": 6,
+        "row": [
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ]
+        ]
+      },
+      "past_masks": [
+        0,
+        1,
+        3,
+        3,
+        7,
+        7,
+        55,
+        119,
+        119,
+        503,
+        1015,
+        1015,
+        4087,
+        11,
+        11,
+        24587,
+        57355,
+        122891,
+        122891,
+        516107,
+        1040395,
+        2097151
+      ],
+      "events": [
+        {
+          "tag": "root",
+          "kind": "root",
+          "inputs": [],
+          "owners": []
+        },
+        {
+          "tag": "birth",
+          "kind": "S",
+          "inputs": [
+            "R"
+          ],
+          "owners": [
+            0
+          ],
+          "mode": "prepare",
+          "weight_id": null,
+          "active": false,
+          "state_uniform_probability_lower": "1"
+        },
+        {
+          "tag": "left-split",
+          "kind": "S",
+          "inputs": [
+            "S0(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 29,
+          "active": false,
+          "state_uniform_probability_lower": "8917587085155/17592186044416"
+        },
+        {
+          "tag": "right-split",
+          "kind": "S",
+          "inputs": [
+            "S1(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 41,
+          "active": false,
+          "state_uniform_probability_lower": "40758955091/68719476736"
+        },
+        {
+          "tag": "L0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L0-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            4,
+            5
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "L1-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            6
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L1-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            6
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L1-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            7,
+            8
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "L2-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            9
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L2-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            9
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L2-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            10,
+            11
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "R0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S1(R))"
+          ],
+          "owners": [
+            3
+          ],
+          "mode": "ordinary",
+          "weight_id": 22,
+          "active": false,
+          "state_uniform_probability_lower": "2002144101885/8796093022208"
+        },
+        {
+          "tag": "R0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S1(R))"
+          ],
+          "owners": [
+            3
+          ],
+          "mode": "ordinary",
+          "weight_id": 52,
+          "active": false,
+          "state_uniform_probability_lower": "1382808635527/4398046511104"
+        },
+        {
+          "tag": "R0-fusion",
+          "kind": "F",
+          "inputs": [
+            "S0(S1(R))",
+            "S1(S1(R))"
+          ],
+          "owners": [
+            13,
+            14
+          ],
+          "mode": "ordinary",
+          "weight_id": 95,
+          "active": false,
+          "state_uniform_probability_lower": "854493497039/4398046511104"
+        },
+        {
+          "tag": "R0-split",
+          "kind": "S",
+          "inputs": [
+            "F(S0(S1(R)),S1(S1(R)))"
+          ],
+          "owners": [
+            15
+          ],
+          "mode": "ordinary",
+          "weight_id": 5,
+          "active": false,
+          "state_uniform_probability_lower": "1338487874639/4398046511104"
+        },
+        {
+          "tag": "R1-a",
+          "kind": "T",
+          "inputs": [
+            "S0(F(S0(S1(R)),S1(S1(R))))"
+          ],
+          "owners": [
+            16
+          ],
+          "mode": "ordinary",
+          "weight_id": 22,
+          "active": false,
+          "state_uniform_probability_lower": "2002144101885/8796093022208"
+        },
+        {
+          "tag": "R1-b",
+          "kind": "T",
+          "inputs": [
+            "S1(F(S0(S1(R)),S1(S1(R))))"
+          ],
+          "owners": [
+            16
+          ],
+          "mode": "ordinary",
+          "weight_id": 52,
+          "active": false,
+          "state_uniform_probability_lower": "1382808635527/4398046511104"
+        },
+        {
+          "tag": "R1-fusion",
+          "kind": "F",
+          "inputs": [
+            "S0(F(S0(S1(R)),S1(S1(R))))",
+            "S1(F(S0(S1(R)),S1(S1(R))))"
+          ],
+          "owners": [
+            17,
+            18
+          ],
+          "mode": "ordinary",
+          "weight_id": 95,
+          "active": false,
+          "state_uniform_probability_lower": "854493497039/4398046511104"
+        },
+        {
+          "tag": "R1-split",
+          "kind": "S",
+          "inputs": [
+            "F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R)))))"
+          ],
+          "owners": [
+            19
+          ],
+          "mode": "ordinary",
+          "weight_id": 5,
+          "active": false,
+          "state_uniform_probability_lower": "1338487874639/4398046511104"
+        },
+        {
+          "tag": "reunion",
+          "kind": "Ki",
+          "inputs": [
+            "S0(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R))))))",
+            "S0(S0(R))"
+          ],
+          "owners": [
+            20,
+            12
+          ],
+          "mode": "exchange",
+          "weight_id": 23,
+          "active": false,
+          "state_uniform_probability_lower": "304783948387/8796093022208"
+        }
+      ]
+    },
+    "4,3": {
+      "features": {
+        "exclusive_counts": [
+          13,
+          13
+        ],
+        "exclusive_heights_vertices": [
+          9,
+          10
+        ],
+        "exclusive_types": [
+          {
+            "Ki": 4,
+            "S": 1,
+            "T": 8
+          },
+          {
+            "F": 3,
+            "S": 4,
+            "T": 6
+          }
+        ],
+        "common_past_count": 2,
+        "union_past_count": 28,
+        "exclusive_ordered_pairs": 149,
+        "signed_count_imbalance": "0"
+      },
+      "signature": {
+        "interface": 6,
+        "row": [
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "Ki",
+            "1",
+            23,
+            false,
+            "exchange"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            21,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ],
+          [
+            "T",
+            "1",
+            22,
+            false,
+            "ordinary"
+          ]
+        ]
+      },
+      "past_masks": [
+        0,
+        1,
+        3,
+        3,
+        7,
+        7,
+        55,
+        119,
+        119,
+        503,
+        1015,
+        1015,
+        4087,
+        8183,
+        8183,
+        32759,
+        11,
+        11,
+        196619,
+        458763,
+        983051,
+        983051,
+        4128779,
+        8323083,
+        16711691,
+        16711691,
+        67043339,
+        134152203,
+        268435455
+      ],
+      "events": [
+        {
+          "tag": "root",
+          "kind": "root",
+          "inputs": [],
+          "owners": []
+        },
+        {
+          "tag": "birth",
+          "kind": "S",
+          "inputs": [
+            "R"
+          ],
+          "owners": [
+            0
+          ],
+          "mode": "prepare",
+          "weight_id": null,
+          "active": false,
+          "state_uniform_probability_lower": "1"
+        },
+        {
+          "tag": "left-split",
+          "kind": "S",
+          "inputs": [
+            "S0(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 29,
+          "active": false,
+          "state_uniform_probability_lower": "8917587085155/17592186044416"
+        },
+        {
+          "tag": "right-split",
+          "kind": "S",
+          "inputs": [
+            "S1(R)"
+          ],
+          "owners": [
+            1
+          ],
+          "mode": "ordinary",
+          "weight_id": 41,
+          "active": false,
+          "state_uniform_probability_lower": "40758955091/68719476736"
+        },
+        {
+          "tag": "L0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            2
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L0-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            4,
+            5
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "L1-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            6
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L1-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            6
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L1-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            7,
+            8
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "L2-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            9
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L2-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            9
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L2-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            10,
+            11
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "L3-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S0(R))"
+          ],
+          "owners": [
+            12
+          ],
+          "mode": "ordinary",
+          "weight_id": 21,
+          "active": false,
+          "state_uniform_probability_lower": "1786334479677/8796093022208"
+        },
+        {
+          "tag": "L3-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S0(R))"
+          ],
+          "owners": [
+            12
+          ],
+          "mode": "ordinary",
+          "weight_id": 47,
+          "active": false,
+          "state_uniform_probability_lower": "3360252837345/8796093022208"
+        },
+        {
+          "tag": "L3-join",
+          "kind": "Ki",
+          "inputs": [
+            "S0(S0(R))",
+            "S1(S0(R))"
+          ],
+          "owners": [
+            13,
+            14
+          ],
+          "mode": "ordinary",
+          "weight_id": 10,
+          "active": true,
+          "state_uniform_probability_lower": "173264321423141/562949953421312"
+        },
+        {
+          "tag": "R0-a",
+          "kind": "T",
+          "inputs": [
+            "S0(S1(R))"
+          ],
+          "owners": [
+            3
+          ],
+          "mode": "ordinary",
+          "weight_id": 22,
+          "active": false,
+          "state_uniform_probability_lower": "2002144101885/8796093022208"
+        },
+        {
+          "tag": "R0-b",
+          "kind": "T",
+          "inputs": [
+            "S1(S1(R))"
+          ],
+          "owners": [
+            3
+          ],
+          "mode": "ordinary",
+          "weight_id": 52,
+          "active": false,
+          "state_uniform_probability_lower": "1382808635527/4398046511104"
+        },
+        {
+          "tag": "R0-fusion",
+          "kind": "F",
+          "inputs": [
+            "S0(S1(R))",
+            "S1(S1(R))"
+          ],
+          "owners": [
+            16,
+            17
+          ],
+          "mode": "ordinary",
+          "weight_id": 95,
+          "active": false,
+          "state_uniform_probability_lower": "854493497039/4398046511104"
+        },
+        {
+          "tag": "R0-split",
+          "kind": "S",
+          "inputs": [
+            "F(S0(S1(R)),S1(S1(R)))"
+          ],
+          "owners": [
+            18
+          ],
+          "mode": "ordinary",
+          "weight_id": 5,
+          "active": false,
+          "state_uniform_probability_lower": "1338487874639/4398046511104"
+        },
+        {
+          "tag": "R1-a",
+          "kind": "T",
+          "inputs": [
+            "S0(F(S0(S1(R)),S1(S1(R))))"
+          ],
+          "owners": [
+            19
+          ],
+          "mode": "ordinary",
+          "weight_id": 22,
+          "active": false,
+          "state_uniform_probability_lower": "2002144101885/8796093022208"
+        },
+        {
+          "tag": "R1-b",
+          "kind": "T",
+          "inputs": [
+            "S1(F(S0(S1(R)),S1(S1(R))))"
+          ],
+          "owners": [
+            19
+          ],
+          "mode": "ordinary",
+          "weight_id": 52,
+          "active": false,
+          "state_uniform_probability_lower": "1382808635527/4398046511104"
+        },
+        {
+          "tag": "R1-fusion",
+          "kind": "F",
+          "inputs": [
+            "S0(F(S0(S1(R)),S1(S1(R))))",
+            "S1(F(S0(S1(R)),S1(S1(R))))"
+          ],
+          "owners": [
+            20,
+            21
+          ],
+          "mode": "ordinary",
+          "weight_id": 95,
+          "active": false,
+          "state_uniform_probability_lower": "854493497039/4398046511104"
+        },
+        {
+          "tag": "R1-split",
+          "kind": "S",
+          "inputs": [
+            "F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R)))))"
+          ],
+          "owners": [
+            22
+          ],
+          "mode": "ordinary",
+          "weight_id": 5,
+          "active": false,
+          "state_uniform_probability_lower": "1338487874639/4398046511104"
+        },
+        {
+          "tag": "R2-a",
+          "kind": "T",
+          "inputs": [
+            "S0(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R))))))"
+          ],
+          "owners": [
+            23
+          ],
+          "mode": "ordinary",
+          "weight_id": 22,
+          "active": false,
+          "state_uniform_probability_lower": "2002144101885/8796093022208"
+        },
+        {
+          "tag": "R2-b",
+          "kind": "T",
+          "inputs": [
+            "S1(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R))))))"
+          ],
+          "owners": [
+            23
+          ],
+          "mode": "ordinary",
+          "weight_id": 52,
+          "active": false,
+          "state_uniform_probability_lower": "1382808635527/4398046511104"
+        },
+        {
+          "tag": "R2-fusion",
+          "kind": "F",
+          "inputs": [
+            "S0(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R))))))",
+            "S1(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R))))))"
+          ],
+          "owners": [
+            24,
+            25
+          ],
+          "mode": "ordinary",
+          "weight_id": 95,
+          "active": false,
+          "state_uniform_probability_lower": "854493497039/4398046511104"
+        },
+        {
+          "tag": "R2-split",
+          "kind": "S",
+          "inputs": [
+            "F(S0(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R)))))),S1(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R)))))))"
+          ],
+          "owners": [
+            26
+          ],
+          "mode": "ordinary",
+          "weight_id": 5,
+          "active": false,
+          "state_uniform_probability_lower": "1338487874639/4398046511104"
+        },
+        {
+          "tag": "reunion",
+          "kind": "Ki",
+          "inputs": [
+            "S0(F(S0(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R)))))),S1(F(S0(F(S0(S1(R)),S1(S1(R)))),S1(F(S0(S1(R)),S1(S1(R))))))))",
+            "S0(S0(R))"
+          ],
+          "owners": [
+            27,
+            15
+          ],
+          "mode": "exchange",
+          "weight_id": 23,
+          "active": false,
+          "state_uniform_probability_lower": "304783948387/8796093022208"
+        }
+      ]
+    }
+  },
+  "linear_extensions_checked": 504,
+  "native_audit": {
+    "native_nonzero_entries": 333,
+    "native_input_columns": 261
+  },
+  "exact_family": {
+    "exclusive_counts": [
+      "1+3k",
+      "1+4l"
+    ],
+    "exclusive_heights_vertices": [
+      "1+2k",
+      "1+3l"
+    ],
+    "k_l_domain": "nonnegative integers"
+  },
+  "scope": [
+    "Supported conditioned histories, not sampled frequencies or typicality.",
+    "All repeats positive for all quantum inputs; full history probabilities not computed.",
+    "Final meeting is native cross-context Ki with two live outputs, not F or unit fusion.",
+    "Same menu/effect flags means no direct structural count response at fixed input state.",
+    "The actual quantum input can differ across histories; no Born equality asserted.",
+    "Exception: the designated cross-context reunion has identical unfiltered effect p_j I, so its next-event Born probability is exactly equal on this family.",
+    "Counters are external archive diagnostics, not new published or accessible registers.",
+    "Longest chains are order statistics, not calibrated proper times.",
+    "No metric, dimension, curvature, clock, new budget or feedback law installed.",
+    "All-k/l formulas follow from repeatable-word argument in accompanying note; finite checks alone do not prove them."
+  ],
+  "source_sha256": {
+    "tiny_universe\\run.py": "75c837537ca4524de3bd2530a5126cc02e73bd4f1ecb5a295ea95630a4489bda",
+    "working\\support_asymmetric_boundary_matching.py": "15991223c62edbea09469ec1086a4702818e94f1036d1725c0fd8221aa03543f",
+    "working\\support_atomic_exchange_branching.json": "4dfba3d179794bd186dd37d18d20f767314d4df0382356952c07011e0156641c",
+    "working\\support_atomic_exchange_branching.py": "51be74b4734e454b3cb8f759cb54f490b212ac6dedb2df365fa595c36d0eb570",
+    "working\\support_causal_reunion_event_balance.py": "d90b8c3a37656ef081ee42c0aef66736128586a0a41b8af64a3e81477a4d233f",
+    "working\\support_decoration_extension_fiber_gate.py": "661f10b75022e26faa0adeac95f098aa546863f6e98a1f3b5f58a7b56506147e",
+    "working\\support_exchange_owner_guard.py": "aa6b420a5497f163ad2d7f0cce1ccc497ab423f7ab4c686f5b722dbe197f61dd",
+    "working\\support_guarded_exchange_interval.json": "3d35cf8689a46fc412607d78d0abf580589f48f69a54c63e6542c798c9b29795",
+    "working\\support_guarded_exchange_interval.py": "9c4dc2691d3d27aa05d071ccf1bba21db4c17d1e6c431f4cd3fe9ab90e2764fb",
+    "working\\support_guarded_exchange_law.py": "da5cb3c58002c0ffe8507737f249b5cd8dac29db9aca3917f08b683caff48019",
+    "working\\support_joint_regenerative_exchange_feasibility.py": "b003b33753474c2cc2d03c72168739b0fb4de50b15a71d7ed29ec91a395d5590",
+    "working\\support_joint_rejoin_interface.py": "584019e131ef851daf69d80a9f801b15a24d8f269f3f3ac670f684429e681a87",
+    "working\\support_joint_release_resolvent.py": "3b0964b73d991b9f075df1b4ef86c0a1886cd8d721cc15877af64a8ba849f774",
+    "working\\support_live_spectator_branch.py": "ecda35b1d44240efb9de73a014bae5c2b93ed70e256b7ae7aa7b04ef12a4ef1c",
+    "working\\support_pair_contact_sectors.py": "e98caf410b28f9577ee78f4db418a1432dad5b50ac0b6e288b9d4c5efff7e27d",
+    "working\\support_pair_renewal_criterion.py": "734d4d2be94dc9dcc3c35ea922502b01ec90ba3b5957f5d0ca50f10a1b1f58b3",
+    "working\\support_regenerative_exchange_gate.py": "59c84c94254319aec881b1a8203f3167e81090bd26161c82d1b2ce7ff5db1ebe",
+    "working\\support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75",
+    "working\\support_rejoin_original_boundary.py": "038a68d555ebbb310cebd167cd36a33e5229b4386ac18fe462fbd1190ba3b6a8",
+    "working\\support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a",
+    "working\\support_side_rejoin_transfer.py": "4b545064b42d82a9525e5cd15fcad636c8905a7e0504d0bd65aeb070ec612fa1",
+    "working\\support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "working\\support_three_carrier_rejoin.py": "0b2e0454d6e6df11d71424f9daa9f2f17d624c82d82de7ef87911fa32b44941b",
+    "working\\support_unordered_exchange_support_gate.py": "e17cfb0ceec66f4cf556ffdb75bdc249a145d14e4333761440e805bb1507db4e"
+  }
+}

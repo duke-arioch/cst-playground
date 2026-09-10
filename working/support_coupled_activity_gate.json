@@ -1,0 +1,410 @@
+{
+  "status": "Fixed per-unit activity obstructs even arbitrary developed weights; released-activity birth neighborhood passes",
+  "all_diagnostic_checks_pass": true,
+  "checks": {
+    "prior_exact_obstruction_and_sources_preserved": true,
+    "charged_spectator_history_replays_from_one_seed": true,
+    "whole_fork_unit_has_exactly_three_unfiltered_actions": true,
+    "all_three_actions_disjoint_from_remote_preparation": true,
+    "nonfork_keeps_single_seed_0": true,
+    "nonfork_keeps_single_seed_1": true,
+    "nonfork_keeps_single_seed_2": true,
+    "arbitrary_weight_activity_certificate": true,
+    "positive_cohort_ratio_strictly_between_zero_and_one": true,
+    "normalized_complete_row_0": true,
+    "normalized_complete_row_1": true,
+    "normalized_complete_row_2": true,
+    "normalized_complete_row_3": true,
+    "normalized_complete_row_4": true,
+    "normalized_complete_row_5": true,
+    "normalized_complete_row_6": true,
+    "normalized_complete_row_7": true,
+    "normalized_complete_row_8": true,
+    "normalized_complete_row_9": true,
+    "patch_positivity_preserves_old_positive_factors": true,
+    "complete_source_native_squares_pass": true,
+    "charged_profile_tests_nonvacuous": true,
+    "target_activity_changes_by_minus_delta": true,
+    "newly_prepared_unit_gains_exactly_delta": true,
+    "nominal_unit_labels_not_silently_changed": true,
+    "uncompensated_fork_edit_fails_normalization": true,
+    "continuation_profile_balance_identity": true,
+    "continuation_square_telescoping_identity": true
+  },
+  "counts": {
+    "active_profile_pairs": 8,
+    "rows": 10,
+    "positive_branches": 102,
+    "zero_source_squares": 1147,
+    "native_source_squares": 1180,
+    "positive_source_squares": 33
+  },
+  "aggregate_certificate": {
+    "verified": true,
+    "identity": "fork_square + mc*(row_after-row_before) + square_x + square_y = f*(sc-mc)",
+    "conclusion": "All rows/squares zero and f>0 force sc=mc, contradicting the positive-contact star identity",
+    "weights_frozen": false
+  },
+  "patch": {
+    "source_history": [
+      [
+        "S",
+        [
+          "R"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(R)"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(R)"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(R))",
+          "S0(S1(R))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(R))",
+          "S1(S1(R))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(R))",
+          "S1(S1(R))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(R))",
+          "S1(S0(R))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(R)),S1(S0(R)))",
+          "F(S0(S1(R)),S1(S1(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S0(R)),S1(S0(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S0(R)),S1(S0(R))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S0(R)),S1(S0(R))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S0(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(R)),S1(S1(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S1(R)),S1(S1(R))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S1(R)),S1(S1(R))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S0(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S0(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))",
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))"
+        ]
+      ],
+      [
+        "T",
+        [
+          "S0(S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))))"
+        ]
+      ],
+      [
+        "T",
+        [
+          "S1(S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))))"
+        ]
+      ]
+    ],
+    "fork": [
+      "Ki",
+      [
+        "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+        "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+      ],
+      [
+        33,
+        32
+      ]
+    ],
+    "remote_preparation": [
+      "S",
+      [
+        "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+      ],
+      [
+        16
+      ]
+    ],
+    "fork_ratio": "3/5",
+    "old_fork_weight": "p9/4",
+    "activity_transfer": "p9/10",
+    "target_activity_after_remote_preparation": "1/4 - p9/10",
+    "newly_prepared_activity": "p9/10 + 1/4",
+    "nominal_budgets": "Unchanged structural labels; effective row contributions vary",
+    "scope": "One source, all immediate successor complete rows, all native source squares; not a globally assigned law"
+  },
+  "cohort_control": {
+    "counts": {
+      "history_boundaries": 58,
+      "positive_edges": 57,
+      "positive_native_squares": 22
+    },
+    "kappa": "1/8",
+    "initial_h": "5/3",
+    "initial_rates": [
+      {
+        "action": [
+          "S",
+          [
+            "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            37
+          ]
+        ],
+        "weight": "1/10"
+      },
+      {
+        "action": [
+          "S",
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ],
+          [
+            16
+          ]
+        ],
+        "weight": "3/20"
+      },
+      {
+        "action": [
+          "S",
+          [
+            "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            37
+          ]
+        ],
+        "weight": "1/10"
+      },
+      {
+        "action": [
+          "Ki",
+          [
+            "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ],
+          [
+            37,
+            16
+          ]
+        ],
+        "weight": "3/40"
+      },
+      {
+        "action": [
+          "Ki",
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+            "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            16,
+            37
+          ]
+        ],
+        "weight": "3/40"
+      }
+    ],
+    "scope": "Exact cohort normalization and preparation/contact squares only; no new seed arrivals or growing-law certificate"
+  },
+  "all_state_sufficient_family": {
+    "reference": "Old scalar weights plus positive seed-contact coefficients kappa*mi*mj; reference rows are not normalized",
+    "new_weights": "W(s,a)*h(s_a)/h(s), with h>0 invariant under native endpoint relabeling",
+    "linear_scalar_row": "sum_a W(s,a)*h(s_a) = h(s)",
+    "linear_charge_balance": "h(s_Ki)=h(s_F) for every active core Ki/F pair",
+    "status": "Sufficient all-state linear formulation; no global positive h constructed and exhaustiveness not claimed"
+  },
+  "scope": [
+    "No frozen individual-weight assumption in the obstruction",
+    "Fixed per-unit total effects remain an assumption, not physical charge conservation",
+    "The released-activity patch retains native maps, profiles, records, support and unit routing",
+    "No consistency assertion for all squares based at successors or deeper histories",
+    "No global coupled law, first-principles rate selection, Bell-causality, geometry or QG claim"
+  ],
+  "source_sha256": {
+    "support_coupled_activity_gate.py": "2aca7d439019cd950cd3e0deb80025f7b215dee22a5608db3fcfe6c6de79b9f4",
+    "support_seed_contact_birth_obstruction.py": "5bf193b2a98b4bac2b80309af9b166eb11eaac4c891e5d255923088a886a1e3f",
+    "support_seed_contact_birth_obstruction.json": "f1610c6766b9adb754c13f857b3329091cc5435148d4fbcf100eaa5466cce941",
+    "support_atomic_exchange_branching.py": "51be74b4734e454b3cb8f759cb54f490b212ac6dedb2df365fa595c36d0eb570"
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "gate": "common-future cross comparison for inequivalent causal boundaries",
+  "verdict": "A SPECIFIED COMMON FUTURE CANONICALLY COMPARES INEQUIVALENT CAUSAL BOUNDARIES IN THE POSITIVE-HAAR BRANCH. THE CROSS OPERATOR K_R(P,P')=Q_P Q_P'^* IS A PARTIAL ISOMETRY: ITS RANK IS EXACTLY 3^c, WHERE c IS THE DIMENSION OF THE CYCLE INFORMATION SHARED BY THE TWO EMBEDDINGS. K IS A CONTRACTION, COMPLETES TO A POSITIVE BINARY INSTRUMENT, IS REFOLIATION/COORDINATE COVARIANT, AND IS UNCHANGED BY EVERY FURTHER COMMON APPEND. THIS DOES NOT DEFINE AN INNER PRODUCT BETWEEN ABSTRACT UNIVERSES: DIFFERENT COMMON-FUTURE COSPANS CAN IDENTIFY DIFFERENT CYCLE SUBSPACES AND GIVE DIFFERENT K.",
+  "scope": "finite causet stems embedded in a specified common future, F3 H1/H^1, intrinsic C44/C45 maps and the positive counting/Haar metric; the comparison is invariant under later common growth but remains a cospan/cobordism observable, not a canonical pairing of unrelated abstract endpoint causets or inequivalent universes with no common future",
+  "construction": {
+    "left_restriction": "r:H^1(R)->H^1(P)",
+    "right_restriction": "s:H^1(R)->H^1(P')",
+    "cross_operator": "K_R(P,P')=Q_r Q_s^*",
+    "matrix_element": "3^((p+q)/2-j) on compatible endpoint labels and zero otherwise",
+    "shared_dimension": "c=p+q-j=dimension of the intersection of the two embedded H1 subspaces",
+    "rank": "rank(K)=3^c, with every nonzero singular value equal to one",
+    "instrument": "E_yes=K^*K, E_no=I-E_yes",
+    "future_stability": "Q_t Q_t^*=I makes K unchanged after any further common append t"
+  },
+  "census": {
+    "maximum_final_size": 5,
+    "size_rows": [
+      {
+        "common_future_events": 2,
+        "naturally_labelled_posets": 2,
+        "inequivalent_incomparable_stem_cospans": 0
+      },
+      {
+        "common_future_events": 3,
+        "naturally_labelled_posets": 7,
+        "inequivalent_incomparable_stem_cospans": 9
+      },
+      {
+        "common_future_events": 4,
+        "naturally_labelled_posets": 40,
+        "inequivalent_incomparable_stem_cospans": 274
+      },
+      {
+        "common_future_events": 5,
+        "naturally_labelled_posets": 357,
+        "inequivalent_incomparable_stem_cospans": 8569
+      }
+    ],
+    "unique_complexes": 1040,
+    "counts": {
+      "inequivalent_incomparable_cospans": 8852,
+      "nontrivial_endpoint_cospans": 115,
+      "shared_nontrivial_mode_cospans": 0
+    },
+    "dimension_profile": {
+      "(0, 0, 0)": 8737,
+      "(0, 1, 0)": 82,
+      "(1, 0, 0)": 33
+    },
+    "failures": {
+      "partial_isometry_rank": 0,
+      "partial_isometry_spectrum": 0,
+      "constant_fiber_amplitude": 0,
+      "contraction": 0,
+      "instrument": 0,
+      "future_enlargement": 0
+    },
+    "representative": {
+      "final_size": 5,
+      "left_size": 1,
+      "right_size": 4,
+      "left_beta": 0,
+      "right_beta": 1,
+      "common_beta": 1,
+      "shared_dimension": 0,
+      "endpoint_beta_sum": 1,
+      "K_shape": [
+        1,
+        3
+      ],
+      "K_rank": 1
+    }
+  },
+  "named_causet_examples": {
+    "shared_cycle_inequivalent_stems": {
+      "left_poset_key": [
+        6,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "right_poset_key": [
+        6,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "left_beta": 1,
+      "right_beta": 1,
+      "common_beta": 1,
+      "shared_dimension": 1,
+      "cross_audit": {
+        "K_shape": [
+          3,
+          3
+        ],
+        "singular_values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "actual_rank": 3,
+        "expected_rank": 3,
+        "maximum_nonzero_singular_residual": 0.0,
+        "maximum_zero_singular_value": 0.0,
+        "constant_nonzero_amplitude_residual": 0.0,
+        "effect_projector_residual": 0.0,
+        "effect_minimum_eigenvalue": 1.0,
+        "complement_minimum_eigenvalue": 0.0,
+        "instrument_normalization_residual": 0.0,
+        "operator_norm": 1.0
+      }
+    },
+    "independent_cycle_inequivalent_stems": {
+      "left_poset_key": [
+        4,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "right_poset_key": [
+        5,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "left_beta": 1,
+      "right_beta": 2,
+      "common_beta": 3,
+      "shared_dimension": 0,
+      "cross_audit": {
+        "K_shape": [
+          3,
+          9
+        ],
+        "singular_values": [
+          0.9999999999999999,
+          0.0,
+          0.0
+        ],
+        "actual_rank": 1,
+        "expected_rank": 1,
+        "maximum_nonzero_singular_residual": 1.1102230246251565e-16,
+        "maximum_zero_singular_value": 0.0,
+        "constant_nonzero_amplitude_residual": 2.7755575615628914e-17,
+        "effect_projector_residual": 1.3877787807814457e-17,
+        "effect_minimum_eigenvalue": -1.0626019854981778e-16,
+        "complement_minimum_eigenvalue": 6.661338147750939e-16,
+        "instrument_normalization_residual": 0.0,
+        "operator_norm": 0.9999999999999999
+      }
+    }
+  },
+  "endpoint_cospan_control": {
+    "endpoint_H1_dimensions": [
+      1,
+      1
+    ],
+    "identified_cycle_cospan": {
+      "K": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "singular_values": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rank": 3
+    },
+    "independent_cycle_cospan": {
+      "K": [
+        [
+          [
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.0
+          ]
+        ]
+      ],
+      "singular_values": [
+        0.9999999999999999,
+        0.0,
+        0.0
+      ],
+      "rank": 1
+    },
+    "ranks_differ": true,
+    "endpoint_types_alone_determine_comparison": false,
+    "interpretation": "the common-future embedding/cobordism is physical comparison data"
+  },
+  "interpretation": {
+    "positive_result": "inequivalent completed boundaries with a named common future have a normalized gauge-covariant comparison",
+    "uniform_only_case": "c=0 retains one vacuum/uniform comparison mode but no nontrivial shared cycle information",
+    "shared_mode_case": "each shared F3 cycle coordinate triples the comparison rank",
+    "completion_independence": "later common growth is irrelevant once the cospan is fixed",
+    "remaining_nonuniqueness": "the causal embedding/cobordism itself is physical input and is not determined by endpoint isomorphism types",
+    "not_claimed": "a common proposition or amplitude between final universes with no specified common future"
+  },
+  "tests": {
+    "C45_quantum_prism_certificate_passes": true,
+    "inequivalent_incomparable_stems_exist_in_the_exhaustive_census": true,
+    "every_cross_operator_has_rank_3_to_the_shared_cycle_dimension": true,
+    "every_cross_operator_is_a_partial_isometry": true,
+    "finite_fiber_counting_gives_the_exact_nonzero_amplitude": true,
+    "every_cross_operator_is_a_contraction": true,
+    "K_star_K_and_its_complement_form_a_positive_complete_instrument": true,
+    "a_further_common_cap_does_not_change_the_comparison": true,
+    "named_inequivalent_stems_can_share_a_nontrivial_cycle_mode": true,
+    "named_inequivalent_stems_with_independent_cycles_compare_only_through_the_uniform_mode": true,
+    "endpoint_types_alone_do_not_select_the_common_future_cospan": true,
+    "comparison_is_claimed_only_for_a_specified_common_future": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "finite affine-fiber intersections determine K and its spectrum exactly"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "singular spectrum and K^*K are coordinate/gauge covariant"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the common-future cospan and positive Haar metric are explicit inputs"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "future enlargement and endpoint-coordinate covariance are separated from genuine cospan dependence"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "comparison rank and amplitudes are exact powers of three"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "the c=0 uniform-only mode is separated from shared nontrivial cycle modes"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "failed partial-isometry spectrum, positivity, future stability or rank law rejects the construction"
+    }
+  ]
+}

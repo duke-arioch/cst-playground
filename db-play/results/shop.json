@@ -1,0 +1,193 @@
+{
+ "db": "shop.db",
+ "schema": "customers(250 rows) fks: -\nproducts(400 rows) fks: -\norders(900 rows) ts=created_at fks: customer_id->customers.id\norder_items(1816 rows) [junction] fks: product_id->products.id, order_id->orders.id",
+ "tau": 0.0,
+ "max_hops": 3,
+ "nodes": 1550,
+ "edges": 2716,
+ "collapsed_junctions": [
+  "order_items"
+ ],
+ "events": 900,
+ "reference_graph": {
+  "n": 1550,
+  "edges": 2716,
+  "components": 108,
+  "giant": 1443,
+  "diameter": 12,
+  "mean_distance": 4.119386430066042,
+  "deg_mean": 3.7643797643797643,
+  "deg_cv": 3.3277143167321483,
+  "d_growth": 2.7220852443694468,
+  "d_growth_iqr": 1.5881952882139752,
+  "growth_radii": 3,
+  "d_spectral_peak": 4.667341136127185,
+  "d_spectral": 3.341833611506268,
+  "spectral_plateau_decades": 0.42188967413861006,
+  "orc_mean": -0.7630531751244966,
+  "orc_std": 0.43231800976113205,
+  "orc_hist": [
+   37,
+   64,
+   31,
+   2,
+   16,
+   0,
+   0
+  ],
+  "forman_mean": -86.899852724595,
+  "link_profile": {
+   "1": {
+    "other": 0.61,
+    "S0": 0.273,
+    "ball": 0.113,
+    "too_big": 0.003
+   },
+   "2": {
+    "too_big": 0.477,
+    "ball": 0.217,
+    "S1": 0.183,
+    "other": 0.123
+   }
+  },
+  "verdict": "no growth regime (diameter 12, small-world); no spectral plateau (peak 4.7, expander-like); Ollivier-Ricci=-0.76; vertex links do not look like spheres -> not locally manifold"
+ },
+ "influence_causet": {
+  "n": 900,
+  "relations": 345687,
+  "ordering_fraction": 0.85449758991472,
+  "d_mm_global": 1.2461742477545317,
+  "links": 1222,
+  "link_fraction": 0.003534989745058391,
+  "height": 418,
+  "width_proxy": 2.15311004784689,
+  "d_mm": 1.1894121471099683,
+  "d_mm_iqr": 0.05686058298188357,
+  "d_midpoint": 1.1193570476585575,
+  "interval_min_size": 16,
+  "intervals_sampled": 300,
+  "interval_size_median": 228.0,
+  "d_chain": 1.1688542028301687,
+  "chain_slope": 0.8555386955692859,
+  "chain_intervals": 290,
+  "dimension_flow": [
+   {
+    "size": "6-12",
+    "d_mm": 1.0,
+    "count": 8959
+   },
+   {
+    "size": "12-24",
+    "d_mm": 1.077507827860074,
+    "count": 14220
+   },
+   {
+    "size": "24-48",
+    "d_mm": 1.1691376315832318,
+    "count": 24437
+   },
+   {
+    "size": "48-96",
+    "d_mm": 1.2472064121545208,
+    "count": 42676
+   },
+   {
+    "size": "96-192",
+    "d_mm": 1.2365194147156282,
+    "count": 71204
+   },
+   {
+    "size": "192-400",
+    "d_mm": 1.193803260033224,
+    "count": 107016
+   },
+   {
+    "size": "400-1000",
+    "d_mm": 1.1677414847557297,
+    "count": 71363
+   }
+  ],
+  "d_mm_plateau": 1.1807723723944767,
+  "N_k": [
+   1222,
+   1448,
+   1557,
+   1585
+  ],
+  "S_BD_2d": 2268,
+  "S_BD_4d": 780.5707313669062,
+  "S_BD_2d_per_N": 2.52,
+  "S_BD_4d_per_N": 0.8673008126298958,
+  "verdict": "d_MM=1.19 (iqr 0.06); d_midpoint=1.12; d_chain=1.17; height=418, links/relations=0.004; d_MM plateaus at 1.18 [6-12:1.00 12-24:1.08 24-48:1.17 48-96:1.25 96-192:1.24 192-400:1.19 400-1000:1.17] and midpoint/chain agree -> consistent with a 1.2-dim manifold-like order"
+ },
+ "hasse_graph": {
+  "n": 900,
+  "edges": 1222,
+  "components": 1,
+  "giant": 900,
+  "diameter": 22,
+  "mean_distance": 9.398232604128044,
+  "deg_mean": 2.7155555555555555,
+  "deg_cv": 0.36230519002689654,
+  "d_growth": 2.0321608243309015,
+  "d_growth_iqr": 0.21385816085406573,
+  "growth_radii": 7,
+  "d_spectral_peak": 3.1055157920276173,
+  "d_spectral": 2.774693309546965,
+  "spectral_plateau_decades": 0.40372300639710135,
+  "forman_mean": -2.144026186579378,
+  "link_profile": {
+   "1": {
+    "other": 0.537,
+    "S0": 0.407,
+    "ball": 0.057
+   },
+   "2": {
+    "ball": 0.897,
+    "S1": 0.09,
+    "other": 0.013
+   }
+  },
+  "verdict": "d_growth=2.03 (iqr 0.21, 7 radii); no spectral plateau (peak 3.1, expander-like); vertex links do not look like spheres -> not locally manifold"
+ },
+ "clouds": {
+  "customers": {
+   "table": "customers",
+   "n": 250,
+   "columns": [
+    "age",
+    "lat",
+    "lon",
+    "name",
+    "segment"
+   ],
+   "d_correlation": 4.702222889952405,
+   "d_local_pca": 3.0,
+   "knn_giant": 250,
+   "d_growth": null,
+   "growth_radii": 0,
+   "d_spectral_peak": 3.3965780219265547,
+   "d_spectral": 2.456989607090598,
+   "spectral_plateau_decades": 0.40506329113924044
+  },
+  "products": {
+   "table": "products",
+   "n": 400,
+   "columns": [
+    "price",
+    "weight",
+    "sku",
+    "category"
+   ],
+   "d_correlation": 5.996564508849103,
+   "d_local_pca": 2.0,
+   "knn_giant": 400,
+   "d_growth": 1.3620800233469534,
+   "d_growth_iqr": 0.2925286985714053,
+   "growth_radii": 4,
+   "d_spectral_peak": 2.894488582405007,
+   "d_spectral": 1.318948297908424,
+   "spectral_plateau_decades": 0.7982506296182137
+  }
+ }
+}

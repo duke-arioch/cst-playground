@@ -1,0 +1,54 @@
+{
+  "status": "Normalized custody-readiness candidate passes finite independent-order and contact-recovery gates; liveness open",
+  "all_checks_pass": true,
+  "checks": {
+    "prior_certificate_and_sources_preserved": true,
+    "arrival_comparable_row_is_now_complete": true,
+    "former_positive_zero_pair_is_explicit_read_write_conflict": true,
+    "read_preserves_other_custody_version_and_records_reader": true,
+    "old_staying_write_stales_after_read": true,
+    "rebound_stay_includes_reader_causal_edge": true,
+    "second_stay_restores_contact_after_a_readiness_wait": true,
+    "no_wait_single_stay_contact_path_survives": true,
+    "staying_steps_do_not_renew_occupancy": true,
+    "contact_consumes_both_permissions_and_custody_payloads": true,
+    "positive_coarse_contact_cylinders": true,
+    "omitted_reader_frontier_is_rejected": true,
+    "finite_rows_normalized_and_independent_squares_exact": true,
+    "census_includes_legal_contacts_and_new_conflicts": true,
+    "all_colocated_fixtures_pass_two_stay_recovery": true,
+    "native_charge_maps_and_retained_records_unchanged": true,
+    "contact_effect_completes_reserve_for_every_charge_pair": true
+  },
+  "counts": {
+    "rows": 2241,
+    "edges": 22914,
+    "independent_squares": 83901,
+    "comparable_meeting_rows": 720,
+    "new_custody_conflicts": 2160,
+    "two_stay_recovery_probes": 924,
+    "ready_rows": 204,
+    "contact_edges": 408
+  },
+  "witness": {
+    "p": "1/2",
+    "quick_contact_probability": "1/512",
+    "contact_after_wait_probability": "1/65536",
+    "prior_false_independence": "now a custody read/write conflict",
+    "recovery_after_wait": "S_A stays then S_C stays; full causal edges retained"
+  },
+  "scope": [
+    "Prepared two-site terminal boundary; supplied site routing and independently versioned permission custody.",
+    "Colocated readiness waits read other custody and write own; separated waits consult occupancy only and write own custody.",
+    "Custody writers incorporate all completed readers; full causal order used for native eligibility.",
+    "Finite exact census at p=1/3,1/2,3/4 through three successor levels, plus local recovery probes.",
+    "Contact cylinder probabilities sum retained charge records and Ki/F types, not conditioning away their physical effects.",
+    "No almost-sure contact, finite-mean completion, preparation graft, geometry, distributed implementation, or semaphore renewal claim."
+  ],
+  "source_sha256": {
+    "support_custody_readiness_completion.py": "9db41e9eb1dd8faf3348e4a2fad29850da6f434bccffc78c0036335baff98b66",
+    "support_stable_occupancy_readiness_gate.py": "fb7f03824527aca886646839d857e09c8c144c07a6f5c214afedd09f102ac7be",
+    "support_stable_occupancy_readiness_gate.json": "5d8f72b86013d20a793551fd8c3b10e47e0de1801ab824cbcd1ffaa249984f11",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

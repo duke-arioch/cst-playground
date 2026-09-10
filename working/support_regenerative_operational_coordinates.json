@@ -1,0 +1,128 @@
+{
+  "status": "certified local operational chart; no nontrivial finite-interface endpoint/clock gauge",
+  "all_checks_pass": true,
+  "checks": {
+    "prior_certificate_source_hashes_match": true,
+    "original_joint_law_certificate_reruns": true,
+    "same_root_certified_in_nested_smaller_box": true,
+    "initial_readout_actions_identified": true,
+    "delayed_exchange_has_positive_native_two_birth_prefix": true,
+    "both_exchange_readouts_have_unfiltered_TP_shapes": true,
+    "combined_core_readout_is_state_independent": true,
+    "third_coordinate_is_exact_existing_pin": true,
+    "operational_chart_Jacobian_determinant_strictly_nonzero": true,
+    "initial_two_readouts_do_not_determine_delayed_exchange": true,
+    "only_constant_endpoint_potential_has_zero_edge_gradient": true,
+    "positive_normalized_graph_is_one_strongly_connected_class": true,
+    "nonconstant_positive_endpoint_reweighting_breaks_normalization": true,
+    "common_nonunit_per_birth_scale_breaks_normalization": true,
+    "uniform_positivity_for_maximum_principle_is_certified": true,
+    "operational_coordinates_lie_in_probability_domain": true
+  },
+  "operational_intervals": {
+    "alpha_initial_core": [
+      "16820408627325/35184372088832",
+      "16820408627421/35184372088832"
+    ],
+    "chi_initial_exchange": [
+      "818708506485/17592186044416",
+      "818708506517/17592186044416"
+    ],
+    "zeta_delayed_exchange": [
+      "1/7",
+      "1/7"
+    ]
+  },
+  "operational_intervals_approx": {
+    "alpha_initial_core": [
+      0.4780647665064919,
+      0.47806476650922036
+    ],
+    "chi_initial_exchange": [
+      0.04653819055903341,
+      0.0465381905608524
+    ],
+    "zeta_delayed_exchange": [
+      0.14285714285714285,
+      0.14285714285714285
+    ]
+  },
+  "gradient_intervals": [
+    [
+      [
+        "146960507894937430171890392793156027/166153493402216456798852905378512896",
+        "146960527725455590997222647356260283/166153493402216456798852905378512896"
+      ],
+      [
+        "-48600813257253822083414896583184795/166153493402216456798852905378512896",
+        "-48600795044559740141045965113594267/166153493402216456798852905378512896"
+      ],
+      [
+        "9667006964241724194674762368752717/166153493402216456798852905378512896",
+        "9667025176935806137043693838343245/166153493402216456798852905378512896"
+      ]
+    ],
+    [
+      [
+        "1675425951545939264937076112077613/20769186675277057099856613172314112",
+        "1675427604089119333714763992336301/20769186675277057099856613172314112"
+      ],
+      [
+        "-3078200543134278700926321135905387/83076746701108228399426452689256448",
+        "-3078194472236251386803343979375211/83076746701108228399426452689256448"
+      ],
+      [
+        "25583014451480723118086516986980619/83076746701108228399426452689256448",
+        "25583020522378750432209494143510795/83076746701108228399426452689256448"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ]
+  ],
+  "determinant_interval": [
+    "-104775533538190939370531148635999237816988759/11417981124458743293825121262644726230947987456",
+    "-104774378346988270162412655638319793572498519/11417981124458743293825121262644726230947987456"
+  ],
+  "determinant_interval_approx": [
+    -0.00917636247565243,
+    -0.009176261302670088
+  ],
+  "inverse_column_error_bounds": [
+    "12910493594287325686564521/324518541801204017185259580817408",
+    "44171596726767333/1208925775443032447938843",
+    "44171596726767333/1208925775443032447938843"
+  ],
+  "nested_root_radius": "1/1099511627776",
+  "nested_contraction_bound": "44171596726767333/1208925819614629174706176",
+  "endpoint_countercontrol": {
+    "potential_at_initial": 2,
+    "potential_elsewhere": 1,
+    "new_initial_row_sum": "1/2"
+  },
+  "source_sha256": {
+    "support_regenerative_operational_coordinates.py": "acffd624de5d62a90053b9d5a854ed4af90ba54c2e67421242b831c826926ef5",
+    "support_joint_regenerative_exchange_interval.py": "a1bb99583070390ea8e84a37a9a0f2079eda8a9fa927959e5b05d00a02afd8a0",
+    "support_joint_regenerative_exchange_interval.json": "4cd2df53951dc2f702bc04dd27571bdc25f071a1a087974ef2d44c67b4431f8b",
+    "support_joint_regenerative_exchange_feasibility.py": "b003b33753474c2cc2d03c72168739b0fb4de50b15a71d7ed29ec91a395d5590"
+  },
+  "scope": [
+    "same root and same supplied support/profile; no new fitted law",
+    "local coordinates only; no closed global parameter domain",
+    "operational under retained marked-event cylinder instrument contract",
+    "endpoint gauge theorem restricted to positive potentials on this finite irreducible interface",
+    "no statement excluding full-archive boundary-state changes or equivalence after record erasure",
+    "no selected parameters, continuum clock, observer-access theorem or geometry/QG derived"
+  ]
+}

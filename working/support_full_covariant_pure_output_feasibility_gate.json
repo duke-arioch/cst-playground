@@ -1,0 +1,368 @@
+{
+  "gate": "full translation-covariant exact-sum pure-output feasibility",
+  "scope": {
+    "group": "F3^2",
+    "cone": "every positive-definite translation-difference Gram kernel",
+    "programme_adoption": false
+  },
+  "Bochner_classification": {
+    "formula": "g(u,v)=sum_(k,l) w[k,l] chi_k(u) chi_l(v)",
+    "positivity": "w[k,l]>=0",
+    "fiber_identity": "sum_k w[k,l]=1/9 for every l",
+    "cone": "product of nine 8-simplices",
+    "extreme_point_count": 387420489,
+    "linear_shears_previously_tested": 81,
+    "random_full_cone_samples": [
+      {
+        "sample": 0,
+        "minimum_Gram_eigenvalue": 0.027265041129889596,
+        "fiber_identity_residual": 1.6711969799862921e-16,
+        "Gram_vs_Bochner_channel_residual": 1.638235476424723e-16,
+        "output_purity": 0.17350642859229323,
+        "purity_upper_bound": 0.9224606612778686
+      },
+      {
+        "sample": 1,
+        "minimum_Gram_eigenvalue": 0.0005320013327715241,
+        "fiber_identity_residual": 1.684111863762029e-16,
+        "Gram_vs_Bochner_channel_residual": 1.2605001524247094e-16,
+        "output_purity": 0.22910771139888508,
+        "purity_upper_bound": 0.9224606612778686
+      },
+      {
+        "sample": 2,
+        "minimum_Gram_eigenvalue": 0.016100362512956608,
+        "fiber_identity_residual": 2.220446049250313e-16,
+        "Gram_vs_Bochner_channel_residual": 1.4268091165353816e-16,
+        "output_purity": 0.178637017271199,
+        "purity_upper_bound": 0.9224606612778686
+      },
+      {
+        "sample": 3,
+        "minimum_Gram_eigenvalue": 0.014324006176296325,
+        "fiber_identity_residual": 2.220446049250313e-16,
+        "Gram_vs_Bochner_channel_residual": 1.8777716530602159e-16,
+        "output_purity": 0.19706637835675164,
+        "purity_upper_bound": 0.9224606612778686
+      },
+      {
+        "sample": 4,
+        "minimum_Gram_eigenvalue": 0.005869007967705789,
+        "fiber_identity_residual": 1.6515669878563433e-16,
+        "Gram_vs_Bochner_channel_residual": 1.0331460675729552e-16,
+        "output_purity": 0.14190252959086103,
+        "purity_upper_bound": 0.9224606612778686
+      },
+      {
+        "sample": 5,
+        "minimum_Gram_eigenvalue": 0.013860022532634233,
+        "fiber_identity_residual": 2.220446049250313e-16,
+        "Gram_vs_Bochner_channel_residual": 1.179014726674562e-16,
+        "output_purity": 0.1619638967872516,
+        "purity_upper_bound": 0.9224606612778686
+      }
+    ],
+    "maximum_column_marginal_residual": 4.163336342344337e-17,
+    "maximum_fiber_identity_residual": 2.220446049250313e-16,
+    "minimum_Gram_eigenvalue": 0.0005320013327715241,
+    "maximum_Gram_vs_Bochner_channel_residual": 1.8777716530602159e-16,
+    "maximum_universal_diagonal_residual": 1.223324924376206e-16
+  },
+  "finite_heat": {
+    "alignment": {
+      "nonzero_vector_count": 9,
+      "zero_vector_count": 0,
+      "reference_relative_character": [
+        0,
+        0
+      ],
+      "normalized_magnitude_profile_rank": 4,
+      "maximum_normalized_magnitude_profile_distance": 0.5809639679303341,
+      "all_nonzero_vectors_character_align": false,
+      "rows": [
+        {
+          "relative_character": [
+            0,
+            0
+          ],
+          "vector_norm": 2.5933178670955703,
+          "best_character_shift": [
+            0,
+            0
+          ],
+          "best_collinearity_distance": 5.551115123125783e-17
+        },
+        {
+          "relative_character": [
+            0,
+            1
+          ],
+          "vector_norm": 0.7261735472631846,
+          "best_character_shift": [
+            0,
+            1
+          ],
+          "best_collinearity_distance": 0.7326361615679572
+        },
+        {
+          "relative_character": [
+            0,
+            2
+          ],
+          "vector_norm": 0.7261735472631845,
+          "best_character_shift": [
+            0,
+            1
+          ],
+          "best_collinearity_distance": 0.7326361615679573
+        },
+        {
+          "relative_character": [
+            1,
+            0
+          ],
+          "vector_norm": 0.7261735472631845,
+          "best_character_shift": [
+            1,
+            0
+          ],
+          "best_collinearity_distance": 0.7326361615679572
+        },
+        {
+          "relative_character": [
+            1,
+            1
+          ],
+          "vector_norm": 0.2033410664522149,
+          "best_character_shift": [
+            1,
+            2
+          ],
+          "best_collinearity_distance": 0.9640840862972379
+        },
+        {
+          "relative_character": [
+            1,
+            2
+          ],
+          "vector_norm": 0.20334106645221486,
+          "best_character_shift": [
+            1,
+            1
+          ],
+          "best_collinearity_distance": 0.9640840862972379
+        },
+        {
+          "relative_character": [
+            2,
+            0
+          ],
+          "vector_norm": 0.7261735472631845,
+          "best_character_shift": [
+            1,
+            0
+          ],
+          "best_collinearity_distance": 0.7326361615679572
+        },
+        {
+          "relative_character": [
+            2,
+            1
+          ],
+          "vector_norm": 0.2033410664522149,
+          "best_character_shift": [
+            1,
+            1
+          ],
+          "best_collinearity_distance": 0.9640840862972377
+        },
+        {
+          "relative_character": [
+            2,
+            2
+          ],
+          "vector_norm": 0.20334106645221486,
+          "best_character_shift": [
+            1,
+            2
+          ],
+          "best_collinearity_distance": 0.9640840862972377
+        }
+      ]
+    },
+    "smallest_nonreference_alignment_gap": 0.7326361615679572,
+    "cone_wide_purity_upper_bound": 0.9224606612778686,
+    "heralded_vs_TP_diagonal_TV_obstruction": 0.06417796721391965,
+    "heralded_zero_branch_success": 0.7472552844219023
+  },
+  "controls": {
+    "Haar_alignment": {
+      "nonzero_vector_count": 1,
+      "zero_vector_count": 8,
+      "reference_relative_character": [
+        0,
+        0
+      ],
+      "normalized_magnitude_profile_rank": 1,
+      "maximum_normalized_magnitude_profile_distance": 0.0,
+      "all_nonzero_vectors_character_align": true,
+      "rows": [
+        {
+          "relative_character": [
+            0,
+            0
+          ],
+          "vector_norm": 3.0000000000000004,
+          "best_character_shift": [
+            0,
+            0
+          ],
+          "best_collinearity_distance": 0.0
+        }
+      ]
+    },
+    "Haar_cone_purity_upper_bound": 1.0000000000000004,
+    "generic_complex_alignment": {
+      "nonzero_vector_count": 9,
+      "zero_vector_count": 0,
+      "reference_relative_character": [
+        0,
+        0
+      ],
+      "normalized_magnitude_profile_rank": 9,
+      "maximum_normalized_magnitude_profile_distance": 0.8731275553754476,
+      "all_nonzero_vectors_character_align": false,
+      "rows": [
+        {
+          "relative_character": [
+            0,
+            0
+          ],
+          "vector_norm": 0.9439090838905102,
+          "best_character_shift": [
+            0,
+            0
+          ],
+          "best_collinearity_distance": 0.0
+        },
+        {
+          "relative_character": [
+            0,
+            1
+          ],
+          "vector_norm": 1.1503382875303765,
+          "best_character_shift": [
+            2,
+            1
+          ],
+          "best_collinearity_distance": 0.9508450591402916
+        },
+        {
+          "relative_character": [
+            0,
+            2
+          ],
+          "vector_norm": 0.8811607135983028,
+          "best_character_shift": [
+            2,
+            0
+          ],
+          "best_collinearity_distance": 0.8378205943117288
+        },
+        {
+          "relative_character": [
+            1,
+            0
+          ],
+          "vector_norm": 0.8582036061958768,
+          "best_character_shift": [
+            2,
+            1
+          ],
+          "best_collinearity_distance": 0.8467614250552177
+        },
+        {
+          "relative_character": [
+            1,
+            1
+          ],
+          "vector_norm": 1.0009924505365269,
+          "best_character_shift": [
+            2,
+            2
+          ],
+          "best_collinearity_distance": 0.9438947202823974
+        },
+        {
+          "relative_character": [
+            1,
+            2
+          ],
+          "vector_norm": 1.1613656998867357,
+          "best_character_shift": [
+            0,
+            1
+          ],
+          "best_collinearity_distance": 0.9356967489689166
+        },
+        {
+          "relative_character": [
+            2,
+            0
+          ],
+          "vector_norm": 1.1291328216627194,
+          "best_character_shift": [
+            2,
+            1
+          ],
+          "best_collinearity_distance": 1.0303641939728507
+        },
+        {
+          "relative_character": [
+            2,
+            1
+          ],
+          "vector_norm": 0.892485705542798,
+          "best_character_shift": [
+            2,
+            1
+          ],
+          "best_collinearity_distance": 0.8708146231925937
+        },
+        {
+          "relative_character": [
+            2,
+            2
+          ],
+          "vector_norm": 0.9222646009986576,
+          "best_character_shift": [
+            0,
+            2
+          ],
+          "best_collinearity_distance": 0.7382533642469079
+        }
+      ]
+    }
+  },
+  "decisions": {
+    "Bochner_weights_with_uniform_relative_marginal_parameterize_full_covariant_cone": true,
+    "finite_heat_has_nonzero_support_in_every_relative_Fourier_sector": true,
+    "finite_heat_relative_vectors_can_be_character_aligned": false,
+    "any_translation_covariant_exact_sum_channel_has_pure_finite_heat_output": false,
+    "full_covariant_cone_purity_is_bounded_strictly_below_one": true,
+    "Haar_evades_obstruction_through_zero_nontrivial_relative_sectors": true,
+    "the_last_covariant_pure_output_loophole_is_closed_for_finite_heat": true,
+    "this_selects_a_unique_mixed_covariant_channel": false,
+    "programme_adoption": false
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytic_first": "finite Bochner theory removes the need for a tolerance-sensitive SDP",
+    "observable": "pure feasibility is exact collinearity of channel-environment vectors",
+    "smuggled_assumption": "translation covariance is the declared cone; no automorphism symmetry is added",
+    "algorithm_artifact": "Gram construction and independent Bochner-vector channel agree",
+    "effect_size": "alignment gap and full-cone purity upper bound are reported",
+    "simplest_alternative": "uniform relative-character marginal forces all nonzero sectors to contribute",
+    "falsifier": "character alignment of all nonzero finite-heat sector vectors or purity bound equal to one"
+  }
+}

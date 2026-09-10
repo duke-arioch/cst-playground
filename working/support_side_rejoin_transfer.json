@@ -1,0 +1,92 @@
+{
+  "status": "positive fixed-cut side fusion; transport-budget replacement fails unchanged original interface",
+  "checks": {
+    "positive_transient_completion_for_all_four_rate_controls": true,
+    "local_native_rows_and_squares_pass": true,
+    "zero_support_squares_included": true,
+    "actual_side_fusion_and_subsequent_primary_reconvergence_positive": true,
+    "all_fixed_cut_fixture_presentations_equal": true,
+    "old_two_entry_pullback_fails_even_after_scalar_alignment": true,
+    "all_positive_rates_excluded_by_exact_negative_forced_rate": true,
+    "zero_rate_closed_component_control": true
+  },
+  "all_checks_pass": true,
+  "counts": {
+    "rows": 896,
+    "squares": 48984,
+    "zero_squares": 41932
+  },
+  "rate_controls": [
+    {
+      "rate": "1/100",
+      "potential": [
+        "57267056/86976537",
+        "28637079/28992179",
+        "85916537/173953074",
+        "54787837/86976537"
+      ],
+      "L_entry_after_I_alignment": "85916537/171822474",
+      "L_entry_residual": "2650/85911237",
+      "transient_contraction": "474/475"
+    },
+    {
+      "rate": "1/16",
+      "potential": [
+        "14945/22732",
+        "5609/5683",
+        "185171/375078",
+        "10849/17049"
+      ],
+      "L_entry_after_I_alignment": "185171/370194",
+      "L_entry_residual": "37/185097",
+      "transient_contraction": "75/76"
+    },
+    {
+      "rate": "1/8",
+      "potential": [
+        "196075/298779",
+        "294631/298779",
+        "294875/597558",
+        "192331/298779"
+      ],
+      "L_entry_after_I_alignment": "294875/589262",
+      "L_entry_residual": "122/294631",
+      "transient_contraction": "37/38"
+    },
+    {
+      "rate": "1/5",
+      "potential": [
+        "18644/28473",
+        "56101/56946",
+        "154489/313203",
+        "37141/56946"
+      ],
+      "L_entry_after_I_alignment": "308978/617111",
+      "L_entry_residual": "845/1234222",
+      "transient_contraction": "91/95"
+    }
+  ],
+  "forced_rate_for_exact_old_interface": "-25/44",
+  "fixture": {
+    "births_after_fixed_cut": 7,
+    "fixed_prepared_births": 7,
+    "presentations_after_fixed_cut": 56,
+    "each_history_mass": "150584616/263362324333309"
+  },
+  "scope": [
+    "transport-only single side carrier, initially incomparable to both primary owners",
+    "local cut fixes the original Ki, spectator graft, and core/primary cross",
+    "primary raw kernel fixed; rejoin trades side T weight delta for T delta-rate and F rate",
+    "post-fusion primary continuation fixed up to its overall positive harmonic scale",
+    "no-go is for preserving the named old entry pullback within this replacement family",
+    "no original-boundary C_r extension, arbitrary forest rejoin, or general rejoin no-go proved"
+  ],
+  "source_sha256": {
+    "support_side_rejoin_transfer.py": "4b545064b42d82a9525e5cd15fcad636c8905a7e0504d0bd65aeb070ec612fa1",
+    "support_live_spectator_branch.py": "ecda35b1d44240efb9de73a014bae5c2b93ed70e256b7ae7aa7b04ef12a4ef1c",
+    "support_asymmetric_boundary_matching.py": "15991223c62edbea09469ec1086a4702818e94f1036d1725c0fd8221aa03543f",
+    "support_joint_release_resolvent.py": "3b0964b73d991b9f075df1b4ef86c0a1886cd8d721cc15877af64a8ba849f774",
+    "support_pair_contact_sectors.py": "e98caf410b28f9577ee78f4db418a1432dad5b50ac0b6e288b9d4c5efff7e27d",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad"
+  }
+}

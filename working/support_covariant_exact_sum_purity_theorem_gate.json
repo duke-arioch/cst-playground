@@ -1,0 +1,188 @@
+{
+  "gate": "covariant exact-sum channel and purity-obstruction theorem",
+  "scope": {
+    "analytic_theorem": "all finite abelian G; covariance coordinates require odd order",
+    "finite_certificate": "G=F3^2",
+    "programme_adoption": false
+  },
+  "normal_form": {
+    "coordinate_bijection": true,
+    "minimum_environment_dimension": 9,
+    "minimum_rank_seen": 9,
+    "fiber_identity_residual": 0.0,
+    "minimum_Gram_eigenvalue": -6.366405026140083e-15,
+    "direct_environment_vs_Gram_output_residual": 2.7755575615628914e-17
+  },
+  "covariant_family": {
+    "linear_shears_exhausted": 81,
+    "representative_shears": [
+      {
+        "matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "gram_rank": 9,
+        "heat_output_purity": 0.5994016853147178,
+        "heat_environment_vector_rank": 4
+      },
+      {
+        "matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "gram_rank": 9,
+        "heat_output_purity": 0.5893549893489535,
+        "heat_environment_vector_rank": 9
+      },
+      {
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "gram_rank": 9,
+        "heat_output_purity": 0.7853206770686686,
+        "heat_environment_vector_rank": 9
+      }
+    ],
+    "translation_covariance_residual": 0.0,
+    "difference_kernel_residual": 0.0,
+    "full_provenance_rank": 81,
+    "full_provenance_covariance_residual": 0.0,
+    "convex_family": [
+      {
+        "natural_weight": 0.0,
+        "gram_rank": 81,
+        "minimum_gram_eigenvalue": 1.0,
+        "heat_output_purity": 0.1228400218923471,
+        "diagonal_residual": 5.551115123125783e-17
+      },
+      {
+        "natural_weight": 0.25,
+        "gram_rank": 81,
+        "minimum_gram_eigenvalue": 0.7499999999999979,
+        "heat_output_purity": 0.1526251258562453,
+        "diagonal_residual": 5.551115123125783e-17
+      },
+      {
+        "natural_weight": 0.5,
+        "gram_rank": 81,
+        "minimum_gram_eigenvalue": 0.49999999999999767,
+        "heat_output_purity": 0.24198043774793979,
+        "diagonal_residual": 5.551115123125783e-17
+      },
+      {
+        "natural_weight": 0.75,
+        "gram_rank": 81,
+        "minimum_gram_eigenvalue": 0.24999999999999734,
+        "heat_output_purity": 0.3909059575674306,
+        "diagonal_residual": 5.551115123125783e-17
+      },
+      {
+        "natural_weight": 1.0,
+        "gram_rank": 9,
+        "minimum_gram_eigenvalue": -4.4945082704500444e-15,
+        "heat_output_purity": 0.5994016853147178,
+        "diagonal_residual": 5.551115123125783e-17
+      }
+    ],
+    "meaning": "minimum dimension and translation covariance still leave at least 81 distinct linear record-frame choices; full provenance is another"
+  },
+  "universal_diagonal": {
+    "maximum_residual_across_heat_random_shears_and_mixtures": 5.551115123125783e-17,
+    "finite_heat_classical_diagonal": [
+      0.19383465257309385,
+      0.12321595866435157,
+      0.12321595866435157,
+      0.12321595866435157,
+      0.07832537819237505,
+      0.07832537819237505,
+      0.12321595866435157,
+      0.07832537819237505,
+      0.07832537819237505
+    ],
+    "finite_heat_heralded_coherent_diagonal": [
+      0.14869230559817295,
+      0.11845705360460183,
+      0.11845705360460183,
+      0.11845705360460183,
+      0.09436986999585491,
+      0.09436986999585491,
+      0.11845705360460183,
+      0.09436986999585491,
+      0.09436986999585491
+    ],
+    "finite_heat_heralded_success": 0.7472552844219023,
+    "TV_obstruction": 0.06417796721391965
+  },
+  "purity_criterion": {
+    "finite_heat_pure_linear_shears": 0,
+    "finite_heat_minimum_shear_purity": 0.5768170713424231,
+    "finite_heat_minimum_purity_shear": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "finite_heat_maximum_shear_purity": 0.7853206770686686,
+    "finite_heat_maximum_purity_shear": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "purity_collinearity_mismatches": 0,
+    "natural_relative_record_purity": 0.5994016853147178,
+    "natural_environment_vector_rank": 4,
+    "full_provenance_heat_purity": 0.1228400218923471,
+    "all_shears_fix_coherent_Haar_residual": 0.0,
+    "full_provenance_Haar_distance_to_I_over_9": 0.0
+  },
+  "decisions": {
+    "sum_relative_coordinates_are_bijective_on_F3_squared": true,
+    "all_81_linear_record_shears_are_valid_minimal_exact_sum_Grams": true,
+    "translation_covariance_is_exactly_difference_kernel_in_tested_family": true,
+    "every_exact_sum_environment_has_same_output_diagonal": true,
+    "purity_equals_environment_vector_collinearity_in_all_shears": true,
+    "finite_heat_coherent_fold_is_forbidden_as_deterministic_exact_sum_output": true,
+    "translation_covariance_alone_selects_a_unique_channel": false,
+    "translation_covariance_alone_selects_coherent_Haar": false,
+    "sum_blind_minimal_relative_record_selects_partial_trace": true,
+    "programme_adoption": false
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytic_first": "pure-output dilation and Gram factorization prove the normal form",
+    "observable": "output diagonal, density purity, Gram rank and conditional-environment rank",
+    "smuggled_assumption": "translation covariance and sum-blind record semantics remain separate",
+    "algorithm_artifact": "direct environment contraction and Gram formula are cross-checked",
+    "effect_size": "finite-heat diagonal TV mismatch and full purity range are explicit",
+    "simplest_alternative": "classical convolution plus retained provenance explains the obstruction",
+    "falsifier": "a TP exact-sum channel changing the universal diagonal or pure output with noncollinear records"
+  }
+}

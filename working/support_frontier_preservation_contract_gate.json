@@ -1,0 +1,215 @@
+{
+  "sources": [
+    {
+      "path": "support_frontier_joint_earlier_gate.json",
+      "sha256": "27d92f2f52f6159b11564f6efe57b36ff7a5003af163448eb648bc7b36e2a3b2"
+    },
+    {
+      "path": "support_three_front_extension_gate.json",
+      "sha256": "5027f7141b4bcefad520b30b5fad9cd080cdb753a0824cc4fc1e040a4001a23b"
+    },
+    {
+      "path": "support_frontier_sixth_budget_freedom_gate.json",
+      "sha256": "08724a4001eafa05851472d8008480f97fcda8f523089396a559e11d991bc463"
+    }
+  ],
+  "scope": "unit-weight scalar marked native growth above the fixed four-event prepared boundary",
+  "finite_witness": {
+    "maximum_grade": 6,
+    "prepared_boundary_H": "6",
+    "ledger": [
+      {
+        "grade": 0,
+        "endpoints": 1,
+        "minimum_endpoint_H": "6",
+        "maximum_endpoint_H": "6",
+        "history_count": 1,
+        "maximum_history_multiplicity": 1,
+        "raw_sum_of_H": "6",
+        "normalized_endpoint_mass": "1"
+      },
+      {
+        "grade": 1,
+        "endpoints": 6,
+        "minimum_endpoint_H": "1",
+        "maximum_endpoint_H": "1",
+        "transitions": 6,
+        "minimum_conditional_probability": "1/6",
+        "minimum_probability_parent": 0,
+        "minimum_probability_child": 4,
+        "history_count": 6,
+        "maximum_history_multiplicity": 1,
+        "raw_sum_of_H": "6",
+        "normalized_endpoint_mass": "1"
+      },
+      {
+        "grade": 2,
+        "endpoints": 37,
+        "minimum_endpoint_H": "1/12",
+        "maximum_endpoint_H": "1/2",
+        "transitions": 41,
+        "minimum_conditional_probability": "1/12",
+        "minimum_probability_parent": 2,
+        "minimum_probability_child": 25,
+        "history_count": 41,
+        "maximum_history_multiplicity": 2,
+        "raw_sum_of_H": "17/3",
+        "normalized_endpoint_mass": "1"
+      },
+      {
+        "grade": 3,
+        "endpoints": 238,
+        "minimum_endpoint_H": "1/216",
+        "maximum_endpoint_H": "107/216",
+        "transitions": 294,
+        "minimum_conditional_probability": "1/108",
+        "minimum_probability_parent": 1,
+        "minimum_probability_child": 13,
+        "history_count": 340,
+        "maximum_history_multiplicity": 3,
+        "raw_sum_of_H": "437/81",
+        "normalized_endpoint_mass": "1"
+      },
+      {
+        "grade": 4,
+        "endpoints": 1691,
+        "minimum_endpoint_H": "1/533820",
+        "maximum_endpoint_H": "1961/3960",
+        "transitions": 2312,
+        "minimum_conditional_probability": "1/11770",
+        "minimum_probability_parent": 15,
+        "minimum_probability_child": 117,
+        "history_count": 3653,
+        "maximum_history_multiplicity": 8,
+        "raw_sum_of_H": "619884919/116008200",
+        "normalized_endpoint_mass": "1"
+      },
+      {
+        "grade": 5,
+        "endpoints": 13592,
+        "minimum_endpoint_H": "1/3900177890",
+        "maximum_endpoint_H": "2296667701739/9277202172315",
+        "transitions": 20215,
+        "minimum_conditional_probability": "9226159/11694897283888",
+        "minimum_probability_parent": 103,
+        "minimum_probability_child": 969,
+        "history_count": 50536,
+        "maximum_history_multiplicity": 20,
+        "raw_sum_of_H": "810729191415140497717703534025401607684475451956621747334683234472941636417/151866923057401906398330861160335621123122529488055995331784688114199552000",
+        "normalized_endpoint_mass": "1"
+      },
+      {
+        "grade": 6,
+        "endpoints": 123141,
+        "minimum_endpoint_H": "3/68093985817088",
+        "maximum_endpoint_H": "29618796435648583294008307/239285432913306588447274944",
+        "transitions": 196767,
+        "minimum_conditional_probability": "85122009893281/296187964356656076959869632",
+        "minimum_probability_parent": 1032,
+        "minimum_probability_child": 10413,
+        "history_count": 873865,
+        "maximum_history_multiplicity": 80,
+        "raw_sum_of_H": "500424018975193375926971784589172725079886978341924671017650315790844739287160584175513636114109621955282063748847236433646812607168592736537947762747324561245402403819/93976960056790913874595257744570427492809757042260002697101532351225024959240115194999369761157147836718363284599794560564797100380532608032327447952936001213562880000",
+        "normalized_endpoint_mass": "1"
+      }
+    ],
+    "all_harmonic_rows": 15565,
+    "ratio_generators_by_grade": {
+      "2": 4,
+      "3": 78,
+      "4": 996,
+      "5": 11854,
+      "6": 143306
+    }
+  },
+  "fixed_past_midpoint": {
+    "two_distinct_fifth_tables": true,
+    "all_equations_preserved": true
+  },
+  "varying_past_midpoint": {
+    "both_endpoints_valid_through_grade": 5,
+    "harmonic_and_positive": true,
+    "failed_ratio_generators_by_grade": {
+      "5": 3994
+    },
+    "exact_counterexample": {
+      "grade": 5,
+      "indices": {
+        "ac": 325,
+        "bc": 328,
+        "a": 18,
+        "b": 20
+      },
+      "witness_A": {
+        "ac": "4854245/623952361368",
+        "bc": "25/3120142312",
+        "a": "970849/213501960",
+        "b": "1/213528"
+      },
+      "witness_B": {
+        "ac": "205/2466936",
+        "bc": "25/27136296",
+        "a": "41/9720",
+        "b": "1/21384"
+      },
+      "midpoint_polynomial_residual": "2003001125/2308875813815592672",
+      "mixture_cross_coefficient": "2003001125/577218953453898168",
+      "midpoint_spectator_odds_ratio": "828265770578926/475415890598251"
+    }
+  },
+  "strict_limit_logical_control": {
+    "synthetic_not_native": true,
+    "finite_examples": [
+      {
+        "N": 1,
+        "positive_choice": "1/2",
+        "allowed_upper_bound": "1"
+      },
+      {
+        "N": 2,
+        "positive_choice": "1/4",
+        "allowed_upper_bound": "1/2"
+      },
+      {
+        "N": 10,
+        "positive_choice": "1/20",
+        "allowed_upper_bound": "1/10"
+      },
+      {
+        "N": 100,
+        "positive_choice": "1/200",
+        "allowed_upper_bound": "1/100"
+      },
+      {
+        "N": 1000,
+        "positive_choice": "1/2000",
+        "allowed_upper_bound": "1/1000"
+      }
+    ],
+    "constraint_family": "0 < x <= 1/N for all N; no positive common solution"
+  },
+  "existing_nonextendable_control": {
+    "scope": "previous repaired fourth table, not current sixth witness",
+    "universal_forced_probability_mass": "1241/1206"
+  },
+  "claims": {
+    "finite_positive_sixth_witness": "verified",
+    "fixed_past_one_layer_convexity": "elementary linear-algebra proof plus exact control",
+    "full_prefix_family_convex": "refuted by exact native counterexample",
+    "all_depth_nonnegative_existence": "conditional on compatible finite feasibility at every horizon",
+    "all_depth_full_support_existence": "open; requires a horizon-independent positive floor for each fixed finite coordinate or another extension argument",
+    "seventh_grade_extension_of_this_witness": "untested"
+  },
+  "checks": {
+    "all_saved_sixth_rows_and_ratios_exact": true,
+    "conditional_root_probability_one": true,
+    "saved_earliest_grades_unchanged": true,
+    "fixed_past_convexity_control": true,
+    "varying_past_nonconvexity_control": true,
+    "mixture_residual_identity_exact": true,
+    "history_multiplicity_weighted_endpoint_mass_one_at_every_grade": true,
+    "no_seventh_grade_built": true,
+    "source_files_unchanged": true
+  },
+  "script_sha256": "c577ca3f9062575d366190267f56386b24ad3751644e7d106edad53b4d61fe0e"
+}

@@ -1,0 +1,614 @@
+{
+  "experiment": "stationary lumpability of actual one-edge decorated-CST mark law",
+  "status": "internal obstruction gate outside programme passport",
+  "configuration": {
+    "tolerance": 1e-10
+  },
+  "source": "chain_cp_archive_bridge_gate.json",
+  "source_normalization_residual": 2.220446049250313e-16,
+  "profile_shape_control": {
+    "q0_has_one_large_and_eight_equal_small_probabilities": true,
+    "nonzero_contexts_share_one_probability_multiset": true,
+    "nonzero_context_special_mark_indices": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "q0_peak_probability": 0.8606331241147467,
+    "q0_small_probability": 0.017420859485656675,
+    "nonzero_zero_mark_probability": 0.5242557199818009,
+    "nonzero_special_probability": 0.17450956964525896,
+    "nonzero_ordinary_probability": 0.043033530053277175
+  },
+  "linear_stochastic_read_test": {
+    "difference_matrix_shape": [
+      8,
+      9
+    ],
+    "rank": 8,
+    "nullity": 1,
+    "singular_values": [
+      1.0091322123988375,
+      0.13147603959198184,
+      0.1314760395919818,
+      0.1314760395919818,
+      0.13147603959198179,
+      0.13147603959198176,
+      0.13147603959198176,
+      0.13147603959198173
+    ],
+    "smallest_nonzero_singular_value": 0.13147603959198173,
+    "constant_vector_residual": 1.0755285551056204e-16,
+    "nullspace_is_constants_only": true,
+    "consequence": "For every fixed finite stochastic read R with P_q R independent of q, each output column is constant in phi. Hence R(a|phi)=mu(a) and the read erases all mark information."
+  },
+  "fixed_partition_census": {
+    "2": {
+      "partitions_tested": 255,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.15708871015960216,
+      "best_partition": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "best_output_q0": [
+        0.9825791405143431,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.956966469946723,
+        0.043033530053277175
+      ]
+    },
+    "3": {
+      "partitions_tested": 3025,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.18270138072722267,
+      "best_partition": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "best_output_q0": [
+        0.9651582810286865,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.9139329398934458,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    },
+    "4": {
+      "partitions_tested": 7770,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.20831405129484318,
+      "best_partition": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "best_output_q0": [
+        0.9477374215430299,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.8708994098401687,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    },
+    "5": {
+      "partitions_tested": 6951,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.2339267218624637,
+      "best_partition": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "best_output_q0": [
+        0.9303165620573732,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.8278658797868915,
+        0.04303353005327719,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    },
+    "6": {
+      "partitions_tested": 2646,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.25953939243008417,
+      "best_partition": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3,
+        0,
+        4,
+        5
+      ],
+      "best_output_q0": [
+        0.9128957025717166,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.6533563101416325,
+        0.17450956964525896,
+        0.04303353005327719,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    },
+    "7": {
+      "partitions_tested": 462,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.2851520629977047,
+      "best_partition": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        4,
+        0,
+        5,
+        6
+      ],
+      "best_output_q0": [
+        0.89547484308606,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.6103227800883554,
+        0.04303353005327719,
+        0.17450956964525896,
+        0.04303353005327719,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    },
+    "8": {
+      "partitions_tested": 36,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.3107647335653253,
+      "best_partition": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "best_output_q0": [
+        0.8780539836004033,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.5672892500350781,
+        0.04303353005327719,
+        0.17450956964525896,
+        0.04303353005327719,
+        0.043033530053277175,
+        0.04303353005327721,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    },
+    "9": {
+      "partitions_tested": 1,
+      "stationary_partitions": 0,
+      "minimum_worst_context_TV": 0.33637740413294587,
+      "best_partition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "best_output_q0": [
+        0.8606331241147467,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675
+      ],
+      "best_output_q1": [
+        0.5242557199818009,
+        0.04303353005327719,
+        0.17450956964525896,
+        0.04303353005327721,
+        0.04303353005327719,
+        0.043033530053277175,
+        0.04303353005327721,
+        0.04303353005327719,
+        0.043033530053277175
+      ]
+    }
+  },
+  "moving_partition_control": {
+    "2": {
+      "unique_laws_by_context": [
+        8,
+        15,
+        15,
+        16,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.001037237321729119,
+      "closest_q0_law": [
+        0.08710429742828338,
+        0.9128957025717166
+      ],
+      "closest_q1_law": [
+        0.08606706010655436,
+        0.9139329398934458
+      ]
+    },
+    "3": {
+      "unique_laws_by_context": [
+        16,
+        40,
+        40,
+        42,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.00819181108196378,
+      "closest_q0_law": [
+        0.03484171897131335,
+        0.08710429742828338,
+        0.8780539836004033
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.0860670601065544,
+        0.8708994098401686
+      ]
+    },
+    "4": {
+      "unique_laws_by_context": [
+        16,
+        45,
+        45,
+        46,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.01638362216392762,
+      "closest_q0_law": [
+        0.03484171897131335,
+        0.03484171897131335,
+        0.05226257845697002,
+        0.8780539836004033
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.04303353005327719,
+        0.04303353005327721,
+        0.8708994098401686
+      ]
+    },
+    "5": {
+      "unique_laws_by_context": [
+        12,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.03276724432785531,
+      "closest_q0_law": [
+        0.03484171897131335,
+        0.03484171897131335,
+        0.03484171897131335,
+        0.03484171897131335,
+        0.8606331241147467
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.04303353005327721,
+        0.8278658797868914
+      ]
+    },
+    "6": {
+      "unique_laws_by_context": [
+        7,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.07580077438113247,
+      "closest_q0_law": [
+        0.017420859485656675,
+        0.017420859485656675,
+        0.03484171897131335,
+        0.03484171897131335,
+        0.03484171897131335,
+        0.8606331241147467
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.04303353005327719,
+        0.04303353005327721,
+        0.7848323497336143
+      ]
+    },
+    "7": {
+      "unique_laws_by_context": [
+        4,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.1188343044344097,
+      "closest_q0_law": [
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.03484171897131335,
+        0.03484171897131335,
+        0.8606331241147467
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.04303353005327719,
+        0.04303353005327721,
+        0.04303353005327721,
+        0.741798819680337
+      ]
+    },
+    "8": {
+      "unique_laws_by_context": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.16186783448768688,
+      "closest_q0_law": [
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.03484171897131335,
+        0.8606331241147467
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.04303353005327719,
+        0.04303353005327719,
+        0.04303353005327721,
+        0.04303353005327721,
+        0.6987652896270599
+      ]
+    },
+    "9": {
+      "unique_laws_by_context": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "common_stationary_laws": 0,
+      "minimum_q0_q1_TV_allowing_separate_partitions": 0.33637740413294587,
+      "closest_q0_law": [
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.017420859485656675,
+        0.8606331241147467
+      ],
+      "closest_q1_law": [
+        0.043033530053277175,
+        0.043033530053277175,
+        0.04303353005327719,
+        0.04303353005327719,
+        0.04303353005327719,
+        0.04303353005327721,
+        0.04303353005327721,
+        0.17450956964525896,
+        0.5242557199818009
+      ]
+    }
+  },
+  "checks": {
+    "source_profiles_normalize": true,
+    "source_has_nine_context_classes": true,
+    "fixed_stochastic_stationarity_implies_mark_erasure": true,
+    "no_nontrivial_fixed_deterministic_partition": true,
+    "no_common_law_even_with_context_specific_deterministic_partitions": true,
+    "moving_partition_gap_clears_tolerance": true,
+    "profile_shape_control_passes": true
+  },
+  "premortem": [
+    [
+      "1. Analytical test first",
+      "CLEAN",
+      "Rank/nullspace decides every fixed stochastic read before the partition census."
+    ],
+    [
+      "2. Observable well-defined",
+      "CLEAN",
+      "The observable is the complete normalized conditional mark law P(phi|q), not a selected moment or gauge-dependent amplitude."
+    ],
+    [
+      "3. Smuggled assumptions",
+      "CLEAN",
+      "A fixed read is exactly the stationary-alphabet hypothesis; charge-dependent partitions are reported separately as a stronger control, not accepted physics."
+    ],
+    [
+      "4. Physical vs artifact",
+      "CLEAN",
+      "The source kernel and all finite partitions are evaluated deterministically; no sampler or optimization is used."
+    ],
+    [
+      "5. Effect size",
+      "CLEAN",
+      "The smallest moving-partition gap and smallest nonzero singular value are reported against a 1e-10 tolerance."
+    ],
+    [
+      "6. Simplest alternative",
+      "CLEAN",
+      "The trivial constant stochastic channel is isolated explicitly: it achieves stationarity only by erasing the mark."
+    ],
+    [
+      "7. Falsifiability",
+      "CLEAN",
+      "A nonconstant null vector or any common nontrivial partition law would falsify the obstruction."
+    ]
+  ],
+  "verdict": "STATIONARY INFORMATIVE LUMPABILITY FAILS. THE NINE ACTUAL CHAIN MARK LAWS HAVE ROW-DIFFERENCE RANK EIGHT, SO EVERY FIXED STOCHASTIC READ WITH A CONTEXT-INDEPENDENT OUTPUT LAW IS CONSTANT IN THE MARK AND ERASES IT. NO NONTRIVIAL DETERMINISTIC PARTITION WORKS, EVEN WHEN A DIFFERENT PARTITION AND OUTPUT RELABELING ARE ALLOWED IN EVERY CHARGE CONTEXT."
+}

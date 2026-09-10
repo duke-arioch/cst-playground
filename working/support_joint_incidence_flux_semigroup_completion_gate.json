@@ -1,0 +1,286 @@
+{
+  "experiment": "joint incidence/flux semigroup completion",
+  "scope": {
+    "state_space": "reachable (four vertex charges, diamond flux)",
+    "state_count": 81,
+    "ansatz": "identical independent conjugation-symmetric nearest-neighbour Z3 edge walks",
+    "interpretation": "candidate scale/configuration semigroup, not CST time",
+    "programme_adoption": false
+  },
+  "coordinate_and_generator": {
+    "edge_to_charge_flux_bijection": true,
+    "charge_constraint": "q0-q1-q2+q3=0 mod 3",
+    "charge_constraint_violations": 0,
+    "rate_per_oriented_edge_increment": 0.3333333333333333,
+    "observed_move_signatures": [
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "expected_move_signatures": [
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "incidence_support_exact": true,
+    "row_sum_residual": 3.3306690738754696e-16,
+    "minimum_off_diagonal": 0.0,
+    "symmetry_residual": 0.0,
+    "outgoing_degree_values": [
+      8
+    ],
+    "positive_off_diagonal_count": 648,
+    "spectrum": {
+      "0.0": 1,
+      "-1.0": 8,
+      "-2.0": 24,
+      "-3.0": 32,
+      "-4.0": 16
+    },
+    "expected_spectrum": {
+      "0.0": 1,
+      "-1.0": 8,
+      "-2.0": 24,
+      "-3.0": 32,
+      "-4.0": 16
+    },
+    "spectrum_exact": true
+  },
+  "endpoint_calibration": {
+    "one_edge_probability": [
+      0.6003330044548081,
+      0.19983349777259599,
+      0.19983349777259599
+    ],
+    "one_edge_retention": 0.4004995066822121,
+    "semigroup_time": 0.915042744229258,
+    "joint_endpoint_max_residual": 2.0539125955565396e-15,
+    "joint_endpoint_TV": 7.284103875626613e-15,
+    "earlier_fixed_charge_joint_max_residual": 2.0816681711721685e-15
+  },
+  "flux_lumping": {
+    "quotient_generator": [
+      [
+        -2.6666666666666665,
+        1.3333333333333333,
+        1.3333333333333333
+      ],
+      [
+        1.3333333333333333,
+        -2.6666666666666665,
+        1.3333333333333333
+      ],
+      [
+        1.3333333333333333,
+        1.3333333333333333,
+        -2.6666666666666665
+      ]
+    ],
+    "expected_four_edge_heat_generator": [
+      [
+        -2.6666666666666665,
+        1.3333333333333333,
+        1.3333333333333333
+      ],
+      [
+        1.3333333333333333,
+        -2.6666666666666665,
+        1.3333333333333333
+      ],
+      [
+        1.3333333333333333,
+        1.3333333333333333,
+        -2.6666666666666665
+      ]
+    ],
+    "strong_lumpability_residual": 4.440892098500626e-16,
+    "quotient_generator_residual": 0.0,
+    "flux_endpoint": [
+      0.35048540895784813,
+      0.3247572955210761,
+      0.3247572955210761
+    ],
+    "heat_endpoint": [
+      0.3504854089578438,
+      0.32475729552107807,
+      0.32475729552107807
+    ],
+    "flux_semigroup_residual": 4.3298697960381105e-15
+  },
+  "conditional_reconstruction": {
+    "translation_shape_class_count": 5,
+    "symmetric_heat_charge_count": 13,
+    "continuous_semigroup_charge_count": 21,
+    "nonembeddable_conditional_charge_count": 6
+  },
+  "covariance": {
+    "reflection_residual": 4.440892098500626e-16,
+    "conjugation_residual": 4.440892098500626e-16,
+    "spectator_commutator_residual": 0.0
+  },
+  "ablations_and_scope_wall": {
+    "face_only_lift_joint_TV": 0.8669226873786607,
+    "positive_configuration_transitions": 648,
+    "append_only_transitions": 0,
+    "all_positive_transitions_rewrite_existing_edge_mark": true
+  },
+  "decision": {
+    "joint_generator_is_valid_sparse_incidence_flow": true,
+    "joint_generator_reproduces_old_edge_law_exactly": true,
+    "flux_partition_is_strongly_lumpable": true,
+    "flux_quotient_is_exact_heat_generator": true,
+    "fixed_charge_contextual_profiles_are_reproduced": true,
+    "generator_is_reflection_conjugation_and_spectator_covariant": true,
+    "candidate_is_append_only_physical_growth_time": false,
+    "canonical_semigroup_completion_exists": true,
+    "physical_time_interpretation_derived": false,
+    "programme_adoption": false
+  },
+  "premortem": {
+    "analytic_first": "CLEAN: finite-group generator and quotient identities",
+    "observable": "CLEAN: full bijective (charge,flux) state retained",
+    "smuggled_assumption": "CLEAN: semigroup interpolation named as a candidate completion, not derived physical time",
+    "physical_vs_algorithmic": "CLEAN: append-only interpretation separately tested and rejected",
+    "effect_size": "CLEAN: exact residuals and full 81-state census",
+    "simplest_alternative": "CLEAN: result identified as pushforward of independent edge walks",
+    "falsifier": "CLEAN: negativity, endpoint mismatch, non-lumpability or covariance failure would reject the completion"
+  }
+}

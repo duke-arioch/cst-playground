@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiny universe · restricted CST baseline</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f3,#151917);--surface:light-dark(#fff,#1d2420);--ink:light-dark(#172b23,#e3eee6);--muted:light-dark(#52635a,#a4b8ac);--line:light-dark(#d4dfd8,#3b4d42);--accent:light-dark(#096a51,#76dcaf);--warn:light-dark(#925c09,#f3c879);--selected:light-dark(#e1f4eb,#25493a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:28px}h1{font-size:30px;line-height:1.15;margin:6px 0 12px;font-weight:650}h2{font-size:17px;margin:0 0 12px}p{margin:8px 0}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:var(--accent)}.muted{color:var(--muted)}.notice{border-left:3px solid var(--warn);padding:8px 14px;background:var(--surface);margin:16px 0}.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0 12px}button,select{font:inherit;border:1px solid var(--line);border-radius:6px;padding:7px 11px;color:var(--ink);background:var(--surface)}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:hover:not(:disabled){background:var(--selected)}input[type=range]{accent-color:var(--accent);flex:1;min-width:140px}.steps{font-variant-numeric:tabular-nums;min-width:100px}.metrics{display:flex;gap:22px;flex-wrap:wrap;margin:14px 0 22px}.metric strong{font-size:23px;font-weight:550;display:block;font-variant-numeric:tabular-nums}.metric span{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}.panel{min-width:0;background:var(--surface);padding:20px;border:1px solid var(--line);border-radius:9px}.wide{grid-column:1/-1}.graph-scroll{height:465px;overflow:auto}#graph{width:100%;display:block}#graph text{fill:var(--ink);font:12px system-ui}#graph .edge{stroke:var(--line);stroke-width:1.5;fill:none}#graph .node{fill:var(--surface);stroke:var(--accent);stroke-width:1.6}#graph .current{fill:var(--selected);stroke-width:3}table{border-collapse:collapse;width:100%;font-size:13px}th{text-align:left;color:var(--muted);font-weight:500}th,td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}td{overflow-wrap:anywhere}.table-scroll{overflow:auto;max-height:310px}.num{font-variant-numeric:tabular-nums;white-space:nowrap}.event{color:var(--accent);font-weight:600}.small{font-size:12px}.tag{padding:2px 5px;border-radius:3px;background:var(--selected)}.details{overflow-wrap:anywhere}.bars{display:flex;align-items:flex-end;gap:2px;height:35px;min-width:100px}.bar{flex:1;min-height:1px;background:var(--accent);opacity:.75}code{font-size:.9em;overflow-wrap:anywhere}details{margin:10px 0}summary{cursor:pointer;color:var(--accent)}#status{color:var(--warn)}#event-detail{min-height:58px}.pair{display:flex;justify-content:space-between;gap:12px;margin:9px 0;flex-wrap:wrap}.success{color:var(--accent)}.menu-chosen{background:var(--selected)}a{color:var(--accent)}.footer{margin-top:22px;color:var(--muted);font-size:13px}@media(max-width:800px){main{padding:16px}.grid{grid-template-columns:1fr}.graph-scroll{height:380px}h1{font-size:26px}.metrics{gap:16px}.toolbar{gap:7px}.panel{padding:15px}}
+</style>
+<style>pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+</head>
+<body><main>
+<div class="eyebrow">Executable research baseline / 01</div>
+<h1>A growing log, with quantum state attached.</h1>
+<p class="muted">Inspect native operations, charge conservation and retained records in the restricted atomic-branching model.</p>
+<div class="notice"><strong>Causal structure, not a derived spacetime.</strong> Units and their branching rule are supplied. Distinct units do not interact. The diagram is a layout of causal dependencies; its distances are not physical distances.</div>
+<div id="load-error" class="notice" role="alert" hidden>Generate a trace first: <code>python tiny_universe/run.py</code>, then reopen this page.</div>
+<div class="toolbar">
+<label for="trace">Run</label><select id="trace"></select>
+<button id="previous" type="button" aria-label="Previous event">← Back</button>
+<button id="play" type="button">Play</button>
+<button id="next" type="button" aria-label="Next event">Next →</button>
+<label class="steps" for="step" id="step-label">Event 0 / 0</label><input id="step" type="range" min="0" max="0" value="0">
+</div>
+<div id="mode-note" class="muted small"></div><div id="status" class="small"></div>
+<div class="metrics" id="metrics"></div>
+<div class="grid">
+<section class="panel"><h2>Causal event log</h2><div class="graph-scroll"><svg id="graph" role="img" aria-label="Causal dependencies of appended events"></svg></div><p class="small muted">Top → bottom: increasing causal depth. Sideways placement is only layout. Nodes are events; live carriers appear separately.</p></section>
+<section class="panel">
+<h2>State at this cut</h2><div id="event-detail" class="details" aria-live="polite"></div>
+<div class="pair"><span>Full retained state</span><strong>Pure · coherent amplitudes</strong></div>
+<div class="pair"><span>Exact conditional norm</span><strong id="norm"></strong></div>
+<div class="pair"><span>Total live charge</span><strong id="charge"></strong></div>
+<div class="pair"><span>Live-only purity, tracing archive</span><strong id="purity"></strong></div>
+<div class="pair"><span>Basis-diagonal purity</span><strong id="diagonal"></strong></div>
+<p class="small muted">The partial trace is a diagnostic only. The simulator retains the complete live + archive state. Purity displays are numerical.</p>
+<h2 style="margin-top:22px">Live carriers</h2><div class="table-scroll"><table><thead><tr><th>Carrier / owner</th><th>Charge marginal</th></tr></thead><tbody id="carriers"></tbody></table></div>
+<p class="small muted">Nine bars: (0,0), (0,1), …, (2,2) in Z₃ × Z₃. A marginal is not a sampled charge.</p>
+</section>
+<section class="panel"><h2>Legal next events</h2><p class="small muted">Born probabilities include the current quantum profile. The highlighted row, if any, is the next event in this saved trace.</p><div class="table-scroll"><table><thead><tr><th>Event / inputs</th><th>Mode</th><th>Effect factor</th><th>Probability ≈</th></tr></thead><tbody id="menu"></tbody></table></div><p class="small muted" id="residual"></p></section>
+<section class="panel"><h2>Retained edge registers</h2><p class="small muted">Displaying these marginals does not measure or publish them. No internal observer access rule is added by this viewer.</p><div class="table-scroll"><table><thead><tr><th>Record / source owner</th><th>Charge marginal</th></tr></thead><tbody id="records"></tbody></table></div></section>
+<section class="panel wide"><h2>Operations so far</h2><div class="table-scroll"><table><thead><tr><th>Event</th><th>Operation</th><th>Parents</th><th>Routing</th><th>Selection</th></tr></thead><tbody id="log"></tbody></table></div></section>
+<section class="panel wide"><h2>Model contract & provenance</h2>
+<details><summary>Supplied choices and open physics</summary><ul id="assumptions"></ul></details>
+<details><summary>Unit roles and auxiliary budgets at this cut</summary><pre id="units" class="small details"></pre></details>
+<details><summary>Amplitude preview (first six basis terms, not a truncated simulation)</summary><pre id="amplitudes" class="small details"></pre></details>
+<details><summary>Sampling, records and source hashes</summary><pre id="manifest" class="small details"></pre></details>
+<p><a href="output/traces.json" download>Download complete trace summaries and provenance</a> · <a href="README.md">Run instructions and limitations</a></p>
+</section></div>
+<p class="footer">This is one conditioned history at a time—not a coherent sum over distinct geometries. A guided witness demonstrates possible operations, not typical behavior. Finite replay is not a new all-depth proof.</p>
+</main>
+<script src="output/traces.js"></script>
+<script>
+'use strict';
+const bundle=window.TINY_UNIVERSE;
+const el=id=>document.getElementById(id);
+let traceIndex=0,position=0,timer=null;
+const escapeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const short=n=>n.length>42?n.slice(0,20)+'…'+n.slice(-16):n;
+function bars(values){return '<div class="bars" role="img" aria-label="'+escapeText(values.map((v,i)=>'('+Math.floor(i/3)+','+i%3+'): '+v.toFixed(4)).join('; '))+'">'+values.map((v,i)=>'<span class="bar" style="height:'+Math.max(.5,100*v)+'%" title="('+Math.floor(i/3)+','+i%3+'): '+v.toFixed(6)+'"></span>').join('')+'</div>';}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;el('play').textContent='Play';}
+function drawGraph(trace){
+ const svg=el('graph'),width=Math.max(260,svg.parentElement.clientWidth-8),levels=new Map(),depth=[];
+ for(const event of trace.events){depth[event.id]=event.owners.length?1+Math.max(...event.owners.map(p=>depth[p])):0;const level=depth[event.id];if(!levels.has(level))levels.set(level,[]);levels.get(level).push(event.id);}
+ const points={};for(const [level,ids] of levels)ids.forEach((id,i)=>points[id]={x:(i+1)*width/(ids.length+1),y:32+level*70});
+ const height=position?Math.max(...trace.events.filter(e=>e.id<=position).map(e=>points[e.id].y))+45:100;
+ svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.style.height=height+'px';
+ let html='<title>Causal log through event '+position+'</title><desc>Edges connect consumed input owners to the new event. Position is not physical geometry.</desc>';
+ for(const event of trace.events.filter(e=>e.id<=position)){const to=points[event.id];for(const parent of event.owners){const from=points[parent];html+=`<path class="edge" d="M${from.x},${from.y+18} L${to.x},${to.y-18}"/>`;}}
+ for(const event of trace.events.filter(e=>e.id<=position)){const p=points[event.id];html+=`<g><circle class="node ${event.id===position?'current':''}" cx="${p.x}" cy="${p.y}" r="19"/><text x="${p.x}" y="${p.y+4}" text-anchor="middle">${event.id}</text><text x="${p.x}" y="${p.y+35}" text-anchor="middle">${escapeText(event.kind)}${event.mode==='fork'?' · fork':''}</text></g>`;}
+ svg.innerHTML=html;
+ const scroller=svg.parentElement,currentY=points[position].y;
+ if(currentY>scroller.scrollTop+scroller.clientHeight-50)scroller.scrollTop=currentY-scroller.clientHeight+65;
+ else if(currentY<scroller.scrollTop+30)scroller.scrollTop=Math.max(0,currentY-40);
+}
+function render(){
+ const trace=bundle.traces[traceIndex],s=trace.snapshots[position],event=trace.events[position],upcoming=trace.events[position+1];
+ el('step').max=trace.snapshots.length-1;el('step').value=position;el('step-label').textContent=`Event ${position} / ${trace.snapshots.length-1}`;
+ el('previous').disabled=position===0;el('next').disabled=position===trace.snapshots.length-1;el('play').disabled=trace.snapshots.length<=1;
+ el('mode-note').textContent=trace.mode==='guided'?'Guided witness: nine legal, conditioned events selected to expose exchange, fusion, a fork and child preparation. Not a random sample.':`Sampled trajectory · random seed ${trace.seed} · each choice certified against probability intervals.`;
+ el('status').textContent=trace.status==='completed requested events'?'':trace.status;
+ el('metrics').innerHTML=[['Events incl. root',s.event_count],['Live carriers',s.live_count],['Units',s.unit_count],['Retained slots',s.record_slots],['Exact basis terms',s.support_terms]].map(([label,value])=>`<div class="metric"><strong>${value.toLocaleString()}</strong><span>${label}</span></div>`).join('');
+ el('event-detail').innerHTML=position===0?'Supplied initial state: one neutral seed <strong>R</strong>.':`<span class="event">${escapeText(event.kind)} · ${escapeText(event.mode)}</span><br><span class="small">Inputs: ${event.inputs.map(n=>escapeText(short(n))).join(', ')}<br>${event.active?'Active charge-dependent quantum filter.':'Unfiltered native instrument.'} ${event.record_slots_added} retained register slot(s) added.</span>`;
+ el('norm').textContent=s.global_norm_exact;el('charge').textContent=Object.entries(s.charge_sectors).map(([q,p])=>`${q}: ${p}`).join('; ');
+ el('purity').textContent=s.live_purity===null?'Not computed (work cap)':s.live_purity.toPrecision(6);el('diagonal').textContent=s.live_diagonal_purity===null?'Not computed':s.live_diagonal_purity.toPrecision(6);
+ el('carriers').innerHTML=s.marginals.map(c=>`<tr><td title="${escapeText(c.name)}">${escapeText(short(c.name))}<br><span class="muted">owner ${c.owner}</span></td><td>${bars(c.probabilities)}</td></tr>`).join('');
+ el('records').innerHTML=s.record_marginals.length?s.record_marginals.map(r=>`<tr><td>${escapeText(r.tag)} ← ${r.owner}</td><td>${bars(r.probabilities)}</td></tr>`).join(''):'<tr><td colspan="2">No appended edge records yet.</td></tr>';
+ el('menu').innerHTML=s.menu.map(r=>{const chosen=upcoming&&r.kind===upcoming.kind&&JSON.stringify(r.inputs)===JSON.stringify(upcoming.inputs);return `<tr class="${chosen?'menu-chosen':''}"><td><strong>${escapeText(r.kind)}</strong>${r.active?' · active':''}<br>${r.inputs.map(n=>escapeText(short(n))).join(', ')}</td><td>${escapeText(r.mode)}</td><td>${escapeText(r.effect)}</td><td class="num" title="Certified interval: ${escapeText(r.interval.join(' to '))}">${(100*r.probability).toFixed(4)}%</td></tr>`;}).join('');
+ el('residual').textContent='Displayed center-row residual: '+s.center_row_residual.toExponential(3)+'. Sampling uses certified intervals and exact row completeness, not this rounded sum.';
+ el('log').innerHTML=trace.events.filter(e=>e.id>0&&e.id<=position).map(e=>`<tr><td>${e.id}</td><td>${escapeText(e.kind)}</td><td>${e.owners.join(', ')}</td><td>${escapeText(e.mode)}</td><td>${escapeText(e.selection)}</td></tr>`).join('')||'<tr><td colspan="5">Initial seed only.</td></tr>';
+ el('units').textContent=JSON.stringify(s.units,null,2);el('amplitudes').textContent=JSON.stringify(s.amplitude_preview,null,2);
+ drawGraph(trace);
+}
+if(!bundle){el('load-error').hidden=false;document.querySelectorAll('button,input,select').forEach(x=>x.disabled=true);}
+else{
+ el('trace').innerHTML=bundle.traces.map((t,i)=>`<option value="${i}">${t.mode==='guided'?'Guided birth + exchange witness':'Sampled run · seed '+t.seed}</option>`).join('');
+ el('assumptions').innerHTML=bundle.manifest.not_derived.map(x=>'<li>'+escapeText(x)+'</li>').join('');el('manifest').textContent=JSON.stringify(bundle.manifest,null,2);
+ el('trace').addEventListener('change',e=>{stop();traceIndex=Number(e.target.value);position=0;render();});
+ el('step').addEventListener('input',e=>{stop();position=Number(e.target.value);render();});
+ el('previous').addEventListener('click',()=>{stop();position=Math.max(0,position-1);render();});
+ el('next').addEventListener('click',()=>{stop();position=Math.min(bundle.traces[traceIndex].snapshots.length-1,position+1);render();});
+ el('play').addEventListener('click',()=>{if(timer!==null){stop();return;}if(position===bundle.traces[traceIndex].snapshots.length-1)position=0;el('play').textContent='Pause';timer=setInterval(()=>{position++;if(position>=bundle.traces[traceIndex].snapshots.length-1){position=bundle.traces[traceIndex].snapshots.length-1;stop();}render();},1100);render();});
+ new ResizeObserver(()=>drawGraph(bundle.traces[traceIndex])).observe(el('graph').parentElement);render();
+}
+</script></body></html>

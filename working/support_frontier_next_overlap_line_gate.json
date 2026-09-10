@@ -1,0 +1,155 @@
+{
+  "source_sha256": "27d92f2f52f6159b11564f6efe57b36ff7a5003af163448eb648bc7b36e2a3b2",
+  "overlap_certificate_sha256": "aea566a530cc1e8a0d289f3e939c56245ad9d616f0cb1e4ceac5cd3f2c4e078f",
+  "line": "H5(t)=(1-t)*pre_reallocation+t*final",
+  "necessary_condition": "d_A(t)-d_B(t)*[H6(B)/H6(A)](t)=0",
+  "ratio_monomial": [
+    [
+      250,
+      -1
+    ],
+    [
+      13097,
+      -1
+    ],
+    [
+      13121,
+      1
+    ],
+    [
+      530,
+      1
+    ],
+    [
+      533,
+      -1
+    ],
+    [
+      522,
+      1
+    ],
+    [
+      512,
+      1
+    ],
+    [
+      524,
+      -1
+    ]
+  ],
+  "factored_residual": "1569855574400*(73390779*t - 5626818601)/1376620038869",
+  "numerator_degree": 1,
+  "numerator_coefficients_descending": [
+    "2810071305431913600/33576098509",
+    "-81039381164380361600/12629541641"
+  ],
+  "denominator": "1",
+  "full_strict_H5_positivity_interval": {
+    "lower": "-4778233/4447926",
+    "upper": "4778233/4447926",
+    "lower_endpoint_index": 413,
+    "upper_endpoint_index": 928
+  },
+  "roots_in_full_open_positive_line": 0,
+  "roots_in_previously_verified_viable_segment": 0,
+  "real_root_isolation": "[((76, 77), 1)]",
+  "full_H5_ratio_coordinate_condition": {
+    "factored_residual": "-1862559*(15039755710*z10 - 1659540069*z357)/(301467158970670*z10**2)",
+    "involved_components": [
+      10,
+      357
+    ],
+    "numerator_total_degree": 1,
+    "coefficient_signs": [
+      -1,
+      1
+    ],
+    "normalization_constraints_not_yet_eliminated": true,
+    "not_a_full_family_exclusion_or_repair": true
+  },
+  "necessary_coordinate_vs_current_harmonic_rows": {
+    "z10_forced_by_sixteen_fourth_core_rows": "1862559/130421948641600",
+    "required_z357_over_z10": "15039755710/1659540069",
+    "required_z357": "8897/68743429920",
+    "incident_rows": [
+      {
+        "fourth_parent": 33,
+        "parent_H": "1/23760",
+        "coefficient_357": "2",
+        "coefficient_10": "0",
+        "remaining_available_H": "1/23760",
+        "upper_bound_z357": "1/47520",
+        "other_positive_action_terms": 5,
+        "required_exceeds_or_saturates_bound": false
+      },
+      {
+        "fourth_parent": 38,
+        "parent_H": "1/23760",
+        "coefficient_357": "107",
+        "coefficient_10": "0",
+        "remaining_available_H": "1/23760",
+        "upper_bound_z357": "1/2542320",
+        "other_positive_action_terms": 5,
+        "required_exceeds_or_saturates_bound": false
+      },
+      {
+        "fourth_parent": 39,
+        "parent_H": "1/23760",
+        "coefficient_357": "4",
+        "coefficient_10": "0",
+        "remaining_available_H": "1/23760",
+        "upper_bound_z357": "1/95040",
+        "other_positive_action_terms": 5,
+        "required_exceeds_or_saturates_bound": false
+      },
+      {
+        "fourth_parent": 40,
+        "parent_H": "1/23760",
+        "coefficient_357": "108",
+        "coefficient_10": "145376980/16763031",
+        "remaining_available_H": "10927/260391780",
+        "upper_bound_z357": "10927/28122312240",
+        "other_positive_action_terms": 8,
+        "required_exceeds_or_saturates_bound": false
+      },
+      {
+        "fourth_parent": 41,
+        "parent_H": "1/23760",
+        "coefficient_357": "107",
+        "coefficient_10": "0",
+        "remaining_available_H": "1/23760",
+        "upper_bound_z357": "1/2542320",
+        "other_positive_action_terms": 2,
+        "required_exceeds_or_saturates_bound": false
+      },
+      {
+        "fourth_parent": 42,
+        "parent_H": "13/2970",
+        "coefficient_357": "416",
+        "coefficient_10": "0",
+        "remaining_available_H": "13/2970",
+        "upper_bound_z357": "1/95040",
+        "other_positive_action_terms": 2,
+        "required_exceeds_or_saturates_bound": false
+      },
+      {
+        "fourth_parent": 43,
+        "parent_H": "1/23760",
+        "coefficient_357": "108",
+        "coefficient_10": "0",
+        "remaining_available_H": "1/23760",
+        "upper_bound_z357": "1/2566080",
+        "other_positive_action_terms": 6,
+        "required_exceeds_or_saturates_bound": false
+      }
+    ],
+    "full_positive_H5_family_excluded_by_a_row": false
+  },
+  "checks": {
+    "obstruction_endpoint_matches_exact_certificate": true,
+    "all_line_coordinate_positivity_bounds_exact": true,
+    "exact_polynomial_root_count_not_float_search": true,
+    "sources_unchanged": true
+  },
+  "script_sha256": "5c35e2535ca908ab5113423b5d3e5e9cf540bc9bf4d5e16860fca86df938e3d1"
+}

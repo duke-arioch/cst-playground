@@ -1,0 +1,73 @@
+{
+  "status": "Almost-sure contact fails: an infinite wait-dominated safe event has certified positive probability",
+  "all_checks_pass": true,
+  "checks": {
+    "candidate_certificate_and_sources_preserved": true,
+    "both_wait_types_then_any_single_holder_split_remains_not_ready": true,
+    "one_wait_only_negative_control_can_reach_readiness": true,
+    "coupon_race_tail_and_mass_contraction_identities": true,
+    "outward_rounding_encloses_exact_small_prefixes": true,
+    "positive_infinite_safe_event_bounds_for_three_parameters": true,
+    "positive_contact_and_noncontact_bounds_coexist": true
+  },
+  "counts": {
+    "not_ready_fixtures": 225,
+    "safe_cycle_probes": 19800
+  },
+  "safe_event_intervals": {
+    "1/3": {
+      "lower_exact": "60530185523434241813/151115727451828646838272",
+      "upper_exact": "242120742096661187237/604462909807314587353088",
+      "decimal_display": [
+        0.00040055516751378196,
+        0.00040055516751861967
+      ],
+      "independent_contact_lower": "1/432",
+      "jensen_lower_formula": "exp(-6*(1-p)/p)",
+      "jensen_lower_display": 6.14421235332821e-06
+    },
+    "1/2": {
+      "lower_exact": "3459958247996126069799/302231454903657293676544",
+      "upper_exact": "6919916496034039854623/604462909807314587353088",
+      "decimal_display": [
+        0.011448041531941344,
+        0.011448041532010476
+      ],
+      "independent_contact_lower": "1/512",
+      "jensen_lower_formula": "exp(-6*(1-p)/p)",
+      "jensen_lower_display": 0.0024787521766663585
+    },
+    "3/4": {
+      "lower_exact": "225705727804998322975193/1208925819614629174706176",
+      "upper_exact": "112852863902726325265775/604462909807314587353088",
+      "decimal_display": [
+        0.18669940218246545,
+        0.18669940218284126
+      ],
+      "independent_contact_lower": "3/4096",
+      "jensen_lower_formula": "exp(-6*(1-p)/p)",
+      "jensen_lower_display": 0.1353352832366127
+    }
+  },
+  "analytical_bound": "P(no contact ever) >= exp(-12*(1-p)*M0/p); M0=1/2",
+  "method": {
+    "split_depth": 80,
+    "rounding_grid": "2^-80",
+    "tail_failure_bound": "min(1,12*(1-p)*M/p)"
+  },
+  "scope": [
+    "Same supplied prepared boundary and candidate event law; no rate or eligibility changes.",
+    "Infinite safe event: both holder T types before every next marked S; unmarked S ignored only in probability calculation.",
+    "Coarse weights are charge independent before readiness; quantum records remain retained.",
+    "Bounds concern the defined safe event, a subset of all noncontact histories; not exact total contact probability.",
+    "Full-state probes validate the analytical invariant on a finite domain; all-depth claim uses the stated proof.",
+    "Contact time is infinite with positive probability, hence its unconditional extended mean is infinite.",
+    "No physical time, all-depth covariance result, fairness repair, or baseline adoption."
+  ],
+  "source_sha256": {
+    "support_custody_readiness_liveness.py": "7028fb5d9089d26c40c8330ea56b891a752c326f42dc6ed410412634e68b99dd",
+    "support_custody_readiness_completion.py": "9db41e9eb1dd8faf3348e4a2fad29850da6f434bccffc78c0036335baff98b66",
+    "support_custody_readiness_completion.json": "7c60bdd711ff3c4dde593124be03fc903b286ae9065300947caf3fec74a2ce2a",
+    "support_stable_occupancy_readiness_gate.py": "fb7f03824527aca886646839d857e09c8c144c07a6f5c214afedd09f102ac7be"
+  }
+}

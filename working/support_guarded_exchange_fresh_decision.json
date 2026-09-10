@@ -1,0 +1,439 @@
+{
+  "status": "Conditional identity extends to all fresh core decisions; old neutral charge identity does not hold at every return",
+  "all_checks_pass": true,
+  "checks": {
+    "previous_coarse_gate_and_sources_unchanged": true,
+    "positive_law_certificate_rerun": true,
+    "general_fresh_decision_identity": true,
+    "singleton_corrected_charge_identity": true,
+    "neutral_slice_reduces_to_previous_identity_without_illicit_division": true,
+    "exact_defect_of_old_identity_outside_neutral_sector": true,
+    "all_twenty_decision_interfaces_have_core_preserving_TP_spectator_menu": true,
+    "full_core_effect_identity_all_1620_columns": true,
+    "five_singleton_contexts_classified": true,
+    "singleton_exchange_rates_paired_equal_or_absent": true,
+    "corrected_charge_law_on_all_405_native_neutral_columns": true,
+    "single_exchange_reaches_a_fresh_core_decision_with_charged_roles": true,
+    "counterexample_full_instrument_normalizes": true,
+    "old_neutral_identity_fails_exactly_on_reachable_prefix": true,
+    "general_fresh_identity_survives_same_counterexample": true,
+    "corrected_singleton_identity_survives_same_counterexample": true,
+    "charged_counterexample_persists_after_both_core_owners_are_refreshed": true,
+    "old_identity_fails_at_fully_refreshed_decision": true,
+    "both_native_renewals_restore_applicability_without_reset": true,
+    "renewal_does_not_restore_original_half_zero_population": true,
+    "moment_identity_does_not_assume_neutral_core": true
+  },
+  "counts": {
+    "core_decision_interfaces": 20,
+    "spectator_phase_U": 5,
+    "spectator_TP_input_columns": 711,
+    "core_effect_columns": 1620,
+    "singleton_global_neutral_native_columns": 405,
+    "spectator_phase_C": 3,
+    "spectator_phase_L": 5,
+    "spectator_phase_I": 7
+  },
+  "census": [
+    {
+      "interface": 0,
+      "roles_size": [
+        2,
+        1
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 2
+    },
+    {
+      "interface": 3,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 2,
+      "exchange_actions": 4
+    },
+    {
+      "interface": 4,
+      "roles_size": [
+        2,
+        1
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 10,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 4
+    },
+    {
+      "interface": 11,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 1
+    },
+    {
+      "interface": 14,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 2,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 22,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 4
+    },
+    {
+      "interface": 23,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 1
+    },
+    {
+      "interface": 26,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 28,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 38,
+      "roles_size": [
+        2,
+        1
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 42,
+      "roles_size": [
+        2,
+        1
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 43,
+      "roles_size": [
+        2,
+        1
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 44,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 51,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 53,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 2,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 54,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 55,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 56,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    },
+    {
+      "interface": 57,
+      "roles_size": [
+        2,
+        2
+      ],
+      "spectator_actions": 1,
+      "exchange_actions": 0
+    }
+  ],
+  "general_identity": "6*Z*(Y-u)=u*(1-m)*H",
+  "definitions": {
+    "G": "next event is core Ki or any supported within-spectator action",
+    "Z": "P(G)",
+    "Y": "P(current two core inputs remain both zero at output | G)",
+    "H": "P(next event is core Ki or core F)",
+    "u": "input probability both core charges are zero",
+    "m": "input expectation g(qA)g(qB)"
+  },
+  "singleton_corrected_identity": "(2-m)*d*Z*(Y-u)=u*(1-m)*(d*(1-Z)-(L-ell))",
+  "old_identity_defect": "u*(63*ell*(1-X)+(9/2)*t*b-(63/2)*t*X), X=1-3*b-s",
+  "singleton_extra_data": {
+    "t": "input probability exactly one core charge is zero",
+    "ell": "input probability core total charge is nonzero",
+    "d": "1-u-t/2-ell",
+    "m": "(1+63*u-9*t)/64"
+  },
+  "counterexample": {
+    "prefix": [
+      [
+        "Ki",
+        [
+          "A",
+          "C"
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    ],
+    "roles": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "moments": {
+      "u": "1/2",
+      "m": "7/16",
+      "t": "1/2",
+      "ell": "1/2",
+      "spectator_zero": "1/2"
+    },
+    "Z": "1 - 25*b/32",
+    "ZY": "1/2 - b/4",
+    "L": "1/2",
+    "old_identity_residual": "9*b/8 + 63/4"
+  },
+  "fully_refreshed_counterexample": {
+    "prefix": [
+      [
+        "Ki",
+        [
+          "A",
+          "C"
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "B",
+          "C"
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        "T",
+        [
+          "B"
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        "T",
+        [
+          "C"
+        ],
+        [
+          5
+        ]
+      ]
+    ],
+    "roles": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "moments": {
+      "u": "40/71",
+      "m": "289/568",
+      "t": "31/71",
+      "ell": "31/71",
+      "spectator_zero": "40/71"
+    },
+    "old_identity_residual": "5580*b/5041 + 78120/5041"
+  },
+  "native_renewals": {
+    "Ki_return": {
+      "prefix": [
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "T",
+          [
+            "A"
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          "T",
+          [
+            "B"
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      "u": "320/577",
+      "moments": {
+        "u": "320/577",
+        "m": "20737/36928",
+        "t": "0",
+        "ell": "0",
+        "spectator_zero": "1"
+      }
+    },
+    "F_return": {
+      "prefix": [
+        [
+          "F",
+          [
+            "A",
+            "B"
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "S",
+          [
+            "F(A,B)"
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(F(A,B))"
+          ],
+          [
+            5
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(F(A,B))"
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      "u": "1/9",
+      "moments": {
+        "u": "1/9",
+        "m": "1/8",
+        "t": "0",
+        "ell": "0",
+        "spectator_zero": "1"
+      }
+    }
+  },
+  "scope": [
+    "fixed current core-decision interface and conditioned delivered state; no claim about pooling unlike contexts",
+    "general response law does not require spectator singleton or neutral charge sector",
+    "corrected L law uses singleton spectator, globally neutral live sector, and paired equal exchanges or no exchanges",
+    "old neutral law applies when the singleton is neutral and the core total is zero; those conditions are not exchange invariant",
+    "u and m suffice for this scalar response identity, not for full quantum-state evolution or moment closure",
+    "no reset, rate selection, stationary state, observer trigger, geometry or QG derived"
+  ],
+  "source_sha256": {
+    "support_guarded_exchange_fresh_decision.py": "acd40ff6adef9ce048be299d0dd3a5adfa7f94de1b70f6bff59e0aca5d1f7d57",
+    "support_guarded_exchange_coarse_event.py": "46bd51ececb3f4ec845f3ccfe9fbf343cdbeff0461521aba142877d7d8d98870",
+    "support_guarded_exchange_coarse_event.json": "7043e8811212c189807185c7b9bd805a7faef42655cef5614e72e09df064e337",
+    "support_guarded_exchange_interval.json": "3d35cf8689a46fc412607d78d0abf580589f48f69a54c63e6542c798c9b29795"
+  }
+}

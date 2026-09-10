@@ -1,0 +1,173 @@
+{
+  "title": "Minimal holonomy-controlled geometry-amplitude classification",
+  "status": "conditional admissibility and exact symmetry classification, not a selected law",
+  "scope": {
+    "geometry_cell": "two nonisomorphic legal appends from the completed four-event diamond",
+    "control": "inherited rank-one F3^2 holonomy h",
+    "instrument": "positive nondemolition binary geometry isometry",
+    "symmetry": "vertex gauge invariance and GL(2,3) covariance",
+    "excluded_claims": [
+      "global normalization over every causet child",
+      "parameter selection",
+      "continuum geometry",
+      "CSG"
+    ]
+  },
+  "classification": {
+    "GL23_order": 48,
+    "GL23_holonomy_orbits": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "invariant_diagonal_function_dimension": 2,
+    "canonical_positive_isometry": "|h> -> |h>[sqrt(p_orbit(h))|open> + exp(i delta_orbit(h))sqrt(1-p_orbit(h))|full>]",
+    "probability_parameters": [
+      "p_zero",
+      "p_nonzero"
+    ],
+    "phase_parameters": "one relative geometry phase on each GL orbit, modulo declared input/output phase conventions",
+    "non_fibre_blind_condition": "the two orbit amplitude vectors are not equal up to a common h-sector phase",
+    "translation_orbits": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "chosen_nonconstant_translation_covariance_residual": 0.4472135954999579,
+    "scalar_translation_covariance_residual": 0.0,
+    "translation_warning": "holonomy translation is a global physical symmetry, not vertex gauge redundancy"
+  },
+  "chosen_nontrivial_witness": {
+    "p_zero": "4/5",
+    "p_nonzero": "1/5",
+    "relative_phase_nonzero": "2*pi/3",
+    "completeness_residual": 2.220878255517772e-16,
+    "GL23_covariance_residual": 0.0,
+    "operator_distance_from_closest_scalar": 0.3975231959999626
+  },
+  "geometry_cell_certificate": {
+    "parent": [
+      0,
+      1,
+      1,
+      7
+    ],
+    "precursors": [
+      7,
+      15
+    ],
+    "both_legal": true,
+    "children_nonisomorphic": true,
+    "new_relation_counts": [
+      3,
+      4
+    ]
+  },
+  "gauge_certificate": {
+    "componentwise_cases": 2187,
+    "failures": 0
+  },
+  "locality_and_composition": {
+    "spectator_probability_residual": 2.220446049250313e-16,
+    "spectator_state_residual": 8.441528768080323e-17,
+    "disjoint_refoliation_residual": 0.0,
+    "shared_control_commutator_residual": 0.0
+  },
+  "state_response_on_Haar_h": {
+    "open_probability": "4/15",
+    "zero_prior": "1/9",
+    "zero_given_open": "1/3",
+    "orbit_geometry_mutual_information_bits": 0.11471264705380478,
+    "zero_vs_nonzero_open_probability_contrast": "3/5"
+  },
+  "decisions": {
+    "binary_targets_are_legal_and_nonisomorphic": true,
+    "diamond_holonomy_is_vertex_gauge_invariant": true,
+    "GL23_has_exactly_zero_and_nonzero_holonomy_orbits": true,
+    "positive_two_outcome_instrument_is_complete": true,
+    "instrument_is_GL23_covariant": true,
+    "non_fibre_blind_amplitude_exists": true,
+    "disjoint_spectator_is_unchanged": true,
+    "disjoint_refoliation_commutes": true,
+    "shared_nondemolition_controls_commute": true,
+    "geometry_outcome_is_correlated_with_invariant_holonomy_orbit": true,
+    "full_holonomy_translation_would_force_fibre_blindness": true,
+    "current_constraints_select_p_zero_and_p_nonzero": false,
+    "global_growth_law_constructed": false,
+    "csg_used": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "A genuine operator-valued geometry-amplitude backreaction cell is compatible with gauge invariance, GL covariance, spectator locality and refoliation.  Those contracts reduce the positive nondemolition family to zero/nonzero holonomy orbit data but do not choose the two amplitude vectors.  The no-coupling option is therefore false on this declared local cell, while a fundamental or global law remains open."
+}

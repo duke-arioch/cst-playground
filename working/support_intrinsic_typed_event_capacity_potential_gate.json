@@ -1,0 +1,253 @@
+{
+  "title": "Intrinsic typed-event capacity-potential gate",
+  "verdict": "QUALIFIED PASS WITH AN INTRINSIC TYPED-EVENT NORMAL FORM AND A COUPLING NONSELECTION THEOREM: TRANSPORT, CYCLE CREATION, PUBLICATION, SEAM COMPLETION, AND COMMON-FUTURE JOIN ARE DISTINGUISHED BY RELABELING-INVARIANT CAUSAL/READ/WRITE/HOMOLOGY SIGNATURES, AND A CLOSURE-COPY EVENT IS THEIR COMPOSITE RATHER THAN A NEW SPECIES. THE F3^2 ALGEBRA FIXES EXACT CAPACITY MAGNITUDES AND SIGNED MOBIUS INTERACTIONS: ZERO ON FULL PRODUCTS, -LOG2(3) FOR THE CORRELATED 3x5 SUPPORT, -(3-LOG2(7)) FOR THE FIXED-CARDINALITY TRIPLE, AND +LOG2(9) FOR THE MAYER-VIETORIS SEAM. BUT THE SAME LOG2(9) OCCURS AS HIDDEN CYCLE CAPACITY, PUBLIC ACCESS, AND SEAM CAPACITY, WHILE MULTIPLE INEQUIVALENT POSITIVE COUPLING COVECTORS SURVIVE. THE DECORATED CST THEREFORE DERIVES A VECTOR OF OPERATIONAL TYPE FEATURES, NOT THE SCALAR MAP FROM THOSE FEATURES TO GEOMETRY.",
+  "intrinsic_role_signatures": {
+    "columns": [
+      "causal_append",
+      "cycle_capacity_unit",
+      "public_access_unit",
+      "seam_capacity_unit",
+      "common_future_read_arity"
+    ],
+    "primitive_rows": {
+      "transport": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cycle_closure": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "publication": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "seam_join": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "common_future_join": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "matrix_rank": 5,
+    "closure_publication_composite": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "interpretation": "roles are composable invariant features, not exclusive hand labels"
+  },
+  "capacity_ledger_bits": {
+    "transport_cycle_jump": 0,
+    "closure_cycle_jump": 1,
+    "F3_squared_cycle_capacity": 3.169925001442312,
+    "publication_pointer_atoms": 9,
+    "publication_physical_copy_capacity_increment": 0.0,
+    "publication_public_access_increment": 3.169925001442312,
+    "seam_atoms": 9,
+    "seam_capacity_increment": 3.169925001442312,
+    "scalar_role_rows": {
+      "cycle_closure_hidden_fiber": 3.169925001442312,
+      "publication_public_subalgebra": 3.169925001442312,
+      "seam_relative_allocation": 3.169925001442312,
+      "transport_physical_cycle": 0.0
+    }
+  },
+  "Hartley_Mobius_interactions_bits": {
+    "full_C3_tensor_C5_product": 4.440892098500626e-16,
+    "correlated_C3_C5_support": -1.584962500721156,
+    "D67_three_way_fixed_cardinality_constraint": -0.19264507794239583,
+    "F3_squared_Mayer_Vietoris_seam_surplus": 3.169925001442312
+  },
+  "conditional_delta_interactions": {
+    "delta": 0.08333333333333333,
+    "values": {
+      "full_C3_tensor_C5_product": 3.700743415417188e-17,
+      "correlated_C3_C5_support": -0.13208020839342965,
+      "D67_three_way_fixed_cardinality_constraint": -0.01605375649519965,
+      "F3_squared_Mayer_Vietoris_seam_surplus": 0.2641604167868593
+    },
+    "all_inside_D68_gamma_window": true
+  },
+  "coupling_nonselection": {
+    "feature_coordinates": [
+      "cycle",
+      "public_access",
+      "seam"
+    ],
+    "event_feature_units": {
+      "transport": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_without_publication": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "publication_of_existing_holonomy": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "closure_and_publication": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seam_join": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "witness_laws": [
+      {
+        "law": "cycle_only",
+        "covector": [
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "responses": {
+          "transport": 0.5,
+          "closure_without_publication": 0.5833333333333334,
+          "publication_of_existing_holonomy": 0.5,
+          "closure_and_publication": 0.5833333333333334,
+          "seam_join": 0.5
+        },
+        "positive": true
+      },
+      {
+        "law": "public_only",
+        "covector": [
+          0.0,
+          0.08333333333333333,
+          0.0
+        ],
+        "responses": {
+          "transport": 0.5,
+          "closure_without_publication": 0.5,
+          "publication_of_existing_holonomy": 0.5833333333333334,
+          "closure_and_publication": 0.5833333333333334,
+          "seam_join": 0.5
+        },
+        "positive": true
+      },
+      {
+        "law": "seam_only",
+        "covector": [
+          0.0,
+          0.0,
+          0.08333333333333333
+        ],
+        "responses": {
+          "transport": 0.5,
+          "closure_without_publication": 0.5,
+          "publication_of_existing_holonomy": 0.5,
+          "closure_and_publication": 0.5,
+          "seam_join": 0.5833333333333334
+        },
+        "positive": true
+      },
+      {
+        "law": "balanced",
+        "covector": [
+          0.05555555555555555,
+          0.05555555555555555,
+          0.05555555555555555
+        ],
+        "responses": {
+          "transport": 0.5,
+          "closure_without_publication": 0.5555555555555556,
+          "publication_of_existing_holonomy": 0.5555555555555556,
+          "closure_and_publication": 0.6111111111111112,
+          "seam_join": 0.5555555555555556
+        },
+        "positive": true
+      },
+      {
+        "law": "opposite_public",
+        "covector": [
+          0.08333333333333333,
+          -0.08333333333333333,
+          0.041666666666666664
+        ],
+        "responses": {
+          "transport": 0.5,
+          "closure_without_publication": 0.5833333333333334,
+          "publication_of_existing_holonomy": 0.4166666666666667,
+          "closure_and_publication": 0.5,
+          "seam_join": 0.5416666666666666
+        },
+        "positive": true
+      }
+    ],
+    "inequivalent_response_count": 5,
+    "existing_publication_geometry_unchanged": true,
+    "existing_seam_endpoint_probability_residual": 2.220446049250313e-16
+  },
+  "classification": {
+    "D69": "derived_contract: invariant operational type signatures, their composite structure, exact capacity/Mobius ledger, scalar-capacity role degeneracy, and nonselection of the geometry coupling covector",
+    "C69": "conditional_extension: after choosing C68 Hartley valuation and a universal delta coupling, set geometry interaction coefficients to delta times the signed supported-algebra/seam Mobius increments",
+    "interpretation": "decorations can have different geometry-building meanings because they occupy distinct intrinsic type coordinates; the established algebra prices the coordinates but does not choose how geometry couples to them",
+    "not_selected": [
+      "whether cycle, publication, seam or interaction capacity sources geometry",
+      "the coupling covector and equality or inequality of its components",
+      "the universal delta assumption",
+      "observer/publication eligibility and timing",
+      "a nonlinear response, global normalization, metric or continuum law"
+    ]
+  },
+  "tests": {
+    "all_upstream_role_and_interaction_certificates_pass": true,
+    "one_parent_transport_has_zero_cycle_rank_jump": true,
+    "two_parent_diamond_closure_has_unit_cycle_rank_jump": true,
+    "graph_role_signatures_are_relabeling_invariant": true,
+    "F3_squared_cycle_closure_creates_nine_hidden_holonomy_values": true,
+    "publication_has_nine_public_outcomes_but_no_new_physical_copy_capacity": true,
+    "every_geometry_pair_has_the_same_F3_squared_seam_factor_nine": true,
+    "primitive_causal_read_write_signatures_are_distinct": true,
+    "typed_signature_matrix_has_five_independent_operational_directions": true,
+    "closure_copy_is_a_composite_signature_not_a_new_primitive_species": true,
+    "one_scalar_capacity_collapses_three_intrinsically_different_roles": true,
+    "Hartley_Mobius_index_vanishes_on_the_full_product": true,
+    "correlated_support_has_exact_negative_log2_three_interaction": true,
+    "fixed_cardinality_triple_has_exact_negative_kappa_interaction": true,
+    "conserved_Mayer_Vietoris_seam_has_exact_positive_log2_nine_surplus": true,
+    "conditional_delta_times_Hartley_interactions_fit_the_D68_positive_window": true,
+    "several_inequivalent_typed_coupling_covectors_are_positive": true,
+    "existing_publication_and_seam_constructions_do_not_force_immediate_geometry_response": true,
+    "incidence_and_record_algebras_determine_features_not_the_geometry_covector": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytic_test_first": "CLEAN: graph ranks, atom ratios and Mobius increments are exact finite quantities",
+    "observable": "CLEAN: type is the invariant causal/read/write/homology signature, not a semantic label",
+    "smuggled_assumption": "CLEAN: Hartley-to-geometry coupling is C69 conditional and all covector freedom is displayed",
+    "physical_vs_algorithmic": "CLEAN: graph ranks are exhausted under relabeling and source gates certify refoliation",
+    "scale": "CLEAN: all capacities and delta-level response sizes are explicit",
+    "simplest_alternative": "CLEAN: type classification without response determination is the accepted null result",
+    "falsifier": "signature collision, incorrect rank/atom ratios, failed source covariance, or a unique covector derived from current contracts would refute D69"
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "status": "EXACT family-wide response identities; no global rate parameterization claimed here",
+  "all_checks_pass": true,
+  "checks": {
+    "positive_family_certificate_sources_unchanged": true,
+    "decision_effect_scalar_for_all_inputs": true,
+    "conditional_binary_instrument_weights_fixed": true,
+    "all_81_charge_inputs_match_conditional_response": true,
+    "five_chart_coordinates_are_reachable_unfiltered_action_probabilities": true,
+    "unbalanced_ratio_control_breaks_state_blind_decision_hazard": true,
+    "scalar_history_factorization_does_not_assume_commuting_maps": true,
+    "parameter_dependent_shape_would_break_factorization_control": true
+  },
+  "conditional_response_table": {
+    "zero,zero": [
+      "5/6",
+      "1/6"
+    ],
+    "zero,nonzero": [
+      "31/48",
+      "17/48"
+    ],
+    "nonzero,zero": [
+      "31/48",
+      "17/48"
+    ],
+    "nonzero,nonzero": [
+      "257/384",
+      "127/384"
+    ]
+  },
+  "operational_coordinates": [
+    {
+      "weight_index": 2,
+      "interface_index": 0,
+      "kind": "S",
+      "roles": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "prefix": [],
+      "action": [
+        "S",
+        [
+          "C"
+        ],
+        [
+          3
+        ]
+      ],
+      "conditional_probability": "exactly p2 for every normalized input state"
+    },
+    {
+      "weight_index": 20,
+      "interface_index": 5,
+      "kind": "Ki",
+      "roles": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "prefix": [
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "T",
+          [
+            "A"
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      "action": [
+        "Ki",
+        [
+          "B",
+          "C"
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "conditional_probability": "exactly p20 for every normalized input state"
+    },
+    {
+      "weight_index": 39,
+      "interface_index": 11,
+      "kind": "Ki",
+      "roles": [
+        [
+          "B",
+          "S0(C)"
+        ],
+        [
+          "A",
+          "S1(C)"
+        ]
+      ],
+      "prefix": [
+        [
+          "S",
+          [
+            "C"
+          ],
+          [
+            3
+          ]
+        ],
+        [
+          "Ki",
+          [
+            "A",
+            "S0(C)"
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "action": [
+        "Ki",
+        [
+          "B",
+          "S1(C)"
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "conditional_probability": "exactly p39 for every normalized input state"
+    },
+    {
+      "weight_index": 75,
+      "interface_index": 23,
+      "kind": "Ki",
+      "roles": [
+        [
+          "B",
+          "S1(C)"
+        ],
+        [
+          "A",
+          "S0(C)"
+        ]
+      ],
+      "prefix": [
+        [
+          "S",
+          [
+            "C"
+          ],
+          [
+            3
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(C)"
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          "Ki",
+          [
+            "A",
+            "S1(C)"
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "action": [
+        "Ki",
+        [
+          "B",
+          "S0(C)"
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "conditional_probability": "exactly p75 for every normalized input state"
+    },
+    {
+      "weight_index": 132,
+      "interface_index": 45,
+      "kind": "F",
+      "roles": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "S0(C)",
+          "S1(C)"
+        ]
+      ],
+      "prefix": [
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "T",
+          [
+            "A"
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          "S",
+          [
+            "C"
+          ],
+          [
+            3
+          ]
+        ],
+        [
+          "T",
+          [
+            "S0(C)"
+          ],
+          [
+            6
+          ]
+        ],
+        [
+          "T",
+          [
+            "S1(C)"
+          ],
+          [
+            6
+          ]
+        ]
+      ],
+      "action": [
+        "F",
+        [
+          "S0(C)",
+          "S1(C)"
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "conditional_probability": "exactly p132 for every normalized input state"
+    }
+  ],
+  "history_theorem": "For fixed fine event history h, I_h(p)=(product of its scalar edge weights)*K_h. The normalized conditional output is independent of p at fixed initial state.",
+  "history_scope": "Fine event history, fixed initial quantum state and supplied operator shapes; coarse mixtures can depend on p.",
+  "source_sha256": {
+    "support_guarded_exchange_response_invariants.py": "0365f683a5fc64c27ea569412a0f2de874bda3055bd49c2ac92d18eb9ae96a74",
+    "support_guarded_exchange_law.py": "da5cb3c58002c0ffe8507737f249b5cd8dac29db9aca3917f08b683caff48019",
+    "support_guarded_exchange_interval.json": "3d35cf8689a46fc412607d78d0abf580589f48f69a54c63e6542c798c9b29795"
+  }
+}

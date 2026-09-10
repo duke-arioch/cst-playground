@@ -1,0 +1,45 @@
+{
+  "status": "joint-equation normal form; uncoupled existence; coupled classification remains open",
+  "checks": {
+    "trace_normalized_CP_shapes": true,
+    "shape_is_not_necessarily_trace_preserving_or_TNI": true,
+    "matched_tensor_square_rescaling": true,
+    "unequal_rescaling_rejected": true,
+    "equal_effects_can_hide_wrong_backaction": true,
+    "full_CP_square_detects_phase_change": true,
+    "positive_normalized_scalar_prefix": true,
+    "native_scalar_squares_and_pair_rescaling": true,
+    "unary_profile_centering": true,
+    "charge_sensitive_all_input_rows_normalize": true,
+    "normalized_charge_profile_fails_native_order_square": true,
+    "pair_interaction_has_zero_unary_marginals": true,
+    "native_Ki_F_row_interaction_balance": true,
+    "wrong_Ki_F_ratio_breaks_all_input_normalization": true,
+    "pair_rescaling_does_not_imply_common_spectator_odds": true,
+    "correlated_control_is_order_consistent": true
+  },
+  "all_checks_pass": true,
+  "finite_scalar_rows": 31,
+  "finite_scalar_squares": 44,
+  "charge_profile_assignments": 891,
+  "rejected_profile_square": [
+    "3/80",
+    "3/140"
+  ],
+  "unequal_spectator_factors": [
+    "5/2",
+    "3/2"
+  ],
+  "source_sha256": {
+    "selection_backaction_classification.md": "59bd02caa3a0504c5dbe83d0716d8001a8cf42247ad98d832ddf5ed4d2c3d471",
+    "full_archive_cylinder_extension_theorem.md": "9039dc8626ecf0e803d8ed20c5e44758a82b7761276cccd320512aafcfa99833",
+    "full_archive_isolated_spectator_theorem.md": "d244261a56598b770b394819f4992446fc4414ab96c1ce8b60c51c5643c92c0f",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad"
+  },
+  "limits": [
+    "No state-sensitive all-depth local instrument family is constructed.",
+    "CP-map equality is not an amplitude-phase covariance theorem.",
+    "The correlated two-sector control is not the full native growth graph.",
+    "Finite scalar boundary checks do not select an infinite boundary law."
+  ]
+}

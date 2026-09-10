@@ -1,0 +1,159 @@
+{
+  "gate": "causal-shadow quantum prism lift and phase-cocycle classification",
+  "verdict": "THE C44 HOMOTOPY FUNCTOR HAS AN EXACT QUANTUM LIFT IN THE DECLARED COUNTING/HAAR BRANCH. DUAL H1 RESTRICTION AND NORMALIZED PUSHFORWARD GIVE COISOMETRIES Q THAT COMPOSE STRICTLY, AGREE FOR BOTH DISJOINT BIRTH ORDERS, COMPLETE TO POSITIVE INSTRUMENTS, AND GIVE IDENTICAL NONDIAGONAL EFFECTS. NO NEW PHASE IS NEEDED IN THIS BRANCH. HOWEVER, CHAIN HOMOTOPY AND TRIPLE COHERENCE ALONE DO NOT FORBID A SCALAR PROJECTIVE APPEND COCYCLE; ITS REMOVAL USES THE EXISTING POSITIVE COUNTING-CONE/CROSS-CONTEXT Q CONVENTION.",
+  "scope": "finite Hasse-graph H1/H^1 over F3, intrinsic maximal-shadow append maps, counting/Haar Hilbert metric, normalized pushforward Q, and outcome-complete complement; no claim that bare CST selects the counting metric, positive coherent extension, publication trigger, comparison between inequivalent final causets, or continuum dynamics",
+  "construction": {
+    "classical_map": "injective i_a:H1(P)->H1(P+e)",
+    "dual_map": "surjective r_a=i_a^*:H^1(P+e)->H^1(P)",
+    "coisometry": "Q_r|x>=|r(x)>/sqrt(|ker r|)",
+    "growth_adjoint": "Q_r^* coherently sums uniformly over the extension fiber",
+    "instrument": "K_yes=Q_r and K_no=I-Q_r^*Q_r into a direct-sum complement output",
+    "composition_reason": "surjective kernel sizes multiply and dual restrictions compose"
+  },
+  "census": {
+    "maximum_old_size": 4,
+    "counts": {
+      "squares": 3645
+    },
+    "unique_shadow_complexes": 4510,
+    "maximum_dimensions": {
+      "old_beta": 1,
+      "final_beta": 4,
+      "Q_dimension": 81
+    },
+    "failures": {
+      "final_causet": 0,
+      "H1_coordinate_composition": 0,
+      "H1_injectivity": 0,
+      "dual_restriction_surjectivity": 0,
+      "dual_restriction_composition": 0,
+      "Q_composition": 0,
+      "Q_refoliation": 0,
+      "Q_coisometry": 0,
+      "completed_instrument": 0,
+      "non_diagonal_effect": 0
+    },
+    "representative_nontrivial_case": {
+      "old_events": 4,
+      "old_relation": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "precursor_e": [
+        0,
+        1
+      ],
+      "precursor_f": [
+        0,
+        1
+      ],
+      "old_H1_dimension": 1,
+      "final_H1_dimension": 3,
+      "dual_kernel_dimension": 2,
+      "Q_shape": [
+        3,
+        27
+      ],
+      "Q_path_residual": 0.0,
+      "completed_instrument_residual": 4.440892098500626e-16
+    },
+    "distinct_Q_operators_cached": 20
+  },
+  "phase_classification": {
+    "translation_covariance": {
+      "phase_assignments_exhausted": 19683,
+      "translation_covariant_assignments": 3,
+      "expected_constant_assignments": 3,
+      "all_covariant_assignments_are_constant": true
+    },
+    "projective_cocycle_control": {
+      "birth_orders": {
+        "(0, 1, 2)": 0,
+        "(0, 2, 1)": 1,
+        "(1, 0, 2)": 1,
+        "(1, 2, 0)": 2,
+        "(2, 0, 1)": 2,
+        "(2, 1, 0)": 0
+      },
+      "nontrivial_two_birth_square_holonomy_exponent_mod_3": 1,
+      "left_braid_exponent_mod_3": 0,
+      "right_braid_exponent_mod_3": 0,
+      "triple_braid_closes": true,
+      "nontrivial_projective_phase_survives_triple_coherence": true,
+      "object_gauge_can_remove_square_holonomy": false,
+      "reason": "endpoint rephasings cancel around a closed append square"
+    },
+    "positive_cross_context_Q_source": "support_boundary_Q_cross_context_gate.json",
+    "positive_branch_selected_phase": "phi=0 mod 2pi",
+    "conclusion": "phase-free Q is canonical inside the positive counting-cone branch, while a scalar projective append cocycle is extra comparison data not excluded by chain homotopy alone"
+  },
+  "tests": {
+    "C44_classical_homotopy_naturality_certificate_passes": true,
+    "all_disjoint_squares_reach_the_same_named_final_causet": true,
+    "both_H1_coordinate_paths_equal_literal_direct_inclusion": true,
+    "every_old_H1_archive_injects_into_the_final_archive": true,
+    "every_dual_holonomy_restriction_is_surjective": true,
+    "dual_restrictions_compose_along_both_orders": true,
+    "normalized_Haar_Q_composes_exactly_along_both_orders": true,
+    "the_two_quantum_Q_path_maps_are_identical": true,
+    "every_direct_Q_is_a_coisometry": true,
+    "every_Q_has_an_outcome_complete_positive_instrument": true,
+    "a_non_diagonal_Fourier_effect_is_refoliation_independent": true,
+    "translation_covariance_removes_label_dependent_Q_phases": true,
+    "triple_braid_coherence_alone_does_not_remove_scalar_projective_holonomy": true,
+    "the_existing_positive_cross_context_Q_branch_selects_zero_phase": true,
+    "phase_uniqueness_is_not_attributed_to_chain_homotopy_alone": true
+  },
+  "all_tests_pass": true,
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "dual surjections and kernel-size multiplication prove Q composition before enumeration"
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "complete coisometries, instruments and a non-diagonal Fourier effect are compared"
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "the counting/Haar metric and positive coherent extension remain priced conditional inputs"
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "cycle bases are coordinate gauges and both paths are transported to one named final causet"
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "composition identities are exact and the phase countercontrol has a nonzero cube-root square holonomy"
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "existence and uniqueness are separated; the projective alternative is constructed explicitly"
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "failed surjectivity, Q composition, instrument completeness, effect equality or positive-branch phase selection rejects the corresponding claim"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "status": "Joint all-pair contact completion from a supplied finite boundary prior; finite contact supply, not recurrent interaction",
+  "all_checks_pass": true,
+  "checks": {
+    "previous_certificate_and_sources_preserved": true,
+    "native_columns_charge_and_gauge_checks_rerun": true,
+    "triangle_posterior_contact_square_symbolic": true,
+    "triangle_joint_row_symbolic": true,
+    "all_local_owner_matching_and_mixture_squares": true,
+    "contact_with_internal_pair_growth_composes": true,
+    "two_disjoint_cross_contacts_have_positive_commuting_paths": true,
+    "every_triangle_pair_and_release_positive": true,
+    "triangle_probabilities_and_posterior_exact": true,
+    "naive_rematching_countercontrol_rejected": true,
+    "direct_common_positive_root_quantum_columns": true,
+    "mixture_equals_sequential_posterior_through_contact_and_new_birth": true,
+    "sudden_boundary_activation_countercontrol_rejected": true,
+    "joint_completion_at_previously_reachable_developed_leaf_cut": true,
+    "finite_pending_contact_capacity_bound": true,
+    "no_pending_contacts_recovers_fission_law": true
+  },
+  "counts": {
+    "positive_edges": 12885,
+    "fixtures": 2205,
+    "zero_squares": 84287,
+    "native_squares": 106294,
+    "positive_squares": 22007,
+    "balanced_active_pairs": 2131,
+    "positive_contact_or_internal_join_squares": 10326,
+    "positive_two_cross_contact_squares": 1362
+  },
+  "triangle": {
+    "p_control": "1/2",
+    "prior": "1/3 on AB, AC, BC; no empty matching initially",
+    "S_i": "2/9",
+    "Ki_ij": "2/27",
+    "F_ij": "1/27",
+    "Ki_AB_after_S_C": "1/9",
+    "posterior_after_S_C": {
+      "AB": "1/2",
+      "empty": "1/2"
+    },
+    "Ki_AB_S_C_both_orders": "2/81"
+  },
+  "direct_quantum_columns": {
+    "Ki": {
+      "columns": 729,
+      "entries": 6561
+    },
+    "F": {
+      "columns": 729,
+      "entries": 6561
+    },
+    "S/S": {
+      "columns": 729,
+      "entries": 59049
+    }
+  },
+  "negative_controls": {
+    "rematch_square": [
+      "2/81",
+      "4/81"
+    ],
+    "sudden_activation_square": [
+      "2/81",
+      "1/27"
+    ]
+  },
+  "reachable_developed_leaf_boundary_square": [
+    "1/36",
+    "1/36"
+  ],
+  "all_length_proof_obligations": {
+    "component": "disjoint pending pairs plus old ordinary contexts; local quantum effects and support squares",
+    "marginal": "positive mixture of component cylinders with identical per-event native maps; normalized posterior, no extra physical record",
+    "capacity": "each physical cross contact deletes an edge; at most floor(N/2) cross contacts from N initial singleton contexts",
+    "exhaustion": "each pending pair has constant aggregate selection probability a+b>0 until first use; finite prior resolves almost surely"
+  },
+  "scope": [
+    "Supplied marked starting boundary, matching prior and p; none selected by the programme",
+    "All finite populations and arbitrary subsequent history lengths, but finite initial contact budget",
+    "Every initially legal singleton pair may have positive marginal contact probability; realized contacts remain a matching",
+    "No coherent summation over matching alternatives and no independent physical matching record",
+    "Not a derivation of Bell causality, boundary-free context formation, recurrent contacts, geometry or QG"
+  ],
+  "source_sha256": {
+    "support_joint_pending_contact.py": "ecf79afb4894b9eb669cd0f9dbadfeb8c9c8154a1bceb03f7743eae56d96b49a",
+    "support_context_sibling_reunion.json": "b1c49a373f466abec6fa7765907f4b28c91ce200831b51bb7c72bb9c200f684d",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

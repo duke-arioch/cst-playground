@@ -1,0 +1,240 @@
+{
+  "source_sha256": "27d92f2f52f6159b11564f6efe57b36ff7a5003af163448eb648bc7b36e2a3b2",
+  "negative_control_source_sha256": "5027f7141b4bcefad520b30b5fad9cd080cdb753a0824cc4fc1e040a4001a23b",
+  "positive_layer_groups": [
+    {
+      "target_grade": 5,
+      "groups": [
+        {
+          "next_component": 10,
+          "core_rows": 16,
+          "prior_components": [
+            16
+          ],
+          "prior_component_count": 1,
+          "repeated_coordinate_coefficient_conflicts": {},
+          "distinct_products": [
+            "1944/44485"
+          ],
+          "compatible_at_supplied_prefix": true,
+          "coefficient_signs": {
+            "positive": 16
+          }
+        }
+      ],
+      "core_product_network": {
+        "consistent": true,
+        "involved_coordinates": 1,
+        "free_positive_scales_for_core_subsystem": 1,
+        "relative_scales": {
+          "16": "1"
+        }
+      }
+    },
+    {
+      "target_grade": 6,
+      "groups": [
+        {
+          "next_component": 43,
+          "core_rows": 424,
+          "prior_components": [
+            10
+          ],
+          "prior_component_count": 1,
+          "repeated_coordinate_coefficient_conflicts": {},
+          "distinct_products": [
+            "44215/43837"
+          ],
+          "compatible_at_supplied_prefix": true,
+          "coefficient_signs": {
+            "positive": 424
+          }
+        },
+        {
+          "next_component": 3759,
+          "core_rows": 16,
+          "prior_components": [
+            485
+          ],
+          "prior_component_count": 1,
+          "repeated_coordinate_coefficient_conflicts": {},
+          "distinct_products": [
+            "6615156003/281127338555"
+          ],
+          "compatible_at_supplied_prefix": true,
+          "coefficient_signs": {
+            "positive": 16
+          }
+        }
+      ],
+      "core_product_network": {
+        "consistent": true,
+        "involved_coordinates": 2,
+        "free_positive_scales_for_core_subsystem": 2,
+        "relative_scales": {
+          "10": "1",
+          "485": "1"
+        }
+      }
+    }
+  ],
+  "old_layer_groups": [
+    {
+      "next_component": 43,
+      "core_rows": 424,
+      "prior_components": [
+        10
+      ],
+      "prior_component_count": 1,
+      "repeated_coordinate_coefficient_conflicts": {
+        "10": [
+          "6771600",
+          "7365600"
+        ]
+      },
+      "distinct_products": [
+        "155/141",
+        "95/94"
+      ],
+      "compatible_at_supplied_prefix": false,
+      "coefficient_signs": {
+        "positive": 424
+      }
+    },
+    {
+      "next_component": 3759,
+      "core_rows": 16,
+      "prior_components": [
+        485
+      ],
+      "prior_component_count": 1,
+      "repeated_coordinate_coefficient_conflicts": {},
+      "distinct_products": [
+        "239/9810"
+      ],
+      "compatible_at_supplied_prefix": true,
+      "coefficient_signs": {
+        "positive": 16
+      }
+    }
+  ],
+  "old_core_product_network": {
+    "consistent": false,
+    "reason": "multiplicative_cycle_or_self_loop"
+  },
+  "old_same_coordinate_obstruction": [
+    {
+      "parent": 311,
+      "prior_component": 10,
+      "coefficient_d": "6629040",
+      "chi0": "2/11",
+      "k": "2352240",
+      "coordinate_coefficient_a": "7365600",
+      "coordinate_z": "1/6700320",
+      "overlap_product": "155/141",
+      "load": "268/141"
+    },
+    {
+      "parent": 12578,
+      "prior_component": 10,
+      "coefficient_d": "6771600",
+      "chi0": "9/22",
+      "k": "2613600",
+      "coordinate_coefficient_a": "6771600",
+      "coordinate_z": "1/6700320",
+      "overlap_product": "95/94",
+      "load": "187/94"
+    }
+  ],
+  "abstract_network_controls_not_native_witnesses": {
+    "consistent_cycle": {
+      "consistent": true,
+      "involved_coordinates": 3,
+      "free_positive_scales_for_core_subsystem": 1,
+      "relative_scales": {
+        "0": "1",
+        "1": "2",
+        "2": "6"
+      }
+    },
+    "inconsistent_cycle": {
+      "consistent": false,
+      "reason": "multiplicative_cycle_or_self_loop"
+    },
+    "negative_consistent": {
+      "consistent": true,
+      "involved_coordinates": 2,
+      "free_positive_scales_for_core_subsystem": 1,
+      "relative_scales": {
+        "0": "1",
+        "1": "2"
+      }
+    },
+    "opposite_signs": {
+      "consistent": false,
+      "reason": "opposite_sign_products"
+    },
+    "all_zero": {
+      "consistent": true,
+      "involved_coordinates": 2,
+      "free_positive_scales_for_core_subsystem": 2,
+      "relative_scales": {
+        "0": "1",
+        "1": "1"
+      }
+    },
+    "mixed_zero": {
+      "consistent": false,
+      "reason": "zero_nonzero_product"
+    },
+    "self_conflict": {
+      "consistent": false,
+      "reason": "multiplicative_cycle_or_self_loop"
+    }
+  },
+  "four_maximum_triple_choice_control": {
+    "parents": 80,
+    "triple_choices_checked": 320,
+    "example": {
+      "parent": 116562,
+      "d": "4368798304123904/729",
+      "load": "13613/8184",
+      "choices_of_three": 4
+    }
+  },
+  "same_older_prefix_budget_control": [
+    {
+      "allocation": "pre_reallocation",
+      "core_products_agree": true,
+      "failed_narrow_budgets": 24,
+      "minimum_budget_numerator": "-4117619/1031659958",
+      "overlap_products_in_square_component_convention": {
+        "8": "44215/43837",
+        "108": "717/58835"
+      }
+    },
+    {
+      "allocation": "final",
+      "core_products_agree": true,
+      "failed_narrow_budgets": 0,
+      "minimum_budget_numerator": "330307/1031659958",
+      "overlap_products_in_square_component_convention": {
+        "8": "44215/43837",
+        "108": "6615156003/281127338555"
+      }
+    }
+  ],
+  "checks": {
+    "all_saved_prefix_equations_reverified": true,
+    "every_core_load_equals_three_minus_d_times_own_H": true,
+    "d_uses_only_older_cube_vertices": true,
+    "all_four_maximum_triple_choices_agree": true,
+    "old_conflict_is_same_positive_coordinate_with_unequal_coefficients": true,
+    "fixed_older_prefix_keeps_d_fixed_under_reallocation": true,
+    "agreement_alone_does_not_ensure_narrow_budgets": true,
+    "positive_product_network_checks_signs_zeros_and_cycles": true,
+    "no_seventh_grade": true,
+    "sources_unchanged": true
+  },
+  "script_sha256": "fe96676fccabb283b790526f3e776b64928711059fa127b2e012dafd8cd13c0c"
+}

@@ -1,0 +1,119 @@
+{
+  "experiment": "internal growth-ablation architecture separation audit",
+  "status": "diagnostic audit outside programme passport",
+  "exact_controls": {
+    "checks": {
+      "D41_zero_contrast_is_exactly_type_blind_TP": true,
+      "D41_pair_mean_is_base_probability": true,
+      "biased_D41_has_nonzero_shared_newborn_covariance": true,
+      "factorized_mark_channel_marginalizes_to_one": true,
+      "strong_biased_control_is_probability_legal": true
+    },
+    "all_pass": true,
+    "D41_control": {
+      "base_probability": "1/100",
+      "mu": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "contrast": "3/2",
+      "p_same": "1/40",
+      "p_different": "1/1000",
+      "shared_newborn_witness": {
+        "conditional_parent_selection_rates_by_newborn_type": [
+          "13/1000",
+          "7/1000",
+          "7/1000"
+        ],
+        "single_parent_selection_probability": "1/100",
+        "two_parent_joint_selection_probability": "109/1000000",
+        "covariance": "9/1000000"
+      }
+    },
+    "factorized_channel_control": {
+      "kappa": [
+        "1/3",
+        "1/6",
+        "1/2"
+      ],
+      "mark_sum_by_edge_count": {
+        "0": "1",
+        "1": "1",
+        "2": "1",
+        "3": "1",
+        "4": "1",
+        "5": "1",
+        "6": "1"
+      }
+    }
+  },
+  "document_scope_checks": {
+    "checks": {
+      "D41_incidence_identification_is_still_conditional": true,
+      "factorized_marked_channel_is_explicit": true,
+      "factorized_marked_channel_is_certified_incidence_conserving": true,
+      "D41_interval_abundance_signal_was_held_out": true,
+      "D41_midpoint_cross_observable_failed": true,
+      "prior_chain_to_qutrit_bridge_was_not_forced": true,
+      "minimal_honest_model_keeps_quantum_sector_passive": true
+    },
+    "all_pass": true
+  },
+  "classification": {
+    "vanilla_to_labels_only": {
+      "status": "exact_no_change_in_unmarked_geometry",
+      "reason": "At D41 contrast c=0, p_same=p_different=p0 for every type state mu; labels are statistically present but causally inert."
+    },
+    "vanilla_to_factorized_incidence_decorations": {
+      "status": "exact_no_change_in_unmarked_geometry",
+      "reason": "The marked transition is geometry_weight times a normalized decoration product; summing all legal marks returns the same geometry weight. Incidence conservation constrains the marked sector but supplies no backreaction in this product model."
+    },
+    "vanilla_to_abstract_D41_endpoint_coupling": {
+      "status": "genuine_unmarked_geometry_response",
+      "reason": "A shared newborn type makes different parent selections correlated after types are forgotten; the exact three-event witness has positive covariance even though every one-parent marginal remains p0. Existing finite gates find a real but non-manifoldlike geometry response."
+    },
+    "incidence_conservation_to_D41_backreaction": {
+      "status": "unlicensed_bridge",
+      "reason": "No derived append-local, support-closed identification maps the conserved incidence/provenance archive to the primitive D41 endpoint type on all causets. Treating them as one ablation family would assume the result under investigation."
+    }
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The product marginal and D41 three-event covariance are evaluated exactly; no simulation is needed."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The observable is the unmarked causal-order transition law after summing every decoration."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN_AFTER_REDESIGN",
+      "note": "The proposed incidence-to-D41 rung was removed and is classified as an unlicensed bridge."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "The separation is an exact probability identity, independent of sampler or seed."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "Factorized conservation has exactly zero unmarked effect; D41 has an exact nonzero covariance witness and separately recorded finite effect sizes."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The boring explanation is decisive: decorations that factorize are bookkeeping for geometry; only explicit coupling produces backreaction."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A derived nonfactorizing incidence coupling or a canonical archive-to-type map would overturn the present separation classification."
+    }
+  ],
+  "verdict": "THE PROPOSED FOUR-RUNG ABLATION IS NOT CURRENTLY LICENSED. Factorized incidence-conserving decorations leave vanilla unmarked geometry exactly unchanged; abstract D41 endpoint coupling changes it through a nonzero shared-newborn covariance; the bridge identifying D41 type with the conserved incidence/provenance archive remains conditional and must not be assumed."
+}

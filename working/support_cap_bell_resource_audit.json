@@ -1,0 +1,30 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "stopping_result_and_all_dependencies_current": true,
+    "all_cap_columns_copy_both_charges_to_orthogonal_fresh_records": true,
+    "reduced_cap_channel_preserves_81_diagonal_matrix_units": true,
+    "reduced_cap_channel_kills_all_6480_off_diagonal_matrix_units": true,
+    "all_16_deterministic_local_CHSH_vertices_have_absolute_value_two": true,
+    "native_split_has_one_common_record_and_nine_equal_Schmidt_terms": true,
+    "local_copy_isometries_preserve_nine_Schmidt_terms_when_records_retained": true,
+    "tracing_the_copy_records_makes_that_split_live_pair_diagonal": true
+  },
+  "cap_matrix_units_checked": 6561,
+  "live_only_cap_channel": "rho -> sum_ab rho_ab,ab |a><a| tensor |b><b|",
+  "live_only_cap_Bell_status": "Separable for every input after tracing all records; local independent-setting measurements cannot violate CHSH.",
+  "native_split_Schmidt_rank": 9,
+  "native_split_control_scope": "Native isometries only; no new settings, locality assignment, or supported measurement word supplied.",
+  "missing_Bell_protocol": [
+    "two causally incomparable measurement regions",
+    "two justified local settings per party with noncommuting accessible effects",
+    "setting independence from the source",
+    "complete durable outcomes and no outcome-dependent sample selection",
+    "causally available comparison of the records"
+  ],
+  "source_sha256": {
+    "working\\support_cap_bell_resource_audit.py": "129d587b71cab4f96882e38c63862b9cd8e7270bb305fdbd58b5cf8fe44c6472",
+    "working\\support_reunion_stopping_boundary.json": "f59d0ce1db58c0e7b029bdaa8f4811985abd252b1ae97e32ed20f2bf5bccae52",
+    "working\\support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "title": "Three-observer accessible-record valuation composition gate",
+  "verdict": "PASS WITH A THREE-CONTEXT NONSELECTION THEOREM: THE LITERAL C66 LOG-DIMENSION/HARTLEY VALUATION EXTENDS AS AN EXACT, DUPLICATE-IDEMPOTENT ENDPOINT COBOUNDARY, BUT IT IS NOT AN INTEGER COUNT OF NEW GENERATORS. THE FOUR-OF-SIX SUPPORT ORBIT HAS SEVEN, NOT EIGHT, THREE-RECORD ATOMS, SO HARTLEY CAPACITY IS LOG2(7) WHILE MINIMUM BINARY-GENERATOR COUNT IS 3. BOTH AGREE ON EVERY ZERO-, ONE-, AND TWO-RECORD GATE, CLOSE ALL OBSERVER ORDERS, AND ARE S6 COVARIANT. EXISTING CONTRACTS THEREFORE DO NOT SELECT A UNIQUE HIGHER-CONTEXT DRIVE; THE C66 'NEW GENERATOR' INTERPRETATION MUST BE NARROWED TO A CHOSEN ACCESSIBLE-CAPACITY VALUATION.",
+  "actual_cell": {
+    "carrier": "four-element supports in a six-top K_(2,6) carrier",
+    "records": "three distinct anchored membership questions",
+    "joint_atoms": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "missing_atoms": [
+      "000"
+    ],
+    "unlinked_cube": {
+      "orders": 6,
+      "same_named_endpoint": true,
+      "observers_pairwise_spacelike": true,
+      "common_future_descends_all": true,
+      "geometry_link_present": false,
+      "relation_count": 62
+    },
+    "linked_cube": {
+      "orders": 6,
+      "same_named_endpoint": true,
+      "observers_pairwise_spacelike": true,
+      "common_future_descends_all": true,
+      "geometry_link_present": true,
+      "relation_count": 63
+    }
+  },
+  "atom_census": [
+    {
+      "distinct_records": 0,
+      "atoms": 1,
+      "hartley_log2_dimension": 0.0,
+      "minimum_binary_generators": 0.0
+    },
+    {
+      "distinct_records": 1,
+      "atoms": 2,
+      "hartley_log2_dimension": 1.0,
+      "minimum_binary_generators": 1.0
+    },
+    {
+      "distinct_records": 2,
+      "atoms": 4,
+      "hartley_log2_dimension": 2.0,
+      "minimum_binary_generators": 2.0
+    },
+    {
+      "distinct_records": 3,
+      "atoms": 7,
+      "hartley_log2_dimension": 2.807354922057604,
+      "minimum_binary_generators": 3.0
+    }
+  ],
+  "three_context_deficit": {
+    "kappa=3-log2(7)": 0.19264507794239583,
+    "Hartley_cube_defect": -0.19264507794239583,
+    "binary_generator_cube_defect": 0.0,
+    "meaning": "all proper faces are Boolean, but the full 000 atom is forbidden by fixed support size"
+  },
+  "hazard_witness": {
+    "hazards": [
+      0.2,
+      0.5,
+      1.0
+    ],
+    "expected_Hartley": 1.6807354922057605,
+    "formula_Hartley": "p0+p1+p2-(3-log2(7))p0p1p2",
+    "expected_binary_generators": 1.7000000000000002,
+    "formula_binary_generators": "p0+p1+p2"
+  },
+  "delta_witness": {
+    "delta": 0.08333333333333333,
+    "full_Hartley_link_probability": 0.7339462435048003,
+    "full_binary_generator_link_probability": 0.75,
+    "difference": 0.01605375649519969
+  },
+  "composition": {
+    "path_rows": [
+      {
+        "valuation": "hartley",
+        "sequence": [
+          0,
+          0,
+          1
+        ],
+        "increments": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "total": 2.0
+      },
+      {
+        "valuation": "binary_generators",
+        "sequence": [
+          0,
+          0,
+          1
+        ],
+        "increments": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "total": 2.0
+      },
+      {
+        "valuation": "hartley",
+        "sequence": [
+          0,
+          1,
+          2
+        ],
+        "increments": [
+          1.0,
+          1.0,
+          0.8073549220576042
+        ],
+        "total": 2.807354922057604
+      },
+      {
+        "valuation": "binary_generators",
+        "sequence": [
+          0,
+          1,
+          2
+        ],
+        "increments": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total": 3.0
+      }
+    ],
+    "path_residuals": {
+      "hartley": 0.0,
+      "binary_generators": 0.0
+    },
+    "free_symmetric_monotone_subadditive_interval": [
+      2,
+      3
+    ],
+    "free_family_test_values": [
+      2.0,
+      2.807354922057604,
+      2.9,
+      3.0
+    ],
+    "free_family_path_residual": 0.0,
+    "S6_cases": 30240,
+    "S6_failures": 0,
+    "pure_completion_residuals": {
+      "hartley": 2.220446049250313e-16,
+      "binary_generators": 3.3306690738754696e-16
+    }
+  },
+  "classification": {
+    "D67": "derived_contract: exact 2,4,7 atom census, missing-000 obstruction, flat endpoint-coboundary composition, and nonselection of the three-record valuation by all lower-context contracts",
+    "C67": "conditional_extension: choose an intrinsic accessible-algebra valuation, with Hartley log-dimension and minimum binary-generator count as inequivalent witnesses",
+    "correction_to_C66": "retain literal log2(atom count) only as a chosen Hartley-capacity law; withdraw the broader identification with the number of new independent generators beyond Boolean cells",
+    "not_selected": [
+      "Hartley capacity versus binary-generator count or another value in the admitted interval",
+      "whether any accessible-algebra valuation sources geometry",
+      "delta and its sign",
+      "the reference state and observer hazards",
+      "general record algebras, all-causet dynamics, metric response or a continuum limit"
+    ]
+  },
+  "tests": {
+    "every_single_membership_read_has_two_atoms": true,
+    "every_distinct_pair_has_the_full_four_Boolean_atoms": true,
+    "every_distinct_triple_has_exactly_seven_atoms": true,
+    "the_only_missing_registered_triple_atom_is_000": true,
+    "Hartley_and_binary_generator_values_agree_on_all_prior_contexts": true,
+    "the_two_admissible_values_separate_at_three_records": true,
+    "Hartley_has_the_exact_nonBoolean_cube_defect": true,
+    "binary_generator_count_has_zero_cube_defect_on_this_cell": true,
+    "both_endpoint_valuations_are_exact_join_coboundaries": true,
+    "duplicate_joins_have_zero_increment": true,
+    "raw_event_count_still_double_counts_duplicate_publication": true,
+    "optional_publication_has_the_exact_three_way_Hartley_correction": true,
+    "binary_generator_hazard_response_remains_additive": true,
+    "all_six_observer_orders_reach_the_same_common_future_geometry": true,
+    "all_S6_relabelings_preserve_the_record_algebra_atom_census": true,
+    "both_candidate_drifts_admit_pure_retained_support_completions": true,
+    "a_continuum_of_monotone_subadditive_three_record_values_composes": true,
+    "existing_two_record_contracts_do_not_select_the_three_record_value": true
+  },
+  "all_tests_pass": true,
+  "premortem": {
+    "analytic_test_first": "CLEAN: the missing atom and valuation split are exact finite counts",
+    "observable": "CLEAN: algebra atoms, log-dimension and binary-generator count are kept distinct",
+    "smuggled_assumption": "CLEAN: both valuations are labeled candidate C67 laws",
+    "physical_vs_algorithmic": "CLEAN: six observer orders and all S6 transports are exhausted",
+    "scale": "CLEAN: the exact deficit 3-log2(7) and delta-level probability difference are reported",
+    "simplest_alternative": "CLEAN: the deficit is attributed to the fixed-cardinality missing 000 atom",
+    "falsifier": "path, duplicate, covariance or causal-composition failure rejects a valuation; uniqueness would refute nonselection"
+  }
+}

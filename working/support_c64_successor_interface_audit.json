@@ -1,0 +1,243 @@
+{
+  "title": "C64 one-successor interface audit",
+  "scope": "bounded source audit and deliberately naive reuse controls; no adopted extension or new theorem ID",
+  "source": {
+    "certificate": "support_occasional_observer_future_append_square_gate.json",
+    "certificate_sha256": "1b4db3deccc16baabe8826043f7c202e4877b2211b863b820e5cf317a40443ac",
+    "implementation_sha256": "1baf490158d018addb8fae930b039b7583d7d8bf7a6e4651cf33b71b65ca25c4"
+  },
+  "serial_successor_targets": [
+    {
+      "g_linked": false,
+      "h_linked": false,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": false,
+      "g_in_h_past": true
+    },
+    {
+      "g_linked": false,
+      "h_linked": true,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": true,
+      "g_in_h_past": true
+    },
+    {
+      "g_linked": true,
+      "h_linked": false,
+      "legal": false,
+      "reason": "precursor is not a down-set"
+    },
+    {
+      "g_linked": true,
+      "h_linked": true,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": true,
+      "g_in_h_past": true
+    }
+  ],
+  "sibling_targets": [
+    {
+      "g_linked": false,
+      "h_linked": false,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": false,
+      "g_in_h_past": false
+    },
+    {
+      "g_linked": false,
+      "h_linked": true,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": true,
+      "g_in_h_past": false
+    },
+    {
+      "g_linked": true,
+      "h_linked": false,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": false,
+      "g_in_h_past": false
+    },
+    {
+      "g_linked": true,
+      "h_linked": true,
+      "legal": true,
+      "observer_record_in_h_past": true,
+      "old_base_in_h_past": true,
+      "anchor_in_h_past": true,
+      "g_in_h_past": false
+    }
+  ],
+  "composition_rows": [
+    {
+      "mechanism": "coherent",
+      "hazard": 0.0,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 3.774758283725532e-15,
+      "forbidden_serial_weight_uniform_input": 0.09000000000000016,
+      "legal_serial_weight_uniform_input": 0.9100000000000013,
+      "forbidden_effect_minimum_eigenvalue": 0.09000000000000008,
+      "deficit_identity_residual": 3.885780586188048e-15,
+      "sibling_branch_map_commutator_residual": 8.014020205165752e-17,
+      "predicted_forbidden_weight": 0.09
+    },
+    {
+      "mechanism": "coherent",
+      "hazard": 0.05,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 3.9968028886505635e-15,
+      "forbidden_serial_weight_uniform_input": 0.09693333333333347,
+      "legal_serial_weight_uniform_input": 0.903066666666668,
+      "forbidden_effect_minimum_eigenvalue": 0.09640000000000015,
+      "deficit_identity_residual": 3.9968028886505635e-15,
+      "sibling_branch_map_commutator_residual": 7.811100681489431e-17,
+      "predicted_forbidden_weight": 0.09693333333333333
+    },
+    {
+      "mechanism": "coherent",
+      "hazard": 0.2,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 3.774758283725532e-15,
+      "forbidden_serial_weight_uniform_input": 0.11773333333333344,
+      "legal_serial_weight_uniform_input": 0.8822666666666679,
+      "forbidden_effect_minimum_eigenvalue": 0.11560000000000026,
+      "deficit_identity_residual": 3.774758283725532e-15,
+      "sibling_branch_map_commutator_residual": 7.167957580722973e-17,
+      "predicted_forbidden_weight": 0.11773333333333333
+    },
+    {
+      "mechanism": "coherent",
+      "hazard": 0.5,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 3.552713678800501e-15,
+      "forbidden_serial_weight_uniform_input": 0.1593333333333334,
+      "legal_serial_weight_uniform_input": 0.8406666666666677,
+      "forbidden_effect_minimum_eigenvalue": 0.15400000000000016,
+      "deficit_identity_residual": 3.552713678800501e-15,
+      "sibling_branch_map_commutator_residual": 5.66676803163871e-17,
+      "predicted_forbidden_weight": 0.15933333333333333
+    },
+    {
+      "mechanism": "coherent",
+      "hazard": 1.0,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 3.774758283725532e-15,
+      "forbidden_serial_weight_uniform_input": 0.22866666666666666,
+      "legal_serial_weight_uniform_input": 0.7713333333333334,
+      "forbidden_effect_minimum_eigenvalue": 0.2179999999999997,
+      "deficit_identity_residual": 3.885780586188048e-15,
+      "sibling_branch_map_commutator_residual": 8.014020205165752e-17,
+      "predicted_forbidden_weight": 0.22866666666666666
+    },
+    {
+      "mechanism": "feedback",
+      "hazard": 0.0,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 0.0,
+      "forbidden_serial_weight_uniform_input": 0.2400000000000001,
+      "legal_serial_weight_uniform_input": 0.7599999999999998,
+      "forbidden_effect_minimum_eigenvalue": 0.24000000000000005,
+      "deficit_identity_residual": 2.220446049250313e-16,
+      "sibling_branch_map_commutator_residual": 0.0,
+      "predicted_forbidden_weight": 0.24
+    },
+    {
+      "mechanism": "feedback",
+      "hazard": 0.05,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 0.0,
+      "forbidden_serial_weight_uniform_input": 0.2359999999999999,
+      "legal_serial_weight_uniform_input": 0.7639999999999998,
+      "forbidden_effect_minimum_eigenvalue": 0.23600000000000004,
+      "deficit_identity_residual": 2.220446049250313e-16,
+      "sibling_branch_map_commutator_residual": 0.0,
+      "predicted_forbidden_weight": 0.236
+    },
+    {
+      "mechanism": "feedback",
+      "hazard": 0.2,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 0.0,
+      "forbidden_serial_weight_uniform_input": 0.22399999999999992,
+      "legal_serial_weight_uniform_input": 0.7759999999999998,
+      "forbidden_effect_minimum_eigenvalue": 0.22399999999999998,
+      "deficit_identity_residual": 2.220446049250313e-16,
+      "sibling_branch_map_commutator_residual": 0.0,
+      "predicted_forbidden_weight": 0.22399999999999998
+    },
+    {
+      "mechanism": "feedback",
+      "hazard": 0.5,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 2.220446049250313e-16,
+      "forbidden_serial_weight_uniform_input": 0.2,
+      "legal_serial_weight_uniform_input": 0.8,
+      "forbidden_effect_minimum_eigenvalue": 0.2,
+      "deficit_identity_residual": 2.220446049250313e-16,
+      "sibling_branch_map_commutator_residual": 0.0,
+      "predicted_forbidden_weight": 0.19999999999999998
+    },
+    {
+      "mechanism": "feedback",
+      "hazard": 1.0,
+      "retained_paths": 64,
+      "source_first_stage_factorization_residual": 0.0,
+      "complete_abstract_instrument_residual": 2.220446049250313e-16,
+      "forbidden_serial_weight_uniform_input": 0.15999999999999986,
+      "legal_serial_weight_uniform_input": 0.8399999999999994,
+      "forbidden_effect_minimum_eigenvalue": 0.15999999999999992,
+      "deficit_identity_residual": 2.220446049250313e-16,
+      "sibling_branch_map_commutator_residual": 0.0,
+      "predicted_forbidden_weight": 0.15999999999999998
+    }
+  ],
+  "anchor_localization_without_pointer": {
+    "coherent_fixed_anchor_swap_defect": 0.0565685424949238,
+    "published_membership_fixed_anchor_swap_defect": 0.6000000000000001,
+    "simultaneous_anchor_covariance_residual": 0.0,
+    "anchor_fixing_S5_residual": 0.0,
+    "caveat": "diagnoses unpointed precursor interpretation only; a supplied causal pointer or joint regional instrument is a different declared implementation"
+  },
+  "missing_source_interfaces": [
+    "context update specifying whether the old x-versus-future question stays pending, is consumed, or is replaced",
+    "location and transport of anchor j, not merely causal availability of support record T",
+    "second-parent CP branch family with domain/codomain and physical retained-record identifications",
+    "eligibility/support rule and covariance for those updated contexts"
+  ],
+  "checks": {
+    "source_certificate_passes": true,
+    "branch_factorization_matches_source_dilations_on_entire_basis": true,
+    "serial_menu_has_three_legal_paths_not_four": true,
+    "all_legal_serial_targets_contain_old_support_and_observer": true,
+    "abstract_reuse_is_complete_on_all_record_branches": true,
+    "naive_serial_reuse_assigns_positive_weight_to_impossible_geometry": true,
+    "dropping_impossible_branch_is_trace_decreasing": true,
+    "forbidden_weights_match_analytic_formulas": true,
+    "sibling_reuse_has_four_legal_refoliating_poset_squares": true,
+    "same_context_sibling_branch_maps_commute": true,
+    "topological_full_past_successor_exists_on_both_children": true,
+    "anchor_covariance_is_not_unpointed_precursor_invariance": true,
+    "marked_anchor_stabilizer_preserves_effect": true
+  },
+  "all_checks_pass": true
+}

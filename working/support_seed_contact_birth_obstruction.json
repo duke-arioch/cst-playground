@@ -1,0 +1,655 @@
+{
+  "status": "NO strictly positive scalar seed-contact extension with frozen developed-unit event weights",
+  "all_diagnostic_checks_pass": true,
+  "checks": {
+    "previous_sources_unchanged": true,
+    "fork_and_single_seed_preparation_are_disjoint": true,
+    "remote_seed_owner_incomparable_with_both_fork_input_owners": true,
+    "only_one_seed_before_fork": true,
+    "fork_is_unfiltered_and_old_weight_is_unchanged_by_remote_preparation": true,
+    "full_single_seed_history_replayed": true,
+    "birth_creates_exact_three_seed_star": true,
+    "all_witness_seed_budgets_positive": true,
+    "pair_contact_count_after_c": true,
+    "single_seed_row_after_c_0": true,
+    "single_seed_row_after_c_1": true,
+    "native_pair_prep_square_after_c": true,
+    "pair_contact_count_after_a": true,
+    "single_seed_row_after_a_0": true,
+    "single_seed_row_after_a_1": true,
+    "native_pair_prep_square_after_a": true,
+    "pair_contact_count_after_b": true,
+    "single_seed_row_after_b_0": true,
+    "single_seed_row_after_b_1": true,
+    "native_pair_prep_square_after_b": true,
+    "native_star_prep_square_0": true,
+    "native_star_prep_square_1": true,
+    "native_fork_preparation_square": true,
+    "exact_positive_sum_certificate": true,
+    "positive_cohort_control_nonvacuous": true,
+    "cohort_control_fails_birth_square_by_exact_factor": true
+  },
+  "witness": {
+    "baseline_history_before_fork": [
+      [
+        "S",
+        [
+          "R"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(R)"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(R)"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(R))",
+          "S0(S1(R))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(R))",
+          "S1(S1(R))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(R))",
+          "S1(S1(R))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(R))",
+          "S1(S0(R))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(R)),S1(S0(R)))",
+          "F(S0(S1(R)),S1(S1(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S0(R)),S1(S0(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S0(R)),S1(S0(R))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S0(R)),S1(S0(R))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S0(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S1(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S0(R)),S1(S0(R)))))",
+          "S1(S0(F(S0(S0(R)),S1(S0(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(R)),S1(S1(R)))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S1(R)),S1(S1(R))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S1(R)),S1(S1(R))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S0(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S1(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S1(R)),S1(S1(R)))))",
+          "S1(S0(F(S0(S1(R)),S1(S1(R)))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))",
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))"
+        ]
+      ],
+      [
+        "S",
+        [
+          "S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ],
+      [
+        "F",
+        [
+          "S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))",
+          "S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R))))))))"
+        ]
+      ]
+    ],
+    "before_state": [
+      [
+        0,
+        1,
+        3,
+        3,
+        15,
+        15,
+        63,
+        63,
+        255,
+        511,
+        1023,
+        1023,
+        4095,
+        4095,
+        16383,
+        16383,
+        65535,
+        511,
+        131583,
+        131583,
+        918015,
+        918015,
+        4063743,
+        4063743,
+        16646655,
+        33423871,
+        131071,
+        33423871,
+        66978303,
+        66978303,
+        872284671,
+        872284671,
+        4093510143,
+        4093510143
+      ],
+      [
+        [
+          "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+          33
+        ],
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          16
+        ],
+        [
+          "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+          32
+        ],
+        [
+          "S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))",
+          26
+        ],
+        [
+          "S0(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))",
+          27
+        ],
+        [
+          "S1(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))",
+          26
+        ],
+        [
+          "S1(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))",
+          27
+        ]
+      ]
+    ],
+    "before_units": [
+      [
+        "exchange",
+        [
+          [
+            "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "exchange",
+        [
+          [
+            "S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))"
+          ],
+          [
+            "S1(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "exchange",
+        [
+          [
+            "S0(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))"
+          ],
+          [
+            "S1(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ]
+        ],
+        "1/4"
+      ]
+    ],
+    "fork": [
+      "Ki",
+      [
+        "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+        "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+      ],
+      [
+        33,
+        32
+      ]
+    ],
+    "remote_seed": "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+    "children": [
+      "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+      "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+    ],
+    "seed_budgets": {
+      "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))": "1/8",
+      "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))": "1/4",
+      "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))": "1/8"
+    },
+    "old_fork_budget": "1/4",
+    "old_fork_weight_index": 9,
+    "after_state": [
+      [
+        0,
+        1,
+        3,
+        3,
+        15,
+        15,
+        63,
+        63,
+        255,
+        511,
+        1023,
+        1023,
+        4095,
+        4095,
+        16383,
+        16383,
+        65535,
+        511,
+        131583,
+        131583,
+        918015,
+        918015,
+        4063743,
+        4063743,
+        16646655,
+        33423871,
+        131071,
+        33423871,
+        66978303,
+        66978303,
+        872284671,
+        872284671,
+        4093510143,
+        4093510143,
+        16978412031
+      ],
+      [
+        [
+          "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+          34
+        ],
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          16
+        ],
+        [
+          "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+          34
+        ],
+        [
+          "S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))",
+          26
+        ],
+        [
+          "S0(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))",
+          27
+        ],
+        [
+          "S1(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))",
+          26
+        ],
+        [
+          "S1(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))",
+          27
+        ]
+      ]
+    ],
+    "after_units": [
+      [
+        "exchange",
+        [
+          [
+            "S0(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))"
+          ],
+          [
+            "S1(F(S0(S1(F(S0(S0(R)),S1(S0(R))))),S1(S1(F(S0(S0(R)),S1(S0(R)))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "exchange",
+        [
+          [
+            "S0(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))"
+          ],
+          [
+            "S1(F(S0(S1(F(S0(S1(R)),S1(S1(R))))),S1(S1(F(S0(S1(R)),S1(S1(R)))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ]
+        ],
+        "1/8"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ]
+        ],
+        "1/4"
+      ],
+      [
+        "seed",
+        [
+          [
+            "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ]
+        ],
+        "1/8"
+      ]
+    ],
+    "source_contacts": [
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+        ],
+        [
+          34,
+          16
+        ]
+      ],
+      [
+        "Ki",
+        [
+          "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+          "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+        ],
+        [
+          16,
+          34
+        ]
+      ]
+    ]
+  },
+  "certificate": {
+    "verified_exact_symbolic_identity": true,
+    "forced_zero_positive_sum": "qa*sa/(mb + mc) + qb*sb/(ma + mc) + za + zb",
+    "without_frozen_fork": "sc/mc = 1 - (za + zb + sa*qa/(mc+mb) + sb*qb/(mc+ma))/(mc+ma+mb)",
+    "required_fork_ratio": "fork_after_remote_preparation/fork_before_remote_preparation = sc/mc < 1",
+    "identity_combination": "-ma - mb - mc + sa + sb + sc + za + zb - (1 + (ma + mb)/mc)*(-mc + sc) + sa*(mb*x - mc*y + mc*(-mb - mc + qa + x + y))/(mc*(mb + mc)) + sb*(ma*u - mc*v + mc*(-ma - mc + qb + u + v))/(mc*(ma + mc)) - (-ma*sc + sa*x)/mc - (-mb*sc + sb*u)/mc",
+    "row_and_square_residuals": {
+      "fork": "-mc + sc",
+      "pair_a_row": "-mb - mc + qa + x + y",
+      "pair_a_square": "mb*x - mc*y",
+      "pair_b_row": "-ma - mc + qb + u + v",
+      "pair_b_square": "ma*u - mc*v",
+      "prep_a": "-ma*sc + sa*x",
+      "prep_b": "-mb*sc + sb*u",
+      "star_row": "-ma - mb - mc + sa + sb + sc + za + zb"
+    },
+    "interpretation": "All residuals zero force a sum of nonnegative terms to zero; positive source contact is impossible"
+  },
+  "positive_cohort_control": {
+    "counts": {
+      "history_boundaries": 58,
+      "positive_edges": 57,
+      "positive_native_squares": 22
+    },
+    "kappa": "1/8",
+    "initial_h": "5/3",
+    "initial_rates": [
+      {
+        "action": [
+          "S",
+          [
+            "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            34
+          ]
+        ],
+        "weight": "1/10"
+      },
+      {
+        "action": [
+          "S",
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ],
+          [
+            16
+          ]
+        ],
+        "weight": "3/20"
+      },
+      {
+        "action": [
+          "S",
+          [
+            "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            34
+          ]
+        ],
+        "weight": "1/10"
+      },
+      {
+        "action": [
+          "Ki",
+          [
+            "F(S0(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S0(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))",
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))"
+          ],
+          [
+            34,
+            16
+          ]
+        ],
+        "weight": "3/40"
+      },
+      {
+        "action": [
+          "Ki",
+          [
+            "F(S0(S0(F(S0(S0(R)),S1(S0(R))))),S1(S0(F(S0(S0(R)),S1(S0(R))))))",
+            "F(S0(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))),S1(S1(F(S0(S0(F(S0(S1(R)),S1(S1(R))))),S1(S0(F(S0(S1(R)),S1(S1(R)))))))))"
+          ],
+          [
+            16,
+            34
+          ]
+        ],
+        "weight": "3/40"
+      }
+    ],
+    "scope": "Exact cohort normalization and preparation/contact squares only; no new seed arrivals or growing-law certificate"
+  },
+  "control_birth_defect": {
+    "cohort_seed_preparation_after_birth": "3/20",
+    "preparation_forced_before_birth": "1/4",
+    "forward_over_reverse": "3/5"
+  },
+  "assumptions": [
+    "Same native support, maps, retained records and seed/unit routing as the seed-contact candidate",
+    "Seed preparation and contact coefficients are arbitrary nonnegative scalars on full structural classical histories, not charge-dependent operator filters",
+    "Required preparation paths and seed-contact edges are strictly positive",
+    "Every developed-unit action retains its old budget times certified root coefficient",
+    "Exact normalized rows and the standing disjoint-event CP-map equalities"
+  ],
+  "scope": [
+    "No seed-count or owner-interface ansatz, uniform pool, smooth perturbation or rate fit",
+    "The proof only needs developed-unit total effects mI plus an unchanged spectator-independent fork coefficient; frozen individual weights are sufficient, not necessary",
+    "Does not exclude changed developed-unit weights or more general operator-valued instruments",
+    "The prior branching baseline is preserved; no new global inter-unit law is accepted"
+  ],
+  "source_sha256": {
+    "support_seed_contact_birth_obstruction.py": "5bf193b2a98b4bac2b80309af9b166eb11eaac4c891e5d255923088a886a1e3f",
+    "support_cross_unit_exchange_gate.py": "dc9ed8e5e6cbbeedeb9f6f4d7af7c750fde1e52f48175f8eca1dcd3e85b4356a",
+    "support_cross_unit_exchange_gate.json": "50560cefa793b051a292e4c89eb2aa8292c7a6b38631735040ac79cc95be126c",
+    "support_atomic_exchange_branching.py": "51be74b4734e454b3cb8f759cb54f490b212ac6dedb2df365fa595c36d0eb570"
+  }
+}

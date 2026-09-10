@@ -1,0 +1,258 @@
+{
+  "status": "conditional compatibility classification and finite-interface recurrence criterion; no renewed native law constructed",
+  "all_checks_pass": true,
+  "checks": {
+    "previous_CP_certificate_passes": true,
+    "previous_certificate_source_hashes_match": true,
+    "flat_ratio_cycle_has_nonzero_profile": true,
+    "nonunit_ratio_cycle_forces_entire_component_zero": true,
+    "one_sided_pin_propagates_through_component": true,
+    "unrelated_component_survives_a_pin": true,
+    "same_rule_on_fresh_pairs_requires_same_ratio": true,
+    "finite_flat_chain_can_hide_unbounded_relative_scales": true,
+    "native_both_supported_is_not_enough": true,
+    "native_counterexample_has_positive_scalar_squares": true,
+    "overlapping_competitors_normalize_all_729_inputs": true,
+    "overlap_is_not_a_licensed_disjoint_square": true,
+    "same_369_native_interface_vertices": true,
+    "all_closed_support_classes_lack_active_pair_choices": true,
+    "active_edges_leave_undecided_sector_permanently": true,
+    "finite_closed_class_with_active_edge_passes_graph_test": true,
+    "one_active_exit_does_not_give_recurrence": true,
+    "infinite_opportunities_can_have_summable_hazards": true
+  },
+  "coefficient_controls": {
+    "flat": [
+      {
+        "nodes": [
+          "F0",
+          "F1",
+          "K0",
+          "K1"
+        ],
+        "nonzero_allowed": true,
+        "pinned": [],
+        "cycle_defects": [],
+        "relative_weights": {
+          "F0": "2",
+          "F1": "3",
+          "K0": "1",
+          "K1": "1/2"
+        }
+      }
+    ],
+    "nonflat": [
+      {
+        "nodes": [
+          "F0",
+          "F1",
+          "K0",
+          "K1"
+        ],
+        "nonzero_allowed": false,
+        "pinned": [],
+        "cycle_defects": [
+          [
+            "K1",
+            "F0",
+            "2",
+            "12/7"
+          ],
+          [
+            "F0",
+            "K1",
+            "3/7",
+            "1/2"
+          ]
+        ],
+        "relative_weights": {
+          "F0": "2",
+          "F1": "3",
+          "K0": "1",
+          "K1": "3/7"
+        }
+      }
+    ],
+    "pinned": [
+      {
+        "nodes": [
+          "F0",
+          "F1",
+          "K0",
+          "K1"
+        ],
+        "nonzero_allowed": false,
+        "pinned": [
+          "F1"
+        ],
+        "cycle_defects": [],
+        "relative_weights": {
+          "F0": "2",
+          "F1": "3",
+          "K0": "1",
+          "K1": "1/2"
+        }
+      }
+    ],
+    "same_rule_mismatch": [
+      {
+        "nodes": [
+          "F0",
+          "F1",
+          "K0",
+          "K1"
+        ],
+        "nonzero_allowed": false,
+        "pinned": [],
+        "cycle_defects": [
+          [
+            "F1",
+            "F0",
+            "2",
+            "3"
+          ],
+          [
+            "F0",
+            "F1",
+            "3",
+            "2"
+          ]
+        ],
+        "relative_weights": {
+          "F0": "2",
+          "F1": "3",
+          "K0": "1",
+          "K1": "1"
+        }
+      }
+    ],
+    "finite_chain_max_weight": "4096",
+    "scope": "abstract normal-form coefficient systems; not claimed native scalar growth realizations"
+  },
+  "native_ratio_counterexample": {
+    "before_S_C_ratio": "208/133",
+    "after_S_C_ratio": "52/27",
+    "positive_native_square_masses": {
+      "Ki": "10816/89725",
+      "F": "5616/89725"
+    },
+    "coefficient_graph": [
+      {
+        "nodes": [
+          "F",
+          "K"
+        ],
+        "nonzero_allowed": false,
+        "pinned": [],
+        "cycle_defects": [
+          [
+            "K",
+            "F",
+            "208/133",
+            "52/27"
+          ],
+          [
+            "F",
+            "K",
+            "1",
+            "108/133"
+          ]
+        ],
+        "relative_weights": {
+          "F": "208/133",
+          "K": "1"
+        }
+      }
+    ],
+    "scope": "existing unmatched central scalar law, not the repaired side-rejoin law"
+  },
+  "overlapping_pair_row": {
+    "native_candidates": 12,
+    "full_input_rows": 729,
+    "simultaneously_balanced_pair_profiles": 3,
+    "scope": "one full-input native row only; no new central law asserted"
+  },
+  "current_support": {
+    "vertices": 369,
+    "positive_action_edges": 1829,
+    "active_action_edges": 40,
+    "closed_classes": [
+      {
+        "size": 4,
+        "active_internal_edges": 0,
+        "phases": [
+          "X"
+        ]
+      },
+      {
+        "size": 4,
+        "active_internal_edges": 0,
+        "phases": [
+          "X"
+        ]
+      },
+      {
+        "size": 4,
+        "active_internal_edges": 0,
+        "phases": [
+          "X"
+        ]
+      },
+      {
+        "size": 4,
+        "active_internal_edges": 0,
+        "phases": [
+          "X"
+        ]
+      },
+      {
+        "size": 4,
+        "active_internal_edges": 0,
+        "phases": [
+          "X"
+        ]
+      }
+    ],
+    "scope": "exact interface of existing law; no new quotient assumed for arbitrary laws"
+  },
+  "recurrence_controls": {
+    "finite_good": [
+      {
+        "size": 2,
+        "active_internal_edges": 1,
+        "vertices": [
+          0,
+          1
+        ]
+      }
+    ],
+    "finite_bad": [
+      {
+        "size": 1,
+        "active_internal_edges": 0,
+        "vertices": [
+          1
+        ]
+      }
+    ],
+    "countable_hazard_sum": "1/2",
+    "scope": "abstract recurrence controls, not native process constructions"
+  },
+  "source_sha256": {
+    "support_pair_renewal_criterion.py": "734d4d2be94dc9dcc3c35ea922502b01ec90ba3b5957f5d0ca50f10a1b1f58b3",
+    "support_side_rejoin_cp_assembly.json": "0c58b9c348b126d06bce7b1c5aabd22c230b853e93fef21e33d85acbf96c1c66",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a",
+    "support_joint_release_resolvent.py": "3b0964b73d991b9f075df1b4ef86c0a1886cd8d721cc15877af64a8ba849f774",
+    "joint_instrument_normal_form.md": "cc43c2e57e16e54f156424509b01893b9068f18b722af19d8324d66c1d954612",
+    "native_boundary_composition_theorem.md": "996df76c600bb2b05d6fcdd15aecdc006c8db0960544c8a6bb25bbd9351af4ac"
+  },
+  "limits": [
+    "pure centered pair-selection sector on full local input domain",
+    "fixed compatible native Kraus representatives supply sufficiency, not uniqueness",
+    "infinite profile graph needs bounded relative weights as well as no pins or cycle defects",
+    "finite recurrence theorem requires faithful finite interface and uniform strictly positive effects",
+    "fresh-pair rule identification is extra law data, not forced by spectator covariance",
+    "repeated opportunities do not prove new information or phase-sensitive geometry",
+    "no new support, parameters, state, observer rule or QG claim adopted"
+  ]
+}

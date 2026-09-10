@@ -1,0 +1,78 @@
+{
+  "status": "Encounter restriction preserves safety but both mobile candidate laws fail event-order consistency; no adoption",
+  "all_checks_pass": true,
+  "checks": {
+    "prior_custody_certificate_and_sources_preserved": true,
+    "native_quantum_charge_and_record_audit": true,
+    "both_candidates_normalized_with_valid_native_support": true,
+    "encounter_gate_never_admits_remote_contact": true,
+    "permission_safety_preserved_in_candidate_updates": true,
+    "renormalization_fails_disjoint_split_square": true,
+    "renormalization_defect_survives_unread_new_routing": true,
+    "order_defect_on_nonzero_recorded_native_maps": true,
+    "balanced_local_wait_has_zero_positive_support_defect": true,
+    "balanced_wait_repairs_remote_split_denominators_only": true,
+    "static_inheritance_control_restores_tested_square": true,
+    "static_sites_cannot_rendezvous_from_separation": true,
+    "two_site_trial_uniform_success_bound": true
+  },
+  "counts": {
+    "successor_rows": 912,
+    "positive_source_actions": 656,
+    "source_rows": 128,
+    "renormalize_holder_remote_square_passes": 16,
+    "balanced_wait_holder_remote_square_passes": 64,
+    "renormalize_holder_remote_square_failures": 48
+  },
+  "witnesses": {
+    "p": "1/2",
+    "separated_sites": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1
+    },
+    "moving_split_branch": [
+      "1/64",
+      "1/32"
+    ],
+    "routing_marginal_split_orders": [
+      "3/64",
+      "1/16"
+    ],
+    "guarded_wait_arrival_branch": [
+      "1/64",
+      "0"
+    ],
+    "nonzero_native_columns": 81,
+    "nonzero_native_entries": 6561,
+    "liveness_trial_tail_upper_bounds": [
+      "3/4",
+      "9/16",
+      "81/256",
+      "6561/65536"
+    ]
+  },
+  "analytic": {
+    "raw_total": "kappa+rho*g, where g=1 iff permission holders share a site",
+    "failed_split_square": "r_x*r_y*pi/[Z(s)*Z(s_x)] versus r_x*r_y*pi/[Z(s)*Z(s_y)]",
+    "balanced_missing_activity": "separated: rho/2 native T per holder; colocated: rho contact",
+    "rejected_law_liveness": "Pr(no contact after N completed trials) <= (1-p/2)^N",
+    "static_separated_contact_probability": "0"
+  },
+  "scope": [
+    "Supplied two-site labels; S0 stays and S1 crosses; uniform permission routing; unchanged native charge maps.",
+    "Tests start at a ready terminal boundary, not a repaired earlier preparation law.",
+    "Naive restriction is a normalized safe and almost-surely completing stochastic process but fails native disjoint-order identities.",
+    "Guarded T replacement balances the row but introduces a shared absence-condition conflict not represented by the old input support.",
+    "Static site inheritance avoids the tested dynamic denominator defect but separated holders never meet.",
+    "Liveness bound counts trials with finite almost-sure waiting, not global event count; no finite-mean claim.",
+    "No derived geometry, finite-speed propagation, reusable semaphore, site-occupancy mechanism or baseline adoption."
+  ],
+  "source_sha256": {
+    "support_two_site_rendezvous_gate.py": "1861fc3993b1dc2e2b9e522fd809c193373e6e1bd42ffb72fa4437ed8954950c",
+    "support_factored_permission_custody.py": "15b78cce540afff400d2a600d85d5df3a1ffb1cc44c30eb6e8e1076da192fc5a",
+    "support_factored_permission_custody.json": "d823b042f19a23d7fc8989dbba26d389d8975dbb035d60651aed8e4c1d8215f0",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  }
+}

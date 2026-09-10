@@ -1,0 +1,269 @@
+{
+  "status": "REJECT all-eligible cross-role exchange support with unchanged return support",
+  "candidate_support_passes": false,
+  "probability_law_constructed": false,
+  "all_diagnostic_checks_pass": true,
+  "checks": {
+    "original_certified_source_hashes_unchanged": true,
+    "native_charge_gauge_and_CP_column_checks_rerun": true,
+    "original_ordered_support_control_still_passes": true,
+    "unordered_zero_exchange_control_closes_and_passes": true,
+    "one_sided_zero_negative_control_detected": true,
+    "new_support_uses_independent_owner_menu_and_no_storage_slot": true,
+    "audited_successors_match_finite_owner_relation_update": true,
+    "failure_prefix_replays_in_declared_support": true,
+    "failure_replays_without_interface_quotient": true,
+    "explicit_shared_owner_witness_matches_native_legality": true,
+    "independent_owner_menu_confirms_zero_to_positive_transport": true,
+    "witness_shapes_are_unfiltered_TP_not_state_dark": true,
+    "original_preferred_slots_exclude_the_offending_second_exchange": true
+  },
+  "candidate": {
+    "support_gate_passes": false,
+    "interface_closed": false,
+    "counts": {
+      "interfaces_audited": 5,
+      "storage_permutation_checks": 11,
+      "supported_edges_audited": 25,
+      "native_squares_audited": 147,
+      "two_sided_zero": 125,
+      "two_sided_positive": 21,
+      "one_sided_positive_square": 1
+    },
+    "interfaces_discovered": 15,
+    "witness": {
+      "prefix": [
+        [
+          "Ki",
+          [
+            "A",
+            "C"
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "state": [
+        [
+          0,
+          1,
+          1,
+          0,
+          11
+        ],
+        [
+          [
+            "A",
+            4
+          ],
+          [
+            "B",
+            2
+          ],
+          [
+            "C",
+            4
+          ]
+        ]
+      ],
+      "roles": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "A"
+        ]
+      ],
+      "a": [
+        "T",
+        [
+          "C"
+        ],
+        [
+          4
+        ]
+      ],
+      "b": [
+        "Ki",
+        [
+          "A",
+          "B"
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "failure": "one_sided_positive_square",
+      "paths": [
+        {
+          "first_supported": false,
+          "second_supported_after_first": null,
+          "positive_path": false,
+          "roles_after_first": null,
+          "endpoint_roles": null,
+          "shape_stable": null,
+          "endpoint": [
+            [
+              0,
+              1,
+              1,
+              0,
+              11,
+              27,
+              31
+            ],
+            [
+              [
+                "A",
+                6
+              ],
+              [
+                "B",
+                6
+              ],
+              [
+                "C",
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "first_supported": true,
+          "second_supported_after_first": true,
+          "positive_path": true,
+          "roles_after_first": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B"
+            ]
+          ],
+          "endpoint_roles": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B"
+            ]
+          ],
+          "shape_stable": true,
+          "endpoint": [
+            [
+              0,
+              1,
+              1,
+              0,
+              11,
+              31,
+              27
+            ],
+            [
+              [
+                "A",
+                5
+              ],
+              [
+                "B",
+                5
+              ],
+              [
+                "C",
+                6
+              ]
+            ]
+          ]
+        }
+      ],
+      "source_supported_menu": [
+        [
+          "Ki",
+          [
+            "B",
+            "C"
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "F",
+          [
+            "B",
+            "C"
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "S",
+          [
+            "A"
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          "Ki",
+          [
+            "A",
+            "B"
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ]
+    }
+  },
+  "original_ordered_control": {
+    "counts": {
+      "states": 64,
+      "positive_edges": 185,
+      "native_squares": 2421,
+      "two_sided_zero_squares": 2286,
+      "two_sided_positive_squares": 135
+    },
+    "witnesses": []
+  },
+  "unordered_no_exchange_control": {
+    "support_gate_passes": true,
+    "interface_closed": true,
+    "counts": {
+      "interfaces_audited": 16,
+      "storage_permutation_checks": 49,
+      "supported_edges_audited": 44,
+      "native_squares_audited": 793,
+      "two_sided_zero": 755,
+      "two_sided_positive": 38
+    },
+    "interfaces_discovered": 16,
+    "witness": null
+  },
+  "source_sha256": {
+    "support_unordered_exchange_support_gate.py": "e17cfb0ceec66f4cf556ffdb75bdc249a145d14e4333761440e805bb1507db4e",
+    "support_joint_regenerative_exchange_feasibility.py": "b003b33753474c2cc2d03c72168739b0fb4de50b15a71d7ed29ec91a395d5590",
+    "support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75",
+    "support_regenerative_exchange_gate.py": "59c84c94254319aec881b1a8203f3167e81090bd26161c82d1b2ce7ff5db1ebe",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a"
+  },
+  "scope": [
+    "Stage A support, routed endpoints and fixed native shapes only; no rate fitting",
+    "stop at first failure; partial census is not a complete interface classification",
+    "a rejection concerns this all-eligible-pairs completion, not all symmetric or archive-dependent laws",
+    "original positive law and its exchange switch-off certificate are unchanged"
+  ]
+}

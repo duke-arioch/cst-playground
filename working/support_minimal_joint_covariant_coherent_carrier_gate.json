@@ -1,0 +1,249 @@
+{
+  "title": "Minimum jointly GL(2,3)/S4-covariant coherent carrier gate",
+  "status": "exact finite representation classification and conditional observer construction",
+  "joint_symmetry": {
+    "module": "V=F3^2 tensor F3^3, the dual of H1(K_(2,4);F3^2)",
+    "group": "GL(2,3) decoration charts times S4 causal branches",
+    "group_order": 1152,
+    "orbit_rows": [
+      {
+        "size": 1,
+        "matrix_rank": 0,
+        "affine_rank": 0,
+        "linear_rank": 0
+      },
+      {
+        "size": 24,
+        "matrix_rank": 1,
+        "affine_rank": 6,
+        "linear_rank": 6
+      },
+      {
+        "size": 32,
+        "matrix_rank": 1,
+        "affine_rank": 6,
+        "linear_rank": 6
+      },
+      {
+        "size": 48,
+        "matrix_rank": 1,
+        "affine_rank": 6,
+        "linear_rank": 6
+      },
+      {
+        "size": 144,
+        "matrix_rank": 2,
+        "affine_rank": 6,
+        "linear_rank": 6
+      },
+      {
+        "size": 192,
+        "matrix_rank": 2,
+        "affine_rank": 6,
+        "linear_rank": 6
+      },
+      {
+        "size": 288,
+        "matrix_rank": 2,
+        "affine_rank": 6,
+        "linear_rank": 6
+      }
+    ],
+    "irreducibility_certificate": "every nonzero joint orbit linearly spans all six dimensions",
+    "cocycle_dimensions": {
+      "generated_group_order": 1152,
+      "generator_count": 4,
+      "cocycle_variable_count": 24,
+      "constraint_rank": 18,
+      "Z1_dimension": 6,
+      "B1_dimension": 6,
+      "H1_dimension": 0
+    },
+    "projective_minimum_proof": "a proper carrier has trivial translation stabilizer by irreducibility; its projective shifts are then a unique 1-cocycle, H1=0 makes that cocycle a removable common translation, and the smallest nonzero literal orbit has 24 characters and affine rank six"
+  },
+  "minimum_intrinsic_carrier": {
+    "dimension": 24,
+    "representative_weight_as_2_by_3_matrix": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "weight_matrix_rank": 1,
+    "all_weights_rank_one": true,
+    "interpretation": "nonzero decoration covector paired with one of the three S4-related branch-pairing directions, modulo the rank-one scaling redundancy",
+    "commutant_dimension": 5,
+    "center_dimension": 5,
+    "maximum_orbital_commutator": 0.0,
+    "sector_ranks": [
+      3,
+      2,
+      12,
+      6,
+      1
+    ]
+  },
+  "canonical_phase_frame": {
+    "raw_holonomy_outcomes": 729,
+    "joint_symmetry_orbit_sizes": [
+      1,
+      24,
+      32,
+      48,
+      144,
+      192,
+      288
+    ],
+    "normalization_residual": 3.996807032713776e-15,
+    "orbit_effect_linear_span": 4,
+    "generated_effect_algebra_dimension": 5,
+    "maximum_effect_commutator": 2.087413435108577e-16,
+    "maximum_positive_sqrt_branch_commutator": 3.5728100700702676e-09,
+    "sector_distributions": [
+      [
+        "0",
+        "4/27",
+        "1/81",
+        "8/81",
+        "44/81",
+        "8/81",
+        "8/81"
+      ],
+      [
+        "0",
+        "0",
+        "1/9",
+        "2/9",
+        "0",
+        "0",
+        "2/3"
+      ],
+      [
+        "0",
+        "4/81",
+        "1/81",
+        "4/81",
+        "4/9",
+        "8/27",
+        "4/27"
+      ],
+      [
+        "0",
+        "0",
+        "1/81",
+        "2/81",
+        "32/81",
+        "32/81",
+        "14/81"
+      ],
+      [
+        "8/243",
+        "4/243",
+        "25/81",
+        "8/81",
+        "4/27",
+        "8/81",
+        "8/27"
+      ]
+    ],
+    "sector_distribution_rationalization_residual": 4.052314039881821e-15,
+    "maximum_sector_TV": "64/81",
+    "interpretation": "jointly invariant effects lie in an Abelian five-sector commutant, so their canonical strongly nondemolition square-root instruments refoliate automatically; the phase frame is informative but does not choose a geometry postprocessing"
+  },
+  "continuity_with_C57": {
+    "old_tensor_character_count": 16,
+    "maximum_overlap_with_any_translate_of_the_24_carrier": 3,
+    "direct_saturation_orbit_sizes": [
+      1,
+      48,
+      192
+    ],
+    "direct_saturation_dimension": 241,
+    "minimum_over_all_projective_translates": 241,
+    "number_of_minimizing_translations": 4,
+    "saturation_dimension_histogram": {
+      "241": 4,
+      "320": 9,
+      "385": 12,
+      "432": 30,
+      "456": 36,
+      "480": 24,
+      "488": 12,
+      "512": 92,
+      "560": 30,
+      "624": 96,
+      "648": 60,
+      "656": 24,
+      "672": 24,
+      "680": 48,
+      "696": 24,
+      "704": 96,
+      "728": 108
+    },
+    "conclusion": "the 24-character intrinsic minimum is not an extension of C57; preserving the full C x C tensor frame raises the minimum covariant carrier to 241 characters"
+  },
+  "scope_boundary": {
+    "derived": "minimum distinct-character dimension under faithful full-holonomy representation and coherent projective GL(2,3)xS4 covariance, plus the Abelian invariant algebra on that minimum",
+    "conditional": "using the uniform-orbit 729-outcome phase frame as a prepublication instrument and coupling a classical postprocessing of its seven invariant outcomes to geometry",
+    "open": "whether physics should choose the intrinsically minimal 24-carrier or preserve the older frame at cost 241; selection of a geometry kernel, sharpness/state, publication trigger, or autonomous all-causet extension"
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The minimum follows from exact joint-group orbits plus the exact H1 cocycle calculation; numerical matrices are used only to audit the finite commutant and phase-frame realization."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The carrier is a set of distinct holonomy characters, covariance allows one common projective character translation, and faithfulness means affine span six; all are basis-independent representation statements."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "Two different minima are kept separate: dimension 24 is intrinsically minimal, whereas dimension 241 is the minimal covariant enlargement preserving a projective copy of the old C x C frame."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "All 1,152 exact joint actions and all 729 translations are exhausted; the result is independent of generator words, enumeration order, or floating-point optimization."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The carrier reduction 729 to 24, frame-preserving cost 241, five exact sectors, and maximum sector TV 64/81 are reported without statistical extrapolation."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "Automatic refoliation is attributed to a multiplicity-free Abelian commutant, not to emergent quantum-gravity dynamics; the remaining law freedom is explicit."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A nonzero H1 cocycle, a faithful orbit below 24, a noncommuting orbital pair, failure of phase-frame completeness, or a C x C saturation below 241 would falsify the classification."
+    }
+  ],
+  "decisions": {
+    "joint_internal_causal_action_has_order_1152": true,
+    "joint_module_is_irreducible_over_F3": true,
+    "projective_covariance_has_no_nontrivial_cocycle_class": true,
+    "minimum_proper_faithful_projective_carrier_has_dimension_24": true,
+    "minimum_carrier_is_the_rank_one_character_orbit": true,
+    "minimum_carrier_symmetry_commutant_is_abelian_dimension_five": true,
+    "canonical_729_outcome_phase_frame_has_seven_invariant_orbit_effects": true,
+    "phase_orbit_effects_generate_the_five_sector_commutant_and_refoliate": true,
+    "five_exact_sectors_have_ranks_1_2_3_6_12_and_maximum_TV_64_over_81": true,
+    "minimum_covariant_enlargement_preserving_C57_tensor_frame_has_dimension_241": true,
+    "minimum_24_carrier_contains_the_old_tensor_frame": false,
+    "symmetry_and_refoliation_select_a_unique_geometry_postprocessing": false,
+    "the_241_state_frame_preserving_carrier_is_adopted": false
+  },
+  "all_tests_pass": true
+}

@@ -1,0 +1,218 @@
+{
+  "status": "Exact capacity audit of an existing finite-boundary construction; no new law",
+  "all_checks_pass": true,
+  "checks": {
+    "pending_certificate_and_direct_sources_preserved": true,
+    "native_column_audit_rerun": true,
+    "pair_sector_effect_identity_on_all_81_columns": true,
+    "K2_distinct_maximum_matchings": true,
+    "K2_exact_marginal_and_native_row_formulas": true,
+    "K2_every_subset_capacity": true,
+    "K3_distinct_maximum_matchings": true,
+    "K3_exact_marginal_and_native_row_formulas": true,
+    "K3_every_subset_capacity": true,
+    "K4_distinct_maximum_matchings": true,
+    "K4_exact_marginal_and_native_row_formulas": true,
+    "K4_every_subset_capacity": true,
+    "K5_distinct_maximum_matchings": true,
+    "K5_exact_marginal_and_native_row_formulas": true,
+    "K5_every_subset_capacity": true,
+    "K6_distinct_maximum_matchings": true,
+    "K6_exact_marginal_and_native_row_formulas": true,
+    "K6_every_subset_capacity": true,
+    "K7_distinct_maximum_matchings": true,
+    "K7_exact_marginal_and_native_row_formulas": true,
+    "K7_every_subset_capacity": true,
+    "K8_distinct_maximum_matchings": true,
+    "K8_exact_marginal_and_native_row_formulas": true,
+    "K8_every_subset_capacity": true,
+    "selected_positive_squares_for_N2_through_N8": true,
+    "complete_native_menu_squares_N3_N4": true,
+    "triangle_bad_allocation_passes_vertex_capacities": true,
+    "triangle_bad_allocation_fails_joint_matching_capacity": true,
+    "triangle_bad_allocation_still_has_normalized_row": true,
+    "star_3_equal_capacity": true,
+    "star_3_half_at_center_capacity": true,
+    "star_4_equal_capacity": true,
+    "star_4_half_at_center_capacity": true,
+    "star_8_equal_capacity": true,
+    "star_8_half_at_center_capacity": true,
+    "conditioning_changes_disjoint_candidate_without_order_defect": true
+  },
+  "p_control": "1/2",
+  "complete_graphs": [
+    {
+      "N": 2,
+      "prior_components": 1,
+      "possible_partner_degree": 1,
+      "edge_marginal": "1",
+      "pair_sector_probability": "1/2",
+      "total_contact_probability": "1/2",
+      "S_i": "1/4"
+    },
+    {
+      "N": 3,
+      "prior_components": 3,
+      "possible_partner_degree": 2,
+      "edge_marginal": "1/3",
+      "pair_sector_probability": "1/9",
+      "total_contact_probability": "1/3",
+      "S_i": "2/9"
+    },
+    {
+      "N": 4,
+      "prior_components": 3,
+      "possible_partner_degree": 3,
+      "edge_marginal": "1/3",
+      "pair_sector_probability": "1/12",
+      "total_contact_probability": "1/2",
+      "S_i": "1/8"
+    },
+    {
+      "N": 5,
+      "prior_components": 15,
+      "possible_partner_degree": 4,
+      "edge_marginal": "1/5",
+      "pair_sector_probability": "1/25",
+      "total_contact_probability": "2/5",
+      "S_i": "3/25"
+    },
+    {
+      "N": 6,
+      "prior_components": 15,
+      "possible_partner_degree": 5,
+      "edge_marginal": "1/5",
+      "pair_sector_probability": "1/30",
+      "total_contact_probability": "1/2",
+      "S_i": "1/12"
+    },
+    {
+      "N": 7,
+      "prior_components": 105,
+      "possible_partner_degree": 6,
+      "edge_marginal": "1/7",
+      "pair_sector_probability": "1/49",
+      "total_contact_probability": "3/7",
+      "S_i": "4/49"
+    },
+    {
+      "N": 8,
+      "prior_components": 105,
+      "possible_partner_degree": 7,
+      "edge_marginal": "1/7",
+      "pair_sector_probability": "1/56",
+      "total_contact_probability": "1/2",
+      "S_i": "1/16"
+    }
+  ],
+  "selected_square_products": {
+    "2": [
+      "1/8"
+    ],
+    "3": [
+      "1/18",
+      "2/81"
+    ],
+    "4": [
+      "1/48",
+      "1/144",
+      "1/216"
+    ],
+    "5": [
+      "2/125",
+      "4/1125",
+      "2/3375"
+    ],
+    "6": [
+      "1/120",
+      "1/540",
+      "1/2430"
+    ],
+    "7": [
+      "5/686",
+      "2/1715",
+      "2/15435"
+    ],
+    "8": [
+      "1/224",
+      "1/1344",
+      "1/10080"
+    ]
+  },
+  "full_menu_counts": {
+    "positive_edges": 25,
+    "balanced_active_pairs": 9,
+    "zero_squares": 57,
+    "native_squares": 108,
+    "positive_squares": 51,
+    "positive_contact_or_internal_join_squares": 42,
+    "fixtures": 2,
+    "positive_two_cross_contact_squares": 12
+  },
+  "triangle_countercontrol": {
+    "proposed_edge_marginal": "1/2",
+    "incident_sum": "1",
+    "expected_edges": "3/2",
+    "maximum_edges_in_any_matching": 1,
+    "scalar_row_normalized": true,
+    "verdict": "No matching prior realizes this row; not a no-go for other classes of law."
+  },
+  "stars": [
+    {
+      "N": 3,
+      "allocation": "equal",
+      "total_contact_probability": "1/3"
+    },
+    {
+      "N": 3,
+      "allocation": "half_at_center",
+      "total_contact_probability": "3/8"
+    },
+    {
+      "N": 4,
+      "allocation": "equal",
+      "total_contact_probability": "1/4"
+    },
+    {
+      "N": 4,
+      "allocation": "half_at_center",
+      "total_contact_probability": "1/3"
+    },
+    {
+      "N": 8,
+      "allocation": "equal",
+      "total_contact_probability": "1/8"
+    },
+    {
+      "N": 8,
+      "allocation": "half_at_center",
+      "total_contact_probability": "2/7"
+    }
+  ],
+  "K4_conditioning": {
+    "CD_sector_before": "1/12",
+    "CD_sector_after_Ki_AB": "1/4"
+  },
+  "analytic_claims": {
+    "marginals": "S_i=m_i(1-p sum_j x_ij); q_ij=p(m_i+m_j)x_ij",
+    "subset_necessity": "sum_{ij internal to U} x_ij <= floor(|U|/2)",
+    "equal_budget_general_graph": "P(contact)=2p E|M|/N <= 2p nu(G)/N",
+    "complete_graph_all_finite_N": "x_ij=floor(N/2)/choose(N,2)>0; degree=N-1",
+    "lifetime_capacity": "Initial pending edges are only deleted; at most floor(N/2) cross contacts"
+  },
+  "scope": [
+    "Same common physical event maps and posterior rule as the prior certificate.",
+    "General N statements follow by counting and the inherited mixture proof, not enumeration.",
+    "Supplied boundary, compatible singleton owners, positive budgets, supplied prior and 0<p<1.",
+    "Possible alternatives are not simultaneous contacts or recurrent partners.",
+    "No group-size cutoff, emergent cohesion, physical pressure, geometry, or observer protocol derived.",
+    "Matching-capacity obstruction is representation-specific, not universal quantum inconsistency.",
+    "No changes to the atomic runnable baseline; no seed-to-boundary probability assigned."
+  ],
+  "source_sha256": {
+    "support_relational_contact_capacity.py": "fe86b9143b23b0dc70f1292a995ae152bd17178b923b57efb3155d590840d036",
+    "support_joint_pending_contact.py": "ecf79afb4894b9eb669cd0f9dbadfeb8c9c8154a1bceb03f7743eae56d96b49a",
+    "support_joint_pending_contact.json": "d29024c554cf4daffecf1d909535eddddf928a73b203351a508a5610c4b125ae",
+    "support_generative_context_fission.py": "c50bc7ab794893e5e25f765485d13d0d2984150bcfacffa32f91e23757e9ae07"
+  }
+}

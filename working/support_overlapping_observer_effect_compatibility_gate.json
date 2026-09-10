@@ -1,0 +1,254 @@
+{
+  "title": "Overlapping-observer geometry-effect compatibility gate",
+  "status": "conditional exact binary overlap classification",
+  "scope": {
+    "records": "A=(a,b), B=(b,c), glued record J=(a,b,c) over F3",
+    "effect": "one GL-invariant binary geometry question with local values alpha_zero and alpha_nonzero",
+    "derived_from": "the K(2,4) overlapping-theta fiber product, D53 public diagonal observer algebra, and the canonical Haar conditional expectation",
+    "excluded": [
+      "full five-orbit multioutcome effect cone",
+      "arbitrary causet covers",
+      "independent sequential local instruments",
+      "selection of a growth law or publication trigger"
+    ]
+  },
+  "literal_operator_intersection": {
+    "chart_A_invariant_algebra_dimension": 2,
+    "chart_B_invariant_algebra_dimension": 2,
+    "union_span_dimension": 3,
+    "literal_intersection_dimension": 1,
+    "literal_intersection_is_scalar": true,
+    "warning": "Literal operator equality is stronger than overlap consistency: it asks both observers to possess the same read, rather than to be marginals of one read on the fiber-product record."
+  },
+  "shared_marginal_agreement": {
+    "compatibility_equation_rank": 2,
+    "independent_parameter_dimension_before_agreement": 4,
+    "parameter_dimension_after_agreement": 2,
+    "exact_condition": "alpha_zero=beta_zero and alpha_nonzero=beta_nonzero",
+    "shared_marginal_formula": {
+      "b_zero": "(alpha_zero+2 alpha_nonzero)/3",
+      "b_nonzero": "alpha_nonzero"
+    }
+  },
+  "positive_joint_lift": {
+    "derivation": "At shared b=0, symmetry reduces the joint effect to [[x,y,y],[y,u,u],[y,u,u]]. The marginal equations are x+2y=3 alpha_zero and y+2u=3 alpha_nonzero. A contraction exists iff max(0,(3 alpha_zero-1)/2,3 alpha_nonzero-2) <= min(1,3 alpha_zero/2,3 alpha_nonzero).",
+    "halfspaces": [
+      "alpha_zero>=0",
+      "alpha_zero<=1",
+      "alpha_nonzero>=0",
+      "alpha_nonzero<=1",
+      "alpha_zero-2 alpha_nonzero<=1/3",
+      "-alpha_zero+2 alpha_nonzero<=4/3"
+    ],
+    "vertices": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1/3",
+        "0"
+      ],
+      [
+        "1",
+        "1/3"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2/3",
+        "1"
+      ],
+      [
+        "0",
+        "2/3"
+      ]
+    ],
+    "affine_dimension": 2,
+    "maximum_absolute_sector_contrast": "2/3",
+    "vertex_witnesses": [
+      {
+        "alpha_zero": "0",
+        "alpha_nonzero": "0",
+        "contrast": "0",
+        "lift_interval": [
+          "0",
+          "0"
+        ],
+        "checks": {
+          "positive_contraction": true,
+          "chart_A_conditional_expectation_exact": true,
+          "chart_B_conditional_expectation_exact": true,
+          "outer_chart_swap_covariant": true,
+          "independent_nonzero_coordinate_scaling_covariant": true,
+          "overlap_chart_stabilizer_covariant": true,
+          "overlap_chart_stabilizer_transformations": 72,
+          "binary_complement_complete": true
+        }
+      },
+      {
+        "alpha_zero": "1/3",
+        "alpha_nonzero": "0",
+        "contrast": "1/3",
+        "lift_interval": [
+          "0",
+          "0"
+        ],
+        "checks": {
+          "positive_contraction": true,
+          "chart_A_conditional_expectation_exact": true,
+          "chart_B_conditional_expectation_exact": true,
+          "outer_chart_swap_covariant": true,
+          "independent_nonzero_coordinate_scaling_covariant": true,
+          "overlap_chart_stabilizer_covariant": true,
+          "overlap_chart_stabilizer_transformations": 72,
+          "binary_complement_complete": true
+        }
+      },
+      {
+        "alpha_zero": "1",
+        "alpha_nonzero": "1/3",
+        "contrast": "2/3",
+        "lift_interval": [
+          "1",
+          "1"
+        ],
+        "checks": {
+          "positive_contraction": true,
+          "chart_A_conditional_expectation_exact": true,
+          "chart_B_conditional_expectation_exact": true,
+          "outer_chart_swap_covariant": true,
+          "independent_nonzero_coordinate_scaling_covariant": true,
+          "overlap_chart_stabilizer_covariant": true,
+          "overlap_chart_stabilizer_transformations": 72,
+          "binary_complement_complete": true
+        }
+      },
+      {
+        "alpha_zero": "1",
+        "alpha_nonzero": "1",
+        "contrast": "0",
+        "lift_interval": [
+          "1",
+          "1"
+        ],
+        "checks": {
+          "positive_contraction": true,
+          "chart_A_conditional_expectation_exact": true,
+          "chart_B_conditional_expectation_exact": true,
+          "outer_chart_swap_covariant": true,
+          "independent_nonzero_coordinate_scaling_covariant": true,
+          "overlap_chart_stabilizer_covariant": true,
+          "overlap_chart_stabilizer_transformations": 72,
+          "binary_complement_complete": true
+        }
+      },
+      {
+        "alpha_zero": "2/3",
+        "alpha_nonzero": "1",
+        "contrast": "-1/3",
+        "lift_interval": [
+          "1",
+          "1"
+        ],
+        "checks": {
+          "positive_contraction": true,
+          "chart_A_conditional_expectation_exact": true,
+          "chart_B_conditional_expectation_exact": true,
+          "outer_chart_swap_covariant": true,
+          "independent_nonzero_coordinate_scaling_covariant": true,
+          "overlap_chart_stabilizer_covariant": true,
+          "overlap_chart_stabilizer_transformations": 72,
+          "binary_complement_complete": true
+        }
+      },
+      {
+        "alpha_zero": "0",
+        "alpha_nonzero": "2/3",
+        "contrast": "-2/3",
+        "lift_interval": [
+          "0",
+          "0"
+        ],
+        "checks": {
+          "positive_contraction": true,
+          "chart_A_conditional_expectation_exact": true,
+          "chart_B_conditional_expectation_exact": true,
+          "outer_chart_swap_covariant": true,
+          "independent_nonzero_coordinate_scaling_covariant": true,
+          "overlap_chart_stabilizer_covariant": true,
+          "overlap_chart_stabilizer_transformations": 72,
+          "binary_complement_complete": true
+        }
+      }
+    ],
+    "rational_grid_points": 625,
+    "interval_halfspace_equivalence_failures": 0
+  },
+  "sharp_control": {
+    "point": [
+      "1",
+      "0"
+    ],
+    "lift_interval": [
+      "1",
+      "0"
+    ],
+    "feasible": false,
+    "explicit_conflict_cell": "b=0, a=0, c=1",
+    "row_requirement": 1,
+    "column_requirement": 0
+  },
+  "premortem": [
+    {
+      "check": "1. Analytical test first",
+      "status": "CLEAN",
+      "note": "The gate is reduced exactly to a 3x3 bounded transportation problem; the grid is corroboration only."
+    },
+    {
+      "check": "2. Observable well-defined",
+      "status": "CLEAN",
+      "note": "The observable is one gauge-invariant binary geometry effect and its conditional expectations onto the two established public-record charts."
+    },
+    {
+      "check": "3. Smuggled assumptions",
+      "status": "CLEAN",
+      "note": "The canonical Haar conditional expectation is explicit conditional state data and the fiber-product record is inherited; binary coarse graining is explicit, and no effect is selected as dynamics."
+    },
+    {
+      "check": "4. Physical vs artifact",
+      "status": "CLEAN",
+      "note": "The classification is invariant under outer-chart swap and all 72 linear transformations preserving the overlap pattern; no proposal order or random sampler appears."
+    },
+    {
+      "check": "5. Effect size",
+      "status": "CLEAN",
+      "note": "The surviving zero/nonzero response contrast is bounded exactly and remains order one, with maximum 2/3."
+    },
+    {
+      "check": "6. Simplest alternative",
+      "status": "CLEAN",
+      "note": "The contraction is attributed only to classical marginal compatibility plus positivity, not to a new gravitational or observer-induced mechanism."
+    },
+    {
+      "check": "7. Falsifiability",
+      "status": "CLEAN",
+      "note": "A seventh vertex, a feasible sharp point, a failed vertex lift, or a nonscalar literal intersection would falsify the classification."
+    }
+  ],
+  "decisions": {
+    "strict_common_invariant_read_is_scalar_only": true,
+    "shared_marginal_agreement_identifies_but_does_not_scalarize_coefficients": true,
+    "positive_joint_binary_lift_cone_is_exact_hexagon": true,
+    "every_hexagon_vertex_has_exact_positive_complete_covariant_lift": true,
+    "sharp_opposite_sector_read_is_excluded": true,
+    "non_scalar_order_one_overlap_compatible_effects_survive": true,
+    "overlap_compatibility_selects_a_unique_effect": false,
+    "full_multioutcome_overlapping_instrument_cone_is_classified": false,
+    "independent_sequential_local_Lueders_instruments_are_certified": false
+  },
+  "all_tests_pass": true,
+  "interpretation": "Overlap naturality is neither vacuous nor scalarizing.  It identifies the two observers' shared marginals and positivity removes the two maximally contradictory sharp responses, contracting the local square to a hexagon.  A two-dimensional non-scalar cone with exact maximum contrast 2/3 survives, so overlap consistency constrains but still does not select the geometry law."
+}

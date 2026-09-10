@@ -1,0 +1,104 @@
+{
+  "status": "Kc and Ki cylinders have positive all-depth central boundary support; strict full support remains unresolved",
+  "checks": {
+    "actual_C2_zero_stamp_quotient_has_four_classes": true,
+    "typed_transition_rows_match_expected_retention_phase": true,
+    "spectral_radius_is_largest_real_root_of_cubic": true,
+    "closed_form_positive_profile_solves_eigen_equation": true,
+    "zero_extension_solves_full_graph_equation_in_census": true,
+    "Kc_prefix_probability_matches_closed_form_and_is_positive": true,
+    "Ki_prefix_probability_matches_closed_form_and_is_positive": true,
+    "finite_Kc_and_Ki_envelopes_remain_above_constructed_limits": true,
+    "fusion_and_capacity_crossing_moves_exit_profile_support": true,
+    "upstream_entrance_and_spectral_certificates_pass": true
+  },
+  "all_checks_pass": true,
+  "class_order": [
+    "O",
+    "C",
+    "P",
+    "I"
+  ],
+  "typed_transition_rows": {
+    "O": {
+      "T->O": 1,
+      "S->C": 1
+    },
+    "C": {
+      "T->P": 2,
+      "Kc->C": 1
+    },
+    "P": {
+      "T->P": 1,
+      "T->I": 1
+    },
+    "I": {
+      "T->I": 2,
+      "Ki->C": 1
+    }
+  },
+  "actions_exiting_profile_support": {
+    "S": 6,
+    "F": 1
+  },
+  "transition_matrix": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      2
+    ]
+  ],
+  "spectral_cubic": "rho^3-4 rho^2+5 rho-4=0",
+  "rho": 2.695620769559861,
+  "profile_O_C_P_I": [
+    1.0,
+    1.695620769559861,
+    1.4375648970813877,
+    2.4375648970813852
+  ],
+  "profile_residual": 4.440892098500626e-15,
+  "Kc_ordered_prefix_probability": 0.23335179166984357,
+  "Kc_ordered_prefix_probability_formula": "(rho-1)/rho^2",
+  "Ki_ordered_prefix_probability": 0.032113937062507605,
+  "Ki_ordered_prefix_probability_formula": "(rho-1)/rho^4",
+  "last_finite_envelopes": {
+    "Kc_depth_7": 0.24242424242424243,
+    "Ki_depth_7": 0.0379746835443038
+  },
+  "zero_extension_census_depth": 5,
+  "zero_extension_final_history_count": 35709,
+  "zero_extension_max_residual": 4.440892098500626e-15,
+  "source_sha256": {
+    "support_stamped_entrance_cone_gate.json": "33085e4e832619feaead2c7e8a8d1366aa16f5c7608a045541a2d473a53084f5",
+    "support_stamped_coupled_spectral_gate.json": "bd568fb1b2c7688ec2927afea9118732089ac5eaf2c5ff83661bde8ab04de4af",
+    "support_provenance_recurrence_gate.py": "88252af52c4aa2b783c9a63585eb8c2204e3aed686b7c69ccb55c36bb297625d",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad"
+  },
+  "scope": [
+    "the C<=2 zero-stamp sector is support of a boundary state, not an adopted physical cap",
+    "unit primitive weights are used; positive nonunit weights are not classified by this certificate",
+    "the constructed measure supports the named Kc and Ki cylinders but has zero support on fusion and capacity-crossing splits",
+    "mixing with the fusion phase covers representative operation types, not every finite cylinder",
+    "strict full support, spectator consistency, coherent quantum boundary data and uniqueness remain open",
+    "no boundary state, occurrence rule, support restriction or geometry prediction is adopted"
+  ]
+}

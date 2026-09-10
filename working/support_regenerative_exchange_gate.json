@@ -1,0 +1,109 @@
+{
+  "status": "REJECT fixed-hazard exchange extension; no general exchange no-go",
+  "candidate_passes": false,
+  "all_checks_pass": true,
+  "meaning_of_all_checks_pass": "rejection and positive controls reproduce; NOT candidate success",
+  "checks": {
+    "baseline_certificate_passes": true,
+    "baseline_recorded_source_hashes_match": true,
+    "native_full_domain_gauge_and_orthogonality_audit_passes": true,
+    "witness_source_reached_by_positive_baseline_native_birth": true,
+    "exchange_changes_native_core_phase_C_to_L": true,
+    "lower_transport_releases_delivered_core_to_I": true,
+    "exchange_inputs_unchanged_by_disjoint_TB": true,
+    "next_exchange_coowned_not_incomparable": true,
+    "candidate_full_effect_rows_normalize_on_witness_contexts": true,
+    "Ki_only_positive_fixed_rate_witnesses_fail": true,
+    "Ki_and_Kc_positive_fixed_rate_witnesses_fail": true,
+    "Ki_only_gap_polynomial": true,
+    "Ki_and_Kc_gap_polynomial": true,
+    "gamma_zero_recovers_baseline_positive_row": true,
+    "gamma_one_Kc_variant_kills_old_return_actions": true,
+    "all_729_unweighted_disjoint_Kraus_columns_and_records_agree": true,
+    "crossed_routing_transfers_component_charge_but_preserves_total": true,
+    "delivered_pair_changes_future_intrinsic_profile": true,
+    "context_dependent_rates_can_repair_this_one_equation": true
+  },
+  "full_effect_input_rows_checked": 29160,
+  "native_squares": {
+    "Ki_only": [
+      {
+        "gamma": "1/16",
+        "forward_X_TB": "1/32",
+        "reverse_TB_X": "15/1024",
+        "gap": "17/1024"
+      },
+      {
+        "gamma": "1/8",
+        "forward_X_TB": "1/16",
+        "reverse_TB_X": "7/256",
+        "gap": "9/256"
+      },
+      {
+        "gamma": "1/4",
+        "forward_X_TB": "1/8",
+        "reverse_TB_X": "3/64",
+        "gap": "5/64"
+      }
+    ],
+    "Ki_and_Kc": [
+      {
+        "gamma": "1/16",
+        "forward_X_TB": "15/512",
+        "reverse_TB_X": "15/1024",
+        "gap": "15/1024"
+      },
+      {
+        "gamma": "1/8",
+        "forward_X_TB": "7/128",
+        "reverse_TB_X": "7/256",
+        "gap": "7/256"
+      },
+      {
+        "gamma": "1/4",
+        "forward_X_TB": "3/32",
+        "reverse_TB_X": "3/64",
+        "gap": "3/64"
+      }
+    ]
+  },
+  "gap_identities": {
+    "Ki_only": "gamma*(1+gamma)/4",
+    "Ki_and_Kc": "gamma*(1-gamma)/4"
+  },
+  "native_routing_control": {
+    "unweighted_columns": 729,
+    "component_charge_indices_before": [
+      0,
+      0
+    ],
+    "component_charge_indices_after": [
+      2,
+      1
+    ],
+    "old_pair_intrinsic_Ki": "257/384",
+    "delivered_pair_intrinsic_Ki": "31/48",
+    "scope": "native routing/profile control only; not probabilities of a certified extended process"
+  },
+  "one_square_only_repairs": {
+    "source_gamma": "1/8",
+    "Ki_only_gamma_after_TB": "2/7",
+    "Ki_and_Kc_gamma_at_coowned_context": "9/16",
+    "installed": false,
+    "globally_certified": false
+  },
+  "source_sha256": {
+    "support_regenerative_exchange_gate.py": "59c84c94254319aec881b1a8203f3167e81090bd26161c82d1b2ce7ff5db1ebe",
+    "support_regenerative_pair_component.py": "5c821ae621e2c8457d0f706a4267a3b2755ac03cb07d5b8c7fe113be41fafb75",
+    "support_regenerative_pair_component.json": "687c56644404897809e99d1a6d1b17719b913d6aebc99b1cda6486fffda6b07c",
+    "support_side_rejoin_cp_assembly.py": "09625d3db40c743ffe5994f004ce62ecf9b5c8fb46714413506516128895c40a",
+    "support_split_occurrence_normalization_gate.py": "30b7ed181db939ff1688106e7aae3cf50709fb3d75438cd0b44e63f10dbbacad"
+  },
+  "scope": [
+    "supplied first-role cross-join and crossed routing",
+    "unchanged baseline return choices uniformly rescaled by exchange availability",
+    "fixed gamma in (0,1); exact witness rejects this entire ansatz family",
+    "no new recurrence, stationary measure, universal pairing or geometry claim",
+    "context-dependent scalar laws remain open; no repaired law installed"
+  ]
+}
